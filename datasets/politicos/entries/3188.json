@@ -1,0 +1,130 @@
+{
+  "schemaVersion": 1,
+  "holderId": 3188,
+  "name": "Ivo Luís de La Cerda Garcia e Sousa",
+  "nif": "221658033",
+  "oppositionKeys": [],
+  "declarations": [
+    {
+      "declarationId": 803,
+      "natureType": 1,
+      "natureTypeLabel": "Inicial",
+      "year": 2024,
+      "startDate": "2024-04-19T13:08:00.000Z",
+      "endDate": null,
+      "entity": "Serviço Regional de Estatística dos Açores",
+      "board": "Diretor Regional",
+      "role": "Diretor Regional",
+      "deliveryDate": "2024-06-02T15:29:19.183Z"
+    }
+  ],
+  "mostRecentDeclarationId": 803,
+  "content": [
+    {
+      "declarationId": 803,
+      "fields": [
+        {
+          "uuid": "d34723dc-dc8f-4515-abc3-eb2a16d58ed1",
+          "label": "Outro Titular",
+          "type": "Text",
+          "value": "Ivo Luís de La Cerda Garcia e Sousa"
+        },
+        {
+          "uuid": "b8de313d-cc0d-445d-b211-368794d7a2df",
+          "label": "Exercício de funções em regime de exclusividade",
+          "type": "RadioBtn",
+          "value": "1"
+        },
+        {
+          "uuid": "54854c64-5845-40bb-a536-8c03da55420a",
+          "label": "Sexo",
+          "type": "RadioBtn",
+          "value": "M"
+        },
+        {
+          "uuid": "a5bf96eb-8af0-4c05-bb76-a15f57f8490d",
+          "label": "Naturalidade",
+          "type": "Text",
+          "value": "São Roque do Pico"
+        },
+        {
+          "uuid": "25fa81a1-70d2-4fca-8292-4717ba2e8cdb",
+          "label": "Data nascimento",
+          "type": "DatePicker",
+          "value": "1984-11-18T00:00:00"
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826211",
+          "label": "Estado Civil",
+          "type": "Multiselect",
+          "value": 0
+        },
+        {
+          "uuid": "2b75bfd8-392e-49d7-866f-1353a5e765c3",
+          "label": "Concelho",
+          "type": "Text",
+          "value": "São Roque do Pico"
+        }
+      ],
+      "lists": [
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 0,
+          "cells": {
+            "col1": "Professor Auxiliar Convidado",
+            "col2": "Instituto Superior Técnico - Universidade de Lisboa",
+            "col3": "Instituição de ensino superior",
+            "col4": "Lisboa",
+            "col5": "1",
+            "col6": "2020-09-01T14:10:00Z",
+            "col7": "2021-08-31T14:11:00Z",
+            "col8": "false",
+            "col9": "501507930"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 1,
+          "cells": {
+            "col1": "Formador (profissão liberal)",
+            "col2": "Associação Para o Desenvolvimento e Investigação de Viseu",
+            "col3": "Investigação e desenvolvimento das ciências sociais e humana",
+            "col4": "Viseu",
+            "col5": "1",
+            "col6": "2022-02-18T15:13:00Z",
+            "col7": "2022-06-03T14:14:00Z",
+            "col8": "false",
+            "col9": "503714577"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 2,
+          "cells": {
+            "col1": "Diretor Regional",
+            "col2": "Serviço Regional de Estatística dos Açores",
+            "col3": "Administração Regional Autónoma",
+            "col4": "Angra do Heroísmo",
+            "col5": "1",
+            "col6": "2022-07-01T14:16:00Z",
+            "col7": null,
+            "col8": "false",
+            "col9": "600087115"
+          }
+        }
+      ],
+      "hiddenByReason": {
+        "0": 363,
+        "1": 139,
+        "4": 12,
+        "5": 1
+      }
+    }
+  ],
+  "provenance": {
+    "sourceId": "entidade_transparencia",
+    "sourceUrl": "https://entidadetransparencia.pt/titularidades/holder-3188/declaracoes",
+    "fetchedAt": "2026-04-22T16:48:28.150Z",
+    "extractorVersion": "ept-declarations@0.2.0"
+  }
+}

@@ -1,0 +1,135 @@
+{
+  "schemaVersion": 1,
+  "holderId": 2460,
+  "name": "Maria Antónia Pires",
+  "nif": "191693456",
+  "oppositionKeys": [],
+  "declarations": [
+    {
+      "declarationId": 11650,
+      "natureType": 32,
+      "natureTypeLabel": "ReElection",
+      "year": 2026,
+      "startDate": "2021-10-16T22:07:00.000Z",
+      "endDate": null,
+      "entity": "Junta de Freguesia de Sendas",
+      "board": "Junta de Freguesia",
+      "role": "Presidente",
+      "deliveryDate": "2026-01-02T00:12:17.023Z"
+    }
+  ],
+  "mostRecentDeclarationId": 11650,
+  "content": [
+    {
+      "declarationId": 11650,
+      "fields": [
+        {
+          "uuid": "b8de313d-cc0d-445d-b211-368794d7a2df",
+          "label": "Exercício de funções em regime de exclusividade",
+          "type": "RadioBtn",
+          "value": "0"
+        },
+        {
+          "uuid": "54854c64-5845-40bb-a536-8c03da55420a",
+          "label": "Sexo",
+          "type": "RadioBtn",
+          "value": "F"
+        },
+        {
+          "uuid": "a5bf96eb-8af0-4c05-bb76-a15f57f8490d",
+          "label": "Naturalidade",
+          "type": "Text",
+          "value": "Brasileira"
+        },
+        {
+          "uuid": "25fa81a1-70d2-4fca-8292-4717ba2e8cdb",
+          "label": "Data nascimento",
+          "type": "DatePicker",
+          "value": "1972-01-31T00:00:00"
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826211",
+          "label": "Estado Civil",
+          "type": "Multiselect",
+          "value": 2
+        },
+        {
+          "uuid": "2b75bfd8-392e-49d7-866f-1353a5e765c3",
+          "label": "Concelho",
+          "type": "Text",
+          "value": "BRAGANÇA"
+        }
+      ],
+      "lists": [
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 0,
+          "cells": {
+            "col1": "presidente",
+            "col2": "junta",
+            "col3": "junta de sendas",
+            "col4": "sendas",
+            "col5": "1",
+            "col6": "2025-11-02T00:01:00Z",
+            "col7": null,
+            "col8": null,
+            "col9": "191693456"
+          }
+        },
+        {
+          "templateUuid": "62fb0107-a68d-4ba2-822b-bc8adc54369b",
+          "rowIndex": 0,
+          "cells": {
+            "col1": "nada a declarar",
+            "col2": "nada a declarar",
+            "col3": "nada a declarar",
+            "col4": "nada a declararnada a declarar",
+            "col5": "2025-12-03T00:04:00Z",
+            "col6": "nada a declarar",
+            "col7": null,
+            "col8": null,
+            "col9": null
+          }
+        },
+        {
+          "templateUuid": "b1f8c095-fe0c-4bb3-b493-902dc0c31232",
+          "rowIndex": 0,
+          "cells": {
+            "col1": "nada a declarar",
+            "col2": "nada a declarar",
+            "col3": "nada a declarar",
+            "col4": "nada a declarar",
+            "col5": "2025-12-02T00:04:00Z",
+            "col6": "nada a declarar",
+            "col7": null,
+            "col8": "false"
+          }
+        },
+        {
+          "templateUuid": "fd85f91f-2803-41bc-b315-ede3a4a66d4e",
+          "rowIndex": 0,
+          "cells": {
+            "col1": 6,
+            "col2": null,
+            "col3": null,
+            "col4": null,
+            "col5": "Outra situação",
+            "col6": "false"
+          }
+        }
+      ],
+      "hiddenByReason": {
+        "0": 464,
+        "1": 364,
+        "4": 14,
+        "5": 1
+      }
+    }
+  ],
+  "provenance": {
+    "sourceId": "entidade_transparencia",
+    "sourceUrl": "https://entidadetransparencia.pt/titularidades/holder-2460/declaracoes",
+    "fetchedAt": "2026-04-22T17:01:06.424Z",
+    "extractorVersion": "ept-declarations@0.2.0"
+  }
+}

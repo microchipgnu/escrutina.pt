@@ -1,0 +1,94 @@
+{
+  "schemaVersion": 1,
+  "holderId": 2399,
+  "name": "Fábio Miguel Romão Morgado",
+  "nif": "238438872",
+  "oppositionKeys": [],
+  "declarations": [
+    {
+      "declarationId": 8009,
+      "natureType": 32,
+      "natureTypeLabel": "ReElection",
+      "year": 2025,
+      "startDate": "2025-10-30T00:00:00.000Z",
+      "endDate": null,
+      "entity": "Junta de Freguesia de Arruda dos Vinhos",
+      "board": "Junta de Freguesia",
+      "role": "Presidente",
+      "deliveryDate": "2025-11-17T15:33:25.983Z"
+    }
+  ],
+  "mostRecentDeclarationId": 8009,
+  "content": [
+    {
+      "declarationId": 8009,
+      "fields": [
+        {
+          "uuid": "b8de313d-cc0d-445d-b211-368794d7a2df",
+          "label": "Exercício de funções em regime de exclusividade",
+          "type": "RadioBtn",
+          "value": "0"
+        },
+        {
+          "uuid": "54854c64-5845-40bb-a536-8c03da55420a",
+          "label": "Sexo",
+          "type": "RadioBtn",
+          "value": "M"
+        },
+        {
+          "uuid": "a5bf96eb-8af0-4c05-bb76-a15f57f8490d",
+          "label": "Naturalidade",
+          "type": "Text",
+          "value": "S. Sebastião da Pedreira"
+        },
+        {
+          "uuid": "25fa81a1-70d2-4fca-8292-4717ba2e8cdb",
+          "label": "Data nascimento",
+          "type": "DatePicker",
+          "value": "1988-03-03T00:00:00"
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826211",
+          "label": "Estado Civil",
+          "type": "Multiselect",
+          "value": 0
+        },
+        {
+          "uuid": "2b75bfd8-392e-49d7-866f-1353a5e765c3",
+          "label": "Concelho",
+          "type": "Text",
+          "value": "ARRUDA DOS VINHOS"
+        }
+      ],
+      "lists": [
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 0,
+          "cells": {
+            "col1": "Advogado",
+            "col2": "Advogado em Prática Individual",
+            "col3": "Direito",
+            "col4": "Avenida 9 de julho, 19, 1.º E, Venda do Pinheiro",
+            "col5": "1",
+            "col6": "2014-10-08T23:00:00Z",
+            "col7": null,
+            "col8": null,
+            "col9": "238438872"
+          }
+        }
+      ],
+      "hiddenByReason": {
+        "0": 200,
+        "1": 82,
+        "4": 10,
+        "5": 1
+      }
+    }
+  ],
+  "provenance": {
+    "sourceId": "entidade_transparencia",
+    "sourceUrl": "https://entidadetransparencia.pt/titularidades/holder-2399/declaracoes",
+    "fetchedAt": "2026-04-22T16:42:57.339Z",
+    "extractorVersion": "ept-declarations@0.2.0"
+  }
+}

@@ -1,0 +1,137 @@
+{
+  "schemaVersion": 1,
+  "holderId": 10874,
+  "name": "João Manuel Fontes Dinis",
+  "nif": "132068397",
+  "oppositionKeys": [],
+  "declarations": [
+    {
+      "declarationId": 12378,
+      "natureType": 1,
+      "natureTypeLabel": "Inicial",
+      "year": 2026,
+      "startDate": "2025-10-28T16:47:00.000Z",
+      "endDate": null,
+      "entity": "Junta de Freguesia de Ervedal e Vila Franca da Beira",
+      "board": "Junta de Freguesia",
+      "role": "Presidente",
+      "deliveryDate": "2026-01-16T12:15:28.313Z"
+    }
+  ],
+  "mostRecentDeclarationId": 12378,
+  "content": [
+    {
+      "declarationId": 12378,
+      "fields": [
+        {
+          "uuid": "22cdd43f-aebd-43c1-8b47-0eafedb644c8",
+          "label": "Outro Órgão",
+          "type": "Text",
+          "value": "Executivo"
+        },
+        {
+          "uuid": "d34723dc-dc8f-4515-abc3-eb2a16d58ed1",
+          "label": "Outro Titular",
+          "type": "Text",
+          "value": "João Manuel Fontes Dinis"
+        },
+        {
+          "uuid": "b8de313d-cc0d-445d-b211-368794d7a2df",
+          "label": "Exercício de funções em regime de exclusividade",
+          "type": "RadioBtn",
+          "value": "0"
+        },
+        {
+          "uuid": "54854c64-5845-40bb-a536-8c03da55420a",
+          "label": "Sexo",
+          "type": "RadioBtn",
+          "value": "M"
+        },
+        {
+          "uuid": "a5bf96eb-8af0-4c05-bb76-a15f57f8490d",
+          "label": "Naturalidade",
+          "type": "Text",
+          "value": "ERVEDAL"
+        },
+        {
+          "uuid": "25fa81a1-70d2-4fca-8292-4717ba2e8cdb",
+          "label": "Data nascimento",
+          "type": "DatePicker",
+          "value": "1952-12-05T00:00:00"
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826211",
+          "label": "Estado Civil",
+          "type": "Multiselect",
+          "value": 5
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826213",
+          "label": "Nome do cônjuge ou unido/a de facto",
+          "type": "Text",
+          "value": "Cláudia Maria dos Prazeres Garcia"
+        },
+        {
+          "uuid": "2b75bfd8-392e-49d7-866f-1353a5e765c3",
+          "label": "Concelho",
+          "type": "Text",
+          "value": "OLIVEIRA DO HOSPITAL"
+        }
+      ],
+      "lists": [
+        {
+          "templateUuid": "70fdd906-58d5-4682-967d-90ae90805436",
+          "rowIndex": 0,
+          "cells": {
+            "col4": null,
+            "col17": 0.0001,
+            "col18": null,
+            "col19": null
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 0,
+          "cells": {
+            "col1": "Presidente",
+            "col2": "Freguesia de Vila Franca da Beira",
+            "col3": "Autarquia local",
+            "col4": "Vila Franca da beira",
+            "col5": "1",
+            "col6": "2025-10-28T17:17:00Z",
+            "col7": null,
+            "col8": null,
+            "col9": "519048822"
+          }
+        },
+        {
+          "templateUuid": "62fb0107-a68d-4ba2-822b-bc8adc54369b",
+          "rowIndex": 0,
+          "cells": {
+            "col1": "Senhas de presença da Assembleia de Freguesia",
+            "col2": "FREGUESIA DE ERVEDAL E VILA FRANCA DA BEIRA",
+            "col3": "Autarquia Local",
+            "col4": "Senhas de presença da Assembleia de Freguesia",
+            "col5": "2021-10-15T16:14:00Z",
+            "col6": "510836534",
+            "col7": null,
+            "col8": 0,
+            "col9": null
+          }
+        }
+      ],
+      "hiddenByReason": {
+        "0": 200,
+        "1": 82,
+        "4": 10,
+        "5": 1
+      }
+    }
+  ],
+  "provenance": {
+    "sourceId": "entidade_transparencia",
+    "sourceUrl": "https://entidadetransparencia.pt/titularidades/holder-10874/declaracoes",
+    "fetchedAt": "2026-04-22T16:50:11.793Z",
+    "extractorVersion": "ept-declarations@0.2.0"
+  }
+}

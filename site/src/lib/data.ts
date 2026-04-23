@@ -1,0 +1,267 @@
+/**
+ * Data loaders. Read committed JSON from the repository's datasets/ and
+ * findings/ directories at build time. The loaders memoize so pages can
+ * use them without reloading the disk.
+ */
+
+import { readdirSync, readFileSync, existsSync } from "node:fs";
+import { join, resolve } from "node:path";
+
+// Astro is always launched from site/, so cwd()/.. is the repo root in both
+// dev and build. We deliberately avoid import.meta.url because Vite bundles
+// into dist/.prerender/chunks/ at build time, where relative paths break.
+const REPO_ROOT = resolve(process.cwd(), "..");
+const POLITICOS_DIR = join(REPO_ROOT, "datasets", "politicos", "entries");
+const FINDINGS_DIR = join(REPO_ROOT, "findings");
+const PARLAMENTO_DIR = join(REPO_ROOT, "datasets", "parlamento");
+const BASE_INDEX = join(REPO_ROOT, "datasets", "contratos", "index.json");
+
+/* ──────────── Politicos ──────────── */
+
+export interface PoliticoSummary {
+  holderId: number;
+  name: string;
+  hasNif: boolean;
+  declarationCount: number;
+  mostRecentDeclarationId: number | null;
+  mostRecentOffice: {
+    role: string;
+    entity: string;
+    board: string | null;
+    endDate: string | null;
+  } | null;
+  offices: Array<{
+    role: string;
+    entity: string;
+    board: string | null;
+    startDate: string | null;
+    endDate: string | null;
+  }>;
+}
+
+let _politicoSummaries: PoliticoSummary[] | null = null;
+
+export function listPoliticos(): PoliticoSummary[] {
+  if (_politicoSummaries) return _politicoSummaries;
+  if (!existsSync(POLITICOS_DIR)) {
+    _politicoSummaries = [];
+    return _politicoSummaries;
+  }
+  const files = readdirSync(POLITICOS_DIR).filter((f) => f.endsWith(".json"));
+  const out: PoliticoSummary[] = [];
+  for (const f of files) {
+    try {
+      const raw = JSON.parse(readFileSync(join(POLITICOS_DIR, f), "utf8"));
+      const offices = (raw.declarations ?? []).map((d: any) => ({
+        role: d.role,
+        entity: d.entity,
+        board: d.board,
+        startDate: d.startDate,
+        endDate: d.endDate,
+      }));
+      const mostRecent =
+        offices
+          .slice()
+          .sort(
+            (a: any, b: any) =>
+              (b.startDate ?? "").localeCompare(a.startDate ?? ""),
+          )[0] ?? null;
+      out.push({
+        holderId: raw.holderId,
+        name: raw.name,
+        hasNif: !!raw.nif,
+        declarationCount: raw.declarations?.length ?? 0,
+        mostRecentDeclarationId: raw.mostRecentDeclarationId ?? null,
+        mostRecentOffice: mostRecent,
+        offices,
+      });
+    } catch {
+      // skip malformed entries
+    }
+  }
+  out.sort((a, b) => a.name.localeCompare(b.name, "pt"));
+  _politicoSummaries = out;
+  return out;
+}
+
+export function getPolitico(holderId: number): any | null {
+  const path = join(POLITICOS_DIR, `${holderId}.json`);
+  if (!existsSync(path)) return null;
+  return JSON.parse(readFileSync(path, "utf8"));
+}
+
+/* ──────────── Findings ──────────── */
+
+export interface FindingSummary {
+  findingId: string;
+  title: string;
+  headline: string | null;
+  lede: string | null;
+  status: "draft" | "published";
+  generatedAt: string;
+  politicoHolderId: number;
+  politicoName: string;
+  companyNif: string;
+  companyNames: string[];
+  supplierCount: number;
+  supplierValueEUR: number;
+  yearRange: [number, number] | null;
+  hasParliamentary: boolean;
+  hasEditorial: boolean;
+  parliamentaryParties: string[];
+  parliamentaryInitiativeCount: number;
+}
+
+let _findingSummaries: FindingSummary[] | null = null;
+let _findingFull: Map<string, any> | null = null;
+
+function loadAllFindings(): void {
+  if (_findingSummaries && _findingFull) return;
+  _findingSummaries = [];
+  _findingFull = new Map();
+  if (!existsSync(FINDINGS_DIR)) return;
+  const files = readdirSync(FINDINGS_DIR).filter((f) => f.endsWith(".json"));
+  for (const f of files) {
+    try {
+      const raw = JSON.parse(readFileSync(join(FINDINGS_DIR, f), "utf8"));
+      _findingFull.set(raw.findingId, raw);
+      _findingSummaries.push({
+        findingId: raw.findingId,
+        title: raw.title,
+        headline: raw.editorial?.headline ?? null,
+        lede: raw.editorial?.lede ?? null,
+        status: raw.status,
+        generatedAt: raw.generatedAt,
+        politicoHolderId: raw.politico.holderId,
+        politicoName: raw.politico.name,
+        companyNif: raw.company.nif,
+        companyNames: raw.company.declaredNames ?? [],
+        supplierCount: raw.totals.supplierCount,
+        supplierValueEUR: raw.totals.supplierValueEUR,
+        yearRange: raw.totals.yearRange ?? null,
+        hasParliamentary: !!raw.parliamentary?.matched,
+        hasEditorial: !!raw.editorial?.headline,
+        parliamentaryParties: raw.parliamentary?.parties ?? [],
+        parliamentaryInitiativeCount: raw.parliamentary?.totalInitiatives ?? 0,
+      });
+    } catch {
+      // skip
+    }
+  }
+  _findingSummaries.sort((a, b) => b.supplierValueEUR - a.supplierValueEUR);
+}
+
+// Only findings explicitly marked status: "published" are rendered.
+// Anything else (draft, null, missing) is hidden from the site but
+// stays on disk so it can be promoted later. Set SHOW_DRAFTS=1 to
+// preview drafts locally.
+const SHOW_DRAFTS = process.env.SHOW_DRAFTS === "1";
+
+export function listFindings(): FindingSummary[] {
+  loadAllFindings();
+  if (SHOW_DRAFTS) return _findingSummaries!;
+  return _findingSummaries!.filter((f) => f.status === "published");
+}
+
+export function getFinding(findingId: string): any | null {
+  loadAllFindings();
+  const f = _findingFull!.get(findingId);
+  if (!f) return null;
+  if (!SHOW_DRAFTS && f.status !== "published") return null;
+  return f;
+}
+
+export function getFindingsForPolitico(holderId: number): FindingSummary[] {
+  return listFindings().filter((f) => f.politicoHolderId === holderId);
+}
+
+/* ──────────── Parlamento ──────────── */
+
+export interface LegislatureIndex {
+  legislature: number;
+  legislatureRoman: string;
+  deputyCount: number;
+  initiativeCount: number;
+  interventionCount: number;
+}
+
+export function listParlamentoLegislatures(): LegislatureIndex[] {
+  const indexPath = join(PARLAMENTO_DIR, "index.json");
+  if (!existsSync(indexPath)) return [];
+  const raw = JSON.parse(readFileSync(indexPath, "utf8"));
+  return Object.entries(raw.legislatures ?? {}).map(
+    ([k, v]: [string, any]) => ({
+      legislature: parseInt(k, 10),
+      legislatureRoman: v.legislatureRoman,
+      deputyCount: v.deputyCount,
+      initiativeCount: v.initiativeCount,
+      interventionCount: v.interventionCount,
+    }),
+  );
+}
+
+/* ──────────── Corpus stats ──────────── */
+
+export interface CorpusStats {
+  politicos: number;
+  politicosWithNif: number;
+  findings: number;
+  findingsWithParliamentary: number;
+  totalSupplierValueEUR: number;
+  contractYears: number[];
+  contractRowCount: number;
+  parlamentoLegislatures: number;
+  parlamentoDeputyRecords: number;
+}
+
+export function getCorpusStats(): CorpusStats {
+  const politicos = listPoliticos();
+  const findings = listFindings();
+  const legs = listParlamentoLegislatures();
+
+  let contractRowCount = 0;
+  const contractYears: number[] = [];
+  if (existsSync(BASE_INDEX)) {
+    try {
+      const idx = JSON.parse(readFileSync(BASE_INDEX, "utf8"));
+      for (const [year, info] of Object.entries(idx.years ?? {})) {
+        contractYears.push(parseInt(year, 10));
+        contractRowCount += (info as any).rowCount ?? 0;
+      }
+      contractYears.sort((a, b) => a - b);
+    } catch {
+      // ignore
+    }
+  }
+
+  return {
+    politicos: politicos.length,
+    politicosWithNif: politicos.filter((p) => p.hasNif).length,
+    findings: findings.length,
+    findingsWithParliamentary: findings.filter((f) => f.hasParliamentary).length,
+    totalSupplierValueEUR: findings.reduce((a, f) => a + f.supplierValueEUR, 0),
+    contractYears,
+    contractRowCount,
+    parlamentoLegislatures: legs.length,
+    parlamentoDeputyRecords: legs.reduce((a, l) => a + l.deputyCount, 0),
+  };
+}
+
+/* ──────────── Formatters ──────────── */
+
+export function formatEUR(n: number): string {
+  return new Intl.NumberFormat("pt-PT", {
+    style: "currency",
+    currency: "EUR",
+    maximumFractionDigits: 0,
+  }).format(n);
+}
+
+export function formatDate(iso: string | null | undefined): string {
+  if (!iso) return "—";
+  return iso.slice(0, 10);
+}
+
+export function slugifyHolderId(id: number): string {
+  return String(id);
+}

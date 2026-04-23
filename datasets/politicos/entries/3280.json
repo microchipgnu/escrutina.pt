@@ -1,0 +1,139 @@
+{
+  "schemaVersion": 1,
+  "holderId": 3280,
+  "name": "Alfredo José da Silva Barreira",
+  "nif": "238047164",
+  "oppositionKeys": [],
+  "declarations": [
+    {
+      "declarationId": 13225,
+      "natureType": 32,
+      "natureTypeLabel": "ReElection",
+      "year": 2026,
+      "startDate": "2025-10-30T00:00:00.000Z",
+      "endDate": null,
+      "entity": "Junta de Freguesia de Nogueira da Montanha",
+      "board": "Junta de Freguesia",
+      "role": "Presidente",
+      "deliveryDate": "2026-03-10T14:51:51.847Z"
+    }
+  ],
+  "mostRecentDeclarationId": 13225,
+  "content": [
+    {
+      "declarationId": 13225,
+      "fields": [
+        {
+          "uuid": "b8de313d-cc0d-445d-b211-368794d7a2df",
+          "label": "Exercício de funções em regime de exclusividade",
+          "type": "RadioBtn",
+          "value": "0"
+        },
+        {
+          "uuid": "54854c64-5845-40bb-a536-8c03da55420a",
+          "label": "Sexo",
+          "type": "RadioBtn",
+          "value": "M"
+        },
+        {
+          "uuid": "a5bf96eb-8af0-4c05-bb76-a15f57f8490d",
+          "label": "Naturalidade",
+          "type": "Text",
+          "value": "Portuguesa"
+        },
+        {
+          "uuid": "25fa81a1-70d2-4fca-8292-4717ba2e8cdb",
+          "label": "Data nascimento",
+          "type": "DatePicker",
+          "value": "1986-03-20T00:00:00"
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826211",
+          "label": "Estado Civil",
+          "type": "Multiselect",
+          "value": 0
+        },
+        {
+          "uuid": "2b75bfd8-392e-49d7-866f-1353a5e765c3",
+          "label": "Concelho",
+          "type": "Text",
+          "value": "CHAVES"
+        }
+      ],
+      "lists": [
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 0,
+          "cells": {
+            "col1": "Funcionário do Município de Chaves",
+            "col2": "Município de Chaves",
+            "col3": "Autarquia local",
+            "col4": "Chaves",
+            "col5": "1",
+            "col6": "2022-05-31T23:00:00Z",
+            "col7": null,
+            "col8": null,
+            "col9": "501205551"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 1,
+          "cells": {
+            "col1": "Empresário em nome individual na área da agricultura",
+            "col2": "Alfredo José da Silva Barreira",
+            "col3": "Privada",
+            "col4": "Maços",
+            "col5": "1",
+            "col6": "2022-10-19T23:00:00Z",
+            "col7": null,
+            "col8": null,
+            "col9": "238047164"
+          }
+        },
+        {
+          "templateUuid": "62fb0107-a68d-4ba2-822b-bc8adc54369b",
+          "rowIndex": 0,
+          "cells": {
+            "col1": "Senhas de Presença da Assembleia ",
+            "col2": "Município de Chaves",
+            "col3": "Autarquia local",
+            "col4": "Senhas de Presença da reunião da Assembleia Municipal",
+            "col5": "2021-12-22T00:00:00Z",
+            "col6": "501205551",
+            "col7": null,
+            "col8": 0,
+            "col9": null
+          }
+        },
+        {
+          "templateUuid": "62fb0107-a68d-4ba2-822b-bc8adc54369b",
+          "rowIndex": 1,
+          "cells": {
+            "col1": "Subsídios de agricultura",
+            "col2": "Ifap",
+            "col3": "Apoio/incentivo a agricultura",
+            "col4": "Apoio a agricultura",
+            "col5": "2022-10-19T23:00:00Z",
+            "col6": "508136644",
+            "col7": null,
+            "col8": 0,
+            "col9": null
+          }
+        }
+      ],
+      "hiddenByReason": {
+        "0": 380,
+        "1": 256,
+        "4": 14,
+        "5": 1
+      }
+    }
+  ],
+  "provenance": {
+    "sourceId": "entidade_transparencia",
+    "sourceUrl": "https://entidadetransparencia.pt/titularidades/holder-3280/declaracoes",
+    "fetchedAt": "2026-04-22T16:28:20.627Z",
+    "extractorVersion": "ept-declarations@0.2.0"
+  }
+}

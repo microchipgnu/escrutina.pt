@@ -1,0 +1,112 @@
+{
+  "schemaVersion": 1,
+  "holderId": 2278,
+  "name": "José Fernando Vieira dos Santos",
+  "nif": "101357770",
+  "oppositionKeys": [],
+  "declarations": [
+    {
+      "declarationId": 7243,
+      "natureType": 1,
+      "natureTypeLabel": "Inicial",
+      "year": 2025,
+      "startDate": "2025-09-03T13:32:00.000Z",
+      "endDate": "2028-10-31T13:01:00.000Z",
+      "entity": "Unidade Local de Saúde do Algarve, E.P.E.",
+      "board": "Conselho de Administração",
+      "role": "Enfermeiro Diretor",
+      "deliveryDate": "2025-10-12T13:04:16.873Z"
+    }
+  ],
+  "mostRecentDeclarationId": 7243,
+  "content": [
+    {
+      "declarationId": 7243,
+      "fields": [
+        {
+          "uuid": "d34723dc-dc8f-4515-abc3-eb2a16d58ed1",
+          "label": "Outro Titular",
+          "type": "Text",
+          "value": "José Fernando Vieira dos Santos"
+        },
+        {
+          "uuid": "b8de313d-cc0d-445d-b211-368794d7a2df",
+          "label": "Exercício de funções em regime de exclusividade",
+          "type": "RadioBtn",
+          "value": "1"
+        },
+        {
+          "uuid": "54854c64-5845-40bb-a536-8c03da55420a",
+          "label": "Sexo",
+          "type": "RadioBtn",
+          "value": "M"
+        },
+        {
+          "uuid": "a5bf96eb-8af0-4c05-bb76-a15f57f8490d",
+          "label": "Naturalidade",
+          "type": "Text",
+          "value": "jsantos@ulsalg.min-saude.pt"
+        },
+        {
+          "uuid": "25fa81a1-70d2-4fca-8292-4717ba2e8cdb",
+          "label": "Data nascimento",
+          "type": "DatePicker",
+          "value": "1958-09-28T00:00:00"
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826211",
+          "label": "Estado Civil",
+          "type": "Multiselect",
+          "value": 1
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826212",
+          "label": "Regime de Bens",
+          "type": "Multiselect",
+          "value": 2
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826213",
+          "label": "Nome do cônjuge ou unido/a de facto",
+          "type": "Text",
+          "value": "Maria Augusta Gomes Alves Ferreira"
+        },
+        {
+          "uuid": "2b75bfd8-392e-49d7-866f-1353a5e765c3",
+          "label": "Concelho",
+          "type": "Text",
+          "value": "Faro"
+        }
+      ],
+      "lists": [
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 0,
+          "cells": {
+            "col1": "Enfermeiro Gestor",
+            "col2": "ULS Algarve",
+            "col3": "Saúde - Área Hospitalar",
+            "col4": "Faro",
+            "col5": "1",
+            "col6": "1990-09-03T14:19:00Z",
+            "col7": null,
+            "col8": null,
+            "col9": "510745997"
+          }
+        }
+      ],
+      "hiddenByReason": {
+        "0": 257,
+        "1": 127,
+        "4": 12,
+        "5": 1
+      }
+    }
+  ],
+  "provenance": {
+    "sourceId": "entidade_transparencia",
+    "sourceUrl": "https://entidadetransparencia.pt/titularidades/holder-2278/declaracoes",
+    "fetchedAt": "2026-04-22T16:54:30.953Z",
+    "extractorVersion": "ept-declarations@0.2.0"
+  }
+}

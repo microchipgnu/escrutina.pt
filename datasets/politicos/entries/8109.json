@@ -1,0 +1,120 @@
+{
+  "schemaVersion": 1,
+  "holderId": 8109,
+  "name": "Pedro Manuel Mendonça das Neves",
+  "nif": "200298941",
+  "oppositionKeys": [],
+  "declarations": [
+    {
+      "declarationId": 6490,
+      "natureType": 8,
+      "natureTypeLabel": "Final",
+      "year": 2025,
+      "startDate": "2020-12-22T20:04:00.000Z",
+      "endDate": "2022-05-04T19:05:00.000Z",
+      "entity": "Direção Regional dos Assuntos do Mar",
+      "board": "Diretor Regional",
+      "role": "Diretor Regional",
+      "deliveryDate": "2025-07-07T09:42:32.837Z"
+    }
+  ],
+  "mostRecentDeclarationId": 6490,
+  "content": [
+    {
+      "declarationId": 6490,
+      "fields": [
+        {
+          "uuid": "d34723dc-dc8f-4515-abc3-eb2a16d58ed1",
+          "label": "Outro Titular",
+          "type": "Text",
+          "value": "Pedro Manuel Mendonça das Neves"
+        },
+        {
+          "uuid": "b8de313d-cc0d-445d-b211-368794d7a2df",
+          "label": "Exercício de funções em regime de exclusividade",
+          "type": "RadioBtn",
+          "value": "1"
+        },
+        {
+          "uuid": "54854c64-5845-40bb-a536-8c03da55420a",
+          "label": "Sexo",
+          "type": "RadioBtn",
+          "value": "M"
+        },
+        {
+          "uuid": "a5bf96eb-8af0-4c05-bb76-a15f57f8490d",
+          "label": "Naturalidade",
+          "type": "Text",
+          "value": "PORTUGUESA"
+        },
+        {
+          "uuid": "25fa81a1-70d2-4fca-8292-4717ba2e8cdb",
+          "label": "Data nascimento",
+          "type": "DatePicker",
+          "value": "1971-07-20T00:00:00"
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826211",
+          "label": "Estado Civil",
+          "type": "Multiselect",
+          "value": 5
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826213",
+          "label": "Nome do cônjuge ou unido/a de facto",
+          "type": "Text",
+          "value": "LIsa Marie Garcia"
+        },
+        {
+          "uuid": "2b75bfd8-392e-49d7-866f-1353a5e765c3",
+          "label": "Concelho",
+          "type": "Text",
+          "value": "Horta"
+        }
+      ],
+      "lists": [
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 0,
+          "cells": {
+            "col1": "Formador",
+            "col2": "Escola do Mar dos Açores - EMA",
+            "col3": "Formação",
+            "col4": "Horta",
+            "col5": "1",
+            "col6": "2023-02-03T23:00:00Z",
+            "col7": null,
+            "col8": null,
+            "col9": "515355674"
+          }
+        },
+        {
+          "templateUuid": "9b58c917-b14c-4eed-9b3c-40c3d99d45da",
+          "rowIndex": 0,
+          "cells": {
+            "col1": "Mendonça das Neves, Lda",
+            "col2": "Produtos Náuticos",
+            "col3": "Horta",
+            "col4": 100000,
+            "col5": 0.1,
+            "col6": 2,
+            "col7": "513901302",
+            "col8": 2
+          }
+        }
+      ],
+      "hiddenByReason": {
+        "0": 283,
+        "1": 108,
+        "4": 20,
+        "5": 1
+      }
+    }
+  ],
+  "provenance": {
+    "sourceId": "entidade_transparencia",
+    "sourceUrl": "https://entidadetransparencia.pt/titularidades/holder-8109/declaracoes",
+    "fetchedAt": "2026-04-22T17:11:01.794Z",
+    "extractorVersion": "ept-declarations@0.2.0"
+  }
+}

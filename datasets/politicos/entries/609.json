@@ -1,0 +1,109 @@
+{
+  "schemaVersion": 1,
+  "holderId": 609,
+  "name": "Gonçalo Nuno Pimenta Camacho",
+  "nif": "214786056",
+  "oppositionKeys": [],
+  "declarations": [
+    {
+      "declarationId": 3041,
+      "natureType": 2,
+      "natureTypeLabel": "Substituição",
+      "year": 2024,
+      "startDate": "2024-10-18T11:32:00.000Z",
+      "endDate": null,
+      "entity": "MPE - Madeira Parques Empresariais, Sociedade Gestora, S.A.",
+      "board": "Conselho de Administração",
+      "role": "Presidente",
+      "deliveryDate": "2024-12-10T15:37:07.143Z"
+    }
+  ],
+  "mostRecentDeclarationId": 3041,
+  "content": [
+    {
+      "declarationId": 3041,
+      "fields": [
+        {
+          "uuid": "b8de313d-cc0d-445d-b211-368794d7a2df",
+          "label": "Exercício de funções em regime de exclusividade",
+          "type": "RadioBtn",
+          "value": "1"
+        },
+        {
+          "uuid": "54854c64-5845-40bb-a536-8c03da55420a",
+          "label": "Sexo",
+          "type": "RadioBtn",
+          "value": "M"
+        },
+        {
+          "uuid": "a5bf96eb-8af0-4c05-bb76-a15f57f8490d",
+          "label": "Naturalidade",
+          "type": "Text",
+          "value": "São Pedro - Funchal"
+        },
+        {
+          "uuid": "25fa81a1-70d2-4fca-8292-4717ba2e8cdb",
+          "label": "Data nascimento",
+          "type": "DatePicker",
+          "value": "1975-11-07T00:00:00"
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826211",
+          "label": "Estado Civil",
+          "type": "Multiselect",
+          "value": 2
+        },
+        {
+          "uuid": "2b75bfd8-392e-49d7-866f-1353a5e765c3",
+          "label": "Concelho",
+          "type": "Text",
+          "value": "Funchal"
+        }
+      ],
+      "lists": [
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 0,
+          "cells": {
+            "col1": "Vice-Presidente ",
+            "col2": "Associação de Natação da Madeira",
+            "col3": "Asscoaição desportiva",
+            "col4": "Funchal",
+            "col5": "0",
+            "col6": "2020-12-04T00:00:00Z",
+            "col7": "2024-10-02T23:00:00Z",
+            "col8": "false",
+            "col9": "511205350"
+          }
+        },
+        {
+          "templateUuid": "62fb0107-a68d-4ba2-822b-bc8adc54369b",
+          "rowIndex": 0,
+          "cells": {
+            "col1": "senhas de presença",
+            "col2": "Municipio do Funchal",
+            "col3": "Câmara Municipal",
+            "col4": "Deputado Municipal",
+            "col5": "2017-09-30T23:00:00Z",
+            "col6": "511217315",
+            "col7": "2025-09-30T23:00:00Z",
+            "col8": 0,
+            "col9": null
+          }
+        }
+      ],
+      "hiddenByReason": {
+        "0": 200,
+        "1": 82,
+        "4": 10,
+        "5": 1
+      }
+    }
+  ],
+  "provenance": {
+    "sourceId": "entidade_transparencia",
+    "sourceUrl": "https://entidadetransparencia.pt/titularidades/holder-609/declaracoes",
+    "fetchedAt": "2026-04-22T16:45:59.556Z",
+    "extractorVersion": "ept-declarations@0.2.0"
+  }
+}

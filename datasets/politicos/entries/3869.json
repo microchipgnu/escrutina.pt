@@ -1,0 +1,135 @@
+{
+  "schemaVersion": 1,
+  "holderId": 3869,
+  "name": "Rafael Ribeiro Dias",
+  "nif": "226070913",
+  "oppositionKeys": [],
+  "declarations": [
+    {
+      "declarationId": 8918,
+      "natureType": 32,
+      "natureTypeLabel": "ReElection",
+      "year": 2025,
+      "startDate": "2025-10-30T00:30:00.000Z",
+      "endDate": "2029-10-30T00:30:00.000Z",
+      "entity": "Junta de Freguesia de Cachopo",
+      "board": "Junta de Freguesia",
+      "role": "Presidente",
+      "deliveryDate": "2025-12-06T00:58:50.540Z"
+    }
+  ],
+  "mostRecentDeclarationId": 8918,
+  "content": [
+    {
+      "declarationId": 8918,
+      "fields": [
+        {
+          "uuid": "b8de313d-cc0d-445d-b211-368794d7a2df",
+          "label": "Exercício de funções em regime de exclusividade",
+          "type": "RadioBtn",
+          "value": "0"
+        },
+        {
+          "uuid": "54854c64-5845-40bb-a536-8c03da55420a",
+          "label": "Sexo",
+          "type": "RadioBtn",
+          "value": "M"
+        },
+        {
+          "uuid": "a5bf96eb-8af0-4c05-bb76-a15f57f8490d",
+          "label": "Naturalidade",
+          "type": "Text",
+          "value": "Portuguesa"
+        },
+        {
+          "uuid": "25fa81a1-70d2-4fca-8292-4717ba2e8cdb",
+          "label": "Data nascimento",
+          "type": "DatePicker",
+          "value": "1985-09-22T00:00:00"
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826211",
+          "label": "Estado Civil",
+          "type": "Multiselect",
+          "value": 5
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826213",
+          "label": "Nome do cônjuge ou unido/a de facto",
+          "type": "Text",
+          "value": "Vera Alice da Silva Viegas"
+        },
+        {
+          "uuid": "2b75bfd8-392e-49d7-866f-1353a5e765c3",
+          "label": "Concelho",
+          "type": "Text",
+          "value": "TAVIRA"
+        }
+      ],
+      "lists": [
+        {
+          "templateUuid": "70fdd906-58d5-4682-967d-90ae90805436",
+          "rowIndex": 0,
+          "cells": {
+            "col4": 1,
+            "col17": null,
+            "col18": null,
+            "col19": null
+          }
+        },
+        {
+          "templateUuid": "70fdd906-58d5-4682-967d-90ae90805436",
+          "rowIndex": 1,
+          "cells": {
+            "col4": 0.75,
+            "col17": null,
+            "col18": null,
+            "col19": null
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 0,
+          "cells": {
+            "col1": "Gestor",
+            "col2": "Rdias Conta, Lda",
+            "col3": "Contabilidade",
+            "col4": "Lg Francisco Passos n7",
+            "col5": "0",
+            "col6": "2012-09-21T23:57:00Z",
+            "col7": null,
+            "col8": null,
+            "col9": "509900100"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 1,
+          "cells": {
+            "col1": "Gestor ",
+            "col2": "Viegas Dias ",
+            "col3": "Agrícola ",
+            "col4": "Lg Francisco Passos N7",
+            "col5": "0",
+            "col6": "2015-12-02T00:58:00Z",
+            "col7": null,
+            "col8": null,
+            "col9": "510963226"
+          }
+        }
+      ],
+      "hiddenByReason": {
+        "0": 226,
+        "1": 95,
+        "4": 13,
+        "5": 2
+      }
+    }
+  ],
+  "provenance": {
+    "sourceId": "entidade_transparencia",
+    "sourceUrl": "https://entidadetransparencia.pt/titularidades/holder-3869/declaracoes",
+    "fetchedAt": "2026-04-22T17:12:04.916Z",
+    "extractorVersion": "ept-declarations@0.2.0"
+  }
+}

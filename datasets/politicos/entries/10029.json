@@ -1,0 +1,94 @@
+{
+  "schemaVersion": 1,
+  "holderId": 10029,
+  "name": "Joana Margarida Rodrigues de Meneses Fernandes",
+  "nif": "214033945",
+  "oppositionKeys": [],
+  "declarations": [
+    {
+      "declarationId": 13222,
+      "natureType": 1,
+      "natureTypeLabel": "Inicial",
+      "year": 2026,
+      "startDate": "2026-01-05T00:00:00.000Z",
+      "endDate": null,
+      "entity": "Ágora - Cultura e Desporto do Porto, E.M., S.A.",
+      "board": "Conselho de Administração",
+      "role": "Vogal Executiva",
+      "deliveryDate": "2026-03-10T12:32:30.627Z"
+    }
+  ],
+  "mostRecentDeclarationId": 13222,
+  "content": [
+    {
+      "declarationId": 13222,
+      "fields": [
+        {
+          "uuid": "b8de313d-cc0d-445d-b211-368794d7a2df",
+          "label": "Exercício de funções em regime de exclusividade",
+          "type": "RadioBtn",
+          "value": "1"
+        },
+        {
+          "uuid": "54854c64-5845-40bb-a536-8c03da55420a",
+          "label": "Sexo",
+          "type": "RadioBtn",
+          "value": "F"
+        },
+        {
+          "uuid": "a5bf96eb-8af0-4c05-bb76-a15f57f8490d",
+          "label": "Naturalidade",
+          "type": "Text",
+          "value": "Espinho"
+        },
+        {
+          "uuid": "25fa81a1-70d2-4fca-8292-4717ba2e8cdb",
+          "label": "Data nascimento",
+          "type": "DatePicker",
+          "value": "1980-10-05T00:00:00"
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826211",
+          "label": "Estado Civil",
+          "type": "Multiselect",
+          "value": 0
+        },
+        {
+          "uuid": "2b75bfd8-392e-49d7-866f-1353a5e765c3",
+          "label": "Concelho",
+          "type": "Text",
+          "value": "Braga"
+        }
+      ],
+      "lists": [
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 0,
+          "cells": {
+            "col1": "Administradora Executiva",
+            "col2": "Faz Cultura - Empresa Municipal de Cultura de Braga, EM",
+            "col3": "Setor Empresarial Local",
+            "col4": "Braga",
+            "col5": "1",
+            "col6": "2023-09-30T23:00:00Z",
+            "col7": "2026-01-04T00:00:00Z",
+            "col8": null,
+            "col9": "500463964"
+          }
+        }
+      ],
+      "hiddenByReason": {
+        "0": 207,
+        "1": 91,
+        "4": 10,
+        "5": 1
+      }
+    }
+  ],
+  "provenance": {
+    "sourceId": "entidade_transparencia",
+    "sourceUrl": "https://entidadetransparencia.pt/titularidades/holder-10029/declaracoes",
+    "fetchedAt": "2026-04-22T16:48:51.728Z",
+    "extractorVersion": "ept-declarations@0.2.0"
+  }
+}

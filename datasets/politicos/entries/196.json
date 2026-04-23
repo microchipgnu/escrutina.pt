@@ -1,0 +1,126 @@
+{
+  "schemaVersion": 1,
+  "holderId": 196,
+  "name": "Sérgio Manuel Roberto Morgado",
+  "nif": "183454405",
+  "oppositionKeys": [],
+  "declarations": [
+    {
+      "declarationId": 8386,
+      "natureType": 4,
+      "natureTypeLabel": "Cessação",
+      "year": 2025,
+      "startDate": "2023-02-02T00:00:00.000Z",
+      "endDate": "2025-10-31T14:47:00.000Z",
+      "entity": "Câmara Municipal de Ferreira do Zêzere",
+      "board": "Câmara Municipal",
+      "role": "Vereador",
+      "deliveryDate": "2025-11-25T16:18:26.553Z"
+    }
+  ],
+  "mostRecentDeclarationId": 8386,
+  "content": [
+    {
+      "declarationId": 8386,
+      "fields": [
+        {
+          "uuid": "d34723dc-dc8f-4515-abc3-eb2a16d58ed1",
+          "label": "Outro Titular",
+          "type": "Text",
+          "value": "Sérgio Manuel Roberto Morgado"
+        },
+        {
+          "uuid": "b8de313d-cc0d-445d-b211-368794d7a2df",
+          "label": "Exercício de funções em regime de exclusividade",
+          "type": "RadioBtn",
+          "value": "0"
+        },
+        {
+          "uuid": "54854c64-5845-40bb-a536-8c03da55420a",
+          "label": "Sexo",
+          "type": "RadioBtn",
+          "value": "M"
+        },
+        {
+          "uuid": "a5bf96eb-8af0-4c05-bb76-a15f57f8490d",
+          "label": "Naturalidade",
+          "type": "Text",
+          "value": "sta Maria dos Olivais-Tomar"
+        },
+        {
+          "uuid": "25fa81a1-70d2-4fca-8292-4717ba2e8cdb",
+          "label": "Data nascimento",
+          "type": "DatePicker",
+          "value": "1972-09-02T00:00:00"
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826211",
+          "label": "Estado Civil",
+          "type": "Multiselect",
+          "value": 1
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826212",
+          "label": "Regime de Bens",
+          "type": "Multiselect",
+          "value": 0
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826213",
+          "label": "Nome do cônjuge ou unido/a de facto",
+          "type": "Text",
+          "value": "Otília Maria Nunes Ribeiro"
+        },
+        {
+          "uuid": "2b75bfd8-392e-49d7-866f-1353a5e765c3",
+          "label": "Concelho",
+          "type": "Text",
+          "value": "FERREIRA DO ZEZERE"
+        }
+      ],
+      "lists": [
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 0,
+          "cells": {
+            "col1": "Gerente",
+            "col2": "Loja da Floresta",
+            "col3": "Venda de equipamentos para a floresta",
+            "col4": "Águas Belas",
+            "col5": "0",
+            "col6": "1993-08-29T22:00:00Z",
+            "col7": null,
+            "col8": null,
+            "col9": "503305561"
+          }
+        },
+        {
+          "templateUuid": "9b58c917-b14c-4eed-9b3c-40c3d99d45da",
+          "rowIndex": 0,
+          "cells": {
+            "col1": "Loja da Floresta, Lda",
+            "col2": "Venda de equipamentos para a floresta",
+            "col3": "Águas Belas",
+            "col4": 4750000,
+            "col5": 0.95,
+            "col6": 2,
+            "col7": "503305561",
+            "col8": 2
+          }
+        }
+      ],
+      "hiddenByReason": {
+        "0": 331,
+        "1": 207,
+        "4": 14,
+        "5": 1
+      }
+    }
+  ],
+  "provenance": {
+    "sourceId": "entidade_transparencia",
+    "sourceUrl": "https://entidadetransparencia.pt/titularidades/holder-196/declaracoes",
+    "fetchedAt": "2026-04-22T17:16:30.600Z",
+    "extractorVersion": "ept-declarations@0.2.0"
+  }
+}

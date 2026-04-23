@@ -1,0 +1,115 @@
+{
+  "schemaVersion": 1,
+  "holderId": 5063,
+  "name": "Nuno Frederico Montalvão Cardoso Jacinto",
+  "nif": "217722288",
+  "oppositionKeys": [],
+  "declarations": [
+    {
+      "declarationId": 8046,
+      "natureType": 2,
+      "natureTypeLabel": "Substituição",
+      "year": 2025,
+      "startDate": "2024-01-22T00:00:00.000Z",
+      "endDate": "2025-11-10T00:00:00.000Z",
+      "entity": "Unidade Local de Saúde do Alentejo Central, E.P.E.",
+      "board": "Conselho de Administração",
+      "role": "Diretor Clínico Área dos Cuidados de Saúde Primários",
+      "deliveryDate": "2025-11-18T12:10:00.327Z"
+    }
+  ],
+  "mostRecentDeclarationId": 8046,
+  "content": [
+    {
+      "declarationId": 8046,
+      "fields": [
+        {
+          "uuid": "b8de313d-cc0d-445d-b211-368794d7a2df",
+          "label": "Exercício de funções em regime de exclusividade",
+          "type": "RadioBtn",
+          "value": "0"
+        },
+        {
+          "uuid": "54854c64-5845-40bb-a536-8c03da55420a",
+          "label": "Sexo",
+          "type": "RadioBtn",
+          "value": "M"
+        },
+        {
+          "uuid": "a5bf96eb-8af0-4c05-bb76-a15f57f8490d",
+          "label": "Naturalidade",
+          "type": "Text",
+          "value": "São Domingos de Benfica"
+        },
+        {
+          "uuid": "25fa81a1-70d2-4fca-8292-4717ba2e8cdb",
+          "label": "Data nascimento",
+          "type": "DatePicker",
+          "value": "1982-10-29T00:00:00"
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826211",
+          "label": "Estado Civil",
+          "type": "Multiselect",
+          "value": 1
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826212",
+          "label": "Regime de Bens",
+          "type": "Multiselect",
+          "value": 0
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826213",
+          "label": "Nome do cônjuge ou unido/a de facto",
+          "type": "Text",
+          "value": "Teresa Sofia Moreira de Oliveira e Castro"
+        },
+        {
+          "uuid": "2b75bfd8-392e-49d7-866f-1353a5e765c3",
+          "label": "Concelho",
+          "type": "Text",
+          "value": "Évora"
+        }
+      ],
+      "lists": [
+        {
+          "templateUuid": "70fdd906-58d5-4682-967d-90ae90805436",
+          "rowIndex": 0,
+          "cells": {
+            "col4": 0.5,
+            "col17": null,
+            "col18": null,
+            "col19": null
+          }
+        },
+        {
+          "templateUuid": "9b58c917-b14c-4eed-9b3c-40c3d99d45da",
+          "rowIndex": 0,
+          "cells": {
+            "col1": "ALMA D' APRENDIZ, SERVIÇOS MÉDICOS LDA.",
+            "col2": "PRESTAÇÃO DE SERVIÇOS MÉDICOS",
+            "col3": "RUA DOS SOLDADOS DA PAZ, 34. 7005-623 ÉVORA",
+            "col4": 100,
+            "col5": 0.5,
+            "col6": 2,
+            "col7": "516054821",
+            "col8": 2
+          }
+        }
+      ],
+      "hiddenByReason": {
+        "0": 212,
+        "1": 85,
+        "4": 11,
+        "5": 1
+      }
+    }
+  ],
+  "provenance": {
+    "sourceId": "entidade_transparencia",
+    "sourceUrl": "https://entidadetransparencia.pt/titularidades/holder-5063/declaracoes",
+    "fetchedAt": "2026-04-22T17:06:56.359Z",
+    "extractorVersion": "ept-declarations@0.2.0"
+  }
+}

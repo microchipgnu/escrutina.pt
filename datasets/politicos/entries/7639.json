@@ -1,0 +1,111 @@
+{
+  "schemaVersion": 1,
+  "holderId": 7639,
+  "name": "Vítor Emanuel Gonçalves Martins da Silva",
+  "nif": "236775715",
+  "oppositionKeys": [],
+  "declarations": [
+    {
+      "declarationId": 4573,
+      "natureType": 1,
+      "natureTypeLabel": "Inicial",
+      "year": 2025,
+      "startDate": "2025-01-09T11:33:00.000Z",
+      "endDate": null,
+      "entity": "Câmara Municipal de Castro Verde",
+      "board": "Câmara Municipal",
+      "role": "Vereador",
+      "deliveryDate": "2025-02-21T11:58:50.520Z"
+    }
+  ],
+  "mostRecentDeclarationId": 4573,
+  "content": [
+    {
+      "declarationId": 4573,
+      "fields": [
+        {
+          "uuid": "d34723dc-dc8f-4515-abc3-eb2a16d58ed1",
+          "label": "Outro Titular",
+          "type": "Text",
+          "value": "Vítor Emanuel Gonçalves Martins da Silva"
+        },
+        {
+          "uuid": "b8de313d-cc0d-445d-b211-368794d7a2df",
+          "label": "Exercício de funções em regime de exclusividade",
+          "type": "RadioBtn",
+          "value": "0"
+        },
+        {
+          "uuid": "54854c64-5845-40bb-a536-8c03da55420a",
+          "label": "Sexo",
+          "type": "RadioBtn",
+          "value": "M"
+        },
+        {
+          "uuid": "a5bf96eb-8af0-4c05-bb76-a15f57f8490d",
+          "label": "Naturalidade",
+          "type": "Text",
+          "value": "Pinhal Novo - Palmela"
+        },
+        {
+          "uuid": "25fa81a1-70d2-4fca-8292-4717ba2e8cdb",
+          "label": "Data nascimento",
+          "type": "DatePicker",
+          "value": "1985-09-09T00:00:00"
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826211",
+          "label": "Estado Civil",
+          "type": "Multiselect",
+          "value": 1
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826212",
+          "label": "Regime de Bens",
+          "type": "Multiselect",
+          "value": 2
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826213",
+          "label": "Nome do cônjuge ou unido/a de facto",
+          "type": "Text",
+          "value": "Diana Alexandra Saraiva Marcelino da Silva"
+        },
+        {
+          "uuid": "2b75bfd8-392e-49d7-866f-1353a5e765c3",
+          "label": "Concelho",
+          "type": "Text",
+          "value": "Castro Verde"
+        }
+      ],
+      "lists": [
+        {
+          "templateUuid": "b1f8c095-fe0c-4bb3-b493-902dc0c31232",
+          "rowIndex": 0,
+          "cells": {
+            "col1": "Formação",
+            "col2": "ENB",
+            "col3": "Escola Nacional Bombeiros",
+            "col4": "Sintra",
+            "col5": "2022-11-23T11:56:00Z",
+            "col6": "503657190",
+            "col7": "2022-12-04T00:00:00Z"
+          }
+        }
+      ],
+      "hiddenByReason": {
+        "0": 222,
+        "1": 93,
+        "3": 9,
+        "4": 12,
+        "5": 1
+      }
+    }
+  ],
+  "provenance": {
+    "sourceId": "entidade_transparencia",
+    "sourceUrl": "https://entidadetransparencia.pt/titularidades/holder-7639/declaracoes",
+    "fetchedAt": "2026-04-22T17:19:42.254Z",
+    "extractorVersion": "ept-declarations@0.2.0"
+  }
+}

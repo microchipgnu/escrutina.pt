@@ -1,0 +1,94 @@
+{
+  "schemaVersion": 1,
+  "holderId": 2664,
+  "name": "António Santos Luiz",
+  "nif": "159692067",
+  "oppositionKeys": [],
+  "declarations": [
+    {
+      "declarationId": 4268,
+      "natureType": 4,
+      "natureTypeLabel": "Cessação",
+      "year": 2025,
+      "startDate": "2023-08-01T10:07:00.000Z",
+      "endDate": "2024-11-04T11:27:00.000Z",
+      "entity": "Direção-Geral da Segurança Social",
+      "board": "Diretor-Geral",
+      "role": "Diretor-Geral",
+      "deliveryDate": "2025-01-10T14:33:17.437Z"
+    }
+  ],
+  "mostRecentDeclarationId": 4268,
+  "content": [
+    {
+      "declarationId": 4268,
+      "fields": [
+        {
+          "uuid": "b8de313d-cc0d-445d-b211-368794d7a2df",
+          "label": "Exercício de funções em regime de exclusividade",
+          "type": "RadioBtn",
+          "value": "1"
+        },
+        {
+          "uuid": "54854c64-5845-40bb-a536-8c03da55420a",
+          "label": "Sexo",
+          "type": "RadioBtn",
+          "value": "M"
+        },
+        {
+          "uuid": "a5bf96eb-8af0-4c05-bb76-a15f57f8490d",
+          "label": "Naturalidade",
+          "type": "Text",
+          "value": "S. Tiago da Guarda"
+        },
+        {
+          "uuid": "25fa81a1-70d2-4fca-8292-4717ba2e8cdb",
+          "label": "Data nascimento",
+          "type": "DatePicker",
+          "value": "1954-11-05T00:00:00"
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826211",
+          "label": "Estado Civil",
+          "type": "Multiselect",
+          "value": 2
+        },
+        {
+          "uuid": "2b75bfd8-392e-49d7-866f-1353a5e765c3",
+          "label": "Concelho",
+          "type": "Text",
+          "value": "Lisboa"
+        }
+      ],
+      "lists": [
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 0,
+          "cells": {
+            "col1": "Comissão revisora de contas",
+            "col2": "Fundação Calouste Gulbenkian",
+            "col3": "Cultura",
+            "col4": "Av. Berna, 45A Lisboa",
+            "col5": "1",
+            "col6": "2023-08-01T09:55:00Z",
+            "col7": "2024-11-04T10:55:00Z",
+            "col8": "false",
+            "col9": "500745684"
+          }
+        }
+      ],
+      "hiddenByReason": {
+        "0": 296,
+        "1": 156,
+        "4": 12,
+        "5": 1
+      }
+    }
+  ],
+  "provenance": {
+    "sourceId": "entidade_transparencia",
+    "sourceUrl": "https://entidadetransparencia.pt/titularidades/holder-2664/declaracoes",
+    "fetchedAt": "2026-04-22T16:34:36.552Z",
+    "extractorVersion": "ept-declarations@0.2.0"
+  }
+}

@@ -1,0 +1,28 @@
+# ─────────────────────────────────────────────────────────────
+#  escrutina.pt — what stays out of git
+# ─────────────────────────────────────────────────────────────
+# Everything in this file is either (a) local/derived and
+# regenerable from source, or (b) too large for a GitHub repo
+# and instead lives in GitHub Releases as assets. Run
+# `bash scripts/fetch-data.sh` after cloning to restore it.
+
+# Dependencies + build outputs
+node_modules/
+site/dist/
+site/.astro/
+
+# Environment + local state
+.env
+.env.local
+.DS_Store
+*.log
+tmp/
+*.tmp
+
+# ─ Large raw + derived data (lives in the GitHub Release) ──
+raw/base/
+raw/ept/
+raw/parlamento/
+raw/_probe-ept/
+datasets/contratos/*.ndjson
+leads/

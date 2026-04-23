@@ -1,0 +1,106 @@
+{
+  "schemaVersion": 1,
+  "holderId": 4897,
+  "name": "Rui Alexandre Moreira Hipólito",
+  "nif": "216991803",
+  "oppositionKeys": [],
+  "declarations": [
+    {
+      "declarationId": 97,
+      "natureType": 4,
+      "natureTypeLabel": "Cessação",
+      "year": 2024,
+      "startDate": "2021-01-27T16:06:00.000Z",
+      "endDate": "2024-02-29T16:07:00.000Z",
+      "entity": "Direção Regional de Agricultura e Pescas de Lisboa e Vale do Tejo",
+      "board": "Subdiretor Regional",
+      "role": "Subdiretor Regional",
+      "deliveryDate": "2024-04-04T17:03:32.263Z"
+    }
+  ],
+  "mostRecentDeclarationId": 97,
+  "content": [
+    {
+      "declarationId": 97,
+      "fields": [
+        {
+          "uuid": "b8de313d-cc0d-445d-b211-368794d7a2df",
+          "label": "Exercício de funções em regime de exclusividade",
+          "type": "RadioBtn",
+          "value": "0"
+        },
+        {
+          "uuid": "54854c64-5845-40bb-a536-8c03da55420a",
+          "label": "Sexo",
+          "type": "RadioBtn",
+          "value": "M"
+        },
+        {
+          "uuid": "a5bf96eb-8af0-4c05-bb76-a15f57f8490d",
+          "label": "Naturalidade",
+          "type": "Text",
+          "value": "Santarém"
+        },
+        {
+          "uuid": "25fa81a1-70d2-4fca-8292-4717ba2e8cdb",
+          "label": "Data nascimento",
+          "type": "DatePicker",
+          "value": "1981-07-04T00:00:00"
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826211",
+          "label": "Estado Civil",
+          "type": "Multiselect",
+          "value": 1
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826212",
+          "label": "Regime de Bens",
+          "type": "Multiselect",
+          "value": 0
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826213",
+          "label": "Nome do cônjuge ou unido/a de facto",
+          "type": "Text",
+          "value": "Carla Manuela Dias Duarte"
+        },
+        {
+          "uuid": "2b75bfd8-392e-49d7-866f-1353a5e765c3",
+          "label": "Concelho",
+          "type": "Text",
+          "value": "Salvaterra de Magos"
+        }
+      ],
+      "lists": [
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 0,
+          "cells": {
+            "col1": "Gerente/ENI",
+            "col2": "Rui Alexandre Moreira Hipólito",
+            "col3": "Produção Agricultura/Produção cogumelos",
+            "col4": "Vale de Cavalos",
+            "col5": "0",
+            "col6": "2015-01-01T16:56:00Z",
+            "col7": null,
+            "col8": "false",
+            "col9": "216991803"
+          }
+        }
+      ],
+      "hiddenByReason": {
+        "0": 226,
+        "1": 111,
+        "4": 10,
+        "5": 1
+      }
+    }
+  ],
+  "provenance": {
+    "sourceId": "entidade_transparencia",
+    "sourceUrl": "https://entidadetransparencia.pt/titularidades/holder-4897/declaracoes",
+    "fetchedAt": "2026-04-22T17:14:05.203Z",
+    "extractorVersion": "ept-declarations@0.2.0"
+  }
+}

@@ -1,0 +1,156 @@
+{
+  "schemaVersion": 1,
+  "holderId": 7105,
+  "name": "José Eduardo de Oliveira Figueiredo Dias",
+  "nif": "172734240",
+  "oppositionKeys": [],
+  "declarations": [
+    {
+      "declarationId": 2888,
+      "natureType": 8,
+      "natureTypeLabel": "Final",
+      "year": 2024,
+      "startDate": "2017-10-03T12:12:00.000Z",
+      "endDate": "2021-10-11T23:00:00.000Z",
+      "entity": "Entidade das Contas e Financiamentos Políticos",
+      "board": "Entidade das Contas e Financiamentos Políticos",
+      "role": "Presidente",
+      "deliveryDate": "2024-11-11T22:37:40.637Z"
+    }
+  ],
+  "mostRecentDeclarationId": 2888,
+  "content": [
+    {
+      "declarationId": 2888,
+      "fields": [
+        {
+          "uuid": "b8de313d-cc0d-445d-b211-368794d7a2df",
+          "label": "Exercício de funções em regime de exclusividade",
+          "type": "RadioBtn",
+          "value": "1"
+        },
+        {
+          "uuid": "54854c64-5845-40bb-a536-8c03da55420a",
+          "label": "Sexo",
+          "type": "RadioBtn",
+          "value": "M"
+        },
+        {
+          "uuid": "a5bf96eb-8af0-4c05-bb76-a15f57f8490d",
+          "label": "Naturalidade",
+          "type": "Text",
+          "value": "Coimbra (Sé Nova)"
+        },
+        {
+          "uuid": "25fa81a1-70d2-4fca-8292-4717ba2e8cdb",
+          "label": "Data nascimento",
+          "type": "DatePicker",
+          "value": "1967-09-01T00:00:00"
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826211",
+          "label": "Estado Civil",
+          "type": "Multiselect",
+          "value": 1
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826212",
+          "label": "Regime de Bens",
+          "type": "Multiselect",
+          "value": 0
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826213",
+          "label": "Nome do cônjuge ou unido/a de facto",
+          "type": "Text",
+          "value": "Paula Alexandra Monteiro Simões Malta"
+        },
+        {
+          "uuid": "2b75bfd8-392e-49d7-866f-1353a5e765c3",
+          "label": "Concelho",
+          "type": "Text",
+          "value": "Coimbra"
+        }
+      ],
+      "lists": [
+        {
+          "templateUuid": "70fdd906-58d5-4682-967d-90ae90805436",
+          "rowIndex": 0,
+          "cells": {
+            "col4": 0.5,
+            "col17": null
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 0,
+          "cells": {
+            "col1": "Juiz-Conselheiro",
+            "col2": "Tribunal Constitucional",
+            "col3": "Tribunal - função jurisdicional",
+            "col4": "Lisboa",
+            "col5": "1",
+            "col6": "2021-10-11T23:00:00Z",
+            "col7": "2030-10-10T23:00:00Z",
+            "col8": "false",
+            "col9": "600014193"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 1,
+          "cells": {
+            "col1": "Investigador",
+            "col2": "Instituto Jurídico da Faculdade de Direito (IJ)",
+            "col3": "Unidade de investigação e desenvolvimento",
+            "col4": "Faculdade de Direito da Universidade de Coimbra",
+            "col5": "0",
+            "col6": "2013-01-02T21:10:00Z",
+            "col7": null,
+            "col8": "false",
+            "col9": "UIDB/04643/2020﻿"
+          }
+        },
+        {
+          "templateUuid": "b1f8c095-fe0c-4bb3-b493-902dc0c31232",
+          "rowIndex": 0,
+          "cells": {
+            "col1": "Docência \"pro bono\"",
+            "col2": "CEDOUA",
+            "col3": "associação científica e técnica, de direito privado",
+            "col4": "Faculdade de Direito da Universidade de Coimbra",
+            "col5": "2021-09-14T11:50:00Z",
+            "col6": "503535630",
+            "col7": "2022-05-20T11:51:00Z"
+          }
+        },
+        {
+          "templateUuid": "9b58c917-b14c-4eed-9b3c-40c3d99d45da",
+          "rowIndex": 0,
+          "cells": {
+            "col1": "Malta & Figueiredo Dias, Ldª",
+            "col2": "Alojamento local",
+            "col3": "Coimbra",
+            "col4": 2000000,
+            "col5": 0.5,
+            "col6": 2,
+            "col7": "513916296",
+            "col8": 2
+          }
+        }
+      ],
+      "hiddenByReason": {
+        "0": 169,
+        "1": 140,
+        "4": 7,
+        "5": 1
+      }
+    }
+  ],
+  "provenance": {
+    "sourceId": "entidade_transparencia",
+    "sourceUrl": "https://entidadetransparencia.pt/titularidades/holder-7105/declaracoes",
+    "fetchedAt": "2026-04-22T16:54:20.158Z",
+    "extractorVersion": "ept-declarations@0.2.0"
+  }
+}

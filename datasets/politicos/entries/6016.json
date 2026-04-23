@@ -1,0 +1,143 @@
+{
+  "schemaVersion": 1,
+  "holderId": 6016,
+  "name": "Telmo Henrique Correia Daniel Faria",
+  "nif": "197068723",
+  "oppositionKeys": [],
+  "declarations": [
+    {
+      "declarationId": 595,
+      "natureType": 1,
+      "natureTypeLabel": "Inicial",
+      "year": 2024,
+      "startDate": "2024-03-26T11:29:00.000Z",
+      "endDate": null,
+      "entity": "Assembleia da República",
+      "board": "Assembleia da República",
+      "role": "Deputado",
+      "deliveryDate": "2024-05-24T12:22:21.353Z"
+    }
+  ],
+  "mostRecentDeclarationId": 595,
+  "content": [
+    {
+      "declarationId": 595,
+      "fields": [
+        {
+          "uuid": "b8de313d-cc0d-445d-b211-368794d7a2df",
+          "label": "Exercício de funções em regime de exclusividade",
+          "type": "RadioBtn",
+          "value": "0"
+        },
+        {
+          "uuid": "54854c64-5845-40bb-a536-8c03da55420a",
+          "label": "Sexo",
+          "type": "RadioBtn",
+          "value": "M"
+        },
+        {
+          "uuid": "a5bf96eb-8af0-4c05-bb76-a15f57f8490d",
+          "label": "Naturalidade",
+          "type": "Text",
+          "value": "Santa Maria (Óbidos)"
+        },
+        {
+          "uuid": "25fa81a1-70d2-4fca-8292-4717ba2e8cdb",
+          "label": "Data nascimento",
+          "type": "DatePicker",
+          "value": "1971-12-13T00:00:00"
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826211",
+          "label": "Estado Civil",
+          "type": "Multiselect",
+          "value": 2
+        },
+        {
+          "uuid": "2b75bfd8-392e-49d7-866f-1353a5e765c3",
+          "label": "Concelho",
+          "type": "Text",
+          "value": "Óbidos"
+        }
+      ],
+      "lists": [
+        {
+          "templateUuid": "70fdd906-58d5-4682-967d-90ae90805436",
+          "rowIndex": 0,
+          "cells": {
+            "col4": 1,
+            "col17": null
+          }
+        },
+        {
+          "templateUuid": "70fdd906-58d5-4682-967d-90ae90805436",
+          "rowIndex": 1,
+          "cells": {
+            "col4": 0.05,
+            "col17": null
+          }
+        },
+        {
+          "templateUuid": "70fdd906-58d5-4682-967d-90ae90805436",
+          "rowIndex": 2,
+          "cells": {
+            "col4": 0.05,
+            "col17": null
+          }
+        },
+        {
+          "templateUuid": "9b58c917-b14c-4eed-9b3c-40c3d99d45da",
+          "rowIndex": 0,
+          "cells": {
+            "col1": "21 Vision, SGPS, Lda",
+            "col2": "Sociedade gestora de participações sociais",
+            "col3": "Rua das Poças S/N Arelho 2510-191 Óbidos",
+            "col4": 2000000,
+            "col5": 1,
+            "col6": 2,
+            "col7": "516501380"
+          }
+        },
+        {
+          "templateUuid": "9b58c917-b14c-4eed-9b3c-40c3d99d45da",
+          "rowIndex": 1,
+          "cells": {
+            "col1": "Carbono21, Lda",
+            "col2": "Turismo espaço rural",
+            "col3": "Rua das Poças S/N Arelho 2510-191 Óbidos",
+            "col4": 2000000,
+            "col5": 0.05,
+            "col6": 2,
+            "col7": "508509289"
+          }
+        },
+        {
+          "templateUuid": "9b58c917-b14c-4eed-9b3c-40c3d99d45da",
+          "rowIndex": 2,
+          "cells": {
+            "col1": "Redsoul, Lda",
+            "col2": "turismo no espaço ruarl e agricultura",
+            "col3": "Rua das Poças S/N Arelho 2510-191 Óbidos",
+            "col4": 100000,
+            "col5": 0.05,
+            "col6": 2,
+            "col7": "516501402"
+          }
+        }
+      ],
+      "hiddenByReason": {
+        "0": 223,
+        "1": 99,
+        "3": 27,
+        "4": 14,
+        "5": 3
+      }
+    }
+  ],
+  "provenance": {
+    "sourceId": "entidade_transparencia",
+    "sourceUrl": "https://entidadetransparencia.pt/titularidades/holder-6016/declaracoes",
+    "fetchedAt": "2026-04-22T17:18:14.018Z",
+    "extractorVersion": "ept-declarations@0.2.0"
+  }
+}

@@ -1,0 +1,106 @@
+{
+  "schemaVersion": 1,
+  "holderId": 3251,
+  "name": "Arcidres Rodrigues Loureiro",
+  "nif": "167167979",
+  "oppositionKeys": [],
+  "declarations": [
+    {
+      "declarationId": 10247,
+      "natureType": 32,
+      "natureTypeLabel": "ReElection",
+      "year": 2025,
+      "startDate": "2025-10-25T23:00:00.000Z",
+      "endDate": "2025-10-26T16:58:00.000Z",
+      "entity": "Junta de Freguesia de Sezures (Penalva do Castelo)",
+      "board": "Junta de Freguesia",
+      "role": "Presidente",
+      "deliveryDate": "2025-12-22T20:18:08.607Z"
+    }
+  ],
+  "mostRecentDeclarationId": 10247,
+  "content": [
+    {
+      "declarationId": 10247,
+      "fields": [
+        {
+          "uuid": "b8de313d-cc0d-445d-b211-368794d7a2df",
+          "label": "Exercício de funções em regime de exclusividade",
+          "type": "RadioBtn",
+          "value": "0"
+        },
+        {
+          "uuid": "54854c64-5845-40bb-a536-8c03da55420a",
+          "label": "Sexo",
+          "type": "RadioBtn",
+          "value": "M"
+        },
+        {
+          "uuid": "a5bf96eb-8af0-4c05-bb76-a15f57f8490d",
+          "label": "Naturalidade",
+          "type": "Text",
+          "value": "Sezures"
+        },
+        {
+          "uuid": "25fa81a1-70d2-4fca-8292-4717ba2e8cdb",
+          "label": "Data nascimento",
+          "type": "DatePicker",
+          "value": "1946-11-22T00:00:00"
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826211",
+          "label": "Estado Civil",
+          "type": "Multiselect",
+          "value": 1
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826212",
+          "label": "Regime de Bens",
+          "type": "Multiselect",
+          "value": 2
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826213",
+          "label": "Nome do cônjuge ou unido/a de facto",
+          "type": "Text",
+          "value": "Maria de Lurdes Almeida Fernandes Loureiro"
+        },
+        {
+          "uuid": "2b75bfd8-392e-49d7-866f-1353a5e765c3",
+          "label": "Concelho",
+          "type": "Text",
+          "value": "PENALVA DO CASTELO"
+        }
+      ],
+      "lists": [
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 0,
+          "cells": {
+            "col1": "Presidente Junta Freguesia",
+            "col2": "Freguesia de Sezures",
+            "col3": "Junta de Freguesia",
+            "col4": "Rua Heróis do Ultramar / 3550-315 Sezures PCT",
+            "col5": "1",
+            "col6": "2017-10-30T17:42:00Z",
+            "col7": "2025-10-26T17:42:00Z",
+            "col8": null,
+            "col9": "501140158"
+          }
+        }
+      ],
+      "hiddenByReason": {
+        "0": 316,
+        "1": 186,
+        "4": 14,
+        "5": 1
+      }
+    }
+  ],
+  "provenance": {
+    "sourceId": "entidade_transparencia",
+    "sourceUrl": "https://entidadetransparencia.pt/titularidades/holder-3251/declaracoes",
+    "fetchedAt": "2026-04-22T16:34:40.146Z",
+    "extractorVersion": "ept-declarations@0.2.0"
+  }
+}

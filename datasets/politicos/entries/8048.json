@@ -1,0 +1,139 @@
+{
+  "schemaVersion": 1,
+  "holderId": 8048,
+  "name": "Carlos Alberto Silva Gonçalves",
+  "nif": "110983840",
+  "oppositionKeys": [],
+  "declarations": [
+    {
+      "declarationId": 6668,
+      "natureType": 1,
+      "natureTypeLabel": "Inicial",
+      "year": 2025,
+      "startDate": "2025-06-03T09:48:00.000Z",
+      "endDate": null,
+      "entity": "Assembleia da República - XVII Legislatura",
+      "board": "Assembleia da República",
+      "role": "Deputado",
+      "deliveryDate": "2025-07-24T17:07:54.790Z"
+    }
+  ],
+  "mostRecentDeclarationId": 6668,
+  "content": [
+    {
+      "declarationId": 6668,
+      "fields": [
+        {
+          "uuid": "b8de313d-cc0d-445d-b211-368794d7a2df",
+          "label": "Exercício de funções em regime de exclusividade",
+          "type": "RadioBtn",
+          "value": "1"
+        },
+        {
+          "uuid": "54854c64-5845-40bb-a536-8c03da55420a",
+          "label": "Sexo",
+          "type": "RadioBtn",
+          "value": "M"
+        },
+        {
+          "uuid": "a5bf96eb-8af0-4c05-bb76-a15f57f8490d",
+          "label": "Naturalidade",
+          "type": "Text",
+          "value": "Sarnadas de Ródão - Vila Velha de Ródão"
+        },
+        {
+          "uuid": "25fa81a1-70d2-4fca-8292-4717ba2e8cdb",
+          "label": "Data nascimento",
+          "type": "DatePicker",
+          "value": "1961-10-20T00:00:00"
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826211",
+          "label": "Estado Civil",
+          "type": "Multiselect",
+          "value": 0
+        },
+        {
+          "uuid": "2b75bfd8-392e-49d7-866f-1353a5e765c3",
+          "label": "Concelho",
+          "type": "Text",
+          "value": "França, FRA"
+        }
+      ],
+      "lists": [
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 0,
+          "cells": {
+            "col1": "Membro da Assembleia Municipal",
+            "col2": "Município de Vila Velha de Ródão",
+            "col3": "Política",
+            "col4": "Vila Velha de Ródão",
+            "col5": "0",
+            "col6": "2021-10-06T23:00:00Z",
+            "col7": null,
+            "col8": null,
+            "col9": "506642798"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 1,
+          "cells": {
+            "col1": "Técnico Superior",
+            "col2": "Consulado Geral de Portugal em Paris-MNE",
+            "col3": "Protecção Consular",
+            "col4": "Paris",
+            "col5": "1",
+            "col6": "2022-03-29T12:57:00Z",
+            "col7": "2025-03-31T12:58:00Z",
+            "col8": null,
+            "col9": "600014576"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 2,
+          "cells": {
+            "col1": "Conselheiro Técnico",
+            "col2": "Embaixada de Portugal em Paris-MNE",
+            "col3": "Social",
+            "col4": "Paris",
+            "col5": "1",
+            "col6": "2025-04-01T13:00:00Z",
+            "col7": "2025-06-02T13:01:00Z",
+            "col8": null,
+            "col9": "600014576"
+          }
+        },
+        {
+          "templateUuid": "62fb0107-a68d-4ba2-822b-bc8adc54369b",
+          "rowIndex": 0,
+          "cells": {
+            "col1": "Senha de presença",
+            "col2": "Câmara Municipal de Vila Velha de Ródão",
+            "col3": "Membro da Assembleia Municipal",
+            "col4": "Política",
+            "col5": "2021-10-07T12:54:00Z",
+            "col6": "506642798",
+            "col7": null,
+            "col8": null,
+            "col9": null
+          }
+        }
+      ],
+      "hiddenByReason": {
+        "0": 218,
+        "1": 102,
+        "4": 11,
+        "5": 1
+      }
+    }
+  ],
+  "provenance": {
+    "sourceId": "entidade_transparencia",
+    "sourceUrl": "https://entidadetransparencia.pt/titularidades/holder-8048/declaracoes",
+    "fetchedAt": "2026-04-22T16:20:06.137Z",
+    "extractorVersion": "ept-declarations@0.2.0"
+  }
+}

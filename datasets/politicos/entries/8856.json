@@ -1,0 +1,129 @@
+{
+  "schemaVersion": 1,
+  "holderId": 8856,
+  "name": "José António de Jesus Cardoso",
+  "nif": "196980593",
+  "oppositionKeys": [],
+  "declarations": [
+    {
+      "declarationId": 9747,
+      "natureType": 1,
+      "natureTypeLabel": "Inicial",
+      "year": 2025,
+      "startDate": "2025-12-18T11:20:00.000Z",
+      "endDate": "2026-01-18T11:21:00.000Z",
+      "entity": "Presidência da República",
+      "board": "Candidato a Presidente da República",
+      "role": "Candidato a Presidente da República",
+      "deliveryDate": "2025-12-18T11:58:12.640Z"
+    }
+  ],
+  "mostRecentDeclarationId": 9747,
+  "content": [
+    {
+      "declarationId": 9747,
+      "fields": [
+        {
+          "uuid": "d34723dc-dc8f-4515-abc3-eb2a16d58ed1",
+          "label": "Outro Titular",
+          "type": "Text",
+          "value": "José António de Jesus Cardoso"
+        },
+        {
+          "uuid": "b8de313d-cc0d-445d-b211-368794d7a2df",
+          "label": "Exercício de funções em regime de exclusividade",
+          "type": "RadioBtn",
+          "value": "0"
+        },
+        {
+          "uuid": "54854c64-5845-40bb-a536-8c03da55420a",
+          "label": "Sexo",
+          "type": "RadioBtn",
+          "value": "M"
+        },
+        {
+          "uuid": "a5bf96eb-8af0-4c05-bb76-a15f57f8490d",
+          "label": "Naturalidade",
+          "type": "Text",
+          "value": "Moçambique"
+        },
+        {
+          "uuid": "25fa81a1-70d2-4fca-8292-4717ba2e8cdb",
+          "label": "Data nascimento",
+          "type": "DatePicker",
+          "value": "1971-01-21T00:00:00"
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826211",
+          "label": "Estado Civil",
+          "type": "Multiselect",
+          "value": 0
+        },
+        {
+          "uuid": "2b75bfd8-392e-49d7-866f-1353a5e765c3",
+          "label": "Concelho",
+          "type": "Text",
+          "value": "SESIMBRA"
+        }
+      ],
+      "lists": [
+        {
+          "templateUuid": "112c6561-4a51-4f79-b637-bbd8d2c0c74c",
+          "rowIndex": 2,
+          "cells": {
+            "col17": "750119608",
+            "col18": "1/6"
+          }
+        },
+        {
+          "templateUuid": "112c6561-4a51-4f79-b637-bbd8d2c0c74c",
+          "rowIndex": 3,
+          "cells": {
+            "col17": "750119608",
+            "col18": "1/6"
+          }
+        },
+        {
+          "templateUuid": "112c6561-4a51-4f79-b637-bbd8d2c0c74c",
+          "rowIndex": 4,
+          "cells": {
+            "col17": "750119608",
+            "col18": "1/6"
+          }
+        },
+        {
+          "templateUuid": "70fdd906-58d5-4682-967d-90ae90805436",
+          "rowIndex": 0,
+          "cells": {
+            "col4": 0.95,
+            "col17": null,
+            "col18": null,
+            "col19": null
+          }
+        },
+        {
+          "templateUuid": "70fdd906-58d5-4682-967d-90ae90805436",
+          "rowIndex": 1,
+          "cells": {
+            "col4": 1,
+            "col17": null,
+            "col18": null,
+            "col19": null
+          }
+        }
+      ],
+      "hiddenByReason": {
+        "0": 236,
+        "1": 122,
+        "4": 12,
+        "5": 2
+      }
+    }
+  ],
+  "provenance": {
+    "sourceId": "entidade_transparencia",
+    "sourceUrl": "https://entidadetransparencia.pt/titularidades/holder-8856/declaracoes",
+    "fetchedAt": "2026-04-22T16:53:24.203Z",
+    "extractorVersion": "ept-declarations@0.2.0"
+  }
+}

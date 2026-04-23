@@ -1,0 +1,133 @@
+{
+  "schemaVersion": 1,
+  "holderId": 4986,
+  "name": "Pedro Miguel Guimarães Marques da Cunha",
+  "nif": "214614310",
+  "oppositionKeys": [],
+  "declarations": [
+    {
+      "declarationId": 151,
+      "natureType": 1,
+      "natureTypeLabel": "Inicial",
+      "year": 2024,
+      "startDate": "2024-01-01T02:21:00.000Z",
+      "endDate": "2026-10-01T01:22:00.000Z",
+      "entity": "Unidade Local de Saúde do Alto Ave, E.P.E.",
+      "board": "Conselho de Administração",
+      "role": "Presidente",
+      "deliveryDate": "2024-04-15T18:45:50.603Z"
+    }
+  ],
+  "mostRecentDeclarationId": 151,
+  "content": [
+    {
+      "declarationId": 151,
+      "fields": [
+        {
+          "uuid": "b8de313d-cc0d-445d-b211-368794d7a2df",
+          "label": "Exercício de funções em regime de exclusividade",
+          "type": "RadioBtn",
+          "value": "1"
+        },
+        {
+          "uuid": "54854c64-5845-40bb-a536-8c03da55420a",
+          "label": "Sexo",
+          "type": "RadioBtn",
+          "value": "M"
+        },
+        {
+          "uuid": "a5bf96eb-8af0-4c05-bb76-a15f57f8490d",
+          "label": "Naturalidade",
+          "type": "Text",
+          "value": "Portuguesa"
+        },
+        {
+          "uuid": "25fa81a1-70d2-4fca-8292-4717ba2e8cdb",
+          "label": "Data nascimento",
+          "type": "DatePicker",
+          "value": "1974-03-19T00:00:00"
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826211",
+          "label": "Estado Civil",
+          "type": "Multiselect",
+          "value": 1
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826212",
+          "label": "Regime de Bens",
+          "type": "Multiselect",
+          "value": 0
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826213",
+          "label": "Nome do cônjuge ou unido/a de facto",
+          "type": "Text",
+          "value": "Sara Rubina Figueira Drumond Freitas"
+        },
+        {
+          "uuid": "2b75bfd8-392e-49d7-866f-1353a5e765c3",
+          "label": "Concelho",
+          "type": "Text",
+          "value": "GUIMARÃES"
+        }
+      ],
+      "lists": [
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 1,
+          "cells": {
+            "col1": "Deputado Municipal",
+            "col2": "Assembleia Municipal Guimarães",
+            "col3": "Assembleia Municipal",
+            "col4": "Largo Cónego José Maria Gomes, Guimarães",
+            "col5": "0",
+            "col6": "2021-10-15T02:26:00Z",
+            "col7": null,
+            "col8": "false",
+            "col9": "505948605"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 2,
+          "cells": {
+            "col1": "Deputado Intermunicipal",
+            "col2": "Comunidade Intermunicipal Ave",
+            "col3": "Assembleia Intermunicipal",
+            "col4": "Rua Capitão Alfredo Guimarães, nº 1, Guimarães",
+            "col5": "0",
+            "col6": "2021-12-18T03:28:00Z",
+            "col7": null,
+            "col8": "false",
+            "col9": "508887780"
+          }
+        },
+        {
+          "templateUuid": "fd85f91f-2803-41bc-b315-ede3a4a66d4e",
+          "rowIndex": 0,
+          "cells": {
+            "col1": 2,
+            "col2": "2022-12-31T00:00:00Z",
+            "col3": 1214500,
+            "col4": "Múltiplas acções de educação e formação profissional executadas durante 2022, a 6 entidades diferentes - conferencias",
+            "col5": "Realização de conferências, palestras, ações de formação de curta duração e outras atividades de idêntica natureza"
+          }
+        }
+      ],
+      "hiddenByReason": {
+        "0": 209,
+        "1": 86,
+        "3": 9,
+        "4": 11,
+        "5": 1
+      }
+    }
+  ],
+  "provenance": {
+    "sourceId": "entidade_transparencia",
+    "sourceUrl": "https://entidadetransparencia.pt/titularidades/holder-4986/declaracoes",
+    "fetchedAt": "2026-04-22T17:11:25.760Z",
+    "extractorVersion": "ept-declarations@0.2.0"
+  }
+}

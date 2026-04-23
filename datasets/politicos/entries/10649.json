@@ -1,0 +1,112 @@
+{
+  "schemaVersion": 1,
+  "holderId": 10649,
+  "name": "Luís Filipe Amaro Aparício",
+  "nif": "106339931",
+  "oppositionKeys": [],
+  "declarations": [
+    {
+      "declarationId": 10007,
+      "natureType": 32,
+      "natureTypeLabel": "ReElection",
+      "year": 2025,
+      "startDate": "2025-10-22T21:16:00.000Z",
+      "endDate": null,
+      "entity": "Junta de Freguesia de Abrantes (São Vicente e São João) e Alferrarede",
+      "board": "Junta de Freguesia",
+      "role": "Tesoureiro",
+      "deliveryDate": "2025-12-20T19:31:03.820Z"
+    }
+  ],
+  "mostRecentDeclarationId": 10007,
+  "content": [
+    {
+      "declarationId": 10007,
+      "fields": [
+        {
+          "uuid": "22cdd43f-aebd-43c1-8b47-0eafedb644c8",
+          "label": "Outro Órgão",
+          "type": "Text",
+          "value": "tesoureiro"
+        },
+        {
+          "uuid": "6a4b3e2d-c82c-49f8-a1c0-5ad86ddb0d67",
+          "label": "Outro Cargo/Função",
+          "type": "Text",
+          "value": "tesoureiro"
+        },
+        {
+          "uuid": "d34723dc-dc8f-4515-abc3-eb2a16d58ed1",
+          "label": "Outro Titular",
+          "type": "Text",
+          "value": "Luis Filipe Amaro Aparicio"
+        },
+        {
+          "uuid": "b8de313d-cc0d-445d-b211-368794d7a2df",
+          "label": "Exercício de funções em regime de exclusividade",
+          "type": "RadioBtn",
+          "value": "1"
+        },
+        {
+          "uuid": "54854c64-5845-40bb-a536-8c03da55420a",
+          "label": "Sexo",
+          "type": "RadioBtn",
+          "value": "M"
+        },
+        {
+          "uuid": "a5bf96eb-8af0-4c05-bb76-a15f57f8490d",
+          "label": "Naturalidade",
+          "type": "Text",
+          "value": "PORTUGAL"
+        },
+        {
+          "uuid": "25fa81a1-70d2-4fca-8292-4717ba2e8cdb",
+          "label": "Data nascimento",
+          "type": "DatePicker",
+          "value": "1960-08-02T00:00:00"
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826211",
+          "label": "Estado Civil",
+          "type": "Multiselect",
+          "value": 0
+        },
+        {
+          "uuid": "2b75bfd8-392e-49d7-866f-1353a5e765c3",
+          "label": "Concelho",
+          "type": "Text",
+          "value": "ABRANTES"
+        }
+      ],
+      "lists": [
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 0,
+          "cells": {
+            "col1": "tesoureiro",
+            "col2": "união de freguesias abrantes (S-João. S. Vicente e Alferrare",
+            "col3": "junta de freguesia",
+            "col4": "abrantes",
+            "col5": "1",
+            "col6": "2025-10-22T18:12:00Z",
+            "col7": "2029-10-22T18:12:00Z",
+            "col8": null,
+            "col9": "510833802"
+          }
+        }
+      ],
+      "hiddenByReason": {
+        "0": 251,
+        "1": 104,
+        "4": 10,
+        "5": 1
+      }
+    }
+  ],
+  "provenance": {
+    "sourceId": "entidade_transparencia",
+    "sourceUrl": "https://entidadetransparencia.pt/titularidades/holder-10649/declaracoes",
+    "fetchedAt": "2026-04-22T16:57:38.155Z",
+    "extractorVersion": "ept-declarations@0.2.0"
+  }
+}

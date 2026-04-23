@@ -1,0 +1,154 @@
+{
+  "schemaVersion": 1,
+  "holderId": 8011,
+  "name": "Duarte Nuno Gonçalves Jorge Pinto da Rocha",
+  "nif": "213830434",
+  "oppositionKeys": [],
+  "declarations": [
+    {
+      "declarationId": 5252,
+      "natureType": 1,
+      "natureTypeLabel": "Inicial",
+      "year": 2025,
+      "startDate": "2024-09-24T17:10:00.000Z",
+      "endDate": null,
+      "entity": "Secretaria-Geral do Ministério dos Negócios Estrangeiros",
+      "board": "Embaixador",
+      "role": "Embaixador",
+      "deliveryDate": "2025-05-28T21:49:10.733Z"
+    }
+  ],
+  "mostRecentDeclarationId": 5252,
+  "content": [
+    {
+      "declarationId": 5252,
+      "fields": [
+        {
+          "uuid": "22cdd43f-aebd-43c1-8b47-0eafedb644c8",
+          "label": "Outro Órgão",
+          "type": "Text",
+          "value": "Consulado Geral de Portugal em Andorra"
+        },
+        {
+          "uuid": "6a4b3e2d-c82c-49f8-a1c0-5ad86ddb0d67",
+          "label": "Outro Cargo/Função",
+          "type": "Text",
+          "value": "Cônsul-Geral"
+        },
+        {
+          "uuid": "d34723dc-dc8f-4515-abc3-eb2a16d58ed1",
+          "label": "Outro Titular",
+          "type": "Text",
+          "value": "Duarte Nuno Gonçalves Jorge Pinto da Rocha"
+        },
+        {
+          "uuid": "b8de313d-cc0d-445d-b211-368794d7a2df",
+          "label": "Exercício de funções em regime de exclusividade",
+          "type": "RadioBtn",
+          "value": "1"
+        },
+        {
+          "uuid": "54854c64-5845-40bb-a536-8c03da55420a",
+          "label": "Sexo",
+          "type": "RadioBtn",
+          "value": "M"
+        },
+        {
+          "uuid": "a5bf96eb-8af0-4c05-bb76-a15f57f8490d",
+          "label": "Naturalidade",
+          "type": "Text",
+          "value": "São Domingos de Benfica "
+        },
+        {
+          "uuid": "25fa81a1-70d2-4fca-8292-4717ba2e8cdb",
+          "label": "Data nascimento",
+          "type": "DatePicker",
+          "value": "1975-10-29T00:00:00"
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826211",
+          "label": "Estado Civil",
+          "type": "Multiselect",
+          "value": 1
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826212",
+          "label": "Regime de Bens",
+          "type": "Multiselect",
+          "value": 0
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826213",
+          "label": "Nome do cônjuge ou unido/a de facto",
+          "type": "Text",
+          "value": "Maria António Correia Lourenço"
+        },
+        {
+          "uuid": "2b75bfd8-392e-49d7-866f-1353a5e765c3",
+          "label": "Concelho",
+          "type": "Text",
+          "value": "SANTAREM"
+        }
+      ],
+      "lists": [
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 0,
+          "cells": {
+            "col1": "Chefe de Missão Adjunto na Embaixada em Pequim",
+            "col2": "MNE",
+            "col3": "MNE",
+            "col4": "Lisboa",
+            "col5": "1",
+            "col6": "2022-07-27T22:00:00Z",
+            "col7": "2024-09-23T22:00:00Z",
+            "col8": null,
+            "col9": "600014576"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 1,
+          "cells": {
+            "col1": "Cônsul-Geral em Andorra",
+            "col2": "MNE",
+            "col3": "MNE",
+            "col4": "Lisboa",
+            "col5": "1",
+            "col6": "2024-09-23T22:00:00Z",
+            "col7": null,
+            "col8": null,
+            "col9": "600014576"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 2,
+          "cells": {
+            "col1": "Conselheiro da Embaixada em Oslo",
+            "col2": "MNE",
+            "col3": "MNE",
+            "col4": "Lisboa",
+            "col5": "1",
+            "col6": "2018-07-31T22:00:00Z",
+            "col7": "2022-07-26T22:00:00Z",
+            "col8": null,
+            "col9": "600014576"
+          }
+        }
+      ],
+      "hiddenByReason": {
+        "0": 275,
+        "1": 98,
+        "4": 11,
+        "5": 1
+      }
+    }
+  ],
+  "provenance": {
+    "sourceId": "entidade_transparencia",
+    "sourceUrl": "https://entidadetransparencia.pt/titularidades/holder-8011/declaracoes",
+    "fetchedAt": "2026-04-22T16:41:32.472Z",
+    "extractorVersion": "ept-declarations@0.2.0"
+  }
+}

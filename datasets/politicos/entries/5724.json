@@ -1,0 +1,133 @@
+{
+  "schemaVersion": 1,
+  "holderId": 5724,
+  "name": "Micaela Gomes Camacho",
+  "nif": "221093931",
+  "oppositionKeys": [],
+  "declarations": [
+    {
+      "declarationId": 10224,
+      "natureType": 4,
+      "natureTypeLabel": "Cessação",
+      "year": 2025,
+      "startDate": "2021-10-28T16:35:00.000Z",
+      "endDate": "2025-10-27T17:36:00.000Z",
+      "entity": "Câmara Municipal do Funchal",
+      "board": "Câmara Municipal",
+      "role": "Vereadora",
+      "deliveryDate": "2025-12-22T17:38:51.323Z"
+    }
+  ],
+  "mostRecentDeclarationId": 10224,
+  "content": [
+    {
+      "declarationId": 10224,
+      "fields": [
+        {
+          "uuid": "22cdd43f-aebd-43c1-8b47-0eafedb644c8",
+          "label": "Outro Órgão",
+          "type": "Text",
+          "value": "Câmara Municipal"
+        },
+        {
+          "uuid": "d34723dc-dc8f-4515-abc3-eb2a16d58ed1",
+          "label": "Outro Titular",
+          "type": "Text",
+          "value": "Micaela Gomes Camacho"
+        },
+        {
+          "uuid": "b8de313d-cc0d-445d-b211-368794d7a2df",
+          "label": "Exercício de funções em regime de exclusividade",
+          "type": "RadioBtn",
+          "value": "0"
+        },
+        {
+          "uuid": "54854c64-5845-40bb-a536-8c03da55420a",
+          "label": "Sexo",
+          "type": "RadioBtn",
+          "value": "F"
+        },
+        {
+          "uuid": "a5bf96eb-8af0-4c05-bb76-a15f57f8490d",
+          "label": "Naturalidade",
+          "type": "Text",
+          "value": "Portuguesa"
+        },
+        {
+          "uuid": "25fa81a1-70d2-4fca-8292-4717ba2e8cdb",
+          "label": "Data nascimento",
+          "type": "DatePicker",
+          "value": "1977-08-22T00:00:00"
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826211",
+          "label": "Estado Civil",
+          "type": "Multiselect",
+          "value": 1
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826212",
+          "label": "Regime de Bens",
+          "type": "Multiselect",
+          "value": 0
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826213",
+          "label": "Nome do cônjuge ou unido/a de facto",
+          "type": "Text",
+          "value": "Paulo Bruno Rodrigues Nunes Ferreira"
+        },
+        {
+          "uuid": "2b75bfd8-392e-49d7-866f-1353a5e765c3",
+          "label": "Concelho",
+          "type": "Text",
+          "value": "Câmara de Lobos"
+        }
+      ],
+      "lists": [
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 0,
+          "cells": {
+            "col1": "direção comercial ",
+            "col2": "ITI",
+            "col3": "Concessionaria de area de jogo",
+            "col4": "Rua Imperatriz Dona Amelia",
+            "col5": "1",
+            "col6": "2017-02-24T00:39:00Z",
+            "col7": null,
+            "col8": null,
+            "col9": "511008740"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 1,
+          "cells": {
+            "col1": "veradora sem pelouro",
+            "col2": "Câmara Municipal do Funchal ",
+            "col3": "orgão deliberativo",
+            "col4": "Praça do Municipio ",
+            "col5": "1",
+            "col6": "2021-10-27T23:40:00Z",
+            "col7": "2025-10-27T00:40:00Z",
+            "col8": null,
+            "col9": "511217315"
+          }
+        }
+      ],
+      "hiddenByReason": {
+        "0": 223,
+        "1": 93,
+        "4": 11,
+        "5": 1
+      }
+    }
+  ],
+  "provenance": {
+    "sourceId": "entidade_transparencia",
+    "sourceUrl": "https://entidadetransparencia.pt/titularidades/holder-5724/declaracoes",
+    "fetchedAt": "2026-04-22T17:05:17.545Z",
+    "extractorVersion": "ept-declarations@0.2.0"
+  }
+}

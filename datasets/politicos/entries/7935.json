@@ -1,0 +1,129 @@
+{
+  "schemaVersion": 1,
+  "holderId": 7935,
+  "name": "Pedro do Ó Barradas de Oliveira Ramos",
+  "nif": "210983825",
+  "oppositionKeys": [],
+  "declarations": [
+    {
+      "declarationId": 5133,
+      "natureType": 1,
+      "natureTypeLabel": "Inicial",
+      "year": 2025,
+      "startDate": "2025-03-10T16:27:00.000Z",
+      "endDate": null,
+      "entity": "APS - Administração dos Portos de Sines e do Algarve, S.A.",
+      "board": "Conselho de Administração",
+      "role": "Presidente",
+      "deliveryDate": "2025-05-03T18:36:26.080Z"
+    }
+  ],
+  "mostRecentDeclarationId": 5133,
+  "content": [
+    {
+      "declarationId": 5133,
+      "fields": [
+        {
+          "uuid": "d34723dc-dc8f-4515-abc3-eb2a16d58ed1",
+          "label": "Outro Titular",
+          "type": "Text",
+          "value": "Pedro do Ó Barradas de Oliveira Ramos"
+        },
+        {
+          "uuid": "b8de313d-cc0d-445d-b211-368794d7a2df",
+          "label": "Exercício de funções em regime de exclusividade",
+          "type": "RadioBtn",
+          "value": "1"
+        },
+        {
+          "uuid": "54854c64-5845-40bb-a536-8c03da55420a",
+          "label": "Sexo",
+          "type": "RadioBtn",
+          "value": "M"
+        },
+        {
+          "uuid": "a5bf96eb-8af0-4c05-bb76-a15f57f8490d",
+          "label": "Naturalidade",
+          "type": "Text",
+          "value": "Angola"
+        },
+        {
+          "uuid": "25fa81a1-70d2-4fca-8292-4717ba2e8cdb",
+          "label": "Data nascimento",
+          "type": "DatePicker",
+          "value": "1974-10-04T00:00:00"
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826211",
+          "label": "Estado Civil",
+          "type": "Multiselect",
+          "value": 1
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826212",
+          "label": "Regime de Bens",
+          "type": "Multiselect",
+          "value": 0
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826213",
+          "label": "Nome do cônjuge ou unido/a de facto",
+          "type": "Text",
+          "value": "Ana Filipa Varela Hilário de Oliveira Ramos"
+        },
+        {
+          "uuid": "2b75bfd8-392e-49d7-866f-1353a5e765c3",
+          "label": "Concelho",
+          "type": "Text",
+          "value": "Santiago do Cacém"
+        }
+      ],
+      "lists": [
+        {
+          "templateUuid": "70fdd906-58d5-4682-967d-90ae90805436",
+          "rowIndex": 0,
+          "cells": {
+            "col4": 0.056,
+            "col17": null
+          }
+        },
+        {
+          "templateUuid": "70fdd906-58d5-4682-967d-90ae90805436",
+          "rowIndex": 1,
+          "cells": {
+            "col4": 0.2,
+            "col17": null
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 0,
+          "cells": {
+            "col1": "deputado municipal ",
+            "col2": "municipio de santiago do cacém",
+            "col3": "assembleia municipal ",
+            "col4": "santiago do cacém",
+            "col5": "0",
+            "col6": "2021-10-12T23:00:00Z",
+            "col7": "2025-04-17T23:00:00Z",
+            "col8": "false",
+            "col9": "502130040"
+          }
+        }
+      ],
+      "hiddenByReason": {
+        "0": 287,
+        "1": 152,
+        "3": 9,
+        "4": 12,
+        "5": 2
+      }
+    }
+  ],
+  "provenance": {
+    "sourceId": "entidade_transparencia",
+    "sourceUrl": "https://entidadetransparencia.pt/titularidades/holder-7935/declaracoes",
+    "fetchedAt": "2026-04-22T17:10:27.925Z",
+    "extractorVersion": "ept-declarations@0.2.0"
+  }
+}

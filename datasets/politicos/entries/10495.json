@@ -1,0 +1,121 @@
+{
+  "schemaVersion": 1,
+  "holderId": 10495,
+  "name": "Luís Manuel Rodrigues Pereira",
+  "nif": "155357352",
+  "oppositionKeys": [],
+  "declarations": [
+    {
+      "declarationId": 10104,
+      "natureType": 1,
+      "natureTypeLabel": "Inicial",
+      "year": 2025,
+      "startDate": "2025-10-23T23:00:00.000Z",
+      "endDate": "2029-10-23T23:00:00.000Z",
+      "entity": "Junta de Freguesia de Santo António (Funchal)",
+      "board": "Executivo de Junta de Freguesia",
+      "role": "Tesoureiro Junta de Freguesia",
+      "deliveryDate": "2025-12-22T10:59:14.073Z"
+    }
+  ],
+  "mostRecentDeclarationId": 10104,
+  "content": [
+    {
+      "declarationId": 10104,
+      "fields": [
+        {
+          "uuid": "c83b94a9-5d7a-4061-a001-0c3522d2e533",
+          "label": "Outra Entidade",
+          "type": "Text",
+          "value": "Junta de Freguesia de Santo António"
+        },
+        {
+          "uuid": "d34723dc-dc8f-4515-abc3-eb2a16d58ed1",
+          "label": "Outro Titular",
+          "type": "Text",
+          "value": "Luís Manuel Rodrigues Pereira "
+        },
+        {
+          "uuid": "b8de313d-cc0d-445d-b211-368794d7a2df",
+          "label": "Exercício de funções em regime de exclusividade",
+          "type": "RadioBtn",
+          "value": "1"
+        },
+        {
+          "uuid": "54854c64-5845-40bb-a536-8c03da55420a",
+          "label": "Sexo",
+          "type": "RadioBtn",
+          "value": "M"
+        },
+        {
+          "uuid": "a5bf96eb-8af0-4c05-bb76-a15f57f8490d",
+          "label": "Naturalidade",
+          "type": "Text",
+          "value": "São Roque"
+        },
+        {
+          "uuid": "25fa81a1-70d2-4fca-8292-4717ba2e8cdb",
+          "label": "Data nascimento",
+          "type": "DatePicker",
+          "value": "1963-08-22T00:00:00"
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826211",
+          "label": "Estado Civil",
+          "type": "Multiselect",
+          "value": 2
+        },
+        {
+          "uuid": "2b75bfd8-392e-49d7-866f-1353a5e765c3",
+          "label": "Concelho",
+          "type": "Text",
+          "value": "Funchal"
+        }
+      ],
+      "lists": [
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 0,
+          "cells": {
+            "col1": "Tesoureiro",
+            "col2": "Junta de Freguesia de Santo António",
+            "col3": "Junta de Freguesia",
+            "col4": "Funchal",
+            "col5": "1",
+            "col6": "2025-10-23T23:00:00Z",
+            "col7": "2029-10-23T23:00:00Z",
+            "col8": null,
+            "col9": "511016123"
+          }
+        },
+        {
+          "templateUuid": "62fb0107-a68d-4ba2-822b-bc8adc54369b",
+          "rowIndex": 0,
+          "cells": {
+            "col1": "Tesoureiro",
+            "col2": "Junta de Freguesia de Santo António",
+            "col3": "Junta de Freguesia",
+            "col4": "Junta de Freguesia",
+            "col5": "2025-10-23T23:00:00Z",
+            "col6": "511016123",
+            "col7": "2029-10-23T23:00:00Z",
+            "col8": 0,
+            "col9": null
+          }
+        }
+      ],
+      "hiddenByReason": {
+        "0": 218,
+        "1": 91,
+        "4": 11,
+        "5": 1
+      }
+    }
+  ],
+  "provenance": {
+    "sourceId": "entidade_transparencia",
+    "sourceUrl": "https://entidadetransparencia.pt/titularidades/holder-10495/declaracoes",
+    "fetchedAt": "2026-04-22T16:58:13.556Z",
+    "extractorVersion": "ept-declarations@0.2.0"
+  }
+}

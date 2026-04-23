@@ -1,0 +1,79 @@
+{
+  "schemaVersion": 1,
+  "holderId": 3306,
+  "name": "Rui Nuno Machado Guimarães",
+  "nif": "211268968",
+  "oppositionKeys": [],
+  "declarations": [
+    {
+      "declarationId": 4754,
+      "natureType": 4,
+      "natureTypeLabel": "Cessação",
+      "year": 2025,
+      "startDate": "2022-08-30T23:00:00.000Z",
+      "endDate": "2025-02-25T00:00:00.000Z",
+      "entity": "Unidade Local de Saúde de Gaia/Espinho, E.P.E.",
+      "board": "Conselho de Administração",
+      "role": "Presidente",
+      "deliveryDate": "2025-03-16T21:57:43.013Z"
+    }
+  ],
+  "mostRecentDeclarationId": 4754,
+  "content": [
+    {
+      "declarationId": 4754,
+      "fields": [
+        {
+          "uuid": "b8de313d-cc0d-445d-b211-368794d7a2df",
+          "label": "Exercício de funções em regime de exclusividade",
+          "type": "RadioBtn",
+          "value": "1"
+        },
+        {
+          "uuid": "54854c64-5845-40bb-a536-8c03da55420a",
+          "label": "Sexo",
+          "type": "RadioBtn",
+          "value": "M"
+        },
+        {
+          "uuid": "a5bf96eb-8af0-4c05-bb76-a15f57f8490d",
+          "label": "Naturalidade",
+          "type": "Text",
+          "value": "Coimbra"
+        },
+        {
+          "uuid": "25fa81a1-70d2-4fca-8292-4717ba2e8cdb",
+          "label": "Data nascimento",
+          "type": "DatePicker",
+          "value": "1976-10-15T00:00:00"
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826211",
+          "label": "Estado Civil",
+          "type": "Multiselect",
+          "value": 2
+        },
+        {
+          "uuid": "2b75bfd8-392e-49d7-866f-1353a5e765c3",
+          "label": "Concelho",
+          "type": "Text",
+          "value": "PORTO"
+        }
+      ],
+      "lists": [],
+      "hiddenByReason": {
+        "0": 302,
+        "1": 115,
+        "3": 18,
+        "4": 13,
+        "5": 1
+      }
+    }
+  ],
+  "provenance": {
+    "sourceId": "entidade_transparencia",
+    "sourceUrl": "https://entidadetransparencia.pt/titularidades/holder-3306/declaracoes",
+    "fetchedAt": "2026-04-22T17:15:06.481Z",
+    "extractorVersion": "ept-declarations@0.2.0"
+  }
+}

@@ -1,0 +1,128 @@
+{
+  "schemaVersion": 1,
+  "holderId": 10666,
+  "name": "António Nelson da Silva Garcia",
+  "nif": "179670484",
+  "oppositionKeys": [],
+  "declarations": [
+    {
+      "declarationId": 11761,
+      "natureType": 4,
+      "natureTypeLabel": "Cessação",
+      "year": 2026,
+      "startDate": "2021-09-26T18:03:00.000Z",
+      "endDate": "2025-11-02T19:03:00.000Z",
+      "entity": "Junta de Freguesia de Girabolhos",
+      "board": "Junta de Freguesia",
+      "role": "Presidente",
+      "deliveryDate": "2026-01-02T19:49:36.977Z"
+    }
+  ],
+  "mostRecentDeclarationId": 11761,
+  "content": [
+    {
+      "declarationId": 11761,
+      "fields": [
+        {
+          "uuid": "22cdd43f-aebd-43c1-8b47-0eafedb644c8",
+          "label": "Outro Órgão",
+          "type": "Text",
+          "value": "junta de freguesia de Girabolhos"
+        },
+        {
+          "uuid": "c83b94a9-5d7a-4061-a001-0c3522d2e533",
+          "label": "Outra Entidade",
+          "type": "Text",
+          "value": "junta de freguesia de Girabolhos"
+        },
+        {
+          "uuid": "6a4b3e2d-c82c-49f8-a1c0-5ad86ddb0d67",
+          "label": "Outro Cargo/Função",
+          "type": "Text",
+          "value": "Presidente da junta de freguesia de Girabolhos"
+        },
+        {
+          "uuid": "d34723dc-dc8f-4515-abc3-eb2a16d58ed1",
+          "label": "Outro Titular",
+          "type": "Text",
+          "value": "Antonio Nelson da Silva Garcia"
+        },
+        {
+          "uuid": "b8de313d-cc0d-445d-b211-368794d7a2df",
+          "label": "Exercício de funções em regime de exclusividade",
+          "type": "RadioBtn",
+          "value": "0"
+        },
+        {
+          "uuid": "54854c64-5845-40bb-a536-8c03da55420a",
+          "label": "Sexo",
+          "type": "RadioBtn",
+          "value": "M"
+        },
+        {
+          "uuid": "a5bf96eb-8af0-4c05-bb76-a15f57f8490d",
+          "label": "Naturalidade",
+          "type": "Text",
+          "value": "Portugal"
+        },
+        {
+          "uuid": "25fa81a1-70d2-4fca-8292-4717ba2e8cdb",
+          "label": "Data nascimento",
+          "type": "DatePicker",
+          "value": "1954-03-05T00:00:00"
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826211",
+          "label": "Estado Civil",
+          "type": "Multiselect",
+          "value": 3
+        },
+        {
+          "uuid": "2b75bfd8-392e-49d7-866f-1353a5e765c3",
+          "label": "Concelho",
+          "type": "Text",
+          "value": "Seia"
+        }
+      ],
+      "lists": [
+        {
+          "templateUuid": "70fdd906-58d5-4682-967d-90ae90805436",
+          "rowIndex": 0,
+          "cells": {
+            "col4": null,
+            "col17": 0.6,
+            "col18": null,
+            "col19": null
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 0,
+          "cells": {
+            "col1": "presidente junta de freguesia",
+            "col2": "junta de freguesia de Girabolhos",
+            "col3": "autarquia",
+            "col4": "Rua nova Nº8 6270-051 Girabolhos",
+            "col5": "1",
+            "col6": "2021-09-26T18:44:00Z",
+            "col7": "2025-11-02T19:45:00Z",
+            "col8": null,
+            "col9": "507175310"
+          }
+        }
+      ],
+      "hiddenByReason": {
+        "0": 294,
+        "1": 156,
+        "4": 12,
+        "5": 1
+      }
+    }
+  ],
+  "provenance": {
+    "sourceId": "entidade_transparencia",
+    "sourceUrl": "https://entidadetransparencia.pt/titularidades/holder-10666/declaracoes",
+    "fetchedAt": "2026-04-22T16:34:25.622Z",
+    "extractorVersion": "ept-declarations@0.2.0"
+  }
+}

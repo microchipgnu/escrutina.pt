@@ -1,0 +1,121 @@
+{
+  "schemaVersion": 1,
+  "holderId": 10643,
+  "name": "Gonçalo Marques Pereira Soares Barbosa",
+  "nif": "252496299",
+  "oppositionKeys": [],
+  "declarations": [
+    {
+      "declarationId": 11057,
+      "natureType": 1,
+      "natureTypeLabel": "Inicial",
+      "year": 2025,
+      "startDate": "2025-10-30T14:31:00.000Z",
+      "endDate": null,
+      "entity": "Junta de Freguesia de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória",
+      "board": "Junta de Freguesia",
+      "role": "Vogal",
+      "deliveryDate": "2025-12-29T15:03:32.597Z"
+    }
+  ],
+  "mostRecentDeclarationId": 11057,
+  "content": [
+    {
+      "declarationId": 11057,
+      "fields": [
+        {
+          "uuid": "6a4b3e2d-c82c-49f8-a1c0-5ad86ddb0d67",
+          "label": "Outro Cargo/Função",
+          "type": "Text",
+          "value": "Vogal"
+        },
+        {
+          "uuid": "d34723dc-dc8f-4515-abc3-eb2a16d58ed1",
+          "label": "Outro Titular",
+          "type": "Text",
+          "value": "Gonçalo Marques Pereira Soares Barbosa"
+        },
+        {
+          "uuid": "b8de313d-cc0d-445d-b211-368794d7a2df",
+          "label": "Exercício de funções em regime de exclusividade",
+          "type": "RadioBtn",
+          "value": "0"
+        },
+        {
+          "uuid": "54854c64-5845-40bb-a536-8c03da55420a",
+          "label": "Sexo",
+          "type": "RadioBtn",
+          "value": "M"
+        },
+        {
+          "uuid": "a5bf96eb-8af0-4c05-bb76-a15f57f8490d",
+          "label": "Naturalidade",
+          "type": "Text",
+          "value": "Portuguesa"
+        },
+        {
+          "uuid": "25fa81a1-70d2-4fca-8292-4717ba2e8cdb",
+          "label": "Data nascimento",
+          "type": "DatePicker",
+          "value": "1990-05-26T00:00:00"
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826211",
+          "label": "Estado Civil",
+          "type": "Multiselect",
+          "value": 0
+        },
+        {
+          "uuid": "2b75bfd8-392e-49d7-866f-1353a5e765c3",
+          "label": "Concelho",
+          "type": "Text",
+          "value": "Gondomar"
+        }
+      ],
+      "lists": [
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 0,
+          "cells": {
+            "col1": "Técnico Superior",
+            "col2": "Agência para o Desenvolvimento e Coesão, I.P. - AD&C",
+            "col3": "Administração Central do Estado",
+            "col4": "Avenida 5 de Outubro, n.º153 - 1050-053 Lisboa",
+            "col5": "1",
+            "col6": "2025-01-01T00:00:00Z",
+            "col7": null,
+            "col8": null,
+            "col9": "510928374"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 1,
+          "cells": {
+            "col1": "Membro Integrado",
+            "col2": "Instituto de Sociologia da Universidade do Porto - IS-UP",
+            "col3": "Ensino Superior",
+            "col4": "Praça Gomes Teixeira - 4099-002 Porto",
+            "col5": "0",
+            "col6": "2025-03-19T00:00:00Z",
+            "col7": null,
+            "col8": null,
+            "col9": "501310489"
+          }
+        }
+      ],
+      "hiddenByReason": {
+        "0": 200,
+        "1": 90,
+        "4": 10,
+        "5": 1
+      }
+    }
+  ],
+  "provenance": {
+    "sourceId": "entidade_transparencia",
+    "sourceUrl": "https://entidadetransparencia.pt/titularidades/holder-10643/declaracoes",
+    "fetchedAt": "2026-04-22T16:45:56.036Z",
+    "extractorVersion": "ept-declarations@0.2.0"
+  }
+}

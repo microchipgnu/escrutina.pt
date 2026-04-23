@@ -1,0 +1,118 @@
+{
+  "schemaVersion": 1,
+  "holderId": 36,
+  "name": "Sandra Alice da Silva Loureiro",
+  "nif": "246548886",
+  "oppositionKeys": [],
+  "declarations": [
+    {
+      "declarationId": 7541,
+      "natureType": 32,
+      "natureTypeLabel": "ReElection",
+      "year": 2025,
+      "startDate": "2025-10-12T08:21:00.000Z",
+      "endDate": null,
+      "entity": "Junta de Freguesia de Vila Fria e Vizela (São Jorge)",
+      "board": "Executivo de Junta de Freguesia",
+      "role": "Presidente",
+      "deliveryDate": "2025-11-06T09:55:41.390Z"
+    }
+  ],
+  "mostRecentDeclarationId": 7541,
+  "content": [
+    {
+      "declarationId": 7541,
+      "fields": [
+        {
+          "uuid": "c83b94a9-5d7a-4061-a001-0c3522d2e533",
+          "label": "Outra Entidade",
+          "type": "Text",
+          "value": "Freguesia de Vila-Fria e Vizela (S. Jorge)"
+        },
+        {
+          "uuid": "d34723dc-dc8f-4515-abc3-eb2a16d58ed1",
+          "label": "Outro Titular",
+          "type": "Text",
+          "value": "Sandra Alice da Silva Loureiro"
+        },
+        {
+          "uuid": "b8de313d-cc0d-445d-b211-368794d7a2df",
+          "label": "Exercício de funções em regime de exclusividade",
+          "type": "RadioBtn",
+          "value": "0"
+        },
+        {
+          "uuid": "54854c64-5845-40bb-a536-8c03da55420a",
+          "label": "Sexo",
+          "type": "RadioBtn",
+          "value": "F"
+        },
+        {
+          "uuid": "a5bf96eb-8af0-4c05-bb76-a15f57f8490d",
+          "label": "Naturalidade",
+          "type": "Text",
+          "value": "Pombeiro de Ribavizela"
+        },
+        {
+          "uuid": "25fa81a1-70d2-4fca-8292-4717ba2e8cdb",
+          "label": "Data nascimento",
+          "type": "DatePicker",
+          "value": "1989-04-17T00:00:00"
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826211",
+          "label": "Estado Civil",
+          "type": "Multiselect",
+          "value": 1
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826212",
+          "label": "Regime de Bens",
+          "type": "Multiselect",
+          "value": 0
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826213",
+          "label": "Nome do cônjuge ou unido/a de facto",
+          "type": "Text",
+          "value": "Cristiano André Pereira Bento"
+        },
+        {
+          "uuid": "2b75bfd8-392e-49d7-866f-1353a5e765c3",
+          "label": "Concelho",
+          "type": "Text",
+          "value": "Felgueiras"
+        }
+      ],
+      "lists": [
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 0,
+          "cells": {
+            "col1": "Técnica Superior da Função Pública",
+            "col2": "Câmara Municipal do Porto",
+            "col3": "Autarquia Local",
+            "col4": "Porto",
+            "col5": "1",
+            "col6": "2020-02-13T09:42:00Z",
+            "col7": null,
+            "col8": null,
+            "col9": "501306099"
+          }
+        }
+      ],
+      "hiddenByReason": {
+        "0": 234,
+        "1": 115,
+        "4": 12,
+        "5": 1
+      }
+    }
+  ],
+  "provenance": {
+    "sourceId": "entidade_transparencia",
+    "sourceUrl": "https://entidadetransparencia.pt/titularidades/holder-36/declaracoes",
+    "fetchedAt": "2026-04-22T17:15:28.347Z",
+    "extractorVersion": "ept-declarations@0.2.0"
+  }
+}

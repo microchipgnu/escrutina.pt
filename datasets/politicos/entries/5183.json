@@ -1,0 +1,107 @@
+{
+  "schemaVersion": 1,
+  "holderId": 5183,
+  "name": "Olga Cristina Fino Silvestre",
+  "nif": "176704396",
+  "oppositionKeys": [],
+  "declarations": [
+    {
+      "declarationId": 1041,
+      "natureType": 4,
+      "natureTypeLabel": "Cessação",
+      "year": 2024,
+      "startDate": "2022-03-28T23:00:00.000Z",
+      "endDate": "2024-03-25T00:00:00.000Z",
+      "entity": "Assembleia da República",
+      "board": "Assembleia da República",
+      "role": "Deputado",
+      "deliveryDate": "2024-06-27T19:28:43.083Z"
+    }
+  ],
+  "mostRecentDeclarationId": 1041,
+  "content": [
+    {
+      "declarationId": 1041,
+      "fields": [
+        {
+          "uuid": "b8de313d-cc0d-445d-b211-368794d7a2df",
+          "label": "Exercício de funções em regime de exclusividade",
+          "type": "RadioBtn",
+          "value": "0"
+        },
+        {
+          "uuid": "54854c64-5845-40bb-a536-8c03da55420a",
+          "label": "Sexo",
+          "type": "RadioBtn",
+          "value": "F"
+        },
+        {
+          "uuid": "a5bf96eb-8af0-4c05-bb76-a15f57f8490d",
+          "label": "Naturalidade",
+          "type": "Text",
+          "value": "Pedreiras"
+        },
+        {
+          "uuid": "25fa81a1-70d2-4fca-8292-4717ba2e8cdb",
+          "label": "Data nascimento",
+          "type": "DatePicker",
+          "value": "1964-09-19T00:00:00"
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826211",
+          "label": "Estado Civil",
+          "type": "Multiselect",
+          "value": 0
+        },
+        {
+          "uuid": "2b75bfd8-392e-49d7-866f-1353a5e765c3",
+          "label": "Concelho",
+          "type": "Text",
+          "value": "PORTO DE MOS"
+        }
+      ],
+      "lists": [
+        {
+          "templateUuid": "62fb0107-a68d-4ba2-822b-bc8adc54369b",
+          "rowIndex": 0,
+          "cells": {
+            "col1": "Nada a declarar",
+            "col2": "Nada a declarar",
+            "col3": "Nada a declarar",
+            "col4": "Nada a declarar",
+            "col5": "2024-06-27T18:20:00Z",
+            "col6": "Nada a declarar",
+            "col7": null,
+            "col8": null,
+            "col9": null
+          }
+        },
+        {
+          "templateUuid": "b1f8c095-fe0c-4bb3-b493-902dc0c31232",
+          "rowIndex": 0,
+          "cells": {
+            "col1": "nada a declarar",
+            "col2": "nada a declarar",
+            "col3": "nada a declarar",
+            "col4": "nada a declarar",
+            "col5": "2024-06-27T18:20:00Z",
+            "col6": "nada a declarar",
+            "col7": null
+          }
+        }
+      ],
+      "hiddenByReason": {
+        "0": 68,
+        "1": 81,
+        "3": 18,
+        "4": 2
+      }
+    }
+  ],
+  "provenance": {
+    "sourceId": "entidade_transparencia",
+    "sourceUrl": "https://entidadetransparencia.pt/titularidades/holder-5183/declaracoes",
+    "fetchedAt": "2026-04-22T17:07:45.275Z",
+    "extractorVersion": "ept-declarations@0.2.0"
+  }
+}

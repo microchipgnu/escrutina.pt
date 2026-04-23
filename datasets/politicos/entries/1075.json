@@ -1,0 +1,109 @@
+{
+  "schemaVersion": 1,
+  "holderId": 1075,
+  "name": "Pedro Tiago Teixeira Saleiro Maranhão",
+  "nif": "205375014",
+  "oppositionKeys": [],
+  "declarations": [
+    {
+      "declarationId": 4989,
+      "natureType": 4,
+      "natureTypeLabel": "Cessação",
+      "year": 2025,
+      "startDate": "2022-03-30T11:12:00.000Z",
+      "endDate": "2024-04-01T12:59:00.000Z",
+      "entity": "Gabinete da Secretária de Estado do Orçamento",
+      "board": "Chefe de Gabinete",
+      "role": "Chefe de Gabinete",
+      "deliveryDate": "2025-04-11T14:44:43.563Z"
+    }
+  ],
+  "mostRecentDeclarationId": 4989,
+  "content": [
+    {
+      "declarationId": 4989,
+      "fields": [
+        {
+          "uuid": "b8de313d-cc0d-445d-b211-368794d7a2df",
+          "label": "Exercício de funções em regime de exclusividade",
+          "type": "RadioBtn",
+          "value": "1"
+        },
+        {
+          "uuid": "54854c64-5845-40bb-a536-8c03da55420a",
+          "label": "Sexo",
+          "type": "RadioBtn",
+          "value": "M"
+        },
+        {
+          "uuid": "a5bf96eb-8af0-4c05-bb76-a15f57f8490d",
+          "label": "Naturalidade",
+          "type": "Text",
+          "value": "Portuguesa"
+        },
+        {
+          "uuid": "25fa81a1-70d2-4fca-8292-4717ba2e8cdb",
+          "label": "Data nascimento",
+          "type": "DatePicker",
+          "value": "1973-08-27T00:00:00"
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826211",
+          "label": "Estado Civil",
+          "type": "Multiselect",
+          "value": 0
+        },
+        {
+          "uuid": "2b75bfd8-392e-49d7-866f-1353a5e765c3",
+          "label": "Concelho",
+          "type": "Text",
+          "value": "Viana do Castelo"
+        }
+      ],
+      "lists": [
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 0,
+          "cells": {
+            "col1": "Técnico Superior (jurista)",
+            "col2": "Município de Melgaço",
+            "col3": "Autarquia Local",
+            "col4": "Melgaço",
+            "col5": "1",
+            "col6": "2025-01-06T00:00:00Z",
+            "col7": null,
+            "col8": "false",
+            "col9": "505592940"
+          }
+        },
+        {
+          "templateUuid": "62fb0107-a68d-4ba2-822b-bc8adc54369b",
+          "rowIndex": 0,
+          "cells": {
+            "col1": "Subsídio de Desemprego",
+            "col2": "Segurança Social",
+            "col3": "Pública",
+            "col4": "Apoios sociais",
+            "col5": "2024-08-01T13:42:00Z",
+            "col6": "505305500",
+            "col7": "2025-01-05T14:44:00Z",
+            "col8": 0,
+            "col9": null
+          }
+        }
+      ],
+      "hiddenByReason": {
+        "0": 212,
+        "1": 93,
+        "4": 10,
+        "5": 1
+      }
+    }
+  ],
+  "provenance": {
+    "sourceId": "entidade_transparencia",
+    "sourceUrl": "https://entidadetransparencia.pt/titularidades/holder-1075/declaracoes",
+    "fetchedAt": "2026-04-22T17:11:53.827Z",
+    "extractorVersion": "ept-declarations@0.2.0"
+  }
+}

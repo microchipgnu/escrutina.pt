@@ -1,0 +1,124 @@
+{
+  "schemaVersion": 1,
+  "holderId": 8072,
+  "name": "Margarida Alexandre do Nascimento Afonso",
+  "nif": "221692673",
+  "oppositionKeys": [],
+  "declarations": [
+    {
+      "declarationId": 6629,
+      "natureType": 1,
+      "natureTypeLabel": "Inicial",
+      "year": 2025,
+      "startDate": "2025-06-03T21:25:00.000Z",
+      "endDate": null,
+      "entity": "Assembleia da República - XVII Legislatura",
+      "board": "Assembleia da República",
+      "role": "Deputada",
+      "deliveryDate": "2025-07-22T15:42:04.130Z"
+    }
+  ],
+  "mostRecentDeclarationId": 6629,
+  "content": [
+    {
+      "declarationId": 6629,
+      "fields": [
+        {
+          "uuid": "b8de313d-cc0d-445d-b211-368794d7a2df",
+          "label": "Exercício de funções em regime de exclusividade",
+          "type": "RadioBtn",
+          "value": "1"
+        },
+        {
+          "uuid": "54854c64-5845-40bb-a536-8c03da55420a",
+          "label": "Sexo",
+          "type": "RadioBtn",
+          "value": "F"
+        },
+        {
+          "uuid": "a5bf96eb-8af0-4c05-bb76-a15f57f8490d",
+          "label": "Naturalidade",
+          "type": "Text",
+          "value": "Santiago do Cacém"
+        },
+        {
+          "uuid": "25fa81a1-70d2-4fca-8292-4717ba2e8cdb",
+          "label": "Data nascimento",
+          "type": "DatePicker",
+          "value": "1980-05-13T00:00:00"
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826211",
+          "label": "Estado Civil",
+          "type": "Multiselect",
+          "value": 2
+        },
+        {
+          "uuid": "2b75bfd8-392e-49d7-866f-1353a5e765c3",
+          "label": "Concelho",
+          "type": "Text",
+          "value": "Seixal"
+        }
+      ],
+      "lists": [
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 0,
+          "cells": {
+            "col1": "Gerente",
+            "col2": "Bempura - Investimentos Imobiliários, Lda.",
+            "col3": "Sociedade por quotas",
+            "col4": "Seixal",
+            "col5": "0",
+            "col6": "2022-04-06T21:48:00Z",
+            "col7": "2025-04-15T21:49:00Z",
+            "col8": null,
+            "col9": "508428998"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 1,
+          "cells": {
+            "col1": "Chefe de Divisão",
+            "col2": "Câmara Municipal de Almada",
+            "col3": "Autarquia Local",
+            "col4": "Almada",
+            "col5": "1",
+            "col6": "2022-03-01T22:57:00Z",
+            "col7": "2025-06-02T21:57:00Z",
+            "col8": null,
+            "col9": "500051054"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 2,
+          "cells": {
+            "col1": "Membro da Assembleia de Freguesia ",
+            "col2": "Assembleia de Freguesia de Alvalade ",
+            "col3": "Autarquia local",
+            "col4": "Alvalade/Lisboa",
+            "col5": "1",
+            "col6": "2021-10-20T22:42:00Z",
+            "col7": "2024-07-27T22:42:00Z",
+            "col8": null,
+            "col9": "510832806"
+          }
+        }
+      ],
+      "hiddenByReason": {
+        "0": 200,
+        "1": 90,
+        "4": 10,
+        "5": 1
+      }
+    }
+  ],
+  "provenance": {
+    "sourceId": "entidade_transparencia",
+    "sourceUrl": "https://entidadetransparencia.pt/titularidades/holder-8072/declaracoes",
+    "fetchedAt": "2026-04-22T16:20:45.770Z",
+    "extractorVersion": "ept-declarations@0.2.0"
+  }
+}

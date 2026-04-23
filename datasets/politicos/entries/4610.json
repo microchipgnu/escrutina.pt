@@ -1,0 +1,133 @@
+{
+  "schemaVersion": 1,
+  "holderId": 4610,
+  "name": "Ângela Vanessa Chaves Marques",
+  "nif": "223564320",
+  "oppositionKeys": [],
+  "declarations": [
+    {
+      "declarationId": 8764,
+      "natureType": 32,
+      "natureTypeLabel": "ReElection",
+      "year": 2025,
+      "startDate": "2025-10-28T16:59:00.000Z",
+      "endDate": "2029-12-31T00:00:00.000Z",
+      "entity": "Junta de Freguesia de Seiça",
+      "board": "Junta de Freguesia",
+      "role": "Presidente da Junta de Freguesia",
+      "deliveryDate": "2025-12-03T16:42:25.123Z"
+    }
+  ],
+  "mostRecentDeclarationId": 8764,
+  "content": [
+    {
+      "declarationId": 8764,
+      "fields": [
+        {
+          "uuid": "c83b94a9-5d7a-4061-a001-0c3522d2e533",
+          "label": "Outra Entidade",
+          "type": "Text",
+          "value": "Junta de Freguesia de Seiça"
+        },
+        {
+          "uuid": "d34723dc-dc8f-4515-abc3-eb2a16d58ed1",
+          "label": "Outro Titular",
+          "type": "Text",
+          "value": "Angela Vanessa Chaves Marques"
+        },
+        {
+          "uuid": "b8de313d-cc0d-445d-b211-368794d7a2df",
+          "label": "Exercício de funções em regime de exclusividade",
+          "type": "RadioBtn",
+          "value": "0"
+        },
+        {
+          "uuid": "54854c64-5845-40bb-a536-8c03da55420a",
+          "label": "Sexo",
+          "type": "RadioBtn",
+          "value": "F"
+        },
+        {
+          "uuid": "a5bf96eb-8af0-4c05-bb76-a15f57f8490d",
+          "label": "Naturalidade",
+          "type": "Text",
+          "value": "São Jorge de Arroios - Lisboa"
+        },
+        {
+          "uuid": "25fa81a1-70d2-4fca-8292-4717ba2e8cdb",
+          "label": "Data nascimento",
+          "type": "DatePicker",
+          "value": "1982-03-30T00:00:00"
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826211",
+          "label": "Estado Civil",
+          "type": "Multiselect",
+          "value": 1
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826212",
+          "label": "Regime de Bens",
+          "type": "Multiselect",
+          "value": 0
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826213",
+          "label": "Nome do cônjuge ou unido/a de facto",
+          "type": "Text",
+          "value": "André Lopes Santos"
+        },
+        {
+          "uuid": "2b75bfd8-392e-49d7-866f-1353a5e765c3",
+          "label": "Concelho",
+          "type": "Text",
+          "value": "OUREM"
+        }
+      ],
+      "lists": [
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 0,
+          "cells": {
+            "col1": "Presidente de Assembleia",
+            "col2": "APDAF",
+            "col3": "IPSS",
+            "col4": "Ourém",
+            "col5": "0",
+            "col6": "2023-01-31T00:00:00Z",
+            "col7": "2026-12-31T00:00:00Z",
+            "col8": null,
+            "col9": "510246540"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 1,
+          "cells": {
+            "col1": "Presidente",
+            "col2": "Junta de Freguesia de Seiça",
+            "col3": "Pública",
+            "col4": "Seiça",
+            "col5": "1",
+            "col6": "2021-10-16T23:00:00Z",
+            "col7": "2025-10-27T14:09:00Z",
+            "col8": null,
+            "col9": "507227905"
+          }
+        }
+      ],
+      "hiddenByReason": {
+        "0": 258,
+        "1": 109,
+        "4": 11,
+        "5": 1
+      }
+    }
+  ],
+  "provenance": {
+    "sourceId": "entidade_transparencia",
+    "sourceUrl": "https://entidadetransparencia.pt/titularidades/holder-4610/declaracoes",
+    "fetchedAt": "2026-04-22T16:32:09.761Z",
+    "extractorVersion": "ept-declarations@0.2.0"
+  }
+}

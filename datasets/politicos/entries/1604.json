@@ -1,0 +1,127 @@
+{
+  "schemaVersion": 1,
+  "holderId": 1604,
+  "name": "Cláudio André Serrano Horta Salema",
+  "nif": "223937460",
+  "oppositionKeys": [],
+  "declarations": [
+    {
+      "declarationId": 9231,
+      "natureType": 32,
+      "natureTypeLabel": "ReElection",
+      "year": 2025,
+      "startDate": "2025-10-11T23:00:00.000Z",
+      "endDate": "2029-10-07T15:04:00.000Z",
+      "entity": "Junta de Freguesia de Azambuja",
+      "board": "Junta de Freguesia",
+      "role": "Presidente",
+      "deliveryDate": "2025-12-11T16:35:24.997Z"
+    }
+  ],
+  "mostRecentDeclarationId": 9231,
+  "content": [
+    {
+      "declarationId": 9231,
+      "fields": [
+        {
+          "uuid": "c83b94a9-5d7a-4061-a001-0c3522d2e533",
+          "label": "Outra Entidade",
+          "type": "Text",
+          "value": "Freguesia de Azambuja"
+        },
+        {
+          "uuid": "b8de313d-cc0d-445d-b211-368794d7a2df",
+          "label": "Exercício de funções em regime de exclusividade",
+          "type": "RadioBtn",
+          "value": "0"
+        },
+        {
+          "uuid": "54854c64-5845-40bb-a536-8c03da55420a",
+          "label": "Sexo",
+          "type": "RadioBtn",
+          "value": "M"
+        },
+        {
+          "uuid": "a5bf96eb-8af0-4c05-bb76-a15f57f8490d",
+          "label": "Naturalidade",
+          "type": "Text",
+          "value": "Vila Franca de Xira"
+        },
+        {
+          "uuid": "25fa81a1-70d2-4fca-8292-4717ba2e8cdb",
+          "label": "Data nascimento",
+          "type": "DatePicker",
+          "value": "1984-09-21T00:00:00"
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826211",
+          "label": "Estado Civil",
+          "type": "Multiselect",
+          "value": 1
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826212",
+          "label": "Regime de Bens",
+          "type": "Multiselect",
+          "value": 0
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826213",
+          "label": "Nome do cônjuge ou unido/a de facto",
+          "type": "Text",
+          "value": "Eloisa Margarida Escapa de Abreu "
+        },
+        {
+          "uuid": "2b75bfd8-392e-49d7-866f-1353a5e765c3",
+          "label": "Concelho",
+          "type": "Text",
+          "value": "AZAMBUJA"
+        }
+      ],
+      "lists": [
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 0,
+          "cells": {
+            "col1": "Presidente",
+            "col2": "Freguesia Azambuja",
+            "col3": "Entidade Pública",
+            "col4": "Azambuja",
+            "col5": "1",
+            "col6": "2021-10-12T15:28:00Z",
+            "col7": "2025-10-12T15:29:00Z",
+            "col8": null,
+            "col9": "507058690"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 1,
+          "cells": {
+            "col1": "Técnico de Segurança ",
+            "col2": "STAP",
+            "col3": "Entidade Privada",
+            "col4": "Algés",
+            "col5": "1",
+            "col6": "2025-04-03T15:30:00Z",
+            "col7": null,
+            "col8": null,
+            "col9": "500987076"
+          }
+        }
+      ],
+      "hiddenByReason": {
+        "0": 218,
+        "1": 91,
+        "4": 11,
+        "5": 1
+      }
+    }
+  ],
+  "provenance": {
+    "sourceId": "entidade_transparencia",
+    "sourceUrl": "https://entidadetransparencia.pt/titularidades/holder-1604/declaracoes",
+    "fetchedAt": "2026-04-22T16:39:27.533Z",
+    "extractorVersion": "ept-declarations@0.2.0"
+  }
+}

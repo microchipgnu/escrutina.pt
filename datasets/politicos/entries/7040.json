@@ -1,0 +1,101 @@
+{
+  "schemaVersion": 1,
+  "holderId": 7040,
+  "name": "Rui Fernando Guedes Raimundo",
+  "nif": "118639536",
+  "oppositionKeys": [],
+  "declarations": [
+    {
+      "declarationId": 9038,
+      "natureType": 1,
+      "natureTypeLabel": "Inicial",
+      "year": 2025,
+      "startDate": "2025-11-03T00:00:00.000Z",
+      "endDate": "2029-10-31T14:32:00.000Z",
+      "entity": "Câmara Municipal de Tarouca",
+      "board": "Câmara Municipal",
+      "role": "Vereador",
+      "deliveryDate": "2025-12-09T16:07:20.797Z"
+    }
+  ],
+  "mostRecentDeclarationId": 9038,
+  "content": [
+    {
+      "declarationId": 9038,
+      "fields": [
+        {
+          "uuid": "b8de313d-cc0d-445d-b211-368794d7a2df",
+          "label": "Exercício de funções em regime de exclusividade",
+          "type": "RadioBtn",
+          "value": "1"
+        },
+        {
+          "uuid": "54854c64-5845-40bb-a536-8c03da55420a",
+          "label": "Sexo",
+          "type": "RadioBtn",
+          "value": "M"
+        },
+        {
+          "uuid": "a5bf96eb-8af0-4c05-bb76-a15f57f8490d",
+          "label": "Naturalidade",
+          "type": "Text",
+          "value": "Barrô- Resende"
+        },
+        {
+          "uuid": "25fa81a1-70d2-4fca-8292-4717ba2e8cdb",
+          "label": "Data nascimento",
+          "type": "DatePicker",
+          "value": "1958-04-30T00:00:00"
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826211",
+          "label": "Estado Civil",
+          "type": "Multiselect",
+          "value": 1
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826212",
+          "label": "Regime de Bens",
+          "type": "Multiselect",
+          "value": 2
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826213",
+          "label": "Nome do cônjuge ou unido/a de facto",
+          "type": "Text",
+          "value": "Berta Dulce Lopes Raimundo"
+        },
+        {
+          "uuid": "2b75bfd8-392e-49d7-866f-1353a5e765c3",
+          "label": "Concelho",
+          "type": "Text",
+          "value": "Tarouca"
+        }
+      ],
+      "lists": [
+        {
+          "templateUuid": "70fdd906-58d5-4682-967d-90ae90805436",
+          "rowIndex": 0,
+          "cells": {
+            "col4": null,
+            "col17": 0.0001,
+            "col18": null,
+            "col19": null
+          }
+        }
+      ],
+      "hiddenByReason": {
+        "0": 236,
+        "1": 93,
+        "4": 11,
+        "5": 1
+      }
+    }
+  ],
+  "provenance": {
+    "sourceId": "entidade_transparencia",
+    "sourceUrl": "https://entidadetransparencia.pt/titularidades/holder-7040/declaracoes",
+    "fetchedAt": "2026-04-22T17:14:17.260Z",
+    "extractorVersion": "ept-declarations@0.2.0"
+  }
+}

@@ -1,0 +1,118 @@
+{
+  "schemaVersion": 1,
+  "holderId": 3364,
+  "name": "Paulo Jorge Leitão Batista",
+  "nif": "187651108",
+  "oppositionKeys": [],
+  "declarations": [
+    {
+      "declarationId": 8927,
+      "natureType": 1,
+      "natureTypeLabel": "Inicial",
+      "year": 2025,
+      "startDate": "2025-10-31T18:50:00.000Z",
+      "endDate": null,
+      "entity": "Câmara Municipal do Sabugal",
+      "board": "Câmara Municipal",
+      "role": "Vereador",
+      "deliveryDate": "2025-12-06T15:40:37.020Z"
+    }
+  ],
+  "mostRecentDeclarationId": 8927,
+  "content": [
+    {
+      "declarationId": 8927,
+      "fields": [
+        {
+          "uuid": "6a4b3e2d-c82c-49f8-a1c0-5ad86ddb0d67",
+          "label": "Outro Cargo/Função",
+          "type": "Text",
+          "value": "Vereador"
+        },
+        {
+          "uuid": "d34723dc-dc8f-4515-abc3-eb2a16d58ed1",
+          "label": "Outro Titular",
+          "type": "Text",
+          "value": "Paulo Jorge Leitão Batista"
+        },
+        {
+          "uuid": "b8de313d-cc0d-445d-b211-368794d7a2df",
+          "label": "Exercício de funções em regime de exclusividade",
+          "type": "RadioBtn",
+          "value": "0"
+        },
+        {
+          "uuid": "54854c64-5845-40bb-a536-8c03da55420a",
+          "label": "Sexo",
+          "type": "RadioBtn",
+          "value": "M"
+        },
+        {
+          "uuid": "a5bf96eb-8af0-4c05-bb76-a15f57f8490d",
+          "label": "Naturalidade",
+          "type": "Text",
+          "value": "Sabugal"
+        },
+        {
+          "uuid": "25fa81a1-70d2-4fca-8292-4717ba2e8cdb",
+          "label": "Data nascimento",
+          "type": "DatePicker",
+          "value": "1965-10-02T00:00:00"
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826211",
+          "label": "Estado Civil",
+          "type": "Multiselect",
+          "value": 1
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826212",
+          "label": "Regime de Bens",
+          "type": "Multiselect",
+          "value": 0
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826213",
+          "label": "Nome do cônjuge ou unido/a de facto",
+          "type": "Text",
+          "value": "Célia Maria da Trindade Pereira"
+        },
+        {
+          "uuid": "2b75bfd8-392e-49d7-866f-1353a5e765c3",
+          "label": "Concelho",
+          "type": "Text",
+          "value": "Sabugal"
+        }
+      ],
+      "lists": [
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 0,
+          "cells": {
+            "col1": "Diretor Nacional",
+            "col2": "SEF",
+            "col3": "Administração Interna",
+            "col4": "Oeiras",
+            "col5": "1",
+            "col6": "2023-08-15T23:00:00Z",
+            "col7": "2023-10-27T23:00:00Z",
+            "col8": null,
+            "col9": "600015955"
+          }
+        }
+      ],
+      "hiddenByReason": {
+        "0": 278,
+        "1": 136,
+        "4": 13,
+        "5": 1
+      }
+    }
+  ],
+  "provenance": {
+    "sourceId": "entidade_transparencia",
+    "sourceUrl": "https://entidadetransparencia.pt/titularidades/holder-3364/declaracoes",
+    "fetchedAt": "2026-04-22T17:09:37.296Z",
+    "extractorVersion": "ept-declarations@0.2.0"
+  }
+}

@@ -1,0 +1,133 @@
+{
+  "schemaVersion": 1,
+  "holderId": 8621,
+  "name": "Paula de Jesus Azevedo de Brito Medeiros",
+  "nif": "197643604",
+  "oppositionKeys": [],
+  "declarations": [
+    {
+      "declarationId": 8706,
+      "natureType": 4,
+      "natureTypeLabel": "Cessação",
+      "year": 2025,
+      "startDate": "2021-09-27T20:52:00.000Z",
+      "endDate": "2025-11-04T21:52:00.000Z",
+      "entity": "Junta de Freguesia de Braga (São José de São Lázaro e São João do Souto)",
+      "board": "Junta de Freguesia",
+      "role": "Vogal",
+      "deliveryDate": "2025-12-02T22:59:23.730Z"
+    }
+  ],
+  "mostRecentDeclarationId": 8706,
+  "content": [
+    {
+      "declarationId": 8706,
+      "fields": [
+        {
+          "uuid": "6a4b3e2d-c82c-49f8-a1c0-5ad86ddb0d67",
+          "label": "Outro Cargo/Função",
+          "type": "Text",
+          "value": "vogal"
+        },
+        {
+          "uuid": "d34723dc-dc8f-4515-abc3-eb2a16d58ed1",
+          "label": "Outro Titular",
+          "type": "Text",
+          "value": "paula de jesus azevedo de brito medeiros"
+        },
+        {
+          "uuid": "b8de313d-cc0d-445d-b211-368794d7a2df",
+          "label": "Exercício de funções em regime de exclusividade",
+          "type": "RadioBtn",
+          "value": "0"
+        },
+        {
+          "uuid": "54854c64-5845-40bb-a536-8c03da55420a",
+          "label": "Sexo",
+          "type": "RadioBtn",
+          "value": "F"
+        },
+        {
+          "uuid": "a5bf96eb-8af0-4c05-bb76-a15f57f8490d",
+          "label": "Naturalidade",
+          "type": "Text",
+          "value": "Braga"
+        },
+        {
+          "uuid": "25fa81a1-70d2-4fca-8292-4717ba2e8cdb",
+          "label": "Data nascimento",
+          "type": "DatePicker",
+          "value": "1967-02-22T00:00:00"
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826211",
+          "label": "Estado Civil",
+          "type": "Multiselect",
+          "value": 1
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826212",
+          "label": "Regime de Bens",
+          "type": "Multiselect",
+          "value": 0
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826213",
+          "label": "Nome do cônjuge ou unido/a de facto",
+          "type": "Text",
+          "value": "joao miguel ribeiro lemos de medeiros"
+        },
+        {
+          "uuid": "2b75bfd8-392e-49d7-866f-1353a5e765c3",
+          "label": "Concelho",
+          "type": "Text",
+          "value": "Braga"
+        }
+      ],
+      "lists": [
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 0,
+          "cells": {
+            "col1": "vogal",
+            "col2": "Junta de Freguesia de Braga São Lazaro e S Joao do Souto",
+            "col3": "Freguesia Local",
+            "col4": "Braga",
+            "col5": "0",
+            "col6": "2021-12-27T22:45:00Z",
+            "col7": "2025-11-04T22:45:00Z",
+            "col8": null,
+            "col9": " 501111516"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 1,
+          "cells": {
+            "col1": "professora",
+            "col2": "Ministerio da Educação",
+            "col3": "Educação",
+            "col4": "Barcelos",
+            "col5": "1",
+            "col6": "2024-08-31T23:00:00Z",
+            "col7": null,
+            "col8": null,
+            "col9": "600085449"
+          }
+        }
+      ],
+      "hiddenByReason": {
+        "0": 200,
+        "1": 82,
+        "4": 10,
+        "5": 1
+      }
+    }
+  ],
+  "provenance": {
+    "sourceId": "entidade_transparencia",
+    "sourceUrl": "https://entidadetransparencia.pt/titularidades/holder-8621/declaracoes",
+    "fetchedAt": "2026-04-22T17:08:43.478Z",
+    "extractorVersion": "ept-declarations@0.2.0"
+  }
+}

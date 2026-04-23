@@ -1,0 +1,136 @@
+{
+  "schemaVersion": 1,
+  "holderId": 9495,
+  "name": "Paulo Jorge Araújo do Vale",
+  "nif": "165636700",
+  "oppositionKeys": [],
+  "declarations": [
+    {
+      "declarationId": 11812,
+      "natureType": 4,
+      "natureTypeLabel": "Cessação",
+      "year": 2026,
+      "startDate": "2021-10-14T23:00:00.000Z",
+      "endDate": "2025-10-23T23:00:00.000Z",
+      "entity": "Câmara Municipal de Viana do Castelo",
+      "board": "Câmara Municipal",
+      "role": "Vereador",
+      "deliveryDate": "2026-01-03T17:20:35.207Z"
+    }
+  ],
+  "mostRecentDeclarationId": 11812,
+  "content": [
+    {
+      "declarationId": 11812,
+      "fields": [
+        {
+          "uuid": "d34723dc-dc8f-4515-abc3-eb2a16d58ed1",
+          "label": "Outro Titular",
+          "type": "Text",
+          "value": "Paulo Jorge Araújo do Vale "
+        },
+        {
+          "uuid": "b8de313d-cc0d-445d-b211-368794d7a2df",
+          "label": "Exercício de funções em regime de exclusividade",
+          "type": "RadioBtn",
+          "value": "0"
+        },
+        {
+          "uuid": "54854c64-5845-40bb-a536-8c03da55420a",
+          "label": "Sexo",
+          "type": "RadioBtn",
+          "value": "M"
+        },
+        {
+          "uuid": "a5bf96eb-8af0-4c05-bb76-a15f57f8490d",
+          "label": "Naturalidade",
+          "type": "Text",
+          "value": "portuguesa"
+        },
+        {
+          "uuid": "25fa81a1-70d2-4fca-8292-4717ba2e8cdb",
+          "label": "Data nascimento",
+          "type": "DatePicker",
+          "value": "1967-05-20T00:00:00"
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826211",
+          "label": "Estado Civil",
+          "type": "Multiselect",
+          "value": 4
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826213",
+          "label": "Nome do cônjuge ou unido/a de facto",
+          "type": "Text",
+          "value": "Regina Maria da Cruz Bezerra"
+        },
+        {
+          "uuid": "2b75bfd8-392e-49d7-866f-1353a5e765c3",
+          "label": "Concelho",
+          "type": "Text",
+          "value": "matosinhos"
+        }
+      ],
+      "lists": [
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 0,
+          "cells": {
+            "col1": "Gestor",
+            "col2": "Banco Santander Totta",
+            "col3": "Financeira",
+            "col4": "Lisboa",
+            "col5": "1",
+            "col6": "1992-06-01T23:00:00Z",
+            "col7": null,
+            "col8": null,
+            "col9": "500844321"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 1,
+          "cells": {
+            "col1": "Vereador",
+            "col2": "Camara Municipal de Viana do Castelo",
+            "col3": "Camara Municipal",
+            "col4": "Viana do castelo",
+            "col5": "0",
+            "col6": "2021-10-14T23:00:00Z",
+            "col7": "2025-10-23T23:00:00Z",
+            "col8": null,
+            "col9": "506 037 258"
+          }
+        },
+        {
+          "templateUuid": "62fb0107-a68d-4ba2-822b-bc8adc54369b",
+          "rowIndex": 0,
+          "cells": {
+            "col1": "Senhas de presença",
+            "col2": "Camara Municipal de Viana do Castelo",
+            "col3": "Camara Municipal",
+            "col4": "Senhas de presença em reuniões da camara e assembleia",
+            "col5": "2021-10-14T23:00:00Z",
+            "col6": "506 037 258",
+            "col7": "2025-10-23T23:00:00Z",
+            "col8": 0,
+            "col9": null
+          }
+        }
+      ],
+      "hiddenByReason": {
+        "0": 241,
+        "1": 113,
+        "4": 12,
+        "5": 1
+      }
+    }
+  ],
+  "provenance": {
+    "sourceId": "entidade_transparencia",
+    "sourceUrl": "https://entidadetransparencia.pt/titularidades/holder-9495/declaracoes",
+    "fetchedAt": "2026-04-22T17:09:21.562Z",
+    "extractorVersion": "ept-declarations@0.2.0"
+  }
+}

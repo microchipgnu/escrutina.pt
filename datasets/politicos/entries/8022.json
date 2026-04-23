@@ -1,0 +1,107 @@
+{
+  "schemaVersion": 1,
+  "holderId": 8022,
+  "name": "Maria de Fátima Simões Évora",
+  "nif": "189596023",
+  "oppositionKeys": [],
+  "declarations": [
+    {
+      "declarationId": 5394,
+      "natureType": 1,
+      "natureTypeLabel": "Inicial",
+      "year": 2025,
+      "startDate": "2025-05-01T14:52:00.000Z",
+      "endDate": null,
+      "entity": "Silotagus, S.A.",
+      "board": "Conselho de Administração",
+      "role": "Vogal",
+      "deliveryDate": "2025-06-24T19:39:47.490Z"
+    }
+  ],
+  "mostRecentDeclarationId": 5394,
+  "content": [
+    {
+      "declarationId": 5394,
+      "fields": [
+        {
+          "uuid": "c83b94a9-5d7a-4061-a001-0c3522d2e533",
+          "label": "Outra Entidade",
+          "type": "Text",
+          "value": "Silotagus, SA"
+        },
+        {
+          "uuid": "b8de313d-cc0d-445d-b211-368794d7a2df",
+          "label": "Exercício de funções em regime de exclusividade",
+          "type": "RadioBtn",
+          "value": "1"
+        },
+        {
+          "uuid": "54854c64-5845-40bb-a536-8c03da55420a",
+          "label": "Sexo",
+          "type": "RadioBtn",
+          "value": "F"
+        },
+        {
+          "uuid": "a5bf96eb-8af0-4c05-bb76-a15f57f8490d",
+          "label": "Naturalidade",
+          "type": "Text",
+          "value": "Tomar"
+        },
+        {
+          "uuid": "25fa81a1-70d2-4fca-8292-4717ba2e8cdb",
+          "label": "Data nascimento",
+          "type": "DatePicker",
+          "value": "1965-11-07T00:00:00"
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826211",
+          "label": "Estado Civil",
+          "type": "Multiselect",
+          "value": 0
+        },
+        {
+          "uuid": "2b75bfd8-392e-49d7-866f-1353a5e765c3",
+          "label": "Concelho",
+          "type": "Text",
+          "value": "Lisboa"
+        }
+      ],
+      "lists": [
+        {
+          "templateUuid": "70fdd906-58d5-4682-967d-90ae90805436",
+          "rowIndex": 0,
+          "cells": {
+            "col4": 0.1499,
+            "col17": null
+          }
+        },
+        {
+          "templateUuid": "9b58c917-b14c-4eed-9b3c-40c3d99d45da",
+          "rowIndex": 0,
+          "cells": {
+            "col1": "Evora & Simões, Lda",
+            "col2": "Construção de edifícios",
+            "col3": "Odivelas",
+            "col4": 4489181,
+            "col5": 0.1499,
+            "col6": 2,
+            "col7": "500102660",
+            "col8": 2
+          }
+        }
+      ],
+      "hiddenByReason": {
+        "0": 232,
+        "1": 102,
+        "4": 10,
+        "5": 1
+      }
+    }
+  ],
+  "provenance": {
+    "sourceId": "entidade_transparencia",
+    "sourceUrl": "https://entidadetransparencia.pt/titularidades/holder-8022/declaracoes",
+    "fetchedAt": "2026-04-22T17:01:59.248Z",
+    "extractorVersion": "ept-declarations@0.2.0"
+  }
+}

@@ -1,0 +1,152 @@
+{
+  "schemaVersion": 1,
+  "holderId": 11133,
+  "name": "José Miguel Lourenço Cerdeira",
+  "nif": "258320575",
+  "oppositionKeys": [],
+  "declarations": [
+    {
+      "declarationId": 10079,
+      "natureType": 1,
+      "natureTypeLabel": "Inicial",
+      "year": 2025,
+      "startDate": "2025-10-28T19:37:00.000Z",
+      "endDate": null,
+      "entity": "Junta de Freguesia de Campolide",
+      "board": "Junta de Freguesia",
+      "role": "Presidente",
+      "deliveryDate": "2025-12-22T02:55:47.777Z"
+    }
+  ],
+  "mostRecentDeclarationId": 10079,
+  "content": [
+    {
+      "declarationId": 10079,
+      "fields": [
+        {
+          "uuid": "d34723dc-dc8f-4515-abc3-eb2a16d58ed1",
+          "label": "Outro Titular",
+          "type": "Text",
+          "value": "José Miguel Lourenço Cerdeira"
+        },
+        {
+          "uuid": "b8de313d-cc0d-445d-b211-368794d7a2df",
+          "label": "Exercício de funções em regime de exclusividade",
+          "type": "RadioBtn",
+          "value": "0"
+        },
+        {
+          "uuid": "54854c64-5845-40bb-a536-8c03da55420a",
+          "label": "Sexo",
+          "type": "RadioBtn",
+          "value": "M"
+        },
+        {
+          "uuid": "a5bf96eb-8af0-4c05-bb76-a15f57f8490d",
+          "label": "Naturalidade",
+          "type": "Text",
+          "value": "Portuguesa"
+        },
+        {
+          "uuid": "25fa81a1-70d2-4fca-8292-4717ba2e8cdb",
+          "label": "Data nascimento",
+          "type": "DatePicker",
+          "value": "1992-03-25T00:00:00"
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826211",
+          "label": "Estado Civil",
+          "type": "Multiselect",
+          "value": 1
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826212",
+          "label": "Regime de Bens",
+          "type": "Multiselect",
+          "value": 0
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826213",
+          "label": "Nome do cônjuge ou unido/a de facto",
+          "type": "Text",
+          "value": "Raquel Nuno Cerdeira Nogueira"
+        },
+        {
+          "uuid": "2b75bfd8-392e-49d7-866f-1353a5e765c3",
+          "label": "Concelho",
+          "type": "Text",
+          "value": "LISBOA"
+        }
+      ],
+      "lists": [
+        {
+          "templateUuid": "70fdd906-58d5-4682-967d-90ae90805436",
+          "rowIndex": 0,
+          "cells": {
+            "col4": 0.2667,
+            "col17": null,
+            "col18": null,
+            "col19": null
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 0,
+          "cells": {
+            "col1": "Consultor Económico",
+            "col2": "Banco de Fomento Angola, SA",
+            "col3": "Instituição bancária e financeira",
+            "col4": "Luanda, Angola",
+            "col5": "1",
+            "col6": "2018-01-23T02:37:00Z",
+            "col7": "2025-10-27T02:38:00Z",
+            "col8": null,
+            "col9": "5410003691"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 1,
+          "cells": {
+            "col1": "Professor em regime de tempo parcial",
+            "col2": "Fomento – Cooperativa de Centros de Ensino, C.R.L.",
+            "col3": "Cooperativa de ensino — gestão de estabelecimentos de ensino",
+            "col4": "Rua Armindo Rodrigues, nº 28, 1600-414 Lisboa, Portugal",
+            "col5": "1",
+            "col6": "2025-09-01T01:41:00Z",
+            "col7": null,
+            "col8": null,
+            "col9": "500783578"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 2,
+          "cells": {
+            "col1": "Sócio e gestor não remunerado",
+            "col2": "Bruápodcasts, Lda",
+            "col3": "Produção de conteúdos áudio e podcasts",
+            "col4": "Rua São Bento Menni, 4, 8º Frt 1600-896 Lisboa",
+            "col5": "0",
+            "col6": "2021-01-01T02:42:00Z",
+            "col7": "2025-10-22T01:42:00Z",
+            "col8": null,
+            "col9": "515620130"
+          }
+        }
+      ],
+      "hiddenByReason": {
+        "0": 263,
+        "1": 93,
+        "4": 10,
+        "5": 1
+      }
+    }
+  ],
+  "provenance": {
+    "sourceId": "entidade_transparencia",
+    "sourceUrl": "https://entidadetransparencia.pt/titularidades/holder-11133/declaracoes",
+    "fetchedAt": "2026-04-22T16:55:53.459Z",
+    "extractorVersion": "ept-declarations@0.2.0"
+  }
+}

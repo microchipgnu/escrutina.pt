@@ -1,0 +1,115 @@
+{
+  "schemaVersion": 1,
+  "holderId": 2909,
+  "name": "Carlos Afonso Alves de Matos",
+  "nif": "198898312",
+  "oppositionKeys": [],
+  "declarations": [
+    {
+      "declarationId": 10137,
+      "natureType": 32,
+      "natureTypeLabel": "ReElection",
+      "year": 2025,
+      "startDate": "2025-10-26T12:01:00.000Z",
+      "endDate": null,
+      "entity": "Junta de Freguesia de Real (Castelo de Paiva)",
+      "board": "Junta de Freguesia",
+      "role": "Presidente",
+      "deliveryDate": "2025-12-22T12:45:34.350Z"
+    }
+  ],
+  "mostRecentDeclarationId": 10137,
+  "content": [
+    {
+      "declarationId": 10137,
+      "fields": [
+        {
+          "uuid": "d34723dc-dc8f-4515-abc3-eb2a16d58ed1",
+          "label": "Outro Titular",
+          "type": "Text",
+          "value": "Carlos Afonso Alves de Matos"
+        },
+        {
+          "uuid": "b8de313d-cc0d-445d-b211-368794d7a2df",
+          "label": "Exercício de funções em regime de exclusividade",
+          "type": "RadioBtn",
+          "value": "0"
+        },
+        {
+          "uuid": "54854c64-5845-40bb-a536-8c03da55420a",
+          "label": "Sexo",
+          "type": "RadioBtn",
+          "value": "M"
+        },
+        {
+          "uuid": "a5bf96eb-8af0-4c05-bb76-a15f57f8490d",
+          "label": "Naturalidade",
+          "type": "Text",
+          "value": "Real"
+        },
+        {
+          "uuid": "25fa81a1-70d2-4fca-8292-4717ba2e8cdb",
+          "label": "Data nascimento",
+          "type": "DatePicker",
+          "value": "1973-04-23T00:00:00"
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826211",
+          "label": "Estado Civil",
+          "type": "Multiselect",
+          "value": 2
+        },
+        {
+          "uuid": "2b75bfd8-392e-49d7-866f-1353a5e765c3",
+          "label": "Concelho",
+          "type": "Text",
+          "value": "PENALVA DO CASTELO"
+        }
+      ],
+      "lists": [
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 0,
+          "cells": {
+            "col1": "Presidente",
+            "col2": "DÃO FLORA - ASSOCIAÇÃO DE PRODUTORES FLORESTAIS",
+            "col3": "Presidente diretor",
+            "col4": "Penalva do Castelo",
+            "col5": "0",
+            "col6": "2024-02-01T12:33:00Z",
+            "col7": null,
+            "col8": null,
+            "col9": "510802435"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 1,
+          "cells": {
+            "col1": "Presidente",
+            "col2": "FREGUESIA DE REAL",
+            "col3": "Presidente executivo",
+            "col4": "Real",
+            "col5": "1",
+            "col6": "2021-10-01T11:34:00Z",
+            "col7": null,
+            "col8": null,
+            "col9": "506917630"
+          }
+        }
+      ],
+      "hiddenByReason": {
+        "0": 395,
+        "1": 214,
+        "4": 16,
+        "5": 1
+      }
+    }
+  ],
+  "provenance": {
+    "sourceId": "entidade_transparencia",
+    "sourceUrl": "https://entidadetransparencia.pt/titularidades/holder-2909/declaracoes",
+    "fetchedAt": "2026-04-22T16:36:52.271Z",
+    "extractorVersion": "ept-declarations@0.2.0"
+  }
+}

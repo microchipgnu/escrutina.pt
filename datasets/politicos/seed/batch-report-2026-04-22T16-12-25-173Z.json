@@ -1,0 +1,84 @@
+{
+  "startedAt": "2026-04-22T16:12:25.173Z",
+  "finishedAt": "2026-04-22T16:12:34.470Z",
+  "seedsTotal": 5,
+  "matched": [
+    {
+      "seedId": "parlamento:7489",
+      "seedName": "Adriana Rodrigues",
+      "holderId": 8040,
+      "holderName": "Adriana Helena da Silva Rodrigues"
+    },
+    {
+      "seedId": "parlamento:9194",
+      "seedName": "Aida Carvalho",
+      "holderId": 1328,
+      "holderName": "Aida Maria Oliveira Carvalho"
+    },
+    {
+      "seedId": "parlamento:5993",
+      "seedName": "Alberto Fonseca",
+      "holderId": 5818,
+      "holderName": "Alberto Jorge Torres da Silva Fonseca"
+    },
+    {
+      "seedId": "parlamento:7240",
+      "seedName": "Alexandre Poço",
+      "holderId": 5120,
+      "holderName": "Alexandre Damasceno da Silva Poço"
+    }
+  ],
+  "ingested": [
+    {
+      "seedId": "parlamento:7489",
+      "holderId": 8040,
+      "sizeBytes": 9267,
+      "declarations": 2,
+      "nifPresent": true
+    },
+    {
+      "seedId": "parlamento:9194",
+      "holderId": 1328,
+      "sizeBytes": 12823,
+      "declarations": 3,
+      "nifPresent": true
+    },
+    {
+      "seedId": "parlamento:5993",
+      "holderId": 5818,
+      "sizeBytes": 24501,
+      "declarations": 5,
+      "nifPresent": true
+    },
+    {
+      "seedId": "parlamento:7240",
+      "holderId": 5120,
+      "sizeBytes": 28270,
+      "declarations": 7,
+      "nifPresent": true
+    }
+  ],
+  "skipped": [],
+  "ambiguous": [
+    {
+      "seedId": "parlamento:6937",
+      "seedName": "Alberto Machado",
+      "candidates": [
+        {
+          "value": 5817,
+          "label": "Alberto Amaro Guedes Machado"
+        },
+        {
+          "value": 1436,
+          "label": "António Alberto Figueiredo Machado"
+        },
+        {
+          "value": 5833,
+          "label": "António Alberto Pires Aguiar Machado"
+        }
+      ]
+    }
+  ],
+  "unmatched": [],
+  "errors": []
+}

@@ -1,0 +1,95 @@
+{
+  "schemaVersion": 1,
+  "holderId": 1661,
+  "name": "Ricardo José Martins Moura Godinho",
+  "nif": "229576249",
+  "oppositionKeys": [],
+  "declarations": [
+    {
+      "declarationId": 9877,
+      "natureType": 32,
+      "natureTypeLabel": "ReElection",
+      "year": 2025,
+      "startDate": "2025-10-29T11:58:00.000Z",
+      "endDate": "2029-10-31T12:02:00.000Z",
+      "entity": "Junta de Freguesia de Corte do Pinto",
+      "board": "Junta de Freguesia",
+      "role": "Presidente",
+      "deliveryDate": "2025-12-19T12:13:42.747Z"
+    }
+  ],
+  "mostRecentDeclarationId": 9877,
+  "content": [
+    {
+      "declarationId": 9877,
+      "fields": [
+        {
+          "uuid": "b8de313d-cc0d-445d-b211-368794d7a2df",
+          "label": "Exercício de funções em regime de exclusividade",
+          "type": "RadioBtn",
+          "value": "0"
+        },
+        {
+          "uuid": "54854c64-5845-40bb-a536-8c03da55420a",
+          "label": "Sexo",
+          "type": "RadioBtn",
+          "value": "M"
+        },
+        {
+          "uuid": "a5bf96eb-8af0-4c05-bb76-a15f57f8490d",
+          "label": "Naturalidade",
+          "type": "Text",
+          "value": "Corte do Pinto"
+        },
+        {
+          "uuid": "25fa81a1-70d2-4fca-8292-4717ba2e8cdb",
+          "label": "Data nascimento",
+          "type": "DatePicker",
+          "value": "1985-04-03T00:00:00"
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826211",
+          "label": "Estado Civil",
+          "type": "Multiselect",
+          "value": 0
+        },
+        {
+          "uuid": "2b75bfd8-392e-49d7-866f-1353a5e765c3",
+          "label": "Concelho",
+          "type": "Text",
+          "value": "Mértola"
+        }
+      ],
+      "lists": [
+        {
+          "templateUuid": "112c6561-4a51-4f79-b637-bbd8d2c0c74c",
+          "rowIndex": 0,
+          "cells": {
+            "col17": "746908962",
+            "col18": "1/2"
+          }
+        },
+        {
+          "templateUuid": "112c6561-4a51-4f79-b637-bbd8d2c0c74c",
+          "rowIndex": 1,
+          "cells": {
+            "col17": "752387332",
+            "col18": "1/3"
+          }
+        }
+      ],
+      "hiddenByReason": {
+        "0": 221,
+        "1": 94,
+        "4": 11,
+        "5": 1
+      }
+    }
+  ],
+  "provenance": {
+    "sourceId": "entidade_transparencia",
+    "sourceUrl": "https://entidadetransparencia.pt/titularidades/holder-1661/declaracoes",
+    "fetchedAt": "2026-04-22T17:12:54.427Z",
+    "extractorVersion": "ept-declarations@0.2.0"
+  }
+}

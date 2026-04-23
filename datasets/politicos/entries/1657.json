@@ -1,0 +1,89 @@
+{
+  "schemaVersion": 1,
+  "holderId": 1657,
+  "name": "Simão Moreira Vela",
+  "nif": "230062105",
+  "oppositionKeys": [],
+  "declarations": [
+    {
+      "declarationId": 10840,
+      "natureType": 32,
+      "natureTypeLabel": "ReElection",
+      "year": 2025,
+      "startDate": "2025-10-28T00:00:00.000Z",
+      "endDate": null,
+      "entity": "Junta de Freguesia de Oliveira do Bairro",
+      "board": "Junta de Freguesia",
+      "role": "Presidente",
+      "deliveryDate": "2025-12-27T21:50:19.427Z"
+    }
+  ],
+  "mostRecentDeclarationId": 10840,
+  "content": [
+    {
+      "declarationId": 10840,
+      "fields": [
+        {
+          "uuid": "b8de313d-cc0d-445d-b211-368794d7a2df",
+          "label": "Exercício de funções em regime de exclusividade",
+          "type": "RadioBtn",
+          "value": "0"
+        },
+        {
+          "uuid": "54854c64-5845-40bb-a536-8c03da55420a",
+          "label": "Sexo",
+          "type": "RadioBtn",
+          "value": "M"
+        },
+        {
+          "uuid": "a5bf96eb-8af0-4c05-bb76-a15f57f8490d",
+          "label": "Naturalidade",
+          "type": "Text",
+          "value": "OLIVEIRA DO BAIRRO "
+        },
+        {
+          "uuid": "25fa81a1-70d2-4fca-8292-4717ba2e8cdb",
+          "label": "Data nascimento",
+          "type": "DatePicker",
+          "value": "1987-11-10T00:00:00"
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826211",
+          "label": "Estado Civil",
+          "type": "Multiselect",
+          "value": 0
+        },
+        {
+          "uuid": "2b75bfd8-392e-49d7-866f-1353a5e765c3",
+          "label": "Concelho",
+          "type": "Text",
+          "value": "OLIVEIRA DO BAIRRO"
+        }
+      ],
+      "lists": [
+        {
+          "templateUuid": "70fdd906-58d5-4682-967d-90ae90805436",
+          "rowIndex": 0,
+          "cells": {
+            "col4": 0.51,
+            "col17": null,
+            "col18": null,
+            "col19": null
+          }
+        }
+      ],
+      "hiddenByReason": {
+        "0": 216,
+        "1": 87,
+        "4": 12,
+        "5": 1
+      }
+    }
+  ],
+  "provenance": {
+    "sourceId": "entidade_transparencia",
+    "sourceUrl": "https://entidadetransparencia.pt/titularidades/holder-1657/declaracoes",
+    "fetchedAt": "2026-04-22T17:16:55.735Z",
+    "extractorVersion": "ept-declarations@0.2.0"
+  }
+}

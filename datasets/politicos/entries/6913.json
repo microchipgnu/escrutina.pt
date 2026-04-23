@@ -1,0 +1,79 @@
+{
+  "schemaVersion": 1,
+  "holderId": 6913,
+  "name": "Paulo Jorge Vieira Morgado de Carvalho",
+  "nif": "131059289",
+  "oppositionKeys": [],
+  "declarations": [
+    {
+      "declarationId": 3032,
+      "natureType": 1,
+      "natureTypeLabel": "Inicial",
+      "year": 2024,
+      "startDate": "2024-02-02T00:00:00.000Z",
+      "endDate": "2024-10-15T19:25:00.000Z",
+      "entity": "Conselho Superior do Ministério Público",
+      "board": "Conselho Superior do Ministério Público",
+      "role": "Vogal",
+      "deliveryDate": "2024-12-08T22:53:08.463Z"
+    }
+  ],
+  "mostRecentDeclarationId": 3032,
+  "content": [
+    {
+      "declarationId": 3032,
+      "fields": [
+        {
+          "uuid": "b8de313d-cc0d-445d-b211-368794d7a2df",
+          "label": "Exercício de funções em regime de exclusividade",
+          "type": "RadioBtn",
+          "value": "0"
+        },
+        {
+          "uuid": "54854c64-5845-40bb-a536-8c03da55420a",
+          "label": "Sexo",
+          "type": "RadioBtn",
+          "value": "M"
+        },
+        {
+          "uuid": "a5bf96eb-8af0-4c05-bb76-a15f57f8490d",
+          "label": "Naturalidade",
+          "type": "Text",
+          "value": "Lisboa"
+        },
+        {
+          "uuid": "25fa81a1-70d2-4fca-8292-4717ba2e8cdb",
+          "label": "Data nascimento",
+          "type": "DatePicker",
+          "value": "1960-08-20T00:00:00"
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826211",
+          "label": "Estado Civil",
+          "type": "Multiselect",
+          "value": 2
+        },
+        {
+          "uuid": "2b75bfd8-392e-49d7-866f-1353a5e765c3",
+          "label": "Concelho",
+          "type": "Text",
+          "value": "Almada"
+        }
+      ],
+      "lists": [],
+      "hiddenByReason": {
+        "0": 297,
+        "1": 105,
+        "3": 18,
+        "4": 10,
+        "5": 1
+      }
+    }
+  ],
+  "provenance": {
+    "sourceId": "entidade_transparencia",
+    "sourceUrl": "https://entidadetransparencia.pt/titularidades/holder-6913/declaracoes",
+    "fetchedAt": "2026-04-22T17:09:52.848Z",
+    "extractorVersion": "ept-declarations@0.2.0"
+  }
+}

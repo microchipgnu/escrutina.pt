@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 1,
+  "holderId": 3424,
+  "name": "Felícia Maria Cavaleiro da Costa",
+  "nif": "162001525",
+  "oppositionKeys": [],
+  "declarations": [
+    {
+      "declarationId": 7691,
+      "natureType": 4,
+      "natureTypeLabel": "Cessação",
+      "year": 2025,
+      "startDate": "2021-09-25T23:00:00.000Z",
+      "endDate": "2025-10-30T16:40:00.000Z",
+      "entity": "Câmara Municipal de Sesimbra",
+      "board": "Câmara Municipal",
+      "role": "Vereadora",
+      "deliveryDate": "2025-11-10T16:52:54.857Z"
+    }
+  ],
+  "mostRecentDeclarationId": 7691,
+  "content": [
+    {
+      "declarationId": 7691,
+      "fields": [
+        {
+          "uuid": "6a4b3e2d-c82c-49f8-a1c0-5ad86ddb0d67",
+          "label": "Outro Cargo/Função",
+          "type": "Text",
+          "value": "vereador"
+        },
+        {
+          "uuid": "d34723dc-dc8f-4515-abc3-eb2a16d58ed1",
+          "label": "Outro Titular",
+          "type": "Text",
+          "value": "Felicia Maria Cavaleiro da Costa"
+        },
+        {
+          "uuid": "b8de313d-cc0d-445d-b211-368794d7a2df",
+          "label": "Exercício de funções em regime de exclusividade",
+          "type": "RadioBtn",
+          "value": "1"
+        },
+        {
+          "uuid": "54854c64-5845-40bb-a536-8c03da55420a",
+          "label": "Sexo",
+          "type": "RadioBtn",
+          "value": "F"
+        },
+        {
+          "uuid": "a5bf96eb-8af0-4c05-bb76-a15f57f8490d",
+          "label": "Naturalidade",
+          "type": "Text",
+          "value": "Lisboa"
+        },
+        {
+          "uuid": "25fa81a1-70d2-4fca-8292-4717ba2e8cdb",
+          "label": "Data nascimento",
+          "type": "DatePicker",
+          "value": "1958-08-06T00:00:00"
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826211",
+          "label": "Estado Civil",
+          "type": "Multiselect",
+          "value": 2
+        },
+        {
+          "uuid": "2b75bfd8-392e-49d7-866f-1353a5e765c3",
+          "label": "Concelho",
+          "type": "Text",
+          "value": "SESIMBRA"
+        }
+      ],
+      "lists": [],
+      "hiddenByReason": {
+        "0": 200,
+        "1": 82,
+        "4": 10,
+        "5": 1
+      }
+    }
+  ],
+  "provenance": {
+    "sourceId": "entidade_transparencia",
+    "sourceUrl": "https://entidadetransparencia.pt/titularidades/holder-3424/declaracoes",
+    "fetchedAt": "2026-04-22T16:43:03.826Z",
+    "extractorVersion": "ept-declarations@0.2.0"
+  }
+}

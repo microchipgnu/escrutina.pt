@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 1,
+  "holderId": 9181,
+  "name": "José António Baptista Reis",
+  "nif": "182081656",
+  "oppositionKeys": [],
+  "declarations": [
+    {
+      "declarationId": 11543,
+      "natureType": 4,
+      "natureTypeLabel": "Cessação",
+      "year": 2025,
+      "startDate": "2021-10-15T12:45:00.000Z",
+      "endDate": "2025-10-27T13:46:00.000Z",
+      "entity": "Junta de Freguesia de Santo António da Serra (Santa Cruz)",
+      "board": "Executivo de Junta de Freguesia",
+      "role": "Presidente",
+      "deliveryDate": "2025-12-31T11:50:59.883Z"
+    }
+  ],
+  "mostRecentDeclarationId": 11543,
+  "content": [
+    {
+      "declarationId": 11543,
+      "fields": [
+        {
+          "uuid": "c83b94a9-5d7a-4061-a001-0c3522d2e533",
+          "label": "Outra Entidade",
+          "type": "Text",
+          "value": "Junta de Freguesia de Santo António da Serra ( Santa Cruz)"
+        },
+        {
+          "uuid": "d34723dc-dc8f-4515-abc3-eb2a16d58ed1",
+          "label": "Outro Titular",
+          "type": "Text",
+          "value": "José António Baptista Reis"
+        },
+        {
+          "uuid": "b8de313d-cc0d-445d-b211-368794d7a2df",
+          "label": "Exercício de funções em regime de exclusividade",
+          "type": "RadioBtn",
+          "value": "0"
+        },
+        {
+          "uuid": "54854c64-5845-40bb-a536-8c03da55420a",
+          "label": "Sexo",
+          "type": "RadioBtn",
+          "value": "M"
+        },
+        {
+          "uuid": "a5bf96eb-8af0-4c05-bb76-a15f57f8490d",
+          "label": "Naturalidade",
+          "type": "Text",
+          "value": "Santo António da Serra"
+        },
+        {
+          "uuid": "25fa81a1-70d2-4fca-8292-4717ba2e8cdb",
+          "label": "Data nascimento",
+          "type": "DatePicker",
+          "value": "1974-02-09T00:00:00"
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826211",
+          "label": "Estado Civil",
+          "type": "Multiselect",
+          "value": 1
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826212",
+          "label": "Regime de Bens",
+          "type": "Multiselect",
+          "value": 0
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826213",
+          "label": "Nome do cônjuge ou unido/a de facto",
+          "type": "Text",
+          "value": "Ana Patricia Soares de Viveiros Reis"
+        },
+        {
+          "uuid": "2b75bfd8-392e-49d7-866f-1353a5e765c3",
+          "label": "Concelho",
+          "type": "Text",
+          "value": "Santa Cruz"
+        }
+      ],
+      "lists": [],
+      "hiddenByReason": {
+        "0": 259,
+        "1": 122,
+        "4": 13,
+        "5": 1
+      }
+    }
+  ],
+  "provenance": {
+    "sourceId": "entidade_transparencia",
+    "sourceUrl": "https://entidadetransparencia.pt/titularidades/holder-9181/declaracoes",
+    "fetchedAt": "2026-04-22T16:53:18.790Z",
+    "extractorVersion": "ept-declarations@0.2.0"
+  }
+}

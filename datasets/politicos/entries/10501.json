@@ -1,0 +1,133 @@
+{
+  "schemaVersion": 1,
+  "holderId": 10501,
+  "name": "José António Pinto de Matos",
+  "nif": "157009440",
+  "oppositionKeys": [],
+  "declarations": [
+    {
+      "declarationId": 11607,
+      "natureType": 4,
+      "natureTypeLabel": "Cessação",
+      "year": 2025,
+      "startDate": "2021-10-20T17:33:00.000Z",
+      "endDate": "2025-10-31T18:33:00.000Z",
+      "entity": "Junta de Freguesia de Nogueira, Fraião e Lamaçães",
+      "board": "Executivo de Junta de Freguesia",
+      "role": "Presidente",
+      "deliveryDate": "2025-12-31T18:44:32.980Z"
+    }
+  ],
+  "mostRecentDeclarationId": 11607,
+  "content": [
+    {
+      "declarationId": 11607,
+      "fields": [
+        {
+          "uuid": "6a4b3e2d-c82c-49f8-a1c0-5ad86ddb0d67",
+          "label": "Outro Cargo/Função",
+          "type": "Text",
+          "value": "Nenhum"
+        },
+        {
+          "uuid": "d34723dc-dc8f-4515-abc3-eb2a16d58ed1",
+          "label": "Outro Titular",
+          "type": "Text",
+          "value": "José António Pinto de Matos"
+        },
+        {
+          "uuid": "b8de313d-cc0d-445d-b211-368794d7a2df",
+          "label": "Exercício de funções em regime de exclusividade",
+          "type": "RadioBtn",
+          "value": "0"
+        },
+        {
+          "uuid": "54854c64-5845-40bb-a536-8c03da55420a",
+          "label": "Sexo",
+          "type": "RadioBtn",
+          "value": "M"
+        },
+        {
+          "uuid": "a5bf96eb-8af0-4c05-bb76-a15f57f8490d",
+          "label": "Naturalidade",
+          "type": "Text",
+          "value": "Braga"
+        },
+        {
+          "uuid": "25fa81a1-70d2-4fca-8292-4717ba2e8cdb",
+          "label": "Data nascimento",
+          "type": "DatePicker",
+          "value": "1957-10-08T00:00:00"
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826211",
+          "label": "Estado Civil",
+          "type": "Multiselect",
+          "value": 1
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826212",
+          "label": "Regime de Bens",
+          "type": "Multiselect",
+          "value": 0
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826213",
+          "label": "Nome do cônjuge ou unido/a de facto",
+          "type": "Text",
+          "value": "Helena Maria Ferreira Fernandes Pinto de Matos"
+        },
+        {
+          "uuid": "2b75bfd8-392e-49d7-866f-1353a5e765c3",
+          "label": "Concelho",
+          "type": "Text",
+          "value": "Braga"
+        }
+      ],
+      "lists": [
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 0,
+          "cells": {
+            "col1": "Presidente da Junta",
+            "col2": "Junta de Freguesia de Nogueira, Fraião e Lamaçães",
+            "col3": "Autarquia local",
+            "col4": "Rua do Agrelo",
+            "col5": "1",
+            "col6": "2021-10-20T17:25:00Z",
+            "col7": "2025-10-31T18:25:00Z",
+            "col8": null,
+            "col9": "510838260"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 1,
+          "cells": {
+            "col1": "Professor",
+            "col2": "Agrupamento de Escolas Alberto Sampaio",
+            "col3": "Ensino",
+            "col4": "Rua Álvaro Carneiro, 4715-086 Braga",
+            "col5": "1",
+            "col6": "2013-04-23T17:28:00Z",
+            "col7": "2024-06-30T17:28:00Z",
+            "col8": null,
+            "col9": "600077594"
+          }
+        }
+      ],
+      "hiddenByReason": {
+        "0": 334,
+        "1": 109,
+        "4": 15,
+        "5": 1
+      }
+    }
+  ],
+  "provenance": {
+    "sourceId": "entidade_transparencia",
+    "sourceUrl": "https://entidadetransparencia.pt/titularidades/holder-10501/declaracoes",
+    "fetchedAt": "2026-04-22T16:53:40.467Z",
+    "extractorVersion": "ept-declarations@0.2.0"
+  }
+}

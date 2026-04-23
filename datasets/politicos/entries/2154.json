@@ -1,0 +1,108 @@
+{
+  "schemaVersion": 1,
+  "holderId": 2154,
+  "name": "Rui Pedro Soares Ferreira",
+  "nif": "206717385",
+  "oppositionKeys": [],
+  "declarations": [
+    {
+      "declarationId": 267,
+      "natureType": 4,
+      "natureTypeLabel": "Cessação",
+      "year": 2024,
+      "startDate": "2022-01-01T00:00:00.000Z",
+      "endDate": "2024-03-31T00:00:00.000Z",
+      "entity": "Portugal Capital Ventures - Sociedade de Capital de Risco, S.A.",
+      "board": "Conselho de Administração",
+      "role": "Presidente",
+      "deliveryDate": "2024-05-05T11:54:48.753Z"
+    }
+  ],
+  "mostRecentDeclarationId": 267,
+  "content": [
+    {
+      "declarationId": 267,
+      "fields": [
+        {
+          "uuid": "b8de313d-cc0d-445d-b211-368794d7a2df",
+          "label": "Exercício de funções em regime de exclusividade",
+          "type": "RadioBtn",
+          "value": "1"
+        },
+        {
+          "uuid": "54854c64-5845-40bb-a536-8c03da55420a",
+          "label": "Sexo",
+          "type": "RadioBtn",
+          "value": "M"
+        },
+        {
+          "uuid": "a5bf96eb-8af0-4c05-bb76-a15f57f8490d",
+          "label": "Naturalidade",
+          "type": "Text",
+          "value": "Portuguesa"
+        },
+        {
+          "uuid": "25fa81a1-70d2-4fca-8292-4717ba2e8cdb",
+          "label": "Data nascimento",
+          "type": "DatePicker",
+          "value": "1972-08-28T00:00:00"
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826211",
+          "label": "Estado Civil",
+          "type": "Multiselect",
+          "value": 4
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826213",
+          "label": "Nome do cônjuge ou unido/a de facto",
+          "type": "Text",
+          "value": "Maria de Fátima Vicente Soares"
+        },
+        {
+          "uuid": "2b75bfd8-392e-49d7-866f-1353a5e765c3",
+          "label": "Concelho",
+          "type": "Text",
+          "value": "Loures"
+        }
+      ],
+      "lists": [
+        {
+          "templateUuid": "70fdd906-58d5-4682-967d-90ae90805436",
+          "rowIndex": 0,
+          "cells": {
+            "col4": null,
+            "col17": 0.9206
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 0,
+          "cells": {
+            "col1": "Docente Universitário",
+            "col2": "ISCTE-IUL",
+            "col3": "Ensino Superior",
+            "col4": "Lisboa",
+            "col5": "1",
+            "col6": "2018-04-19T23:00:00Z",
+            "col7": "2019-07-30T23:00:00Z",
+            "col8": "false",
+            "col9": "501510184"
+          }
+        }
+      ],
+      "hiddenByReason": {
+        "0": 200,
+        "1": 82,
+        "4": 10,
+        "5": 1
+      }
+    }
+  ],
+  "provenance": {
+    "sourceId": "entidade_transparencia",
+    "sourceUrl": "https://entidadetransparencia.pt/titularidades/holder-2154/declaracoes",
+    "fetchedAt": "2026-04-22T17:15:12.773Z",
+    "extractorVersion": "ept-declarations@0.2.0"
+  }
+}

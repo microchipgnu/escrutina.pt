@@ -1,0 +1,136 @@
+{
+  "schemaVersion": 1,
+  "holderId": 7848,
+  "name": "David Alexandre Correia Ferraz",
+  "nif": "227132530",
+  "oppositionKeys": [],
+  "declarations": [
+    {
+      "declarationId": 4961,
+      "natureType": 8,
+      "natureTypeLabel": "Final",
+      "year": 2025,
+      "startDate": "2020-03-23T00:00:00.000Z",
+      "endDate": "2022-03-30T23:00:00.000Z",
+      "entity": "Conselho Económico e Social",
+      "board": "Conselho Económico e Social",
+      "role": "Secretário-Geral",
+      "deliveryDate": "2025-04-08T01:19:49.150Z"
+    }
+  ],
+  "mostRecentDeclarationId": 4961,
+  "content": [
+    {
+      "declarationId": 4961,
+      "fields": [
+        {
+          "uuid": "6a4b3e2d-c82c-49f8-a1c0-5ad86ddb0d67",
+          "label": "Outro Cargo/Função",
+          "type": "Text",
+          "value": "Secretário-Geral"
+        },
+        {
+          "uuid": "d34723dc-dc8f-4515-abc3-eb2a16d58ed1",
+          "label": "Outro Titular",
+          "type": "Text",
+          "value": "David Alexandre Correia Ferraz"
+        },
+        {
+          "uuid": "b8de313d-cc0d-445d-b211-368794d7a2df",
+          "label": "Exercício de funções em regime de exclusividade",
+          "type": "RadioBtn",
+          "value": "1"
+        },
+        {
+          "uuid": "54854c64-5845-40bb-a536-8c03da55420a",
+          "label": "Sexo",
+          "type": "RadioBtn",
+          "value": "M"
+        },
+        {
+          "uuid": "a5bf96eb-8af0-4c05-bb76-a15f57f8490d",
+          "label": "Naturalidade",
+          "type": "Text",
+          "value": "Lisboa"
+        },
+        {
+          "uuid": "25fa81a1-70d2-4fca-8292-4717ba2e8cdb",
+          "label": "Data nascimento",
+          "type": "DatePicker",
+          "value": "1981-04-25T00:00:00"
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826211",
+          "label": "Estado Civil",
+          "type": "Multiselect",
+          "value": 2
+        },
+        {
+          "uuid": "2b75bfd8-392e-49d7-866f-1353a5e765c3",
+          "label": "Concelho",
+          "type": "Text",
+          "value": "Almada"
+        }
+      ],
+      "lists": [
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 0,
+          "cells": {
+            "col1": "Professor Associado",
+            "col2": "ISCTE",
+            "col3": "Universidade",
+            "col4": "Lisboa",
+            "col5": "1",
+            "col6": "2008-08-31T23:00:00Z",
+            "col7": null,
+            "col8": "false",
+            "col9": "501510184 "
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 1,
+          "cells": {
+            "col1": "Coordenador área AP",
+            "col2": "IPPS-ISCTE",
+            "col3": "Universidade - Administração e politicas publicas",
+            "col4": "ISCTE Lisboa",
+            "col5": "1",
+            "col6": "2018-03-01T00:00:00Z",
+            "col7": null,
+            "col8": "false",
+            "col9": "509744036"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 2,
+          "cells": {
+            "col1": "Consultor",
+            "col2": "ICF SA (UE: DG - Reform)",
+            "col3": "Serviços à Comissão Europeia (DG Reform)",
+            "col4": "Bruxelas",
+            "col5": "1",
+            "col6": "2023-03-01T00:00:00Z",
+            "col7": null,
+            "col8": "false",
+            "col9": "0820347311"
+          }
+        }
+      ],
+      "hiddenByReason": {
+        "0": 252,
+        "1": 114,
+        "4": 11,
+        "5": 1
+      }
+    }
+  ],
+  "provenance": {
+    "sourceId": "entidade_transparencia",
+    "sourceUrl": "https://entidadetransparencia.pt/titularidades/holder-7848/declaracoes",
+    "fetchedAt": "2026-04-22T16:40:24.897Z",
+    "extractorVersion": "ept-declarations@0.2.0"
+  }
+}

@@ -1,0 +1,134 @@
+{
+  "schemaVersion": 1,
+  "holderId": 5869,
+  "name": "João Paulo Melo Dâmaso Moniz",
+  "nif": "240144961",
+  "oppositionKeys": [],
+  "declarations": [
+    {
+      "declarationId": 7918,
+      "natureType": 4,
+      "natureTypeLabel": "Cessação",
+      "year": 2025,
+      "startDate": "2021-10-12T00:00:00.000Z",
+      "endDate": "2025-11-03T17:26:00.000Z",
+      "entity": "Câmara Municipal de Ribeira Grande",
+      "board": "Câmara Municipal",
+      "role": "Vereador",
+      "deliveryDate": "2025-11-14T17:29:52.307Z"
+    }
+  ],
+  "mostRecentDeclarationId": 7918,
+  "content": [
+    {
+      "declarationId": 7918,
+      "fields": [
+        {
+          "uuid": "b8de313d-cc0d-445d-b211-368794d7a2df",
+          "label": "Exercício de funções em regime de exclusividade",
+          "type": "RadioBtn",
+          "value": "0"
+        },
+        {
+          "uuid": "54854c64-5845-40bb-a536-8c03da55420a",
+          "label": "Sexo",
+          "type": "RadioBtn",
+          "value": "M"
+        },
+        {
+          "uuid": "a5bf96eb-8af0-4c05-bb76-a15f57f8490d",
+          "label": "Naturalidade",
+          "type": "Text",
+          "value": "Ribeira Seca"
+        },
+        {
+          "uuid": "25fa81a1-70d2-4fca-8292-4717ba2e8cdb",
+          "label": "Data nascimento",
+          "type": "DatePicker",
+          "value": "1986-11-08T00:00:00"
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826211",
+          "label": "Estado Civil",
+          "type": "Multiselect",
+          "value": 1
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826212",
+          "label": "Regime de Bens",
+          "type": "Multiselect",
+          "value": 1
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826213",
+          "label": "Nome do cônjuge ou unido/a de facto",
+          "type": "Text",
+          "value": "Júlia Sousa Pedro Medeiros"
+        },
+        {
+          "uuid": "2b75bfd8-392e-49d7-866f-1353a5e765c3",
+          "label": "Concelho",
+          "type": "Text",
+          "value": "Ribeira Grande"
+        }
+      ],
+      "lists": [
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 0,
+          "cells": {
+            "col1": "Presidente da Direção",
+            "col2": "A Ponte Norte Cooperativa de Ensino e Desenvolvimento da Rib",
+            "col3": "Cooperativa de Ensino",
+            "col4": "Rua Nossa Senhora de Fátima, n,º 36, 9600-998 Rabo de Peixe",
+            "col5": "1",
+            "col6": "2021-11-12T17:28:00Z",
+            "col7": null,
+            "col8": null,
+            "col9": "513243305"
+          }
+        },
+        {
+          "templateUuid": "9b58c917-b14c-4eed-9b3c-40c3d99d45da",
+          "rowIndex": 0,
+          "cells": {
+            "col1": "CEmpA Centro Empresarial dos Açores, S.U., Lda.",
+            "col2": "Centro Empresarial",
+            "col3": "Rua do Mourato, 70A, 9600-224 Ribeira Seca RGR",
+            "col4": 10000000,
+            "col5": 1,
+            "col6": 2,
+            "col7": "513254374",
+            "col8": 1
+          }
+        },
+        {
+          "templateUuid": "9b58c917-b14c-4eed-9b3c-40c3d99d45da",
+          "rowIndex": 1,
+          "cells": {
+            "col1": "Letra Principal, Lda.",
+            "col2": "Transporte Rodoviário de Mercadorias",
+            "col3": "Rua do Mourato, 70A, 9600-224 Ribeira Seca RGR",
+            "col4": 3225000,
+            "col5": 0.25,
+            "col6": 2,
+            "col7": "515948454",
+            "col8": 1
+          }
+        }
+      ],
+      "hiddenByReason": {
+        "0": 303,
+        "1": 134,
+        "4": 15,
+        "5": 1
+      }
+    }
+  ],
+  "provenance": {
+    "sourceId": "entidade_transparencia",
+    "sourceUrl": "https://entidadetransparencia.pt/titularidades/holder-5869/declaracoes",
+    "fetchedAt": "2026-04-22T16:50:55.691Z",
+    "extractorVersion": "ept-declarations@0.2.0"
+  }
+}

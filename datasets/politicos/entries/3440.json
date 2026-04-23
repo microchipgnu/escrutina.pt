@@ -1,0 +1,94 @@
+{
+  "schemaVersion": 1,
+  "holderId": 3440,
+  "name": "João Afonso Almeida da Silva Luz",
+  "nif": "216339286",
+  "oppositionKeys": [],
+  "declarations": [
+    {
+      "declarationId": 4814,
+      "natureType": 1,
+      "natureTypeLabel": "Inicial",
+      "year": 2025,
+      "startDate": "2025-02-03T15:18:00.000Z",
+      "endDate": null,
+      "entity": "SIMARSUL - Saneamento da Península de Setúbal, S.A.",
+      "board": "Conselho de Administração",
+      "role": "Vogal",
+      "deliveryDate": "2025-03-23T16:10:38.053Z"
+    }
+  ],
+  "mostRecentDeclarationId": 4814,
+  "content": [
+    {
+      "declarationId": 4814,
+      "fields": [
+        {
+          "uuid": "b8de313d-cc0d-445d-b211-368794d7a2df",
+          "label": "Exercício de funções em regime de exclusividade",
+          "type": "RadioBtn",
+          "value": "1"
+        },
+        {
+          "uuid": "54854c64-5845-40bb-a536-8c03da55420a",
+          "label": "Sexo",
+          "type": "RadioBtn",
+          "value": "M"
+        },
+        {
+          "uuid": "a5bf96eb-8af0-4c05-bb76-a15f57f8490d",
+          "label": "Naturalidade",
+          "type": "Text",
+          "value": "Portuguesa"
+        },
+        {
+          "uuid": "25fa81a1-70d2-4fca-8292-4717ba2e8cdb",
+          "label": "Data nascimento",
+          "type": "DatePicker",
+          "value": "1977-09-23T00:00:00"
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826211",
+          "label": "Estado Civil",
+          "type": "Multiselect",
+          "value": 0
+        },
+        {
+          "uuid": "2b75bfd8-392e-49d7-866f-1353a5e765c3",
+          "label": "Concelho",
+          "type": "Text",
+          "value": "SETUBAL"
+        }
+      ],
+      "lists": [
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 0,
+          "cells": {
+            "col1": "Vogal Executivo Conselho Administração",
+            "col2": "SIMARSUL",
+            "col3": "Saneamento Águas Residuais",
+            "col4": "ETAR Quinta do Conde, Sesimbra",
+            "col5": "1",
+            "col6": "2021-03-12T00:00:00Z",
+            "col7": null,
+            "col8": "false",
+            "col9": "514385901"
+          }
+        }
+      ],
+      "hiddenByReason": {
+        "0": 234,
+        "1": 104,
+        "4": 12,
+        "5": 1
+      }
+    }
+  ],
+  "provenance": {
+    "sourceId": "entidade_transparencia",
+    "sourceUrl": "https://entidadetransparencia.pt/titularidades/holder-3440/declaracoes",
+    "fetchedAt": "2026-04-22T16:48:58.416Z",
+    "extractorVersion": "ept-declarations@0.2.0"
+  }
+}

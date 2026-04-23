@@ -1,0 +1,94 @@
+{
+  "schemaVersion": 1,
+  "holderId": 3913,
+  "name": "José Manuel Matias Salgueiro",
+  "nif": "185795129",
+  "oppositionKeys": [],
+  "declarations": [
+    {
+      "declarationId": 8309,
+      "natureType": 32,
+      "natureTypeLabel": "ReElection",
+      "year": 2025,
+      "startDate": "2025-10-27T14:39:00.000Z",
+      "endDate": null,
+      "entity": "Junta de Freguesia de Tolosa",
+      "board": "Junta de Freguesia",
+      "role": "Presidente",
+      "deliveryDate": "2025-11-24T15:01:19.323Z"
+    }
+  ],
+  "mostRecentDeclarationId": 8309,
+  "content": [
+    {
+      "declarationId": 8309,
+      "fields": [
+        {
+          "uuid": "b8de313d-cc0d-445d-b211-368794d7a2df",
+          "label": "Exercício de funções em regime de exclusividade",
+          "type": "RadioBtn",
+          "value": "0"
+        },
+        {
+          "uuid": "54854c64-5845-40bb-a536-8c03da55420a",
+          "label": "Sexo",
+          "type": "RadioBtn",
+          "value": "M"
+        },
+        {
+          "uuid": "a5bf96eb-8af0-4c05-bb76-a15f57f8490d",
+          "label": "Naturalidade",
+          "type": "Text",
+          "value": "Tolosa"
+        },
+        {
+          "uuid": "25fa81a1-70d2-4fca-8292-4717ba2e8cdb",
+          "label": "Data nascimento",
+          "type": "DatePicker",
+          "value": "1968-06-04T00:00:00"
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826211",
+          "label": "Estado Civil",
+          "type": "Multiselect",
+          "value": 2
+        },
+        {
+          "uuid": "2b75bfd8-392e-49d7-866f-1353a5e765c3",
+          "label": "Concelho",
+          "type": "Text",
+          "value": "NISA"
+        }
+      ],
+      "lists": [
+        {
+          "templateUuid": "62fb0107-a68d-4ba2-822b-bc8adc54369b",
+          "rowIndex": 0,
+          "cells": {
+            "col1": "AJUDAS DE CUSTO",
+            "col2": "MUNICIPIO DE NISA",
+            "col3": "MUNICIPIO",
+            "col4": "AJUDAS DE CUSTOS",
+            "col5": "2024-01-01T00:00:00Z",
+            "col6": "506612287",
+            "col7": "2024-12-31T15:03:00Z",
+            "col8": 0,
+            "col9": null
+          }
+        }
+      ],
+      "hiddenByReason": {
+        "0": 236,
+        "1": 100,
+        "4": 12,
+        "5": 1
+      }
+    }
+  ],
+  "provenance": {
+    "sourceId": "entidade_transparencia",
+    "sourceUrl": "https://entidadetransparencia.pt/titularidades/holder-3913/declaracoes",
+    "fetchedAt": "2026-04-22T16:55:28.641Z",
+    "extractorVersion": "ept-declarations@0.2.0"
+  }
+}

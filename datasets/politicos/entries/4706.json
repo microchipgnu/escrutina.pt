@@ -1,0 +1,127 @@
+{
+  "schemaVersion": 1,
+  "holderId": 4706,
+  "name": "António José Fernandes Ribeiro",
+  "nif": "175851069",
+  "oppositionKeys": [],
+  "declarations": [
+    {
+      "declarationId": 10718,
+      "natureType": 1,
+      "natureTypeLabel": "Inicial",
+      "year": 2025,
+      "startDate": "2025-11-03T17:21:00.000Z",
+      "endDate": null,
+      "entity": "Câmara Municipal de Miranda do Douro",
+      "board": "Câmara Municipal",
+      "role": "Vereador",
+      "deliveryDate": "2025-12-26T18:46:45.380Z"
+    }
+  ],
+  "mostRecentDeclarationId": 10718,
+  "content": [
+    {
+      "declarationId": 10718,
+      "fields": [
+        {
+          "uuid": "d34723dc-dc8f-4515-abc3-eb2a16d58ed1",
+          "label": "Outro Titular",
+          "type": "Text",
+          "value": "ANTÓNIO JOSÉ FERNANDES RIBEIRO"
+        },
+        {
+          "uuid": "b8de313d-cc0d-445d-b211-368794d7a2df",
+          "label": "Exercício de funções em regime de exclusividade",
+          "type": "RadioBtn",
+          "value": "0"
+        },
+        {
+          "uuid": "54854c64-5845-40bb-a536-8c03da55420a",
+          "label": "Sexo",
+          "type": "RadioBtn",
+          "value": "M"
+        },
+        {
+          "uuid": "a5bf96eb-8af0-4c05-bb76-a15f57f8490d",
+          "label": "Naturalidade",
+          "type": "Text",
+          "value": "MIRANDA DO DOURO"
+        },
+        {
+          "uuid": "25fa81a1-70d2-4fca-8292-4717ba2e8cdb",
+          "label": "Data nascimento",
+          "type": "DatePicker",
+          "value": "1973-04-29T00:00:00"
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826211",
+          "label": "Estado Civil",
+          "type": "Multiselect",
+          "value": 1
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826212",
+          "label": "Regime de Bens",
+          "type": "Multiselect",
+          "value": 2
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826213",
+          "label": "Nome do cônjuge ou unido/a de facto",
+          "type": "Text",
+          "value": "ROSA MARIA REGO RIBEIRO"
+        },
+        {
+          "uuid": "2b75bfd8-392e-49d7-866f-1353a5e765c3",
+          "label": "Concelho",
+          "type": "Text",
+          "value": "MIRANDA DO DOURO"
+        }
+      ],
+      "lists": [
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 0,
+          "cells": {
+            "col1": "Presidente da Junta",
+            "col2": "Junta de Freguesia da Póvoa",
+            "col3": "Junta de Freguesia",
+            "col4": "Póvoa",
+            "col5": "1",
+            "col6": "2021-10-20T17:35:00Z",
+            "col7": "2025-10-26T18:35:00Z",
+            "col8": null,
+            "col9": "508680948"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 1,
+          "cells": {
+            "col1": "sócio gerente",
+            "col2": "Excelente Miragem Lda",
+            "col3": "Empresarial",
+            "col4": "Rua da Rodeirinha nº2 Sendim ",
+            "col5": "0",
+            "col6": "2024-07-10T17:40:00Z",
+            "col7": "2025-10-29T18:41:00Z",
+            "col8": null,
+            "col9": "518264637"
+          }
+        }
+      ],
+      "hiddenByReason": {
+        "0": 268,
+        "1": 127,
+        "4": 13,
+        "5": 1
+      }
+    }
+  ],
+  "provenance": {
+    "sourceId": "entidade_transparencia",
+    "sourceUrl": "https://entidadetransparencia.pt/titularidades/holder-4706/declaracoes",
+    "fetchedAt": "2026-04-22T16:33:38.803Z",
+    "extractorVersion": "ept-declarations@0.2.0"
+  }
+}

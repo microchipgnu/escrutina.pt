@@ -1,0 +1,147 @@
+{
+  "schemaVersion": 1,
+  "holderId": 4080,
+  "name": "Armindo António Olmo",
+  "nif": "167515225",
+  "oppositionKeys": [],
+  "declarations": [
+    {
+      "declarationId": 7570,
+      "natureType": 4,
+      "natureTypeLabel": "Cessação",
+      "year": 2025,
+      "startDate": "2021-09-26T23:00:00.000Z",
+      "endDate": "2025-10-26T20:43:00.000Z",
+      "entity": "Junta de Freguesia de Seixo de Manhoses",
+      "board": "Junta de Freguesia",
+      "role": "Presidente",
+      "deliveryDate": "2025-11-06T20:52:48.857Z"
+    }
+  ],
+  "mostRecentDeclarationId": 7570,
+  "content": [
+    {
+      "declarationId": 7570,
+      "fields": [
+        {
+          "uuid": "b8de313d-cc0d-445d-b211-368794d7a2df",
+          "label": "Exercício de funções em regime de exclusividade",
+          "type": "RadioBtn",
+          "value": "0"
+        },
+        {
+          "uuid": "54854c64-5845-40bb-a536-8c03da55420a",
+          "label": "Sexo",
+          "type": "RadioBtn",
+          "value": "M"
+        },
+        {
+          "uuid": "a5bf96eb-8af0-4c05-bb76-a15f57f8490d",
+          "label": "Naturalidade",
+          "type": "Text",
+          "value": "seixo de manhoses"
+        },
+        {
+          "uuid": "25fa81a1-70d2-4fca-8292-4717ba2e8cdb",
+          "label": "Data nascimento",
+          "type": "DatePicker",
+          "value": "1956-08-16T00:00:00"
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826211",
+          "label": "Estado Civil",
+          "type": "Multiselect",
+          "value": 1
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826212",
+          "label": "Regime de Bens",
+          "type": "Multiselect",
+          "value": 0
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826213",
+          "label": "Nome do cônjuge ou unido/a de facto",
+          "type": "Text",
+          "value": "MARIA ALICE TRIGO MEIRELES OLMO"
+        },
+        {
+          "uuid": "2b75bfd8-392e-49d7-866f-1353a5e765c3",
+          "label": "Concelho",
+          "type": "Text",
+          "value": "VILA FLOR"
+        }
+      ],
+      "lists": [
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 0,
+          "cells": {
+            "col1": "PRESIDENTE",
+            "col2": "JUNTADE FREGUESIA DE SEIXO DE MANHOSES",
+            "col3": "SEIXO DE MANHOSES",
+            "col4": "RUA PRINCIPAL",
+            "col5": "1",
+            "col6": "2021-09-26T23:00:00Z",
+            "col7": "2025-10-26T20:48:00Z",
+            "col8": null,
+            "col9": "509006027"
+          }
+        },
+        {
+          "templateUuid": "62fb0107-a68d-4ba2-822b-bc8adc54369b",
+          "rowIndex": 0,
+          "cells": {
+            "col1": "MEIO TEMPO",
+            "col2": "JUNTA DE FREGUESIA DE SEIXO DE MANHOSES",
+            "col3": "SEIXO FE MANHOSES",
+            "col4": "RUA PRINCIPAL",
+            "col5": "2021-09-26T23:00:00Z",
+            "col6": "609006027",
+            "col7": "2025-10-26T17:40:00Z",
+            "col8": 0,
+            "col9": null
+          }
+        },
+        {
+          "templateUuid": "b1f8c095-fe0c-4bb3-b493-902dc0c31232",
+          "rowIndex": 0,
+          "cells": {
+            "col1": "SECRETARIADO",
+            "col2": "JUNTA DE FREGUESIA DE SEIXO DE MANHOSES",
+            "col3": "SEIXO DE MANHOSES",
+            "col4": "RUA PRINCIPAL",
+            "col5": "2021-09-26T23:00:00Z",
+            "col6": "509006027",
+            "col7": "2025-10-26T17:42:00Z",
+            "col8": "false"
+          }
+        },
+        {
+          "templateUuid": "fd85f91f-2803-41bc-b315-ede3a4a66d4e",
+          "rowIndex": 0,
+          "cells": {
+            "col1": 6,
+            "col2": null,
+            "col3": null,
+            "col4": null,
+            "col5": "Outra situação",
+            "col6": "false"
+          }
+        }
+      ],
+      "hiddenByReason": {
+        "0": 200,
+        "1": 82,
+        "4": 10,
+        "5": 1
+      }
+    }
+  ],
+  "provenance": {
+    "sourceId": "entidade_transparencia",
+    "sourceUrl": "https://entidadetransparencia.pt/titularidades/holder-4080/declaracoes",
+    "fetchedAt": "2026-04-22T16:34:52.801Z",
+    "extractorVersion": "ept-declarations@0.2.0"
+  }
+}

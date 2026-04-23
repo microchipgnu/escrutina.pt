@@ -1,0 +1,115 @@
+{
+  "schemaVersion": 1,
+  "holderId": 5402,
+  "name": "Ana Margarida Ribeiro Correia de Oliveira",
+  "nif": "213878275",
+  "oppositionKeys": [],
+  "declarations": [
+    {
+      "declarationId": 2666,
+      "natureType": 1,
+      "natureTypeLabel": "Inicial",
+      "year": 2024,
+      "startDate": "2024-06-25T18:23:00.000Z",
+      "endDate": "2027-06-24T19:56:00.000Z",
+      "entity": "Direção Executiva do Serviço Nacional de Saúde, I. P.",
+      "board": "Conselho de Gestão",
+      "role": "Membro do Conselho de Gestão",
+      "deliveryDate": "2024-10-06T20:58:20.623Z"
+    }
+  ],
+  "mostRecentDeclarationId": 2666,
+  "content": [
+    {
+      "declarationId": 2666,
+      "fields": [
+        {
+          "uuid": "6a4b3e2d-c82c-49f8-a1c0-5ad86ddb0d67",
+          "label": "Outro Cargo/Função",
+          "type": "Text",
+          "value": "Conselho de Gestão"
+        },
+        {
+          "uuid": "d34723dc-dc8f-4515-abc3-eb2a16d58ed1",
+          "label": "Outro Titular",
+          "type": "Text",
+          "value": "Ana Margarida Ribeiro Correia de Oliveira"
+        },
+        {
+          "uuid": "b8de313d-cc0d-445d-b211-368794d7a2df",
+          "label": "Exercício de funções em regime de exclusividade",
+          "type": "RadioBtn",
+          "value": "1"
+        },
+        {
+          "uuid": "54854c64-5845-40bb-a536-8c03da55420a",
+          "label": "Sexo",
+          "type": "RadioBtn",
+          "value": "F"
+        },
+        {
+          "uuid": "a5bf96eb-8af0-4c05-bb76-a15f57f8490d",
+          "label": "Naturalidade",
+          "type": "Text",
+          "value": "Porto"
+        },
+        {
+          "uuid": "25fa81a1-70d2-4fca-8292-4717ba2e8cdb",
+          "label": "Data nascimento",
+          "type": "DatePicker",
+          "value": "1979-05-05T00:00:00"
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826211",
+          "label": "Estado Civil",
+          "type": "Multiselect",
+          "value": 1
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826212",
+          "label": "Regime de Bens",
+          "type": "Multiselect",
+          "value": 0
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826213",
+          "label": "Nome do cônjuge ou unido/a de facto",
+          "type": "Text",
+          "value": "Ernesto Alexandre Fernandes Correia de Oliveira"
+        },
+        {
+          "uuid": "2b75bfd8-392e-49d7-866f-1353a5e765c3",
+          "label": "Concelho",
+          "type": "Text",
+          "value": "Porto"
+        }
+      ],
+      "lists": [
+        {
+          "templateUuid": "fd85f91f-2803-41bc-b315-ede3a4a66d4e",
+          "rowIndex": 0,
+          "cells": {
+            "col1": 6,
+            "col2": "2024-07-07T19:55:00Z",
+            "col3": null,
+            "col4": "Conjugue - participação de 10% (10 000 euros) na Sociedade Simões e Bessa Lda. ",
+            "col5": "Outra situação"
+          }
+        }
+      ],
+      "hiddenByReason": {
+        "0": 216,
+        "1": 92,
+        "3": 45,
+        "4": 10,
+        "5": 1
+      }
+    }
+  ],
+  "provenance": {
+    "sourceId": "entidade_transparencia",
+    "sourceUrl": "https://entidadetransparencia.pt/titularidades/holder-5402/declaracoes",
+    "fetchedAt": "2026-04-22T16:30:15.901Z",
+    "extractorVersion": "ept-declarations@0.2.0"
+  }
+}

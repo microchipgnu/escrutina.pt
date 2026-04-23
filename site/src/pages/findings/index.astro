@@ -1,0 +1,83 @@
+---
+import Base from "../../layouts/Base.astro";
+import { listFindings, formatEUR } from "../../lib/data";
+
+const findings = listFindings();
+---
+
+<Base
+  title="Casos"
+  description="Casos documentados de sobreposição entre interesses declarados e contratos públicos."
+  wide={true}
+>
+  <section data-reveal>
+    <p class="eyebrow">Registo</p>
+    <h1>Casos documentados</h1>
+    <p class="lede">
+      {findings.length} cruzamentos entre interesses declarados por titulares
+      e contratos públicos. Cada caso é factual: a linguagem é descritiva,
+      as fontes são diretas.
+    </p>
+  </section>
+
+  <section data-reveal>
+    {findings.length === 0 ? (
+      <p class="muted">Sem casos ainda.</p>
+    ) : (
+      <div class="bento" style="grid-template-columns: repeat(2, 1fr);">
+        {findings.map((f) => (
+          <a
+            href={`/findings/${f.findingId}`}
+            class="card plain"
+            data-reveal
+            style="text-decoration:none; color:inherit; display:flex; flex-direction:column; justify-content:space-between; min-height:170px;"
+          >
+            <div>
+              {f.hasParliamentary && (
+                <div style="display:flex; gap:0.35rem; flex-wrap:wrap; margin-bottom:0.75rem;">
+                  <span class="pill deputy">
+                    deputado · {f.parliamentaryParties.join("/")}
+                  </span>
+                </div>
+              )}
+              {f.headline ? (
+                <div style="font-family: var(--font-serif); font-size: 1.2rem; line-height:1.25; letter-spacing:-0.02em; color: var(--fg); margin-bottom:0.5rem;">
+                  {f.headline}
+                </div>
+              ) : (
+                <div style="font-family: var(--font-serif); font-size: 1.25rem; line-height:1.2; letter-spacing:-0.02em; color: var(--fg); margin-bottom:0.35rem;">
+                  {f.politicoName}
+                </div>
+              )}
+              <div class="small muted">
+                {f.headline ? (
+                  <>{f.politicoName} · {f.companyNames[0] ?? f.companyNif}</>
+                ) : (
+                  f.companyNames[0] ?? f.companyNif
+                )}
+              </div>
+            </div>
+            <div style="display:flex; justify-content:space-between; align-items:baseline; margin-top:1.25rem; padding-top:0.85rem; border-top:1px solid var(--border);">
+              <span class="mono tiny" style="color: var(--fg-muted); letter-spacing:0.06em;">
+                {f.yearRange ? `${f.yearRange[0]}–${f.yearRange[1]}` : "—"} · {f.supplierCount} contratos
+              </span>
+              <span class="mono" style="font-weight:500; color: var(--fg);">
+                {formatEUR(f.supplierValueEUR)}
+              </span>
+            </div>
+          </a>
+        ))}
+      </div>
+    )}
+  </section>
+
+  <section data-reveal>
+    <blockquote class="disclaimer">
+      <p>
+        Cada caso é um documento factual baseado em dados públicos oficiais.
+        A existência de sobreposição entre factos declarados e contratos
+        celebrados não constitui uma acusação de ilegalidade.
+      </p>
+    </blockquote>
+  </section>
+</Base>

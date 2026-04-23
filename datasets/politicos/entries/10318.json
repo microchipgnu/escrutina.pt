@@ -1,0 +1,97 @@
+{
+  "schemaVersion": 1,
+  "holderId": 10318,
+  "name": "Tiago Alexandre Miguel Rodrigues",
+  "nif": "216105935",
+  "oppositionKeys": [],
+  "declarations": [
+    {
+      "declarationId": 12532,
+      "natureType": 1,
+      "natureTypeLabel": "Inicial",
+      "year": 2026,
+      "startDate": "2025-10-24T18:11:00.000Z",
+      "endDate": null,
+      "entity": "Câmara Municipal de Angra do Heroísmo",
+      "board": "Câmara Municipal",
+      "role": "Vereador",
+      "deliveryDate": "2026-01-22T19:31:44.863Z"
+    }
+  ],
+  "mostRecentDeclarationId": 12532,
+  "content": [
+    {
+      "declarationId": 12532,
+      "fields": [
+        {
+          "uuid": "d34723dc-dc8f-4515-abc3-eb2a16d58ed1",
+          "label": "Outro Titular",
+          "type": "Text",
+          "value": "Tiago Alexandre Miguel Rodrigues"
+        },
+        {
+          "uuid": "b8de313d-cc0d-445d-b211-368794d7a2df",
+          "label": "Exercício de funções em regime de exclusividade",
+          "type": "RadioBtn",
+          "value": "0"
+        },
+        {
+          "uuid": "54854c64-5845-40bb-a536-8c03da55420a",
+          "label": "Sexo",
+          "type": "RadioBtn",
+          "value": "M"
+        },
+        {
+          "uuid": "a5bf96eb-8af0-4c05-bb76-a15f57f8490d",
+          "label": "Naturalidade",
+          "type": "Text",
+          "value": "Portuguesa"
+        },
+        {
+          "uuid": "25fa81a1-70d2-4fca-8292-4717ba2e8cdb",
+          "label": "Data nascimento",
+          "type": "DatePicker",
+          "value": "1994-06-17T00:00:00"
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826211",
+          "label": "Estado Civil",
+          "type": "Multiselect",
+          "value": 0
+        },
+        {
+          "uuid": "2b75bfd8-392e-49d7-866f-1353a5e765c3",
+          "label": "Concelho",
+          "type": "Text",
+          "value": "Angra do Heroísmo"
+        }
+      ],
+      "lists": [
+        {
+          "templateUuid": "fd85f91f-2803-41bc-b315-ede3a4a66d4e",
+          "rowIndex": 0,
+          "cells": {
+            "col1": 6,
+            "col2": null,
+            "col3": null,
+            "col4": "Empresário em nome individual da \"Ancient Azores\", que faz visitas guiadas na ilha terceira. Não obtive rendimentos desta atividade, por se encontrar suspensa.",
+            "col5": "Outra situação",
+            "col6": "false"
+          }
+        }
+      ],
+      "hiddenByReason": {
+        "0": 200,
+        "1": 82,
+        "4": 10,
+        "5": 1
+      }
+    }
+  ],
+  "provenance": {
+    "sourceId": "entidade_transparencia",
+    "sourceUrl": "https://entidadetransparencia.pt/titularidades/holder-10318/declaracoes",
+    "fetchedAt": "2026-04-22T17:18:32.359Z",
+    "extractorVersion": "ept-declarations@0.2.0"
+  }
+}

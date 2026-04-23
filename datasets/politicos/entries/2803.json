@@ -1,0 +1,118 @@
+{
+  "schemaVersion": 1,
+  "holderId": 2803,
+  "name": "João Carlos da Silva Simões",
+  "nif": "188958487",
+  "oppositionKeys": [],
+  "declarations": [
+    {
+      "declarationId": 10789,
+      "natureType": 4,
+      "natureTypeLabel": "Cessação",
+      "year": 2025,
+      "startDate": "2013-10-14T23:00:00.000Z",
+      "endDate": "2025-10-29T00:00:00.000Z",
+      "entity": "Junta de Freguesia de Alcoutim e Pereiro",
+      "board": "Presidente",
+      "role": "Presidente",
+      "deliveryDate": "2025-12-27T12:43:56.210Z"
+    }
+  ],
+  "mostRecentDeclarationId": 10789,
+  "content": [
+    {
+      "declarationId": 10789,
+      "fields": [
+        {
+          "uuid": "c83b94a9-5d7a-4061-a001-0c3522d2e533",
+          "label": "Outra Entidade",
+          "type": "Text",
+          "value": "UNIÃO DAS FREGUESIAS DE ALCOUTIM E PEREIRO"
+        },
+        {
+          "uuid": "d34723dc-dc8f-4515-abc3-eb2a16d58ed1",
+          "label": "Outro Titular",
+          "type": "Text",
+          "value": "JOAO CARLOS DA SILVA SIMÕES"
+        },
+        {
+          "uuid": "b8de313d-cc0d-445d-b211-368794d7a2df",
+          "label": "Exercício de funções em regime de exclusividade",
+          "type": "RadioBtn",
+          "value": "0"
+        },
+        {
+          "uuid": "54854c64-5845-40bb-a536-8c03da55420a",
+          "label": "Sexo",
+          "type": "RadioBtn",
+          "value": "M"
+        },
+        {
+          "uuid": "a5bf96eb-8af0-4c05-bb76-a15f57f8490d",
+          "label": "Naturalidade",
+          "type": "Text",
+          "value": "Lourenço Marques"
+        },
+        {
+          "uuid": "25fa81a1-70d2-4fca-8292-4717ba2e8cdb",
+          "label": "Data nascimento",
+          "type": "DatePicker",
+          "value": "1969-04-03T00:00:00"
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826211",
+          "label": "Estado Civil",
+          "type": "Multiselect",
+          "value": 1
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826212",
+          "label": "Regime de Bens",
+          "type": "Multiselect",
+          "value": 0
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826213",
+          "label": "Nome do cônjuge ou unido/a de facto",
+          "type": "Text",
+          "value": "ANA MARIA DIAS CAVACO SIMÕES"
+        },
+        {
+          "uuid": "2b75bfd8-392e-49d7-866f-1353a5e765c3",
+          "label": "Concelho",
+          "type": "Text",
+          "value": "Alcoutim"
+        }
+      ],
+      "lists": [
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 0,
+          "cells": {
+            "col1": "Presidente Conselho Fiscal",
+            "col2": "Associação social e recreativa de Balurcos",
+            "col3": "Associação sem fins lucrativos",
+            "col4": "Balurcos  -  Alcoutim",
+            "col5": "0",
+            "col6": "2014-01-10T00:00:00Z",
+            "col7": null,
+            "col8": null,
+            "col9": "504759213"
+          }
+        }
+      ],
+      "hiddenByReason": {
+        "0": 218,
+        "1": 102,
+        "4": 11,
+        "5": 1
+      }
+    }
+  ],
+  "provenance": {
+    "sourceId": "entidade_transparencia",
+    "sourceUrl": "https://entidadetransparencia.pt/titularidades/holder-2803/declaracoes",
+    "fetchedAt": "2026-04-22T16:49:15.846Z",
+    "extractorVersion": "ept-declarations@0.2.0"
+  }
+}

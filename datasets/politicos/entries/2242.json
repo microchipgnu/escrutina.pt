@@ -1,0 +1,109 @@
+{
+  "schemaVersion": 1,
+  "holderId": 2242,
+  "name": "Nélio Pestana Gouveia",
+  "nif": "229604331",
+  "oppositionKeys": [],
+  "declarations": [
+    {
+      "declarationId": 11072,
+      "natureType": 32,
+      "natureTypeLabel": "ReElection",
+      "year": 2025,
+      "startDate": "2025-11-02T12:51:00.000Z",
+      "endDate": null,
+      "entity": "Junta de Freguesia do Arco de São Jorge",
+      "board": "Junta de Freguesia",
+      "role": "Presidente",
+      "deliveryDate": "2025-12-29T15:31:41.237Z"
+    }
+  ],
+  "mostRecentDeclarationId": 11072,
+  "content": [
+    {
+      "declarationId": 11072,
+      "fields": [
+        {
+          "uuid": "b8de313d-cc0d-445d-b211-368794d7a2df",
+          "label": "Exercício de funções em regime de exclusividade",
+          "type": "RadioBtn",
+          "value": "0"
+        },
+        {
+          "uuid": "54854c64-5845-40bb-a536-8c03da55420a",
+          "label": "Sexo",
+          "type": "RadioBtn",
+          "value": "M"
+        },
+        {
+          "uuid": "a5bf96eb-8af0-4c05-bb76-a15f57f8490d",
+          "label": "Naturalidade",
+          "type": "Text",
+          "value": "Arco de São Jorge"
+        },
+        {
+          "uuid": "25fa81a1-70d2-4fca-8292-4717ba2e8cdb",
+          "label": "Data nascimento",
+          "type": "DatePicker",
+          "value": "1986-03-15T00:00:00"
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826211",
+          "label": "Estado Civil",
+          "type": "Multiselect",
+          "value": 0
+        },
+        {
+          "uuid": "2b75bfd8-392e-49d7-866f-1353a5e765c3",
+          "label": "Concelho",
+          "type": "Text",
+          "value": "Santana"
+        }
+      ],
+      "lists": [
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 0,
+          "cells": {
+            "col1": "Presidente da Direção",
+            "col2": "Associação Santana Cidade Solidária",
+            "col3": "IPSS",
+            "col4": "Santana",
+            "col5": "0",
+            "col6": "2022-05-31T12:04:00Z",
+            "col7": null,
+            "col8": null,
+            "col9": "511207360"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 1,
+          "cells": {
+            "col1": "Presidente da Direção",
+            "col2": "Clube Desportivo do Arco de São Jorge",
+            "col3": "Associação sem fins lucrativos",
+            "col4": "Arco de São Jorge",
+            "col5": "0",
+            "col6": "2014-01-31T13:06:00Z",
+            "col7": null,
+            "col8": null,
+            "col9": "511103646"
+          }
+        }
+      ],
+      "hiddenByReason": {
+        "0": 298,
+        "1": 131,
+        "4": 17,
+        "5": 1
+      }
+    }
+  ],
+  "provenance": {
+    "sourceId": "entidade_transparencia",
+    "sourceUrl": "https://entidadetransparencia.pt/titularidades/holder-2242/declaracoes",
+    "fetchedAt": "2026-04-22T17:06:11.932Z",
+    "extractorVersion": "ept-declarations@0.2.0"
+  }
+}

@@ -1,0 +1,124 @@
+{
+  "schemaVersion": 1,
+  "holderId": 3297,
+  "name": "Ângela Maria da Silva de Almeida Miranda",
+  "nif": "200375717",
+  "oppositionKeys": [],
+  "declarations": [
+    {
+      "declarationId": 4200,
+      "natureType": 8,
+      "natureTypeLabel": "Final",
+      "year": 2025,
+      "startDate": "2017-10-13T23:00:00.000Z",
+      "endDate": "2021-10-14T23:00:00.000Z",
+      "entity": "Câmara Municipal de Matosinhos",
+      "board": "Câmara Municipal",
+      "role": "Vereador",
+      "deliveryDate": "2025-01-03T15:11:35.713Z"
+    }
+  ],
+  "mostRecentDeclarationId": 4200,
+  "content": [
+    {
+      "declarationId": 4200,
+      "fields": [
+        {
+          "uuid": "d34723dc-dc8f-4515-abc3-eb2a16d58ed1",
+          "label": "Outro Titular",
+          "type": "Text",
+          "value": "ÂNGELA MARIA DA SILVA DE ALMEIDA MIRANDA"
+        },
+        {
+          "uuid": "b8de313d-cc0d-445d-b211-368794d7a2df",
+          "label": "Exercício de funções em regime de exclusividade",
+          "type": "RadioBtn",
+          "value": "0"
+        },
+        {
+          "uuid": "54854c64-5845-40bb-a536-8c03da55420a",
+          "label": "Sexo",
+          "type": "RadioBtn",
+          "value": "F"
+        },
+        {
+          "uuid": "a5bf96eb-8af0-4c05-bb76-a15f57f8490d",
+          "label": "Naturalidade",
+          "type": "Text",
+          "value": "Portuguesa"
+        },
+        {
+          "uuid": "25fa81a1-70d2-4fca-8292-4717ba2e8cdb",
+          "label": "Data nascimento",
+          "type": "DatePicker",
+          "value": "1971-07-30T00:00:00"
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826211",
+          "label": "Estado Civil",
+          "type": "Multiselect",
+          "value": 2
+        },
+        {
+          "uuid": "2b75bfd8-392e-49d7-866f-1353a5e765c3",
+          "label": "Concelho",
+          "type": "Text",
+          "value": "Matosinhos"
+        }
+      ],
+      "lists": [
+        {
+          "templateUuid": "70fdd906-58d5-4682-967d-90ae90805436",
+          "rowIndex": 0,
+          "cells": {
+            "col4": 1,
+            "col17": null
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 0,
+          "cells": {
+            "col1": "Vogal do Conselho de Administração",
+            "col2": "Unidade Local de Saúde de Matosinhos",
+            "col3": "Saúde",
+            "col4": "Matosinhos",
+            "col5": "1",
+            "col6": "2022-07-07T23:00:00Z",
+            "col7": null,
+            "col8": "false",
+            "col9": "506361390"
+          }
+        },
+        {
+          "templateUuid": "62fb0107-a68d-4ba2-822b-bc8adc54369b",
+          "rowIndex": 0,
+          "cells": {
+            "col1": "Senhas de presença",
+            "col2": "Municipio de Matosinhos",
+            "col3": "Politica",
+            "col4": "Membro da Assembleia Municipal",
+            "col5": "2021-10-15T23:00:00Z",
+            "col6": "501305912",
+            "col7": "2025-10-14T23:00:00Z",
+            "col8": 0,
+            "col9": null
+          }
+        }
+      ],
+      "hiddenByReason": {
+        "0": 264,
+        "1": 90,
+        "3": 9,
+        "4": 11,
+        "5": 1
+      }
+    }
+  ],
+  "provenance": {
+    "sourceId": "entidade_transparencia",
+    "sourceUrl": "https://entidadetransparencia.pt/titularidades/holder-3297/declaracoes",
+    "fetchedAt": "2026-04-22T16:32:08.028Z",
+    "extractorVersion": "ept-declarations@0.2.0"
+  }
+}

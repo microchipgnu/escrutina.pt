@@ -1,0 +1,115 @@
+{
+  "schemaVersion": 1,
+  "holderId": 11168,
+  "name": "Arlindo Francisco Monteiro Rodrigues",
+  "nif": "195380584",
+  "oppositionKeys": [],
+  "declarations": [
+    {
+      "declarationId": 10296,
+      "natureType": 1,
+      "natureTypeLabel": "Inicial",
+      "year": 2025,
+      "startDate": "2025-11-01T19:29:00.000Z",
+      "endDate": "2026-01-01T10:34:00.000Z",
+      "entity": "Junta de Freguesia de Sobradelo da Goma",
+      "board": "Junta de Freguesia",
+      "role": "Presidente",
+      "deliveryDate": "2025-12-23T10:42:22.293Z"
+    }
+  ],
+  "mostRecentDeclarationId": 10296,
+  "content": [
+    {
+      "declarationId": 10296,
+      "fields": [
+        {
+          "uuid": "d34723dc-dc8f-4515-abc3-eb2a16d58ed1",
+          "label": "Outro Titular",
+          "type": "Text",
+          "value": "arlindo francisco monteiro Rodrigues"
+        },
+        {
+          "uuid": "b8de313d-cc0d-445d-b211-368794d7a2df",
+          "label": "Exercício de funções em regime de exclusividade",
+          "type": "RadioBtn",
+          "value": "0"
+        },
+        {
+          "uuid": "54854c64-5845-40bb-a536-8c03da55420a",
+          "label": "Sexo",
+          "type": "RadioBtn",
+          "value": "M"
+        },
+        {
+          "uuid": "a5bf96eb-8af0-4c05-bb76-a15f57f8490d",
+          "label": "Naturalidade",
+          "type": "Text",
+          "value": "Sobradelo da Goma"
+        },
+        {
+          "uuid": "25fa81a1-70d2-4fca-8292-4717ba2e8cdb",
+          "label": "Data nascimento",
+          "type": "DatePicker",
+          "value": "1967-09-24T00:00:00"
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826211",
+          "label": "Estado Civil",
+          "type": "Multiselect",
+          "value": 5
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826213",
+          "label": "Nome do cônjuge ou unido/a de facto",
+          "type": "Text",
+          "value": "maria elsa carneiro da silva rodrigues"
+        },
+        {
+          "uuid": "2b75bfd8-392e-49d7-866f-1353a5e765c3",
+          "label": "Concelho",
+          "type": "Text",
+          "value": "POVOA DE LANHOSO"
+        }
+      ],
+      "lists": [
+        {
+          "templateUuid": "70fdd906-58d5-4682-967d-90ae90805436",
+          "rowIndex": 0,
+          "cells": {
+            "col4": 0.5,
+            "col17": null,
+            "col18": null,
+            "col19": null
+          }
+        },
+        {
+          "templateUuid": "9b58c917-b14c-4eed-9b3c-40c3d99d45da",
+          "rowIndex": 0,
+          "cells": {
+            "col1": "oficina do ouro a & l, lda",
+            "col2": "portugal",
+            "col3": "sobradelo da goma",
+            "col4": 935246,
+            "col5": 0.5,
+            "col6": 2,
+            "col7": "503651222",
+            "col8": 2
+          }
+        }
+      ],
+      "hiddenByReason": {
+        "0": 256,
+        "1": 154,
+        "4": 10,
+        "5": 1
+      }
+    }
+  ],
+  "provenance": {
+    "sourceId": "entidade_transparencia",
+    "sourceUrl": "https://entidadetransparencia.pt/titularidades/holder-11168/declaracoes",
+    "fetchedAt": "2026-04-22T16:34:43.137Z",
+    "extractorVersion": "ept-declarations@0.2.0"
+  }
+}

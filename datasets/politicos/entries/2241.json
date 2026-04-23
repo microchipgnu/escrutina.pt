@@ -1,0 +1,166 @@
+{
+  "schemaVersion": 1,
+  "holderId": 2241,
+  "name": "João Gomes Luís",
+  "nif": "195677994",
+  "oppositionKeys": [],
+  "declarations": [
+    {
+      "declarationId": 11353,
+      "natureType": 32,
+      "natureTypeLabel": "ReElection",
+      "year": 2025,
+      "startDate": "2025-10-30T15:09:00.000Z",
+      "endDate": null,
+      "entity": "Junta de Freguesia da Ilha (Santana)",
+      "board": "Junta de Freguesia",
+      "role": "Presidente",
+      "deliveryDate": "2025-12-30T15:22:02.510Z"
+    }
+  ],
+  "mostRecentDeclarationId": 11353,
+  "content": [
+    {
+      "declarationId": 11353,
+      "fields": [
+        {
+          "uuid": "22cdd43f-aebd-43c1-8b47-0eafedb644c8",
+          "label": "Outro Órgão",
+          "type": "Text",
+          "value": "Presidente"
+        },
+        {
+          "uuid": "b8de313d-cc0d-445d-b211-368794d7a2df",
+          "label": "Exercício de funções em regime de exclusividade",
+          "type": "RadioBtn",
+          "value": "0"
+        },
+        {
+          "uuid": "54854c64-5845-40bb-a536-8c03da55420a",
+          "label": "Sexo",
+          "type": "RadioBtn",
+          "value": "M"
+        },
+        {
+          "uuid": "a5bf96eb-8af0-4c05-bb76-a15f57f8490d",
+          "label": "Naturalidade",
+          "type": "Text",
+          "value": "São Jorge Santana"
+        },
+        {
+          "uuid": "25fa81a1-70d2-4fca-8292-4717ba2e8cdb",
+          "label": "Data nascimento",
+          "type": "DatePicker",
+          "value": "1968-11-27T00:00:00"
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826211",
+          "label": "Estado Civil",
+          "type": "Multiselect",
+          "value": 1
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826212",
+          "label": "Regime de Bens",
+          "type": "Multiselect",
+          "value": 0
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826213",
+          "label": "Nome do cônjuge ou unido/a de facto",
+          "type": "Text",
+          "value": "Lina da Silva Mendonça Luís"
+        },
+        {
+          "uuid": "2b75bfd8-392e-49d7-866f-1353a5e765c3",
+          "label": "Concelho",
+          "type": "Text",
+          "value": "Santana"
+        }
+      ],
+      "lists": [
+        {
+          "templateUuid": "70fdd906-58d5-4682-967d-90ae90805436",
+          "rowIndex": 0,
+          "cells": {
+            "col4": 1,
+            "col17": null,
+            "col18": null,
+            "col19": null
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 0,
+          "cells": {
+            "col1": "Presidente",
+            "col2": "Junta de Freguesia da Ilha",
+            "col3": "Entidade Publica",
+            "col4": "Estrada Engenheiro Vieira n 219/2A",
+            "col5": "1",
+            "col6": "2025-10-30T15:07:00Z",
+            "col7": null,
+            "col8": null,
+            "col9": "511236638"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 1,
+          "cells": {
+            "col1": "Sócio Gerente",
+            "col2": "Ajuizadabelha Unipessoal Lda",
+            "col3": "Transporte de passageiros Taxi",
+            "col4": "Vereda da Achada do Marques nº 16",
+            "col5": "1",
+            "col6": "2023-03-07T00:00:00Z",
+            "col7": null,
+            "col8": null,
+            "col9": "517405849"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 2,
+          "cells": {
+            "col1": "Deputado Municipal",
+            "col2": "Municipio de Santana",
+            "col3": "entidade publica",
+            "col4": "Av Manuel Marques da Trindade",
+            "col5": "0",
+            "col6": "2025-10-31T15:16:00Z",
+            "col7": null,
+            "col8": null,
+            "col9": "511239980"
+          }
+        },
+        {
+          "templateUuid": "9b58c917-b14c-4eed-9b3c-40c3d99d45da",
+          "rowIndex": 0,
+          "cells": {
+            "col1": "Ajuizadabelha Unipessoal Lda.",
+            "col2": "Transporte de passageiros -Taxi",
+            "col3": "Vereda da Achada do Marques n 16",
+            "col4": 300000,
+            "col5": 1,
+            "col6": 2,
+            "col7": "517405849",
+            "col8": 1
+          }
+        }
+      ],
+      "hiddenByReason": {
+        "0": 208,
+        "1": 86,
+        "4": 12,
+        "5": 1
+      }
+    }
+  ],
+  "provenance": {
+    "sourceId": "entidade_transparencia",
+    "sourceUrl": "https://entidadetransparencia.pt/titularidades/holder-2241/declaracoes",
+    "fetchedAt": "2026-04-22T16:49:49.848Z",
+    "extractorVersion": "ept-declarations@0.2.0"
+  }
+}

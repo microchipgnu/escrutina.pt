@@ -1,0 +1,131 @@
+{
+  "schemaVersion": 1,
+  "holderId": 10256,
+  "name": "Ana Rute Beringel de Sousa",
+  "nif": "203798120",
+  "oppositionKeys": [],
+  "declarations": [
+    {
+      "declarationId": 10812,
+      "natureType": 4,
+      "natureTypeLabel": "Cessação",
+      "year": 2025,
+      "startDate": "2021-10-10T23:00:00.000Z",
+      "endDate": "2025-10-29T10:35:00.000Z",
+      "entity": "Câmara Municipal de Ferreira do Alentejo",
+      "board": "Câmara Municipal",
+      "role": "Vereador",
+      "deliveryDate": "2025-12-27T17:09:42.100Z"
+    }
+  ],
+  "mostRecentDeclarationId": 10812,
+  "content": [
+    {
+      "declarationId": 10812,
+      "fields": [
+        {
+          "uuid": "d34723dc-dc8f-4515-abc3-eb2a16d58ed1",
+          "label": "Outro Titular",
+          "type": "Text",
+          "value": "ANA RUTE BERINGEL DE SOUSA"
+        },
+        {
+          "uuid": "b8de313d-cc0d-445d-b211-368794d7a2df",
+          "label": "Exercício de funções em regime de exclusividade",
+          "type": "RadioBtn",
+          "value": "0"
+        },
+        {
+          "uuid": "54854c64-5845-40bb-a536-8c03da55420a",
+          "label": "Sexo",
+          "type": "RadioBtn",
+          "value": "F"
+        },
+        {
+          "uuid": "a5bf96eb-8af0-4c05-bb76-a15f57f8490d",
+          "label": "Naturalidade",
+          "type": "Text",
+          "value": "Beja"
+        },
+        {
+          "uuid": "25fa81a1-70d2-4fca-8292-4717ba2e8cdb",
+          "label": "Data nascimento",
+          "type": "DatePicker",
+          "value": "1973-07-21T00:00:00"
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826211",
+          "label": "Estado Civil",
+          "type": "Multiselect",
+          "value": 0
+        },
+        {
+          "uuid": "2b75bfd8-392e-49d7-866f-1353a5e765c3",
+          "label": "Concelho",
+          "type": "Text",
+          "value": "FERREIRA DO ALENTEJO"
+        }
+      ],
+      "lists": [
+        {
+          "templateUuid": "112c6561-4a51-4f79-b637-bbd8d2c0c74c",
+          "rowIndex": 2,
+          "cells": {
+            "col17": "703161016",
+            "col18": "25%"
+          }
+        },
+        {
+          "templateUuid": "112c6561-4a51-4f79-b637-bbd8d2c0c74c",
+          "rowIndex": 3,
+          "cells": {
+            "col17": "703161016",
+            "col18": "25%"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 0,
+          "cells": {
+            "col1": "TRABALHADORA POR CONTA DE OUTRÉM ",
+            "col2": "SINGATEAM",
+            "col3": "SOCIEDADE POR QUOTAS",
+            "col4": "FERREIRA DO ALENTEJO",
+            "col5": "1",
+            "col6": "1998-01-05T00:00:00Z",
+            "col7": null,
+            "col8": null,
+            "col9": "513838651"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 1,
+          "cells": {
+            "col1": "VEREADORA ",
+            "col2": "CÂMARA MUNICIPAL DE FERREIRA DO ALENTEJO",
+            "col3": "VEREADORA A MEIO TEMPO",
+            "col4": "FERREIRA DO ALENTEJO",
+            "col5": "1",
+            "col6": "2021-10-10T23:00:00Z",
+            "col7": null,
+            "col8": null,
+            "col9": "501227490"
+          }
+        }
+      ],
+      "hiddenByReason": {
+        "0": 265,
+        "1": 115,
+        "4": 11,
+        "5": 1
+      }
+    }
+  ],
+  "provenance": {
+    "sourceId": "entidade_transparencia",
+    "sourceUrl": "https://entidadetransparencia.pt/titularidades/holder-10256/declaracoes",
+    "fetchedAt": "2026-04-22T16:31:02.295Z",
+    "extractorVersion": "ept-declarations@0.2.0"
+  }
+}

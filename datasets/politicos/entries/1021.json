@@ -1,0 +1,100 @@
+{
+  "schemaVersion": 1,
+  "holderId": 1021,
+  "name": "Francisco Miguel Garcia Gonçalves de Lima",
+  "nif": "212512340",
+  "oppositionKeys": [],
+  "declarations": [
+    {
+      "declarationId": 3140,
+      "natureType": 4,
+      "natureTypeLabel": "Cessação",
+      "year": 2024,
+      "startDate": "2018-01-15T00:00:00.000Z",
+      "endDate": "2024-11-25T00:00:00.000Z",
+      "entity": "Instituto Nacional de Estatística, I.P.",
+      "board": "Conselho Diretivo",
+      "role": "Presidente",
+      "deliveryDate": "2024-12-22T17:27:43.293Z"
+    }
+  ],
+  "mostRecentDeclarationId": 3140,
+  "content": [
+    {
+      "declarationId": 3140,
+      "fields": [
+        {
+          "uuid": "b8de313d-cc0d-445d-b211-368794d7a2df",
+          "label": "Exercício de funções em regime de exclusividade",
+          "type": "RadioBtn",
+          "value": "1"
+        },
+        {
+          "uuid": "54854c64-5845-40bb-a536-8c03da55420a",
+          "label": "Sexo",
+          "type": "RadioBtn",
+          "value": "M"
+        },
+        {
+          "uuid": "a5bf96eb-8af0-4c05-bb76-a15f57f8490d",
+          "label": "Naturalidade",
+          "type": "Text",
+          "value": "Lisboa"
+        },
+        {
+          "uuid": "25fa81a1-70d2-4fca-8292-4717ba2e8cdb",
+          "label": "Data nascimento",
+          "type": "DatePicker",
+          "value": "1971-04-11T00:00:00"
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826211",
+          "label": "Estado Civil",
+          "type": "Multiselect",
+          "value": 4
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826213",
+          "label": "Nome do cônjuge ou unido/a de facto",
+          "type": "Text",
+          "value": "Ana Maria Pereira e Cruz Nobre de Castilho de Lima"
+        },
+        {
+          "uuid": "2b75bfd8-392e-49d7-866f-1353a5e765c3",
+          "label": "Concelho",
+          "type": "Text",
+          "value": "Lisboa"
+        }
+      ],
+      "lists": [
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 0,
+          "cells": {
+            "col1": "Professor Universitário (retomado após cessação funções INE)",
+            "col2": "Instituto Superior Técnico, Universidade de Lisboa",
+            "col3": "Ensino e Investigação",
+            "col4": "Lisboa",
+            "col5": "1",
+            "col6": "2024-11-26T00:00:00Z",
+            "col7": null,
+            "col8": "false",
+            "col9": "501507930"
+          }
+        }
+      ],
+      "hiddenByReason": {
+        "0": 210,
+        "1": 83,
+        "4": 10,
+        "5": 1
+      }
+    }
+  ],
+  "provenance": {
+    "sourceId": "entidade_transparencia",
+    "sourceUrl": "https://entidadetransparencia.pt/titularidades/holder-1021/declaracoes",
+    "fetchedAt": "2026-04-22T16:45:20.958Z",
+    "extractorVersion": "ept-declarations@0.2.0"
+  }
+}

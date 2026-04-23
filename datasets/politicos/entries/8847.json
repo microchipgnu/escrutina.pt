@@ -1,0 +1,121 @@
+{
+  "schemaVersion": 1,
+  "holderId": 8847,
+  "name": "André Pestana da Silva",
+  "nif": "215438183",
+  "oppositionKeys": [],
+  "declarations": [
+    {
+      "declarationId": 9649,
+      "natureType": 1,
+      "natureTypeLabel": "Inicial",
+      "year": 2025,
+      "startDate": "2025-12-15T00:00:00.000Z",
+      "endDate": null,
+      "entity": "Presidência da República",
+      "board": "Candidato a Presidente da República",
+      "role": "Candidato a Presidente da República",
+      "deliveryDate": "2025-12-17T11:54:19.343Z"
+    }
+  ],
+  "mostRecentDeclarationId": 9649,
+  "content": [
+    {
+      "declarationId": 9649,
+      "fields": [
+        {
+          "uuid": "d34723dc-dc8f-4515-abc3-eb2a16d58ed1",
+          "label": "Outro Titular",
+          "type": "Text",
+          "value": "André Pestana da Silva"
+        },
+        {
+          "uuid": "b8de313d-cc0d-445d-b211-368794d7a2df",
+          "label": "Exercício de funções em regime de exclusividade",
+          "type": "RadioBtn",
+          "value": "1"
+        },
+        {
+          "uuid": "54854c64-5845-40bb-a536-8c03da55420a",
+          "label": "Sexo",
+          "type": "RadioBtn",
+          "value": "M"
+        },
+        {
+          "uuid": "a5bf96eb-8af0-4c05-bb76-a15f57f8490d",
+          "label": "Naturalidade",
+          "type": "Text",
+          "value": "Portuguesa"
+        },
+        {
+          "uuid": "25fa81a1-70d2-4fca-8292-4717ba2e8cdb",
+          "label": "Data nascimento",
+          "type": "DatePicker",
+          "value": "1977-01-10T00:00:00"
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826211",
+          "label": "Estado Civil",
+          "type": "Multiselect",
+          "value": 5
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826213",
+          "label": "Nome do cônjuge ou unido/a de facto",
+          "type": "Text",
+          "value": "Catarina Barros Prado e Castro"
+        },
+        {
+          "uuid": "2b75bfd8-392e-49d7-866f-1353a5e765c3",
+          "label": "Concelho",
+          "type": "Text",
+          "value": "COIMBRA"
+        }
+      ],
+      "lists": [
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 0,
+          "cells": {
+            "col1": "Professor",
+            "col2": "Agrupamento de Escolas S. João do Estoril",
+            "col3": "Educação",
+            "col4": "Rua Brito Camacho, no 104, São João do Estoril - 2769-501 ES",
+            "col5": "1",
+            "col6": "2024-09-01T11:28:00Z",
+            "col7": null,
+            "col8": null,
+            "col9": "600074692"
+          }
+        },
+        {
+          "templateUuid": "62fb0107-a68d-4ba2-822b-bc8adc54369b",
+          "rowIndex": 0,
+          "cells": {
+            "col1": "250 euros ",
+            "col2": "Câmara Municipal de Oeiras ",
+            "col3": "Conversas sobre educação em Oeiras",
+            "col4": "Ajuda de custo ",
+            "col5": "2023-05-11T15:51:00Z",
+            "col6": "500745943",
+            "col7": null,
+            "col8": 0,
+            "col9": null
+          }
+        }
+      ],
+      "hiddenByReason": {
+        "0": 230,
+        "1": 94,
+        "4": 12,
+        "5": 1
+      }
+    }
+  ],
+  "provenance": {
+    "sourceId": "entidade_transparencia",
+    "sourceUrl": "https://entidadetransparencia.pt/titularidades/holder-8847/declaracoes",
+    "fetchedAt": "2026-04-22T16:31:51.578Z",
+    "extractorVersion": "ept-declarations@0.2.0"
+  }
+}

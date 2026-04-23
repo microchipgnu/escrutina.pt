@@ -1,0 +1,130 @@
+{
+  "schemaVersion": 1,
+  "holderId": 8552,
+  "name": "Fábio Emanuel Mousinho Pinto",
+  "nif": "257556125",
+  "oppositionKeys": [],
+  "declarations": [
+    {
+      "declarationId": 8614,
+      "natureType": 1,
+      "natureTypeLabel": "Inicial",
+      "year": 2025,
+      "startDate": "2025-10-29T13:35:00.000Z",
+      "endDate": "2025-10-29T13:36:00.000Z",
+      "entity": "Câmara Municipal de Vila Franca de Xira",
+      "board": "Câmara Municipal",
+      "role": "Vereador",
+      "deliveryDate": "2025-12-01T14:11:13.400Z"
+    }
+  ],
+  "mostRecentDeclarationId": 8614,
+  "content": [
+    {
+      "declarationId": 8614,
+      "fields": [
+        {
+          "uuid": "d34723dc-dc8f-4515-abc3-eb2a16d58ed1",
+          "label": "Outro Titular",
+          "type": "Text",
+          "value": "Fábio Emanuel Mousinho Pinto"
+        },
+        {
+          "uuid": "b8de313d-cc0d-445d-b211-368794d7a2df",
+          "label": "Exercício de funções em regime de exclusividade",
+          "type": "RadioBtn",
+          "value": "0"
+        },
+        {
+          "uuid": "54854c64-5845-40bb-a536-8c03da55420a",
+          "label": "Sexo",
+          "type": "RadioBtn",
+          "value": "M"
+        },
+        {
+          "uuid": "a5bf96eb-8af0-4c05-bb76-a15f57f8490d",
+          "label": "Naturalidade",
+          "type": "Text",
+          "value": "Portuguesa"
+        },
+        {
+          "uuid": "25fa81a1-70d2-4fca-8292-4717ba2e8cdb",
+          "label": "Data nascimento",
+          "type": "DatePicker",
+          "value": "1987-11-16T00:00:00"
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826211",
+          "label": "Estado Civil",
+          "type": "Multiselect",
+          "value": 0
+        },
+        {
+          "uuid": "2b75bfd8-392e-49d7-866f-1353a5e765c3",
+          "label": "Concelho",
+          "type": "Text",
+          "value": "VILA FRANCA DE XIRA"
+        }
+      ],
+      "lists": [
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 0,
+          "cells": {
+            "col1": "Técnico Superior",
+            "col2": "Santa Casa Misericórdia Lisboa",
+            "col3": "Setor Social",
+            "col4": "Lisboa",
+            "col5": "1",
+            "col6": "2012-10-01T12:48:00Z",
+            "col7": null,
+            "col8": null,
+            "col9": "500745471"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 1,
+          "cells": {
+            "col1": "Professor Universitário ",
+            "col2": "Instituto Politécnico Santarém",
+            "col3": "Ensino / Educação",
+            "col4": "Santarém",
+            "col5": "1",
+            "col6": "2022-10-03T12:53:00Z",
+            "col7": "2024-07-31T12:54:00Z",
+            "col8": null,
+            "col9": "501403906"
+          }
+        },
+        {
+          "templateUuid": "62fb0107-a68d-4ba2-822b-bc8adc54369b",
+          "rowIndex": 0,
+          "cells": {
+            "col1": "Senhas de Presença",
+            "col2": "Junta de Freguesia de Vialonga",
+            "col3": "Autarquia",
+            "col4": "Membro eleito",
+            "col5": "2017-10-23T12:55:00Z",
+            "col6": "506915743",
+            "col7": "2025-11-03T13:57:00Z",
+            "col8": 0,
+            "col9": null
+          }
+        }
+      ],
+      "hiddenByReason": {
+        "0": 213,
+        "1": 88,
+        "4": 12,
+        "5": 1
+      }
+    }
+  ],
+  "provenance": {
+    "sourceId": "entidade_transparencia",
+    "sourceUrl": "https://entidadetransparencia.pt/titularidades/holder-8552/declaracoes",
+    "fetchedAt": "2026-04-22T16:42:54.716Z",
+    "extractorVersion": "ept-declarations@0.2.0"
+  }
+}

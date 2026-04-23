@@ -1,0 +1,127 @@
+{
+  "schemaVersion": 1,
+  "holderId": 7636,
+  "name": "Cláudia Sofia Paris Vicente",
+  "nif": "209315407",
+  "oppositionKeys": [],
+  "declarations": [
+    {
+      "declarationId": 4822,
+      "natureType": 8,
+      "natureTypeLabel": "Final",
+      "year": 2025,
+      "startDate": "2017-10-23T16:53:00.000Z",
+      "endDate": "2021-10-18T16:54:00.000Z",
+      "entity": "Câmara Municipal de Alcobaça",
+      "board": "Câmara Municipal",
+      "role": "Vereadora",
+      "deliveryDate": "2025-03-24T18:15:29.973Z"
+    }
+  ],
+  "mostRecentDeclarationId": 4822,
+  "content": [
+    {
+      "declarationId": 4822,
+      "fields": [
+        {
+          "uuid": "22cdd43f-aebd-43c1-8b47-0eafedb644c8",
+          "label": "Outro Órgão",
+          "type": "Text",
+          "value": "Executivo Câmara"
+        },
+        {
+          "uuid": "6a4b3e2d-c82c-49f8-a1c0-5ad86ddb0d67",
+          "label": "Outro Cargo/Função",
+          "type": "Text",
+          "value": "Vereadora sem pelouro"
+        },
+        {
+          "uuid": "d34723dc-dc8f-4515-abc3-eb2a16d58ed1",
+          "label": "Outro Titular",
+          "type": "Text",
+          "value": "Cláudia Sofia Paris Vicente"
+        },
+        {
+          "uuid": "b8de313d-cc0d-445d-b211-368794d7a2df",
+          "label": "Exercício de funções em regime de exclusividade",
+          "type": "RadioBtn",
+          "value": "0"
+        },
+        {
+          "uuid": "54854c64-5845-40bb-a536-8c03da55420a",
+          "label": "Sexo",
+          "type": "RadioBtn",
+          "value": "F"
+        },
+        {
+          "uuid": "a5bf96eb-8af0-4c05-bb76-a15f57f8490d",
+          "label": "Naturalidade",
+          "type": "Text",
+          "value": "S. Jorge de Arroios"
+        },
+        {
+          "uuid": "25fa81a1-70d2-4fca-8292-4717ba2e8cdb",
+          "label": "Data nascimento",
+          "type": "DatePicker",
+          "value": "1972-12-03T00:00:00"
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826211",
+          "label": "Estado Civil",
+          "type": "Multiselect",
+          "value": 0
+        },
+        {
+          "uuid": "2b75bfd8-392e-49d7-866f-1353a5e765c3",
+          "label": "Concelho",
+          "type": "Text",
+          "value": "ODIVELAS"
+        }
+      ],
+      "lists": [
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 0,
+          "cells": {
+            "col1": "Jurista",
+            "col2": "CAAD- Centro de Arbitragem Administrativa",
+            "col3": "Arbitragem Administrativa e Fiscal",
+            "col4": "Lisboa",
+            "col5": "1",
+            "col6": "2012-01-30T00:00:00Z",
+            "col7": null,
+            "col8": "false",
+            "col9": "508840309"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 1,
+          "cells": {
+            "col1": "Advogada",
+            "col2": "Prof. Liberal",
+            "col3": "Prof. Liberal",
+            "col4": "odivelas",
+            "col5": "1",
+            "col6": "2003-03-21T19:01:00Z",
+            "col7": null,
+            "col8": "false",
+            "col9": "209315407"
+          }
+        }
+      ],
+      "hiddenByReason": {
+        "0": 253,
+        "1": 95,
+        "4": 11,
+        "5": 1
+      }
+    }
+  ],
+  "provenance": {
+    "sourceId": "entidade_transparencia",
+    "sourceUrl": "https://entidadetransparencia.pt/titularidades/holder-7636/declaracoes",
+    "fetchedAt": "2026-04-22T16:39:23.774Z",
+    "extractorVersion": "ept-declarations@0.2.0"
+  }
+}

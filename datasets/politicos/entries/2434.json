@@ -1,0 +1,110 @@
+{
+  "schemaVersion": 1,
+  "holderId": 2434,
+  "name": "Carla Alexandra Reis Lousão",
+  "nif": "221850775",
+  "oppositionKeys": [],
+  "declarations": [
+    {
+      "declarationId": 12670,
+      "natureType": 32,
+      "natureTypeLabel": "ReElection",
+      "year": 2026,
+      "startDate": "2025-10-26T17:06:00.000Z",
+      "endDate": null,
+      "entity": "Junta de Freguesia de Castro Vicente",
+      "board": "Junta de Freguesia",
+      "role": "Presidente",
+      "deliveryDate": "2026-01-28T18:31:37.533Z"
+    }
+  ],
+  "mostRecentDeclarationId": 12670,
+  "content": [
+    {
+      "declarationId": 12670,
+      "fields": [
+        {
+          "uuid": "b8de313d-cc0d-445d-b211-368794d7a2df",
+          "label": "Exercício de funções em regime de exclusividade",
+          "type": "RadioBtn",
+          "value": "0"
+        },
+        {
+          "uuid": "54854c64-5845-40bb-a536-8c03da55420a",
+          "label": "Sexo",
+          "type": "RadioBtn",
+          "value": "F"
+        },
+        {
+          "uuid": "a5bf96eb-8af0-4c05-bb76-a15f57f8490d",
+          "label": "Naturalidade",
+          "type": "Text",
+          "value": "Castro Vicente"
+        },
+        {
+          "uuid": "25fa81a1-70d2-4fca-8292-4717ba2e8cdb",
+          "label": "Data nascimento",
+          "type": "DatePicker",
+          "value": "1978-09-28T00:00:00"
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826211",
+          "label": "Estado Civil",
+          "type": "Multiselect",
+          "value": 2
+        },
+        {
+          "uuid": "2b75bfd8-392e-49d7-866f-1353a5e765c3",
+          "label": "Concelho",
+          "type": "Text",
+          "value": "MOGADOURO"
+        }
+      ],
+      "lists": [
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 0,
+          "cells": {
+            "col1": "Técnica de cogestão PNDI",
+            "col2": "AMDSFE",
+            "col3": "Publica",
+            "col4": "Moncorvo",
+            "col5": "1",
+            "col6": "2021-09-14T16:42:00Z",
+            "col7": null,
+            "col8": null,
+            "col9": "503518689"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 1,
+          "cells": {
+            "col1": "Técnico Local",
+            "col2": "INE",
+            "col3": "Pública",
+            "col4": "Lisboa",
+            "col5": "1",
+            "col6": "2023-10-03T16:42:00Z",
+            "col7": "2024-07-01T16:43:00Z",
+            "col8": null,
+            "col9": "502237490"
+          }
+        }
+      ],
+      "hiddenByReason": {
+        "0": 204,
+        "1": 84,
+        "3": 16,
+        "4": 11,
+        "5": 1
+      }
+    }
+  ],
+  "provenance": {
+    "sourceId": "entidade_transparencia",
+    "sourceUrl": "https://entidadetransparencia.pt/titularidades/holder-2434/declaracoes",
+    "fetchedAt": "2026-04-22T16:36:20.428Z",
+    "extractorVersion": "ept-declarations@0.2.0"
+  }
+}

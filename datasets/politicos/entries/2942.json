@@ -1,0 +1,121 @@
+{
+  "schemaVersion": 1,
+  "holderId": 2942,
+  "name": "Manuel Branco Aires",
+  "nif": "131908553",
+  "oppositionKeys": [],
+  "declarations": [
+    {
+      "declarationId": 2337,
+      "natureType": 1,
+      "natureTypeLabel": "Inicial",
+      "year": 2024,
+      "startDate": "2021-10-01T13:48:00.000Z",
+      "endDate": null,
+      "entity": "Junta de Freguesia de Granja do Ulmeiro",
+      "board": "Junta de Freguesia",
+      "role": "Presidente",
+      "deliveryDate": "2024-08-18T17:15:22.843Z"
+    }
+  ],
+  "mostRecentDeclarationId": 2337,
+  "content": [
+    {
+      "declarationId": 2337,
+      "fields": [
+        {
+          "uuid": "b8de313d-cc0d-445d-b211-368794d7a2df",
+          "label": "Exercício de funções em regime de exclusividade",
+          "type": "RadioBtn",
+          "value": "0"
+        },
+        {
+          "uuid": "54854c64-5845-40bb-a536-8c03da55420a",
+          "label": "Sexo",
+          "type": "RadioBtn",
+          "value": "M"
+        },
+        {
+          "uuid": "a5bf96eb-8af0-4c05-bb76-a15f57f8490d",
+          "label": "Naturalidade",
+          "type": "Text",
+          "value": "Ega"
+        },
+        {
+          "uuid": "25fa81a1-70d2-4fca-8292-4717ba2e8cdb",
+          "label": "Data nascimento",
+          "type": "DatePicker",
+          "value": "1954-11-07T00:00:00"
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826211",
+          "label": "Estado Civil",
+          "type": "Multiselect",
+          "value": 1
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826212",
+          "label": "Regime de Bens",
+          "type": "Multiselect",
+          "value": 0
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826213",
+          "label": "Nome do cônjuge ou unido/a de facto",
+          "type": "Text",
+          "value": "Rosa Maria Cordeiro Aires"
+        },
+        {
+          "uuid": "2b75bfd8-392e-49d7-866f-1353a5e765c3",
+          "label": "Concelho",
+          "type": "Text",
+          "value": "SOURE"
+        }
+      ],
+      "lists": [
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 0,
+          "cells": {
+            "col1": "Presidente de Junta ",
+            "col2": "Junta de Freguesia de Granja do Ulmeiro",
+            "col3": "Junta de Freguesia",
+            "col4": "Granja do Ulmeiro",
+            "col5": "1",
+            "col6": "2021-10-01T15:13:00Z",
+            "col7": null,
+            "col8": "false",
+            "col9": "506998878"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 1,
+          "cells": {
+            "col1": "Deputado Municipal",
+            "col2": "Câmara Municipal de Soure",
+            "col3": "Deputado Municipal",
+            "col4": "Soure",
+            "col5": "1",
+            "col6": "2021-10-01T15:14:00Z",
+            "col7": null,
+            "col8": "false",
+            "col9": "507103742"
+          }
+        }
+      ],
+      "hiddenByReason": {
+        "0": 228,
+        "1": 118,
+        "4": 10,
+        "5": 1
+      }
+    }
+  ],
+  "provenance": {
+    "sourceId": "entidade_transparencia",
+    "sourceUrl": "https://entidadetransparencia.pt/titularidades/holder-2942/declaracoes",
+    "fetchedAt": "2026-04-22T16:59:24.026Z",
+    "extractorVersion": "ept-declarations@0.2.0"
+  }
+}

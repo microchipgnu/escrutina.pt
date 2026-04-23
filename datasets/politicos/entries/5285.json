@@ -1,0 +1,124 @@
+{
+  "schemaVersion": 1,
+  "holderId": 5285,
+  "name": "Bruno Ramos Dias",
+  "nif": "217818552",
+  "oppositionKeys": [],
+  "declarations": [
+    {
+      "declarationId": 390,
+      "natureType": 4,
+      "natureTypeLabel": "Cessação",
+      "year": 2024,
+      "startDate": "2022-01-30T00:00:00.000Z",
+      "endDate": "2024-03-26T18:31:00.000Z",
+      "entity": "Assembleia da República",
+      "board": "Assembleia da República",
+      "role": "Deputado",
+      "deliveryDate": "2024-05-15T18:01:52.567Z"
+    }
+  ],
+  "mostRecentDeclarationId": 390,
+  "content": [
+    {
+      "declarationId": 390,
+      "fields": [
+        {
+          "uuid": "b8de313d-cc0d-445d-b211-368794d7a2df",
+          "label": "Exercício de funções em regime de exclusividade",
+          "type": "RadioBtn",
+          "value": "1"
+        },
+        {
+          "uuid": "54854c64-5845-40bb-a536-8c03da55420a",
+          "label": "Sexo",
+          "type": "RadioBtn",
+          "value": "M"
+        },
+        {
+          "uuid": "a5bf96eb-8af0-4c05-bb76-a15f57f8490d",
+          "label": "Naturalidade",
+          "type": "Text",
+          "value": "Portuguesa"
+        },
+        {
+          "uuid": "25fa81a1-70d2-4fca-8292-4717ba2e8cdb",
+          "label": "Data nascimento",
+          "type": "DatePicker",
+          "value": "1976-10-19T00:00:00"
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826211",
+          "label": "Estado Civil",
+          "type": "Multiselect",
+          "value": 2
+        },
+        {
+          "uuid": "2b75bfd8-392e-49d7-866f-1353a5e765c3",
+          "label": "Concelho",
+          "type": "Text",
+          "value": "Almada"
+        }
+      ],
+      "lists": [
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 0,
+          "cells": {
+            "col1": "Membro Eleito",
+            "col2": "Assembleia Municipal de Almada",
+            "col3": "Assembleia Municipal",
+            "col4": "Almada",
+            "col5": "1",
+            "col6": "2021-09-25T23:00:00Z",
+            "col7": "2025-09-25T23:00:00Z",
+            "col8": "false",
+            "col9": "500051054"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 1,
+          "cells": {
+            "col1": "Membro Eleito",
+            "col2": "Assembleia Municipal de Almada",
+            "col3": "Assembleia Municipal",
+            "col4": "Almada",
+            "col5": "1",
+            "col6": "2017-09-30T23:00:00Z",
+            "col7": "2021-09-25T23:00:00Z",
+            "col8": "false",
+            "col9": "500051054"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 2,
+          "cells": {
+            "col1": "Membro do Comité Central",
+            "col2": "Partido Comunista Português",
+            "col3": "Partido político",
+            "col4": "Lisboa",
+            "col5": "0",
+            "col6": "2020-11-29T00:00:00Z",
+            "col7": "2024-12-13T00:00:00Z",
+            "col8": "false",
+            "col9": "500940673"
+          }
+        }
+      ],
+      "hiddenByReason": {
+        "0": 209,
+        "1": 94,
+        "4": 11,
+        "5": 1
+      }
+    }
+  ],
+  "provenance": {
+    "sourceId": "entidade_transparencia",
+    "sourceUrl": "https://entidadetransparencia.pt/titularidades/holder-5285/declaracoes",
+    "fetchedAt": "2026-04-22T16:36:06.738Z",
+    "extractorVersion": "ept-declarations@0.2.0"
+  }
+}

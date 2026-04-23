@@ -1,0 +1,118 @@
+{
+  "schemaVersion": 1,
+  "holderId": 8960,
+  "name": "Flávio Jorge Augusto Sampaio",
+  "nif": "257774025",
+  "oppositionKeys": [],
+  "declarations": [
+    {
+      "declarationId": 11164,
+      "natureType": 1,
+      "natureTypeLabel": "Inicial",
+      "year": 2025,
+      "startDate": "2025-10-31T00:00:00.000Z",
+      "endDate": null,
+      "entity": "Junta de Freguesia de Corujeira e Trinta",
+      "board": "Executivo de Junta de Freguesia",
+      "role": "Presidente",
+      "deliveryDate": "2025-12-29T19:14:19.627Z"
+    }
+  ],
+  "mostRecentDeclarationId": 11164,
+  "content": [
+    {
+      "declarationId": 11164,
+      "fields": [
+        {
+          "uuid": "c83b94a9-5d7a-4061-a001-0c3522d2e533",
+          "label": "Outra Entidade",
+          "type": "Text",
+          "value": "União de Freguesias de Corujeira e Trinta"
+        },
+        {
+          "uuid": "d34723dc-dc8f-4515-abc3-eb2a16d58ed1",
+          "label": "Outro Titular",
+          "type": "Text",
+          "value": "Flávio Jorge Augusto Sampaio"
+        },
+        {
+          "uuid": "b8de313d-cc0d-445d-b211-368794d7a2df",
+          "label": "Exercício de funções em regime de exclusividade",
+          "type": "RadioBtn",
+          "value": "0"
+        },
+        {
+          "uuid": "54854c64-5845-40bb-a536-8c03da55420a",
+          "label": "Sexo",
+          "type": "RadioBtn",
+          "value": "M"
+        },
+        {
+          "uuid": "a5bf96eb-8af0-4c05-bb76-a15f57f8490d",
+          "label": "Naturalidade",
+          "type": "Text",
+          "value": "PORTUGUESA"
+        },
+        {
+          "uuid": "25fa81a1-70d2-4fca-8292-4717ba2e8cdb",
+          "label": "Data nascimento",
+          "type": "DatePicker",
+          "value": "1993-03-06T00:00:00"
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826211",
+          "label": "Estado Civil",
+          "type": "Multiselect",
+          "value": 1
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826212",
+          "label": "Regime de Bens",
+          "type": "Multiselect",
+          "value": 0
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826213",
+          "label": "Nome do cônjuge ou unido/a de facto",
+          "type": "Text",
+          "value": "Liliana Andreia Gonçalves Vital"
+        },
+        {
+          "uuid": "2b75bfd8-392e-49d7-866f-1353a5e765c3",
+          "label": "Concelho",
+          "type": "Text",
+          "value": "GUARDA"
+        }
+      ],
+      "lists": [
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 0,
+          "cells": {
+            "col1": "ENGENHEIRO CIVIL",
+            "col2": "JORGE MANUEL SAMPAIO LDA",
+            "col3": "CONSTRUÇÃO CIVIL",
+            "col4": "TRINTA",
+            "col5": "1",
+            "col6": "2019-02-01T19:13:00Z",
+            "col7": null,
+            "col8": null,
+            "col9": "515276510"
+          }
+        }
+      ],
+      "hiddenByReason": {
+        "0": 326,
+        "1": 145,
+        "4": 17,
+        "5": 1
+      }
+    }
+  ],
+  "provenance": {
+    "sourceId": "entidade_transparencia",
+    "sourceUrl": "https://entidadetransparencia.pt/titularidades/holder-8960/declaracoes",
+    "fetchedAt": "2026-04-22T16:44:35.414Z",
+    "extractorVersion": "ept-declarations@0.2.0"
+  }
+}

@@ -1,0 +1,101 @@
+{
+  "schemaVersion": 1,
+  "holderId": 1308,
+  "name": "Duarte Manuel Lince de Faria",
+  "nif": "145852709",
+  "oppositionKeys": [],
+  "declarations": [
+    {
+      "declarationId": 4838,
+      "natureType": 4,
+      "natureTypeLabel": "Cessação",
+      "year": 2025,
+      "startDate": "2022-10-06T23:00:00.000Z",
+      "endDate": "2025-03-10T14:39:00.000Z",
+      "entity": "APS - Administração dos Portos de Sines e do Algarve, S.A.",
+      "board": "Conselho de Administração",
+      "role": "Vogal",
+      "deliveryDate": "2025-03-26T16:49:19.167Z"
+    }
+  ],
+  "mostRecentDeclarationId": 4838,
+  "content": [
+    {
+      "declarationId": 4838,
+      "fields": [
+        {
+          "uuid": "d34723dc-dc8f-4515-abc3-eb2a16d58ed1",
+          "label": "Outro Titular",
+          "type": "Text",
+          "value": "Duarte Manuel Lince de Faria"
+        },
+        {
+          "uuid": "b8de313d-cc0d-445d-b211-368794d7a2df",
+          "label": "Exercício de funções em regime de exclusividade",
+          "type": "RadioBtn",
+          "value": "1"
+        },
+        {
+          "uuid": "54854c64-5845-40bb-a536-8c03da55420a",
+          "label": "Sexo",
+          "type": "RadioBtn",
+          "value": "M"
+        },
+        {
+          "uuid": "a5bf96eb-8af0-4c05-bb76-a15f57f8490d",
+          "label": "Naturalidade",
+          "type": "Text",
+          "value": "Santiago - Alcácer do Sal"
+        },
+        {
+          "uuid": "25fa81a1-70d2-4fca-8292-4717ba2e8cdb",
+          "label": "Data nascimento",
+          "type": "DatePicker",
+          "value": "1958-11-05T00:00:00"
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826211",
+          "label": "Estado Civil",
+          "type": "Multiselect",
+          "value": 2
+        },
+        {
+          "uuid": "2b75bfd8-392e-49d7-866f-1353a5e765c3",
+          "label": "Concelho",
+          "type": "Text",
+          "value": "Alcácer do Sal"
+        }
+      ],
+      "lists": [
+        {
+          "templateUuid": "70fdd906-58d5-4682-967d-90ae90805436",
+          "rowIndex": 0,
+          "cells": {
+            "col4": 0.02,
+            "col17": null
+          }
+        },
+        {
+          "templateUuid": "70fdd906-58d5-4682-967d-90ae90805436",
+          "rowIndex": 1,
+          "cells": {
+            "col4": 0.0001,
+            "col17": null
+          }
+        }
+      ],
+      "hiddenByReason": {
+        "0": 334,
+        "1": 171,
+        "4": 19,
+        "5": 2
+      }
+    }
+  ],
+  "provenance": {
+    "sourceId": "entidade_transparencia",
+    "sourceUrl": "https://entidadetransparencia.pt/titularidades/holder-1308/declaracoes",
+    "fetchedAt": "2026-04-22T16:41:29.120Z",
+    "extractorVersion": "ept-declarations@0.2.0"
+  }
+}

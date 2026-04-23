@@ -1,0 +1,127 @@
+{
+  "schemaVersion": 1,
+  "holderId": 8193,
+  "name": "Vasco Ricardo Martins da Silva",
+  "nif": "215701828",
+  "oppositionKeys": [],
+  "declarations": [
+    {
+      "declarationId": 6634,
+      "natureType": 8,
+      "natureTypeLabel": "Final",
+      "year": 2025,
+      "startDate": "2020-12-28T01:00:00.000Z",
+      "endDate": "2022-06-30T00:00:00.000Z",
+      "entity": "Serviço Regional de Estatística dos Açores",
+      "board": "Diretor Regional",
+      "role": "Diretor Regional",
+      "deliveryDate": "2025-07-22T16:55:20.093Z"
+    }
+  ],
+  "mostRecentDeclarationId": 6634,
+  "content": [
+    {
+      "declarationId": 6634,
+      "fields": [
+        {
+          "uuid": "d34723dc-dc8f-4515-abc3-eb2a16d58ed1",
+          "label": "Outro Titular",
+          "type": "Text",
+          "value": "Vasco Ricardo Martins da Silva"
+        },
+        {
+          "uuid": "b8de313d-cc0d-445d-b211-368794d7a2df",
+          "label": "Exercício de funções em regime de exclusividade",
+          "type": "RadioBtn",
+          "value": "1"
+        },
+        {
+          "uuid": "54854c64-5845-40bb-a536-8c03da55420a",
+          "label": "Sexo",
+          "type": "RadioBtn",
+          "value": "M"
+        },
+        {
+          "uuid": "a5bf96eb-8af0-4c05-bb76-a15f57f8490d",
+          "label": "Naturalidade",
+          "type": "Text",
+          "value": "São José, Ponta Delgada"
+        },
+        {
+          "uuid": "25fa81a1-70d2-4fca-8292-4717ba2e8cdb",
+          "label": "Data nascimento",
+          "type": "DatePicker",
+          "value": "1976-11-08T00:00:00"
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826211",
+          "label": "Estado Civil",
+          "type": "Multiselect",
+          "value": 1
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826212",
+          "label": "Regime de Bens",
+          "type": "Multiselect",
+          "value": 0
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826213",
+          "label": "Nome do cônjuge ou unido/a de facto",
+          "type": "Text",
+          "value": "Dina Oriana Mendonça de Meneses"
+        },
+        {
+          "uuid": "2b75bfd8-392e-49d7-866f-1353a5e765c3",
+          "label": "Concelho",
+          "type": "Text",
+          "value": "Angra do Heroísmo"
+        }
+      ],
+      "lists": [
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 0,
+          "cells": {
+            "col1": "Técnico Superior",
+            "col2": "Serviço Regional de Estatística dos Açores",
+            "col3": "Administração Pública Regional",
+            "col4": "Angra do Heroísmo",
+            "col5": "1",
+            "col6": "2022-07-01T00:00:00Z",
+            "col7": "2023-02-28T01:00:00Z",
+            "col8": null,
+            "col9": "600087115"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 1,
+          "cells": {
+            "col1": "Técnico Superior",
+            "col2": "Direção Regional do Ambiente e Ação Climática",
+            "col3": "Administração Pública Regional",
+            "col4": "Horta",
+            "col5": "1",
+            "col6": "2022-03-01T01:00:00Z",
+            "col7": null,
+            "col8": null,
+            "col9": "600085880"
+          }
+        }
+      ],
+      "hiddenByReason": {
+        "0": 200,
+        "1": 82,
+        "4": 10,
+        "5": 1
+      }
+    }
+  ],
+  "provenance": {
+    "sourceId": "entidade_transparencia",
+    "sourceUrl": "https://entidadetransparencia.pt/titularidades/holder-8193/declaracoes",
+    "fetchedAt": "2026-04-22T17:19:23.622Z",
+    "extractorVersion": "ept-declarations@0.2.0"
+  }
+}

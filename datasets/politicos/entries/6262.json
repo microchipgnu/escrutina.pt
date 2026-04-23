@@ -1,0 +1,101 @@
+{
+  "schemaVersion": 1,
+  "holderId": 6262,
+  "name": "Pedro Luís Conde Caldeira Santos",
+  "nif": "147861799",
+  "oppositionKeys": [],
+  "declarations": [
+    {
+      "declarationId": 13069,
+      "natureType": 32,
+      "natureTypeLabel": "ReElection",
+      "year": 2026,
+      "startDate": "2021-12-01T00:00:00.000Z",
+      "endDate": null,
+      "entity": "Câmara Municipal de Cascais",
+      "board": "Câmara Municipal",
+      "role": "Diretor Municipal",
+      "deliveryDate": "2026-02-26T16:06:16.680Z"
+    }
+  ],
+  "mostRecentDeclarationId": 13069,
+  "content": [
+    {
+      "declarationId": 13069,
+      "fields": [
+        {
+          "uuid": "22cdd43f-aebd-43c1-8b47-0eafedb644c8",
+          "label": "Outro Órgão",
+          "type": "Text",
+          "value": "Direção Municipal"
+        },
+        {
+          "uuid": "b8de313d-cc0d-445d-b211-368794d7a2df",
+          "label": "Exercício de funções em regime de exclusividade",
+          "type": "RadioBtn",
+          "value": "1"
+        },
+        {
+          "uuid": "54854c64-5845-40bb-a536-8c03da55420a",
+          "label": "Sexo",
+          "type": "RadioBtn",
+          "value": "M"
+        },
+        {
+          "uuid": "a5bf96eb-8af0-4c05-bb76-a15f57f8490d",
+          "label": "Naturalidade",
+          "type": "Text",
+          "value": "Lisboa"
+        },
+        {
+          "uuid": "25fa81a1-70d2-4fca-8292-4717ba2e8cdb",
+          "label": "Data nascimento",
+          "type": "DatePicker",
+          "value": "1961-05-19T00:00:00"
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826211",
+          "label": "Estado Civil",
+          "type": "Multiselect",
+          "value": 2
+        },
+        {
+          "uuid": "2b75bfd8-392e-49d7-866f-1353a5e765c3",
+          "label": "Concelho",
+          "type": "Text",
+          "value": "CASCAIS"
+        }
+      ],
+      "lists": [
+        {
+          "templateUuid": "112c6561-4a51-4f79-b637-bbd8d2c0c74c",
+          "rowIndex": 1,
+          "cells": {
+            "col17": "748071318",
+            "col18": "1/4"
+          }
+        },
+        {
+          "templateUuid": "112c6561-4a51-4f79-b637-bbd8d2c0c74c",
+          "rowIndex": 2,
+          "cells": {
+            "col17": "748071318",
+            "col18": "1/4"
+          }
+        }
+      ],
+      "hiddenByReason": {
+        "0": 224,
+        "1": 104,
+        "4": 10,
+        "5": 1
+      }
+    }
+  ],
+  "provenance": {
+    "sourceId": "entidade_transparencia",
+    "sourceUrl": "https://entidadetransparencia.pt/titularidades/holder-6262/declaracoes",
+    "fetchedAt": "2026-04-22T17:10:50.308Z",
+    "extractorVersion": "ept-declarations@0.2.0"
+  }
+}

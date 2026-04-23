@@ -1,0 +1,121 @@
+{
+  "schemaVersion": 1,
+  "holderId": 3489,
+  "name": "Carlos Augusto Almeida de Oliveira",
+  "nif": "209892250",
+  "oppositionKeys": [],
+  "declarations": [
+    {
+      "declarationId": 4972,
+      "natureType": 2,
+      "natureTypeLabel": "Substituição",
+      "year": 2025,
+      "startDate": "2022-07-01T16:12:00.000Z",
+      "endDate": "2024-07-25T16:13:00.000Z",
+      "entity": "Instituto de Gestão Financeira da Educação, I.P.",
+      "board": "Conselho Diretivo",
+      "role": "Vogal",
+      "deliveryDate": "2025-04-08T23:19:40.813Z"
+    }
+  ],
+  "mostRecentDeclarationId": 4972,
+  "content": [
+    {
+      "declarationId": 4972,
+      "fields": [
+        {
+          "uuid": "b8de313d-cc0d-445d-b211-368794d7a2df",
+          "label": "Exercício de funções em regime de exclusividade",
+          "type": "RadioBtn",
+          "value": "1"
+        },
+        {
+          "uuid": "54854c64-5845-40bb-a536-8c03da55420a",
+          "label": "Sexo",
+          "type": "RadioBtn",
+          "value": "M"
+        },
+        {
+          "uuid": "a5bf96eb-8af0-4c05-bb76-a15f57f8490d",
+          "label": "Naturalidade",
+          "type": "Text",
+          "value": "Lisboa"
+        },
+        {
+          "uuid": "25fa81a1-70d2-4fca-8292-4717ba2e8cdb",
+          "label": "Data nascimento",
+          "type": "DatePicker",
+          "value": "1969-08-18T00:00:00"
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826211",
+          "label": "Estado Civil",
+          "type": "Multiselect",
+          "value": 1
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826212",
+          "label": "Regime de Bens",
+          "type": "Multiselect",
+          "value": 0
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826213",
+          "label": "Nome do cônjuge ou unido/a de facto",
+          "type": "Text",
+          "value": "Ana Carina das Neves Pereira Almeida Oliveira"
+        },
+        {
+          "uuid": "2b75bfd8-392e-49d7-866f-1353a5e765c3",
+          "label": "Concelho",
+          "type": "Text",
+          "value": "Vila Franca de Xira"
+        }
+      ],
+      "lists": [
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 0,
+          "cells": {
+            "col1": "especialista de informática",
+            "col2": "Instituto de Gestão Financeira da Educação",
+            "col3": "Pública",
+            "col4": "Lisboa",
+            "col5": "1",
+            "col6": "2024-07-26T16:27:00Z",
+            "col7": "2025-02-16T17:27:00Z",
+            "col8": "false",
+            "col9": "600086631 "
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 1,
+          "cells": {
+            "col1": "Chefe de Equipa da Unidade de Serviços Informáticos ",
+            "col2": "Estrutura de Missão Recuperar Portugal",
+            "col3": "Pública",
+            "col4": "Lisboa",
+            "col5": "1",
+            "col6": "2025-02-17T17:30:00Z",
+            "col7": null,
+            "col8": "false",
+            "col9": "600087590 "
+          }
+        }
+      ],
+      "hiddenByReason": {
+        "0": 257,
+        "1": 105,
+        "4": 11,
+        "5": 1
+      }
+    }
+  ],
+  "provenance": {
+    "sourceId": "entidade_transparencia",
+    "sourceUrl": "https://entidadetransparencia.pt/titularidades/holder-3489/declaracoes",
+    "fetchedAt": "2026-04-22T16:37:17.803Z",
+    "extractorVersion": "ept-declarations@0.2.0"
+  }
+}

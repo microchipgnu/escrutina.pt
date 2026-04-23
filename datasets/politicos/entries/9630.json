@@ -1,0 +1,147 @@
+{
+  "schemaVersion": 1,
+  "holderId": 9630,
+  "name": "José Carlos Estrela Coelho",
+  "nif": "189754354",
+  "oppositionKeys": [],
+  "declarations": [
+    {
+      "declarationId": 9568,
+      "natureType": 1,
+      "natureTypeLabel": "Inicial",
+      "year": 2025,
+      "startDate": "2025-10-31T10:42:00.000Z",
+      "endDate": null,
+      "entity": "Câmara Municipal de Albergaria-A-Velha",
+      "board": "Câmara Municipal",
+      "role": "Presidente da Câmara Municipal",
+      "deliveryDate": "2025-12-16T15:25:15.613Z"
+    }
+  ],
+  "mostRecentDeclarationId": 9568,
+  "content": [
+    {
+      "declarationId": 9568,
+      "fields": [
+        {
+          "uuid": "d34723dc-dc8f-4515-abc3-eb2a16d58ed1",
+          "label": "Outro Titular",
+          "type": "Text",
+          "value": "José Carlos Estrela Coelho"
+        },
+        {
+          "uuid": "b8de313d-cc0d-445d-b211-368794d7a2df",
+          "label": "Exercício de funções em regime de exclusividade",
+          "type": "RadioBtn",
+          "value": "1"
+        },
+        {
+          "uuid": "54854c64-5845-40bb-a536-8c03da55420a",
+          "label": "Sexo",
+          "type": "RadioBtn",
+          "value": "M"
+        },
+        {
+          "uuid": "a5bf96eb-8af0-4c05-bb76-a15f57f8490d",
+          "label": "Naturalidade",
+          "type": "Text",
+          "value": "Albergaria-a-Velha"
+        },
+        {
+          "uuid": "25fa81a1-70d2-4fca-8292-4717ba2e8cdb",
+          "label": "Data nascimento",
+          "type": "DatePicker",
+          "value": "1972-12-30T00:00:00"
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826211",
+          "label": "Estado Civil",
+          "type": "Multiselect",
+          "value": 1
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826212",
+          "label": "Regime de Bens",
+          "type": "Multiselect",
+          "value": 2
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826213",
+          "label": "Nome do cônjuge ou unido/a de facto",
+          "type": "Text",
+          "value": "Magda Maria Pereira da Silva Coelho"
+        },
+        {
+          "uuid": "2b75bfd8-392e-49d7-866f-1353a5e765c3",
+          "label": "Concelho",
+          "type": "Text",
+          "value": "ALBERGARIA-A-VELHA"
+        }
+      ],
+      "lists": [
+        {
+          "templateUuid": "70fdd906-58d5-4682-967d-90ae90805436",
+          "rowIndex": 0,
+          "cells": {
+            "col4": 1,
+            "col17": null,
+            "col18": null,
+            "col19": null
+          }
+        },
+        {
+          "templateUuid": "70fdd906-58d5-4682-967d-90ae90805436",
+          "rowIndex": 1,
+          "cells": {
+            "col4": 0.5,
+            "col17": null,
+            "col18": null,
+            "col19": null
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 0,
+          "cells": {
+            "col1": "Presidente de Junta de Freguesia",
+            "col2": "Junta de Freguesia de Branca",
+            "col3": "Serviço público",
+            "col4": "Branca",
+            "col5": "1",
+            "col6": "2013-10-16T14:23:00Z",
+            "col7": "2025-10-24T14:23:00Z",
+            "col8": null,
+            "col9": "507005325"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 1,
+          "cells": {
+            "col1": "Diretor Conselho Arbitragem",
+            "col2": " Associação de Futebol de Aveiro",
+            "col3": "Desporto",
+            "col4": "Aveiro",
+            "col5": "0",
+            "col6": "2015-06-05T14:25:00Z",
+            "col7": "2025-10-18T14:25:00Z",
+            "col8": null,
+            "col9": "501090533"
+          }
+        }
+      ],
+      "hiddenByReason": {
+        "0": 292,
+        "1": 163,
+        "4": 15,
+        "5": 2
+      }
+    }
+  ],
+  "provenance": {
+    "sourceId": "entidade_transparencia",
+    "sourceUrl": "https://entidadetransparencia.pt/titularidades/holder-9630/declaracoes",
+    "fetchedAt": "2026-04-22T16:53:58.918Z",
+    "extractorVersion": "ept-declarations@0.2.0"
+  }
+}

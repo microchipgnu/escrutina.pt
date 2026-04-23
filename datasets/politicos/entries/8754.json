@@ -1,0 +1,141 @@
+{
+  "schemaVersion": 1,
+  "holderId": 8754,
+  "name": "Diogo Filipe da Mata Ferreira",
+  "nif": "241389305",
+  "oppositionKeys": [],
+  "declarations": [
+    {
+      "declarationId": 8861,
+      "natureType": 1,
+      "natureTypeLabel": "Inicial",
+      "year": 2025,
+      "startDate": "2025-10-29T08:21:00.000Z",
+      "endDate": "2029-12-29T08:22:00.000Z",
+      "entity": "Junta de Freguesia de Grândola e Santa Margarida da Serra",
+      "board": "Junta de Freguesia",
+      "role": "Vogal Executivo",
+      "deliveryDate": "2025-12-05T08:53:51.450Z"
+    }
+  ],
+  "mostRecentDeclarationId": 8861,
+  "content": [
+    {
+      "declarationId": 8861,
+      "fields": [
+        {
+          "uuid": "22cdd43f-aebd-43c1-8b47-0eafedb644c8",
+          "label": "Outro Órgão",
+          "type": "Text",
+          "value": "Vogal"
+        },
+        {
+          "uuid": "c83b94a9-5d7a-4061-a001-0c3522d2e533",
+          "label": "Outra Entidade",
+          "type": "Text",
+          "value": "União de Freguesias de Grândola e Santa Margarida da Serra"
+        },
+        {
+          "uuid": "d34723dc-dc8f-4515-abc3-eb2a16d58ed1",
+          "label": "Outro Titular",
+          "type": "Text",
+          "value": "Diogo Filipe da Mata Ferreira"
+        },
+        {
+          "uuid": "b8de313d-cc0d-445d-b211-368794d7a2df",
+          "label": "Exercício de funções em regime de exclusividade",
+          "type": "RadioBtn",
+          "value": "0"
+        },
+        {
+          "uuid": "54854c64-5845-40bb-a536-8c03da55420a",
+          "label": "Sexo",
+          "type": "RadioBtn",
+          "value": "M"
+        },
+        {
+          "uuid": "a5bf96eb-8af0-4c05-bb76-a15f57f8490d",
+          "label": "Naturalidade",
+          "type": "Text",
+          "value": "Setúbal"
+        },
+        {
+          "uuid": "25fa81a1-70d2-4fca-8292-4717ba2e8cdb",
+          "label": "Data nascimento",
+          "type": "DatePicker",
+          "value": "1996-10-16T00:00:00"
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826211",
+          "label": "Estado Civil",
+          "type": "Multiselect",
+          "value": 0
+        },
+        {
+          "uuid": "2b75bfd8-392e-49d7-866f-1353a5e765c3",
+          "label": "Concelho",
+          "type": "Text",
+          "value": "Grândola"
+        }
+      ],
+      "lists": [
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 0,
+          "cells": {
+            "col1": "Vogal",
+            "col2": "União de Freguesias de Grândola e Santa Margarida da Serra",
+            "col3": "Vogal ",
+            "col4": "Rua Dr. Júlio Rosário Costa, 20 7570-128 Grândola",
+            "col5": "1",
+            "col6": "2025-10-29T08:42:00Z",
+            "col7": null,
+            "col8": null,
+            "col9": "510837255"
+          }
+        },
+        {
+          "templateUuid": "62fb0107-a68d-4ba2-822b-bc8adc54369b",
+          "rowIndex": 0,
+          "cells": {
+            "col1": "Renumeração ",
+            "col2": "União das freguesias de Grândola e Santa Margarida da Serra",
+            "col3": "Vogal a Meio Tempo",
+            "col4": "Eleito Local a Meio Tempo",
+            "col5": "2025-10-29T08:47:00Z",
+            "col6": "510837255",
+            "col7": "2026-06-30T07:47:00Z",
+            "col8": 0,
+            "col9": null
+          }
+        },
+        {
+          "templateUuid": "b1f8c095-fe0c-4bb3-b493-902dc0c31232",
+          "rowIndex": 0,
+          "cells": {
+            "col1": "Vogal",
+            "col2": "União das freguesias de Grândola e Santa Margarida da Serra",
+            "col3": "Vogal a Meio Tempo",
+            "col4": "Grândola",
+            "col5": "2025-10-29T08:50:00Z",
+            "col6": "510837255",
+            "col7": "2026-06-30T07:50:00Z",
+            "col8": "false"
+          }
+        }
+      ],
+      "hiddenByReason": {
+        "0": 218,
+        "1": 91,
+        "4": 11,
+        "5": 1
+      }
+    }
+  ],
+  "provenance": {
+    "sourceId": "entidade_transparencia",
+    "sourceUrl": "https://entidadetransparencia.pt/titularidades/holder-8754/declaracoes",
+    "fetchedAt": "2026-04-22T16:40:55.614Z",
+    "extractorVersion": "ept-declarations@0.2.0"
+  }
+}

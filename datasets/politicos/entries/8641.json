@@ -1,0 +1,94 @@
+{
+  "schemaVersion": 1,
+  "holderId": 8641,
+  "name": "Sofia Maria dos Santos Rodrigues",
+  "nif": "253587077",
+  "oppositionKeys": [],
+  "declarations": [
+    {
+      "declarationId": 11729,
+      "natureType": 1,
+      "natureTypeLabel": "Inicial",
+      "year": 2026,
+      "startDate": "2025-11-05T14:37:00.000Z",
+      "endDate": null,
+      "entity": "Câmara Municipal de Velas",
+      "board": "Câmara Municipal",
+      "role": "Vereadora",
+      "deliveryDate": "2026-01-02T17:13:11.580Z"
+    }
+  ],
+  "mostRecentDeclarationId": 11729,
+  "content": [
+    {
+      "declarationId": 11729,
+      "fields": [
+        {
+          "uuid": "b8de313d-cc0d-445d-b211-368794d7a2df",
+          "label": "Exercício de funções em regime de exclusividade",
+          "type": "RadioBtn",
+          "value": "1"
+        },
+        {
+          "uuid": "54854c64-5845-40bb-a536-8c03da55420a",
+          "label": "Sexo",
+          "type": "RadioBtn",
+          "value": "F"
+        },
+        {
+          "uuid": "a5bf96eb-8af0-4c05-bb76-a15f57f8490d",
+          "label": "Naturalidade",
+          "type": "Text",
+          "value": "Santa Maria da Feira"
+        },
+        {
+          "uuid": "25fa81a1-70d2-4fca-8292-4717ba2e8cdb",
+          "label": "Data nascimento",
+          "type": "DatePicker",
+          "value": "1992-11-19T00:00:00"
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826211",
+          "label": "Estado Civil",
+          "type": "Multiselect",
+          "value": 0
+        },
+        {
+          "uuid": "2b75bfd8-392e-49d7-866f-1353a5e765c3",
+          "label": "Concelho",
+          "type": "Text",
+          "value": "Velas"
+        }
+      ],
+      "lists": [
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 0,
+          "cells": {
+            "col1": "Professora",
+            "col2": "EBS de Velas",
+            "col3": "Educação",
+            "col4": "Ilha de S.Jorge",
+            "col5": "1",
+            "col6": "2021-09-01T18:07:00Z",
+            "col7": "2025-11-04T19:09:00Z",
+            "col8": null,
+            "col9": "672002434"
+          }
+        }
+      ],
+      "hiddenByReason": {
+        "0": 209,
+        "1": 83,
+        "4": 10,
+        "5": 1
+      }
+    }
+  ],
+  "provenance": {
+    "sourceId": "entidade_transparencia",
+    "sourceUrl": "https://entidadetransparencia.pt/titularidades/holder-8641/declaracoes",
+    "fetchedAt": "2026-04-22T17:17:08.429Z",
+    "extractorVersion": "ept-declarations@0.2.0"
+  }
+}

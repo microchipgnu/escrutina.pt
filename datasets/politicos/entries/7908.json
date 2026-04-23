@@ -1,0 +1,112 @@
+{
+  "schemaVersion": 1,
+  "holderId": 7908,
+  "name": "Richard Nunes Marques",
+  "nif": "227958357",
+  "oppositionKeys": [],
+  "declarations": [
+    {
+      "declarationId": 5050,
+      "natureType": 1,
+      "natureTypeLabel": "Inicial",
+      "year": 2025,
+      "startDate": "2025-01-01T22:27:00.000Z",
+      "endDate": null,
+      "entity": "Serviço Regional de Proteção Civil, IP-RAM",
+      "board": "Conselho Diretivo",
+      "role": "Presidente",
+      "deliveryDate": "2025-04-21T23:27:59.457Z"
+    }
+  ],
+  "mostRecentDeclarationId": 5050,
+  "content": [
+    {
+      "declarationId": 5050,
+      "fields": [
+        {
+          "uuid": "d34723dc-dc8f-4515-abc3-eb2a16d58ed1",
+          "label": "Outro Titular",
+          "type": "Text",
+          "value": "Richard Nunes Marques"
+        },
+        {
+          "uuid": "b8de313d-cc0d-445d-b211-368794d7a2df",
+          "label": "Exercício de funções em regime de exclusividade",
+          "type": "RadioBtn",
+          "value": "1"
+        },
+        {
+          "uuid": "54854c64-5845-40bb-a536-8c03da55420a",
+          "label": "Sexo",
+          "type": "RadioBtn",
+          "value": "M"
+        },
+        {
+          "uuid": "a5bf96eb-8af0-4c05-bb76-a15f57f8490d",
+          "label": "Naturalidade",
+          "type": "Text",
+          "value": "Reino Unido"
+        },
+        {
+          "uuid": "25fa81a1-70d2-4fca-8292-4717ba2e8cdb",
+          "label": "Data nascimento",
+          "type": "DatePicker",
+          "value": "1979-06-21T00:00:00"
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826211",
+          "label": "Estado Civil",
+          "type": "Multiselect",
+          "value": 0
+        },
+        {
+          "uuid": "2b75bfd8-392e-49d7-866f-1353a5e765c3",
+          "label": "Concelho",
+          "type": "Text",
+          "value": "Santa Cruz"
+        }
+      ],
+      "lists": [
+        {
+          "templateUuid": "b1f8c095-fe0c-4bb3-b493-902dc0c31232",
+          "rowIndex": 0,
+          "cells": {
+            "col1": "Docência",
+            "col2": "FUNDAÇÃO PARA O ESTUDO E DESENVOLVIMENTO DA REGIÃO DE AVEIRO",
+            "col3": "Ensino Superior",
+            "col4": "Aveiro",
+            "col5": "2024-01-01T00:00:00Z",
+            "col6": "502687282",
+            "col7": "2024-12-31T00:00:00Z"
+          }
+        },
+        {
+          "templateUuid": "b1f8c095-fe0c-4bb3-b493-902dc0c31232",
+          "rowIndex": 1,
+          "cells": {
+            "col1": "Formação",
+            "col2": "ASSOCIAÇÃO MADEIRA CLINICAL SIMULATION CENTER - AMCSC",
+            "col3": "formação",
+            "col4": "Funchal",
+            "col5": "2024-01-01T00:00:00Z",
+            "col6": "513709843",
+            "col7": "2024-12-31T00:00:00Z"
+          }
+        }
+      ],
+      "hiddenByReason": {
+        "0": 200,
+        "1": 82,
+        "3": 18,
+        "4": 10,
+        "5": 1
+      }
+    }
+  ],
+  "provenance": {
+    "sourceId": "entidade_transparencia",
+    "sourceUrl": "https://entidadetransparencia.pt/titularidades/holder-7908/declaracoes",
+    "fetchedAt": "2026-04-22T17:13:19.893Z",
+    "extractorVersion": "ept-declarations@0.2.0"
+  }
+}

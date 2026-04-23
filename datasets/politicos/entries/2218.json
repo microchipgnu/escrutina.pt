@@ -1,0 +1,109 @@
+{
+  "schemaVersion": 1,
+  "holderId": 2218,
+  "name": "Noémia Lima Ventura",
+  "nif": "243970323",
+  "oppositionKeys": [],
+  "declarations": [
+    {
+      "declarationId": 7597,
+      "natureType": 32,
+      "natureTypeLabel": "ReElection",
+      "year": 2025,
+      "startDate": "2025-10-30T12:39:00.000Z",
+      "endDate": null,
+      "entity": "Junta de Freguesia de São Vicente Ferreira",
+      "board": "Junta de Freguesia",
+      "role": "Presidente",
+      "deliveryDate": "2025-11-07T13:13:59.947Z"
+    }
+  ],
+  "mostRecentDeclarationId": 7597,
+  "content": [
+    {
+      "declarationId": 7597,
+      "fields": [
+        {
+          "uuid": "b8de313d-cc0d-445d-b211-368794d7a2df",
+          "label": "Exercício de funções em regime de exclusividade",
+          "type": "RadioBtn",
+          "value": "0"
+        },
+        {
+          "uuid": "54854c64-5845-40bb-a536-8c03da55420a",
+          "label": "Sexo",
+          "type": "RadioBtn",
+          "value": "F"
+        },
+        {
+          "uuid": "a5bf96eb-8af0-4c05-bb76-a15f57f8490d",
+          "label": "Naturalidade",
+          "type": "Text",
+          "value": "São José"
+        },
+        {
+          "uuid": "25fa81a1-70d2-4fca-8292-4717ba2e8cdb",
+          "label": "Data nascimento",
+          "type": "DatePicker",
+          "value": "1986-08-22T00:00:00"
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826211",
+          "label": "Estado Civil",
+          "type": "Multiselect",
+          "value": 2
+        },
+        {
+          "uuid": "2b75bfd8-392e-49d7-866f-1353a5e765c3",
+          "label": "Concelho",
+          "type": "Text",
+          "value": "Ponta Delgada"
+        }
+      ],
+      "lists": [
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 0,
+          "cells": {
+            "col1": "vogal do conselho diretivo",
+            "col2": "CQA, IPRA",
+            "col3": "educação",
+            "col4": "Capelas",
+            "col5": "1",
+            "col6": "2021-04-06T12:07:00Z",
+            "col7": null,
+            "col8": null,
+            "col9": "517553813"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 1,
+          "cells": {
+            "col1": "presidente",
+            "col2": "Junta de Freguesia de SVF",
+            "col3": "poder local",
+            "col4": "São Vicente Ferreira",
+            "col5": "1",
+            "col6": "2021-09-29T12:08:00Z",
+            "col7": null,
+            "col8": null,
+            "col9": "512031630"
+          }
+        }
+      ],
+      "hiddenByReason": {
+        "0": 205,
+        "1": 84,
+        "4": 10,
+        "5": 1
+      }
+    }
+  ],
+  "provenance": {
+    "sourceId": "entidade_transparencia",
+    "sourceUrl": "https://entidadetransparencia.pt/titularidades/holder-2218/declaracoes",
+    "fetchedAt": "2026-04-22T17:06:28.710Z",
+    "extractorVersion": "ept-declarations@0.2.0"
+  }
+}

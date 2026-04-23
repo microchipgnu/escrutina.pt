@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "holderId": 5692,
+  "name": "Ana Paula da Cruz Almeida",
+  "nif": "202240266",
+  "oppositionKeys": [],
+  "declarations": [
+    {
+      "declarationId": 7928,
+      "natureType": 32,
+      "natureTypeLabel": "ReElection",
+      "year": 2025,
+      "startDate": "2025-10-30T00:00:00.000Z",
+      "endDate": null,
+      "entity": "Câmara Municipal de Estarreja",
+      "board": "Câmara Municipal",
+      "role": "Vereadora",
+      "deliveryDate": "2025-11-14T23:47:10.877Z"
+    }
+  ],
+  "mostRecentDeclarationId": 7928,
+  "content": [
+    {
+      "declarationId": 7928,
+      "fields": [
+        {
+          "uuid": "d34723dc-dc8f-4515-abc3-eb2a16d58ed1",
+          "label": "Outro Titular",
+          "type": "Text",
+          "value": "Ana Paula Da Cruz Almeida"
+        },
+        {
+          "uuid": "b8de313d-cc0d-445d-b211-368794d7a2df",
+          "label": "Exercício de funções em regime de exclusividade",
+          "type": "RadioBtn",
+          "value": "1"
+        },
+        {
+          "uuid": "54854c64-5845-40bb-a536-8c03da55420a",
+          "label": "Sexo",
+          "type": "RadioBtn",
+          "value": "F"
+        },
+        {
+          "uuid": "a5bf96eb-8af0-4c05-bb76-a15f57f8490d",
+          "label": "Naturalidade",
+          "type": "Text",
+          "value": "Venezuela"
+        },
+        {
+          "uuid": "25fa81a1-70d2-4fca-8292-4717ba2e8cdb",
+          "label": "Data nascimento",
+          "type": "DatePicker",
+          "value": "1973-10-10T00:00:00"
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826211",
+          "label": "Estado Civil",
+          "type": "Multiselect",
+          "value": 2
+        },
+        {
+          "uuid": "2b75bfd8-392e-49d7-866f-1353a5e765c3",
+          "label": "Concelho",
+          "type": "Text",
+          "value": "Estarreja"
+        }
+      ],
+      "lists": [
+        {
+          "templateUuid": "9b58c917-b14c-4eed-9b3c-40c3d99d45da",
+          "rowIndex": 0,
+          "cells": {
+            "col1": "IDTEC, Lda",
+            "col2": "Investigação e Desenvolvimento",
+            "col3": "Águeda",
+            "col4": 225000,
+            "col5": 0.2,
+            "col6": 2,
+            "col7": "510251870",
+            "col8": 1
+          }
+        }
+      ],
+      "hiddenByReason": {
+        "0": 238,
+        "1": 93,
+        "4": 11,
+        "5": 1
+      }
+    }
+  ],
+  "provenance": {
+    "sourceId": "entidade_transparencia",
+    "sourceUrl": "https://entidadetransparencia.pt/titularidades/holder-5692/declaracoes",
+    "fetchedAt": "2026-04-22T16:30:41.598Z",
+    "extractorVersion": "ept-declarations@0.2.0"
+  }
+}

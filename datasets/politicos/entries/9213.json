@@ -1,0 +1,106 @@
+{
+  "schemaVersion": 1,
+  "holderId": 9213,
+  "name": "Ana Isabel Fernandes de Sousa",
+  "nif": "245007130",
+  "oppositionKeys": [],
+  "declarations": [
+    {
+      "declarationId": 9633,
+      "natureType": 1,
+      "natureTypeLabel": "Inicial",
+      "year": 2025,
+      "startDate": "2025-10-25T09:09:00.000Z",
+      "endDate": null,
+      "entity": "Junta de Freguesia de Raiva (Castelo de Paiva)",
+      "board": "Executivo de Junta de Freguesia",
+      "role": "Secretária Junta de Freguesia",
+      "deliveryDate": "2025-12-17T10:44:11.527Z"
+    }
+  ],
+  "mostRecentDeclarationId": 9633,
+  "content": [
+    {
+      "declarationId": 9633,
+      "fields": [
+        {
+          "uuid": "c83b94a9-5d7a-4061-a001-0c3522d2e533",
+          "label": "Outra Entidade",
+          "type": "Text",
+          "value": "Junta de Freguesia da Raiva"
+        },
+        {
+          "uuid": "d34723dc-dc8f-4515-abc3-eb2a16d58ed1",
+          "label": "Outro Titular",
+          "type": "Text",
+          "value": "Ana Isabel Fernandes de Sousa"
+        },
+        {
+          "uuid": "b8de313d-cc0d-445d-b211-368794d7a2df",
+          "label": "Exercício de funções em regime de exclusividade",
+          "type": "RadioBtn",
+          "value": "0"
+        },
+        {
+          "uuid": "54854c64-5845-40bb-a536-8c03da55420a",
+          "label": "Sexo",
+          "type": "RadioBtn",
+          "value": "F"
+        },
+        {
+          "uuid": "a5bf96eb-8af0-4c05-bb76-a15f57f8490d",
+          "label": "Naturalidade",
+          "type": "Text",
+          "value": "Castelo de Paiva"
+        },
+        {
+          "uuid": "25fa81a1-70d2-4fca-8292-4717ba2e8cdb",
+          "label": "Data nascimento",
+          "type": "DatePicker",
+          "value": "1990-06-24T00:00:00"
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826211",
+          "label": "Estado Civil",
+          "type": "Multiselect",
+          "value": 0
+        },
+        {
+          "uuid": "2b75bfd8-392e-49d7-866f-1353a5e765c3",
+          "label": "Concelho",
+          "type": "Text",
+          "value": "Castelo de Paiva"
+        }
+      ],
+      "lists": [
+        {
+          "templateUuid": "62fb0107-a68d-4ba2-822b-bc8adc54369b",
+          "rowIndex": 0,
+          "cells": {
+            "col1": "Abono de família para criança/jovem",
+            "col2": "Instituto da Segurança Social, I.P.",
+            "col3": "Entidade pública – Segurança social e proteção social",
+            "col4": "Apoio social – Abono de família para criança/jovem",
+            "col5": "2020-03-26T00:00:00Z",
+            "col6": "500 715 505",
+            "col7": null,
+            "col8": 0,
+            "col9": null
+          }
+        }
+      ],
+      "hiddenByReason": {
+        "0": 208,
+        "1": 86,
+        "4": 12,
+        "5": 1
+      }
+    }
+  ],
+  "provenance": {
+    "sourceId": "entidade_transparencia",
+    "sourceUrl": "https://entidadetransparencia.pt/titularidades/holder-9213/declaracoes",
+    "fetchedAt": "2026-04-22T16:29:40.862Z",
+    "extractorVersion": "ept-declarations@0.2.0"
+  }
+}

@@ -1,0 +1,124 @@
+{
+  "schemaVersion": 1,
+  "holderId": 6951,
+  "name": "Rui Alberto Pereira Caetano",
+  "nif": "186034040",
+  "oppositionKeys": [],
+  "declarations": [
+    {
+      "declarationId": 7382,
+      "natureType": 1,
+      "natureTypeLabel": "Inicial",
+      "year": 2025,
+      "startDate": "2025-10-27T22:07:00.000Z",
+      "endDate": null,
+      "entity": "Câmara Municipal do Funchal",
+      "board": "Câmara Municipal",
+      "role": "Vereador",
+      "deliveryDate": "2025-10-30T23:31:51.873Z"
+    }
+  ],
+  "mostRecentDeclarationId": 7382,
+  "content": [
+    {
+      "declarationId": 7382,
+      "fields": [
+        {
+          "uuid": "d34723dc-dc8f-4515-abc3-eb2a16d58ed1",
+          "label": "Outro Titular",
+          "type": "Text",
+          "value": "Rui Alberto Pereira Caetano"
+        },
+        {
+          "uuid": "b8de313d-cc0d-445d-b211-368794d7a2df",
+          "label": "Exercício de funções em regime de exclusividade",
+          "type": "RadioBtn",
+          "value": "0"
+        },
+        {
+          "uuid": "54854c64-5845-40bb-a536-8c03da55420a",
+          "label": "Sexo",
+          "type": "RadioBtn",
+          "value": "M"
+        },
+        {
+          "uuid": "a5bf96eb-8af0-4c05-bb76-a15f57f8490d",
+          "label": "Naturalidade",
+          "type": "Text",
+          "value": "Funchal"
+        },
+        {
+          "uuid": "25fa81a1-70d2-4fca-8292-4717ba2e8cdb",
+          "label": "Data nascimento",
+          "type": "DatePicker",
+          "value": "1967-01-19T00:00:00"
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826211",
+          "label": "Estado Civil",
+          "type": "Multiselect",
+          "value": 1
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826212",
+          "label": "Regime de Bens",
+          "type": "Multiselect",
+          "value": 0
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826213",
+          "label": "Nome do cônjuge ou unido/a de facto",
+          "type": "Text",
+          "value": "Tânia Sofia Andrade Gonçalves Caetano"
+        },
+        {
+          "uuid": "2b75bfd8-392e-49d7-866f-1353a5e765c3",
+          "label": "Concelho",
+          "type": "Text",
+          "value": "Funchal"
+        }
+      ],
+      "lists": [
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 0,
+          "cells": {
+            "col1": "Deputado",
+            "col2": "ASSEMBLEIA LEGISLATIVA DA REGIÃO AUTÓNOMA DA MADEIRA",
+            "col3": "Política",
+            "col4": "Avenida do Mar e das Comunidades Madeirenses",
+            "col5": "1",
+            "col6": "2019-10-14T23:00:00Z",
+            "col7": "2025-04-09T22:16:00Z",
+            "col8": null,
+            "col9": "671000624"
+          }
+        },
+        {
+          "templateUuid": "fd85f91f-2803-41bc-b315-ede3a4a66d4e",
+          "rowIndex": 0,
+          "cells": {
+            "col1": 1,
+            "col2": "2025-02-04T23:24:00Z",
+            "col3": null,
+            "col4": "Membro eleito ao Conselho Nacional de Educação com direito a abono de senhas de presença e de ajudas de custo e de transporte nos termos da lei.",
+            "col5": "Participação em conselhos consultivos, comissões de fiscalização ou outros organismos colegiais, quando previstos na lei ou no exercício de fiscalização e controlo de dinheiros públicos",
+            "col6": "false"
+          }
+        }
+      ],
+      "hiddenByReason": {
+        "0": 200,
+        "1": 82,
+        "4": 10,
+        "5": 1
+      }
+    }
+  ],
+  "provenance": {
+    "sourceId": "entidade_transparencia",
+    "sourceUrl": "https://entidadetransparencia.pt/titularidades/holder-6951/declaracoes",
+    "fetchedAt": "2026-04-22T17:14:03.805Z",
+    "extractorVersion": "ept-declarations@0.2.0"
+  }
+}

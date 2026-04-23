@@ -1,0 +1,121 @@
+{
+  "schemaVersion": 1,
+  "holderId": 10830,
+  "name": "Carlos Manuel Rabita Claúdio",
+  "nif": "126306389",
+  "oppositionKeys": [],
+  "declarations": [
+    {
+      "declarationId": 12210,
+      "natureType": 1,
+      "natureTypeLabel": "Inicial",
+      "year": 2026,
+      "startDate": "2025-10-30T18:09:00.000Z",
+      "endDate": null,
+      "entity": "Junta de Freguesia de Valada",
+      "board": "Executivo de Junta de Freguesia",
+      "role": "Presidente",
+      "deliveryDate": "2026-01-11T17:29:34.420Z"
+    }
+  ],
+  "mostRecentDeclarationId": 12210,
+  "content": [
+    {
+      "declarationId": 12210,
+      "fields": [
+        {
+          "uuid": "d34723dc-dc8f-4515-abc3-eb2a16d58ed1",
+          "label": "Outro Titular",
+          "type": "Text",
+          "value": "Carlos Manuel Rabita Cláudio"
+        },
+        {
+          "uuid": "b8de313d-cc0d-445d-b211-368794d7a2df",
+          "label": "Exercício de funções em regime de exclusividade",
+          "type": "RadioBtn",
+          "value": "0"
+        },
+        {
+          "uuid": "54854c64-5845-40bb-a536-8c03da55420a",
+          "label": "Sexo",
+          "type": "RadioBtn",
+          "value": "M"
+        },
+        {
+          "uuid": "a5bf96eb-8af0-4c05-bb76-a15f57f8490d",
+          "label": "Naturalidade",
+          "type": "Text",
+          "value": "Valada - Cartaxo"
+        },
+        {
+          "uuid": "25fa81a1-70d2-4fca-8292-4717ba2e8cdb",
+          "label": "Data nascimento",
+          "type": "DatePicker",
+          "value": "1955-01-23T00:00:00"
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826211",
+          "label": "Estado Civil",
+          "type": "Multiselect",
+          "value": 5
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826213",
+          "label": "Nome do cônjuge ou unido/a de facto",
+          "type": "Text",
+          "value": "Maria de Lurdes Coito Afonso"
+        },
+        {
+          "uuid": "2b75bfd8-392e-49d7-866f-1353a5e765c3",
+          "label": "Concelho",
+          "type": "Text",
+          "value": "Cartaxo"
+        }
+      ],
+      "lists": [
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 0,
+          "cells": {
+            "col1": "Presidente da direção",
+            "col2": "O Tejo - Centro de Dia e ATL de Valada",
+            "col3": "Instituição Particular de Solidariedade Social",
+            "col4": "Valada",
+            "col5": "0",
+            "col6": "2007-07-20T23:00:00Z",
+            "col7": null,
+            "col8": null,
+            "col9": "504700189"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 1,
+          "cells": {
+            "col1": "Vogal da direção",
+            "col2": "O Lusitano Futebol Clube Portomugense",
+            "col3": "Associação desportiva",
+            "col4": "Porto de Muge",
+            "col5": "0",
+            "col6": "2024-12-01T14:34:00Z",
+            "col7": "2025-12-31T10:55:00Z",
+            "col8": null,
+            "col9": "501807209"
+          }
+        }
+      ],
+      "hiddenByReason": {
+        "0": 236,
+        "1": 100,
+        "4": 12,
+        "5": 1
+      }
+    }
+  ],
+  "provenance": {
+    "sourceId": "entidade_transparencia",
+    "sourceUrl": "https://entidadetransparencia.pt/titularidades/holder-10830/declaracoes",
+    "fetchedAt": "2026-04-22T16:38:05.069Z",
+    "extractorVersion": "ept-declarations@0.2.0"
+  }
+}

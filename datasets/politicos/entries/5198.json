@@ -1,0 +1,122 @@
+{
+  "schemaVersion": 1,
+  "holderId": 5198,
+  "name": "Paulo César Araújo Correia",
+  "nif": "268715939",
+  "oppositionKeys": [],
+  "declarations": [
+    {
+      "declarationId": 2421,
+      "natureType": 4,
+      "natureTypeLabel": "Cessação",
+      "year": 2024,
+      "startDate": "2022-03-29T23:00:00.000Z",
+      "endDate": "2024-04-02T16:22:00.000Z",
+      "entity": "Assembleia da República",
+      "board": "Assembleia da República",
+      "role": "Deputado",
+      "deliveryDate": "2024-09-02T17:49:40.280Z"
+    }
+  ],
+  "mostRecentDeclarationId": 2421,
+  "content": [
+    {
+      "declarationId": 2421,
+      "fields": [
+        {
+          "uuid": "b8de313d-cc0d-445d-b211-368794d7a2df",
+          "label": "Exercício de funções em regime de exclusividade",
+          "type": "RadioBtn",
+          "value": "0"
+        },
+        {
+          "uuid": "54854c64-5845-40bb-a536-8c03da55420a",
+          "label": "Sexo",
+          "type": "RadioBtn",
+          "value": "M"
+        },
+        {
+          "uuid": "a5bf96eb-8af0-4c05-bb76-a15f57f8490d",
+          "label": "Naturalidade",
+          "type": "Text",
+          "value": "Penafiel"
+        },
+        {
+          "uuid": "25fa81a1-70d2-4fca-8292-4717ba2e8cdb",
+          "label": "Data nascimento",
+          "type": "DatePicker",
+          "value": "1987-08-05T00:00:00"
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826211",
+          "label": "Estado Civil",
+          "type": "Multiselect",
+          "value": 1
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826212",
+          "label": "Regime de Bens",
+          "type": "Multiselect",
+          "value": 0
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826213",
+          "label": "Nome do cônjuge ou unido/a de facto",
+          "type": "Text",
+          "value": "Sofia Margarida da Silva Tavares"
+        },
+        {
+          "uuid": "2b75bfd8-392e-49d7-866f-1353a5e765c3",
+          "label": "Concelho",
+          "type": "Text",
+          "value": "Penafiel"
+        }
+      ],
+      "lists": [
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 1,
+          "cells": {
+            "col1": "Vereador sem Pelouros ou tempos atribuídos",
+            "col2": "Câmara Municipal de Penafiel",
+            "col3": "Pública",
+            "col4": "Penafiel",
+            "col5": "0",
+            "col6": "2024-10-01T16:41:00Z",
+            "col7": null,
+            "col8": "false",
+            "col9": "501073663"
+          }
+        },
+        {
+          "templateUuid": "62fb0107-a68d-4ba2-822b-bc8adc54369b",
+          "rowIndex": 0,
+          "cells": {
+            "col1": "Senhas Presença",
+            "col2": "Câmara Municipal de Penafiel",
+            "col3": "Pública",
+            "col4": "Senhas de presença pela participação em reuniões de Câmara",
+            "col5": "2021-10-01T16:42:00Z",
+            "col6": "501073663",
+            "col7": null,
+            "col8": null,
+            "col9": null
+          }
+        }
+      ],
+      "hiddenByReason": {
+        "0": 200,
+        "1": 82,
+        "3": 9,
+        "4": 10,
+        "5": 1
+      }
+    }
+  ],
+  "provenance": {
+    "sourceId": "entidade_transparencia",
+    "sourceUrl": "https://entidadetransparencia.pt/titularidades/holder-5198/declaracoes",
+    "fetchedAt": "2026-04-22T17:09:10.110Z",
+    "extractorVersion": "ept-declarations@0.2.0"
+  }
+}

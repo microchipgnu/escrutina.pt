@@ -1,0 +1,136 @@
+{
+  "schemaVersion": 1,
+  "holderId": 8779,
+  "name": "Emanuel Francisco dos Santos Rocha de Abreu Gonçalves",
+  "nif": "213241102",
+  "oppositionKeys": [],
+  "declarations": [
+    {
+      "declarationId": 11410,
+      "natureType": 32,
+      "natureTypeLabel": "ReElection",
+      "year": 2025,
+      "startDate": "2025-10-31T00:00:00.000Z",
+      "endDate": null,
+      "entity": "Câmara Municipal de Oeiras",
+      "board": "Câmara Municipal",
+      "role": "Vice-Presidente",
+      "deliveryDate": "2025-12-30T17:14:02.377Z"
+    }
+  ],
+  "mostRecentDeclarationId": 11410,
+  "content": [
+    {
+      "declarationId": 11410,
+      "fields": [
+        {
+          "uuid": "b8de313d-cc0d-445d-b211-368794d7a2df",
+          "label": "Exercício de funções em regime de exclusividade",
+          "type": "RadioBtn",
+          "value": "1"
+        },
+        {
+          "uuid": "54854c64-5845-40bb-a536-8c03da55420a",
+          "label": "Sexo",
+          "type": "RadioBtn",
+          "value": "M"
+        },
+        {
+          "uuid": "a5bf96eb-8af0-4c05-bb76-a15f57f8490d",
+          "label": "Naturalidade",
+          "type": "Text",
+          "value": "Benguela - Angola"
+        },
+        {
+          "uuid": "25fa81a1-70d2-4fca-8292-4717ba2e8cdb",
+          "label": "Data nascimento",
+          "type": "DatePicker",
+          "value": "1975-02-13T00:00:00"
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826211",
+          "label": "Estado Civil",
+          "type": "Multiselect",
+          "value": 2
+        },
+        {
+          "uuid": "2b75bfd8-392e-49d7-866f-1353a5e765c3",
+          "label": "Concelho",
+          "type": "Text",
+          "value": "OEIRAS"
+        }
+      ],
+      "lists": [
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 0,
+          "cells": {
+            "col1": "Comentário televisivo",
+            "col2": "Media Livre",
+            "col3": "Media",
+            "col4": "Lisboa",
+            "col5": "1",
+            "col6": "2025-01-01T00:00:00Z",
+            "col7": "2025-12-31T00:00:00Z",
+            "col8": null,
+            "col9": "502801034"
+          }
+        },
+        {
+          "templateUuid": "9b58c917-b14c-4eed-9b3c-40c3d99d45da",
+          "rowIndex": 0,
+          "cells": {
+            "col1": "Blissensus, Lda",
+            "col2": "Mobiliário de cozinha",
+            "col3": "São Pedro",
+            "col4": 100000,
+            "col5": 0.1,
+            "col6": 2,
+            "col7": "513417591",
+            "col8": 2
+          }
+        },
+        {
+          "templateUuid": "9b58c917-b14c-4eed-9b3c-40c3d99d45da",
+          "rowIndex": 1,
+          "cells": {
+            "col1": "Prinvest, Lda",
+            "col2": "Consultoria",
+            "col3": "Moçambique",
+            "col4": 6590,
+            "col5": 0.333,
+            "col6": 2,
+            "col7": "0000000000",
+            "col8": 2
+          }
+        },
+        {
+          "templateUuid": "9b58c917-b14c-4eed-9b3c-40c3d99d45da",
+          "rowIndex": 2,
+          "cells": {
+            "col1": "Mogoco Lda.",
+            "col2": "Agricola e Pecuária",
+            "col3": "Moçambique",
+            "col4": 3500,
+            "col5": 0.133,
+            "col6": 2,
+            "col7": "000000000",
+            "col8": 2
+          }
+        }
+      ],
+      "hiddenByReason": {
+        "0": 200,
+        "1": 82,
+        "4": 10,
+        "5": 1
+      }
+    }
+  ],
+  "provenance": {
+    "sourceId": "entidade_transparencia",
+    "sourceUrl": "https://entidadetransparencia.pt/titularidades/holder-8779/declaracoes",
+    "fetchedAt": "2026-04-22T16:42:30.047Z",
+    "extractorVersion": "ept-declarations@0.2.0"
+  }
+}

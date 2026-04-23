@@ -1,0 +1,100 @@
+{
+  "schemaVersion": 1,
+  "holderId": 6475,
+  "name": "António Manuel Seixas Sampaio da Nóvoa",
+  "nif": "138320993",
+  "oppositionKeys": [],
+  "declarations": [
+    {
+      "declarationId": 2198,
+      "natureType": 4,
+      "natureTypeLabel": "Cessação",
+      "year": 2024,
+      "startDate": "2022-06-28T20:42:00.000Z",
+      "endDate": "2024-07-15T18:13:00.000Z",
+      "entity": "Conselho de Estado",
+      "board": "Conselho de Estado",
+      "role": "Membro do Conselho de Estado",
+      "deliveryDate": "2024-07-23T11:50:20.907Z"
+    }
+  ],
+  "mostRecentDeclarationId": 2198,
+  "content": [
+    {
+      "declarationId": 2198,
+      "fields": [
+        {
+          "uuid": "d34723dc-dc8f-4515-abc3-eb2a16d58ed1",
+          "label": "Outro Titular",
+          "type": "Text",
+          "value": "António Manuel Seixas Sampaio da Nóvoa"
+        },
+        {
+          "uuid": "b8de313d-cc0d-445d-b211-368794d7a2df",
+          "label": "Exercício de funções em regime de exclusividade",
+          "type": "RadioBtn",
+          "value": "0"
+        },
+        {
+          "uuid": "54854c64-5845-40bb-a536-8c03da55420a",
+          "label": "Sexo",
+          "type": "RadioBtn",
+          "value": "M"
+        },
+        {
+          "uuid": "a5bf96eb-8af0-4c05-bb76-a15f57f8490d",
+          "label": "Naturalidade",
+          "type": "Text",
+          "value": "Valença"
+        },
+        {
+          "uuid": "25fa81a1-70d2-4fca-8292-4717ba2e8cdb",
+          "label": "Data nascimento",
+          "type": "DatePicker",
+          "value": "1954-12-12T00:00:00"
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826211",
+          "label": "Estado Civil",
+          "type": "Multiselect",
+          "value": 2
+        },
+        {
+          "uuid": "2b75bfd8-392e-49d7-866f-1353a5e765c3",
+          "label": "Concelho",
+          "type": "Text",
+          "value": "Oeiras"
+        }
+      ],
+      "lists": [
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 0,
+          "cells": {
+            "col1": "Professor universitário",
+            "col2": "Universidade de Lisboa",
+            "col3": "Universidade",
+            "col4": "Alameda da Universidade, Lisboa",
+            "col5": "1",
+            "col6": "1987-01-01T00:00:00Z",
+            "col7": "2024-05-14T20:39:00Z",
+            "col8": "false",
+            "col9": "600083853"
+          }
+        }
+      ],
+      "hiddenByReason": {
+        "0": 249,
+        "1": 145,
+        "4": 10,
+        "5": 1
+      }
+    }
+  ],
+  "provenance": {
+    "sourceId": "entidade_transparencia",
+    "sourceUrl": "https://entidadetransparencia.pt/titularidades/holder-6475/declaracoes",
+    "fetchedAt": "2026-04-22T16:34:15.431Z",
+    "extractorVersion": "ept-declarations@0.2.0"
+  }
+}

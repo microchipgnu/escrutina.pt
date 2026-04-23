@@ -1,0 +1,158 @@
+{
+  "schemaVersion": 1,
+  "holderId": 3234,
+  "name": "Maria Paula dos Reis Vaz Freire",
+  "nif": "176396993",
+  "oppositionKeys": [],
+  "declarations": [
+    {
+      "declarationId": 5201,
+      "natureType": 1,
+      "natureTypeLabel": "Inicial",
+      "year": 2025,
+      "startDate": "2025-04-21T16:17:00.000Z",
+      "endDate": "2030-10-19T23:00:00.000Z",
+      "entity": "Autoridade de Supervisão de Seguros e Fundos de Pensões",
+      "board": "Conselho de Administração",
+      "role": "Vogal",
+      "deliveryDate": "2025-05-18T19:01:53.753Z"
+    }
+  ],
+  "mostRecentDeclarationId": 5201,
+  "content": [
+    {
+      "declarationId": 5201,
+      "fields": [
+        {
+          "uuid": "b8de313d-cc0d-445d-b211-368794d7a2df",
+          "label": "Exercício de funções em regime de exclusividade",
+          "type": "RadioBtn",
+          "value": "1"
+        },
+        {
+          "uuid": "54854c64-5845-40bb-a536-8c03da55420a",
+          "label": "Sexo",
+          "type": "RadioBtn",
+          "value": "F"
+        },
+        {
+          "uuid": "a5bf96eb-8af0-4c05-bb76-a15f57f8490d",
+          "label": "Naturalidade",
+          "type": "Text",
+          "value": "Grândola"
+        },
+        {
+          "uuid": "25fa81a1-70d2-4fca-8292-4717ba2e8cdb",
+          "label": "Data nascimento",
+          "type": "DatePicker",
+          "value": "1966-07-07T00:00:00"
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826211",
+          "label": "Estado Civil",
+          "type": "Multiselect",
+          "value": 1
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826212",
+          "label": "Regime de Bens",
+          "type": "Multiselect",
+          "value": 0
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826213",
+          "label": "Nome do cônjuge ou unido/a de facto",
+          "type": "Text",
+          "value": "Paulo Manuel dos Santos Freire"
+        },
+        {
+          "uuid": "2b75bfd8-392e-49d7-866f-1353a5e765c3",
+          "label": "Concelho",
+          "type": "Text",
+          "value": "Oeiras"
+        }
+      ],
+      "lists": [
+        {
+          "templateUuid": "70fdd906-58d5-4682-967d-90ae90805436",
+          "rowIndex": 0,
+          "cells": {
+            "col4": 0.2,
+            "col17": null
+          }
+        },
+        {
+          "templateUuid": "70fdd906-58d5-4682-967d-90ae90805436",
+          "rowIndex": 1,
+          "cells": {
+            "col4": 0.4,
+            "col17": null
+          }
+        },
+        {
+          "templateUuid": "70fdd906-58d5-4682-967d-90ae90805436",
+          "rowIndex": 2,
+          "cells": {
+            "col4": null,
+            "col17": 0.002
+          }
+        },
+        {
+          "templateUuid": "9b58c917-b14c-4eed-9b3c-40c3d99d45da",
+          "rowIndex": 0,
+          "cells": {
+            "col1": "Safre estudos e projetos de engenharia ",
+            "col2": "Engenharia civil: projetos",
+            "col3": "Rua Prof Simões Raposo 20A Lisboa",
+            "col4": 1000000,
+            "col5": 0.2,
+            "col6": 2,
+            "col7": "503311677",
+            "col8": 1
+          }
+        },
+        {
+          "templateUuid": "9b58c917-b14c-4eed-9b3c-40c3d99d45da",
+          "rowIndex": 1,
+          "cells": {
+            "col1": "PPMD Capital",
+            "col2": "Gestão de património",
+            "col3": "Rua Prof Simões Raposo 20A Lisboa",
+            "col4": 800000,
+            "col5": 0.4,
+            "col6": 2,
+            "col7": "514155019",
+            "col8": 1
+          }
+        },
+        {
+          "templateUuid": "9b58c917-b14c-4eed-9b3c-40c3d99d45da",
+          "rowIndex": 2,
+          "cells": {
+            "col1": "Safre SGPS",
+            "col2": "Gestão de património",
+            "col3": "Rua Prof Simões Raposo 20A Lisboa",
+            "col4": 10000,
+            "col5": 0.002,
+            "col6": 2,
+            "col7": "509738508",
+            "col8": 1
+          }
+        }
+      ],
+      "hiddenByReason": {
+        "0": 398,
+        "1": 324,
+        "3": 9,
+        "4": 14,
+        "5": 3
+      }
+    }
+  ],
+  "provenance": {
+    "sourceId": "entidade_transparencia",
+    "sourceUrl": "https://entidadetransparencia.pt/titularidades/holder-3234/declaracoes",
+    "fetchedAt": "2026-04-22T17:03:53.386Z",
+    "extractorVersion": "ept-declarations@0.2.0"
+  }
+}

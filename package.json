@@ -1,0 +1,28 @@
+{
+  "name": "corrupto-pt",
+  "version": "0.0.1",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "scrape:deputados": "bun run src/scrapers/parlamento-deputados.ts",
+    "ingest:ept": "bun run src/scrapers/ept-declarations.ts",
+    "ingest:ept-batch": "bun run src/scrapers/ept-batch.ts",
+    "ingest:ept-all": "bun run src/scrapers/ept-batch-all.ts",
+    "ingest:base": "bun run src/scrapers/base-contratos.ts",
+    "join:base-politicos": "bun run src/analysis/join-base-politicos.ts",
+    "finding": "bun run src/analysis/findings.ts",
+    "rank:leads": "bun run src/analysis/rank-leads.ts",
+    "ingest:parlamento": "bun run src/scrapers/parlamento-atividade.ts",
+    "join:parlamento-politicos": "bun run src/analysis/join-parlamento-politicos.ts"
+  },
+  "dependencies": {
+    "cheerio": "^1.0.0",
+    "playwright": "^1.59.1",
+    "zod": "^3.23.8"
+  },
+  "devDependencies": {
+    "@types/bun": "latest",
+    "exceljs": "^4.4.0",
+    "typescript": "^5.6.0"
+  }
+}

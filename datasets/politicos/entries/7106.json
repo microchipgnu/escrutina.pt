@@ -1,0 +1,112 @@
+{
+  "schemaVersion": 1,
+  "holderId": 7106,
+  "name": "Maria Manuela dos Reis Teixeira",
+  "nif": "220915733",
+  "oppositionKeys": [],
+  "declarations": [
+    {
+      "declarationId": 7252,
+      "natureType": 1,
+      "natureTypeLabel": "Inicial",
+      "year": 2025,
+      "startDate": "2025-06-13T10:46:00.000Z",
+      "endDate": "2026-12-31T11:47:00.000Z",
+      "entity": "CARAM - Centro de Abate da Região Autónoma da Madeira, E.P.E.",
+      "board": "Conselho de Administração",
+      "role": "Vogal",
+      "deliveryDate": "2025-10-14T12:20:37.203Z"
+    }
+  ],
+  "mostRecentDeclarationId": 7252,
+  "content": [
+    {
+      "declarationId": 7252,
+      "fields": [
+        {
+          "uuid": "d34723dc-dc8f-4515-abc3-eb2a16d58ed1",
+          "label": "Outro Titular",
+          "type": "Text",
+          "value": "Maria Manuela dos Reis TEixeira"
+        },
+        {
+          "uuid": "b8de313d-cc0d-445d-b211-368794d7a2df",
+          "label": "Exercício de funções em regime de exclusividade",
+          "type": "RadioBtn",
+          "value": "1"
+        },
+        {
+          "uuid": "54854c64-5845-40bb-a536-8c03da55420a",
+          "label": "Sexo",
+          "type": "RadioBtn",
+          "value": "F"
+        },
+        {
+          "uuid": "a5bf96eb-8af0-4c05-bb76-a15f57f8490d",
+          "label": "Naturalidade",
+          "type": "Text",
+          "value": "Portuguesa"
+        },
+        {
+          "uuid": "25fa81a1-70d2-4fca-8292-4717ba2e8cdb",
+          "label": "Data nascimento",
+          "type": "DatePicker",
+          "value": "1978-01-02T00:00:00"
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826211",
+          "label": "Estado Civil",
+          "type": "Multiselect",
+          "value": 1
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826212",
+          "label": "Regime de Bens",
+          "type": "Multiselect",
+          "value": 0
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826213",
+          "label": "Nome do cônjuge ou unido/a de facto",
+          "type": "Text",
+          "value": "João Gabriel da Silva João"
+        },
+        {
+          "uuid": "2b75bfd8-392e-49d7-866f-1353a5e765c3",
+          "label": "Concelho",
+          "type": "Text",
+          "value": "Funchal"
+        }
+      ],
+      "lists": [
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 0,
+          "cells": {
+            "col1": "Técnico superior",
+            "col2": "CARAM- Centro de Abate da Região Autónoma da Madeira, EPERA",
+            "col3": "Matadouro",
+            "col4": "Santo António da Serra - S. Cruz",
+            "col5": "1",
+            "col6": "2006-05-16T23:00:00Z",
+            "col7": "2025-06-12T11:17:00Z",
+            "col8": null,
+            "col9": "511259085"
+          }
+        }
+      ],
+      "hiddenByReason": {
+        "0": 200,
+        "1": 82,
+        "4": 10,
+        "5": 1
+      }
+    }
+  ],
+  "provenance": {
+    "sourceId": "entidade_transparencia",
+    "sourceUrl": "https://entidadetransparencia.pt/titularidades/holder-7106/declaracoes",
+    "fetchedAt": "2026-04-22T17:03:41.923Z",
+    "extractorVersion": "ept-declarations@0.2.0"
+  }
+}

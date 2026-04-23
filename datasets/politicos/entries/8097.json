@@ -1,0 +1,109 @@
+{
+  "schemaVersion": 1,
+  "holderId": 8097,
+  "name": "Nuno Maria Herculano de Carvalho Pinheiro Torres",
+  "nif": "204348870",
+  "oppositionKeys": [],
+  "declarations": [
+    {
+      "declarationId": 6715,
+      "natureType": 1,
+      "natureTypeLabel": "Inicial",
+      "year": 2025,
+      "startDate": "2025-06-06T13:53:00.000Z",
+      "endDate": null,
+      "entity": "XXV Governo Constitucional",
+      "board": "Governo da República",
+      "role": "Secretário de Estado Adjunto e da Política da Defesa Nacional",
+      "deliveryDate": "2025-07-28T12:05:07.023Z"
+    }
+  ],
+  "mostRecentDeclarationId": 6715,
+  "content": [
+    {
+      "declarationId": 6715,
+      "fields": [
+        {
+          "uuid": "b8de313d-cc0d-445d-b211-368794d7a2df",
+          "label": "Exercício de funções em regime de exclusividade",
+          "type": "RadioBtn",
+          "value": "1"
+        },
+        {
+          "uuid": "54854c64-5845-40bb-a536-8c03da55420a",
+          "label": "Sexo",
+          "type": "RadioBtn",
+          "value": "M"
+        },
+        {
+          "uuid": "a5bf96eb-8af0-4c05-bb76-a15f57f8490d",
+          "label": "Naturalidade",
+          "type": "Text",
+          "value": "Porto"
+        },
+        {
+          "uuid": "25fa81a1-70d2-4fca-8292-4717ba2e8cdb",
+          "label": "Data nascimento",
+          "type": "DatePicker",
+          "value": "1970-05-02T00:00:00"
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826211",
+          "label": "Estado Civil",
+          "type": "Multiselect",
+          "value": 0
+        },
+        {
+          "uuid": "2b75bfd8-392e-49d7-866f-1353a5e765c3",
+          "label": "Concelho",
+          "type": "Text",
+          "value": "Porto"
+        }
+      ],
+      "lists": [
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 0,
+          "cells": {
+            "col1": "Administrador Executivo",
+            "col2": "Fundação Luso-Americana para o Desenvolvimento",
+            "col3": "Membro do Conselho Executivo",
+            "col4": "Rua do Sacramento à Lapa, 21, 1249-090 Lisboa",
+            "col5": "1",
+            "col6": "2024-11-15T15:30:00Z",
+            "col7": "2025-06-06T14:30:00Z",
+            "col8": null,
+            "col9": "501526307"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 1,
+          "cells": {
+            "col1": "Assistente Convidado",
+            "col2": "Universidade Católica Portuguesa - Centro Regional do Porto",
+            "col3": "Docente da Escola do Porto da Faculdade de Direito",
+            "col4": "R. Diogo de Botelho, 1327, 4169-005 Porto",
+            "col5": "1",
+            "col6": "1993-10-01T14:35:00Z",
+            "col7": "2025-06-06T14:35:00Z",
+            "col8": null,
+            "col9": "501082522"
+          }
+        }
+      ],
+      "hiddenByReason": {
+        "0": 220,
+        "1": 86,
+        "4": 11,
+        "5": 1
+      }
+    }
+  ],
+  "provenance": {
+    "sourceId": "entidade_transparencia",
+    "sourceUrl": "https://entidadetransparencia.pt/titularidades/holder-8097/declaracoes",
+    "fetchedAt": "2026-04-22T17:07:07.722Z",
+    "extractorVersion": "ept-declarations@0.2.0"
+  }
+}

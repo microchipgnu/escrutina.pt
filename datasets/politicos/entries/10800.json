@@ -1,0 +1,151 @@
+{
+  "schemaVersion": 1,
+  "holderId": 10800,
+  "name": "João Manuel Pina Gomes",
+  "nif": "189215739",
+  "oppositionKeys": [],
+  "declarations": [
+    {
+      "declarationId": 9870,
+      "natureType": 1,
+      "natureTypeLabel": "Inicial",
+      "year": 2025,
+      "startDate": "2025-11-03T10:53:00.000Z",
+      "endDate": null,
+      "entity": "Câmara Municipal de Fornos de Algodres",
+      "board": "Câmara Municipal",
+      "role": "Vereador",
+      "deliveryDate": "2025-12-19T11:43:46.773Z"
+    }
+  ],
+  "mostRecentDeclarationId": 9870,
+  "content": [
+    {
+      "declarationId": 9870,
+      "fields": [
+        {
+          "uuid": "d34723dc-dc8f-4515-abc3-eb2a16d58ed1",
+          "label": "Outro Titular",
+          "type": "Text",
+          "value": "João Manuel Pina Gomes"
+        },
+        {
+          "uuid": "b8de313d-cc0d-445d-b211-368794d7a2df",
+          "label": "Exercício de funções em regime de exclusividade",
+          "type": "RadioBtn",
+          "value": "0"
+        },
+        {
+          "uuid": "54854c64-5845-40bb-a536-8c03da55420a",
+          "label": "Sexo",
+          "type": "RadioBtn",
+          "value": "M"
+        },
+        {
+          "uuid": "a5bf96eb-8af0-4c05-bb76-a15f57f8490d",
+          "label": "Naturalidade",
+          "type": "Text",
+          "value": "Fornos de Algodres"
+        },
+        {
+          "uuid": "25fa81a1-70d2-4fca-8292-4717ba2e8cdb",
+          "label": "Data nascimento",
+          "type": "DatePicker",
+          "value": "1970-04-04T00:00:00"
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826211",
+          "label": "Estado Civil",
+          "type": "Multiselect",
+          "value": 1
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826212",
+          "label": "Regime de Bens",
+          "type": "Multiselect",
+          "value": 0
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826213",
+          "label": "Nome do cônjuge ou unido/a de facto",
+          "type": "Text",
+          "value": "Susana Maria de Almeida Pinto Gomes"
+        },
+        {
+          "uuid": "2b75bfd8-392e-49d7-866f-1353a5e765c3",
+          "label": "Concelho",
+          "type": "Text",
+          "value": "FORNOS DE ALGODRES"
+        }
+      ],
+      "lists": [
+        {
+          "templateUuid": "70fdd906-58d5-4682-967d-90ae90805436",
+          "rowIndex": 0,
+          "cells": {
+            "col4": 0.51,
+            "col17": null,
+            "col18": null,
+            "col19": null
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 0,
+          "cells": {
+            "col1": "Gerente",
+            "col2": "João Pina Gomes - Soc. Agro-turistica Lda.",
+            "col3": "Agricultura e Turismo",
+            "col4": "Fornos de Algodres",
+            "col5": "0",
+            "col6": "2010-03-05T11:22:00Z",
+            "col7": null,
+            "col8": null,
+            "col9": "509355013"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 1,
+          "cells": {
+            "col1": "Técnico Superior",
+            "col2": "Município de Fornos de Algodres",
+            "col3": "Autarquia Local / Administração Território",
+            "col4": "Fornos de Algodres",
+            "col5": "1",
+            "col6": "1998-07-01T10:28:00Z",
+            "col7": null,
+            "col8": null,
+            "col9": "505592959"
+          }
+        },
+        {
+          "templateUuid": "9b58c917-b14c-4eed-9b3c-40c3d99d45da",
+          "rowIndex": 0,
+          "cells": {
+            "col1": "João Pina Gomes - Sociedade Agro-turistica Lda.",
+            "col2": "Agricultura e Turismo",
+            "col3": "Fornos de Algodres",
+            "col4": 255000,
+            "col5": 0.51,
+            "col6": 2,
+            "col7": "509355013",
+            "col8": 1
+          }
+        }
+      ],
+      "hiddenByReason": {
+        "0": 325,
+        "1": 126,
+        "4": 13,
+        "5": 1
+      }
+    }
+  ],
+  "provenance": {
+    "sourceId": "entidade_transparencia",
+    "sourceUrl": "https://entidadetransparencia.pt/titularidades/holder-10800/declaracoes",
+    "fetchedAt": "2026-04-22T16:50:19.143Z",
+    "extractorVersion": "ept-declarations@0.2.0"
+  }
+}

@@ -1,0 +1,130 @@
+{
+  "schemaVersion": 1,
+  "holderId": 9860,
+  "name": "Rui César da Silva Carvalheira",
+  "nif": "208554769",
+  "oppositionKeys": [],
+  "declarations": [
+    {
+      "declarationId": 12235,
+      "natureType": 4,
+      "natureTypeLabel": "Cessação",
+      "year": 2026,
+      "startDate": "2021-11-01T00:00:00.000Z",
+      "endDate": "2025-10-31T12:59:00.000Z",
+      "entity": "Câmara Municipal de Almada",
+      "board": "Câmara Municipal",
+      "role": "Diretor Municipal",
+      "deliveryDate": "2026-01-12T13:00:35.150Z"
+    }
+  ],
+  "mostRecentDeclarationId": 12235,
+  "content": [
+    {
+      "declarationId": 12235,
+      "fields": [
+        {
+          "uuid": "d34723dc-dc8f-4515-abc3-eb2a16d58ed1",
+          "label": "Outro Titular",
+          "type": "Text",
+          "value": "Rui César da Silva Carvalheira"
+        },
+        {
+          "uuid": "b8de313d-cc0d-445d-b211-368794d7a2df",
+          "label": "Exercício de funções em regime de exclusividade",
+          "type": "RadioBtn",
+          "value": "1"
+        },
+        {
+          "uuid": "54854c64-5845-40bb-a536-8c03da55420a",
+          "label": "Sexo",
+          "type": "RadioBtn",
+          "value": "M"
+        },
+        {
+          "uuid": "a5bf96eb-8af0-4c05-bb76-a15f57f8490d",
+          "label": "Naturalidade",
+          "type": "Text",
+          "value": "Caparica"
+        },
+        {
+          "uuid": "25fa81a1-70d2-4fca-8292-4717ba2e8cdb",
+          "label": "Data nascimento",
+          "type": "DatePicker",
+          "value": "1973-11-23T00:00:00"
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826211",
+          "label": "Estado Civil",
+          "type": "Multiselect",
+          "value": 2
+        },
+        {
+          "uuid": "2b75bfd8-392e-49d7-866f-1353a5e765c3",
+          "label": "Concelho",
+          "type": "Text",
+          "value": "Almada"
+        }
+      ],
+      "lists": [
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 0,
+          "cells": {
+            "col1": "Supervisor de Produção",
+            "col2": "Volkswagen Autoeuropa, Lda",
+            "col3": "Produção Automóvel",
+            "col4": "Palmela",
+            "col5": "1",
+            "col6": "2000-03-01T12:53:00Z",
+            "col7": "2021-10-31T12:53:00Z",
+            "col8": null,
+            "col9": "502616695"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 1,
+          "cells": {
+            "col1": "Vereador substituto",
+            "col2": "CM Almada",
+            "col3": "Autarquia Local",
+            "col4": "Almada",
+            "col5": "1",
+            "col6": "2018-06-29T11:55:00Z",
+            "col7": "2021-09-25T11:56:00Z",
+            "col8": null,
+            "col9": "500051054"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 2,
+          "cells": {
+            "col1": "Vogal CA",
+            "col2": "Wemob, EM SA",
+            "col3": "Empresa Municipal",
+            "col4": "Almada",
+            "col5": "0",
+            "col6": "2019-11-22T12:57:00Z",
+            "col7": "2021-09-25T11:58:00Z",
+            "col8": null,
+            "col9": "507001206"
+          }
+        }
+      ],
+      "hiddenByReason": {
+        "0": 242,
+        "1": 94,
+        "4": 11,
+        "5": 1
+      }
+    }
+  ],
+  "provenance": {
+    "sourceId": "entidade_transparencia",
+    "sourceUrl": "https://entidadetransparencia.pt/titularidades/holder-9860/declaracoes",
+    "fetchedAt": "2026-04-22T17:14:13.067Z",
+    "extractorVersion": "ept-declarations@0.2.0"
+  }
+}

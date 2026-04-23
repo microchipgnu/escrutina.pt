@@ -1,0 +1,130 @@
+{
+  "schemaVersion": 1,
+  "holderId": 150,
+  "name": "Rosalina Sofia Neves Martins",
+  "nif": "215950321",
+  "oppositionKeys": [],
+  "declarations": [
+    {
+      "declarationId": 12298,
+      "natureType": 32,
+      "natureTypeLabel": "ReElection",
+      "year": 2026,
+      "startDate": "2025-10-30T00:00:00.000Z",
+      "endDate": null,
+      "entity": "Junta de Freguesia de Fânzeres e São Pedro da Cova",
+      "board": "Junta de Freguesia",
+      "role": "Presidente",
+      "deliveryDate": "2026-01-13T19:24:15.160Z"
+    }
+  ],
+  "mostRecentDeclarationId": 12298,
+  "content": [
+    {
+      "declarationId": 12298,
+      "fields": [
+        {
+          "uuid": "b8de313d-cc0d-445d-b211-368794d7a2df",
+          "label": "Exercício de funções em regime de exclusividade",
+          "type": "RadioBtn",
+          "value": "1"
+        },
+        {
+          "uuid": "54854c64-5845-40bb-a536-8c03da55420a",
+          "label": "Sexo",
+          "type": "RadioBtn",
+          "value": "F"
+        },
+        {
+          "uuid": "a5bf96eb-8af0-4c05-bb76-a15f57f8490d",
+          "label": "Naturalidade",
+          "type": "Text",
+          "value": "FÂNZERES"
+        },
+        {
+          "uuid": "25fa81a1-70d2-4fca-8292-4717ba2e8cdb",
+          "label": "Data nascimento",
+          "type": "DatePicker",
+          "value": "1976-07-04T00:00:00"
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826211",
+          "label": "Estado Civil",
+          "type": "Multiselect",
+          "value": 1
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826212",
+          "label": "Regime de Bens",
+          "type": "Multiselect",
+          "value": 1
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826213",
+          "label": "Nome do cônjuge ou unido/a de facto",
+          "type": "Text",
+          "value": "NUNO BATISTA RODRIGUES PRADA"
+        },
+        {
+          "uuid": "2b75bfd8-392e-49d7-866f-1353a5e765c3",
+          "label": "Concelho",
+          "type": "Text",
+          "value": "GONDOMAR"
+        }
+      ],
+      "lists": [
+        {
+          "templateUuid": "70fdd906-58d5-4682-967d-90ae90805436",
+          "rowIndex": 0,
+          "cells": {
+            "col4": 0.25,
+            "col17": null,
+            "col18": null,
+            "col19": null
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 0,
+          "cells": {
+            "col1": "PRESIDENTE",
+            "col2": "UNIÃO DE FREGUESIAS DE FÂNZERES E SÃO PEDRO DA COVA",
+            "col3": "PÚBLICO",
+            "col4": "FÂNZERES",
+            "col5": "1",
+            "col6": "2021-10-19T18:18:00Z",
+            "col7": "2025-11-29T19:29:00Z",
+            "col8": null,
+            "col9": "510836690"
+          }
+        },
+        {
+          "templateUuid": "9b58c917-b14c-4eed-9b3c-40c3d99d45da",
+          "rowIndex": 0,
+          "cells": {
+            "col1": "NOGMA-S LDA",
+            "col2": "CONTABILIDADE",
+            "col3": "MAIA",
+            "col4": 25000,
+            "col5": 0.25,
+            "col6": 2,
+            "col7": "514805900",
+            "col8": 1
+          }
+        }
+      ],
+      "hiddenByReason": {
+        "0": 204,
+        "1": 84,
+        "4": 11,
+        "5": 1
+      }
+    }
+  ],
+  "provenance": {
+    "sourceId": "entidade_transparencia",
+    "sourceUrl": "https://entidadetransparencia.pt/titularidades/holder-150/declaracoes",
+    "fetchedAt": "2026-04-22T17:13:56.132Z",
+    "extractorVersion": "ept-declarations@0.2.0"
+  }
+}
