@@ -101,12 +101,16 @@ for f in "$WORK"/contratos-*.ndjson; do
   mv "$f" datasets/contratos/
 done
 
-# ─ Tarballs of raw/ subdirs
-for tarfile in raw-base.tar.gz raw-ept.tar.gz raw-parlamento.tar.gz; do
-  if [ -f "$WORK/$tarfile" ]; then
-    echo "→ extracting $tarfile"
-    tar -xzf "$WORK/$tarfile"
-  fi
+# ─ Tarballs of raw/ subdirs. Extract any *.tar.gz in the release
+# except the leads snapshot (which is gzipped, not tarballed).
+shopt -s nullglob
+for tarfile in "$WORK"/*.tar.gz; do
+  name="$(basename "$tarfile")"
+  case "$name" in
+    leads-*) continue ;;
+  esac
+  echo "→ extracting $name"
+  tar -xzf "$tarfile"
 done
 
 # ─ Leads (compressed)
