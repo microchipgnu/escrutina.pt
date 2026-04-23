@@ -52,12 +52,32 @@ factual, source-cited, neutrally worded.
 
 ## Quick start
 
-Requirements: Bun 1.3+ (Node 22 also works for most scripts).
+Requirements: Bun 1.3+ (Node 22 also works for most scripts), the
+[GitHub CLI](https://cli.github.com) if you want to pull the data
+snapshot.
 
 ```bash
+# Fresh clone — installs deps AND pulls the latest data snapshot
+bun run setup
+
+# Or, if you just want deps (data downloads automatically via postinstall):
 bun install
-bunx playwright install chromium   # only needed for parlamento deputy scraper
+bunx playwright install chromium   # only needed for the parlamento scraper
 ```
+
+The data snapshot (~5 GB compressed: contracts NDJSON + raw scraper
+caches + leads output) lives as a **GitHub Release asset**, not in the
+git tree. After cloning, either `bun run setup` or a plain `bun install`
+will call `scripts/fetch-data.sh --skip-if-present` to download it.
+
+Controls:
+
+- `bun run data:fetch` — force a re-fetch of the latest release
+- `bun run data:fetch -- data-2026-04-23` — pin to a specific snapshot tag
+- `bun run data:publish` — (maintainer only) package local data into a new Release
+
+If you haven't run `gh auth login`, `postinstall` warns and skips cleanly
+— the site still builds from `findings/` + `datasets/politicos/` alone.
 
 ### Pipelines, in rough order of dependency
 

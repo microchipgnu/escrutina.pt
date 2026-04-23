@@ -4,6 +4,10 @@
   "private": true,
   "type": "module",
   "scripts": {
+    "postinstall": "bash scripts/fetch-data.sh --skip-if-present || true",
+    "setup": "bun install && bash scripts/fetch-data.sh",
+    "data:fetch": "bash scripts/fetch-data.sh",
+    "data:publish": "bash scripts/publish-data.sh",
     "scrape:deputados": "bun run src/scrapers/parlamento-deputados.ts",
     "ingest:ept": "bun run src/scrapers/ept-declarations.ts",
     "ingest:ept-batch": "bun run src/scrapers/ept-batch.ts",
