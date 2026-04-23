@@ -136,12 +136,21 @@ value for the conflict-of-interest question.
 
 ### B. Public contracts + spending
 
-#### BASE Modificações Contratuais
+#### BASE Modificações Contratuais — INGESTED
 - **Value:** Contract amendments. A contract signed at €2M that balloons
   to €8M across two amendments is recorded here, not in the main
   contratos table. Detecting overruns is a specific signal.
-- **Access:** Same dados.gov.pt dataset as contracts.
-- **Priority:** HIGH — straightforward to add, immediately useful.
+- **Access:** dados.gov.pt, dataset
+  `contratos-publicos-portal-base-impic-modificacoes-contratuais-de-2012-a-2026`.
+- **Schema:** 8 columns per row — contractId (joins to main table),
+  fundamento legal, tipo de ato, modif date, new price, new duration,
+  publication date, year.
+- **Coverage:** 75,351 amendments across 2012–2026 (monotonic growth:
+  ~500/year early, ~13k/year recent). Total ~42 MB NDJSON, committed
+  directly to the repo.
+- **Ingestor:** `src/scrapers/base-modificacoes.ts` — `bun run ingest:base-mod 2012-2026`
+- **Output:** `datasets/contratos-modificacoes/modificacoes-<year>.ndjson`
+  + `index.json` with per-year metadata.
 
 #### BASE Anúncios + Entidades
 - **Value:** Announcement-level records (pre-adjudication stage; who

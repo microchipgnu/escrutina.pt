@@ -13,6 +13,7 @@
     "ingest:ept-batch": "bun run src/scrapers/ept-batch.ts",
     "ingest:ept-all": "bun run src/scrapers/ept-batch-all.ts",
     "ingest:base": "bun run src/scrapers/base-contratos.ts",
+    "ingest:base-mod": "bun run src/scrapers/base-modificacoes.ts",
     "join:base-politicos": "bun run src/analysis/join-base-politicos.ts",
     "finding": "bun run src/analysis/findings.ts",
     "rank:leads": "bun run src/analysis/rank-leads.ts",

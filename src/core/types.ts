@@ -212,6 +212,39 @@ export const Contrato = z.object({
 export type Contrato = z.infer<typeof Contrato>;
 
 /**
+ * BASE Modificações Contratuais — contract amendments.
+ * One row per amendment event; joins to Contrato.contractId via contractId.
+ * Source: dados.gov.pt/pt/datasets/contratos-publicos-portal-base-impic-
+ *          modificacoes-contratuais-de-2012-a-2026
+ */
+export const ContratoModificacao = z.object({
+  schemaVersion: z.literal(1),
+  /** Joins to Contrato.contractId. An original contract can have many
+   *  modifications; we store each as its own record. */
+  contractId: z.number().int(),
+  /** Year of the modification source file (not necessarily the amendment's
+   *  own calendar year — matches the yearly XLSX split we ingest from). */
+  year: z.number().int(),
+  /** Legal basis cited for the modification (CCP article or equivalent). */
+  fundamento: z.string().nullable(),
+  /** Type of amendment act (e.g. "Acordo entre as partes", "Acto administrativo"). */
+  tipoAto: z.string().nullable(),
+  /** Date the modification was signed / agreed. */
+  modifDate: z.string().datetime().nullable(),
+  /** New contract price after the amendment. Compare vs. Contrato.contractValue. */
+  priceAfterModification: z.number().nullable(),
+  /** Revised execution duration in days (for duration amendments). */
+  executionDurationDaysAfter: z.number().int().nullable(),
+  /** Date the modification was published on the BASE portal. */
+  publicationDate: z.string().datetime().nullable(),
+  sourceId: z.literal("base_modificacoes"),
+  sourceUrl: z.string().url(),
+  fetchedAt: z.string().datetime(),
+  ingestorVersion: z.string(),
+});
+export type ContratoModificacao = z.infer<typeof ContratoModificacao>;
+
+/**
  * Unified politician record — one file per holder.
  * Written to `datasets/politicos/entries/<holderId>.json`.
  *
