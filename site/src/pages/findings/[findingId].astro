@@ -39,21 +39,23 @@ if (!f) throw new Error(`Finding not found: ${findingId}`);
   {f.editorial ? (
     <>
       <section data-reveal>
-        <p class="eyebrow">
-          {f.politico.name} · {f.company.declaredNames[0] ?? f.company.nif}
-        </p>
+        <dl class="entity-strip">
+          <div>
+            <dt>Titular</dt>
+            <dd>{f.politico.name}</dd>
+          </div>
+          <div>
+            <dt>Empresa</dt>
+            <dd>{f.company.declaredNames[0] ?? f.company.nif}</dd>
+          </div>
+        </dl>
+
         {f.editorial.title ? (
           <>
-            <h1
-              style="max-width: 22ch; font-size: clamp(2.2rem, 4.2vw, 3.25rem); line-height: 1.05; letter-spacing: -0.03em; text-wrap: balance; margin-bottom: 1.25rem;"
-              lang="pt"
-            >
+            <h1 class="finding-hero-title" lang="pt">
               {f.editorial.title}
             </h1>
-            <p
-              style="max-width: 52ch; font-family: var(--font-serif); font-size: 1.25rem; line-height: 1.35; letter-spacing: -0.01em; color: var(--fg); text-wrap: balance; margin: 0 0 1.75rem;"
-              lang="pt"
-            >
+            <p class="finding-hero-deck" lang="pt">
               {f.editorial.headline}
             </p>
           </>
@@ -65,9 +67,7 @@ if (!f) throw new Error(`Finding not found: ${findingId}`);
             {f.editorial.headline}
           </h1>
         )}
-        <p
-          style="max-width: 60ch; font-family: var(--font-sans); font-size: 1.0625rem; line-height: 1.65; color: var(--fg-body); text-wrap: pretty; margin: 0 0 2rem;"
-        >
+        <p class="finding-lede">
           {f.editorial.lede}
         </p>
       </section>
@@ -93,7 +93,7 @@ if (!f) throw new Error(`Finding not found: ${findingId}`);
 
       <section data-reveal>
         <p class="eyebrow">Registo</p>
-        <div style="max-width: 68ch; font-size: 1.05rem; line-height: 1.7;">
+        <div class="narrative">
           {f.editorial.narrative
             .split("\n\n")
             .map((para: string) => <p>{para}</p>)}
@@ -103,21 +103,48 @@ if (!f) throw new Error(`Finding not found: ${findingId}`);
       {f.editorial.timeline && f.editorial.timeline.length > 0 && (
         <section data-reveal>
           <h2 data-reveal>Cronologia</h2>
-          <ol style="list-style:none; padding:0; margin:1rem 0; border-left: 1px solid var(--border);">
-            {f.editorial.timeline.map((ev: any) => (
-              <li style="padding: 0.5rem 0 0.5rem 1rem; margin-left: -1px; border-left: 3px solid transparent;"
-                  style-hover="border-left-color: var(--fg);">
-                <div class="mono tiny muted" style="letter-spacing:0.08em;">
-                  {ev.date}
-                  {ev.kind && (
-                    <span class="pill" style="margin-left:0.6rem; background:var(--bg-soft); border-color:var(--border); color:var(--fg-muted);">
-                      {ev.kind === "role" ? "cargo" : ev.kind === "contract" ? "contrato" : "declaração"}
-                    </span>
-                  )}
-                </div>
-                <div style="margin-top:0.2rem; max-width:62ch;">{ev.event}</div>
-              </li>
-            ))}
+          <ol class="timeline">
+            {(() => {
+              let lastYear = "";
+              return f.editorial.timeline.map((ev: any) => {
+                const year = (ev.date ?? "").slice(0, 4) || "—";
+                const showYear = year !== lastYear;
+                lastYear = year;
+                const kindLabel =
+                  ev.kind === "role"
+                    ? "cargo"
+                    : ev.kind === "contract"
+                      ? "contrato"
+                      : ev.kind === "declaration"
+                        ? "declaração"
+                        : ev.kind === "context"
+                          ? "contexto"
+                          : ev.kind ?? "";
+                return (
+                  <>
+                    {showYear && (
+                      <li class="timeline-year" aria-hidden="true">
+                        <span>{year}</span>
+                      </li>
+                    )}
+                    <li class={`timeline-item kind-${ev.kind ?? "other"}`}>
+                      <span class="timeline-dot" aria-hidden="true"></span>
+                      <div class="timeline-meta">
+                        <time class="mono tiny" datetime={ev.date}>
+                          {ev.date}
+                        </time>
+                        {kindLabel && (
+                          <span class={`pill kind-${ev.kind ?? "other"}`}>
+                            {kindLabel}
+                          </span>
+                        )}
+                      </div>
+                      <div class="timeline-event">{ev.event}</div>
+                    </li>
+                  </>
+                );
+              });
+            })()}
           </ol>
         </section>
       )}
@@ -177,11 +204,17 @@ if (!f) throw new Error(`Finding not found: ${findingId}`);
             investigação complementar por jornalistas, pela Entidade para
             a Transparência ou por autoridades competentes.
           </p>
-          <ol style="max-width:62ch; line-height:1.65; color:var(--fg-body); padding-left:1.2rem; margin-top: 1rem;">
+          <ul class="todo-list" aria-label="Linhas por verificar">
             {f.editorial.whatToVerify.map((v: string) => (
-              <li style="margin-bottom: 0.5rem;">{v}</li>
+              <li>
+                <span class="todo-status" aria-hidden="true">
+                  <span class="todo-dot"></span>
+                </span>
+                <span class="todo-text">{v}</span>
+                <span class="todo-badge">em aberto</span>
+              </li>
             ))}
-          </ol>
+          </ul>
         </section>
       )}
 
@@ -209,4 +242,5 @@ if (!f) throw new Error(`Finding not found: ${findingId}`);
       editorial revisto em {formatDate(f.editorial.lastReviewedAt)}
     </p>
   )}
+
 </Base>

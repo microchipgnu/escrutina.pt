@@ -22,6 +22,21 @@ const bodyClass = wide ? "wide" : narrow ? "narrow" : "";
     <title>{title === "escrutina.pt" ? title : `${title} — escrutina.pt`}</title>
     {description && <meta name="description" content={description} />}
 
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg?v=2" />
+    <link rel="alternate icon" href="/favicon.ico?v=2" />
+
+    {/* Resolve theme before first paint to prevent flash */}
+    <script is:inline>
+      (function () {
+        try {
+          var saved = localStorage.getItem("theme");
+          if (saved === "light" || saved === "dark") {
+            document.documentElement.setAttribute("data-theme", saved);
+          }
+        } catch (e) { /* storage blocked */ }
+      })();
+    </script>
+
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
@@ -38,6 +53,21 @@ const bodyClass = wide ? "wide" : narrow ? "narrow" : "";
         <nav>
           <a href="/findings">Casos</a>
           <a href="/about">Sobre</a>
+          <button
+            type="button"
+            id="theme-toggle"
+            class="theme-toggle"
+            aria-label="Alternar tema"
+            title="Alternar tema"
+          >
+            <svg class="icon-light" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="4"></circle>
+              <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+            </svg>
+            <svg class="icon-dark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+            </svg>
+          </button>
         </nav>
       </div>
     </header>
@@ -91,6 +121,28 @@ const bodyClass = wide ? "wide" : narrow ? "narrow" : "";
             el.style.setProperty("--reveal-index", String(i % 10));
             observer.observe(el);
           });
+      })();
+    </script>
+
+    <script is:inline>
+      (function () {
+        var btn = document.getElementById("theme-toggle");
+        if (!btn) return;
+
+        function currentTheme() {
+          var attr = document.documentElement.getAttribute("data-theme");
+          if (attr === "light" || attr === "dark") return attr;
+          return window.matchMedia &&
+            window.matchMedia("(prefers-color-scheme: dark)").matches
+            ? "dark"
+            : "light";
+        }
+
+        btn.addEventListener("click", function () {
+          var next = currentTheme() === "dark" ? "light" : "dark";
+          document.documentElement.setAttribute("data-theme", next);
+          try { localStorage.setItem("theme", next); } catch (e) {}
+        });
       })();
     </script>
   </body>

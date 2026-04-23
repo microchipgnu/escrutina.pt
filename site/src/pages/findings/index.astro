@@ -3,6 +3,22 @@ import Base from "../../layouts/Base.astro";
 import { listFindings, formatEUR } from "../../lib/data";
 
 const findings = listFindings();
+
+const maxValue = findings.reduce(
+  (a, f) => Math.max(a, f.supplierValueEUR),
+  0,
+);
+
+const partyCounts = new Map<string, number>();
+for (const f of findings) {
+  for (const p of f.parliamentaryParties) {
+    partyCounts.set(p, (partyCounts.get(p) ?? 0) + 1);
+  }
+}
+const parties = [...partyCounts.entries()].sort((a, b) => b[1] - a[1]);
+
+const totalValue = findings.reduce((a, f) => a + f.supplierValueEUR, 0);
+const totalContracts = findings.reduce((a, f) => a + f.supplierCount, 0);
 ---
 
 <Base
@@ -18,57 +34,152 @@ const findings = listFindings();
       e contratos públicos. Cada caso é factual: a linguagem é descritiva,
       as fontes são diretas.
     </p>
+
+    <div class="totals-strip">
+      <div>
+        <div class="stat" style="font-size:1.25rem;">{formatEUR(totalValue)}</div>
+        <div class="stat-label">Valor agregado</div>
+      </div>
+      <div>
+        <div class="stat" style="font-size:1.25rem;">{totalContracts.toLocaleString("pt-PT")}</div>
+        <div class="stat-label">Contratos</div>
+      </div>
+      <div>
+        <div class="stat" style="font-size:1.25rem;">
+          {findings.filter((f) => f.hasParliamentary).length}
+        </div>
+        <div class="stat-label">Com atividade parlamentar</div>
+      </div>
+    </div>
+  </section>
+
+  <section data-reveal>
+    <div class="toolbar" id="findings-toolbar">
+      <div class="toolbar-row">
+        <input
+          type="search"
+          id="findings-search"
+          placeholder="Procurar titular, empresa ou manchete…"
+          class="search"
+          autocomplete="off"
+        />
+        <label class="sort-label">
+          <span class="sr-only">Ordenar</span>
+          <select id="findings-sort">
+            <option value="value-desc">Maior valor</option>
+            <option value="value-asc">Menor valor</option>
+            <option value="contracts-desc">Mais contratos</option>
+            <option value="year-desc">Ano mais recente</option>
+            <option value="name-asc">Titular A–Z</option>
+          </select>
+        </label>
+      </div>
+
+      {parties.length > 0 && (
+        <div class="chip-row">
+          <button type="button" class="chip active" data-party="">
+            Todos <span class="chip-count">{findings.length}</span>
+          </button>
+          {parties.map(([p, n]) => (
+            <button type="button" class="chip" data-party={p}>
+              {p} <span class="chip-count">{n}</span>
+            </button>
+          ))}
+        </div>
+      )}
+
+      <div class="toolbar-status">
+        <span id="findings-count">{findings.length}</span> de {findings.length} casos
+        <button type="button" id="findings-reset" class="reset-link" hidden>
+          limpar filtros
+        </button>
+      </div>
+    </div>
   </section>
 
   <section data-reveal>
     {findings.length === 0 ? (
       <p class="muted">Sem casos ainda.</p>
     ) : (
-      <div class="bento" style="grid-template-columns: repeat(2, 1fr);">
-        {findings.map((f) => (
-          <a
-            href={`/findings/${f.findingId}`}
-            class="card plain"
-            data-reveal
-            style="text-decoration:none; color:inherit; display:flex; flex-direction:column; justify-content:space-between; min-height:170px;"
-          >
-            <div>
-              {f.hasParliamentary && (
-                <div style="display:flex; gap:0.35rem; flex-wrap:wrap; margin-bottom:0.75rem;">
-                  <span class="pill deputy">
-                    deputado · {f.parliamentaryParties.join("/")}
-                  </span>
+      <div id="findings-list" class="bento" style="grid-template-columns: repeat(2, 1fr);">
+        {findings.map((f) => {
+          const searchBlob = [
+            f.politicoName,
+            ...(f.companyNames ?? []),
+            f.companyNif,
+            f.headline ?? "",
+            f.politicoRole ?? "",
+          ]
+            .join(" ")
+            .toLowerCase();
+          return (
+            <a
+              href={`/findings/${f.findingId}`}
+              class="card plain finding-card"
+              data-reveal
+              data-value={f.supplierValueEUR}
+              data-contracts={f.supplierCount}
+              data-year={f.yearRange ? f.yearRange[1] : 0}
+              data-name={f.politicoName}
+              data-parties={f.parliamentaryParties.join(",")}
+              data-search={searchBlob}
+            >
+              <div>
+                <div class="finding-tags">
+                  {f.hasParliamentary && (
+                    <span class="pill deputy">
+                      deputado · {f.parliamentaryParties.join("/")}
+                    </span>
+                  )}
+                  {!f.hasParliamentary && f.politicoRole && (
+                    <span class="pill">{f.politicoRole.toLowerCase()}</span>
+                  )}
                 </div>
-              )}
-              {f.headline ? (
-                <div style="font-family: var(--font-serif); font-size: 1.2rem; line-height:1.25; letter-spacing:-0.02em; color: var(--fg); margin-bottom:0.5rem;">
-                  {f.headline}
-                </div>
-              ) : (
-                <div style="font-family: var(--font-serif); font-size: 1.25rem; line-height:1.2; letter-spacing:-0.02em; color: var(--fg); margin-bottom:0.35rem;">
-                  {f.politicoName}
-                </div>
-              )}
-              <div class="small muted">
                 {f.headline ? (
-                  <>{f.politicoName} · {f.companyNames[0] ?? f.companyNif}</>
+                  <div class="finding-title">
+                    {f.headline}
+                  </div>
                 ) : (
-                  f.companyNames[0] ?? f.companyNif
+                  <div class="finding-title">
+                    {f.politicoName}
+                  </div>
                 )}
+                <div class="small muted">
+                  {f.headline ? (
+                    <>{f.politicoName} · {f.companyNames[0] ?? f.companyNif}</>
+                  ) : (
+                    f.companyNames[0] ?? f.companyNif
+                  )}
+                </div>
               </div>
-            </div>
-            <div style="display:flex; justify-content:space-between; align-items:baseline; margin-top:1.25rem; padding-top:0.85rem; border-top:1px solid var(--border);">
-              <span class="mono tiny" style="color: var(--fg-muted); letter-spacing:0.06em;">
-                {f.yearRange ? `${f.yearRange[0]}–${f.yearRange[1]}` : "—"} · {f.supplierCount} contratos
-              </span>
-              <span class="mono" style="font-weight:500; color: var(--fg);">
-                {formatEUR(f.supplierValueEUR)}
-              </span>
-            </div>
-          </a>
-        ))}
+
+              <div class="finding-bar" aria-hidden="true">
+                <span
+                  style={`width: ${
+                    maxValue > 0
+                      ? Math.max(4, (f.supplierValueEUR / maxValue) * 100)
+                      : 0
+                  }%;`}
+                ></span>
+              </div>
+
+              <div class="finding-foot">
+                <span class="mono tiny foot-meta">
+                  {f.yearRange ? `${f.yearRange[0]}–${f.yearRange[1]}` : "—"} · {f.supplierCount} contratos
+                </span>
+                <span class="mono foot-value">
+                  {formatEUR(f.supplierValueEUR)}
+                </span>
+              </div>
+            </a>
+          );
+        })}
       </div>
     )}
+
+    <p id="findings-empty" class="muted" hidden style="margin-top:2rem;">
+      Nenhum caso corresponde aos filtros atuais.
+    </p>
   </section>
 
   <section data-reveal>
@@ -80,4 +191,118 @@ const findings = listFindings();
       </p>
     </blockquote>
   </section>
+
+  <script is:inline>
+    (function () {
+      var list = document.getElementById("findings-list");
+      var search = document.getElementById("findings-search");
+      var sort = document.getElementById("findings-sort");
+      var toolbar = document.getElementById("findings-toolbar");
+      var countEl = document.getElementById("findings-count");
+      var emptyEl = document.getElementById("findings-empty");
+      var resetBtn = document.getElementById("findings-reset");
+      if (!list) return;
+
+      var cards = Array.prototype.slice.call(
+        list.querySelectorAll(".finding-card"),
+      );
+      var state = { q: "", party: "", sort: "value-desc" };
+
+      function apply() {
+        var q = state.q.trim().toLowerCase();
+        var party = state.party;
+        var visible = 0;
+
+        cards.forEach(function (c) {
+          var blob = c.getAttribute("data-search") || "";
+          var parties = (c.getAttribute("data-parties") || "")
+            .split(",")
+            .filter(Boolean);
+          var matchQ = !q || blob.indexOf(q) !== -1;
+          var matchP = !party || parties.indexOf(party) !== -1;
+          if (matchQ && matchP) {
+            c.hidden = false;
+            visible++;
+          } else {
+            c.hidden = true;
+          }
+        });
+
+        var sorted = cards.slice().sort(function (a, b) {
+          switch (state.sort) {
+            case "value-asc":
+              return num(a, "value") - num(b, "value");
+            case "contracts-desc":
+              return num(b, "contracts") - num(a, "contracts");
+            case "year-desc":
+              return num(b, "year") - num(a, "year");
+            case "name-asc":
+              return (a.getAttribute("data-name") || "").localeCompare(
+                b.getAttribute("data-name") || "",
+                "pt",
+              );
+            default:
+              return num(b, "value") - num(a, "value");
+          }
+        });
+        sorted.forEach(function (c) {
+          list.appendChild(c);
+        });
+
+        if (countEl) countEl.textContent = String(visible);
+        if (emptyEl) emptyEl.hidden = visible !== 0;
+        var dirty = !!q || !!party || state.sort !== "value-desc";
+        if (resetBtn) resetBtn.hidden = !dirty;
+      }
+
+      function num(el, key) {
+        return parseFloat(el.getAttribute("data-" + key) || "0") || 0;
+      }
+
+      if (search)
+        search.addEventListener("input", function (e) {
+          state.q = e.target.value || "";
+          apply();
+        });
+      if (sort)
+        sort.addEventListener("change", function (e) {
+          state.sort = e.target.value || "value-desc";
+          apply();
+        });
+
+      if (toolbar) {
+        toolbar.querySelectorAll(".chip").forEach(function (chip) {
+          chip.addEventListener("click", function () {
+            var p = chip.getAttribute("data-party") || "";
+            state.party = p;
+            toolbar.querySelectorAll(".chip").forEach(function (c) {
+              c.classList.toggle(
+                "active",
+                (c.getAttribute("data-party") || "") === p,
+              );
+            });
+            apply();
+          });
+        });
+      }
+
+      if (resetBtn)
+        resetBtn.addEventListener("click", function () {
+          state.q = "";
+          state.party = "";
+          state.sort = "value-desc";
+          if (search) search.value = "";
+          if (sort) sort.value = "value-desc";
+          if (toolbar) {
+            toolbar.querySelectorAll(".chip").forEach(function (c) {
+              c.classList.toggle(
+                "active",
+                (c.getAttribute("data-party") || "") === "",
+              );
+            });
+          }
+          apply();
+        });
+    })();
+  </script>
 </Base>

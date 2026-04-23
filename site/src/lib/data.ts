@@ -99,8 +99,10 @@ export interface FindingSummary {
   lede: string | null;
   status: "draft" | "published";
   generatedAt: string;
+  lastReviewedAt: string | null;
   politicoHolderId: number;
   politicoName: string;
+  politicoRole: string | null;
   companyNif: string;
   companyNames: string[];
   supplierCount: number;
@@ -125,6 +127,10 @@ function loadAllFindings(): void {
     try {
       const raw = JSON.parse(readFileSync(join(FINDINGS_DIR, f), "utf8"));
       _findingFull.set(raw.findingId, raw);
+      const currentRole =
+        (raw.politico?.officeHistory ?? []).find(
+          (o: any) => !o.endDate,
+        )?.role ?? null;
       _findingSummaries.push({
         findingId: raw.findingId,
         title: raw.title,
@@ -132,8 +138,10 @@ function loadAllFindings(): void {
         lede: raw.editorial?.lede ?? null,
         status: raw.status,
         generatedAt: raw.generatedAt,
+        lastReviewedAt: raw.editorial?.lastReviewedAt ?? null,
         politicoHolderId: raw.politico.holderId,
         politicoName: raw.politico.name,
+        politicoRole: currentRole,
         companyNif: raw.company.nif,
         companyNames: raw.company.declaredNames ?? [],
         supplierCount: raw.totals.supplierCount,
