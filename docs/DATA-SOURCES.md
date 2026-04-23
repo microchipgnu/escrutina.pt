@@ -172,13 +172,28 @@ value for the conflict-of-interest question.
 - **Ingestor:** `src/scrapers/base-anuncios.ts` — `bun run ingest:base-anuncios 2012-2026`
 - **Output:** `datasets/anuncios/anuncios-<year>.ndjson` + index.json.
 
-#### BASE Entidades
-- **Value:** Registered buyer/supplier directory from Portal BASE —
-  NIF → canonical name resolution, entity type, some sector metadata.
-  Lower marginal value once contratos + anúncios already carry buyer
-  NIFs; deferred.
-- **Access:** Same dados.gov.pt dataset family.
-- **Priority:** LOW — nice to have, not blocking.
+#### BASE Entidades — INGESTED
+- **Value:** Canonical directory of every entity ever involved in a
+  BASE contract. NIF → canonical name resolution, per-role lifetime
+  aggregates (as buyer AND as supplier), country of origin for foreign
+  entities. Doubles as a sanity-check against our per-year contratos
+  ingest (see per-company cross-check in commit history).
+- **Access:** dados.gov.pt, dataset
+  `contratos-publicos-portal-base-impic-entidades`.
+- **Schema:** 9 columns — nif, designation, totalContracts,
+  supplierCount, supplierTotalEUR, buyerCount, buyerTotalEUR,
+  countryName, countryCode.
+- **Coverage:** 206,843 entities (110,700 with PT NIF, 13,416 flagged
+  foreign). Cumulative, not yearly — this is a single snapshot file.
+  ~89 MB NDJSON, committed inline.
+- **Ingestor:** `src/scrapers/base-entidades.ts` — `bun run ingest:base-entidades`
+- **Output:** `datasets/base-entidades/entidades.ndjson` + index.json.
+- **Sanity-check finding on ingest:** Our per-year contratos corpus
+  (2012–2026) underreports some companies vs. the cumulative Entidades
+  directory — e.g. Odraude +€2.33M over 42 contracts, Quaternaire
+  +€3.14M over 70 contracts. The gap is attributable to pre-2012
+  contracts not yet in our NDJSON. Documenting here so a future
+  "backfill pre-2012 BASE" task has context.
 
 #### TED — Tenders Electronic Daily (EU procurement)
 - **Value:** EU-level public procurement above EU thresholds.

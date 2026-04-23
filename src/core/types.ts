@@ -299,6 +299,41 @@ export const AnuncioBase = z.object({
 export type AnuncioBase = z.infer<typeof AnuncioBase>;
 
 /**
+ * BASE Entidades — canonical directory of every entity that has ever
+ * appeared in a Portal BASE contract, as buyer or supplier. One row per
+ * unique (nifEntidade, country) pair. Superset of what contratos rows
+ * embed: gives authoritative NIF→name resolution, plus aggregate
+ * lifetime contract volumes by role.
+ * Source: dados.gov.pt/pt/datasets/contratos-publicos-portal-base-impic-entidades
+ */
+export const BaseEntidade = z.object({
+  schemaVersion: z.literal(1),
+  /** Portuguese 9-digit NIF, or "-" for foreign entities without PT registration. */
+  nif: z.string(),
+  /** Canonical entity name. */
+  name: z.string(),
+  /** Total contracts this entity appears in (as buyer OR supplier). */
+  totalContracts: z.number().int(),
+  /** Count of contracts as supplier/adjudicatário. */
+  supplierCount: z.number().int(),
+  /** Aggregate initial contract value (€) as supplier — lifetime. */
+  supplierTotalEUR: z.number(),
+  /** Count of contracts as buyer/adjudicante. */
+  buyerCount: z.number().int(),
+  /** Aggregate initial contract value (€) as buyer — lifetime. */
+  buyerTotalEUR: z.number(),
+  /** Country name (e.g. "Luxemburgo"); null when Portuguese. */
+  countryName: z.string().nullable(),
+  /** ISO-ish 2-letter country alias (e.g. "LU"); null when Portuguese. */
+  countryCode: z.string().nullable(),
+  sourceId: z.literal("base_entidades"),
+  sourceUrl: z.string().url(),
+  fetchedAt: z.string().datetime(),
+  ingestorVersion: z.string(),
+});
+export type BaseEntidade = z.infer<typeof BaseEntidade>;
+
+/**
  * Unified politician record — one file per holder.
  * Written to `datasets/politicos/entries/<holderId>.json`.
  *
