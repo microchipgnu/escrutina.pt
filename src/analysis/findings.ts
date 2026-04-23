@@ -40,12 +40,33 @@ interface DeclaredLink {
   declaredSharePercent: number | null;
 }
 
+interface ContractModification {
+  /** Date the modification was signed / agreed (ISO). */
+  modifDate: string | null;
+  /** Type of amendment act (e.g. "Acordo entre as partes", "Acto Administrativo"). */
+  tipoAto: string | null;
+  /** Legal basis cited (CCP article or equivalent). */
+  fundamento: string | null;
+  /** New contract price after the amendment. */
+  priceAfterModification: number | null;
+  /** Revised execution duration in days (for duration amendments). */
+  executionDurationDaysAfter: number | null;
+  /** Date the amendment was published on BASE. */
+  publicationDate: string | null;
+}
+
 interface ContractFacts {
   contractId: number;
   signingDate: string | null;
   year: number;
   procedureType: string | null;
+  /** Original contract value at signing (from the main contratos table). */
   contractValue: number | null;
+  /** Final value after the latest modification, if any amendments exist.
+   *  Equals contractValue when no amendments are recorded. */
+  contractValueAmended: number | null;
+  /** All modifications to this contract in chronological order (may be empty). */
+  modifications: ContractModification[];
   buyerName: string | null;
   buyerNif: string | null;
   object: string | null;
@@ -151,6 +172,12 @@ interface Finding {
     supplierCount: number;
     competitorCount: number;
     supplierValueEUR: number;
+    /** Sum of final contract values after latest modifications (= supplierValueEUR when no amendments exist). */
+    supplierValueAmendedEUR: number;
+    /** Number of supplier contracts with at least one recorded modification. */
+    amendedContractCount: number;
+    /** supplierValueAmendedEUR - supplierValueEUR. Positive = cost overruns; negative = reductions. */
+    supplierValueAmendmentDeltaEUR: number;
     yearRange: [number, number] | null;
     distinctBuyers: number;
     byProcedureType: Record<string, { count: number; valueEUR: number }>;
@@ -218,10 +245,67 @@ function collectDeclaredLinks(politico: PoliticoT, companyNif: string): Declared
   return out;
 }
 
+/**
+ * Load all contract modifications from datasets/contratos-modificacoes/ into
+ * a Map keyed by contractId. Values are chronologically-sorted arrays of
+ * ContractModification records. Returns an empty map if the directory
+ * doesn't exist yet (backwards-compatible with corpora that predate the
+ * modificações ingest).
+ */
+async function loadModificationsByContract(
+  modificacoesDir: string,
+): Promise<Map<number, ContractModification[]>> {
+  const out = new Map<number, ContractModification[]>();
+  let files: string[] = [];
+  try {
+    files = (await readdir(modificacoesDir))
+      .filter((f) => /^modificacoes-\d{4}\.ndjson$/.test(f))
+      .sort();
+  } catch {
+    return out; // directory missing → no amendments known
+  }
+  for (const file of files) {
+    const rl = createInterface({
+      input: createReadStream(`${modificacoesDir}/${file}`, { encoding: "utf8" }),
+      crlfDelay: Infinity,
+    });
+    for await (const line of rl) {
+      if (!line.trim()) continue;
+      const m = JSON.parse(line) as {
+        contractId: number;
+        modifDate: string | null;
+        tipoAto: string | null;
+        fundamento: string | null;
+        priceAfterModification: number | null;
+        executionDurationDaysAfter: number | null;
+        publicationDate: string | null;
+      };
+      const arr = out.get(m.contractId) ?? [];
+      arr.push({
+        modifDate: m.modifDate,
+        tipoAto: m.tipoAto,
+        fundamento: m.fundamento,
+        priceAfterModification: m.priceAfterModification,
+        executionDurationDaysAfter: m.executionDurationDaysAfter,
+        publicationDate: m.publicationDate,
+      });
+      out.set(m.contractId, arr);
+    }
+  }
+  // Sort each contract's amendments by modifDate ASC (earliest first).
+  for (const arr of out.values()) {
+    arr.sort((a, b) => (a.modifDate ?? "").localeCompare(b.modifDate ?? ""));
+  }
+  return out;
+}
+
 async function collectContracts(
   companyNif: string,
   contratosDir: string,
+  modificacoesDir: string,
 ): Promise<ContractFacts[]> {
+  const modsByContract = await loadModificationsByContract(modificacoesDir);
+
   const out: ContractFacts[] = [];
   const files = (await readdir(contratosDir))
     .filter((f) => /^contratos-\d{4}\.ndjson$/.test(f))
@@ -239,12 +323,24 @@ async function collectContracts(
       const isCompetitor =
         !isSupplier && c.competitors.some((s) => s.nif === companyNif);
       if (!isSupplier && !isCompetitor) continue;
+
+      const modifications = modsByContract.get(c.contractId) ?? [];
+      // Latest modification with a non-null priceAfterModification defines
+      // the amended value. If none exists, we fall back to the original.
+      const lastPriceMod = [...modifications]
+        .reverse()
+        .find((m) => m.priceAfterModification !== null);
+      const contractValueAmended =
+        lastPriceMod?.priceAfterModification ?? c.contractValue;
+
       out.push({
         contractId: c.contractId,
         signingDate: c.signingDate,
         year: c.year,
         procedureType: c.procedureType,
         contractValue: c.contractValue,
+        contractValueAmended,
+        modifications,
         buyerName: c.buyer?.name ?? null,
         buyerNif: c.buyer?.nif ?? null,
         object: c.object,
@@ -267,6 +363,13 @@ function computeTotals(contracts: ContractFacts[]) {
   const supplier = contracts.filter((c) => c.side === "supplier");
   const competitor = contracts.filter((c) => c.side === "competitor");
   const supplierValueEUR = supplier.reduce((a, c) => a + (c.contractValue ?? 0), 0);
+  const supplierValueAmendedEUR = supplier.reduce(
+    (a, c) => a + (c.contractValueAmended ?? c.contractValue ?? 0),
+    0,
+  );
+  const amendedContractCount = supplier.filter(
+    (c) => c.modifications && c.modifications.length > 0,
+  ).length;
 
   const byProc: Record<string, { count: number; valueEUR: number }> = {};
   for (const c of supplier) {
@@ -300,6 +403,9 @@ function computeTotals(contracts: ContractFacts[]) {
     supplierCount: supplier.length,
     competitorCount: competitor.length,
     supplierValueEUR,
+    supplierValueAmendedEUR,
+    amendedContractCount,
+    supplierValueAmendmentDeltaEUR: supplierValueAmendedEUR - supplierValueEUR,
     yearRange,
     distinctBuyers: byBuyerMap.size,
     byProcedureType: byProc,
