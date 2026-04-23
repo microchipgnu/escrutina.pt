@@ -20,11 +20,25 @@ const {
 } = Astro.props;
 const bodyClass = wide ? "wide" : narrow ? "narrow" : "";
 
-const siteOrigin = Astro.site ?? new URL("https://corrupto.pt");
+const siteOrigin = Astro.site ?? new URL("https://escrutina.pt");
 const absoluteOg = new URL(ogImage, siteOrigin).toString();
 const absoluteUrl = new URL(Astro.url.pathname, siteOrigin).toString();
 const fullTitle =
   title === "escrutina.pt" ? title : `${title} — escrutina.pt`;
+
+// Social platforms truncate past ~160 chars. Cut at a word boundary.
+function truncateDescription(
+  raw: string | undefined,
+  max = 155,
+): string | undefined {
+  if (!raw) return raw;
+  const clean = raw.replace(/\s+/g, " ").trim();
+  if (clean.length <= max) return clean;
+  const cut = clean.slice(0, max);
+  const lastSpace = cut.lastIndexOf(" ");
+  return (lastSpace > max - 30 ? cut.slice(0, lastSpace) : cut).trim() + "…";
+}
+const metaDescription = truncateDescription(description);
 ---
 
 <!doctype html>
@@ -34,7 +48,7 @@ const fullTitle =
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="generator" content={Astro.generator} />
     <title>{fullTitle}</title>
-    {description && <meta name="description" content={description} />}
+    {metaDescription && <meta name="description" content={metaDescription} />}
 
     <link rel="icon" type="image/svg+xml" href="/favicon.svg?v=3" />
     <link rel="alternate icon" href="/favicon.ico?v=3" />
@@ -42,7 +56,7 @@ const fullTitle =
     {/* Open Graph / Twitter */}
     <meta property="og:site_name" content="escrutina.pt" />
     <meta property="og:title" content={fullTitle} />
-    {description && <meta property="og:description" content={description} />}
+    {metaDescription && <meta property="og:description" content={metaDescription} />}
     <meta property="og:type" content="article" />
     <meta property="og:url" content={absoluteUrl} />
     <meta property="og:image" content={absoluteOg} />
@@ -52,7 +66,7 @@ const fullTitle =
 
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content={fullTitle} />
-    {description && <meta name="twitter:description" content={description} />}
+    {metaDescription && <meta name="twitter:description" content={metaDescription} />}
     <meta name="twitter:image" content={absoluteOg} />
 
     {/* Resolve theme before first paint to prevent flash */}

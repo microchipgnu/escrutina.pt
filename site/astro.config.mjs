@@ -6,7 +6,7 @@ const repoRoot = fileURLToPath(new URL("..", import.meta.url));
 
 // https://astro.build/config
 export default defineConfig({
-  site: "https://corrupto.pt",
+  site: "https://escrutina.pt",
   vite: {
     resolve: {
       alias: {
