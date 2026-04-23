@@ -1,6 +1,6 @@
 # Rita Fragoso de Rhodes Alarcão Júdice de Abreu e Mota × CS Associados: 58 contratos públicos, 2 547 332 € (2012–2026)
 
-> **Status:** draft  ·  Gerado em 2026-04-22
+> **Status:** draft  ·  Gerado em 2026-04-23
 
 O titular declarou 8% de participação social. No mesmo período, a empresa figura como adjudicatária em 58 contratos públicos no Portal BASE, num total de 2 547 332 € (2012–2026), com 21 adjudicantes distintos. Cada facto é auditável através das ligações em "Fontes".
 

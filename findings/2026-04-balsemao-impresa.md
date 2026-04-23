@@ -1,6 +1,6 @@
 # Francisco José Pereira Pinto de Balsemão × Impresa SGPS, SA: 7 contratos públicos, 2 632 721 € (2020–2020)
 
-> **Status:** draft  ·  Gerado em 2026-04-22
+> **Status:** draft  ·  Gerado em 2026-04-23
 
 O titular declarou 2% de participação social. No mesmo período, a empresa figura como adjudicatária em 7 contratos públicos no Portal BASE, num total de 2 632 721 € (2020–2020), com 7 adjudicantes distintos. Cada facto é auditável através das ligações em "Fontes".
 

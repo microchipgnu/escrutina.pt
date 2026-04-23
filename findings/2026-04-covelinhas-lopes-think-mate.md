@@ -1,6 +1,6 @@
 # Francisco Sérgio Covelinhas Lopes × Th1nk Mate, Lda.: 30 contratos públicos, 412 985 € (2021–2025)
 
-> **Status:** draft  ·  Gerado em 2026-04-22
+> **Status:** draft  ·  Gerado em 2026-04-23
 
 O titular declarou 5% de participação social; papel declarado: Diretor Financeiro (2022-08-26 → em curso). No mesmo período, a empresa figura como adjudicatária em 30 contratos públicos no Portal BASE, num total de 412 985 € (2021–2025), com 20 adjudicantes distintos. Cada facto é auditável através das ligações em "Fontes".
 

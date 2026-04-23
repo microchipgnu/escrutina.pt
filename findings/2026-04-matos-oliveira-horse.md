@@ -1,6 +1,6 @@
 # Hugo Daniel Matos de Oliveira × Horse: 3 contratos públicos, 774 000 € (2024–2024)
 
-> **Status:** draft  ·  Gerado em 2026-04-22
+> **Status:** draft  ·  Gerado em 2026-04-23
 
 O titular declarou 0% de participação social. No mesmo período, a empresa figura como adjudicatária em 3 contratos públicos no Portal BASE, num total de 774 000 € (2024–2024), com 1 adjudicantes distintos. Cada facto é auditável através das ligações em "Fontes".
 

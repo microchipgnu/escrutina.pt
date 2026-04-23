@@ -1,6 +1,6 @@
 # Francisco Sérgio Covelinhas Lopes × Portugal Agora 360, Lda.: 4 contratos públicos, 125 400 € (2017–2018)
 
-> **Status:** draft  ·  Gerado em 2026-04-22
+> **Status:** draft  ·  Gerado em 2026-04-23
 
 O titular declarou 50% de participação social; papel declarado: Gerente (2020-07-22 → em curso). No mesmo período, a empresa figura como adjudicatária em 4 contratos públicos no Portal BASE, num total de 125 400 € (2017–2018), com 1 adjudicantes distintos. Cada facto é auditável através das ligações em "Fontes".
 

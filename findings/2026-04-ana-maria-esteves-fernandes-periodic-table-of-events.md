@@ -1,6 +1,6 @@
 # Ana Maria Esteves Fernandes × Periodic Table of Events: 31 contratos públicos, 2 533 952 € (2017–2026)
 
-> **Status:** draft  ·  Gerado em 2026-04-22
+> **Status:** draft  ·  Gerado em 2026-04-23
 
 O titular declarou 80% de participação social; papel declarado: Sócia Gerente (2016-10-07 → em curso). No mesmo período, a empresa figura como adjudicatária em 31 contratos públicos no Portal BASE, num total de 2 533 952 € (2017–2026), com 23 adjudicantes distintos. Cada facto é auditável através das ligações em "Fontes".
 

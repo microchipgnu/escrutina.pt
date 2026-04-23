@@ -1,6 +1,6 @@
 # Francisco Sérgio Covelinhas Lopes × Perfect Reference Consultoria Marketing e Eventos Lda: 10 contratos públicos, 207 315 € (2016–2018)
 
-> **Status:** draft  ·  Gerado em 2026-04-22
+> **Status:** draft  ·  Gerado em 2026-04-23
 
 O titular declarou 50% de participação social. No mesmo período, a empresa figura como adjudicatária em 10 contratos públicos no Portal BASE, num total de 207 315 € (2016–2018), com 4 adjudicantes distintos. Cada facto é auditável através das ligações em "Fontes".
 

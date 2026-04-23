@@ -1,6 +1,6 @@
 # António Manuel Pereira Caldas de Castro Henriques × Movex, SA: 206 contratos públicos, 4 641 151 € (2012–2026)
 
-> **Status:** draft  ·  Gerado em 2026-04-22
+> **Status:** draft  ·  Gerado em 2026-04-23
 
 O titular declarou 90% de participação social; papel declarado: Presidente do CA (2009-01-01 → em curso). No mesmo período, a empresa figura como adjudicatária em 206 contratos públicos no Portal BASE, num total de 4 641 151 € (2012–2026), com 77 adjudicantes distintos. Cada facto é auditável através das ligações em "Fontes".
 

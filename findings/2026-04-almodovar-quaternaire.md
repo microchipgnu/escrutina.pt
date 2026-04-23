@@ -1,6 +1,6 @@
 # Joana Taveira Almodovar × Quaternaire Portugal: 376 contratos públicos, 16 382 641 € (2012–2026)
 
-> **Status:** draft  ·  Gerado em 2026-04-22
+> **Status:** draft  ·  Gerado em 2026-04-23
 
 O titular declarou 1% de participação social. No mesmo período, a empresa figura como adjudicatária em 376 contratos públicos no Portal BASE, num total de 16 382 641 € (2012–2026), com 153 adjudicantes distintos. Cada facto é auditável através das ligações em "Fontes".
 
