@@ -1,6 +1,6 @@
 # João Manuel Moura Rodrigues × Quadrado ao metro, Lda: 5 contratos públicos, 246 050 € (2017–2023)
 
-> **Status:** draft  ·  Gerado em 2026-04-22
+> **Status:** draft  ·  Gerado em 2026-04-23
 
 O titular declarou 50% de participação social. No mesmo período, a empresa figura como adjudicatária em 5 contratos públicos no Portal BASE, num total de 246 050 € (2017–2023), com 3 adjudicantes distintos. Cada facto é auditável através das ligações em "Fontes".
 

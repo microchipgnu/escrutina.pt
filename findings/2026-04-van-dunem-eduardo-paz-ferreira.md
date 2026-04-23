@@ -1,6 +1,6 @@
 # Francisca Eugénia da Silva Dias Van Dunem × Eduardo Paz Ferreira e Associados SPRL: 59 contratos públicos, 2 347 500 € (2013–2025)
 
-> **Status:** draft  ·  Gerado em 2026-04-22
+> **Status:** draft  ·  Gerado em 2026-04-23
 
 O titular declarou 98% de participação social. No mesmo período, a empresa figura como adjudicatária em 59 contratos públicos no Portal BASE, num total de 2 347 500 € (2013–2025), com 26 adjudicantes distintos. Cada facto é auditável através das ligações em "Fontes".
 

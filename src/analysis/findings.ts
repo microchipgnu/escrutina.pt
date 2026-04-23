@@ -55,8 +55,25 @@ interface ContractModification {
   publicationDate: string | null;
 }
 
+interface ContractAnuncio {
+  /** Base price / ceiling for the procedure (max the buyer was willing to pay). */
+  basePriceEUR: number | null;
+  /** Direct URL to the announcement PDF on Diário da República. */
+  announcementUrl: string | null;
+  /** EU procurement CPV codes + descriptions, pipe-separated. */
+  cpvs: string | null;
+  /** Procedure model from the announcement (sometimes richer than the contract's own field). */
+  announcementModel: string | null;
+  /** Bid submission deadline, in days from publication. */
+  bidDeadlineDays: number | null;
+  /** Publication date of the announcement. */
+  announcementPublishedAt: string | null;
+}
+
 interface ContractFacts {
   contractId: number;
+  /** Announcement number, "N/YYYY" format. Joins to BASE anúncios. */
+  announcementNumber: string | null;
   signingDate: string | null;
   year: number;
   procedureType: string | null;
@@ -67,6 +84,11 @@ interface ContractFacts {
   contractValueAmended: number | null;
   /** All modifications to this contract in chronological order (may be empty). */
   modifications: ContractModification[];
+  /** Matched announcement metadata when the contract joins to an anúncio. */
+  anuncio: ContractAnuncio | null;
+  /** Derived: 1 - (contractValue / basePriceEUR). Positive = below ceiling.
+   *  Null when either side is missing or basePriceEUR is 0. */
+  discountPct: number | null;
   buyerName: string | null;
   buyerNif: string | null;
   object: string | null;
@@ -178,6 +200,14 @@ interface Finding {
     amendedContractCount: number;
     /** supplierValueAmendedEUR - supplierValueEUR. Positive = cost overruns; negative = reductions. */
     supplierValueAmendmentDeltaEUR: number;
+    /** Count of supplier contracts joined to a BASE anúncio. */
+    supplierWithAnuncioCount: number;
+    /** Sum of base prices (ceilings) across supplier contracts with matched anúncios. */
+    supplierBasePriceTotalEUR: number;
+    /** Sum of contractValue over the same subset — compare against supplierBasePriceTotalEUR. */
+    supplierValueOfWithAnuncio: number;
+    /** Arithmetic mean discount (1 - value/ceiling). Positive = below ceiling. */
+    meanDiscountPct: number | null;
     yearRange: [number, number] | null;
     distinctBuyers: number;
     byProcedureType: Record<string, { count: number; valueEUR: number }>;
@@ -299,12 +329,76 @@ async function loadModificationsByContract(
   return out;
 }
 
+/**
+ * Load all BASE anúncios into a Map keyed by the composite
+ * "announcementNumber|buyerNif". The nAnuncio format "N/YYYY" is
+ * sequential *per buyer*, not globally unique — the same number can
+ * (and often does) appear for multiple buyers in the same year.
+ * When multiple records share the same composite key (e.g. an "Anúncio
+ * de Abertura" plus a later "Anúncio de Alteração"), we keep the
+ * earliest publicationDate as the canonical opening-of-procedure record.
+ * Returns empty map if directory is missing.
+ */
+async function loadAnunciosByNumber(
+  anunciosDir: string,
+): Promise<Map<string, ContractAnuncio>> {
+  const out = new Map<string, ContractAnuncio>();
+  let files: string[] = [];
+  try {
+    files = (await readdir(anunciosDir))
+      .filter((f) => /^anuncios-\d{4}\.ndjson$/.test(f))
+      .sort();
+  } catch {
+    return out;
+  }
+  const earliest = new Map<string, { pubDate: string; record: any }>();
+  for (const file of files) {
+    const rl = createInterface({
+      input: createReadStream(`${anunciosDir}/${file}`, { encoding: "utf8" }),
+      crlfDelay: Infinity,
+    });
+    for await (const line of rl) {
+      if (!line.trim()) continue;
+      const a = JSON.parse(line) as {
+        announcementNumber: string;
+        buyerNif: string | null;
+        publicationDate: string | null;
+        basePriceEUR: number | null;
+        announcementUrl: string | null;
+        cpvs: string | null;
+        procedureModel: string | null;
+        bidDeadlineDays: number | null;
+      };
+      if (!a.buyerNif) continue;
+      const key = `${a.announcementNumber}|${a.buyerNif}`;
+      const pd = a.publicationDate ?? "";
+      const prev = earliest.get(key);
+      if (!prev || pd < prev.pubDate) {
+        earliest.set(key, { pubDate: pd, record: a });
+      }
+    }
+  }
+  for (const [key, { record }] of earliest.entries()) {
+    out.set(key, {
+      basePriceEUR: record.basePriceEUR,
+      announcementUrl: record.announcementUrl,
+      cpvs: record.cpvs,
+      announcementModel: record.procedureModel,
+      bidDeadlineDays: record.bidDeadlineDays,
+      announcementPublishedAt: record.publicationDate,
+    });
+  }
+  return out;
+}
+
 async function collectContracts(
   companyNif: string,
   contratosDir: string,
   modificacoesDir: string,
+  anunciosDir: string,
 ): Promise<ContractFacts[]> {
   const modsByContract = await loadModificationsByContract(modificacoesDir);
+  const anunciosByNum = await loadAnunciosByNumber(anunciosDir);
 
   const out: ContractFacts[] = [];
   const files = (await readdir(contratosDir))
@@ -333,14 +427,29 @@ async function collectContracts(
       const contractValueAmended =
         lastPriceMod?.priceAfterModification ?? c.contractValue;
 
+      const anuncio =
+        c.announcementNumber && c.buyer?.nif
+          ? anunciosByNum.get(`${c.announcementNumber}|${c.buyer.nif}`) ?? null
+          : null;
+      const discountPct =
+        anuncio &&
+        anuncio.basePriceEUR &&
+        anuncio.basePriceEUR > 0 &&
+        c.contractValue !== null
+          ? 1 - c.contractValue / anuncio.basePriceEUR
+          : null;
+
       out.push({
         contractId: c.contractId,
+        announcementNumber: c.announcementNumber,
         signingDate: c.signingDate,
         year: c.year,
         procedureType: c.procedureType,
         contractValue: c.contractValue,
         contractValueAmended,
         modifications,
+        anuncio,
+        discountPct,
         buyerName: c.buyer?.name ?? null,
         buyerNif: c.buyer?.nif ?? null,
         object: c.object,
@@ -370,6 +479,28 @@ function computeTotals(contracts: ContractFacts[]) {
   const amendedContractCount = supplier.filter(
     (c) => c.modifications && c.modifications.length > 0,
   ).length;
+
+  // Base-price aggregation: sum ceilings for contracts where we have a
+  // matched anúncio, plus a simple arithmetic mean of per-contract
+  // discounts. Both are over the subset with known base price.
+  const supplierWithAnuncio = supplier.filter(
+    (c) => c.anuncio && c.anuncio.basePriceEUR !== null && c.anuncio.basePriceEUR > 0,
+  );
+  const supplierBasePriceTotalEUR = supplierWithAnuncio.reduce(
+    (a, c) => a + (c.anuncio!.basePriceEUR ?? 0),
+    0,
+  );
+  const supplierValueOfWithAnuncio = supplierWithAnuncio.reduce(
+    (a, c) => a + (c.contractValue ?? 0),
+    0,
+  );
+  const discountSamples = supplierWithAnuncio
+    .map((c) => c.discountPct)
+    .filter((d): d is number => d !== null);
+  const meanDiscountPct =
+    discountSamples.length > 0
+      ? discountSamples.reduce((a, d) => a + d, 0) / discountSamples.length
+      : null;
 
   const byProc: Record<string, { count: number; valueEUR: number }> = {};
   for (const c of supplier) {
@@ -406,6 +537,14 @@ function computeTotals(contracts: ContractFacts[]) {
     supplierValueAmendedEUR,
     amendedContractCount,
     supplierValueAmendmentDeltaEUR: supplierValueAmendedEUR - supplierValueEUR,
+    /** Count of supplier contracts with a matched anúncio (basePrice known). */
+    supplierWithAnuncioCount: supplierWithAnuncio.length,
+    /** Sum of ceilings across supplier contracts with known base price. */
+    supplierBasePriceTotalEUR,
+    /** Sum of contractValue over the same subset — pair against basePriceTotal. */
+    supplierValueOfWithAnuncio,
+    /** Arithmetic mean of per-contract discount (positive = below ceiling). */
+    meanDiscountPct,
     yearRange,
     distinctBuyers: byBuyerMap.size,
     byProcedureType: byProc,
@@ -811,6 +950,7 @@ async function main() {
     companyNif,
     "datasets/contratos",
     "datasets/contratos-modificacoes",
+    "datasets/anuncios",
   );
   const supplier = contracts.filter((c) => c.side === "supplier");
   const competitor = contracts.filter((c) => c.side === "competitor");
@@ -901,6 +1041,12 @@ async function main() {
   if (totals.amendedContractCount > 0) {
     console.log(
       `  + amendments:       ${totals.amendedContractCount} contracts · ${formatEUR(totals.supplierValueAmendmentDeltaEUR)} delta · final ${formatEUR(totals.supplierValueAmendedEUR)}`,
+    );
+  }
+  if (totals.supplierWithAnuncioCount > 0 && totals.meanDiscountPct !== null) {
+    const pct = (totals.meanDiscountPct * 100).toFixed(1);
+    console.log(
+      `  + anúncios:         ${totals.supplierWithAnuncioCount} matched · ceiling sum ${formatEUR(totals.supplierBasePriceTotalEUR)} · mean discount ${pct}%`,
     );
   }
   console.log(`  years:              ${totals.yearRange?.join("–") ?? "—"}`);

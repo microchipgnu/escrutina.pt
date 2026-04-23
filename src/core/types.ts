@@ -245,6 +245,60 @@ export const ContratoModificacao = z.object({
 export type ContratoModificacao = z.infer<typeof ContratoModificacao>;
 
 /**
+ * BASE Anúncios — pre-adjudication procurement announcements.
+ * One row per announcement (nAnuncio, e.g. "1/2026"). Joins to
+ * Contrato.announcementNumber where a contract was signed for this
+ * procedure; remains unmatched when the procedure was cancelled,
+ * deserted, or is still open.
+ * Source: dados.gov.pt/pt/datasets/contratos-publicos-portal-base-impic-
+ *          anuncios-de-2012-a-2026
+ */
+export const AnuncioBase = z.object({
+  schemaVersion: z.literal(1),
+  /** Procedure number, format "N/YYYY". Joins to Contrato.announcementNumber. */
+  announcementNumber: z.string(),
+  /** INCM (Imprensa Nacional-Casa da Moeda) publication ID. */
+  incmId: z.number().int().nullable(),
+  /** Year of the source file (matches calendar year in normal cases). */
+  year: z.number().int(),
+  /** Date the announcement was published on DRE. */
+  publicationDate: z.string().datetime().nullable(),
+  /** Buyer entity NIF. */
+  buyerNif: z.string().nullable(),
+  /** Buyer entity name as declared in the announcement. */
+  buyerName: z.string().nullable(),
+  /** Full descriptive text of the announcement (usually the procedure title). */
+  description: z.string().nullable(),
+  /** Direct URL to the announcement PDF on DRE. */
+  announcementUrl: z.string().nullable(),
+  /** DRE número. */
+  drNumber: z.string().nullable(),
+  /** DRE série ("1", "2", "2E", etc.). */
+  drSeries: z.string().nullable(),
+  /** Type of act, e.g. "Anúncio de Abertura", "Anúncio de Alteração", "Declaração de Retificação". */
+  actType: z.string().nullable(),
+  /** Contract kind, e.g. "Aquisição de serviços", "Empreitadas de obras públicas". */
+  contractKind: z.string().nullable(),
+  /** Base price / ceiling for the procedure (maximum the buyer is willing to pay). */
+  basePriceEUR: z.number().nullable(),
+  /** EU procurement CPV codes and descriptions, pipe-separated. */
+  cpvs: z.string().nullable(),
+  /** Procedure model: "Concurso público", "Concurso limitado...", etc. */
+  procedureModel: z.string().nullable(),
+  /** Environmental criteria flag ("Sim" / "Não"). */
+  environmentalCriteria: z.string().nullable(),
+  /** Bid submission deadline, in days from publication. */
+  bidDeadlineDays: z.number().int().nullable(),
+  /** URL to the procurement documents (peças do procedimento). */
+  procedureDocsUrl: z.string().nullable(),
+  sourceId: z.literal("base_anuncios"),
+  sourceUrl: z.string().url(),
+  fetchedAt: z.string().datetime(),
+  ingestorVersion: z.string(),
+});
+export type AnuncioBase = z.infer<typeof AnuncioBase>;
+
+/**
  * Unified politician record — one file per holder.
  * Written to `datasets/politicos/entries/<holderId>.json`.
  *
