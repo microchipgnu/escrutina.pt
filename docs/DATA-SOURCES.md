@@ -104,9 +104,111 @@ notes on reliability.
 
 ## Sources considered, not yet ingested
 
-In rough priority order by expected signal value.
+Organized by thematic axis. Within each group, roughly by expected signal
+value for the conflict-of-interest question.
 
-### IES (Informação Empresarial Simplificada) — VERIFIED BLOCKED
+### A. Political actors, candidates, mandates
+
+#### CNE — candidatos e resultados
+- **Value:** Every electoral candidate since 1976 (nacional, regional,
+  autárquica, europeia) — extends the politico universe beyond
+  "currently has an EpT filing".
+- **Access:** Bulk downloads on cne.pt / mai.gov.pt.
+- **Priority:** MEDIUM — coverage expansion.
+
+#### Wikidata / Wikipedia
+- **Value:** SPARQL-queryable biographical facts — date of birth,
+  academic formation, party affiliations across time, cabinet memberships,
+  family relationships (spouse / parent / sibling politicians).
+- **Access:** Wikidata SPARQL endpoint, free.
+- **Priority:** MEDIUM — enriches pre-EpT biography where EpT is silent;
+  noisy, needs reconciliation against known politico IDs.
+
+#### Arquivo.pt (historical .pt web)
+- **Value:** Snapshots of politicians' sites, party platforms, news
+  articles going back ~15 years. Lets us reconstruct a politico's
+  declared affiliations and positions at a given point in time, even
+  when their current site scrubbed the content.
+- **Access:** Arquivo.pt API, free, Portuguese-operated.
+- **Priority:** LOW-MEDIUM — context enrichment, not systematic ingest.
+
+---
+
+### B. Public contracts + spending
+
+#### BASE Modificações Contratuais
+- **Value:** Contract amendments. A contract signed at €2M that balloons
+  to €8M across two amendments is recorded here, not in the main
+  contratos table. Detecting overruns is a specific signal.
+- **Access:** Same dados.gov.pt dataset as contracts.
+- **Priority:** HIGH — straightforward to add, immediately useful.
+
+#### BASE Anúncios + Entidades
+- **Value:** Announcement-level records (pre-adjudication stage; who
+  was invited to consultas prévias, published concursos) and registered
+  buyer/supplier directory.
+- **Access:** Same dados.gov.pt dataset family.
+- **Priority:** MEDIUM — would let us detect patterns in who is *consulted*
+  vs. who is *adjudicated*.
+
+#### TED — Tenders Electronic Daily (EU procurement)
+- **Value:** EU-level public procurement above EU thresholds.
+  Complements BASE for the higher-value end of the market; cross-border
+  data for Portuguese companies winning abroad.
+- **Access:** TED Europa open data — daily XML dumps, fully public.
+- **Priority:** MEDIUM — narrow (only crosses BASE at high-value
+  contracts) but no technical blockers.
+
+#### Tribunal de Contas — relatórios de auditoria
+- **Value:** Formal audit reports on public entities; flags of
+  irregularities in contracts; follow-up rulings. Would let us annotate
+  findings with "this contract/buyer was flagged by TdC in audit X".
+- **Access:** tcontas.pt — PDF-heavy; searchable metadata; many reports
+  in HTML format post-2020.
+- **Priority:** HIGH long-term, MEDIUM near-term — needs careful
+  extraction (PDF OCR / LLM) to be useful at scale.
+
+---
+
+### C. Political financing
+
+#### ECFP — Entidade das Contas e Financiamentos Políticos
+- **Value:** Party donations from named companies and individuals (above
+  declaration thresholds). Answers a different question from BASE: *did
+  the company that won contracts also fund the politician's party?*
+- **Access:** ecfp.tribunalconstitucional.pt — annual party accounts
+  published as reports; structured data availability is mixed (PDF +
+  some HTML).
+- **Priority:** HIGH — opens a new editorial axis (financing → access)
+  orthogonal to the current contracts axis. Narrow applicability (only
+  politicians whose parties have declared donor companies) but strong
+  signal where it applies.
+
+---
+
+### D. Legislative activity (beyond per-deputy atividade)
+
+#### Parlamento.pt — Atividades<Leg> (legislative-side feed)
+- **Value:** Companion to `AtividadeDeputado<Leg>` — every interpelação,
+  audição, debate, vote outcome *by party*. Useful for matching a
+  deputy's declared interests against votes their party group cast.
+- **Access:** Same URL builder as atividade-deputado, `section=atividades`.
+- **Priority:** MEDIUM.
+
+#### Parlamento.pt — Votações nominais
+- **Value:** Individual deputy roll-call votes **when** *votação nominal*
+  was requested (the exception, not the rule, in Portuguese parliament).
+  Where available, allows per-deputy attribution instead of per-party.
+- **Access:** Scattered across DAR publications referenced in the
+  atividade-deputado feed; needs PDF parsing.
+- **Priority:** LOW-MEDIUM — narrow coverage, but a *high-signal finding*
+  when a declared-interest politico voted nominally on a relevant bill.
+
+---
+
+### E. Corporate + ownership
+
+#### IES (Informação Empresarial Simplificada) — VERIFIED BLOCKED
 
 - **Value:** Ground-truth directors + shareholders of every Portuguese
   company filing annual IES reports. This is how you'd confirm whether
@@ -127,51 +229,78 @@ In rough priority order by expected signal value.
 - **Priority for us now:** PARKED. Re-evaluate if Publicações MJ ingest
   proves valuable.
 
-### Parlamento.pt — Atividades feeds (legislative-side, NOT yet ingested)
-
-- **Value:** The companion `Atividades<Leg>` feed (different from
-  `AtividadeDeputado<Leg>` we already ingested) gives the legislative-side
-  view: every interpelação, audição, debate, vote outcome by party.
-  Useful for matching a deputy's declared interests against votes their
-  party group cast.
-- **Access:** Same parlamento.pt URL builder, just `section=atividades`
-  instead of `atividadeDeputado`.
-- **Priority:** MEDIUM — would let us answer "did the politico's *party*
-  vote on something affecting their declared sector?" Per-deputy
-  attribution remains unavailable except for nominal-vote sessions.
-
-### BASE Modificações Contratuais
-
-- **Value:** Contract amendments. A contract signed at €2M that balloons
-  to €8M across two amendments is recorded here, not in the main
-  contratos table. Detecting overruns is a specific signal.
-- **Access:** Same dados.gov.pt dataset as contracts.
-- **Priority:** MEDIUM-HIGH — straightforward to add, immediately useful.
-
-### CNE — candidatos e resultados
-
-- **Value:** Every electoral candidate since 1976 — national, regional,
-  autárquica, europeia. Extends the politico universe beyond "currently
-  has an EpT filing" to "ran for office at any level, any year".
-- **Access:** Bulk downloads on cne.pt / mai.gov.pt.
-- **Priority:** MEDIUM — expands coverage, less about signal depth.
-
-### Diário da República
-
-- **Value:** Appointments, dismissals, PDM (Plano Director Municipal)
-  changes including land reclassifications from rústico to urbano, specific
-  industry decree-laws. The "what changed legally" stream.
-- **Access:** Official API at dre.pt.
-- **Priority:** MEDIUM — specific niches (rezoning investigations) but
-  high-value in those niches.
-
-### Publicações do Ministério da Justiça (MJ)
-
+#### Publicações do Ministério da Justiça (MJ)
 - **Value:** Deltas in the company register — who became a director of
   which company, when. Companies entering insolvency. Stamp on ownership
   changes that IES only captures once a year.
 - **Access:** Public feed at publicacoes.mj.pt.
-- **Priority:** MEDIUM — keeps the corporate-governance picture current.
+- **Priority:** HIGH — best accessible substitute for IES; keeps the
+  corporate-governance picture current.
+
+#### OpenCorporates
+- **Value:** Third-party aggregator of global company registries,
+  including partial Portuguese coverage pulled from IRN-visible records.
+  Fills some gaps where direct IES/RCBE access is blocked.
+- **Access:** opencorporates.com API — free tier (rate-limited), paid
+  for bulk.
+- **Priority:** LOW-MEDIUM — incomplete for Portugal, but useful as a
+  cross-check for known NIFs.
+
+---
+
+### F. Regulatory + legal
+
+#### Diário da República (DRE)
+- **Value:** Every ministerial order (Despacho), regulamento, decree-law,
+  appointment, dismissal. Lets us ask a different question: *did a
+  minister sign regulation affecting a sector where they have a declared
+  interest?* — structural self-dealing invisible in BASE.
+- **Access:** Official API at dre.pt — structured metadata + full text.
+- **Priority:** HIGH — opens the "regulatory self-dealing" axis.
+
+#### DGSI — jurisprudência (court rulings)
+- **Value:** Public court rulings indexed at dgsi.pt (STA, STJ, Tribunal
+  Constitucional, relações). Would let us annotate findings with
+  judicial outcomes where a declared company was party to a case.
+- **Access:** Free search + retrieval at dgsi.pt; no bulk API, but
+  scrape-friendly.
+- **Priority:** MEDIUM — narrow overlap with our corpus, but high
+  signal where it applies.
+
+#### AT / Segurança Social — listas públicas de devedores
+- **Value:** Named public lists of companies and individuals with tax /
+  SS debt above legal thresholds. Under the CCP, a debtor cannot
+  contract with the State — so a declared-interest company on this list
+  *receiving* contracts would be a hard finding.
+- **Access:**
+  - AT: publicados periodicamente em portaldasfinancas.gov.pt (Lista
+    de devedores).
+  - Segurança Social: seg-social.pt publishes equivalent lists.
+- **Priority:** MEDIUM-HIGH — rare but decisive.
+
+---
+
+### G. Sector regulators (on-demand, when a finding requires it)
+
+These are narrow per-sector, but high-signal for findings whose
+company operates in the regulated domain.
+
+| Regulator | Sector | What it adds |
+|---|---|---|
+| BdP Supervisão | Banking, insurance, asset mgmt | Is the company a regulated financial entity? Key for any banking-adjacent politico. |
+| ERSE | Energy markets | Energy concessions, tariff decisions. |
+| ERSAR | Water, sanitation | Municipal water concessions, tariff oversight. |
+| ANACOM | Telecoms | Spectrum licenses, telecom operators registry. |
+| ANAC | Aviation | Aviation licenses. |
+| Turismo de Portugal | Tourism | RNET (empreendimentos turísticos), RNAL (alojamento local), RNAVT (agências). |
+| DGEG | Energy & geology | Mining concessions, hydrocarbon licenses, renewables concessions. |
+| ICNF | Forest, nature | Forestry concessions, hunting grounds. |
+| ERC | Media ownership | Controlling shareholders of licensed media — directly relevant to Balsemão/Impresa-style findings. |
+| APA | Environment | Environmental licensing (AIA, TUA), industrial permits. |
+
+- **Access:** All publicly searchable; few offer structured bulk data.
+  Most require targeted scraping per finding.
+- **Priority:** ON-DEMAND per finding — not a systematic ingest.
 
 ## Sources considered, not accessible
 
@@ -196,6 +325,15 @@ In rough priority order by expected signal value.
 - **Why blocked:** ~€4 per consultation, no bulk.
 - **Workaround:** None good. If we had RCBE, we'd see the real human
   beneficial owners behind shell companies.
+
+### Tribunal Constitucional — pre-EpT paper declarations
+
+- **Why blocked:** Paper archive at the Constitutional Court of
+  declarações únicas filed under Lei 4/83 and Lei 7/93 before the EpT
+  platform launched in March 2024. No digitization, no public search.
+- **Workaround:** None. Coverage starts at EpT go-live (2024) for most
+  politicians; pre-2024 declarations of any currently-serving official
+  remain opaque except through targeted FOI requests.
 
 ## Sources we don't plan to ingest
 
