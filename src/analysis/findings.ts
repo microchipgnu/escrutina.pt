@@ -807,7 +807,11 @@ async function main() {
   );
   if (declaredNames.length === 0) declaredNames.push(`NIF ${companyNif}`);
 
-  const contracts = await collectContracts(companyNif, "datasets/contratos");
+  const contracts = await collectContracts(
+    companyNif,
+    "datasets/contratos",
+    "datasets/contratos-modificacoes",
+  );
   const supplier = contracts.filter((c) => c.side === "supplier");
   const competitor = contracts.filter((c) => c.side === "competitor");
   const totals = computeTotals(contracts);
@@ -894,6 +898,11 @@ async function main() {
   console.log("");
   console.log(`  supplier contracts: ${totals.supplierCount}`);
   console.log(`  total value:        ${formatEUR(totals.supplierValueEUR)}`);
+  if (totals.amendedContractCount > 0) {
+    console.log(
+      `  + amendments:       ${totals.amendedContractCount} contracts · ${formatEUR(totals.supplierValueAmendmentDeltaEUR)} delta · final ${formatEUR(totals.supplierValueAmendedEUR)}`,
+    );
+  }
   console.log(`  years:              ${totals.yearRange?.join("–") ?? "—"}`);
   console.log(`  distinct buyers:    ${totals.distinctBuyers}`);
 }
