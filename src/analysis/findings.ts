@@ -184,6 +184,19 @@ interface Finding {
   company: {
     nif: string;
     declaredNames: string[];
+    /** Canonical BASE Entidades record when the NIF matches the directory.
+     *  Gives lifetime all-time contract volumes (typically broader than our
+     *  2012+ corpus) and canonical name resolution. Null when the NIF has
+     *  never appeared in any BASE contract. */
+    entidade: {
+      canonicalName: string;
+      supplierCountLifetime: number;
+      supplierTotalEURLifetime: number;
+      buyerCountLifetime: number;
+      buyerTotalEURLifetime: number;
+      countryName: string | null;
+      countryCode: string | null;
+    } | null;
   };
   declaredLinks: DeclaredLink[];
   contracts: {
@@ -211,7 +224,15 @@ interface Finding {
     yearRange: [number, number] | null;
     distinctBuyers: number;
     byProcedureType: Record<string, { count: number; valueEUR: number }>;
-    byBuyer: Array<{ buyerName: string; buyerNif: string | null; count: number; valueEUR: number }>;
+    byBuyer: Array<{
+      buyerName: string;
+      buyerNif: string | null;
+      count: number;
+      valueEUR: number;
+      /** Canonical BASE Entidades name for this NIF (null if unmatched). */
+      canonicalName: string | null;
+      countryCode: string | null;
+    }>;
   };
   /** Optional: present only if the politico is matched to a deputy in our parlamento corpus. */
   parliamentary: ParliamentarySection | null;
@@ -325,6 +346,71 @@ async function loadModificationsByContract(
   // Sort each contract's amendments by modifDate ASC (earliest first).
   for (const arr of out.values()) {
     arr.sort((a, b) => (a.modifDate ?? "").localeCompare(b.modifDate ?? ""));
+  }
+  return out;
+}
+
+interface EntidadeRecord {
+  canonicalName: string;
+  supplierCountLifetime: number;
+  supplierTotalEURLifetime: number;
+  buyerCountLifetime: number;
+  buyerTotalEURLifetime: number;
+  countryName: string | null;
+  countryCode: string | null;
+}
+
+/**
+ * Stream-scan datasets/base-entidades/entidades.ndjson collecting the
+ * records matching the given NIFs. We don't build a full NIF→record map
+ * because the file is 207k lines / ~90 MB and we typically only want
+ * a dozen NIFs per finding. One pass, O(file) time, O(|nifs|) memory.
+ * Returns empty when the directory doesn't exist (backwards-compatible).
+ */
+async function lookupEntidades(
+  entidadesPath: string,
+  nifs: Set<string>,
+): Promise<Map<string, EntidadeRecord>> {
+  const out = new Map<string, EntidadeRecord>();
+  if (nifs.size === 0) return out;
+  try {
+    await stat(entidadesPath);
+  } catch {
+    return out;
+  }
+  const rl = createInterface({
+    input: createReadStream(entidadesPath, { encoding: "utf8" }),
+    crlfDelay: Infinity,
+  });
+  for await (const line of rl) {
+    if (!line.trim()) continue;
+    // Cheap early filter: if none of the wanted NIFs appear in the line,
+    // skip the JSON parse entirely. Saves real wall time on 207k lines.
+    let any = false;
+    for (const n of nifs) {
+      if (line.indexOf(`"nif":"${n}"`) !== -1) {
+        any = true;
+        break;
+      }
+    }
+    if (!any) continue;
+    try {
+      const e = JSON.parse(line);
+      if (nifs.has(e.nif) && !out.has(e.nif)) {
+        out.set(e.nif, {
+          canonicalName: e.name,
+          supplierCountLifetime: e.supplierCount,
+          supplierTotalEURLifetime: e.supplierTotalEUR,
+          buyerCountLifetime: e.buyerCount,
+          buyerTotalEURLifetime: e.buyerTotalEUR,
+          countryName: e.countryName,
+          countryCode: e.countryCode,
+        });
+      }
+    } catch {
+      // skip malformed
+    }
+    if (out.size === nifs.size) break; // all found early
   }
   return out;
 }
@@ -510,12 +596,29 @@ function computeTotals(contracts: ContractFacts[]) {
     e.valueEUR += c.contractValue ?? 0;
   }
 
-  const byBuyerMap = new Map<string, { buyerName: string; buyerNif: string | null; count: number; valueEUR: number }>();
+  const byBuyerMap = new Map<
+    string,
+    {
+      buyerName: string;
+      buyerNif: string | null;
+      count: number;
+      valueEUR: number;
+      canonicalName: string | null;
+      countryCode: string | null;
+    }
+  >();
   for (const c of supplier) {
     const key = c.buyerNif ?? c.buyerName ?? "—";
     const e =
       byBuyerMap.get(key) ??
-      { buyerName: c.buyerName ?? "—", buyerNif: c.buyerNif, count: 0, valueEUR: 0 };
+      {
+        buyerName: c.buyerName ?? "—",
+        buyerNif: c.buyerNif,
+        count: 0,
+        valueEUR: 0,
+        canonicalName: null,
+        countryCode: null,
+      };
     e.count++;
     e.valueEUR += c.contractValue ?? 0;
     byBuyerMap.set(key, e);
@@ -956,6 +1059,27 @@ async function main() {
   const competitor = contracts.filter((c) => c.side === "competitor");
   const totals = computeTotals(contracts);
 
+  // Enrich with canonical BASE Entidades records for the company + top
+  // 10 buyers. Stream-scan with early-exit to avoid loading the full
+  // 207k-line directory into memory.
+  const entidadeNifs = new Set<string>([companyNif]);
+  for (const b of totals.byBuyer.slice(0, 10)) {
+    if (b.buyerNif) entidadeNifs.add(b.buyerNif);
+  }
+  const entidades = await lookupEntidades(
+    "datasets/base-entidades/entidades.ndjson",
+    entidadeNifs,
+  );
+  const companyEntidade = entidades.get(companyNif) ?? null;
+  totals.byBuyer = totals.byBuyer.map((b) => {
+    const e = b.buyerNif ? entidades.get(b.buyerNif) : undefined;
+    return {
+      ...b,
+      canonicalName: e?.canonicalName ?? null,
+      countryCode: e?.countryCode ?? null,
+    };
+  });
+
   const findingId =
     slug ??
     `${new Date().toISOString().slice(0, 7)}-${politico.name
@@ -993,6 +1117,7 @@ async function main() {
     company: {
       nif: companyNif,
       declaredNames,
+      entidade: companyEntidade,
     },
     declaredLinks,
     contracts: { supplier, competitor },
@@ -1048,6 +1173,20 @@ async function main() {
     console.log(
       `  + anúncios:         ${totals.supplierWithAnuncioCount} matched · ceiling sum ${formatEUR(totals.supplierBasePriceTotalEUR)} · mean discount ${pct}%`,
     );
+  }
+  if (companyEntidade) {
+    const dCount = companyEntidade.supplierCountLifetime - totals.supplierCount;
+    const dValue =
+      companyEntidade.supplierTotalEURLifetime - totals.supplierValueEUR;
+    if (dCount > 0 || dValue > 10_000) {
+      console.log(
+        `  + entidades:        lifetime ${companyEntidade.supplierCountLifetime} contracts (+${dCount} pre-2012) · ${formatEUR(companyEntidade.supplierTotalEURLifetime)} (+${formatEUR(dValue)} pre-2012)`,
+      );
+    } else {
+      console.log(
+        `  + entidades:        canonical name confirmed; lifetime matches 2012+ corpus`,
+      );
+    }
   }
   console.log(`  years:              ${totals.yearRange?.join("–") ?? "—"}`);
   console.log(`  distinct buyers:    ${totals.distinctBuyers}`);

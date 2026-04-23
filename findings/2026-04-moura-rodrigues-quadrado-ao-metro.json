@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "findingId": "2026-04-moura-rodrigues-quadrado-ao-metro",
-  "generatedAt": "2026-04-23T13:32:22.550Z",
+  "generatedAt": "2026-04-23T14:37:37.864Z",
   "status": "draft",
   "title": "João Manuel Moura Rodrigues × Quadrado ao metro, Lda: 5 contratos públicos, 246 050 € (2017–2023)",
   "summary": "O titular declarou 50% de participação social. No mesmo período, a empresa figura como adjudicatária em 5 contratos públicos no Portal BASE, num total de 246 050 € (2017–2023), com 3 adjudicantes distintos. Cada facto é auditável através das ligações em \"Fontes\".",
@@ -65,7 +65,16 @@
     "nif": "508254493",
     "declaredNames": [
       "Quadrado ao metro, Lda"
-    ]
+    ],
+    "entidade": {
+      "canonicalName": "QUADRADOAOMETRO - Consultores de Engenharia. Lda.",
+      "supplierCountLifetime": 5,
+      "supplierTotalEURLifetime": 246050,
+      "buyerCountLifetime": 0,
+      "buyerTotalEURLifetime": 0,
+      "countryName": "Portugal",
+      "countryCode": "PT"
+    }
   },
   "declaredLinks": [
     {
@@ -339,19 +348,25 @@
         "buyerName": "Município de Leiria",
         "buyerNif": "505181266",
         "count": 3,
-        "valueEUR": 166900
+        "valueEUR": 166900,
+        "canonicalName": "Município de Leiria",
+        "countryCode": "PT"
       },
       {
         "buyerName": "Município de Ourém",
         "buyerNif": "501280740",
         "count": 1,
-        "valueEUR": 64900
+        "valueEUR": 64900,
+        "canonicalName": "Município de Ourém",
+        "countryCode": "PT"
       },
       {
         "buyerName": "Município de Sesimbra",
         "buyerNif": "501144218",
         "count": 1,
-        "valueEUR": 14250
+        "valueEUR": 14250,
+        "canonicalName": "Município de Sesimbra",
+        "countryCode": "PT"
       }
     ]
   },

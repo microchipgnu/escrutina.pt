@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "findingId": "2026-04-covelinhas-lopes-portugal-agora-360",
-  "generatedAt": "2026-04-23T13:31:53.387Z",
+  "generatedAt": "2026-04-23T14:37:06.967Z",
   "status": "draft",
   "title": "Francisco Sérgio Covelinhas Lopes × Portugal Agora 360, Lda.: 4 contratos públicos, 125 400 € (2017–2018)",
   "summary": "O titular declarou 50% de participação social; papel declarado: Gerente (2020-07-22 → em curso). No mesmo período, a empresa figura como adjudicatária em 4 contratos públicos no Portal BASE, num total de 125 400 € (2017–2018), com 1 adjudicantes distintos. Cada facto é auditável através das ligações em \"Fontes\".",
@@ -44,7 +44,16 @@
     "nif": "514462892",
     "declaredNames": [
       "Portugal Agora 360, Lda."
-    ]
+    ],
+    "entidade": {
+      "canonicalName": "Portugal Agora 360,Lda",
+      "supplierCountLifetime": 4,
+      "supplierTotalEURLifetime": 125400,
+      "buyerCountLifetime": 0,
+      "buyerTotalEURLifetime": 0,
+      "countryName": "Portugal",
+      "countryCode": "PT"
+    }
   },
   "declaredLinks": [
     {
@@ -228,7 +237,9 @@
         "buyerName": "Município do Peso da Régua",
         "buyerNif": "506829260",
         "count": 4,
-        "valueEUR": 125400
+        "valueEUR": 125400,
+        "canonicalName": "Município do Peso da Régua",
+        "countryCode": "PT"
       }
     ]
   },
