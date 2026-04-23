@@ -152,13 +152,33 @@ value for the conflict-of-interest question.
 - **Output:** `datasets/contratos-modificacoes/modificacoes-<year>.ndjson`
   + `index.json` with per-year metadata.
 
-#### BASE Anúncios + Entidades
-- **Value:** Announcement-level records (pre-adjudication stage; who
-  was invited to consultas prévias, published concursos) and registered
-  buyer/supplier directory.
+#### BASE Anúncios — INGESTED
+- **Value:** Pre-adjudication announcement metadata. NOT a bidder-invitation
+  list (that doesn't exist as structured data); instead each row carries
+  base price / ceiling, DRE PDF link, CPV codes, procedure model, bid
+  deadline, buyer NIF. The immediately useful derivative: *discount* =
+  1 − (contractValue / basePriceEUR) per contract, surfacing how far each
+  winning bid came in below the announced ceiling.
+- **Access:** dados.gov.pt, dataset
+  `contratos-publicos-portal-base-impic-anuncios-de-2012-a-2026`.
+- **Schema:** 18 columns per row — announcementNumber, buyerNif, buyerName,
+  publicationDate, basePriceEUR, CPVs, procedureModel, bidDeadlineDays,
+  announcementUrl (DRE PDF), etc.
+- **Coverage:** 250,589 announcements 2012–2026. ~242 MB total NDJSON.
+- **Join key:** `(announcementNumber, buyerNif)` — the `nAnuncio` format
+  "N/YYYY" is sequential *per buyer*, not globally unique. Joining on
+  nAnuncio alone produces spurious cross-buyer matches and nonsense
+  discount %; verified during initial build.
+- **Ingestor:** `src/scrapers/base-anuncios.ts` — `bun run ingest:base-anuncios 2012-2026`
+- **Output:** `datasets/anuncios/anuncios-<year>.ndjson` + index.json.
+
+#### BASE Entidades
+- **Value:** Registered buyer/supplier directory from Portal BASE —
+  NIF → canonical name resolution, entity type, some sector metadata.
+  Lower marginal value once contratos + anúncios already carry buyer
+  NIFs; deferred.
 - **Access:** Same dados.gov.pt dataset family.
-- **Priority:** MEDIUM — would let us detect patterns in who is *consulted*
-  vs. who is *adjudicated*.
+- **Priority:** LOW — nice to have, not blocking.
 
 #### TED — Tenders Electronic Daily (EU procurement)
 - **Value:** EU-level public procurement above EU thresholds.
