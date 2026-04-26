@@ -1,6 +1,6 @@
 # Eduardo Nuno Rodrigues e Pinheiro × Território XXI, Unipessoal Lda.: 124 contratos públicos, 4 691 355 € (2016–2026)
 
-> **Status:** draft  ·  Gerado em 2026-04-23
+> **Status:** published  ·  Gerado em 2026-04-23
 
 O titular declarou 100% de participação social. No mesmo período, a empresa figura como adjudicatária em 124 contratos públicos no Portal BASE, num total de 4 691 355 € (2016–2026), com 59 adjudicantes distintos. Cada facto é auditável através das ligações em "Fontes".
 
