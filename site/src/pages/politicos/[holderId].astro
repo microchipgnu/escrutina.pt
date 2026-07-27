@@ -56,12 +56,13 @@ interface PercursoEvent {
   year: number;
   sortKey: string;
   kind: "role" | "declaration";
+  period: string;
+  periodDetail: string;
   title?: string;
   companyNif?: string;
   companyName?: string;
   detail?: string;
   viaSpouse?: boolean;
-  meta: string;
 }
 const events: PercursoEvent[] = [];
 const seenOffice = new Set<string>();
@@ -70,14 +71,22 @@ for (const o of p.offices ?? []) {
   if (seenOffice.has(key)) continue;
   seenOffice.add(key);
   const year = o.startDate ? parseInt(o.startDate.slice(0, 4), 10) : o.year;
+  const endYear = o.endDate ? parseInt(o.endDate.slice(0, 4), 10) : null;
   events.push({
     year,
     sortKey: o.startDate ?? `${year}`,
     kind: "role",
-    title: `${o.role}${o.entity ? ` — ${o.entity}` : ""}`,
-    meta: o.startDate
+    period: o.startDate
+      ? o.endDate
+        ? year === endYear
+          ? `${year}`
+          : `${year} — ${endYear}`
+        : `${year} — hoje`
+      : `${year}`,
+    periodDetail: o.startDate
       ? `${formatDate(o.startDate)} — ${o.endDate ? formatDate(o.endDate) : "em funções"}`
       : `declaração de ${o.year}`,
+    title: `${o.role}${o.entity ? ` — ${o.entity}` : ""}`,
   });
 }
 const seenLinkEvent = new Map<string, PercursoEvent>();
@@ -94,17 +103,25 @@ for (const c of companies) {
     if (!year) continue;
     const prev = seenLinkEvent.get(key);
     if (prev && prev.year <= year) continue;
+    const endYear = l.declaredEndDate ? parseInt(l.declaredEndDate.slice(0, 4), 10) : null;
     seenLinkEvent.set(key, {
       year,
       sortKey: l.declaredStartDate ?? `${year}`,
       kind: "declaration",
+      period: l.declaredStartDate
+        ? endYear
+          ? year === endYear
+            ? `${year}`
+            : `${year} — ${endYear}`
+          : `${year} — hoje`
+        : `${year}`,
+      periodDetail: l.declaredStartDate
+        ? `${formatDate(l.declaredStartDate)} — ${l.declaredEndDate ? formatDate(l.declaredEndDate) : "em curso"}`
+        : `declaração de ${year}`,
       companyNif: c.nif,
       companyName: c.displayName ?? c.canonicalName ?? c.nif,
       detail: `${linkKindLabel(l.kind)}${l.declaredRole ? `: ${l.declaredRole}` : ""}${share}`,
       viaSpouse: !!l.viaSpouse,
-      meta: l.declaredStartDate
-        ? `${formatDate(l.declaredStartDate)} — ${l.declaredEndDate ? formatDate(l.declaredEndDate) : "em curso"}`
-        : `declaração de ${year}`,
     });
   }
 }
@@ -369,48 +386,52 @@ const description =
       {events.length === 0 ? (
         <p class="muted">Sem cargos nem vínculos registados.</p>
       ) : (
-        <ol class="timeline">
-          {(() => {
-            let lastYear = 0;
-            return events.map((ev) => {
-              const showYear = ev.year !== lastYear;
-              lastYear = ev.year;
-              return (
-                <>
-                  {showYear && (
-                    <li class="timeline-year" aria-hidden="true">
-                      <span>{ev.year}</span>
-                    </li>
-                  )}
-                  <li class={`timeline-item kind-${ev.kind}`}>
-                    <span class="timeline-dot" aria-hidden="true"></span>
-                    <div class="timeline-meta">
-                      <span class="mono tiny">{ev.meta}</span>
-                      <span class={`pill kind-${ev.kind}`}>
-                        {ev.kind === "role" ? "cargo" : "declaração"}
-                      </span>
-                      {ev.viaSpouse && (
-                        <span class="pill neutral" title="vínculo declarado como do cônjuge / unido de facto">
-                          cônjuge
-                        </span>
-                      )}
-                    </div>
-                    <div class="timeline-event">
-                      {ev.kind === "role" ? (
-                        ev.title
-                      ) : (
-                        <>
-                          Declarou {ev.detail} —{" "}
-                          <a href={`/empresas/${ev.companyNif}`}>{ev.companyName}</a>
-                        </>
-                      )}
-                    </div>
-                  </li>
-                </>
-              );
-            });
-          })()}
-        </ol>
+        <div class="table-wrap">
+          <table class="data">
+            <thead>
+              <tr>
+                <th>Período</th>
+                <th>Tipo</th>
+                <th>Descrição</th>
+              </tr>
+            </thead>
+            <tbody>
+              {events.map((ev) => (
+                <tr>
+                  <td class="mono tiny" style="white-space:nowrap;" title={ev.periodDetail}>
+                    {ev.period}
+                  </td>
+                  <td>
+                    <Badge
+                      variant={ev.kind === "role" ? "info" : "warn"}
+                      label={ev.kind === "role" ? "cargo" : "declaração"}
+                    />
+                  </td>
+                  <td>
+                    {ev.kind === "role" ? (
+                      <span style="color: var(--fg);">{ev.title}</span>
+                    ) : (
+                      <>
+                        <span class="muted">{ev.detail} → </span>
+                        <a href={`/empresas/${ev.companyNif}`}>{ev.companyName}</a>
+                        {ev.viaSpouse && (
+                          <>
+                            {" "}
+                            <Badge
+                              variant="neutral"
+                              label="cônjuge"
+                              title="vínculo declarado como do cônjuge / unido de facto"
+                            />
+                          </>
+                        )}
+                      </>
+                    )}
+                  </td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
       )}
       {p.eptUrl && (
         <p class="tiny muted" style="margin-top:0.75rem;">
