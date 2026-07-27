@@ -3,7 +3,8 @@ import Base from "../layouts/Base.astro";
 import Badge from "../components/Badge.astro";
 import Omnibox from "../components/Omnibox.astro";
 import StatPanel from "../components/StatPanel.astro";
-import Constellation from "../components/viz/Constellation.astro";
+import ClusterCards from "../components/viz/ClusterCards.astro";
+import PairStrip from "../components/viz/PairStrip.astro";
 import RhythmChart from "../components/viz/RhythmChart.astro";
 import {
   getCorpusStats,
@@ -30,6 +31,17 @@ const topPairs = (site?.feeds?.topPairsAllTime ?? []).slice(0, 8);
 const topPairs365 = (site?.feeds?.topPairs365d ?? []).slice(0, 8);
 const tierAPairs = site?.viz?.tierAPairs ?? [];
 const monthly = site?.viz?.monthlyTracked ?? [];
+
+// Extracted structure for the section lede: shared companies and
+// multi-company holders are the actual network signal.
+const polCount = new Map<number, number>();
+const compCount = new Map<string, number>();
+for (const p of tierAPairs) {
+  polCount.set(p.holderId, (polCount.get(p.holderId) ?? 0) + 1);
+  compCount.set(p.companyNif, (compCount.get(p.companyNif) ?? 0) + 1);
+}
+const sharedCompanies = [...compCount.values()].filter((n) => n >= 2).length;
+const multiPoliticians = [...polCount.values()].filter((n) => n >= 2).length;
 
 const maxValue = allFindings.reduce(
   (a, f) => Math.max(a, f.supplierValueEUR),
@@ -183,15 +195,25 @@ const maxValue = allFindings.reduce(
   {tierAPairs.length > 0 && (
     <section data-reveal>
       <div class="section-head">
-        <h2>Constelação · participações declaradas</h2>
+        <h2>Grupos · participações declaradas</h2>
         <span class="mono tiny muted">{tierAPairs.length} pares tier A</span>
       </div>
       <p class="small muted" style="max-width:68ch;">
-        Cada ligação é um titular que declarou uma participação social numa
-        empresa com contratos públicos. A coexistência não constitui, por si,
-        uma acusação — é o mapa do que merece escrutínio.
+        A maioria dos pares é uma ligação simples titular↔empresa. O sinal
+        está nos grupos: {multiPoliticians} titulares declaram participações
+        em mais do que uma empresa com contratos, e {sharedCompanies}{" "}
+        empresas são declaradas por mais do que um titular. Quadrados =
+        empresas, círculos = titulares; clique para abrir.
       </p>
-      <Constellation pairs={tierAPairs} />
+      <ClusterCards pairs={tierAPairs} max={8} />
+
+      <h3 style="margin-top:2rem;">Todos os pares, por valor</h3>
+      <p class="tiny muted" style="max-width:62ch;">
+        Cada ponto é um par titular × empresa (escala logarítmica). A
+        coexistência não constitui, por si, uma acusação — é o mapa do que
+        merece escrutínio.
+      </p>
+      <PairStrip pairs={tierAPairs} />
     </section>
   )}
 

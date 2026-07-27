@@ -1523,11 +1523,30 @@ a.feed-row { border-bottom: 1px solid var(--border); }
 .overlap-chart { margin: 1.25rem 0; }
 .overlap-chart + .overlap-chart { border-top: 1px solid var(--border); padding-top: 1.25rem; }
 
-.constellation-wrap {
+.cluster-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+  gap: 1rem;
+}
+.cluster-card {
   background: var(--bg-elev);
   border: 1px solid var(--border);
   border-radius: 8px;
-  padding: 1rem;
+  padding: 0.85rem 1rem 0.6rem;
+  min-width: 0;
+}
+.cluster-card svg a { border-bottom: 0; }
+.cluster-card svg a:hover text { fill: var(--link); }
+.cluster-foot {
+  display: flex;
+  justify-content: space-between;
+  gap: 0.75rem;
+  padding-top: 0.5rem;
+  margin-top: 0.35rem;
+  border-top: 1px solid var(--border);
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  color: var(--fg-muted);
 }
 
 .viz-tip {

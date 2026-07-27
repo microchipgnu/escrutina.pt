@@ -1,0 +1,182 @@
+---
+/**
+ * The real network signal in the tier-A graph: connected components with
+ * 3+ nodes (a politician with several companies, or a company shared by
+ * several politicians). Each is small enough to label every node, so each
+ * card is a legible bipartite mini-graph — companies left (squares),
+ * politicians right (circles). The 1:1 majority is shown elsewhere.
+ */
+import { formatCompactEUR } from "../../lib/ui";
+
+interface Pair {
+  holderId: number;
+  politicoName: string;
+  companyNif: string;
+  companyName: string;
+  totalValueEUR: number;
+}
+
+interface Props {
+  pairs: Pair[];
+  max?: number;
+}
+
+const { pairs, max = 8 } = Astro.props;
+
+// Union-find over the bipartite pair graph.
+const parent = new Map<string, string>();
+function find(x: string): string {
+  let r = x;
+  while ((parent.get(r) ?? r) !== r) r = parent.get(r)!;
+  let c = x;
+  while ((parent.get(c) ?? c) !== c) {
+    const next = parent.get(c)!;
+    parent.set(c, r);
+    c = next;
+  }
+  return r;
+}
+function union(a: string, b: string) {
+  parent.set(find(a), find(b));
+}
+for (const p of pairs) union(`p${p.holderId}`, `e${p.companyNif}`);
+
+const byComp = new Map<string, Pair[]>();
+for (const p of pairs) {
+  const root = find(`p${p.holderId}`);
+  const arr = byComp.get(root) ?? [];
+  arr.push(p);
+  byComp.set(root, arr);
+}
+
+interface Cluster {
+  companies: { nif: string; name: string; value: number }[];
+  politicians: { holderId: number; name: string }[];
+  edges: { c: number; p: number }[];
+  totalValue: number;
+  nodes: number;
+}
+const clusters: Cluster[] = [];
+for (const comp of byComp.values()) {
+  const companies = new Map<string, { nif: string; name: string; value: number }>();
+  const politicians = new Map<number, { holderId: number; name: string }>();
+  for (const p of comp) {
+    companies.set(p.companyNif, {
+      nif: p.companyNif,
+      name: p.companyName,
+      value: p.totalValueEUR,
+    });
+    politicians.set(p.holderId, { holderId: p.holderId, name: p.politicoName });
+  }
+  if (companies.size + politicians.size < 3) continue;
+  const cList = Array.from(companies.values()).sort((a, b) => b.value - a.value);
+  const pList = Array.from(politicians.values()).sort((a, b) => a.name.localeCompare(b.name, "pt"));
+  const cIdx = new Map(cList.map((c, i) => [c.nif, i]));
+  const pIdx = new Map(pList.map((p, i) => [p.holderId, i]));
+  clusters.push({
+    companies: cList,
+    politicians: pList,
+    edges: comp.map((p) => ({ c: cIdx.get(p.companyNif)!, p: pIdx.get(p.holderId)! })),
+    // Company exposure is company-scoped; sum distinct companies, not pairs.
+    totalValue: cList.reduce((a, c) => a + c.value, 0),
+    nodes: cList.length + pList.length,
+  });
+}
+clusters.sort((a, b) => b.totalValue - a.totalValue);
+const shown = clusters.slice(0, max);
+const hidden = clusters.length - shown.length;
+
+const CARD_W = 340;
+const ROW_H = 26;
+const trunc = (s: string, n: number) => (s.length > n ? s.slice(0, n - 1) + "…" : s);
+---
+
+<div>
+  <div class="cluster-grid">
+    {shown.map((cl) => {
+      const rows = Math.max(cl.companies.length, cl.politicians.length);
+      const h = rows * ROW_H + 12;
+      const cx = 12;          // company square column
+      const px = CARD_W - 12; // politician circle column
+      const yOf = (i: number, n: number) =>
+        6 + (rows * ROW_H) / 2 + (i - (n - 1) / 2) * ROW_H;
+      return (
+        <div class="cluster-card">
+          <svg
+            width={CARD_W}
+            height={h}
+            viewBox={`0 0 ${CARD_W} ${h}`}
+            role="img"
+            aria-label="grupo de titulares e empresas ligados"
+            style="display:block; max-width:100%;"
+          >
+            {cl.edges.map((e) => (
+              <line
+                x1={cx + 5}
+                y1={yOf(e.c, cl.companies.length)}
+                x2={px - 6}
+                y2={yOf(e.p, cl.politicians.length)}
+                stroke="var(--border-strong)"
+                stroke-width="1.5"
+              />
+            ))}
+            {cl.companies.map((c, i) => (
+              <a href={`/empresas/${c.nif}`} data-tip={`${c.name} · ${formatCompactEUR(c.value)} em contratos`}>
+                <rect
+                  x={cx - 5}
+                  y={yOf(i, cl.companies.length) - 5}
+                  width="10"
+                  height="10"
+                  rx="2"
+                  fill="var(--info)"
+                />
+                <text
+                  x={cx + 12}
+                  y={yOf(i, cl.companies.length) - 7}
+                  font-family="var(--font-mono)"
+                  font-size="9"
+                  fill="var(--fg-body)"
+                >
+                  {trunc(c.name, 24)}
+                </text>
+              </a>
+            ))}
+            {cl.politicians.map((p, i) => (
+              <a href={`/politicos/${p.holderId}`} data-tip={p.name}>
+                <circle
+                  cx={px}
+                  cy={yOf(i, cl.politicians.length)}
+                  r="6"
+                  fill="var(--info)"
+                />
+                <text
+                  x={px - 12}
+                  y={yOf(i, cl.politicians.length) - 7}
+                  text-anchor="end"
+                  font-family="var(--font-mono)"
+                  font-size="9"
+                  fill="var(--fg-body)"
+                >
+                  {trunc(p.name, 22)}
+                </text>
+              </a>
+            ))}
+          </svg>
+          <div class="cluster-foot">
+            <span>
+              {cl.politicians.length} titular{cl.politicians.length === 1 ? "" : "es"} ·{" "}
+              {cl.companies.length} empresa{cl.companies.length === 1 ? "" : "s"}
+            </span>
+            <span class="num">{formatCompactEUR(cl.totalValue)}</span>
+          </div>
+        </div>
+      );
+    })}
+  </div>
+  {hidden > 0 && (
+    <p class="tiny muted" style="margin-top:0.75rem;">
+      + {hidden} grupo{hidden === 1 ? "" : "s"} de menor valor — todos os pares
+      estão na faixa abaixo e em <a href="/politicos">/politicos</a>.
+    </p>
+  )}
+</div>
