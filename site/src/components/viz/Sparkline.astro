@@ -62,13 +62,17 @@ const barW = Math.max(2, (width - gap * (span - 1)) / span);
               height={h}
               rx={Math.min(1.5, barW / 2)}
               fill="var(--info)"
-            >
-              <title>{`${year} · ${s![1]} contratos · ${formatCompactEUR(v)}`}</title>
-            </rect>
+              data-tip={`${year} · ${s![1]} contratos · ${formatCompactEUR(v)}`}
+            />
           ) : (
-            <rect x={x} y={plotH - 1} width={barW} height={1} fill="var(--border-strong)">
-              <title>{`${year} · sem contratos`}</title>
-            </rect>
+            <rect
+              x={x}
+              y={plotH - 1}
+              width={barW}
+              height={1}
+              fill="var(--border-strong)"
+              data-tip={`${year} · sem contratos`}
+            />
           )}
         </g>
       );

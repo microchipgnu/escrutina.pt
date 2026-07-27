@@ -24,7 +24,7 @@ const fmtPct = (v: number) =>
     {rows.map((b) => {
       const share = totalValueEUR > 0 ? b.valueEUR / totalValueEUR : 0;
       return (
-        <div class="buyer-row" title={`${b.name} · ${b.count} contratos · ${formatCompactEUR(b.valueEUR)}`}>
+        <div class="buyer-row" data-tip={`${b.name} · ${b.count} contratos · ${formatCompactEUR(b.valueEUR)}`}>
           <span class="buyer-name">{b.name}</span>
           <span class="buyer-track" aria-hidden="true">
             <span class="buyer-fill" style={`width:${Math.max(2, share * 100)}%;`}></span>

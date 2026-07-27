@@ -1530,6 +1530,27 @@ a.feed-row { border-bottom: 1px solid var(--border); }
   padding: 1rem;
 }
 
+.viz-tip {
+  position: fixed;
+  z-index: 50;
+  max-width: 340px;
+  padding: 0.4rem 0.65rem;
+  background: var(--bg-inset);
+  border: 1px solid var(--border-strong);
+  border-radius: 6px;
+  box-shadow: var(--shadow-md);
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  line-height: 1.45;
+  color: var(--fg);
+  pointer-events: none;
+}
+.viz-tip[hidden] { display: none; }
+
+svg [data-tip] { cursor: default; }
+svg [data-tip]:hover { filter: brightness(1.2); }
+a[data-tip] svg, svg a[data-tip] { cursor: pointer; }
+
 /* ─── Keystroke ──────────────────────────────────────────── */
 
 kbd {

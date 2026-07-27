@@ -43,9 +43,15 @@ const eur = (v: number) =>
     {monthly.map((m, i) => {
       const h = Math.max(1, (m[1] / maxCount) * plotH);
       return (
-        <rect x={i * step} y={topPad + plotH - h} width={barW} height={h} rx="1" fill="var(--info)">
-          <title>{`${m[0]} · ${m[1]} contratos · ${eur(m[2])}`}</title>
-        </rect>
+        <rect
+          x={i * step}
+          y={topPad + plotH - h}
+          width={barW}
+          height={h}
+          rx="1"
+          fill="var(--info)"
+          data-tip={`${m[0]} · ${m[1]} contratos · ${eur(m[2])}`}
+        />
       );
     })}
     {AUTARQUICAS.filter((d) => idxOf.has(d)).map((d) => (
@@ -58,9 +64,8 @@ const eur = (v: number) =>
           stroke="var(--danger)"
           stroke-width="1.5"
           stroke-dasharray="5 4"
-        >
-          <title>{`autárquicas · ${d}`}</title>
-        </line>
+          data-tip={`autárquicas · ${d}`}
+        />
         <text
           x={idxOf.get(d)! * step + barW / 2 + 3}
           y={topPad - 7}
@@ -81,9 +86,8 @@ const eur = (v: number) =>
         stroke="var(--fg-subtle)"
         stroke-width="1"
         stroke-dasharray="2 4"
-      >
-        <title>{`legislativas · ${d}`}</title>
-      </line>
+        data-tip={`legislativas · ${d}`}
+      />
     ))}
     {monthly
       .filter((m) => m[0].endsWith("-01"))

@@ -133,9 +133,8 @@ const tickEvery = span > 10 ? 2 : 1;
           fill="var(--neutral-bg)"
           stroke="var(--fg-muted)"
           stroke-width="1"
-        >
-          <title>{`${s.label}: ${s.from} — ${s.open ? "em funções" : s.to - 1}`}</title>
-        </rect>
+          data-tip={`${s.label}: ${s.from} — ${s.open ? "em funções" : s.to - 1}`}
+        />
       ))}
 
       {/* declared-link lane (context, amber; dashed = undated, anchored to declaration year) */}
@@ -150,14 +149,13 @@ const tickEvery = span > 10 ? 2 : 1;
           stroke="var(--warn)"
           stroke-width="1"
           stroke-dasharray={s.dated ? undefined : "4 3"}
-        >
-          <title>
-            {`vínculo (${s.kind}${s.viaSpouse ? ", cônjuge" : ""}): ` +
-              (s.dated
-                ? `${s.from} — ${s.to > maxYear ? "em curso" : s.to - 1}`
-                : `sem datas — declarado em ${s.from}`)}
-          </title>
-        </rect>
+          data-tip={
+            `vínculo (${s.kind}${s.viaSpouse ? ", cônjuge" : ""}): ` +
+            (s.dated
+              ? `${s.from} — ${s.to > maxYear ? "em curso" : s.to - 1}`
+              : `sem datas — declarado em ${s.from}`)
+          }
+        />
       ))}
 
       {/* contracts lane (the data, one hue) */}
@@ -167,9 +165,15 @@ const tickEvery = span > 10 ? 2 : 1;
         const h = Math.max(3, (s[2] / maxValue) * (barLaneH - 6));
         const bw = Math.max(4, plotW / span - 3);
         return (
-          <rect x={xOf(year) + 1} y={yBars + (barLaneH - h)} width={bw} height={h} rx="2" fill="var(--info)">
-            <title>{`${year}: ${s[1]} contratos · ${formatCompactEUR(s[2])}`}</title>
-          </rect>
+          <rect
+            x={xOf(year) + 1}
+            y={yBars + (barLaneH - h)}
+            width={bw}
+            height={h}
+            rx="2"
+            fill="var(--info)"
+            data-tip={`${year}: ${s[1]} contratos · ${formatCompactEUR(s[2])}`}
+          />
         );
       })}
     </svg>

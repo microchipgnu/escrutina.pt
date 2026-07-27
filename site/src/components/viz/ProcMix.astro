@@ -62,9 +62,15 @@ const rects = SEGMENTS.map((s) => {
         </pattern>
       </defs>
       {rects.map((r) => (
-        <rect x={r.x} y="0" width={r.w} height={barH} rx="2" fill={r.hatch ? `url(#hatch-${uid})` : r.color}>
-          <title>{`${r.label}: ${fmtPct(r.share)} do valor`}</title>
-        </rect>
+        <rect
+          x={r.x}
+          y="0"
+          width={r.w}
+          height={barH}
+          rx="2"
+          fill={r.hatch ? `url(#hatch-${uid})` : r.color}
+          data-tip={`${r.label}: ${fmtPct(r.share)} do valor`}
+        />
       ))}
     </svg>
     <div class="viz-legend">

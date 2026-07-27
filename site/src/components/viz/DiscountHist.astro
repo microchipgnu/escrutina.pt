@@ -47,9 +47,15 @@ const fmtPct = (v: number) =>
       return (
         <g>
           {h > 0 && (
-            <rect x={x} y={plotH - h} width={barW} height={h} rx="3" fill="var(--info)">
-              <title>{`${label}: ${fmtPct(shares[i]!)} dos contratos com anúncio (${histogram[i]}) · corpus: ${fmtPct(baseShares[i]!)}`}</title>
-            </rect>
+            <rect
+              x={x}
+              y={plotH - h}
+              width={barW}
+              height={h}
+              rx="3"
+              fill="var(--info)"
+              data-tip={`${label}: ${fmtPct(shares[i]!)} dos contratos com anúncio (${histogram[i]}) · corpus: ${fmtPct(baseShares[i]!)}`}
+            />
           )}
           <line
             x1={x - 2}
@@ -59,9 +65,8 @@ const fmtPct = (v: number) =>
             stroke="var(--fg-muted)"
             stroke-width="1.5"
             stroke-dasharray="4 3"
-          >
-            <title>{`corpus ${label}: ${fmtPct(baseShares[i]!)}`}</title>
-          </line>
+            data-tip={`corpus ${label}: ${fmtPct(baseShares[i]!)}`}
+          />
           {shares[i]! > 0 && (
             <text
               x={x + barW / 2}

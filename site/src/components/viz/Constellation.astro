@@ -179,18 +179,21 @@ for (const n of nodes.slice().sort((a, b) => b.value - a.value).slice(0, 14)) {
         );
       })}
       {nodes.map((n) => (
-        <a href={n.url}>
+        <a
+          href={n.url}
+          data-tip={
+            n.type === "p"
+              ? `${n.label} · exposição ${formatCompactEUR(n.value)}`
+              : `${n.label} · ${formatCompactEUR(n.value)} em contratos`
+          }
+        >
           {n.type === "p" ? (
-            <circle cx={n.x} cy={n.y} r={n.r} fill={fillFor(n)} stroke="var(--bg)" stroke-width="2">
-              <title>{`${n.label} · exposição ${formatCompactEUR(n.value)}`}</title>
-            </circle>
+            <circle cx={n.x} cy={n.y} r={n.r} fill={fillFor(n)} stroke="var(--bg)" stroke-width="2" />
           ) : (
             <rect
               x={n.x - n.r} y={n.y - n.r} width={n.r * 2} height={n.r * 2} rx="2.5"
               fill={fillFor(n)} stroke="var(--bg)" stroke-width="2"
-            >
-              <title>{`${n.label} · ${formatCompactEUR(n.value)} em contratos`}</title>
-            </rect>
+            />
           )}
           {labelPos.has(n.id) && (
             <text
