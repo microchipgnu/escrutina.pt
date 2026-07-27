@@ -3,6 +3,8 @@ import Base from "../layouts/Base.astro";
 import Badge from "../components/Badge.astro";
 import Omnibox from "../components/Omnibox.astro";
 import StatPanel from "../components/StatPanel.astro";
+import Constellation from "../components/viz/Constellation.astro";
+import RhythmChart from "../components/viz/RhythmChart.astro";
 import {
   getCorpusStats,
   getSiteStats,
@@ -26,6 +28,8 @@ const spotlight = allFindings[0] ?? null;
 const recentContracts = (site?.feeds?.recentTrackedContracts ?? []).slice(0, 8);
 const topPairs = (site?.feeds?.topPairsAllTime ?? []).slice(0, 8);
 const topPairs365 = (site?.feeds?.topPairs365d ?? []).slice(0, 8);
+const tierAPairs = site?.viz?.tierAPairs ?? [];
+const monthly = site?.viz?.monthlyTracked ?? [];
 
 const maxValue = allFindings.reduce(
   (a, f) => Math.max(a, f.supplierValueEUR),
@@ -173,6 +177,34 @@ const maxValue = allFindings.reduce(
           </div>
         )}
       </div>
+    </section>
+  )}
+
+  {tierAPairs.length > 0 && (
+    <section data-reveal>
+      <div class="section-head">
+        <h2>Constelação · participações declaradas</h2>
+        <span class="mono tiny muted">{tierAPairs.length} pares tier A</span>
+      </div>
+      <p class="small muted" style="max-width:68ch;">
+        Cada ligação é um titular que declarou uma participação social numa
+        empresa com contratos públicos. A coexistência não constitui, por si,
+        uma acusação — é o mapa do que merece escrutínio.
+      </p>
+      <Constellation pairs={tierAPairs} />
+    </section>
+  )}
+
+  {monthly.length > 0 && (
+    <section data-reveal>
+      <div class="section-head">
+        <h2>Ritmo mensal · empresas seguidas</h2>
+      </div>
+      <p class="small muted" style="max-width:68ch;">
+        Contratos adjudicados por mês às empresas declaradas por titulares,
+        com as eleições assinaladas.
+      </p>
+      <RhythmChart monthly={monthly} />
     </section>
   )}
 

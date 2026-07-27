@@ -5,10 +5,15 @@ import HashPill from "../../components/HashPill.astro";
 import StatPanel from "../../components/StatPanel.astro";
 import Tabs from "../../components/Tabs.astro";
 import TableSort from "../../components/TableSort.astro";
+import Sparkline from "../../components/viz/Sparkline.astro";
+import ProcMix from "../../components/viz/ProcMix.astro";
+import TopBuyersBars from "../../components/viz/TopBuyersBars.astro";
+import DiscountHist from "../../components/viz/DiscountHist.astro";
 import {
   getSearchIndex,
   getEmpresaRollup,
   getFindingsForCompany,
+  getSiteStats,
   formatEUR,
   formatDate,
 } from "../../lib/data";
@@ -54,6 +59,11 @@ const yearRange = years.length
   : null;
 
 const byProc = Object.entries(activity.byProcedureType ?? {}) as [string, any][];
+const supplierSeries = perYear
+  .filter((y) => (y.supplier?.count ?? 0) > 0)
+  .map((y) => [y.year, y.supplier.count, y.supplier.valueEUR ?? 0]) as [number, number, number][];
+const vizStats = getSiteStats()?.viz ?? null;
+const discountHistogram = activity.discounts?.histogram ?? null;
 const ajusteDireto = byProc
   .filter(([k]) => k.toLowerCase().includes("ajuste direto"))
   .reduce(
@@ -138,6 +148,29 @@ const description =
       },
     ]}
   />
+
+  {(supplierSeries.length > 0 || byProc.length > 0) && (
+    <div class="viz-strip">
+      {supplierSeries.length > 0 && (
+        <div class="viz-card">
+          <p class="viz-title">Atividade anual · fornecedor</p>
+          <Sparkline series={supplierSeries} width={320} height={64} />
+        </div>
+      )}
+      {byProc.length > 0 && (
+        <div class="viz-card">
+          <p class="viz-title">Procedimentos · % do valor</p>
+          <ProcMix byProcedureType={activity.byProcedureType} width={300} uid={`pm-${nif}`} />
+        </div>
+      )}
+      {(activity.topBuyers ?? []).length > 0 && (
+        <div class="viz-card">
+          <p class="viz-title">Concentração de adjudicantes</p>
+          <TopBuyersBars buyers={activity.topBuyers} totalValueEUR={supplierEUR} />
+        </div>
+      )}
+    </div>
+  )}
 
   <Tabs tabs={tabs}>
     {(supplierTop.length || supplierCount) ? (
@@ -454,6 +487,20 @@ const description =
                 ))}
             </tbody>
           </table>
+        </div>
+      )}
+      {discountHistogram && vizStats?.discountBaseline && (
+        <div class="viz-card" style="margin-bottom:1rem;">
+          <p class="viz-title">Desconto face ao preço-base · distribuição</p>
+          <DiscountHist
+            histogram={discountHistogram}
+            baseline={vizStats.discountBaseline}
+          />
+          <p class="tiny muted" style="margin:0.6rem 0 0;">
+            Vitórias sistemáticas com desconto ≈0% em procedimentos
+            competitivos são um padrão que merece escrutínio; a linha
+            tracejada mostra a distribuição de todas as empresas seguidas.
+          </p>
         </div>
       )}
       <StatPanel

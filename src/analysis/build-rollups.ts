@@ -666,6 +666,8 @@ interface CompanyAcc {
   withAnuncioCount: number;
   discountSum: number;
   discountN: number;
+  /** Counts per DISCOUNT_BUCKETS band, for the per-company histogram. */
+  discountBuckets: number[];
   // Supplier-side exposure, deduped by contractId (rank-leads semantics).
   expIds: Set<number>;
   expValue: number;
@@ -693,6 +695,7 @@ function newCompanyAcc(nif: string): CompanyAcc {
     withAnuncioCount: 0,
     discountSum: 0,
     discountN: 0,
+    discountBuckets: new Array(DISCOUNT_BUCKETS.length + 1).fill(0),
     expIds: new Set(),
     expValue: 0,
     adCount: 0,
@@ -702,6 +705,21 @@ function newCompanyAcc(nif: string): CompanyAcc {
     lastYear: 0,
     recent: [],
   };
+}
+
+/**
+ * Upper bounds of the discount-histogram bands: below base price by
+ * <0% (above base), 0–2, 2–5, 5–10, 10–20, 20–40, and ≥40% (last, implicit).
+ * A supplier that keeps winning "competitive" procedures at ~0% discount is
+ * a classic collusion signal — the histogram makes that shape visible.
+ */
+const DISCOUNT_BUCKETS = [0, 0.02, 0.05, 0.1, 0.2, 0.4];
+
+function discountBucketIndex(pct: number): number {
+  for (let i = 0; i < DISCOUNT_BUCKETS.length; i++) {
+    if (pct < DISCOUNT_BUCKETS[i]!) return i;
+  }
+  return DISCOUNT_BUCKETS.length;
 }
 
 function yearAcc(acc: CompanyAcc, year: number): YearAcc {
@@ -845,6 +863,11 @@ async function main() {
   }
   const pairDuring = new Map<string, { ids: Set<number>; value: number }>();
 
+  // Corpus-level viz series over tracked supplier contracts: discount
+  // baseline for the per-company histograms, and the monthly rhythm.
+  const corpusDiscountBuckets = new Array(DISCOUNT_BUCKETS.length + 1).fill(0);
+  const monthlyTracked = new Map<string, { count: number; value: number }>();
+
   for (const file of yearFiles) {
     console.log(`  → ${file}`);
     const stream = createReadStream(`${contratosDir}/${file}`, { encoding: "utf8" });
@@ -951,7 +974,18 @@ async function main() {
             if (discountPct !== null) {
               acc.discountSum += discountPct;
               acc.discountN++;
+              const bucket = discountBucketIndex(discountPct);
+              acc.discountBuckets[bucket]!++;
+              corpusDiscountBuckets[bucket]!++;
             }
+          }
+
+          if (c.signingDate) {
+            const month = c.signingDate.slice(0, 7);
+            const m = monthlyTracked.get(month) ?? { count: 0, value: 0 };
+            m.count++;
+            m.value += cv ?? 0;
+            monthlyTracked.set(month, m);
           }
 
           // Exposure — deduped by contractId (rank-leads semantics).
@@ -1225,10 +1259,17 @@ async function main() {
       if (agg.viaSpouse) out.viaSpouse = true;
       if (exposure) {
         const d = pairDuring.get(`${p.holderId}::${nif}`);
+        // Company supplier series per year — feeds the mandato×vínculo
+        // overlap chart on the politician page.
+        const byYear = Array.from(acc!.perYear.entries())
+          .filter(([, y]) => y.supplierCount > 0)
+          .sort((a, b) => a[0] - b[0])
+          .map(([year, y]) => [year, y.supplierCount, r2(y.supplierValue)]);
         out.exposure = {
           ...exposure,
           duringLinkCount: d?.ids.size ?? 0,
           duringLinkValueEUR: r2(d?.value ?? 0),
+          byYear,
         };
       } else {
         out.exposure = null;
@@ -1415,6 +1456,7 @@ async function main() {
       discounts: {
         withAnuncioCount: acc.withAnuncioCount,
         meanDiscountPct: acc.discountN > 0 ? r4(acc.discountSum / acc.discountN) : null,
+        ...(acc.discountN > 0 ? { histogram: acc.discountBuckets } : {}),
       },
       distinctBuyers: acc.topBuyers.size,
       distinctSuppliers: acc.topSuppliers.size,
@@ -1508,6 +1550,17 @@ async function main() {
       topPairsAllTime: pairsAllTime.filter((t) => t.tier === "A").slice(0, 10),
       topPairs365d: pairs365d.filter((t) => t.tier !== "C").slice(0, 10),
       topCompaniesByValue: topCompanies,
+    },
+    viz: {
+      /** Every tier-A pair with contracts — the homepage constellation. */
+      tierAPairs: pairsAllTime.filter((t) => t.tier === "A"),
+      /** Tracked supplier contracts per month: [ "YYYY-MM", count, valueEUR ]. */
+      monthlyTracked: Array.from(monthlyTracked.entries())
+        .sort((a, b) => a[0].localeCompare(b[0]))
+        .map(([month, m]) => [month, m.count, r2(m.value)]),
+      /** Corpus discount baseline over the same bands as empresa histograms. */
+      discountBucketBounds: DISCOUNT_BUCKETS,
+      discountBaseline: corpusDiscountBuckets,
     },
   };
   await writeIfChanged(`${ROLLUPS_DIR}/stats.json`, JSON.stringify(stats, null, 2) + "\n");

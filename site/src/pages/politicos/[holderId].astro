@@ -5,6 +5,7 @@ import HashPill from "../../components/HashPill.astro";
 import StatPanel from "../../components/StatPanel.astro";
 import Tabs from "../../components/Tabs.astro";
 import TableSort from "../../components/TableSort.astro";
+import OverlapChart from "../../components/viz/OverlapChart.astro";
 import {
   getSearchIndex,
   getPoliticoRollup,
@@ -307,6 +308,29 @@ const description =
         período declarado do vínculo, o valor «no vínculo» aparece em separado.
         Nada nesta página implica, por si, qualquer ilegalidade.
       </p>
+
+      {companies.filter((c) => c.exposure?.byYear?.length).length > 0 && (
+        <>
+          <h3 style="margin-top:2rem;">Sobreposição temporal</h3>
+          <p class="tiny muted" style="max-width:62ch;">
+            Cargos do titular, período declarado do vínculo e contratos da
+            empresa como fornecedor, no mesmo eixo — a pergunta central do
+            escrutínio, num relance.
+          </p>
+          {companies
+            .filter((c) => c.exposure?.byYear?.length)
+            .sort((a, b) => (b.exposure?.totalValueEUR ?? 0) - (a.exposure?.totalValueEUR ?? 0))
+            .slice(0, 6)
+            .map((c) => (
+              <OverlapChart
+                offices={p.offices ?? []}
+                links={c.links ?? []}
+                byYear={c.exposure.byYear}
+                companyName={c.displayName ?? c.canonicalName ?? c.nif}
+              />
+            ))}
+        </>
+      )}
     </section>
 
     {p.selfContracting && (

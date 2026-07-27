@@ -1,0 +1,100 @@
+---
+/**
+ * Yearly-activity bar sparkline. Single series, single hue (magnitude job);
+ * native <title> tooltips per bar. Bars anchor to the baseline with rounded
+ * data-ends and a 2px gap.
+ */
+import { formatCompactEUR } from "../../lib/ui";
+
+interface Props {
+  /** [year, count, valueEUR][] — ascending years, gaps allowed. */
+  series: [number, number, number][];
+  width?: number;
+  height?: number;
+  /** Show first/last year labels under the plot. */
+  labels?: boolean;
+  ariaLabel?: string;
+}
+
+const {
+  series,
+  width = 220,
+  height = 44,
+  labels = true,
+  ariaLabel = "atividade anual",
+} = Astro.props;
+
+const years = series.map((s) => s[0]);
+const minYear = Math.min(...years);
+const maxYear = Math.max(...years);
+const span = maxYear - minYear + 1;
+const byYear = new Map(series.map((s) => [s[0], s]));
+const maxValue = Math.max(...series.map((s) => s[2]), 1);
+
+const labelH = labels ? 12 : 0;
+const plotH = height - labelH;
+const gap = 2;
+const barW = Math.max(2, (width - gap * (span - 1)) / span);
+---
+
+<svg
+  width={width}
+  height={height}
+  viewBox={`0 0 ${width} ${height}`}
+  role="img"
+  aria-label={ariaLabel}
+  style="display:block; max-width:100%;"
+>
+  {
+    Array.from({ length: span }, (_, i) => {
+      const year = minYear + i;
+      const s = byYear.get(year);
+      const v = s?.[2] ?? 0;
+      const h = v > 0 ? Math.max(2, (v / maxValue) * (plotH - 2)) : 0;
+      const x = i * (barW + gap);
+      return (
+        <g>
+          {h > 0 ? (
+            <rect
+              x={x}
+              y={plotH - h}
+              width={barW}
+              height={h}
+              rx={Math.min(1.5, barW / 2)}
+              fill="var(--info)"
+            >
+              <title>{`${year} · ${s![1]} contratos · ${formatCompactEUR(v)}`}</title>
+            </rect>
+          ) : (
+            <rect x={x} y={plotH - 1} width={barW} height={1} fill="var(--border-strong)">
+              <title>{`${year} · sem contratos`}</title>
+            </rect>
+          )}
+        </g>
+      );
+    })
+  }
+  {labels && (
+    <>
+      <text
+        x="0"
+        y={height - 1}
+        font-family="var(--font-mono)"
+        font-size="8.5"
+        fill="var(--fg-muted)"
+      >
+        {minYear}
+      </text>
+      <text
+        x={width}
+        y={height - 1}
+        text-anchor="end"
+        font-family="var(--font-mono)"
+        font-size="8.5"
+        fill="var(--fg-muted)"
+      >
+        {maxYear}
+      </text>
+    </>
+  )}
+</svg>

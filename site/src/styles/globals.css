@@ -1437,6 +1437,99 @@ a.feed-row { border-bottom: 1px solid var(--border); }
   color: var(--fg-muted);
 }
 
+/* ─── Viz ────────────────────────────────────────────────── */
+
+.viz-strip {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 1rem;
+  margin: 0 0 2rem;
+}
+.viz-card {
+  background: var(--bg-elev);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 1rem 1.25rem;
+  min-width: 0;
+}
+.viz-card .viz-title {
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--fg-muted);
+  margin: 0 0 0.75rem;
+}
+
+.viz-legend {
+  display: flex;
+  gap: 0.9rem;
+  flex-wrap: wrap;
+  align-items: center;
+  margin-top: 0.5rem;
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  color: var(--fg-muted);
+}
+.viz-legend-item { display: inline-flex; align-items: center; gap: 0.35rem; }
+.viz-swatch {
+  display: inline-block;
+  width: 10px; height: 10px;
+  border-radius: 3px;
+}
+.viz-swatch-dash {
+  width: 14px; height: 0;
+  border-top: 2px dashed var(--fg-muted);
+  border-radius: 0;
+}
+.viz-swatch-line {
+  width: 12px; height: 0;
+  border-top: 2px dashed;
+  border-radius: 0;
+}
+.viz-swatch-circle {
+  background: var(--info);
+  border-radius: 50%;
+}
+
+.buyer-bars { display: flex; flex-direction: column; gap: 0.45rem; }
+.buyer-row {
+  display: grid;
+  grid-template-columns: minmax(0, 1.2fr) minmax(60px, 1fr) auto;
+  gap: 0.6rem;
+  align-items: center;
+}
+.buyer-name {
+  font-size: 0.78rem;
+  color: var(--fg-body);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.buyer-track {
+  height: 8px;
+  background: var(--bg-soft);
+  border-radius: 4px;
+  overflow: hidden;
+}
+.buyer-fill {
+  display: block;
+  height: 100%;
+  background: var(--info);
+  border-radius: inherit;
+}
+.buyer-pct { color: var(--fg-muted); }
+
+.overlap-chart { margin: 1.25rem 0; }
+.overlap-chart + .overlap-chart { border-top: 1px solid var(--border); padding-top: 1.25rem; }
+
+.constellation-wrap {
+  background: var(--bg-elev);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 1rem;
+}
+
 /* ─── Keystroke ──────────────────────────────────────────── */
 
 kbd {
