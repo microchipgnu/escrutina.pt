@@ -1,0 +1,115 @@
+{
+  "schemaVersion": 1,
+  "holderId": 10902,
+  "name": "Bernardo António Oliveira",
+  "nif": "251831833",
+  "oppositionKeys": [],
+  "declarations": [
+    {
+      "declarationId": 13201,
+      "natureType": 1,
+      "natureTypeLabel": "Inicial",
+      "year": 2026,
+      "startDate": "2025-12-29T11:48:00.000Z",
+      "endDate": null,
+      "entity": "SATA Holding, S.A.",
+      "board": "Conselho de Administração",
+      "role": "Vogal Executivo",
+      "deliveryDate": "2026-03-09T12:20:21.877Z"
+    }
+  ],
+  "mostRecentDeclarationId": 13201,
+  "content": [
+    {
+      "declarationId": 13201,
+      "fields": [
+        {
+          "uuid": "d34723dc-dc8f-4515-abc3-eb2a16d58ed1",
+          "label": "Outro Titular",
+          "type": "Text",
+          "value": "Bernardo António Oliveira"
+        },
+        {
+          "uuid": "b8de313d-cc0d-445d-b211-368794d7a2df",
+          "label": "Exercício de funções em regime de exclusividade",
+          "type": "RadioBtn",
+          "value": "1"
+        },
+        {
+          "uuid": "54854c64-5845-40bb-a536-8c03da55420a",
+          "label": "Sexo",
+          "type": "RadioBtn",
+          "value": "M"
+        },
+        {
+          "uuid": "a5bf96eb-8af0-4c05-bb76-a15f57f8490d",
+          "label": "Naturalidade",
+          "type": "Text",
+          "value": "portuguesa"
+        },
+        {
+          "uuid": "25fa81a1-70d2-4fca-8292-4717ba2e8cdb",
+          "label": "Data nascimento",
+          "type": "DatePicker",
+          "value": "1995-08-21T00:00:00"
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826211",
+          "label": "Estado Civil",
+          "type": "Multiselect",
+          "value": 0
+        },
+        {
+          "uuid": "2b75bfd8-392e-49d7-866f-1353a5e765c3",
+          "label": "Concelho",
+          "type": "Text",
+          "value": "Madalena"
+        }
+      ],
+      "lists": [
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 0,
+          "cells": {
+            "col1": "Adjunto ",
+            "col2": "Secretaria Regional das Finanças, Planeamento e Administraçã",
+            "col3": "Governativa",
+            "col4": "Ponta Delgada",
+            "col5": "1",
+            "col6": "2022-04-19T00:00:00Z",
+            "col7": "2025-12-29T01:00:00Z",
+            "col8": null,
+            "col9": "672000784"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 1,
+          "cells": {
+            "col1": "Administrador Não Executivo",
+            "col2": "SATA Holding, SA",
+            "col3": "Gestão de participações Sociais",
+            "col4": "Ponta Delgada",
+            "col5": "0",
+            "col6": "2023-01-10T01:00:00Z",
+            "col7": "2025-12-29T12:11:00Z",
+            "col8": null,
+            "col9": "517234351"
+          }
+        }
+      ],
+      "hiddenByReason": {
+        "0": 256,
+        "1": 108,
+        "4": 12,
+        "5": 1
+      }
+    }
+  ],
+  "provenance": {
+    "sourceId": "entidade_transparencia",
+    "sourceUrl": "https://entidadetransparencia.pt/titularidades/holder-10902/declaracoes",
+    "fetchedAt": "2026-07-27T06:17:36.137Z",
+    "extractorVersion": "ept-declarations@0.2.0"
+  }
+}

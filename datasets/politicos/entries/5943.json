@@ -6,6 +6,30 @@
   "oppositionKeys": [],
   "declarations": [
     {
+      "declarationId": 13986,
+      "natureType": 16,
+      "natureTypeLabel": "Replace",
+      "year": 2026,
+      "startDate": "2025-06-02T23:00:00.000Z",
+      "endDate": null,
+      "entity": "Assembleia da República",
+      "board": "Assembleia da República",
+      "role": "Deputado",
+      "deliveryDate": "2026-05-29T12:11:47.477Z"
+    },
+    {
+      "declarationId": 13354,
+      "natureType": 32,
+      "natureTypeLabel": "ReElection",
+      "year": 2026,
+      "startDate": "2025-06-02T23:00:00.000Z",
+      "endDate": null,
+      "entity": "Assembleia da República",
+      "board": "Assembleia da República",
+      "role": "Deputado",
+      "deliveryDate": "2026-03-25T10:25:53.010Z"
+    },
+    {
       "declarationId": 6714,
       "natureType": 2,
       "natureTypeLabel": "Substituição",
@@ -54,8 +78,247 @@
       "deliveryDate": "2024-05-22T12:48:23.343Z"
     }
   ],
-  "mostRecentDeclarationId": 6714,
+  "mostRecentDeclarationId": 13986,
   "content": [
+    {
+      "declarationId": 13986,
+      "fields": [
+        {
+          "uuid": "d34723dc-dc8f-4515-abc3-eb2a16d58ed1",
+          "label": "Outro Titular",
+          "type": "Text",
+          "value": "Maria José Gomes de Aguiar"
+        },
+        {
+          "uuid": "b8de313d-cc0d-445d-b211-368794d7a2df",
+          "label": "Exercício de funções em regime de exclusividade",
+          "type": "RadioBtn",
+          "value": "1"
+        },
+        {
+          "uuid": "54854c64-5845-40bb-a536-8c03da55420a",
+          "label": "Sexo",
+          "type": "RadioBtn",
+          "value": "F"
+        },
+        {
+          "uuid": "a5bf96eb-8af0-4c05-bb76-a15f57f8490d",
+          "label": "Naturalidade",
+          "type": "Text",
+          "value": "Vale de Cambra"
+        },
+        {
+          "uuid": "25fa81a1-70d2-4fca-8292-4717ba2e8cdb",
+          "label": "Data nascimento",
+          "type": "DatePicker",
+          "value": "1968-12-20T00:00:00"
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826211",
+          "label": "Estado Civil",
+          "type": "Multiselect",
+          "value": 1
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826212",
+          "label": "Regime de Bens",
+          "type": "Multiselect",
+          "value": 0
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826213",
+          "label": "Nome do cônjuge ou unido/a de facto",
+          "type": "Text",
+          "value": "Pedro Miguel Pimenta Alves"
+        },
+        {
+          "uuid": "2b75bfd8-392e-49d7-866f-1353a5e765c3",
+          "label": "Concelho",
+          "type": "Text",
+          "value": "Albergaria a Velha"
+        }
+      ],
+      "lists": [
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 0,
+          "cells": {
+            "col1": "Professora",
+            "col2": "Agrupamento de Escolas de Sever do Vouga",
+            "col3": "Educação",
+            "col4": "Sever do Vouga",
+            "col5": "1",
+            "col6": "1992-08-31T23:00:00Z",
+            "col7": "2024-03-25T00:00:00Z",
+            "col8": "false",
+            "col9": "600076407"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 1,
+          "cells": {
+            "col1": "Deputada",
+            "col2": "Assembleia da República",
+            "col3": "Política",
+            "col4": "Lisboa",
+            "col5": "1",
+            "col6": "2024-03-25T00:00:00Z",
+            "col7": "2025-06-01T23:00:00Z",
+            "col8": null,
+            "col9": "500379327"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 2,
+          "cells": {
+            "col1": "Deputada da Assembleia Municipal",
+            "col2": "Câmara Municipal",
+            "col3": "Olitica",
+            "col4": "Vale de Cambra",
+            "col5": "0",
+            "col6": "2025-11-02T00:00:00Z",
+            "col7": null,
+            "col8": null,
+            "col9": "506735524"
+          }
+        },
+        {
+          "templateUuid": "62fb0107-a68d-4ba2-822b-bc8adc54369b",
+          "rowIndex": 0,
+          "cells": {
+            "col1": "Deputada Municipal",
+            "col2": "Camara Municipal de Vale de Cambra",
+            "col3": "politica",
+            "col4": "Senhas de presença",
+            "col5": "2025-11-02T00:00:00Z",
+            "col6": "506735524",
+            "col7": null,
+            "col8": 0,
+            "col9": null
+          }
+        }
+      ],
+      "hiddenByReason": {
+        "0": 222,
+        "1": 93,
+        "4": 12,
+        "5": 1
+      }
+    },
+    {
+      "declarationId": 13354,
+      "fields": [
+        {
+          "uuid": "d34723dc-dc8f-4515-abc3-eb2a16d58ed1",
+          "label": "Outro Titular",
+          "type": "Text",
+          "value": "Maria José Gomes de Aguiar"
+        },
+        {
+          "uuid": "b8de313d-cc0d-445d-b211-368794d7a2df",
+          "label": "Exercício de funções em regime de exclusividade",
+          "type": "RadioBtn",
+          "value": "1"
+        },
+        {
+          "uuid": "54854c64-5845-40bb-a536-8c03da55420a",
+          "label": "Sexo",
+          "type": "RadioBtn",
+          "value": "F"
+        },
+        {
+          "uuid": "a5bf96eb-8af0-4c05-bb76-a15f57f8490d",
+          "label": "Naturalidade",
+          "type": "Text",
+          "value": "Vale de Cambra"
+        },
+        {
+          "uuid": "25fa81a1-70d2-4fca-8292-4717ba2e8cdb",
+          "label": "Data nascimento",
+          "type": "DatePicker",
+          "value": "1968-12-20T00:00:00"
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826211",
+          "label": "Estado Civil",
+          "type": "Multiselect",
+          "value": 1
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826212",
+          "label": "Regime de Bens",
+          "type": "Multiselect",
+          "value": 0
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826213",
+          "label": "Nome do cônjuge ou unido/a de facto",
+          "type": "Text",
+          "value": "Pedro Miguel Pimenta Alves"
+        },
+        {
+          "uuid": "2b75bfd8-392e-49d7-866f-1353a5e765c3",
+          "label": "Concelho",
+          "type": "Text",
+          "value": "Albergaria a Velha"
+        }
+      ],
+      "lists": [
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 0,
+          "cells": {
+            "col1": "Professora",
+            "col2": "Agrupamento de Escolas de Sever do Vouga",
+            "col3": "Educação",
+            "col4": "Sever do Vouga",
+            "col5": "1",
+            "col6": "1992-08-31T23:00:00Z",
+            "col7": "2024-03-25T00:00:00Z",
+            "col8": "false",
+            "col9": "600076407"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 1,
+          "cells": {
+            "col1": "Deputada",
+            "col2": "Assembleia da República",
+            "col3": "Política",
+            "col4": "Lisboa",
+            "col5": "1",
+            "col6": "2024-03-25T00:00:00Z",
+            "col7": "2025-06-05T11:01:00Z",
+            "col8": null,
+            "col9": "500379327"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 2,
+          "cells": {
+            "col1": "Deputada da Assembleia Municipal",
+            "col2": "Câmara Municipal",
+            "col3": "Olitica",
+            "col4": "Vale de Cambra",
+            "col5": "1",
+            "col6": "2025-11-02T00:00:00Z",
+            "col7": null,
+            "col8": null,
+            "col9": "506735524"
+          }
+        }
+      ],
+      "hiddenByReason": {
+        "0": 222,
+        "1": 93,
+        "4": 12,
+        "5": 1
+      }
+    },
     {
       "declarationId": 6714,
       "fields": [
@@ -363,7 +626,7 @@
   "provenance": {
     "sourceId": "entidade_transparencia",
     "sourceUrl": "https://entidadetransparencia.pt/titularidades/holder-5943/declaracoes",
-    "fetchedAt": "2026-04-22T16:14:25.065Z",
+    "fetchedAt": "2026-07-27T06:29:05.702Z",
     "extractorVersion": "ept-declarations@0.2.0"
   }
 }

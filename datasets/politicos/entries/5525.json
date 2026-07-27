@@ -6,6 +6,18 @@
   "oppositionKeys": [],
   "declarations": [
     {
+      "declarationId": 13783,
+      "natureType": 2,
+      "natureTypeLabel": "Substituição",
+      "year": 2026,
+      "startDate": "2023-02-15T18:46:00.000Z",
+      "endDate": null,
+      "entity": "Entidade para a Transparência",
+      "board": "Entidade para a Transparência",
+      "role": "Presidente",
+      "deliveryDate": "2026-05-07T23:32:14.600Z"
+    },
+    {
       "declarationId": 7923,
       "natureType": 2,
       "natureTypeLabel": "Substituição",
@@ -66,8 +78,408 @@
       "deliveryDate": "2024-07-18T20:15:25.390Z"
     }
   ],
-  "mostRecentDeclarationId": 7923,
+  "mostRecentDeclarationId": 13783,
   "content": [
+    {
+      "declarationId": 13783,
+      "fields": [
+        {
+          "uuid": "b8de313d-cc0d-445d-b211-368794d7a2df",
+          "label": "Exercício de funções em regime de exclusividade",
+          "type": "RadioBtn",
+          "value": "1"
+        },
+        {
+          "uuid": "54854c64-5845-40bb-a536-8c03da55420a",
+          "label": "Sexo",
+          "type": "RadioBtn",
+          "value": "F"
+        },
+        {
+          "uuid": "a5bf96eb-8af0-4c05-bb76-a15f57f8490d",
+          "label": "Naturalidade",
+          "type": "Text",
+          "value": "Santa Cruz (Coimbra)"
+        },
+        {
+          "uuid": "25fa81a1-70d2-4fca-8292-4717ba2e8cdb",
+          "label": "Data nascimento",
+          "type": "DatePicker",
+          "value": "1978-02-19T00:00:00"
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826211",
+          "label": "Estado Civil",
+          "type": "Multiselect",
+          "value": 0
+        },
+        {
+          "uuid": "2b75bfd8-392e-49d7-866f-1353a5e765c3",
+          "label": "Concelho",
+          "type": "Text",
+          "value": "COIMBRA"
+        }
+      ],
+      "lists": [
+        {
+          "templateUuid": "112c6561-4a51-4f79-b637-bbd8d2c0c74c",
+          "rowIndex": 2,
+          "cells": {
+            "col17": "752426591",
+            "col18": "1/2"
+          }
+        },
+        {
+          "templateUuid": "112c6561-4a51-4f79-b637-bbd8d2c0c74c",
+          "rowIndex": 3,
+          "cells": {
+            "col17": "752426591",
+            "col18": "1/2"
+          }
+        },
+        {
+          "templateUuid": "112c6561-4a51-4f79-b637-bbd8d2c0c74c",
+          "rowIndex": 4,
+          "cells": {
+            "col17": "752426591",
+            "col18": "1/2"
+          }
+        },
+        {
+          "templateUuid": "112c6561-4a51-4f79-b637-bbd8d2c0c74c",
+          "rowIndex": 5,
+          "cells": {
+            "col17": "752426591",
+            "col18": "1/2"
+          }
+        },
+        {
+          "templateUuid": "1a5d2580-aaf3-4874-9e20-68ce10671263",
+          "rowIndex": 2,
+          "cells": {
+            "col11": "752426591",
+            "col12": "1/2"
+          }
+        },
+        {
+          "templateUuid": "873b46af-f3a5-4329-9aa0-a04fd1114467",
+          "rowIndex": 2,
+          "cells": {
+            "col11": "752426591",
+            "col12": "1/2"
+          }
+        },
+        {
+          "templateUuid": "873b46af-f3a5-4329-9aa0-a04fd1114467",
+          "rowIndex": 3,
+          "cells": {
+            "col11": "752426591",
+            "col12": "1/2"
+          }
+        },
+        {
+          "templateUuid": "873b46af-f3a5-4329-9aa0-a04fd1114467",
+          "rowIndex": 4,
+          "cells": {
+            "col11": "224667955",
+            "col12": "1/2"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 0,
+          "cells": {
+            "col1": "Professor Associado (à data da DU: contrato suspenso)",
+            "col2": "Universidade de Coimbra | Faculdade de Direito",
+            "col3": "Ensino Superior",
+            "col4": "Coimbra",
+            "col5": "1",
+            "col6": "2002-09-09T23:00:00Z",
+            "col7": null,
+            "col8": "false",
+            "col9": "501617583"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 1,
+          "cells": {
+            "col1": "Subdiretora",
+            "col2": "Universidade de Coimbra | Academia Sino-Lusófona",
+            "col3": "Ensino Superior (projeto especial da Reitoria)",
+            "col4": "Coimbra",
+            "col5": "0",
+            "col6": "2018-10-21T23:00:00Z",
+            "col7": null,
+            "col8": "false",
+            "col9": "501617582"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 2,
+          "cells": {
+            "col1": "Investigadora integrada",
+            "col2": "Instituto Jurídico da FDUC",
+            "col3": "Unidade de I&D",
+            "col4": "Coimbra",
+            "col5": "0",
+            "col6": "2013-01-01T00:00:00Z",
+            "col7": null,
+            "col8": "false",
+            "col9": "501617582"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 3,
+          "cells": {
+            "col1": "Investigadora colaboradora",
+            "col2": "Centro de Investigação de Direito Público/Lisbon Public Law",
+            "col3": "Unidade de I&D",
+            "col4": "Lisboa",
+            "col5": "0",
+            "col6": "2020-12-31T00:00:00Z",
+            "col7": null,
+            "col8": "false",
+            "col9": "506512495"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 4,
+          "cells": {
+            "col1": "Membro da Comissão de Ética",
+            "col2": "Instituto de Investigação Interdisciplinar da UC",
+            "col3": "Ensino Superior e I&D",
+            "col4": "Coimbra",
+            "col5": "0",
+            "col6": "2022-07-28T23:00:00Z",
+            "col7": null,
+            "col8": "false",
+            "col9": "501617582"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 5,
+          "cells": {
+            "col1": "Membro do Conselho Pedagógico",
+            "col2": "Universidade de Coimbra | Faculdade de Direito",
+            "col3": "Ensino Superior",
+            "col4": "Coimbra",
+            "col5": "0",
+            "col6": "2009-06-01T23:00:00Z",
+            "col7": "2021-11-29T00:00:00Z",
+            "col8": "false",
+            "col9": "501617582"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 6,
+          "cells": {
+            "col1": "Docente convidada (Protocolo UC/IPC)",
+            "col2": "Instituto Politécnico de Coimbra | ISCAC",
+            "col3": "Ensino Superior",
+            "col4": "Coimbra",
+            "col5": "1",
+            "col6": "2012-09-15T23:00:00Z",
+            "col7": "2023-01-31T00:00:00Z",
+            "col8": "false",
+            "col9": "501639373"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 7,
+          "cells": {
+            "col1": "Presidente",
+            "col2": "Entidade para a Transparência | Tribunal Constitucional",
+            "col3": "Entidade administrativa independente",
+            "col4": "Coimbra",
+            "col5": "1",
+            "col6": "2023-02-15T00:00:00Z",
+            "col7": null,
+            "col8": "false",
+            "col9": "600014193"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 8,
+          "cells": {
+            "col1": "Professora Associada Convidada",
+            "col2": "Universidade de Coimbra | Faculdade de Direito",
+            "col3": "Ensino Superior",
+            "col4": "Coimbra",
+            "col5": "0",
+            "col6": "2023-02-16T00:00:00Z",
+            "col7": null,
+            "col8": "false",
+            "col9": "501617582"
+          }
+        },
+        {
+          "templateUuid": "62fb0107-a68d-4ba2-822b-bc8adc54369b",
+          "rowIndex": 0,
+          "cells": {
+            "col1": "Apoio à execução gráfica da tese de doutoramento",
+            "col2": "Fundação para a Ciência e Tecnologia",
+            "col3": "Instituto público de regime especial (apoio à investigação)",
+            "col4": "Subsídio",
+            "col5": "2011-11-03T00:00:00Z",
+            "col6": "600021505",
+            "col7": "2011-11-03T00:00:00Z",
+            "col8": 0,
+            "col9": null
+          }
+        },
+        {
+          "templateUuid": "b1f8c095-fe0c-4bb3-b493-902dc0c31232",
+          "rowIndex": 0,
+          "cells": {
+            "col1": "Direitos de autor",
+            "col2": "Edições Almedina, S.A.",
+            "col3": "Editora",
+            "col4": "Coimbra",
+            "col5": "2005-01-01T00:00:00Z",
+            "col6": "501263888",
+            "col7": null
+          }
+        },
+        {
+          "templateUuid": "b1f8c095-fe0c-4bb3-b493-902dc0c31232",
+          "rowIndex": 1,
+          "cells": {
+            "col1": "Formação",
+            "col2": "Universidade Católica Portuguesa | Faculdade de Direito",
+            "col3": "Ensino Superior",
+            "col4": "Lisboa",
+            "col5": "2011-06-15T23:00:00Z",
+            "col6": "501082522",
+            "col7": null
+          }
+        },
+        {
+          "templateUuid": "b1f8c095-fe0c-4bb3-b493-902dc0c31232",
+          "rowIndex": 2,
+          "cells": {
+            "col1": "Formação",
+            "col2": "Centro de Estudos Judiciários",
+            "col3": "Formação inicial e contínua de magistrados",
+            "col4": "Lisboa",
+            "col5": "2018-03-02T00:00:00Z",
+            "col6": "501490612",
+            "col7": null
+          }
+        },
+        {
+          "templateUuid": "b1f8c095-fe0c-4bb3-b493-902dc0c31232",
+          "rowIndex": 3,
+          "cells": {
+            "col1": "Formação ",
+            "col2": "Centro de Direito Biomédico",
+            "col3": "Associação privada sem fins lucrativos/Ensino, I&D",
+            "col4": "Coimbra",
+            "col5": "2016-05-13T23:00:00Z",
+            "col6": "504190490",
+            "col7": null
+          }
+        },
+        {
+          "templateUuid": "b1f8c095-fe0c-4bb3-b493-902dc0c31232",
+          "rowIndex": 4,
+          "cells": {
+            "col1": "Formação e jurisconsulto",
+            "col2": "CEDOUA",
+            "col3": "Associação privada sem fins lucrativos/Ensino, I&D",
+            "col4": "Coimbra",
+            "col5": "2007-05-31T23:00:00Z",
+            "col6": "503535630",
+            "col7": null
+          }
+        },
+        {
+          "templateUuid": "b1f8c095-fe0c-4bb3-b493-902dc0c31232",
+          "rowIndex": 5,
+          "cells": {
+            "col1": "Formação",
+            "col2": "Instituto de Ciências Jurídico-Políticas (FDUL)",
+            "col3": "Ensino, I&D",
+            "col4": "Lisboa",
+            "col5": "2007-01-01T00:00:00Z",
+            "col6": "506512495",
+            "col7": null
+          }
+        },
+        {
+          "templateUuid": "b1f8c095-fe0c-4bb3-b493-902dc0c31232",
+          "rowIndex": 6,
+          "cells": {
+            "col1": "Formação",
+            "col2": "Instituto Jurídico da Comunicação",
+            "col3": "Associação privada sem fins lucrativos/Ensino, I&D",
+            "col4": "Coimbra",
+            "col5": "2021-03-13T00:00:00Z",
+            "col6": "503863351",
+            "col7": null
+          }
+        },
+        {
+          "templateUuid": "b1f8c095-fe0c-4bb3-b493-902dc0c31232",
+          "rowIndex": 7,
+          "cells": {
+            "col1": "Formação",
+            "col2": "CEFA",
+            "col3": "Estudos e formação autárquica",
+            "col4": "Coimbra",
+            "col5": "2004-06-01T09:44:00Z",
+            "col6": "509641601",
+            "col7": "2015-01-05T10:45:00Z"
+          }
+        },
+        {
+          "templateUuid": "fd85f91f-2803-41bc-b315-ede3a4a66d4e",
+          "rowIndex": 0,
+          "cells": {
+            "col1": 6,
+            "col2": null,
+            "col3": null,
+            "col4": "Prestação de serviços especializados como docente da UC à IP - Infraestruturas de Portugal, S.A. (outubro de 2022)",
+            "col5": "Outra situação"
+          }
+        },
+        {
+          "templateUuid": "fd85f91f-2803-41bc-b315-ede3a4a66d4e",
+          "rowIndex": 1,
+          "cells": {
+            "col1": 6,
+            "col2": null,
+            "col3": null,
+            "col4": "Prestação de serviços especializados como docente da UC à Região Autónoma dos Açores (julho 2016)",
+            "col5": "Outra situação"
+          }
+        },
+        {
+          "templateUuid": "fd85f91f-2803-41bc-b315-ede3a4a66d4e",
+          "rowIndex": 2,
+          "cells": {
+            "col1": 6,
+            "col2": null,
+            "col3": null,
+            "col4": "Prestação de serviços especializados como docente da UC à MEO, Serviços de Comunicação e Multimédia, SA (julho 2018)",
+            "col5": "Outra situação"
+          }
+        }
+      ],
+      "hiddenByReason": {
+        "0": 307,
+        "1": 238,
+        "4": 11,
+        "5": 1
+      }
+    },
     {
       "declarationId": 7923,
       "fields": [
@@ -1799,7 +2211,7 @@
   "provenance": {
     "sourceId": "entidade_transparencia",
     "sourceUrl": "https://entidadetransparencia.pt/titularidades/holder-5525/declaracoes",
-    "fetchedAt": "2026-04-22T16:30:52.900Z",
+    "fetchedAt": "2026-07-27T06:15:40.359Z",
     "extractorVersion": "ept-declarations@0.2.0"
   }
 }

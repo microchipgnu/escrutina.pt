@@ -6,6 +6,30 @@
   "oppositionKeys": [],
   "declarations": [
     {
+      "declarationId": 13959,
+      "natureType": 16,
+      "natureTypeLabel": "Replace",
+      "year": 2026,
+      "startDate": "2024-03-26T22:14:00.000Z",
+      "endDate": null,
+      "entity": "Assembleia da República",
+      "board": "Assembleia da República",
+      "role": "Deputado",
+      "deliveryDate": "2026-05-26T20:14:41.823Z"
+    },
+    {
+      "declarationId": 13958,
+      "natureType": 16,
+      "natureTypeLabel": "Replace",
+      "year": 2026,
+      "startDate": "2025-06-03T21:14:00.000Z",
+      "endDate": null,
+      "entity": "Assembleia da República - XVII Legislatura",
+      "board": "Assembleia da República",
+      "role": "Deputado",
+      "deliveryDate": "2026-05-26T20:08:01.853Z"
+    },
+    {
       "declarationId": 6480,
       "natureType": 2,
       "natureTypeLabel": "Substituição",
@@ -42,8 +66,354 @@
       "deliveryDate": "2024-05-04T14:07:53.713Z"
     }
   ],
-  "mostRecentDeclarationId": 6480,
+  "mostRecentDeclarationId": 13959,
   "content": [
+    {
+      "declarationId": 13959,
+      "fields": [
+        {
+          "uuid": "d34723dc-dc8f-4515-abc3-eb2a16d58ed1",
+          "label": "Outro Titular",
+          "type": "Text",
+          "value": "Bruno Jorge Viegas Vitorino"
+        },
+        {
+          "uuid": "b8de313d-cc0d-445d-b211-368794d7a2df",
+          "label": "Exercício de funções em regime de exclusividade",
+          "type": "RadioBtn",
+          "value": "1"
+        },
+        {
+          "uuid": "54854c64-5845-40bb-a536-8c03da55420a",
+          "label": "Sexo",
+          "type": "RadioBtn",
+          "value": "M"
+        },
+        {
+          "uuid": "a5bf96eb-8af0-4c05-bb76-a15f57f8490d",
+          "label": "Naturalidade",
+          "type": "Text",
+          "value": "Barreiro"
+        },
+        {
+          "uuid": "25fa81a1-70d2-4fca-8292-4717ba2e8cdb",
+          "label": "Data nascimento",
+          "type": "DatePicker",
+          "value": "1971-05-15T00:00:00"
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826211",
+          "label": "Estado Civil",
+          "type": "Multiselect",
+          "value": 1
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826212",
+          "label": "Regime de Bens",
+          "type": "Multiselect",
+          "value": 0
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826213",
+          "label": "Nome do cônjuge ou unido/a de facto",
+          "type": "Text",
+          "value": "Karolina Rzemieniewska Vitorino"
+        },
+        {
+          "uuid": "2b75bfd8-392e-49d7-866f-1353a5e765c3",
+          "label": "Concelho",
+          "type": "Text",
+          "value": "Barreiro"
+        }
+      ],
+      "lists": [
+        {
+          "templateUuid": "70fdd906-58d5-4682-967d-90ae90805436",
+          "rowIndex": 0,
+          "cells": {
+            "col4": null,
+            "col17": 0.0001
+          }
+        },
+        {
+          "templateUuid": "70fdd906-58d5-4682-967d-90ae90805436",
+          "rowIndex": 1,
+          "cells": {
+            "col4": 1,
+            "col17": null,
+            "col18": null,
+            "col19": null
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 0,
+          "cells": {
+            "col1": "Gerente",
+            "col2": "Zona Versátil, lda",
+            "col3": "Unipessoal - Olaria",
+            "col4": "Barreiro",
+            "col5": "1",
+            "col6": "2006-04-02T23:00:00Z",
+            "col7": "2021-09-30T19:35:00Z",
+            "col8": "false",
+            "col9": "507701445"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 1,
+          "cells": {
+            "col1": "Vereador ",
+            "col2": "Câmara Municipal Barreiro",
+            "col3": "Municipio",
+            "col4": "Barreiro",
+            "col5": "1",
+            "col6": "2017-10-01T19:33:00Z",
+            "col7": "2021-10-08T19:33:00Z",
+            "col8": "false",
+            "col9": "506673626"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 2,
+          "cells": {
+            "col1": "Gerente Loja",
+            "col2": "Zona Versátil",
+            "col3": "Unipessoal - Olaria",
+            "col4": "Barreiro",
+            "col5": "1",
+            "col6": "2024-01-19T00:00:00Z",
+            "col7": "2024-03-25T20:36:00Z",
+            "col8": "false",
+            "col9": "507701445"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 3,
+          "cells": {
+            "col1": "Membro Conselho Nacional",
+            "col2": "PSD",
+            "col3": "Partido Político",
+            "col4": "Lisboa",
+            "col5": "0",
+            "col6": "2022-07-03T10:21:00Z",
+            "col7": null,
+            "col8": "false",
+            "col9": "500835012"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 4,
+          "cells": {
+            "col1": "Deputado",
+            "col2": "Assembleia República",
+            "col3": "Orgão Soberania",
+            "col4": "Lisboa",
+            "col5": "1",
+            "col6": "2024-03-26T00:00:00Z",
+            "col7": null,
+            "col8": "false",
+            "col9": "600054128"
+          }
+        },
+        {
+          "templateUuid": "9b58c917-b14c-4eed-9b3c-40c3d99d45da",
+          "rowIndex": 0,
+          "cells": {
+            "col1": "Zona Versátil, Lda",
+            "col2": "Olaria",
+            "col3": "Barreiro",
+            "col4": 500000,
+            "col5": 1,
+            "col6": 2,
+            "col7": "507701445"
+          }
+        }
+      ],
+      "hiddenByReason": {
+        "0": 397,
+        "1": 198,
+        "4": 13,
+        "5": 2
+      }
+    },
+    {
+      "declarationId": 13958,
+      "fields": [
+        {
+          "uuid": "d34723dc-dc8f-4515-abc3-eb2a16d58ed1",
+          "label": "Outro Titular",
+          "type": "Text",
+          "value": "Bruno Jorge Viegas Vitorino"
+        },
+        {
+          "uuid": "b8de313d-cc0d-445d-b211-368794d7a2df",
+          "label": "Exercício de funções em regime de exclusividade",
+          "type": "RadioBtn",
+          "value": "1"
+        },
+        {
+          "uuid": "54854c64-5845-40bb-a536-8c03da55420a",
+          "label": "Sexo",
+          "type": "RadioBtn",
+          "value": "M"
+        },
+        {
+          "uuid": "a5bf96eb-8af0-4c05-bb76-a15f57f8490d",
+          "label": "Naturalidade",
+          "type": "Text",
+          "value": "Barreiro"
+        },
+        {
+          "uuid": "25fa81a1-70d2-4fca-8292-4717ba2e8cdb",
+          "label": "Data nascimento",
+          "type": "DatePicker",
+          "value": "1971-05-15T00:00:00"
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826211",
+          "label": "Estado Civil",
+          "type": "Multiselect",
+          "value": 1
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826212",
+          "label": "Regime de Bens",
+          "type": "Multiselect",
+          "value": 0
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826213",
+          "label": "Nome do cônjuge ou unido/a de facto",
+          "type": "Text",
+          "value": "Karolina Rzemieniewska Vitorino"
+        },
+        {
+          "uuid": "2b75bfd8-392e-49d7-866f-1353a5e765c3",
+          "label": "Concelho",
+          "type": "Text",
+          "value": "Barreiro"
+        }
+      ],
+      "lists": [
+        {
+          "templateUuid": "70fdd906-58d5-4682-967d-90ae90805436",
+          "rowIndex": 0,
+          "cells": {
+            "col4": null,
+            "col17": 0.0001
+          }
+        },
+        {
+          "templateUuid": "70fdd906-58d5-4682-967d-90ae90805436",
+          "rowIndex": 1,
+          "cells": {
+            "col4": 1,
+            "col17": null,
+            "col18": null,
+            "col19": null
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 0,
+          "cells": {
+            "col1": "Gerente",
+            "col2": "Zona Versátil, lda",
+            "col3": "Unipessoal - Olaria",
+            "col4": "Barreiro",
+            "col5": "1",
+            "col6": "2006-04-02T23:00:00Z",
+            "col7": "2021-09-30T19:35:00Z",
+            "col8": "false",
+            "col9": "507701445"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 1,
+          "cells": {
+            "col1": "Vereador ",
+            "col2": "Câmara Municipal Barreiro",
+            "col3": "Municipio",
+            "col4": "Barreiro",
+            "col5": "1",
+            "col6": "2017-10-01T19:33:00Z",
+            "col7": "2021-10-08T19:33:00Z",
+            "col8": "false",
+            "col9": "506673626"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 2,
+          "cells": {
+            "col1": "Gerente Loja",
+            "col2": "Zona Versátil",
+            "col3": "Unipessoal - Olaria",
+            "col4": "Barreiro",
+            "col5": "1",
+            "col6": "2024-01-19T00:00:00Z",
+            "col7": "2024-03-25T20:36:00Z",
+            "col8": "false",
+            "col9": "507701445"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 3,
+          "cells": {
+            "col1": "Membro Conselho Nacional",
+            "col2": "PSD",
+            "col3": "Partido Político",
+            "col4": "Lisboa",
+            "col5": "0",
+            "col6": "2022-07-03T10:21:00Z",
+            "col7": null,
+            "col8": "false",
+            "col9": "500835012"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 4,
+          "cells": {
+            "col1": "Deputado",
+            "col2": "Assembleia República",
+            "col3": "Orgão Soberania",
+            "col4": "Lisboa",
+            "col5": "1",
+            "col6": "2024-03-26T00:00:00Z",
+            "col7": null,
+            "col8": "false",
+            "col9": "600054128"
+          }
+        },
+        {
+          "templateUuid": "9b58c917-b14c-4eed-9b3c-40c3d99d45da",
+          "rowIndex": 0,
+          "cells": {
+            "col1": "Zona Versátil, Lda",
+            "col2": "Olaria",
+            "col3": "Barreiro",
+            "col4": 500000,
+            "col5": 1,
+            "col6": 2,
+            "col7": "507701445"
+          }
+        }
+      ],
+      "hiddenByReason": {
+        "0": 388,
+        "1": 196,
+        "4": 15,
+        "5": 2
+      }
+    },
     {
       "declarationId": 6480,
       "fields": [
@@ -499,7 +869,7 @@
   "provenance": {
     "sourceId": "entidade_transparencia",
     "sourceUrl": "https://entidadetransparencia.pt/titularidades/holder-5767/declaracoes",
-    "fetchedAt": "2026-04-22T16:13:03.660Z",
+    "fetchedAt": "2026-07-27T06:17:44.725Z",
     "extractorVersion": "ept-declarations@0.2.0"
   }
 }

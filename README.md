@@ -41,14 +41,27 @@ factual, source-cited, neutrally worded.
 
 ## Current corpus
 
+Snapshot of 2026-07-27 (`bun run data:check` reports drift against upstream).
+
 | Dataset | Scale |
 |---|---|
-| Politicos (EpT) | 6,918 titulares with decoded declarations |
-| Contratos públicos (BASE) | 2,141,230 contracts, 2012–2026 |
+| Politicos (EpT) | 7,831 people, from 7,837 holder records |
+| Contratos públicos (BASE) | 2,221,306 contracts, 2012 – 2026-07-25 |
 | Deputy activity (parlamento.pt) | 4 legislatures (XIV–XVII), 40,726 sponsored bills, 19,047 interventions |
-| Supplier-side politico↔contract matches | 665,163 |
-| Tier A matches (shareholder in supplier) | 14,290 pairs |
+| Supplier-side politico↔contract matches | 762,517 |
+| Distinct (politico × company) pairs | 3,566 — Tier A 215, B 1,261, C 2,090 |
+| Deputy-matched pairs | 36 (Tier A 10, B 10, C 16) |
 | Published-quality findings | 6 draft |
+
+EpT issues a holder record per *titularidade*, so a person holding two
+offices appears twice. The join collapses those on titular NIF + name and
+takes the union of their declarations — hence 7,831 people from 7,837
+records.
+
+The EpT register lists **12,138** titulares, but 4,307 of them have filed
+no declaration at all — they exist in the register with nothing to read.
+So 7,837 decoded records is near-complete coverage of what is actually
+declared, not 65% of the register.
 
 ## Quick start
 
@@ -78,6 +91,28 @@ Controls:
 
 If you haven't run `gh auth login`, `postinstall` warns and skips cleanly
 — the site still builds from `findings/` + `datasets/politicos/` alone.
+
+### Updating to the latest upstream data
+
+The snapshot above is whatever was published when it was cut. To pull
+what the sources have *today*:
+
+```bash
+bun run data:check     # what's behind upstream? (no downloads)
+bun run refresh        # BASE contracts/anúncios/amendments/entities + rebuild joins
+bun run refresh --all  # also new EpT holders and parlamento activity
+```
+
+IMPIC republishes every BASE year in place roughly monthly — including
+corrections backfilled into years long past — so `refresh` compares each
+file's upstream `last_modified` against a sidecar written at download
+time and only re-downloads what actually moved. Re-running it when
+nothing changed costs a few API calls.
+
+EpT is the slower axis: `--all` picks up newly-listed officeholders, but
+re-checking every existing holder's declarations is a separate
+`bun run ingest:ept-all --refresh` pass (~2 API calls per unchanged
+holder, hours for the full register).
 
 ### Pipelines, in rough order of dependency
 

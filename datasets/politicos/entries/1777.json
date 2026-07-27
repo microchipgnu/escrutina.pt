@@ -6,6 +6,54 @@
   "oppositionKeys": [],
   "declarations": [
     {
+      "declarationId": 13939,
+      "natureType": 16,
+      "natureTypeLabel": "Replace",
+      "year": 2026,
+      "startDate": "2021-10-12T23:00:00.000Z",
+      "endDate": "2025-06-01T23:00:00.000Z",
+      "entity": "Câmara Municipal de Paços de Ferreira",
+      "board": "Câmara Municipal",
+      "role": "Presidente da Câmara Municipal",
+      "deliveryDate": "2026-05-25T17:34:43.333Z"
+    },
+    {
+      "declarationId": 13913,
+      "natureType": 16,
+      "natureTypeLabel": "Replace",
+      "year": 2026,
+      "startDate": "2025-06-02T23:00:00.000Z",
+      "endDate": null,
+      "entity": "Assembleia da República - XVII Legislatura",
+      "board": "Assembleia da República",
+      "role": "Deputado",
+      "deliveryDate": "2026-05-21T17:03:45.800Z"
+    },
+    {
+      "declarationId": 13772,
+      "natureType": 16,
+      "natureTypeLabel": "Replace",
+      "year": 2026,
+      "startDate": "2025-06-02T23:00:00.000Z",
+      "endDate": null,
+      "entity": "Assembleia da República - XVII Legislatura",
+      "board": "Assembleia da República",
+      "role": "Deputado",
+      "deliveryDate": "2026-05-07T14:33:42.357Z"
+    },
+    {
+      "declarationId": 13771,
+      "natureType": 16,
+      "natureTypeLabel": "Replace",
+      "year": 2026,
+      "startDate": "2021-10-12T23:00:00.000Z",
+      "endDate": null,
+      "entity": "Câmara Municipal de Paços de Ferreira",
+      "board": "Câmara Municipal",
+      "role": "Presidente da Câmara Municipal",
+      "deliveryDate": "2026-05-07T14:29:11.203Z"
+    },
+    {
       "declarationId": 13164,
       "natureType": 2,
       "natureTypeLabel": "Substituição",
@@ -54,8 +102,962 @@
       "deliveryDate": "2025-03-05T17:51:56.573Z"
     }
   ],
-  "mostRecentDeclarationId": 13164,
+  "mostRecentDeclarationId": 13939,
   "content": [
+    {
+      "declarationId": 13939,
+      "fields": [
+        {
+          "uuid": "b8de313d-cc0d-445d-b211-368794d7a2df",
+          "label": "Exercício de funções em regime de exclusividade",
+          "type": "RadioBtn",
+          "value": "1"
+        },
+        {
+          "uuid": "54854c64-5845-40bb-a536-8c03da55420a",
+          "label": "Sexo",
+          "type": "RadioBtn",
+          "value": "M"
+        },
+        {
+          "uuid": "a5bf96eb-8af0-4c05-bb76-a15f57f8490d",
+          "label": "Naturalidade",
+          "type": "Text",
+          "value": "Carvalhosa"
+        },
+        {
+          "uuid": "25fa81a1-70d2-4fca-8292-4717ba2e8cdb",
+          "label": "Data nascimento",
+          "type": "DatePicker",
+          "value": "1973-07-22T00:00:00"
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826211",
+          "label": "Estado Civil",
+          "type": "Multiselect",
+          "value": 2
+        },
+        {
+          "uuid": "2b75bfd8-392e-49d7-866f-1353a5e765c3",
+          "label": "Concelho",
+          "type": "Text",
+          "value": "PAÇOS DE FERREIRA"
+        }
+      ],
+      "lists": [
+        {
+          "templateUuid": "112c6561-4a51-4f79-b637-bbd8d2c0c74c",
+          "rowIndex": 2,
+          "cells": {
+            "col17": "747255792",
+            "col18": "1/6"
+          }
+        },
+        {
+          "templateUuid": "112c6561-4a51-4f79-b637-bbd8d2c0c74c",
+          "rowIndex": 3,
+          "cells": {
+            "col17": "747255792",
+            "col18": "1/6"
+          }
+        },
+        {
+          "templateUuid": "112c6561-4a51-4f79-b637-bbd8d2c0c74c",
+          "rowIndex": 4,
+          "cells": {
+            "col17": "747255792",
+            "col18": "1/6"
+          }
+        },
+        {
+          "templateUuid": "112c6561-4a51-4f79-b637-bbd8d2c0c74c",
+          "rowIndex": 5,
+          "cells": {
+            "col17": "747255792",
+            "col18": "1/6"
+          }
+        },
+        {
+          "templateUuid": "112c6561-4a51-4f79-b637-bbd8d2c0c74c",
+          "rowIndex": 6,
+          "cells": {
+            "col17": "747255792",
+            "col18": "1/6"
+          }
+        },
+        {
+          "templateUuid": "112c6561-4a51-4f79-b637-bbd8d2c0c74c",
+          "rowIndex": 7,
+          "cells": {
+            "col17": "747255792",
+            "col18": "1/6"
+          }
+        },
+        {
+          "templateUuid": "112c6561-4a51-4f79-b637-bbd8d2c0c74c",
+          "rowIndex": 8,
+          "cells": {
+            "col17": "747255792",
+            "col18": "1/6"
+          }
+        },
+        {
+          "templateUuid": "112c6561-4a51-4f79-b637-bbd8d2c0c74c",
+          "rowIndex": 9,
+          "cells": {
+            "col17": "747255792",
+            "col18": "1/6"
+          }
+        },
+        {
+          "templateUuid": "112c6561-4a51-4f79-b637-bbd8d2c0c74c",
+          "rowIndex": 10,
+          "cells": {
+            "col17": "747255792",
+            "col18": "1/6"
+          }
+        },
+        {
+          "templateUuid": "112c6561-4a51-4f79-b637-bbd8d2c0c74c",
+          "rowIndex": 11,
+          "cells": {
+            "col17": "747255792",
+            "col18": "1/6"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 0,
+          "cells": {
+            "col1": "Membro do conselho Intermunicipal",
+            "col2": "CIM Tâmega e Sousa",
+            "col3": "entidade pública",
+            "col4": "Avenida Jose Júlio n 42 Penafiel",
+            "col5": "0",
+            "col6": "2013-05-13T23:00:00Z",
+            "col7": "2025-05-02T23:00:00Z",
+            "col8": null,
+            "col9": "508889910"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 1,
+          "cells": {
+            "col1": "membro do conselho diretivo",
+            "col2": "Associação de Municípios Vale Sousa",
+            "col3": "entidade publica",
+            "col4": "Praça António Meireles, nº 45",
+            "col5": "0",
+            "col6": "2013-11-15T00:00:00Z",
+            "col7": "2025-04-06T23:00:00Z",
+            "col8": null,
+            "col9": "502299189"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 2,
+          "cells": {
+            "col1": "Assembleia Intermunicipal",
+            "col2": "Associação de Municípios do vale Sousa",
+            "col3": "entidade pública",
+            "col4": "Pç Antonio Meireles, 45 Lousada",
+            "col5": "0",
+            "col6": "2021-02-02T00:00:00Z",
+            "col7": "2025-04-06T23:00:00Z",
+            "col8": null,
+            "col9": "502599189"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 3,
+          "cells": {
+            "col1": "Vogal",
+            "col2": "Moveltex",
+            "col3": "Associação",
+            "col4": "Rua Dr. Nicolau carneiro n.º 196 PFR",
+            "col5": "0",
+            "col6": "2023-02-02T00:00:00Z",
+            "col7": "2025-01-26T00:00:00Z",
+            "col8": null,
+            "col9": "507065743"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 4,
+          "cells": {
+            "col1": "Presidente",
+            "col2": "Profisusa - Associação de Ensino Profissional do Vale Sousa",
+            "col3": "Associaçao de ensino profissional",
+            "col4": "Av. Dr Nicolau Carneiro 196 PFR",
+            "col5": "0",
+            "col6": "2021-03-31T23:00:00Z",
+            "col7": "2025-03-27T00:00:00Z",
+            "col8": null,
+            "col9": "504616129"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 5,
+          "cells": {
+            "col1": "Membro Suplente da Mesa da AG da ANMP",
+            "col2": "ANMP",
+            "col3": "Associação",
+            "col4": "Av. Marnouco e Sousa , 52 Coimbra",
+            "col5": "0",
+            "col6": "2017-12-09T00:00:00Z",
+            "col7": null,
+            "col8": null,
+            "col9": "501627413"
+          }
+        }
+      ],
+      "hiddenByReason": {
+        "0": 292,
+        "1": 207,
+        "4": 10,
+        "5": 1
+      }
+    },
+    {
+      "declarationId": 13913,
+      "fields": [
+        {
+          "uuid": "b8de313d-cc0d-445d-b211-368794d7a2df",
+          "label": "Exercício de funções em regime de exclusividade",
+          "type": "RadioBtn",
+          "value": "1"
+        },
+        {
+          "uuid": "54854c64-5845-40bb-a536-8c03da55420a",
+          "label": "Sexo",
+          "type": "RadioBtn",
+          "value": "M"
+        },
+        {
+          "uuid": "a5bf96eb-8af0-4c05-bb76-a15f57f8490d",
+          "label": "Naturalidade",
+          "type": "Text",
+          "value": "Carvalhosa"
+        },
+        {
+          "uuid": "25fa81a1-70d2-4fca-8292-4717ba2e8cdb",
+          "label": "Data nascimento",
+          "type": "DatePicker",
+          "value": "1973-07-22T00:00:00"
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826211",
+          "label": "Estado Civil",
+          "type": "Multiselect",
+          "value": 2
+        },
+        {
+          "uuid": "2b75bfd8-392e-49d7-866f-1353a5e765c3",
+          "label": "Concelho",
+          "type": "Text",
+          "value": "PAÇOS DE FERREIRA"
+        }
+      ],
+      "lists": [
+        {
+          "templateUuid": "112c6561-4a51-4f79-b637-bbd8d2c0c74c",
+          "rowIndex": 2,
+          "cells": {
+            "col17": "747255792",
+            "col18": "1/6"
+          }
+        },
+        {
+          "templateUuid": "112c6561-4a51-4f79-b637-bbd8d2c0c74c",
+          "rowIndex": 3,
+          "cells": {
+            "col17": "747255792",
+            "col18": "1/6"
+          }
+        },
+        {
+          "templateUuid": "112c6561-4a51-4f79-b637-bbd8d2c0c74c",
+          "rowIndex": 4,
+          "cells": {
+            "col17": "747255792",
+            "col18": "1/6"
+          }
+        },
+        {
+          "templateUuid": "112c6561-4a51-4f79-b637-bbd8d2c0c74c",
+          "rowIndex": 5,
+          "cells": {
+            "col17": "747255792",
+            "col18": "1/6"
+          }
+        },
+        {
+          "templateUuid": "112c6561-4a51-4f79-b637-bbd8d2c0c74c",
+          "rowIndex": 6,
+          "cells": {
+            "col17": "747255792",
+            "col18": "1/6"
+          }
+        },
+        {
+          "templateUuid": "112c6561-4a51-4f79-b637-bbd8d2c0c74c",
+          "rowIndex": 7,
+          "cells": {
+            "col17": "747255792",
+            "col18": "1/6"
+          }
+        },
+        {
+          "templateUuid": "112c6561-4a51-4f79-b637-bbd8d2c0c74c",
+          "rowIndex": 8,
+          "cells": {
+            "col17": "747255792",
+            "col18": "1/6"
+          }
+        },
+        {
+          "templateUuid": "112c6561-4a51-4f79-b637-bbd8d2c0c74c",
+          "rowIndex": 9,
+          "cells": {
+            "col17": "747255792",
+            "col18": "1/6"
+          }
+        },
+        {
+          "templateUuid": "112c6561-4a51-4f79-b637-bbd8d2c0c74c",
+          "rowIndex": 10,
+          "cells": {
+            "col17": "747255792",
+            "col18": "1/6"
+          }
+        },
+        {
+          "templateUuid": "112c6561-4a51-4f79-b637-bbd8d2c0c74c",
+          "rowIndex": 11,
+          "cells": {
+            "col17": "747255792",
+            "col18": "1/6"
+          }
+        },
+        {
+          "templateUuid": "70fdd906-58d5-4682-967d-90ae90805436",
+          "rowIndex": 0,
+          "cells": {
+            "col4": 1,
+            "col17": null,
+            "col18": null,
+            "col19": null
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 0,
+          "cells": {
+            "col1": "Membro do Conselho Intermunicipal",
+            "col2": "CIM - Tâmega e Sousa",
+            "col3": "Entidade Pública Intermunicipal",
+            "col4": "Av. José Júlio n.º 42 Penafiel",
+            "col5": "0",
+            "col6": "2013-11-14T00:00:00Z",
+            "col7": "2025-05-02T23:00:00Z",
+            "col8": null,
+            "col9": "508889910"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 1,
+          "cells": {
+            "col1": "Membro Conselho Diretivo",
+            "col2": "Associaçao de Municípios do Vale Sousa",
+            "col3": "entidade pública intermunicipal",
+            "col4": "Praça António Meireles, n. º 45 Çousada",
+            "col5": "0",
+            "col6": "2013-11-15T00:00:00Z",
+            "col7": "2025-04-06T23:00:00Z",
+            "col8": null,
+            "col9": "502599189"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 2,
+          "cells": {
+            "col1": "Membro da Assembleia Intermunicipal",
+            "col2": "Associaçao de Municípios do Vale do Sousa",
+            "col3": "Entidade pública intermunicipal",
+            "col4": "Praça António Meireles, nº 45 Lousada",
+            "col5": "0",
+            "col6": "2021-12-02T00:00:00Z",
+            "col7": "2025-04-03T23:00:00Z",
+            "col8": null,
+            "col9": "502599189"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 3,
+          "cells": {
+            "col1": "Vogal",
+            "col2": "Moveltex- Centro de Competencias e Incubaçao de Empresas",
+            "col3": "Associação - atividades económicas",
+            "col4": "Rua Dr. Nicolau Carneiro . nº 196",
+            "col5": "0",
+            "col6": "2023-02-02T00:00:00Z",
+            "col7": "2025-01-26T00:00:00Z",
+            "col8": null,
+            "col9": "507065743"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 4,
+          "cells": {
+            "col1": "Presidente",
+            "col2": "Profisousa - Associação de Ensino Profissional Vale do Sousa",
+            "col3": "Associação de Ensino Profissional",
+            "col4": "Av. Dr. Nicolau Carneiro, n.º 196 PFR",
+            "col5": "0",
+            "col6": "2021-03-31T23:00:00Z",
+            "col7": "2025-03-27T00:00:00Z",
+            "col8": null,
+            "col9": "504616129"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 5,
+          "cells": {
+            "col1": "Membro da Mesa da Assembleia Geral da ANMP",
+            "col2": "ANMP",
+            "col3": "Associação de Municípios",
+            "col4": "Av. Marnoco e Sousa 52 - Coimbra",
+            "col5": "0",
+            "col6": "2017-12-09T00:00:00Z",
+            "col7": "2025-04-06T23:00:00Z",
+            "col8": null,
+            "col9": "501627413"
+          }
+        },
+        {
+          "templateUuid": "9b58c917-b14c-4eed-9b3c-40c3d99d45da",
+          "rowIndex": 0,
+          "cells": {
+            "col1": "MORGADO DO REGO - HERITAGE & NATURE, UNIPESSOAL LDA",
+            "col2": "Alojamento Em Estabelecimentos De Turismo No Espaç",
+            "col3": "Rua Morg. Do Rego Nr. 123 4590-598 - PAÇOS DE FERREIRA.",
+            "col4": 500000,
+            "col5": 1,
+            "col6": 2,
+            "col7": "518761991",
+            "col8": 1
+          }
+        }
+      ],
+      "hiddenByReason": {
+        "0": 292,
+        "1": 207,
+        "4": 10,
+        "5": 1
+      }
+    },
+    {
+      "declarationId": 13772,
+      "fields": [
+        {
+          "uuid": "b8de313d-cc0d-445d-b211-368794d7a2df",
+          "label": "Exercício de funções em regime de exclusividade",
+          "type": "RadioBtn",
+          "value": "1"
+        },
+        {
+          "uuid": "54854c64-5845-40bb-a536-8c03da55420a",
+          "label": "Sexo",
+          "type": "RadioBtn",
+          "value": "M"
+        },
+        {
+          "uuid": "a5bf96eb-8af0-4c05-bb76-a15f57f8490d",
+          "label": "Naturalidade",
+          "type": "Text",
+          "value": "Carvalhosa"
+        },
+        {
+          "uuid": "25fa81a1-70d2-4fca-8292-4717ba2e8cdb",
+          "label": "Data nascimento",
+          "type": "DatePicker",
+          "value": "1973-07-22T00:00:00"
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826211",
+          "label": "Estado Civil",
+          "type": "Multiselect",
+          "value": 2
+        },
+        {
+          "uuid": "2b75bfd8-392e-49d7-866f-1353a5e765c3",
+          "label": "Concelho",
+          "type": "Text",
+          "value": "PAÇOS DE FERREIRA"
+        }
+      ],
+      "lists": [
+        {
+          "templateUuid": "112c6561-4a51-4f79-b637-bbd8d2c0c74c",
+          "rowIndex": 2,
+          "cells": {
+            "col17": "747255792",
+            "col18": "1/6"
+          }
+        },
+        {
+          "templateUuid": "112c6561-4a51-4f79-b637-bbd8d2c0c74c",
+          "rowIndex": 3,
+          "cells": {
+            "col17": "747255792",
+            "col18": "1/6"
+          }
+        },
+        {
+          "templateUuid": "112c6561-4a51-4f79-b637-bbd8d2c0c74c",
+          "rowIndex": 4,
+          "cells": {
+            "col17": "747255792",
+            "col18": "1/6"
+          }
+        },
+        {
+          "templateUuid": "112c6561-4a51-4f79-b637-bbd8d2c0c74c",
+          "rowIndex": 5,
+          "cells": {
+            "col17": "747255792",
+            "col18": "1/6"
+          }
+        },
+        {
+          "templateUuid": "112c6561-4a51-4f79-b637-bbd8d2c0c74c",
+          "rowIndex": 6,
+          "cells": {
+            "col17": "747255792",
+            "col18": "1/6"
+          }
+        },
+        {
+          "templateUuid": "112c6561-4a51-4f79-b637-bbd8d2c0c74c",
+          "rowIndex": 7,
+          "cells": {
+            "col17": "747255792",
+            "col18": "1/6"
+          }
+        },
+        {
+          "templateUuid": "112c6561-4a51-4f79-b637-bbd8d2c0c74c",
+          "rowIndex": 8,
+          "cells": {
+            "col17": "747255792",
+            "col18": "1/6"
+          }
+        },
+        {
+          "templateUuid": "112c6561-4a51-4f79-b637-bbd8d2c0c74c",
+          "rowIndex": 9,
+          "cells": {
+            "col17": "747255792",
+            "col18": "1/6"
+          }
+        },
+        {
+          "templateUuid": "112c6561-4a51-4f79-b637-bbd8d2c0c74c",
+          "rowIndex": 10,
+          "cells": {
+            "col17": "747255792",
+            "col18": "1/6"
+          }
+        },
+        {
+          "templateUuid": "112c6561-4a51-4f79-b637-bbd8d2c0c74c",
+          "rowIndex": 11,
+          "cells": {
+            "col17": "747255792",
+            "col18": "1/6"
+          }
+        },
+        {
+          "templateUuid": "70fdd906-58d5-4682-967d-90ae90805436",
+          "rowIndex": 0,
+          "cells": {
+            "col4": 1,
+            "col17": null,
+            "col18": null,
+            "col19": null
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 0,
+          "cells": {
+            "col1": "membro conselho intermunicipal",
+            "col2": "CIM Tâmega e Sousa",
+            "col3": "Entidade Inermunicipal",
+            "col4": "Avenida Jo´se Júlio, n.º 42 - 4560-547 Penafiel",
+            "col5": "0",
+            "col6": "2013-11-14T00:00:00Z",
+            "col7": "2025-05-02T23:00:00Z",
+            "col8": null,
+            "col9": "508889910"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 1,
+          "cells": {
+            "col1": "Membro do conselho diretivo",
+            "col2": "Associação de Município do Vale do Sousa",
+            "col3": "Entidade publica intermuncipal",
+            "col4": "Praça António Meireles n. 45 Lousada",
+            "col5": "0",
+            "col6": "2013-11-01T00:00:00Z",
+            "col7": "2025-04-06T23:00:00Z",
+            "col8": null,
+            "col9": "502599189"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 2,
+          "cells": {
+            "col1": "Membro da Assembleia Intermunicipal",
+            "col2": "Associação de Municípios do Vale do Sousa",
+            "col3": "Entidade publica intermuncipal",
+            "col4": "Praça Antonio Meireles, 45 Lousada",
+            "col5": "0",
+            "col6": "2021-12-02T00:00:00Z",
+            "col7": "2025-04-06T23:00:00Z",
+            "col8": null,
+            "col9": "502599189"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 3,
+          "cells": {
+            "col1": "Presidente",
+            "col2": "Moveltex - Centro de Competencias e Incubação de empresas",
+            "col3": "Associação - atividades económicas",
+            "col4": "Rua Dr. Nicolau Carneiro n . 196",
+            "col5": "0",
+            "col6": "2020-12-20T00:00:00Z",
+            "col7": "2023-02-01T00:00:00Z",
+            "col8": null,
+            "col9": "507065743"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 4,
+          "cells": {
+            "col1": "Vogal",
+            "col2": "Moveltex - Centro de Competências e Incubaçao de Empresas",
+            "col3": "Associação - atividades economicas",
+            "col4": "Rua Dr. Nicolau Carneiro , n º 196 Paços de Ferreira",
+            "col5": "0",
+            "col6": "2023-02-02T00:00:00Z",
+            "col7": "2025-01-26T00:00:00Z",
+            "col8": null,
+            "col9": "507065743"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 5,
+          "cells": {
+            "col1": "Presidente",
+            "col2": "Profisousa- Associação de Ensino Profissional do Vale do Sou",
+            "col3": "Associação de ensino profissional",
+            "col4": "Av. Dr Nicolau Carneiro, n.º 196 Paços de Ferreira",
+            "col5": "0",
+            "col6": "2021-03-31T23:00:00Z",
+            "col7": "2025-03-27T00:00:00Z",
+            "col8": null,
+            "col9": "504616129"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 6,
+          "cells": {
+            "col1": "Membro Suplente da Mesa da AG da ANMP",
+            "col2": "ANMP",
+            "col3": "Associação de Municípios",
+            "col4": "Av. Marnoco e Sousa n 52 - Coimbra",
+            "col5": "0",
+            "col6": "2017-12-09T00:00:00Z",
+            "col7": "2025-04-06T23:00:00Z",
+            "col8": null,
+            "col9": "501627413"
+          }
+        },
+        {
+          "templateUuid": "9b58c917-b14c-4eed-9b3c-40c3d99d45da",
+          "rowIndex": 0,
+          "cells": {
+            "col1": "MORGADO DO REGO - HERITAGE & NATURE, UNIPESSOAL LDA",
+            "col2": "Alojamento em estabelecimentos de turismo no espaç",
+            "col3": "Rua Morg. Do Rego Nr. 123 4590-598 - PAÇOS DE FERREIRA",
+            "col4": 500000,
+            "col5": 1,
+            "col6": 2,
+            "col7": "518761991",
+            "col8": 1
+          }
+        }
+      ],
+      "hiddenByReason": {
+        "0": 292,
+        "1": 207,
+        "4": 10,
+        "5": 1
+      }
+    },
+    {
+      "declarationId": 13771,
+      "fields": [
+        {
+          "uuid": "b8de313d-cc0d-445d-b211-368794d7a2df",
+          "label": "Exercício de funções em regime de exclusividade",
+          "type": "RadioBtn",
+          "value": "1"
+        },
+        {
+          "uuid": "54854c64-5845-40bb-a536-8c03da55420a",
+          "label": "Sexo",
+          "type": "RadioBtn",
+          "value": "M"
+        },
+        {
+          "uuid": "a5bf96eb-8af0-4c05-bb76-a15f57f8490d",
+          "label": "Naturalidade",
+          "type": "Text",
+          "value": "Carvalhosa"
+        },
+        {
+          "uuid": "25fa81a1-70d2-4fca-8292-4717ba2e8cdb",
+          "label": "Data nascimento",
+          "type": "DatePicker",
+          "value": "1973-07-22T00:00:00"
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826211",
+          "label": "Estado Civil",
+          "type": "Multiselect",
+          "value": 2
+        },
+        {
+          "uuid": "2b75bfd8-392e-49d7-866f-1353a5e765c3",
+          "label": "Concelho",
+          "type": "Text",
+          "value": "PAÇOS DE FERREIRA"
+        }
+      ],
+      "lists": [
+        {
+          "templateUuid": "112c6561-4a51-4f79-b637-bbd8d2c0c74c",
+          "rowIndex": 3,
+          "cells": {
+            "col17": "747255792",
+            "col18": "1/6"
+          }
+        },
+        {
+          "templateUuid": "112c6561-4a51-4f79-b637-bbd8d2c0c74c",
+          "rowIndex": 4,
+          "cells": {
+            "col17": "747255792",
+            "col18": "1/6"
+          }
+        },
+        {
+          "templateUuid": "112c6561-4a51-4f79-b637-bbd8d2c0c74c",
+          "rowIndex": 5,
+          "cells": {
+            "col17": "747255792",
+            "col18": "1/6"
+          }
+        },
+        {
+          "templateUuid": "112c6561-4a51-4f79-b637-bbd8d2c0c74c",
+          "rowIndex": 6,
+          "cells": {
+            "col17": "747255792",
+            "col18": "1/6"
+          }
+        },
+        {
+          "templateUuid": "112c6561-4a51-4f79-b637-bbd8d2c0c74c",
+          "rowIndex": 7,
+          "cells": {
+            "col17": "747255",
+            "col18": "1/6"
+          }
+        },
+        {
+          "templateUuid": "112c6561-4a51-4f79-b637-bbd8d2c0c74c",
+          "rowIndex": 8,
+          "cells": {
+            "col17": "747255792",
+            "col18": "1/6"
+          }
+        },
+        {
+          "templateUuid": "112c6561-4a51-4f79-b637-bbd8d2c0c74c",
+          "rowIndex": 9,
+          "cells": {
+            "col17": "747255792",
+            "col18": "1/6"
+          }
+        },
+        {
+          "templateUuid": "112c6561-4a51-4f79-b637-bbd8d2c0c74c",
+          "rowIndex": 10,
+          "cells": {
+            "col17": "747255792",
+            "col18": "1/6"
+          }
+        },
+        {
+          "templateUuid": "112c6561-4a51-4f79-b637-bbd8d2c0c74c",
+          "rowIndex": 11,
+          "cells": {
+            "col17": "747255792",
+            "col18": "1/6"
+          }
+        },
+        {
+          "templateUuid": "112c6561-4a51-4f79-b637-bbd8d2c0c74c",
+          "rowIndex": 12,
+          "cells": {
+            "col17": "747255792",
+            "col18": "1/6"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 0,
+          "cells": {
+            "col1": "mebro do conselho intermunicipal",
+            "col2": "CIM Tamega e Sousa",
+            "col3": "entidade publica intermunicipal",
+            "col4": "Avenida jose Julio 42 Penafiel",
+            "col5": "0",
+            "col6": "2013-11-14T00:00:00Z",
+            "col7": "2025-05-02T23:00:00Z",
+            "col8": null,
+            "col9": "508889910"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 1,
+          "cells": {
+            "col1": "membro conselho diretivo",
+            "col2": "ValeSousa- Associação de Municípios",
+            "col3": "entidade publica intermunicipal",
+            "col4": "Praça Antonio Meireles 45 Lousada",
+            "col5": "0",
+            "col6": "2013-11-15T00:00:00Z",
+            "col7": "2025-04-06T23:00:00Z",
+            "col8": null,
+            "col9": "502599189"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 2,
+          "cells": {
+            "col1": "Membro da Assembleia Intermunicipal",
+            "col2": "ValeSousa- Associação de Municípios",
+            "col3": "entidade publica intermunicipal",
+            "col4": "Praça Antonio Meireles, 45 Lousada",
+            "col5": "0",
+            "col6": "2021-12-02T00:00:00Z",
+            "col7": "2025-04-06T23:00:00Z",
+            "col8": null,
+            "col9": "502599189"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 3,
+          "cells": {
+            "col1": "Presidente",
+            "col2": "Moveltex -  centro de Incubação de empresas",
+            "col3": "associaçao",
+            "col4": "Rua dr Nicolau Carneiro n. 196",
+            "col5": "0",
+            "col6": "2020-12-20T00:00:00Z",
+            "col7": "2023-02-01T00:00:00Z",
+            "col8": null,
+            "col9": "507065743"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 4,
+          "cells": {
+            "col1": "Vogal",
+            "col2": "Moveltex- Centro de Incubaçao de empresas",
+            "col3": "Associaçao",
+            "col4": "Rua dr Nicolau carneiro196 PFR",
+            "col5": "0",
+            "col6": "2023-02-02T00:00:00Z",
+            "col7": "2025-01-26T00:00:00Z",
+            "col8": null,
+            "col9": "507065742"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 5,
+          "cells": {
+            "col1": "Presidente",
+            "col2": "Profisousa - Associaçao de Ensino Profissional",
+            "col3": "associaçao de ensino profisisonal",
+            "col4": "av. dr nicolau carneiro n 196 PFR",
+            "col5": "0",
+            "col6": "2021-03-31T23:00:00Z",
+            "col7": "2025-03-27T00:00:00Z",
+            "col8": null,
+            "col9": "504161129"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 6,
+          "cells": {
+            "col1": "Membro da Mesa da AG da ANMP",
+            "col2": "ANMP",
+            "col3": "associação",
+            "col4": "av Marnoco e SOusa 52 Coimbra",
+            "col5": "0",
+            "col6": "2017-12-09T00:00:00Z",
+            "col7": "2025-04-06T23:00:00Z",
+            "col8": null,
+            "col9": "501627413"
+          }
+        }
+      ],
+      "hiddenByReason": {
+        "0": 304,
+        "1": 210,
+        "4": 10,
+        "5": 1
+      }
+    },
     {
       "declarationId": 13164,
       "fields": [
@@ -434,7 +1436,7 @@
   "provenance": {
     "sourceId": "entidade_transparencia",
     "sourceUrl": "https://entidadetransparencia.pt/titularidades/holder-1777/declaracoes",
-    "fetchedAt": "2026-04-22T16:13:53.371Z",
+    "fetchedAt": "2026-07-27T06:22:38.170Z",
     "extractorVersion": "ept-declarations@0.2.0"
   }
 }

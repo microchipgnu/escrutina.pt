@@ -1,0 +1,175 @@
+{
+  "schemaVersion": 1,
+  "holderId": 11498,
+  "name": "Carlos Manuel da Silva Páscoa",
+  "nif": "146230396",
+  "oppositionKeys": [],
+  "declarations": [
+    {
+      "declarationId": 12785,
+      "natureType": 1,
+      "natureTypeLabel": "Inicial",
+      "year": 2026,
+      "startDate": "2025-10-23T14:53:00.000Z",
+      "endDate": null,
+      "entity": "Câmara Municipal de Soure",
+      "board": "Câmara Municipal",
+      "role": "Vereador",
+      "deliveryDate": "2026-02-03T19:32:23.677Z"
+    }
+  ],
+  "mostRecentDeclarationId": 12785,
+  "content": [
+    {
+      "declarationId": 12785,
+      "fields": [
+        {
+          "uuid": "d34723dc-dc8f-4515-abc3-eb2a16d58ed1",
+          "label": "Outro Titular",
+          "type": "Text",
+          "value": "Carlos Manuel da Silva Páscoa"
+        },
+        {
+          "uuid": "b8de313d-cc0d-445d-b211-368794d7a2df",
+          "label": "Exercício de funções em regime de exclusividade",
+          "type": "RadioBtn",
+          "value": "0"
+        },
+        {
+          "uuid": "54854c64-5845-40bb-a536-8c03da55420a",
+          "label": "Sexo",
+          "type": "RadioBtn",
+          "value": "M"
+        },
+        {
+          "uuid": "a5bf96eb-8af0-4c05-bb76-a15f57f8490d",
+          "label": "Naturalidade",
+          "type": "Text",
+          "value": "S. Julião da Figueira da Foz"
+        },
+        {
+          "uuid": "25fa81a1-70d2-4fca-8292-4717ba2e8cdb",
+          "label": "Data nascimento",
+          "type": "DatePicker",
+          "value": "1960-12-01T00:00:00"
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826211",
+          "label": "Estado Civil",
+          "type": "Multiselect",
+          "value": 1
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826212",
+          "label": "Regime de Bens",
+          "type": "Multiselect",
+          "value": 0
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826213",
+          "label": "Nome do cônjuge ou unido/a de facto",
+          "type": "Text",
+          "value": "Maria Luisa Gabriel Chaveiro da Silva Páscoa"
+        },
+        {
+          "uuid": "2b75bfd8-392e-49d7-866f-1353a5e765c3",
+          "label": "Concelho",
+          "type": "Text",
+          "value": "SOURE"
+        }
+      ],
+      "lists": [
+        {
+          "templateUuid": "70fdd906-58d5-4682-967d-90ae90805436",
+          "rowIndex": 0,
+          "cells": {
+            "col4": 0.5,
+            "col17": null,
+            "col18": null,
+            "col19": null
+          }
+        },
+        {
+          "templateUuid": "70fdd906-58d5-4682-967d-90ae90805436",
+          "rowIndex": 1,
+          "cells": {
+            "col4": 0.5,
+            "col17": null,
+            "col18": null,
+            "col19": null
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 0,
+          "cells": {
+            "col1": "Sócio- Gerente",
+            "col2": "Colégio D. José I",
+            "col3": "Educação",
+            "col4": "Aveiro",
+            "col5": "1",
+            "col6": "2012-02-15T00:00:00Z",
+            "col7": null,
+            "col8": null,
+            "col9": "503903531"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 1,
+          "cells": {
+            "col1": "Sócio - Gerente",
+            "col2": "Geolegal Lda",
+            "col3": "SPQ - Turismo",
+            "col4": "Coimbra",
+            "col5": "0",
+            "col6": "2020-03-25T19:25:00Z",
+            "col7": null,
+            "col8": null,
+            "col9": "515363944"
+          }
+        },
+        {
+          "templateUuid": "9b58c917-b14c-4eed-9b3c-40c3d99d45da",
+          "rowIndex": 0,
+          "cells": {
+            "col1": "Geolegal Lda",
+            "col2": "Turismo",
+            "col3": "Coimbra",
+            "col4": 250000,
+            "col5": 0.5,
+            "col6": 2,
+            "col7": "515363944",
+            "col8": 2
+          }
+        },
+        {
+          "templateUuid": "9b58c917-b14c-4eed-9b3c-40c3d99d45da",
+          "rowIndex": 1,
+          "cells": {
+            "col1": "Colégio D. José I Lda",
+            "col2": "Ensino, Educação",
+            "col3": "Aveiro",
+            "col4": 70000000,
+            "col5": 0.5,
+            "col6": 2,
+            "col7": "503903531",
+            "col8": 2
+          }
+        }
+      ],
+      "hiddenByReason": {
+        "0": 299,
+        "1": 203,
+        "4": 12,
+        "5": 2
+      }
+    }
+  ],
+  "provenance": {
+    "sourceId": "entidade_transparencia",
+    "sourceUrl": "https://entidadetransparencia.pt/titularidades/holder-11498/declaracoes",
+    "fetchedAt": "2026-07-27T06:18:29.637Z",
+    "extractorVersion": "ept-declarations@0.2.0"
+  }
+}

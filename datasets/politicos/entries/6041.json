@@ -6,6 +6,18 @@
   "oppositionKeys": [],
   "declarations": [
     {
+      "declarationId": 13817,
+      "natureType": 2,
+      "natureTypeLabel": "Substituição",
+      "year": 2026,
+      "startDate": "2025-06-03T15:53:00.000Z",
+      "endDate": null,
+      "entity": "Assembleia da República",
+      "board": "Assembleia da República",
+      "role": "Deputado",
+      "deliveryDate": "2026-05-11T19:18:53.870Z"
+    },
+    {
       "declarationId": 9769,
       "natureType": 4,
       "natureTypeLabel": "Cessação",
@@ -54,8 +66,147 @@
       "deliveryDate": "2024-07-05T18:04:16.783Z"
     }
   ],
-  "mostRecentDeclarationId": 9769,
+  "mostRecentDeclarationId": 13817,
   "content": [
+    {
+      "declarationId": 13817,
+      "fields": [
+        {
+          "uuid": "b8de313d-cc0d-445d-b211-368794d7a2df",
+          "label": "Exercício de funções em regime de exclusividade",
+          "type": "RadioBtn",
+          "value": "1"
+        },
+        {
+          "uuid": "54854c64-5845-40bb-a536-8c03da55420a",
+          "label": "Sexo",
+          "type": "RadioBtn",
+          "value": "M"
+        },
+        {
+          "uuid": "a5bf96eb-8af0-4c05-bb76-a15f57f8490d",
+          "label": "Naturalidade",
+          "type": "Text",
+          "value": "Nossa Senhora do Pópulo"
+        },
+        {
+          "uuid": "25fa81a1-70d2-4fca-8292-4717ba2e8cdb",
+          "label": "Data nascimento",
+          "type": "DatePicker",
+          "value": "1979-12-09T00:00:00"
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826211",
+          "label": "Estado Civil",
+          "type": "Multiselect",
+          "value": 2
+        },
+        {
+          "uuid": "2b75bfd8-392e-49d7-866f-1353a5e765c3",
+          "label": "Concelho",
+          "type": "Text",
+          "value": "LISBOA"
+        }
+      ],
+      "lists": [
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 0,
+          "cells": {
+            "col1": "Presidente da Junta de Freguesia de Alcântara",
+            "col2": "Freguesia de Alcântara",
+            "col3": "Autarquia Local",
+            "col4": "Lisboa",
+            "col5": "1",
+            "col6": "2021-10-19T16:45:00Z",
+            "col7": "2024-03-25T00:00:00Z",
+            "col8": "false",
+            "col9": "501132554"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 1,
+          "cells": {
+            "col1": "Deputado",
+            "col2": "Assembleia da República",
+            "col3": "Deputado à Assembleia da República",
+            "col4": "Palácio de São Bento",
+            "col5": "1",
+            "col6": "2024-03-26T09:22:00Z",
+            "col7": "2024-03-31T23:00:00Z",
+            "col8": null,
+            "col9": "600054128"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 2,
+          "cells": {
+            "col1": "Presidente da Junta de Freguesia de Alcântara",
+            "col2": "Freguesia de Alcântara",
+            "col3": "Autarquia Local",
+            "col4": "Rua dos Lusíadas n.13, 1300-366 Lisboa",
+            "col5": "1",
+            "col6": "2024-04-02T18:08:00Z",
+            "col7": "2024-07-14T23:00:00Z",
+            "col8": null,
+            "col9": "501132554"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 3,
+          "cells": {
+            "col1": "Presidente da Junta de Freguesia de Alcântara",
+            "col2": "Freguesia de Alcântara",
+            "col3": "Autarquia Local",
+            "col4": "Lisboa",
+            "col5": "0",
+            "col6": "2024-07-16T18:09:00Z",
+            "col7": "2025-11-04T19:09:00Z",
+            "col8": null,
+            "col9": "501132554"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 4,
+          "cells": {
+            "col1": "Deputado",
+            "col2": "Assembleia da República",
+            "col3": "Assembleia da República",
+            "col4": "Lisboa",
+            "col5": "1",
+            "col6": "2024-07-15T23:00:00Z",
+            "col7": null,
+            "col8": null,
+            "col9": "600054128"
+          }
+        },
+        {
+          "templateUuid": "62fb0107-a68d-4ba2-822b-bc8adc54369b",
+          "rowIndex": 0,
+          "cells": {
+            "col1": "Senhas de presença",
+            "col2": "Assembleia Municipal",
+            "col3": "Autarquia local",
+            "col4": "Senha de presença como deputado",
+            "col5": "2021-10-18T11:50:00Z",
+            "col6": "500051070",
+            "col7": null,
+            "col8": 0,
+            "col9": null
+          }
+        }
+      ],
+      "hiddenByReason": {
+        "0": 208,
+        "1": 86,
+        "4": 12,
+        "5": 1
+      }
+    },
     {
       "declarationId": 9769,
       "fields": [
@@ -391,7 +542,7 @@
   "provenance": {
     "sourceId": "entidade_transparencia",
     "sourceUrl": "https://entidadetransparencia.pt/titularidades/holder-6041/declaracoes",
-    "fetchedAt": "2026-04-22T16:13:13.991Z",
+    "fetchedAt": "2026-07-27T06:19:39.564Z",
     "extractorVersion": "ept-declarations@0.2.0"
   }
 }

@@ -6,6 +6,18 @@
   "oppositionKeys": [],
   "declarations": [
     {
+      "declarationId": 13629,
+      "natureType": 1,
+      "natureTypeLabel": "Inicial",
+      "year": 2026,
+      "startDate": "2026-03-16T00:00:00.000Z",
+      "endDate": null,
+      "entity": "AgdA - Águas Públicas do Alentejo, S.A.",
+      "board": "Conselho de Administração",
+      "role": "Vogal não executivo",
+      "deliveryDate": "2026-04-23T17:07:27.510Z"
+    },
+    {
       "declarationId": 11462,
       "natureType": 32,
       "natureTypeLabel": "ReElection",
@@ -18,8 +30,90 @@
       "deliveryDate": "2025-12-30T20:09:15.107Z"
     }
   ],
-  "mostRecentDeclarationId": 11462,
+  "mostRecentDeclarationId": 13629,
   "content": [
+    {
+      "declarationId": 13629,
+      "fields": [
+        {
+          "uuid": "d34723dc-dc8f-4515-abc3-eb2a16d58ed1",
+          "label": "Outro Titular",
+          "type": "Text",
+          "value": "José Manuel Carvalho Penedo Martins Efigénio"
+        },
+        {
+          "uuid": "b8de313d-cc0d-445d-b211-368794d7a2df",
+          "label": "Exercício de funções em regime de exclusividade",
+          "type": "RadioBtn",
+          "value": "0"
+        },
+        {
+          "uuid": "54854c64-5845-40bb-a536-8c03da55420a",
+          "label": "Sexo",
+          "type": "RadioBtn",
+          "value": "M"
+        },
+        {
+          "uuid": "a5bf96eb-8af0-4c05-bb76-a15f57f8490d",
+          "label": "Naturalidade",
+          "type": "Text",
+          "value": "SÉ (ÉVORA) "
+        },
+        {
+          "uuid": "25fa81a1-70d2-4fca-8292-4717ba2e8cdb",
+          "label": "Data nascimento",
+          "type": "DatePicker",
+          "value": "1976-02-28T00:00:00"
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826211",
+          "label": "Estado Civil",
+          "type": "Multiselect",
+          "value": 1
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826212",
+          "label": "Regime de Bens",
+          "type": "Multiselect",
+          "value": 0
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826213",
+          "label": "Nome do cônjuge ou unido/a de facto",
+          "type": "Text",
+          "value": "EVA SUSANA DE MATOS AMARAL"
+        },
+        {
+          "uuid": "2b75bfd8-392e-49d7-866f-1353a5e765c3",
+          "label": "Concelho",
+          "type": "Text",
+          "value": "ALVITO"
+        }
+      ],
+      "lists": [
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 0,
+          "cells": {
+            "col1": "PRESIDENTE DE CAMARA",
+            "col2": "MUNICIPIO DE ALVITO",
+            "col3": "ALVITO",
+            "col4": "ALVITO",
+            "col5": "1",
+            "col6": "2021-10-16T19:04:00Z",
+            "col7": null,
+            "col8": null,
+            "col9": "501288120"
+          }
+        }
+      ],
+      "hiddenByReason": {
+        "0": 341,
+        "1": 167,
+        "4": 15,
+        "5": 1
+      }
+    },
     {
       "declarationId": 11462,
       "fields": [
@@ -100,7 +194,7 @@
   "provenance": {
     "sourceId": "entidade_transparencia",
     "sourceUrl": "https://entidadetransparencia.pt/titularidades/holder-1811/declaracoes",
-    "fetchedAt": "2026-04-22T16:55:09.194Z",
+    "fetchedAt": "2026-07-27T06:25:41.780Z",
     "extractorVersion": "ept-declarations@0.2.0"
   }
 }

@@ -6,6 +6,18 @@
   "oppositionKeys": [],
   "declarations": [
     {
+      "declarationId": 14047,
+      "natureType": 1,
+      "natureTypeLabel": "Inicial",
+      "year": 2026,
+      "startDate": "2026-04-19T19:56:00.000Z",
+      "endDate": null,
+      "entity": "Partido Socialista",
+      "board": "Secretariado Nacional",
+      "role": "Secretário Nacional",
+      "deliveryDate": "2026-06-10T21:28:38.720Z"
+    },
+    {
       "declarationId": 10011,
       "natureType": 4,
       "natureTypeLabel": "Cessação",
@@ -54,8 +66,189 @@
       "deliveryDate": "2024-03-29T12:01:31.287Z"
     }
   ],
-  "mostRecentDeclarationId": 10011,
+  "mostRecentDeclarationId": 14047,
   "content": [
+    {
+      "declarationId": 14047,
+      "fields": [
+        {
+          "uuid": "6a4b3e2d-c82c-49f8-a1c0-5ad86ddb0d67",
+          "label": "Outro Cargo/Função",
+          "type": "Text",
+          "value": "Diretor Órgão Oficial Acção Socialista"
+        },
+        {
+          "uuid": "d34723dc-dc8f-4515-abc3-eb2a16d58ed1",
+          "label": "Outro Titular",
+          "type": "Text",
+          "value": "Pedro Miguel de Sousa Barrocas Martinho Cegonho"
+        },
+        {
+          "uuid": "b8de313d-cc0d-445d-b211-368794d7a2df",
+          "label": "Exercício de funções em regime de exclusividade",
+          "type": "RadioBtn",
+          "value": "0"
+        },
+        {
+          "uuid": "54854c64-5845-40bb-a536-8c03da55420a",
+          "label": "Sexo",
+          "type": "RadioBtn",
+          "value": "M"
+        },
+        {
+          "uuid": "a5bf96eb-8af0-4c05-bb76-a15f57f8490d",
+          "label": "Naturalidade",
+          "type": "Text",
+          "value": "Santarém"
+        },
+        {
+          "uuid": "25fa81a1-70d2-4fca-8292-4717ba2e8cdb",
+          "label": "Data nascimento",
+          "type": "DatePicker",
+          "value": "1978-08-09T00:00:00"
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826211",
+          "label": "Estado Civil",
+          "type": "Multiselect",
+          "value": 0
+        },
+        {
+          "uuid": "2b75bfd8-392e-49d7-866f-1353a5e765c3",
+          "label": "Concelho",
+          "type": "Text",
+          "value": "Lisboa"
+        }
+      ],
+      "lists": [
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 0,
+          "cells": {
+            "col1": "Membro da Comissão Permanente ",
+            "col2": "Partido Socialista",
+            "col3": "Partido Político ",
+            "col4": "Lisboa",
+            "col5": "0",
+            "col6": "2021-10-10T08:43:00Z",
+            "col7": "2023-12-16T09:43:00Z",
+            "col8": "false",
+            "col9": "501312188"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 1,
+          "cells": {
+            "col1": "Vereador em regime de substituição ",
+            "col2": "Município de Lisboa",
+            "col3": "Autarquia Local",
+            "col4": "Lisboa",
+            "col5": "0",
+            "col6": "2021-10-25T08:45:00Z",
+            "col7": "2025-02-04T20:26:00Z",
+            "col8": "false",
+            "col9": "500051070"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 2,
+          "cells": {
+            "col1": "Deputado da XIV Legislatura",
+            "col2": "Assembleia da República",
+            "col3": "Órgão de Soberania - Poder Legislativo",
+            "col4": "Lisboa",
+            "col5": "1",
+            "col6": "2019-10-25T11:37:00Z",
+            "col7": "2022-03-28T11:37:00Z",
+            "col8": "false",
+            "col9": "600054128"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 3,
+          "cells": {
+            "col1": "Deputado na XV Legislatura",
+            "col2": "Assembleia da República ",
+            "col3": "Órgão de Soberania - Poder Legislativo",
+            "col4": "Lisboa",
+            "col5": "1",
+            "col6": "2022-03-29T11:41:00Z",
+            "col7": "2024-03-25T12:41:00Z",
+            "col8": "false",
+            "col9": "600054128"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 4,
+          "cells": {
+            "col1": "Jurista - Técnico Grau IV",
+            "col2": "Banco BPI S.A.",
+            "col3": "Instituição de Crédito ",
+            "col4": "Porto",
+            "col5": "1",
+            "col6": "2024-03-26T17:03:00Z",
+            "col7": null,
+            "col8": "false",
+            "col9": "501214534"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 5,
+          "cells": {
+            "col1": "Vereador",
+            "col2": "Câmara Municipal de Lisboa",
+            "col3": "Pessoa Coletiva Territorial - Autarquia Local",
+            "col4": "Lisboa",
+            "col5": "0",
+            "col6": "2025-02-05T21:25:00Z",
+            "col7": "2025-10-25T20:25:00Z",
+            "col8": null,
+            "col9": "500051070"
+          }
+        },
+        {
+          "templateUuid": "62fb0107-a68d-4ba2-822b-bc8adc54369b",
+          "rowIndex": 0,
+          "cells": {
+            "col1": "Senhas de Presença ",
+            "col2": "Município de Lisboa",
+            "col3": "Autarquia Local",
+            "col4": "Estatuto dos eleitos locais, Art 10 Lei 29/87 de 30 de junho",
+            "col5": "2021-10-25T08:49:00Z",
+            "col6": "500051070",
+            "col7": null,
+            "col8": 0,
+            "col9": null
+          }
+        },
+        {
+          "templateUuid": "62fb0107-a68d-4ba2-822b-bc8adc54369b",
+          "rowIndex": 1,
+          "cells": {
+            "col1": "Remuneração",
+            "col2": "Banco BPI S.A.",
+            "col3": "Instituição de Crédito ",
+            "col4": "Remuneração devida por Contrato Individual de Trabalho",
+            "col5": "2024-03-26T17:07:00Z",
+            "col6": "501214534",
+            "col7": null,
+            "col8": 0,
+            "col9": null
+          }
+        }
+      ],
+      "hiddenByReason": {
+        "0": 214,
+        "1": 128,
+        "4": 11,
+        "5": 1
+      }
+    },
     {
       "declarationId": 10011,
       "fields": [
@@ -658,7 +851,7 @@
   "provenance": {
     "sourceId": "entidade_transparencia",
     "sourceUrl": "https://entidadetransparencia.pt/titularidades/holder-5206/declaracoes",
-    "fetchedAt": "2026-04-22T17:11:20.048Z",
+    "fetchedAt": "2026-07-27T06:32:53.450Z",
     "extractorVersion": "ept-declarations@0.2.0"
   }
 }

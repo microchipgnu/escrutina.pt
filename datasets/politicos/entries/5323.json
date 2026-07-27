@@ -6,6 +6,30 @@
   "oppositionKeys": [],
   "declarations": [
     {
+      "declarationId": 14029,
+      "natureType": 16,
+      "natureTypeLabel": "Replace",
+      "year": 2026,
+      "startDate": "2025-06-05T23:00:00.000Z",
+      "endDate": null,
+      "entity": "Assembleia da República - XVII Legislatura",
+      "board": "Assembleia da República",
+      "role": "Deputado",
+      "deliveryDate": "2026-06-05T17:17:25.287Z"
+    },
+    {
+      "declarationId": 14028,
+      "natureType": 16,
+      "natureTypeLabel": "Replace",
+      "year": 2026,
+      "startDate": "2022-03-28T23:00:00.000Z",
+      "endDate": "2024-03-25T15:51:00.000Z",
+      "entity": "Assembleia da República",
+      "board": "Assembleia da República",
+      "role": "Deputado",
+      "deliveryDate": "2026-06-05T17:06:53.683Z"
+    },
+    {
       "declarationId": 8023,
       "natureType": 16,
       "natureTypeLabel": "Replace",
@@ -42,8 +66,325 @@
       "deliveryDate": "2024-10-03T17:38:46.370Z"
     }
   ],
-  "mostRecentDeclarationId": 8023,
+  "mostRecentDeclarationId": 14029,
   "content": [
+    {
+      "declarationId": 14029,
+      "fields": [
+        {
+          "uuid": "b8de313d-cc0d-445d-b211-368794d7a2df",
+          "label": "Exercício de funções em regime de exclusividade",
+          "type": "RadioBtn",
+          "value": "1"
+        },
+        {
+          "uuid": "54854c64-5845-40bb-a536-8c03da55420a",
+          "label": "Sexo",
+          "type": "RadioBtn",
+          "value": "F"
+        },
+        {
+          "uuid": "a5bf96eb-8af0-4c05-bb76-a15f57f8490d",
+          "label": "Naturalidade",
+          "type": "Text",
+          "value": "Portugal"
+        },
+        {
+          "uuid": "25fa81a1-70d2-4fca-8292-4717ba2e8cdb",
+          "label": "Data nascimento",
+          "type": "DatePicker",
+          "value": "1977-03-22T00:00:00"
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826211",
+          "label": "Estado Civil",
+          "type": "Multiselect",
+          "value": 1
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826212",
+          "label": "Regime de Bens",
+          "type": "Multiselect",
+          "value": 0
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826213",
+          "label": "Nome do cônjuge ou unido/a de facto",
+          "type": "Text",
+          "value": "Daniel Pinto Ferreira"
+        },
+        {
+          "uuid": "2b75bfd8-392e-49d7-866f-1353a5e765c3",
+          "label": "Concelho",
+          "type": "Text",
+          "value": "Oliveira de Azeméis"
+        }
+      ],
+      "lists": [
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 0,
+          "cells": {
+            "col1": "Deputada Municipal",
+            "col2": "Assembleia Municipal de Oliveira de Azeméis",
+            "col3": "Órgão Deliberativo do Município ",
+            "col4": "Oliveira de Azeméis",
+            "col5": "0",
+            "col6": "2021-10-15T23:00:00Z",
+            "col7": "2025-10-21T23:00:00Z",
+            "col8": null,
+            "col9": "506302970"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 1,
+          "cells": {
+            "col1": "Deputada ",
+            "col2": "Assembleia da República",
+            "col3": "Legislador",
+            "col4": "Lisboa",
+            "col5": "1",
+            "col6": "2015-10-22T23:00:00Z",
+            "col7": "2024-03-25T00:00:00Z",
+            "col8": null,
+            "col9": "600054128"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 2,
+          "cells": {
+            "col1": "Gestora Comercial Interna",
+            "col2": "Lusitania Companhia de Seguros",
+            "col3": "Atividade Seguradora",
+            "col4": "Lisboa",
+            "col5": "1",
+            "col6": "2024-03-26T00:00:00Z",
+            "col7": "2024-04-09T23:00:00Z",
+            "col8": null,
+            "col9": "501689168"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 3,
+          "cells": {
+            "col1": "Adjunta",
+            "col2": "Secretaria de Estado da Ação Social e Inclusão",
+            "col3": "Ação Social e Inclusão",
+            "col4": "Lisboa",
+            "col5": "1",
+            "col6": "2024-04-10T23:00:00Z",
+            "col7": "2025-06-03T23:00:00Z",
+            "col8": null,
+            "col9": "6000080552"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 4,
+          "cells": {
+            "col1": "Deputada Municipal",
+            "col2": "Assembleia Municipal de Oliveira de Azemeís",
+            "col3": "Órgão deliberativo do município",
+            "col4": "Oliveira de Azeméis",
+            "col5": "0",
+            "col6": "2025-10-22T23:00:00Z",
+            "col7": null,
+            "col8": null,
+            "col9": "506302970"
+          }
+        },
+        {
+          "templateUuid": "62fb0107-a68d-4ba2-822b-bc8adc54369b",
+          "rowIndex": 0,
+          "cells": {
+            "col1": "Senha de presenças",
+            "col2": "Assembleia Municipal",
+            "col3": "Assembleia Municipal",
+            "col4": "Senha de presença",
+            "col5": "2021-10-16T22:21:00Z",
+            "col6": "506302970",
+            "col7": "2025-10-22T16:20:00Z",
+            "col8": null,
+            "col9": null
+          }
+        },
+        {
+          "templateUuid": "62fb0107-a68d-4ba2-822b-bc8adc54369b",
+          "rowIndex": 1,
+          "cells": {
+            "col1": "Senha de presença",
+            "col2": "Assembleia Municipal",
+            "col3": "Orgão delibertivo do município",
+            "col4": "Senha de Presença",
+            "col5": "2025-10-23T16:22:00Z",
+            "col6": "506302970",
+            "col7": null,
+            "col8": null,
+            "col9": null
+          }
+        }
+      ],
+      "hiddenByReason": {
+        "0": 218,
+        "1": 139,
+        "4": 11,
+        "5": 1
+      }
+    },
+    {
+      "declarationId": 14028,
+      "fields": [
+        {
+          "uuid": "b8de313d-cc0d-445d-b211-368794d7a2df",
+          "label": "Exercício de funções em regime de exclusividade",
+          "type": "RadioBtn",
+          "value": "1"
+        },
+        {
+          "uuid": "54854c64-5845-40bb-a536-8c03da55420a",
+          "label": "Sexo",
+          "type": "RadioBtn",
+          "value": "F"
+        },
+        {
+          "uuid": "a5bf96eb-8af0-4c05-bb76-a15f57f8490d",
+          "label": "Naturalidade",
+          "type": "Text",
+          "value": "Portugal"
+        },
+        {
+          "uuid": "25fa81a1-70d2-4fca-8292-4717ba2e8cdb",
+          "label": "Data nascimento",
+          "type": "DatePicker",
+          "value": "1977-03-22T00:00:00"
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826211",
+          "label": "Estado Civil",
+          "type": "Multiselect",
+          "value": 1
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826212",
+          "label": "Regime de Bens",
+          "type": "Multiselect",
+          "value": 0
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826213",
+          "label": "Nome do cônjuge ou unido/a de facto",
+          "type": "Text",
+          "value": "Daniel Pinto Ferreira"
+        },
+        {
+          "uuid": "2b75bfd8-392e-49d7-866f-1353a5e765c3",
+          "label": "Concelho",
+          "type": "Text",
+          "value": "Oliveira de Azeméis"
+        }
+      ],
+      "lists": [
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 0,
+          "cells": {
+            "col1": "Deputada Municipal",
+            "col2": "Assembleia Municipal de Oliveira de Azeméis",
+            "col3": "Órgão deliberativo do município",
+            "col4": "Oliveira de Azeméis",
+            "col5": "0",
+            "col6": "2017-10-22T23:00:00Z",
+            "col7": "2021-10-14T23:00:00Z",
+            "col8": null,
+            "col9": "506302970"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 1,
+          "cells": {
+            "col1": "Deputada Municipal ",
+            "col2": "Assembleia Municipal de Oliveira de Azeméis",
+            "col3": "Órgão deliberativo do município ",
+            "col4": "Oliveira de Azeméis",
+            "col5": "0",
+            "col6": "2021-10-15T23:00:00Z",
+            "col7": null,
+            "col8": null,
+            "col9": "506302970"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 2,
+          "cells": {
+            "col1": "Deputada",
+            "col2": "Assembleia da República",
+            "col3": "Legislador",
+            "col4": "Lisboa",
+            "col5": "1",
+            "col6": "2015-10-22T23:00:00Z",
+            "col7": "2024-03-25T00:00:00Z",
+            "col8": null,
+            "col9": "600054128"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 3,
+          "cells": {
+            "col1": "Gestora Comercial Interna",
+            "col2": "Lusitania Companhia de Seguros",
+            "col3": "Atividade Seguradora",
+            "col4": "Lisboa",
+            "col5": "1",
+            "col6": "2024-03-26T00:00:00Z",
+            "col7": "2024-04-09T23:00:00Z",
+            "col8": null,
+            "col9": "501689168"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 4,
+          "cells": {
+            "col1": "Adjunta",
+            "col2": "Secretaria de Estado da Ação Social e Inclusão",
+            "col3": "Ação Social e Inclusão",
+            "col4": "Lisboa",
+            "col5": "1",
+            "col6": "2024-04-10T23:00:00Z",
+            "col7": null,
+            "col8": null,
+            "col9": "6000080552"
+          }
+        },
+        {
+          "templateUuid": "62fb0107-a68d-4ba2-822b-bc8adc54369b",
+          "rowIndex": 0,
+          "cells": {
+            "col1": "Senha de presenças",
+            "col2": "Assembleia Municipal",
+            "col3": "Assembleia Municipal",
+            "col4": "Senha de presença",
+            "col5": "2021-10-16T22:21:00Z",
+            "col6": "506302970",
+            "col7": null,
+            "col8": null,
+            "col9": null
+          }
+        }
+      ],
+      "hiddenByReason": {
+        "0": 284,
+        "1": 139,
+        "4": 11,
+        "5": 1
+      }
+    },
     {
       "declarationId": 8023,
       "fields": [
@@ -309,7 +650,7 @@
   "provenance": {
     "sourceId": "entidade_transparencia",
     "sourceUrl": "https://entidadetransparencia.pt/titularidades/holder-5323/declaracoes",
-    "fetchedAt": "2026-04-22T16:13:44.399Z",
+    "fetchedAt": "2026-07-27T06:22:17.345Z",
     "extractorVersion": "ept-declarations@0.2.0"
   }
 }

@@ -6,6 +6,18 @@
   "oppositionKeys": [],
   "declarations": [
     {
+      "declarationId": 14010,
+      "natureType": 1,
+      "natureTypeLabel": "Inicial",
+      "year": 2026,
+      "startDate": "2025-05-17T11:26:00.000Z",
+      "endDate": null,
+      "entity": "CDS - Partido Popular",
+      "board": "Comissão Executiva",
+      "role": "Porta-Voz",
+      "deliveryDate": "2026-06-02T13:08:49.600Z"
+    },
+    {
       "declarationId": 7601,
       "natureType": 2,
       "natureTypeLabel": "Substituição",
@@ -66,8 +78,219 @@
       "deliveryDate": "2024-04-24T15:30:08.700Z"
     }
   ],
-  "mostRecentDeclarationId": 7601,
+  "mostRecentDeclarationId": 14010,
   "content": [
+    {
+      "declarationId": 14010,
+      "fields": [
+        {
+          "uuid": "6a4b3e2d-c82c-49f8-a1c0-5ad86ddb0d67",
+          "label": "Outro Cargo/Função",
+          "type": "Text",
+          "value": "Porta-Voz"
+        },
+        {
+          "uuid": "d34723dc-dc8f-4515-abc3-eb2a16d58ed1",
+          "label": "Outro Titular",
+          "type": "Text",
+          "value": "João Rodrigo Pinho de Almeida"
+        },
+        {
+          "uuid": "b8de313d-cc0d-445d-b211-368794d7a2df",
+          "label": "Exercício de funções em regime de exclusividade",
+          "type": "RadioBtn",
+          "value": "0"
+        },
+        {
+          "uuid": "54854c64-5845-40bb-a536-8c03da55420a",
+          "label": "Sexo",
+          "type": "RadioBtn",
+          "value": "M"
+        },
+        {
+          "uuid": "a5bf96eb-8af0-4c05-bb76-a15f57f8490d",
+          "label": "Naturalidade",
+          "type": "Text",
+          "value": "Lisboa"
+        },
+        {
+          "uuid": "25fa81a1-70d2-4fca-8292-4717ba2e8cdb",
+          "label": "Data nascimento",
+          "type": "DatePicker",
+          "value": "1976-09-11T00:00:00"
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826211",
+          "label": "Estado Civil",
+          "type": "Multiselect",
+          "value": 2
+        },
+        {
+          "uuid": "2b75bfd8-392e-49d7-866f-1353a5e765c3",
+          "label": "Concelho",
+          "type": "Text",
+          "value": "Porto"
+        }
+      ],
+      "lists": [
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 0,
+          "cells": {
+            "col1": "Vice-Presidente",
+            "col2": "ACAIS -Associação do Centro de Apoio aos Idosos Sanjoanenses",
+            "col3": "IPSS",
+            "col4": "São João da Madeira",
+            "col5": "0",
+            "col6": "2024-01-15T14:53:00Z",
+            "col7": null,
+            "col8": "false",
+            "col9": "503749230"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 1,
+          "cells": {
+            "col1": "Presidente do Conselho Fiscal",
+            "col2": "Associação Desportiva Sanjoanense",
+            "col3": "Associação desportiva",
+            "col4": "São João da Madeira",
+            "col5": "0",
+            "col6": "2021-01-01T14:56:00Z",
+            "col7": "2024-07-01T11:37:00Z",
+            "col8": "false",
+            "col9": "501094709"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 2,
+          "cells": {
+            "col1": "Vereador",
+            "col2": "São João da Madeira",
+            "col3": "Autarquia Local",
+            "col4": "São João da Madeira",
+            "col5": "0",
+            "col6": "2021-10-13T14:17:00Z",
+            "col7": "2025-11-02T15:03:00Z",
+            "col8": "false",
+            "col9": "506538575"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 3,
+          "cells": {
+            "col1": "Vogal do Conselho Diretivo",
+            "col2": "IDL - Instituto Amaro da Costa",
+            "col3": "Instituto político",
+            "col4": "Lisboa",
+            "col5": "0",
+            "col6": "2021-01-01T15:24:00Z",
+            "col7": "2023-04-18T14:25:00Z",
+            "col8": "false",
+            "col9": "500962758"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 4,
+          "cells": {
+            "col1": "Vice-Presidente da Mesa da Assembleia Geral",
+            "col2": "IDL - Instituto Amaro da Costa",
+            "col3": "Instituto político",
+            "col4": "Lisboa",
+            "col5": "0",
+            "col6": "2023-04-18T14:27:00Z",
+            "col7": "2026-05-01T12:07:00Z",
+            "col8": "false",
+            "col9": "500962758"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 5,
+          "cells": {
+            "col1": "Consultor",
+            "col2": "Telles de Abreu & Associados, Sociedade de Advogado, SP RL",
+            "col3": "Sociedade de Advogados",
+            "col4": "Porto",
+            "col5": "1",
+            "col6": "2022-04-18T15:15:00Z",
+            "col7": "2024-04-08T15:15:00Z",
+            "col8": "false",
+            "col9": "502790652"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 6,
+          "cells": {
+            "col1": "Director",
+            "col2": "Yotta Consulting",
+            "col3": "Consultoria",
+            "col4": "Lisboa",
+            "col5": "0",
+            "col6": "2022-06-01T15:22:00Z",
+            "col7": "2024-04-08T15:23:00Z",
+            "col8": "false",
+            "col9": "516354361"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 7,
+          "cells": {
+            "col1": "Vice-Presidente",
+            "col2": "AEMinho - Associação Empresarial do Minho",
+            "col3": "Associação Empresarial",
+            "col4": "Braga",
+            "col5": "0",
+            "col6": "2024-04-30T11:40:00Z",
+            "col7": null,
+            "col8": null,
+            "col9": "514760664"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 8,
+          "cells": {
+            "col1": "Deputado na XIV Legislatura",
+            "col2": "Assembleia da República",
+            "col3": "Orgão de soberania",
+            "col4": "Lisboa",
+            "col5": "1",
+            "col6": "2019-10-25T14:01:00Z",
+            "col7": "2022-03-28T14:01:00Z",
+            "col8": null,
+            "col9": "600054128"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 9,
+          "cells": {
+            "col1": "Deputado na XVI Legislatura",
+            "col2": "Assembleia da República",
+            "col3": "Orgão de soberania",
+            "col4": "Lisboa",
+            "col5": "1",
+            "col6": "2024-03-26T15:02:00Z",
+            "col7": "2025-06-02T14:03:00Z",
+            "col8": null,
+            "col9": "600054128"
+          }
+        }
+      ],
+      "hiddenByReason": {
+        "0": 229,
+        "1": 102,
+        "4": 12,
+        "5": 1
+      }
+    },
     {
       "declarationId": 7601,
       "fields": [
@@ -992,7 +1215,7 @@
   "provenance": {
     "sourceId": "entidade_transparencia",
     "sourceUrl": "https://entidadetransparencia.pt/titularidades/holder-5696/declaracoes",
-    "fetchedAt": "2026-04-22T16:14:02.423Z",
+    "fetchedAt": "2026-07-27T06:24:12.390Z",
     "extractorVersion": "ept-declarations@0.2.0"
   }
 }

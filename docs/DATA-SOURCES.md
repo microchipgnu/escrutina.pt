@@ -56,10 +56,19 @@ notes on reliability.
   - `precoContratual` is declared value at signing; real spend can differ
     (see "Missing: Modificações Contratuais" below).
   - Entity names carry HTML entities (`&amp;`, `&quot;`) which we decode.
-- **Sibling datasets we don't yet ingest:**
-  - `Anúncios` (announcement-level records)
-  - `Modificações Contratuais` (amendments — price, duration)
-  - `Entidades` (registered buyer/supplier directory)
+- **Sibling datasets, all ingested:**
+  - `Anúncios` (announcement-level records) — `src/scrapers/base-anuncios.ts`
+  - `Modificações Contratuais` (amendments — price, duration) —
+    `src/scrapers/base-modificacoes.ts`
+  - `Entidades` (registered buyer/supplier directory) —
+    `src/scrapers/base-entidades.ts`
+- **Republication cadence:** IMPIC rewrites *every* yearly XLSX in place,
+  roughly monthly — same dados.gov.pt resource ID, new bytes. Historical
+  years change too: contracts are reported late and corrected after the
+  fact, so `contratos2019.xlsx` is not frozen just because 2019 is over.
+  Freshness is therefore tracked per-file via the API's `last_modified`,
+  recorded in a `raw/base/<file>.xlsx.meta.json` sidecar at download time.
+  See "Keeping data current" below.
 
 ### Assembleia da República — Deputy list
 
@@ -101,6 +110,28 @@ notes on reliability.
 - **Coverage:** XIV (2019), XV (2022), XVI (2024), XVII (current). Older
   legislatures (II–XIII) are mirrored on the centraldedados/parlamento
   GitHub for historical analysis.
+
+## Keeping data current
+
+Every source here is a moving target, and each one goes stale in its own
+way. `bun run data:check` reports what is behind upstream without
+downloading anything; `bun run refresh` brings it forward.
+
+| Source | How it goes stale | Refresh |
+|---|---|---|
+| BASE (4 datasets) | All years republished in place ~monthly, including backfilled corrections to old years | `bun run refresh` — compares upstream `last_modified` per file, downloads and re-parses only what moved |
+| EpT declarations | New officeholders appear in the register; existing ones file new declarations | `bun run ingest:ept-all --refresh` — 2 API calls per unchanged holder; full re-ingest only where the declaration set changed |
+| parlamento.pt activity | Current legislature accumulates bills and interventions continuously | `bun run ingest:parlamento 17 --force` |
+
+Derived output (`leads/`, rankings) is rebuilt by `refresh` after the
+sources land. Findings in `findings/` are hand-written and are *not*
+regenerated — re-check any finding whose contract totals came from a
+superseded snapshot.
+
+**The failure mode this replaced:** ingestors used to treat "the raw file
+exists on disk" as "the raw file is current", so after the first download
+every subsequent run was a silent no-op. The corpus sat frozen at its
+initial snapshot while appearing to re-ingest successfully.
 
 ## Sources considered, not yet ingested
 

@@ -5,7 +5,7 @@
  * Raw API payloads are cached in raw/ept/<holderId>/ for reproducibility.
  */
 
-import { mkdir, stat, writeFile } from "node:fs/promises";
+import { mkdir, readFile, stat, writeFile } from "node:fs/promises";
 import { dirname } from "node:path";
 import {
   EPT_BASE_URL,
@@ -75,15 +75,37 @@ export interface IngestResult {
   nifPresent: boolean;
   oppositionCount: number;
   skipped: boolean;
+  /** Set when `refreshIfChanged` checked upstream and found nothing new. */
+  unchanged?: boolean;
 }
 
 export interface IngestOptions {
   /** If a dataset file already exists for this holder, skip the fetch. */
   skipIfExists?: boolean;
+  /**
+   * For holders we already have: fetch the declaration index (2 cheap calls)
+   * and only re-ingest when the set of declaration IDs has changed. Politicians
+   * file new declarations continuously, so `skipIfExists` alone freezes a
+   * holder's record at whatever they had declared on first ingest.
+   * Takes precedence over `skipIfExists`.
+   */
+  refreshIfChanged?: boolean;
   /** Sleep between individual declaration fetches (ms). Default 150. */
   delayMs?: number;
   /** Logger to attach progress messages. Default: console.log prefixed. */
   log?: (msg: string) => void;
+}
+
+/** Declaration IDs already stored for a holder, or null if we have no file. */
+async function storedDeclarationIds(path: string): Promise<number[] | null> {
+  try {
+    const rec = JSON.parse(await readFile(path, "utf8")) as {
+      declarations?: Array<{ declarationId: number }>;
+    };
+    return (rec.declarations ?? []).map((d) => d.declarationId).sort((a, b) => a - b);
+  } catch {
+    return null;
+  }
 }
 
 const sleep = (ms: number) => new Promise((r) => setTimeout(r, ms));
@@ -94,7 +116,9 @@ export async function ingestHolder(
 ): Promise<IngestResult> {
   const log = opts.log ?? ((m: string) => console.log(m));
   const outPath = `datasets/politicos/entries/${holderId}.json`;
-  if (opts.skipIfExists && (await exists(outPath))) {
+  const known = opts.refreshIfChanged ? await storedDeclarationIds(outPath) : null;
+
+  if (opts.skipIfExists && !opts.refreshIfChanged && (await exists(outPath))) {
     return {
       holderId,
       name: "",
@@ -121,6 +145,25 @@ export async function ingestHolder(
     throw new Error(`no declarations for holder ${holderId}`);
   }
   log(`  ${items.length} declarações`);
+
+  if (known) {
+    const live = items.map((i) => i.id).sort((a, b) => a - b);
+    if (live.length === known.length && live.every((id, i) => id === known[i])) {
+      return {
+        holderId: holder.id,
+        name: holder.name,
+        path: outPath,
+        sizeBytes: 0,
+        declarations: live.length,
+        contentEntries: 0,
+        nifPresent: false,
+        oppositionCount: 0,
+        skipped: true,
+        unchanged: true,
+      };
+    }
+    log(`  declarations changed (${known.length} → ${items.length}) — re-ingesting`);
+  }
 
   const rawDir = `raw/ept/${holderId}`;
   await mkdir(rawDir, { recursive: true });

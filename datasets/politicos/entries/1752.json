@@ -6,6 +6,18 @@
   "oppositionKeys": [],
   "declarations": [
     {
+      "declarationId": 13894,
+      "natureType": 2,
+      "natureTypeLabel": "Substituição",
+      "year": 2026,
+      "startDate": "2025-06-02T23:00:00.000Z",
+      "endDate": null,
+      "entity": "Assembleia da República - XVII Legislatura",
+      "board": "Assembleia da República",
+      "role": "Deputado",
+      "deliveryDate": "2026-05-20T15:10:30.483Z"
+    },
+    {
       "declarationId": 12897,
       "natureType": 16,
       "natureTypeLabel": "Replace",
@@ -42,8 +54,140 @@
       "deliveryDate": "2025-06-24T12:36:38.670Z"
     }
   ],
-  "mostRecentDeclarationId": 12897,
+  "mostRecentDeclarationId": 13894,
   "content": [
+    {
+      "declarationId": 13894,
+      "fields": [
+        {
+          "uuid": "b8de313d-cc0d-445d-b211-368794d7a2df",
+          "label": "Exercício de funções em regime de exclusividade",
+          "type": "RadioBtn",
+          "value": "1"
+        },
+        {
+          "uuid": "54854c64-5845-40bb-a536-8c03da55420a",
+          "label": "Sexo",
+          "type": "RadioBtn",
+          "value": "M"
+        },
+        {
+          "uuid": "a5bf96eb-8af0-4c05-bb76-a15f57f8490d",
+          "label": "Naturalidade",
+          "type": "Text",
+          "value": "Vila Real"
+        },
+        {
+          "uuid": "25fa81a1-70d2-4fca-8292-4717ba2e8cdb",
+          "label": "Data nascimento",
+          "type": "DatePicker",
+          "value": "1969-01-24T00:00:00"
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826211",
+          "label": "Estado Civil",
+          "type": "Multiselect",
+          "value": 2
+        },
+        {
+          "uuid": "2b75bfd8-392e-49d7-866f-1353a5e765c3",
+          "label": "Concelho",
+          "type": "Text",
+          "value": "VILA REAL "
+        }
+      ],
+      "lists": [
+        {
+          "templateUuid": "70fdd906-58d5-4682-967d-90ae90805436",
+          "rowIndex": 0,
+          "cells": {
+            "col4": null,
+            "col17": 0.0001
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 0,
+          "cells": {
+            "col1": "Presidente",
+            "col2": "ADIN",
+            "col3": "Águas do Interior Norte",
+            "col4": "Vila Real",
+            "col5": "0",
+            "col6": "2024-08-31T23:00:00Z",
+            "col7": "2025-06-03T14:21:00Z",
+            "col8": null,
+            "col9": "515684473"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 1,
+          "cells": {
+            "col1": "Presidente de Assembleia Geral",
+            "col2": "Vila Real Social",
+            "col3": "Habitação Social",
+            "col4": "Vila Real",
+            "col5": "0",
+            "col6": "2021-10-11T14:26:00Z",
+            "col7": "2025-06-03T14:26:00Z",
+            "col8": null,
+            "col9": "506376745"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 2,
+          "cells": {
+            "col1": "Presidente de Câmara",
+            "col2": "Câmara Municipal de Vila Real",
+            "col3": "Autarquia",
+            "col4": "Vila Real",
+            "col5": "1",
+            "col6": "2013-10-25T23:00:00Z",
+            "col7": "2025-06-01T23:00:00Z",
+            "col8": null,
+            "col9": "506359670"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 3,
+          "cells": {
+            "col1": "Presidente da  Assembleia Municipal de Vila Real",
+            "col2": "Assembleia Municipal Vila Real",
+            "col3": "Autarquia",
+            "col4": "Vila Real",
+            "col5": "0",
+            "col6": "2025-10-25T23:00:00Z",
+            "col7": null,
+            "col8": null,
+            "col9": "506359670"
+          }
+        },
+        {
+          "templateUuid": "62fb0107-a68d-4ba2-822b-bc8adc54369b",
+          "rowIndex": 0,
+          "cells": {
+            "col1": "Senhas de presença",
+            "col2": "Assembleia Municipal de Vila Real",
+            "col3": "órgão autárquico",
+            "col4": "Senhas de presença",
+            "col5": "2025-10-26T15:04:00Z",
+            "col6": "506359670",
+            "col7": null,
+            "col8": 0,
+            "col9": null
+          }
+        }
+      ],
+      "hiddenByReason": {
+        "0": 300,
+        "1": 148,
+        "4": 12,
+        "5": 1
+      }
+    },
     {
       "declarationId": 12897,
       "fields": [
@@ -279,7 +423,7 @@
   "provenance": {
     "sourceId": "entidade_transparencia",
     "sourceUrl": "https://entidadetransparencia.pt/titularidades/holder-1752/declaracoes",
-    "fetchedAt": "2026-04-22T16:21:14.767Z",
+    "fetchedAt": "2026-07-27T06:34:10.698Z",
     "extractorVersion": "ept-declarations@0.2.0"
   }
 }

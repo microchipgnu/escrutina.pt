@@ -1,0 +1,130 @@
+{
+  "schemaVersion": 1,
+  "holderId": 12119,
+  "name": "João Pedro Cunha da Cruz",
+  "nif": "216511950",
+  "oppositionKeys": [],
+  "declarations": [
+    {
+      "declarationId": 14121,
+      "natureType": 1,
+      "natureTypeLabel": "Inicial",
+      "year": 2026,
+      "startDate": "2026-03-25T14:41:00.000Z",
+      "endDate": "2028-12-31T14:41:00.000Z",
+      "entity": "Águas do Alto Minho, S.A.",
+      "board": "Conselho de Administração",
+      "role": "Presidente Executivo",
+      "deliveryDate": "2026-06-22T10:52:36.940Z"
+    }
+  ],
+  "mostRecentDeclarationId": 14121,
+  "content": [
+    {
+      "declarationId": 14121,
+      "fields": [
+        {
+          "uuid": "b8de313d-cc0d-445d-b211-368794d7a2df",
+          "label": "Exercício de funções em regime de exclusividade",
+          "type": "RadioBtn",
+          "value": "1"
+        },
+        {
+          "uuid": "54854c64-5845-40bb-a536-8c03da55420a",
+          "label": "Sexo",
+          "type": "RadioBtn",
+          "value": "M"
+        },
+        {
+          "uuid": "a5bf96eb-8af0-4c05-bb76-a15f57f8490d",
+          "label": "Naturalidade",
+          "type": "Text",
+          "value": "Portuguesa"
+        },
+        {
+          "uuid": "25fa81a1-70d2-4fca-8292-4717ba2e8cdb",
+          "label": "Data nascimento",
+          "type": "DatePicker",
+          "value": "1977-08-24T00:00:00"
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826211",
+          "label": "Estado Civil",
+          "type": "Multiselect",
+          "value": 1
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826212",
+          "label": "Regime de Bens",
+          "type": "Multiselect",
+          "value": 0
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826213",
+          "label": "Nome do cônjuge ou unido/a de facto",
+          "type": "Text",
+          "value": "Silviana Arantes Festa"
+        },
+        {
+          "uuid": "2b75bfd8-392e-49d7-866f-1353a5e765c3",
+          "label": "Concelho",
+          "type": "Text",
+          "value": "VIANA DO CASTELO"
+        }
+      ],
+      "lists": [
+        {
+          "templateUuid": "70fdd906-58d5-4682-967d-90ae90805436",
+          "rowIndex": 0,
+          "cells": {
+            "col4": 1,
+            "col17": null,
+            "col18": null,
+            "col19": null
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 0,
+          "cells": {
+            "col1": "Sócio gerente",
+            "col2": "Silviana Festa e Pedro Cruz, Lda",
+            "col3": "Projetos de Engenharia e Alojamento Local",
+            "col4": "Viana do Castelo",
+            "col5": "0",
+            "col6": "2010-01-01T19:31:00Z",
+            "col7": "2026-03-01T19:31:00Z",
+            "col8": null,
+            "col9": "509128580"
+          }
+        },
+        {
+          "templateUuid": "9b58c917-b14c-4eed-9b3c-40c3d99d45da",
+          "rowIndex": 0,
+          "cells": {
+            "col1": "Silviana Festa e Pedro Cruz, Lda",
+            "col2": "Medicina dentária, engenharia e alojamento local",
+            "col3": "Viana do Castelo",
+            "col4": 200000,
+            "col5": 0.285,
+            "col6": 2,
+            "col7": "509128580",
+            "col8": 2
+          }
+        }
+      ],
+      "hiddenByReason": {
+        "0": 287,
+        "1": 126,
+        "4": 10,
+        "5": 1
+      }
+    }
+  ],
+  "provenance": {
+    "sourceId": "entidade_transparencia",
+    "sourceUrl": "https://entidadetransparencia.pt/titularidades/holder-12119/declaracoes",
+    "fetchedAt": "2026-07-27T06:24:04.846Z",
+    "extractorVersion": "ept-declarations@0.2.0"
+  }
+}

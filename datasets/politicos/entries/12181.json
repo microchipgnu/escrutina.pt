@@ -1,0 +1,127 @@
+{
+  "schemaVersion": 1,
+  "holderId": 12181,
+  "name": "Carlos Alberto Tavares Salomão",
+  "nif": "166688991",
+  "oppositionKeys": [],
+  "declarations": [
+    {
+      "declarationId": 14089,
+      "natureType": 1,
+      "natureTypeLabel": "Inicial",
+      "year": 2026,
+      "startDate": "2025-12-15T11:32:00.000Z",
+      "endDate": null,
+      "entity": "Câmara Municipal de Almada",
+      "board": "Câmara Municipal",
+      "role": "Vereador",
+      "deliveryDate": "2026-06-17T12:07:32.897Z"
+    }
+  ],
+  "mostRecentDeclarationId": 14089,
+  "content": [
+    {
+      "declarationId": 14089,
+      "fields": [
+        {
+          "uuid": "d34723dc-dc8f-4515-abc3-eb2a16d58ed1",
+          "label": "Outro Titular",
+          "type": "Text",
+          "value": "Carlos Alberto Tavares Salomão"
+        },
+        {
+          "uuid": "b8de313d-cc0d-445d-b211-368794d7a2df",
+          "label": "Exercício de funções em regime de exclusividade",
+          "type": "RadioBtn",
+          "value": "0"
+        },
+        {
+          "uuid": "54854c64-5845-40bb-a536-8c03da55420a",
+          "label": "Sexo",
+          "type": "RadioBtn",
+          "value": "M"
+        },
+        {
+          "uuid": "a5bf96eb-8af0-4c05-bb76-a15f57f8490d",
+          "label": "Naturalidade",
+          "type": "Text",
+          "value": "Guiné Bissau"
+        },
+        {
+          "uuid": "25fa81a1-70d2-4fca-8292-4717ba2e8cdb",
+          "label": "Data nascimento",
+          "type": "DatePicker",
+          "value": "1961-02-02T00:00:00"
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826211",
+          "label": "Estado Civil",
+          "type": "Multiselect",
+          "value": 1
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826212",
+          "label": "Regime de Bens",
+          "type": "Multiselect",
+          "value": 0
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826213",
+          "label": "Nome do cônjuge ou unido/a de facto",
+          "type": "Text",
+          "value": "MARIA ANTONIETA DA COSTA GIRÃO SALOMÃO"
+        },
+        {
+          "uuid": "2b75bfd8-392e-49d7-866f-1353a5e765c3",
+          "label": "Concelho",
+          "type": "Text",
+          "value": "ALMADA"
+        }
+      ],
+      "lists": [
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 0,
+          "cells": {
+            "col1": "PROFESSOR",
+            "col2": "ISEC LISBOA",
+            "col3": "ENSINO",
+            "col4": "Alameda das Linhas de Torres",
+            "col5": "1",
+            "col6": "2020-01-01T00:00:00Z",
+            "col7": null,
+            "col8": null,
+            "col9": "503383082"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 1,
+          "cells": {
+            "col1": "OFICIAL DOS REGISTOS",
+            "col2": "IRN IP (MINISTÉRIO DA JUSTIÇA",
+            "col3": "REGISTOS (ADMINISTRAÇÃO PÚBLICA)",
+            "col4": "Av,ª Fontes Pereira de melo, nr.º 7, Lisboa",
+            "col5": "1",
+            "col6": "1989-04-30T23:00:00Z",
+            "col7": null,
+            "col8": null,
+            "col9": "508184258"
+          }
+        }
+      ],
+      "hiddenByReason": {
+        "0": 209,
+        "1": 86,
+        "4": 11,
+        "5": 1
+      }
+    }
+  ],
+  "provenance": {
+    "sourceId": "entidade_transparencia",
+    "sourceUrl": "https://entidadetransparencia.pt/titularidades/holder-12181/declaracoes",
+    "fetchedAt": "2026-07-27T06:18:14.783Z",
+    "extractorVersion": "ept-declarations@0.2.0"
+  }
+}

@@ -6,6 +6,18 @@
   "oppositionKeys": [],
   "declarations": [
     {
+      "declarationId": 14014,
+      "natureType": 1,
+      "natureTypeLabel": "Inicial",
+      "year": 2026,
+      "startDate": "2026-04-17T09:28:00.000Z",
+      "endDate": null,
+      "entity": "Conselho de Estado",
+      "board": "Conselho de Estado",
+      "role": "Membro do Conselho de Estado",
+      "deliveryDate": "2026-06-02T20:55:27.517Z"
+    },
+    {
       "declarationId": 3099,
       "natureType": 1,
       "natureTypeLabel": "Inicial",
@@ -18,8 +30,256 @@
       "deliveryDate": "2024-12-17T23:03:16.653Z"
     }
   ],
-  "mostRecentDeclarationId": 3099,
+  "mostRecentDeclarationId": 14014,
   "content": [
+    {
+      "declarationId": 14014,
+      "fields": [
+        {
+          "uuid": "d34723dc-dc8f-4515-abc3-eb2a16d58ed1",
+          "label": "Outro Titular",
+          "type": "Text",
+          "value": "Maria Leonor Couceiro Pizarro Beleza de Mendonça Tavares"
+        },
+        {
+          "uuid": "b8de313d-cc0d-445d-b211-368794d7a2df",
+          "label": "Exercício de funções em regime de exclusividade",
+          "type": "RadioBtn",
+          "value": "0"
+        },
+        {
+          "uuid": "54854c64-5845-40bb-a536-8c03da55420a",
+          "label": "Sexo",
+          "type": "RadioBtn",
+          "value": "F"
+        },
+        {
+          "uuid": "a5bf96eb-8af0-4c05-bb76-a15f57f8490d",
+          "label": "Naturalidade",
+          "type": "Text",
+          "value": "Porto"
+        },
+        {
+          "uuid": "25fa81a1-70d2-4fca-8292-4717ba2e8cdb",
+          "label": "Data nascimento",
+          "type": "DatePicker",
+          "value": "1948-11-23T00:00:00"
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826211",
+          "label": "Estado Civil",
+          "type": "Multiselect",
+          "value": 1
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826212",
+          "label": "Regime de Bens",
+          "type": "Multiselect",
+          "value": 0
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826213",
+          "label": "Nome do cônjuge ou unido/a de facto",
+          "type": "Text",
+          "value": "Diogo de Mendonça Rodrigues Tavares"
+        },
+        {
+          "uuid": "2b75bfd8-392e-49d7-866f-1353a5e765c3",
+          "label": "Concelho",
+          "type": "Text",
+          "value": "Lisboa"
+        }
+      ],
+      "lists": [
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 0,
+          "cells": {
+            "col1": "Presidente do Conselho de Administração",
+            "col2": "Fundação Champalimaud",
+            "col3": "Fundação privada, ciência e saúde",
+            "col4": "Lisboa",
+            "col5": "0",
+            "col6": "2004-12-17T00:00:00Z",
+            "col7": null,
+            "col8": "false",
+            "col9": "507131827"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 1,
+          "cells": {
+            "col1": "Presidente do Conselho de Administração",
+            "col2": "Galeno-Estudos e Investimentos, SA",
+            "col3": "Sociedade, consultadoria e estudos",
+            "col4": "Lisboa",
+            "col5": "1",
+            "col6": "2004-12-28T00:00:00Z",
+            "col7": null,
+            "col8": "false",
+            "col9": "507075234"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 2,
+          "cells": {
+            "col1": "Gerente",
+            "col2": "Champalimaud Café, Serviços de Restauração, Lda",
+            "col3": "Sociedade, restauração",
+            "col4": "Lisboa",
+            "col5": "0",
+            "col6": "2011-02-09T00:00:00Z",
+            "col7": null,
+            "col8": "false",
+            "col9": "509724965"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 3,
+          "cells": {
+            "col1": "Presidente da Assembleia Geral",
+            "col2": "EPIS, Empresários pela Inclusão Social",
+            "col3": "Associação, Educação",
+            "col4": "Lisboa",
+            "col5": "0",
+            "col6": "2025-05-20T23:00:00Z",
+            "col7": null,
+            "col8": "false",
+            "col9": "507827414"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 4,
+          "cells": {
+            "col1": "Vogal da Direção",
+            "col2": "Plataforma Global para a Educação Superior nas Emergências",
+            "col3": "Associação, Educação Superior de Refugiados",
+            "col4": "Lisboa",
+            "col5": "0",
+            "col6": "2013-11-22T00:00:00Z",
+            "col7": null,
+            "col8": "false",
+            "col9": "510888011"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 5,
+          "cells": {
+            "col1": "Presidente do Conselho de Curadores",
+            "col2": "Fundação LIGA",
+            "col3": "Fundação, IPSS, Integração de Pessoas com Deficiência",
+            "col4": "Lisboa",
+            "col5": "0",
+            "col6": "2004-03-02T00:00:00Z",
+            "col7": null,
+            "col8": "false",
+            "col9": "504852728"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 6,
+          "cells": {
+            "col1": "Presidente do Conselho Superior",
+            "col2": "Associação Nossa Europa",
+            "col3": "Associação, Construção e Defesa da Europa",
+            "col4": "Cascais",
+            "col5": "0",
+            "col6": "2020-02-11T00:00:00Z",
+            "col7": null,
+            "col8": "false",
+            "col9": "515852201"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 7,
+          "cells": {
+            "col1": "Vogal do Conselho de Curadores",
+            "col2": "Fundação do Gil",
+            "col3": "Fundação, Proteção da Infância ",
+            "col4": "Lisboa",
+            "col5": "0",
+            "col6": "2003-12-15T00:00:00Z",
+            "col7": null,
+            "col8": "false",
+            "col9": "504729292"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 9,
+          "cells": {
+            "col1": "Membro",
+            "col2": "Conselho Consultivo das Fundações",
+            "col3": "Orgão Consultivo do Governo",
+            "col4": "Lisboa",
+            "col5": "0",
+            "col6": "2024-09-09T23:00:00Z",
+            "col7": null,
+            "col8": "false",
+            "col9": "600014690"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 10,
+          "cells": {
+            "col1": "Membro do Conselho Consultivo",
+            "col2": "Instituto de Apoio à Criança",
+            "col3": "Associação, Apoio a Crianças",
+            "col4": "Lisboa",
+            "col5": "0",
+            "col6": "2019-10-29T00:00:00Z",
+            "col7": null,
+            "col8": "false",
+            "col9": "501377662"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 11,
+          "cells": {
+            "col1": "Membro do Patronato",
+            "col2": "Fundação Ulls del Món",
+            "col3": "Saude Ocular",
+            "col4": "Barcelona",
+            "col5": "0",
+            "col6": "2024-06-19T23:00:00Z",
+            "col7": null,
+            "col8": null,
+            "col9": "G62627450"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 12,
+          "cells": {
+            "col1": "Vice-Presidente da comissão politica Nacional",
+            "col2": "PSD",
+            "col3": "Partido Politico",
+            "col4": "Lisboa",
+            "col5": "0",
+            "col6": "2024-10-19T23:00:00Z",
+            "col7": null,
+            "col8": null,
+            "col9": "500835012"
+          }
+        }
+      ],
+      "hiddenByReason": {
+        "0": 245,
+        "1": 87,
+        "3": 9,
+        "4": 10,
+        "5": 1
+      }
+    },
     {
       "declarationId": 3099,
       "fields": [
@@ -257,7 +517,7 @@
   "provenance": {
     "sourceId": "entidade_transparencia",
     "sourceUrl": "https://entidadetransparencia.pt/titularidades/holder-7292/declaracoes",
-    "fetchedAt": "2026-04-22T17:03:21.985Z",
+    "fetchedAt": "2026-07-27T06:29:09.904Z",
     "extractorVersion": "ept-declarations@0.2.0"
   }
 }

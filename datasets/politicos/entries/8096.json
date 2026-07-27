@@ -6,6 +6,18 @@
   "oppositionKeys": [],
   "declarations": [
     {
+      "declarationId": 13554,
+      "natureType": 2,
+      "natureTypeLabel": "Substituição",
+      "year": 2026,
+      "startDate": "2025-06-06T09:10:00.000Z",
+      "endDate": null,
+      "entity": "XXV Governo Constitucional",
+      "board": "Governo da República",
+      "role": "Secretário de Estado para a Simplificação",
+      "deliveryDate": "2026-04-17T10:05:27.047Z"
+    },
+    {
       "declarationId": 6777,
       "natureType": 1,
       "natureTypeLabel": "Inicial",
@@ -18,8 +30,227 @@
       "deliveryDate": "2025-07-31T08:59:18.257Z"
     }
   ],
-  "mostRecentDeclarationId": 6777,
+  "mostRecentDeclarationId": 13554,
   "content": [
+    {
+      "declarationId": 13554,
+      "fields": [
+        {
+          "uuid": "b8de313d-cc0d-445d-b211-368794d7a2df",
+          "label": "Exercício de funções em regime de exclusividade",
+          "type": "RadioBtn",
+          "value": "1"
+        },
+        {
+          "uuid": "54854c64-5845-40bb-a536-8c03da55420a",
+          "label": "Sexo",
+          "type": "RadioBtn",
+          "value": "M"
+        },
+        {
+          "uuid": "a5bf96eb-8af0-4c05-bb76-a15f57f8490d",
+          "label": "Naturalidade",
+          "type": "Text",
+          "value": "Lisboa"
+        },
+        {
+          "uuid": "25fa81a1-70d2-4fca-8292-4717ba2e8cdb",
+          "label": "Data nascimento",
+          "type": "DatePicker",
+          "value": "1965-05-30T00:00:00"
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826211",
+          "label": "Estado Civil",
+          "type": "Multiselect",
+          "value": 1
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826212",
+          "label": "Regime de Bens",
+          "type": "Multiselect",
+          "value": 0
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826213",
+          "label": "Nome do cônjuge ou unido/a de facto",
+          "type": "Text",
+          "value": "Anunciação Maria Gomes Chagas Le Coroller Magro da Luz"
+        },
+        {
+          "uuid": "2b75bfd8-392e-49d7-866f-1353a5e765c3",
+          "label": "Concelho",
+          "type": "Text",
+          "value": "Oeiras"
+        }
+      ],
+      "lists": [
+        {
+          "templateUuid": "112c6561-4a51-4f79-b637-bbd8d2c0c74c",
+          "rowIndex": 4,
+          "cells": {
+            "col17": "782841157",
+            "col18": "100%"
+          }
+        },
+        {
+          "templateUuid": "112c6561-4a51-4f79-b637-bbd8d2c0c74c",
+          "rowIndex": 5,
+          "cells": {
+            "col17": "702962406",
+            "col18": "0,33"
+          }
+        },
+        {
+          "templateUuid": "112c6561-4a51-4f79-b637-bbd8d2c0c74c",
+          "rowIndex": 6,
+          "cells": {
+            "col17": "702962406",
+            "col18": "0,33"
+          }
+        },
+        {
+          "templateUuid": "112c6561-4a51-4f79-b637-bbd8d2c0c74c",
+          "rowIndex": 7,
+          "cells": {
+            "col17": "702962406",
+            "col18": "0,33"
+          }
+        },
+        {
+          "templateUuid": "112c6561-4a51-4f79-b637-bbd8d2c0c74c",
+          "rowIndex": 8,
+          "cells": {
+            "col17": "702962406",
+            "col18": "0,165"
+          }
+        },
+        {
+          "templateUuid": "112c6561-4a51-4f79-b637-bbd8d2c0c74c",
+          "rowIndex": 9,
+          "cells": {
+            "col17": "702962406",
+            "col18": "0,33"
+          }
+        },
+        {
+          "templateUuid": "112c6561-4a51-4f79-b637-bbd8d2c0c74c",
+          "rowIndex": 10,
+          "cells": {
+            "col17": "702962406",
+            "col18": "0,33"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 0,
+          "cells": {
+            "col1": "CEO/Administrador",
+            "col2": "Grupo Egor",
+            "col3": "Empresa de Recursos Humanos",
+            "col4": "Lisboa",
+            "col5": "1",
+            "col6": "2022-10-19T23:00:00Z",
+            "col7": "2024-05-30T23:00:00Z",
+            "col8": null,
+            "col9": "504103830"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 1,
+          "cells": {
+            "col1": "Consultor",
+            "col2": "Camara Municipal de Lisboa",
+            "col3": "Consultor Gabinete Presidente da Camara M Lisboa",
+            "col4": "Paços do Concelho, Praça do Município, Lisboa",
+            "col5": "1",
+            "col6": "2024-05-31T23:00:00Z",
+            "col7": "2025-05-30T23:00:00Z",
+            "col8": null,
+            "col9": "500051070"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 2,
+          "cells": {
+            "col1": "Socio e Gerente",
+            "col2": "Primalgoal, Lda",
+            "col3": "Consultoria de Gestão e Recursos Humanos",
+            "col4": "Rua Marechal Teixeira Rebelo, nr2, 1º G, 2780-271 Oeiras",
+            "col5": "1",
+            "col6": "2018-11-01T00:00:00Z",
+            "col7": "2025-03-01T00:00:00Z",
+            "col8": null,
+            "col9": "515113530"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 3,
+          "cells": {
+            "col1": "Socio e Funcionário",
+            "col2": "Primalgoal, Lda",
+            "col3": "Consultoria de Gestão e Recursos Humanos",
+            "col4": "Rua Marechal Teixeira Rebelo, nr2, 1º G, 2780-271 Oeiras",
+            "col5": "1",
+            "col6": "2025-03-01T00:00:00Z",
+            "col7": "2025-06-04T23:00:00Z",
+            "col8": null,
+            "col9": "515113530"
+          }
+        },
+        {
+          "templateUuid": "b1f8c095-fe0c-4bb3-b493-902dc0c31232",
+          "rowIndex": 0,
+          "cells": {
+            "col1": "Consultoria de Gestão",
+            "col2": "Egorgest, SGPS",
+            "col3": "Empresa de Recursos Humanos",
+            "col4": "Av Jose Malhoa, Lisboa",
+            "col5": "2023-10-01T08:10:00Z",
+            "col6": "504103830",
+            "col7": "2025-05-31T08:10:00Z",
+            "col8": "false"
+          }
+        },
+        {
+          "templateUuid": "b1f8c095-fe0c-4bb3-b493-902dc0c31232",
+          "rowIndex": 1,
+          "cells": {
+            "col1": "Consultoria de Gestão",
+            "col2": "Camara Municipal de Lisboa",
+            "col3": "Autarquia",
+            "col4": "Paços do Conselho, Lisboa",
+            "col5": "2024-06-01T08:13:00Z",
+            "col6": "5000051070",
+            "col7": "2025-04-01T08:13:00Z",
+            "col8": "false"
+          }
+        },
+        {
+          "templateUuid": "b1f8c095-fe0c-4bb3-b493-902dc0c31232",
+          "rowIndex": 2,
+          "cells": {
+            "col1": "Consultoria de Gestão (Switch)",
+            "col2": "Carris",
+            "col3": "Transportes Publicos",
+            "col4": "Lisboa",
+            "col5": "2024-04-01T08:16:00Z",
+            "col6": "500595313",
+            "col7": "2024-10-30T09:26:00Z",
+            "col8": "false"
+          }
+        }
+      ],
+      "hiddenByReason": {
+        "0": 385,
+        "1": 199,
+        "4": 12,
+        "5": 1
+      }
+    },
     {
       "declarationId": 6777,
       "fields": [
@@ -249,7 +480,7 @@
   "provenance": {
     "sourceId": "entidade_transparencia",
     "sourceUrl": "https://entidadetransparencia.pt/titularidades/holder-8096/declaracoes",
-    "fetchedAt": "2026-04-22T17:09:07.103Z",
+    "fetchedAt": "2026-07-27T06:31:57.336Z",
     "extractorVersion": "ept-declarations@0.2.0"
   }
 }

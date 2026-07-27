@@ -1,0 +1,112 @@
+{
+  "schemaVersion": 1,
+  "holderId": 11365,
+  "name": "José Pires Marques de Matos",
+  "nif": "132732106",
+  "oppositionKeys": [],
+  "declarations": [
+    {
+      "declarationId": 11155,
+      "natureType": 1,
+      "natureTypeLabel": "Inicial",
+      "year": 2025,
+      "startDate": "2025-11-30T18:48:00.000Z",
+      "endDate": null,
+      "entity": "Junta de Freguesia de Carapinheira",
+      "board": "Junta de Freguesia",
+      "role": "Presidente",
+      "deliveryDate": "2025-12-29T18:43:07.773Z"
+    }
+  ],
+  "mostRecentDeclarationId": 11155,
+  "content": [
+    {
+      "declarationId": 11155,
+      "fields": [
+        {
+          "uuid": "d34723dc-dc8f-4515-abc3-eb2a16d58ed1",
+          "label": "Outro Titular",
+          "type": "Text",
+          "value": "José Pires Marques de Matos"
+        },
+        {
+          "uuid": "b8de313d-cc0d-445d-b211-368794d7a2df",
+          "label": "Exercício de funções em regime de exclusividade",
+          "type": "RadioBtn",
+          "value": "0"
+        },
+        {
+          "uuid": "54854c64-5845-40bb-a536-8c03da55420a",
+          "label": "Sexo",
+          "type": "RadioBtn",
+          "value": "M"
+        },
+        {
+          "uuid": "a5bf96eb-8af0-4c05-bb76-a15f57f8490d",
+          "label": "Naturalidade",
+          "type": "Text",
+          "value": "Portuguesa"
+        },
+        {
+          "uuid": "25fa81a1-70d2-4fca-8292-4717ba2e8cdb",
+          "label": "Data nascimento",
+          "type": "DatePicker",
+          "value": "1958-10-18T00:00:00"
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826211",
+          "label": "Estado Civil",
+          "type": "Multiselect",
+          "value": 1
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826212",
+          "label": "Regime de Bens",
+          "type": "Multiselect",
+          "value": 0
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826213",
+          "label": "Nome do cônjuge ou unido/a de facto",
+          "type": "Text",
+          "value": "Edite Nobre Laranjeiro Monteiro"
+        },
+        {
+          "uuid": "2b75bfd8-392e-49d7-866f-1353a5e765c3",
+          "label": "Concelho",
+          "type": "Text",
+          "value": "MONTEMOR-O-VELHO"
+        }
+      ],
+      "lists": [
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 0,
+          "cells": {
+            "col1": "Tesoureiro",
+            "col2": "Junta de Freguesia de Carapinheira",
+            "col3": "Entidade autárquica",
+            "col4": "Carapinheira",
+            "col5": "1",
+            "col6": "2025-02-20T00:00:00Z",
+            "col7": "2025-10-17T17:42:00Z",
+            "col8": null,
+            "col9": "509007163"
+          }
+        }
+      ],
+      "hiddenByReason": {
+        "0": 251,
+        "1": 113,
+        "4": 14,
+        "5": 1
+      }
+    }
+  ],
+  "provenance": {
+    "sourceId": "entidade_transparencia",
+    "sourceUrl": "https://entidadetransparencia.pt/titularidades/holder-11365/declaracoes",
+    "fetchedAt": "2026-07-27T06:26:09.267Z",
+    "extractorVersion": "ept-declarations@0.2.0"
+  }
+}

@@ -6,6 +6,18 @@
   "oppositionKeys": [],
   "declarations": [
     {
+      "declarationId": 13007,
+      "natureType": 4,
+      "natureTypeLabel": "Cessação",
+      "year": 2026,
+      "startDate": "2021-10-18T23:00:00.000Z",
+      "endDate": "2025-11-05T16:12:00.000Z",
+      "entity": "Junta de Freguesia de São João das Lampas e Terrugem",
+      "board": "Junta de Freguesia",
+      "role": "Vogal",
+      "deliveryDate": "2026-02-20T16:13:30.017Z"
+    },
+    {
       "declarationId": 11948,
       "natureType": 1,
       "natureTypeLabel": "Inicial",
@@ -18,8 +30,135 @@
       "deliveryDate": "2026-01-05T23:31:17.163Z"
     }
   ],
-  "mostRecentDeclarationId": 11948,
+  "mostRecentDeclarationId": 13007,
   "content": [
+    {
+      "declarationId": 13007,
+      "fields": [
+        {
+          "uuid": "6a4b3e2d-c82c-49f8-a1c0-5ad86ddb0d67",
+          "label": "Outro Cargo/Função",
+          "type": "Text",
+          "value": "Vogal"
+        },
+        {
+          "uuid": "d34723dc-dc8f-4515-abc3-eb2a16d58ed1",
+          "label": "Outro Titular",
+          "type": "Text",
+          "value": "José Alberto dos Santos Carvalho"
+        },
+        {
+          "uuid": "b8de313d-cc0d-445d-b211-368794d7a2df",
+          "label": "Exercício de funções em regime de exclusividade",
+          "type": "RadioBtn",
+          "value": "0"
+        },
+        {
+          "uuid": "54854c64-5845-40bb-a536-8c03da55420a",
+          "label": "Sexo",
+          "type": "RadioBtn",
+          "value": "M"
+        },
+        {
+          "uuid": "a5bf96eb-8af0-4c05-bb76-a15f57f8490d",
+          "label": "Naturalidade",
+          "type": "Text",
+          "value": "São João das Lampas"
+        },
+        {
+          "uuid": "25fa81a1-70d2-4fca-8292-4717ba2e8cdb",
+          "label": "Data nascimento",
+          "type": "DatePicker",
+          "value": "1975-02-24T00:00:00"
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826211",
+          "label": "Estado Civil",
+          "type": "Multiselect",
+          "value": 1
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826212",
+          "label": "Regime de Bens",
+          "type": "Multiselect",
+          "value": 0
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826213",
+          "label": "Nome do cônjuge ou unido/a de facto",
+          "type": "Text",
+          "value": "Natalia Lascu Carvalho"
+        },
+        {
+          "uuid": "2b75bfd8-392e-49d7-866f-1353a5e765c3",
+          "label": "Concelho",
+          "type": "Text",
+          "value": "Sintra"
+        }
+      ],
+      "lists": [
+        {
+          "templateUuid": "70fdd906-58d5-4682-967d-90ae90805436",
+          "rowIndex": 0,
+          "cells": {
+            "col4": 0.25,
+            "col17": null,
+            "col18": null,
+            "col19": null
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 0,
+          "cells": {
+            "col1": "Cargo Público/Vogal",
+            "col2": "Freguesia de São João das Lampas e Terrugem",
+            "col3": "Freguesia",
+            "col4": "São João das Lampas",
+            "col5": "1",
+            "col6": "2021-10-18T23:00:00Z",
+            "col7": null,
+            "col8": null,
+            "col9": "510839789"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 1,
+          "cells": {
+            "col1": "Engenheiro Técnico civil",
+            "col2": "actividade independente",
+            "col3": "Engenharia civil",
+            "col4": "Fontanelas",
+            "col5": "1",
+            "col6": "2005-06-01T14:47:00Z",
+            "col7": null,
+            "col8": null,
+            "col9": "-"
+          }
+        },
+        {
+          "templateUuid": "9b58c917-b14c-4eed-9b3c-40c3d99d45da",
+          "rowIndex": 0,
+          "cells": {
+            "col1": "Lascu & Lascu, Lda",
+            "col2": "Restauração",
+            "col3": "Mafra",
+            "col4": 500000,
+            "col5": 0.25,
+            "col6": 2,
+            "col7": "517482347",
+            "col8": 2
+          }
+        }
+      ],
+      "hiddenByReason": {
+        "0": 218,
+        "1": 91,
+        "4": 11,
+        "5": 1
+      }
+    },
     {
       "declarationId": 11948,
       "fields": [
@@ -151,7 +290,7 @@
   "provenance": {
     "sourceId": "entidade_transparencia",
     "sourceUrl": "https://entidadetransparencia.pt/titularidades/holder-10486/declaracoes",
-    "fetchedAt": "2026-04-22T16:53:11.195Z",
+    "fetchedAt": "2026-07-27T06:24:57.790Z",
     "extractorVersion": "ept-declarations@0.2.0"
   }
 }

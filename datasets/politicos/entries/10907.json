@@ -6,6 +6,18 @@
   "oppositionKeys": [],
   "declarations": [
     {
+      "declarationId": 13327,
+      "natureType": 32,
+      "natureTypeLabel": "ReElection",
+      "year": 2026,
+      "startDate": "2025-11-01T00:00:00.000Z",
+      "endDate": null,
+      "entity": "LAGOS EM FORMA - Gestão Desportiva, E.E.M.",
+      "board": "Conselho de Administração",
+      "role": "Administrador Executivo",
+      "deliveryDate": "2026-03-23T16:29:52.023Z"
+    },
+    {
       "declarationId": 12903,
       "natureType": 1,
       "natureTypeLabel": "Inicial",
@@ -18,8 +30,149 @@
       "deliveryDate": "2026-02-11T18:40:46.530Z"
     }
   ],
-  "mostRecentDeclarationId": 12903,
+  "mostRecentDeclarationId": 13327,
   "content": [
+    {
+      "declarationId": 13327,
+      "fields": [
+        {
+          "uuid": "6a4b3e2d-c82c-49f8-a1c0-5ad86ddb0d67",
+          "label": "Outro Cargo/Função",
+          "type": "Text",
+          "value": "Administrador Delegado com funções Executivas"
+        },
+        {
+          "uuid": "d34723dc-dc8f-4515-abc3-eb2a16d58ed1",
+          "label": "Outro Titular",
+          "type": "Text",
+          "value": "Paulo Alexandre Cota de Meneses Toste"
+        },
+        {
+          "uuid": "b8de313d-cc0d-445d-b211-368794d7a2df",
+          "label": "Exercício de funções em regime de exclusividade",
+          "type": "RadioBtn",
+          "value": "1"
+        },
+        {
+          "uuid": "54854c64-5845-40bb-a536-8c03da55420a",
+          "label": "Sexo",
+          "type": "RadioBtn",
+          "value": "M"
+        },
+        {
+          "uuid": "a5bf96eb-8af0-4c05-bb76-a15f57f8490d",
+          "label": "Naturalidade",
+          "type": "Text",
+          "value": "Angra do Heroismo"
+        },
+        {
+          "uuid": "25fa81a1-70d2-4fca-8292-4717ba2e8cdb",
+          "label": "Data nascimento",
+          "type": "DatePicker",
+          "value": "1969-06-11T00:00:00"
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826211",
+          "label": "Estado Civil",
+          "type": "Multiselect",
+          "value": 1
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826212",
+          "label": "Regime de Bens",
+          "type": "Multiselect",
+          "value": 0
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826213",
+          "label": "Nome do cônjuge ou unido/a de facto",
+          "type": "Text",
+          "value": "Neusa Doroteia Marques da Silva Marreiros Toste"
+        },
+        {
+          "uuid": "2b75bfd8-392e-49d7-866f-1353a5e765c3",
+          "label": "Concelho",
+          "type": "Text",
+          "value": "LAGOS"
+        }
+      ],
+      "lists": [
+        {
+          "templateUuid": "70fdd906-58d5-4682-967d-90ae90805436",
+          "rowIndex": 0,
+          "cells": {
+            "col4": 0.3,
+            "col17": null,
+            "col18": null,
+            "col19": null
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 0,
+          "cells": {
+            "col1": "Sócio",
+            "col2": "Pintaroxo",
+            "col3": "Agrícola CAE 01500-R3",
+            "col4": "Monte da Charneca 8600-018 Barão de São João",
+            "col5": "0",
+            "col6": "2020-12-29T18:02:00Z",
+            "col7": null,
+            "col8": null,
+            "col9": "516250337"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 1,
+          "cells": {
+            "col1": "Empres a em nome individual",
+            "col2": "Nome Individual",
+            "col3": "Agrícola CAE 01493 e 01450",
+            "col4": "Viv do Mar - Rossio de Almádena n.º 3 - 8600-102 Lagos",
+            "col5": "0",
+            "col6": "2014-09-17T17:05:00Z",
+            "col7": null,
+            "col8": null,
+            "col9": "186892080"
+          }
+        },
+        {
+          "templateUuid": "9b58c917-b14c-4eed-9b3c-40c3d99d45da",
+          "rowIndex": 0,
+          "cells": {
+            "col1": "Pintaroxo, LDA",
+            "col2": "Agrícola",
+            "col3": "Monte da Charneca - 8600-018 Barão de São João",
+            "col4": 150000,
+            "col5": 0.3,
+            "col6": 2,
+            "col7": "516250337",
+            "col8": 1
+          }
+        },
+        {
+          "templateUuid": "9b58c917-b14c-4eed-9b3c-40c3d99d45da",
+          "rowIndex": 1,
+          "cells": {
+            "col1": "Empresa em nome individual",
+            "col2": "Criação de animais de companhia",
+            "col3": "Viv do Mar - Rossio de Almádena n.º 3 - 8600-102 Lagos",
+            "col4": 1,
+            "col5": 1,
+            "col6": 2,
+            "col7": "186892080",
+            "col8": 1
+          }
+        }
+      ],
+      "hiddenByReason": {
+        "0": 372,
+        "1": 166,
+        "4": 20,
+        "5": 2
+      }
+    },
     {
       "declarationId": 12903,
       "fields": [
@@ -165,7 +318,7 @@
   "provenance": {
     "sourceId": "entidade_transparencia",
     "sourceUrl": "https://entidadetransparencia.pt/titularidades/holder-10907/declaracoes",
-    "fetchedAt": "2026-04-22T17:08:56.169Z",
+    "fetchedAt": "2026-07-27T06:31:53.412Z",
     "extractorVersion": "ept-declarations@0.2.0"
   }
 }

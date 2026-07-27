@@ -6,6 +6,18 @@
   "oppositionKeys": [],
   "declarations": [
     {
+      "declarationId": 13895,
+      "natureType": 8,
+      "natureTypeLabel": "Final",
+      "year": 2026,
+      "startDate": "2020-08-10T09:42:00.000Z",
+      "endDate": "2022-03-30T10:22:00.000Z",
+      "entity": "Estrutura de Missão para a Expansão do Sistema de Informação Cadastral Simplificada",
+      "board": "Coordenador",
+      "role": "Coordenador",
+      "deliveryDate": "2026-05-20T15:28:10.690Z"
+    },
+    {
       "declarationId": 2658,
       "natureType": 16,
       "natureTypeLabel": "Replace",
@@ -42,8 +54,127 @@
       "deliveryDate": "2024-04-01T12:17:35.130Z"
     }
   ],
-  "mostRecentDeclarationId": 2658,
+  "mostRecentDeclarationId": 13895,
   "content": [
+    {
+      "declarationId": 13895,
+      "fields": [
+        {
+          "uuid": "22cdd43f-aebd-43c1-8b47-0eafedb644c8",
+          "label": "Outro Órgão",
+          "type": "Text",
+          "value": "Administração direta do Estado"
+        },
+        {
+          "uuid": "c83b94a9-5d7a-4061-a001-0c3522d2e533",
+          "label": "Outra Entidade",
+          "type": "Text",
+          "value": "Estrutura de Missão para a Expansão do Sistema de Informação Cadastral Simplificado"
+        },
+        {
+          "uuid": "b8de313d-cc0d-445d-b211-368794d7a2df",
+          "label": "Exercício de funções em regime de exclusividade",
+          "type": "RadioBtn",
+          "value": "1"
+        },
+        {
+          "uuid": "54854c64-5845-40bb-a536-8c03da55420a",
+          "label": "Sexo",
+          "type": "RadioBtn",
+          "value": "M"
+        },
+        {
+          "uuid": "a5bf96eb-8af0-4c05-bb76-a15f57f8490d",
+          "label": "Naturalidade",
+          "type": "Text",
+          "value": "Coimbra"
+        },
+        {
+          "uuid": "25fa81a1-70d2-4fca-8292-4717ba2e8cdb",
+          "label": "Data nascimento",
+          "type": "DatePicker",
+          "value": "1978-05-22T00:00:00"
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826211",
+          "label": "Estado Civil",
+          "type": "Multiselect",
+          "value": 0
+        },
+        {
+          "uuid": "2b75bfd8-392e-49d7-866f-1353a5e765c3",
+          "label": "Concelho",
+          "type": "Text",
+          "value": "LISBOA"
+        }
+      ],
+      "lists": [
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 2,
+          "cells": {
+            "col1": "Sócio-Gerente",
+            "col2": "GovHorizon - Sistemas de Informação Lda",
+            "col3": "Sociedade por quotas - Atividades consultoria informática",
+            "col4": "Leiria",
+            "col5": "1",
+            "col6": "2025-07-28T14:00:00Z",
+            "col7": null,
+            "col8": null,
+            "col9": "518918980"
+          }
+        },
+        {
+          "templateUuid": "b1f8c095-fe0c-4bb3-b493-902dc0c31232",
+          "rowIndex": 0,
+          "cells": {
+            "col1": "OUT - Atividade de docência ocasional Serviço",
+            "col2": "NOVA ID FCT - ASSOCIAÇÃO PARA A INOVAÇÃO E DESENVOLVIMENTO D",
+            "col3": "Ensino",
+            "col4": "Caparica",
+            "col5": "2025-11-07T00:00:00Z",
+            "col6": "513010661",
+            "col7": "2025-11-07T00:00:00Z",
+            "col8": "false"
+          }
+        },
+        {
+          "templateUuid": "b1f8c095-fe0c-4bb3-b493-902dc0c31232",
+          "rowIndex": 1,
+          "cells": {
+            "col1": "Formação",
+            "col2": "INCURSO - CONSULTORIA E FORMAÇÃO PROFISSIONAL, LDA",
+            "col3": "Fornação",
+            "col4": "Guimarães",
+            "col5": "2026-03-26T00:00:00Z",
+            "col6": "505132320",
+            "col7": "2026-03-26T00:00:00Z",
+            "col8": "false"
+          }
+        },
+        {
+          "templateUuid": "9b58c917-b14c-4eed-9b3c-40c3d99d45da",
+          "rowIndex": 0,
+          "cells": {
+            "col1": "GovHorizon - Sistemas de Informação Lda",
+            "col2": "62201 - Atividades de consultoria em informática",
+            "col3": "Leiria",
+            "col4": 300000,
+            "col5": 0.6,
+            "col6": 2,
+            "col7": "518918980",
+            "col8": 1
+          }
+        }
+      ],
+      "hiddenByReason": {
+        "0": 242,
+        "1": 98,
+        "3": 18,
+        "4": 10,
+        "5": 1
+      }
+    },
     {
       "declarationId": 2658,
       "fields": [
@@ -263,7 +394,7 @@
   "provenance": {
     "sourceId": "entidade_transparencia",
     "sourceUrl": "https://entidadetransparencia.pt/titularidades/holder-4973/declaracoes",
-    "fetchedAt": "2026-04-22T17:10:50.987Z",
+    "fetchedAt": "2026-07-27T06:32:43.537Z",
     "extractorVersion": "ept-declarations@0.2.0"
   }
 }

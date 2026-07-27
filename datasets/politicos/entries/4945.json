@@ -6,6 +6,30 @@
   "oppositionKeys": [],
   "declarations": [
     {
+      "declarationId": 13599,
+      "natureType": 16,
+      "natureTypeLabel": "Replace",
+      "year": 2026,
+      "startDate": "2024-02-01T21:52:00.000Z",
+      "endDate": "2024-12-31T21:52:00.000Z",
+      "entity": "Unidade Local de Saúde de Barcelos/Esposende,  E.P.E.",
+      "board": "Conselho de Administração",
+      "role": "Vogal Executiva",
+      "deliveryDate": "2026-04-21T13:26:57.850Z"
+    },
+    {
+      "declarationId": 13598,
+      "natureType": 16,
+      "natureTypeLabel": "Replace",
+      "year": 2026,
+      "startDate": "2024-02-01T21:52:00.000Z",
+      "endDate": "2024-12-31T00:00:00.000Z",
+      "entity": "Unidade Local de Saúde de Barcelos/Esposende,  E.P.E.",
+      "board": "Conselho de Administração",
+      "role": "Vogal Executiva",
+      "deliveryDate": "2026-04-21T13:23:08.843Z"
+    },
+    {
       "declarationId": 8876,
       "natureType": 16,
       "natureTypeLabel": "Replace",
@@ -78,8 +102,184 @@
       "deliveryDate": "2024-03-14T22:45:07.497Z"
     }
   ],
-  "mostRecentDeclarationId": 8876,
+  "mostRecentDeclarationId": 13599,
   "content": [
+    {
+      "declarationId": 13599,
+      "fields": [
+        {
+          "uuid": "c83b94a9-5d7a-4061-a001-0c3522d2e533",
+          "label": "Outra Entidade",
+          "type": "Text",
+          "value": "Unidade Local de Saúde de Barcelos/Esposende"
+        },
+        {
+          "uuid": "6a4b3e2d-c82c-49f8-a1c0-5ad86ddb0d67",
+          "label": "Outro Cargo/Função",
+          "type": "Text",
+          "value": "Vogal executivo"
+        },
+        {
+          "uuid": "d34723dc-dc8f-4515-abc3-eb2a16d58ed1",
+          "label": "Outro Titular",
+          "type": "Text",
+          "value": "Olívia Maria da Silva Lopes"
+        },
+        {
+          "uuid": "b8de313d-cc0d-445d-b211-368794d7a2df",
+          "label": "Exercício de funções em regime de exclusividade",
+          "type": "RadioBtn",
+          "value": "1"
+        },
+        {
+          "uuid": "54854c64-5845-40bb-a536-8c03da55420a",
+          "label": "Sexo",
+          "type": "RadioBtn",
+          "value": "F"
+        },
+        {
+          "uuid": "a5bf96eb-8af0-4c05-bb76-a15f57f8490d",
+          "label": "Naturalidade",
+          "type": "Text",
+          "value": "Chorente - Barcelos"
+        },
+        {
+          "uuid": "25fa81a1-70d2-4fca-8292-4717ba2e8cdb",
+          "label": "Data nascimento",
+          "type": "DatePicker",
+          "value": "1979-05-11T00:00:00"
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826211",
+          "label": "Estado Civil",
+          "type": "Multiselect",
+          "value": 4
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826213",
+          "label": "Nome do cônjuge ou unido/a de facto",
+          "type": "Text",
+          "value": "Paulo Miguel de Sousa Rocha"
+        },
+        {
+          "uuid": "2b75bfd8-392e-49d7-866f-1353a5e765c3",
+          "label": "Concelho",
+          "type": "Text",
+          "value": "Barcelos"
+        }
+      ],
+      "lists": [
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 0,
+          "cells": {
+            "col1": "Vogal executiva",
+            "col2": "Hospital Santa Maria Maior, EPE",
+            "col3": "Saúde",
+            "col4": "Barcelos",
+            "col5": "1",
+            "col6": "2019-08-02T12:25:00Z",
+            "col7": "2024-01-31T13:25:00Z",
+            "col8": null,
+            "col9": "506361381"
+          }
+        }
+      ],
+      "hiddenByReason": {
+        "0": 254,
+        "1": 104,
+        "4": 10,
+        "5": 1
+      }
+    },
+    {
+      "declarationId": 13598,
+      "fields": [
+        {
+          "uuid": "c83b94a9-5d7a-4061-a001-0c3522d2e533",
+          "label": "Outra Entidade",
+          "type": "Text",
+          "value": "Unidade Local de Saúde de Barcelos/Esposende"
+        },
+        {
+          "uuid": "6a4b3e2d-c82c-49f8-a1c0-5ad86ddb0d67",
+          "label": "Outro Cargo/Função",
+          "type": "Text",
+          "value": "Vogal executivo"
+        },
+        {
+          "uuid": "d34723dc-dc8f-4515-abc3-eb2a16d58ed1",
+          "label": "Outro Titular",
+          "type": "Text",
+          "value": "Olívia Maria da Silva Lopes"
+        },
+        {
+          "uuid": "b8de313d-cc0d-445d-b211-368794d7a2df",
+          "label": "Exercício de funções em regime de exclusividade",
+          "type": "RadioBtn",
+          "value": "1"
+        },
+        {
+          "uuid": "54854c64-5845-40bb-a536-8c03da55420a",
+          "label": "Sexo",
+          "type": "RadioBtn",
+          "value": "F"
+        },
+        {
+          "uuid": "a5bf96eb-8af0-4c05-bb76-a15f57f8490d",
+          "label": "Naturalidade",
+          "type": "Text",
+          "value": "Chorente - Barcelos"
+        },
+        {
+          "uuid": "25fa81a1-70d2-4fca-8292-4717ba2e8cdb",
+          "label": "Data nascimento",
+          "type": "DatePicker",
+          "value": "1979-05-11T00:00:00"
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826211",
+          "label": "Estado Civil",
+          "type": "Multiselect",
+          "value": 4
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826213",
+          "label": "Nome do cônjuge ou unido/a de facto",
+          "type": "Text",
+          "value": "Paulo Miguel de Sousa Rocha"
+        },
+        {
+          "uuid": "2b75bfd8-392e-49d7-866f-1353a5e765c3",
+          "label": "Concelho",
+          "type": "Text",
+          "value": "Barcelos"
+        }
+      ],
+      "lists": [
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 0,
+          "cells": {
+            "col1": "Vogal Executiva",
+            "col2": "Hospital Santa Maria Maior, EPE",
+            "col3": "Saúde",
+            "col4": "Barcelos",
+            "col5": "1",
+            "col6": "2019-08-02T11:43:00Z",
+            "col7": "2024-01-31T12:43:00Z",
+            "col8": null,
+            "col9": "506361381"
+          }
+        }
+      ],
+      "hiddenByReason": {
+        "0": 234,
+        "1": 102,
+        "4": 10,
+        "5": 1
+      }
+    },
     {
       "declarationId": 8876,
       "fields": [
@@ -522,7 +722,7 @@
   "provenance": {
     "sourceId": "entidade_transparencia",
     "sourceUrl": "https://entidadetransparencia.pt/titularidades/holder-4945/declaracoes",
-    "fetchedAt": "2026-04-22T17:07:49.590Z",
+    "fetchedAt": "2026-07-27T06:31:21.978Z",
     "extractorVersion": "ept-declarations@0.2.0"
   }
 }

@@ -1,0 +1,144 @@
+{
+  "schemaVersion": 1,
+  "holderId": 8421,
+  "name": "Bruno Miguel Domingos Miranda",
+  "nif": "204686962",
+  "oppositionKeys": [],
+  "declarations": [
+    {
+      "declarationId": 11320,
+      "natureType": 1,
+      "natureTypeLabel": "Inicial",
+      "year": 2025,
+      "startDate": "2025-10-31T12:49:00.000Z",
+      "endDate": "2029-10-31T12:49:00.000Z",
+      "entity": "Câmara Municipal de Oliveira do Hospital",
+      "board": "Câmara Municipal",
+      "role": "Vereador",
+      "deliveryDate": "2025-12-30T12:50:50.837Z"
+    }
+  ],
+  "mostRecentDeclarationId": 11320,
+  "content": [
+    {
+      "declarationId": 11320,
+      "fields": [
+        {
+          "uuid": "22cdd43f-aebd-43c1-8b47-0eafedb644c8",
+          "label": "Outro Órgão",
+          "type": "Text",
+          "value": "Executivo"
+        },
+        {
+          "uuid": "b8de313d-cc0d-445d-b211-368794d7a2df",
+          "label": "Exercício de funções em regime de exclusividade",
+          "type": "RadioBtn",
+          "value": "1"
+        },
+        {
+          "uuid": "54854c64-5845-40bb-a536-8c03da55420a",
+          "label": "Sexo",
+          "type": "RadioBtn",
+          "value": "M"
+        },
+        {
+          "uuid": "a5bf96eb-8af0-4c05-bb76-a15f57f8490d",
+          "label": "Naturalidade",
+          "type": "Text",
+          "value": "Seia"
+        },
+        {
+          "uuid": "25fa81a1-70d2-4fca-8292-4717ba2e8cdb",
+          "label": "Data nascimento",
+          "type": "DatePicker",
+          "value": "1972-10-15T00:00:00"
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826211",
+          "label": "Estado Civil",
+          "type": "Multiselect",
+          "value": 1
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826212",
+          "label": "Regime de Bens",
+          "type": "Multiselect",
+          "value": 0
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826213",
+          "label": "Nome do cônjuge ou unido/a de facto",
+          "type": "Text",
+          "value": "Gina Maria de Jesus Henriques Miranda"
+        },
+        {
+          "uuid": "2b75bfd8-392e-49d7-866f-1353a5e765c3",
+          "label": "Concelho",
+          "type": "Text",
+          "value": "OLIVEIRA DO HOSPITAL"
+        }
+      ],
+      "lists": [
+        {
+          "templateUuid": "112c6561-4a51-4f79-b637-bbd8d2c0c74c",
+          "rowIndex": 0,
+          "cells": {
+            "col17": "705637719",
+            "col18": "4/12"
+          }
+        },
+        {
+          "templateUuid": "112c6561-4a51-4f79-b637-bbd8d2c0c74c",
+          "rowIndex": 1,
+          "cells": {
+            "col17": "705637719",
+            "col18": "4/12"
+          }
+        },
+        {
+          "templateUuid": "112c6561-4a51-4f79-b637-bbd8d2c0c74c",
+          "rowIndex": 2,
+          "cells": {
+            "col17": "705637719",
+            "col18": "4/12"
+          }
+        },
+        {
+          "templateUuid": "112c6561-4a51-4f79-b637-bbd8d2c0c74c",
+          "rowIndex": 3,
+          "cells": {
+            "col17": "705637719",
+            "col18": "1/12"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 0,
+          "cells": {
+            "col1": "Provedor",
+            "col2": "Santa Casa da Misericórdia de Galizes",
+            "col3": "Social",
+            "col4": "Galizes",
+            "col5": "0",
+            "col6": "2011-01-31T00:00:00Z",
+            "col7": "2028-01-31T00:00:00Z",
+            "col8": null,
+            "col9": "500876851"
+          }
+        }
+      ],
+      "hiddenByReason": {
+        "0": 309,
+        "1": 163,
+        "4": 14,
+        "5": 1
+      }
+    }
+  ],
+  "provenance": {
+    "sourceId": "entidade_transparencia",
+    "sourceUrl": "https://entidadetransparencia.pt/titularidades/holder-8421/declaracoes",
+    "fetchedAt": "2026-07-27T06:17:51.114Z",
+    "extractorVersion": "ept-declarations@0.2.0"
+  }
+}

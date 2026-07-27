@@ -6,6 +6,18 @@
   "oppositionKeys": [],
   "declarations": [
     {
+      "declarationId": 13495,
+      "natureType": 32,
+      "natureTypeLabel": "ReElection",
+      "year": 2026,
+      "startDate": "2026-03-01T00:00:00.000Z",
+      "endDate": "2028-12-31T00:00:00.000Z",
+      "entity": "MOBI.E, S.A.",
+      "board": "Conselho de Administração",
+      "role": "Vogal",
+      "deliveryDate": "2026-04-08T11:22:23.790Z"
+    },
+    {
       "declarationId": 2782,
       "natureType": 1,
       "natureTypeLabel": "Inicial",
@@ -18,8 +30,129 @@
       "deliveryDate": "2024-10-25T09:48:07.130Z"
     }
   ],
-  "mostRecentDeclarationId": 2782,
+  "mostRecentDeclarationId": 13495,
   "content": [
+    {
+      "declarationId": 13495,
+      "fields": [
+        {
+          "uuid": "d34723dc-dc8f-4515-abc3-eb2a16d58ed1",
+          "label": "Outro Titular",
+          "type": "Text",
+          "value": "Alexandra Cristina Nabais Ribeiro Toscano"
+        },
+        {
+          "uuid": "b8de313d-cc0d-445d-b211-368794d7a2df",
+          "label": "Exercício de funções em regime de exclusividade",
+          "type": "RadioBtn",
+          "value": "1"
+        },
+        {
+          "uuid": "54854c64-5845-40bb-a536-8c03da55420a",
+          "label": "Sexo",
+          "type": "RadioBtn",
+          "value": "F"
+        },
+        {
+          "uuid": "a5bf96eb-8af0-4c05-bb76-a15f57f8490d",
+          "label": "Naturalidade",
+          "type": "Text",
+          "value": "S. Sebastião da Pedreira"
+        },
+        {
+          "uuid": "25fa81a1-70d2-4fca-8292-4717ba2e8cdb",
+          "label": "Data nascimento",
+          "type": "DatePicker",
+          "value": "1973-04-18T00:00:00"
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826211",
+          "label": "Estado Civil",
+          "type": "Multiselect",
+          "value": 1
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826212",
+          "label": "Regime de Bens",
+          "type": "Multiselect",
+          "value": 0
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826213",
+          "label": "Nome do cônjuge ou unido/a de facto",
+          "type": "Text",
+          "value": "Rogério Manuel Fatela dos Santos"
+        },
+        {
+          "uuid": "2b75bfd8-392e-49d7-866f-1353a5e765c3",
+          "label": "Concelho",
+          "type": "Text",
+          "value": "ODIVELAS"
+        }
+      ],
+      "lists": [
+        {
+          "templateUuid": "70fdd906-58d5-4682-967d-90ae90805436",
+          "rowIndex": 0,
+          "cells": {
+            "col4": 0.1,
+            "col17": null,
+            "col18": null,
+            "col19": null
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 2,
+          "cells": {
+            "col1": "Vogal",
+            "col2": "MOBI.E, SA",
+            "col3": "SPE - Mobilidade elétrica",
+            "col4": "Lisboa",
+            "col5": "1",
+            "col6": "2024-09-16T23:00:00Z",
+            "col7": "2026-02-28T18:02:00Z",
+            "col8": null,
+            "col9": "509767605"
+          }
+        },
+        {
+          "templateUuid": "9b58c917-b14c-4eed-9b3c-40c3d99d45da",
+          "rowIndex": 0,
+          "cells": {
+            "col1": " Ppe - Planeamento e  Projectos de Engenharia Lda",
+            "col2": "Projetos de engenharia civil, eletricidade e mecân",
+            "col3": "Lisboa",
+            "col4": 99760,
+            "col5": 0.1,
+            "col6": 2,
+            "col7": "503275913",
+            "col8": 1
+          }
+        },
+        {
+          "templateUuid": "9b58c917-b14c-4eed-9b3c-40c3d99d45da",
+          "rowIndex": 1,
+          "cells": {
+            "col1": " Ppe - Planeamento e  Projectos de Engenharia Lda",
+            "col2": "Projetos de engenharia civil, eletricidade e mecân",
+            "col3": "Lisboa",
+            "col4": 199519,
+            "col5": 0.2,
+            "col6": 2,
+            "col7": "503275913",
+            "col8": 3
+          }
+        }
+      ],
+      "hiddenByReason": {
+        "0": 256,
+        "1": 121,
+        "3": 18,
+        "4": 10,
+        "5": 1
+      }
+    },
     {
       "declarationId": 2782,
       "fields": [
@@ -128,7 +261,7 @@
   "provenance": {
     "sourceId": "entidade_transparencia",
     "sourceUrl": "https://entidadetransparencia.pt/titularidades/holder-7078/declaracoes",
-    "fetchedAt": "2026-04-22T16:27:43.916Z",
+    "fetchedAt": "2026-07-27T06:14:18.014Z",
     "extractorVersion": "ept-declarations@0.2.0"
   }
 }

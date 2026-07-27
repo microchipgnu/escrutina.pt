@@ -6,6 +6,18 @@
   "oppositionKeys": [],
   "declarations": [
     {
+      "declarationId": 14015,
+      "natureType": 1,
+      "natureTypeLabel": "Inicial",
+      "year": 2026,
+      "startDate": "2026-03-23T00:00:00.000Z",
+      "endDate": null,
+      "entity": "EDIA - Empresa de Desenvolvimento e Infraestruturas do Alqueva, S.A.",
+      "board": "Conselho de Administração",
+      "role": "Vogal",
+      "deliveryDate": "2026-06-03T11:10:25.853Z"
+    },
+    {
       "declarationId": 5149,
       "natureType": 1,
       "natureTypeLabel": "Inicial",
@@ -18,8 +30,85 @@
       "deliveryDate": "2025-05-07T16:03:38.180Z"
     }
   ],
-  "mostRecentDeclarationId": 5149,
+  "mostRecentDeclarationId": 14015,
   "content": [
+    {
+      "declarationId": 14015,
+      "fields": [
+        {
+          "uuid": "b8de313d-cc0d-445d-b211-368794d7a2df",
+          "label": "Exercício de funções em regime de exclusividade",
+          "type": "RadioBtn",
+          "value": "1"
+        },
+        {
+          "uuid": "54854c64-5845-40bb-a536-8c03da55420a",
+          "label": "Sexo",
+          "type": "RadioBtn",
+          "value": "M"
+        },
+        {
+          "uuid": "a5bf96eb-8af0-4c05-bb76-a15f57f8490d",
+          "label": "Naturalidade",
+          "type": "Text",
+          "value": "Travancinha-Seia"
+        },
+        {
+          "uuid": "25fa81a1-70d2-4fca-8292-4717ba2e8cdb",
+          "label": "Data nascimento",
+          "type": "DatePicker",
+          "value": "1965-11-26T00:00:00"
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826211",
+          "label": "Estado Civil",
+          "type": "Multiselect",
+          "value": 1
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826212",
+          "label": "Regime de Bens",
+          "type": "Multiselect",
+          "value": 0
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826213",
+          "label": "Nome do cônjuge ou unido/a de facto",
+          "type": "Text",
+          "value": "Teresa De Jesus Herculano Das Neves Dieb"
+        },
+        {
+          "uuid": "2b75bfd8-392e-49d7-866f-1353a5e765c3",
+          "label": "Concelho",
+          "type": "Text",
+          "value": "Évora"
+        }
+      ],
+      "lists": [
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 2,
+          "cells": {
+            "col1": "Vogal Administração",
+            "col2": "EDIA Empresa Desenvolvimento Infraestruturas Alqueva",
+            "col3": "Setor Empresarial Estado",
+            "col4": "R. Zeca Afonso, 2, Beja",
+            "col5": "1",
+            "col6": "2026-03-23T00:00:00Z",
+            "col7": null,
+            "col8": null,
+            "col9": "503450189"
+          }
+        }
+      ],
+      "hiddenByReason": {
+        "0": 205,
+        "1": 84,
+        "3": 18,
+        "4": 10,
+        "5": 1
+      }
+    },
     {
       "declarationId": 5149,
       "fields": [
@@ -109,7 +198,7 @@
   "provenance": {
     "sourceId": "entidade_transparencia",
     "sourceUrl": "https://entidadetransparencia.pt/titularidades/holder-7942/declaracoes",
-    "fetchedAt": "2026-04-22T16:33:31.308Z",
+    "fetchedAt": "2026-07-27T06:16:38.991Z",
     "extractorVersion": "ept-declarations@0.2.0"
   }
 }

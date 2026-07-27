@@ -6,6 +6,18 @@
   "oppositionKeys": [],
   "declarations": [
     {
+      "declarationId": 13725,
+      "natureType": 1,
+      "natureTypeLabel": "Inicial",
+      "year": 2026,
+      "startDate": "2026-03-02T00:00:00.000Z",
+      "endDate": null,
+      "entity": "Comissão de Coordenação e Desenvolvimento Regional do Norte, I.P.",
+      "board": "Conselho Diretivo",
+      "role": "Vice-Presidente",
+      "deliveryDate": "2026-05-02T17:16:28.523Z"
+    },
+    {
       "declarationId": 8995,
       "natureType": 2,
       "natureTypeLabel": "Substituição",
@@ -18,8 +30,165 @@
       "deliveryDate": "2025-12-08T23:27:39.847Z"
     }
   ],
-  "mostRecentDeclarationId": 8995,
+  "mostRecentDeclarationId": 13725,
   "content": [
+    {
+      "declarationId": 13725,
+      "fields": [
+        {
+          "uuid": "d34723dc-dc8f-4515-abc3-eb2a16d58ed1",
+          "label": "Outro Titular",
+          "type": "Text",
+          "value": "Pedro Daniel Machado Gomes"
+        },
+        {
+          "uuid": "b8de313d-cc0d-445d-b211-368794d7a2df",
+          "label": "Exercício de funções em regime de exclusividade",
+          "type": "RadioBtn",
+          "value": "1"
+        },
+        {
+          "uuid": "54854c64-5845-40bb-a536-8c03da55420a",
+          "label": "Sexo",
+          "type": "RadioBtn",
+          "value": "M"
+        },
+        {
+          "uuid": "a5bf96eb-8af0-4c05-bb76-a15f57f8490d",
+          "label": "Naturalidade",
+          "type": "Text",
+          "value": "Lousada"
+        },
+        {
+          "uuid": "25fa81a1-70d2-4fca-8292-4717ba2e8cdb",
+          "label": "Data nascimento",
+          "type": "DatePicker",
+          "value": "1973-04-09T00:00:00"
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826211",
+          "label": "Estado Civil",
+          "type": "Multiselect",
+          "value": 1
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826212",
+          "label": "Regime de Bens",
+          "type": "Multiselect",
+          "value": 0
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826213",
+          "label": "Nome do cônjuge ou unido/a de facto",
+          "type": "Text",
+          "value": "Ana Carla Fonseca da Silva"
+        },
+        {
+          "uuid": "2b75bfd8-392e-49d7-866f-1353a5e765c3",
+          "label": "Concelho",
+          "type": "Text",
+          "value": "LOUSADA"
+        }
+      ],
+      "lists": [
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 0,
+          "cells": {
+            "col1": "Presidente Assembleia Geral",
+            "col2": "LOUSADA SEC. XXI, EM",
+            "col3": "Empresa Municipal; Atividades desportivas e recreativas",
+            "col4": "Lousada",
+            "col5": "0",
+            "col6": "2021-11-08T00:00:00Z",
+            "col7": "2025-10-25T21:15:00Z",
+            "col8": null,
+            "col9": "505840464"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 1,
+          "cells": {
+            "col1": "Membro do Conselho Geral",
+            "col2": "Associação Nacional dos Municípios Portugueses",
+            "col3": "Associativa; representação do poder local",
+            "col4": "Coimbra",
+            "col5": "0",
+            "col6": "2021-12-11T00:00:00Z",
+            "col7": "2025-10-24T23:00:00Z",
+            "col8": null,
+            "col9": "501627413"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 2,
+          "cells": {
+            "col1": "Presidente",
+            "col2": "Comunidade Intermunicipal do Tâmega e Sousa",
+            "col3": "Associativa; representação do poder local",
+            "col4": "Penafiel",
+            "col5": "0",
+            "col6": "2021-11-04T00:00:00Z",
+            "col7": "2025-10-25T21:20:00Z",
+            "col8": null,
+            "col9": "508889910"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 3,
+          "cells": {
+            "col1": "Conselheiro",
+            "col2": "CES - Conselho Económico e Social",
+            "col3": "Instituição pública; concertação económica e social",
+            "col4": "Lisboa",
+            "col5": "0",
+            "col6": "2023-01-25T00:00:00Z",
+            "col7": "2025-01-27T00:00:00Z",
+            "col8": null,
+            "col9": "600034380"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 4,
+          "cells": {
+            "col1": "Membro do Conselho Geral",
+            "col2": "IPP - Instituto Politécnico do Porto",
+            "col3": "Entidade pública do ensino superior; ",
+            "col4": "Porto",
+            "col5": "0",
+            "col6": "2025-05-09T22:18:00Z",
+            "col7": null,
+            "col8": null,
+            "col9": "503606251"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 5,
+          "cells": {
+            "col1": "Presidente da Assembleia Municipal",
+            "col2": "Município de Lousada",
+            "col3": "Autarquia Local",
+            "col4": "Lousada",
+            "col5": "0",
+            "col6": "2025-10-24T23:00:00Z",
+            "col7": null,
+            "col8": null,
+            "col9": "505279460"
+          }
+        }
+      ],
+      "hiddenByReason": {
+        "0": 248,
+        "1": 115,
+        "4": 12,
+        "5": 1
+      }
+    },
     {
       "declarationId": 8995,
       "fields": [
@@ -160,7 +329,7 @@
   "provenance": {
     "sourceId": "entidade_transparencia",
     "sourceUrl": "https://entidadetransparencia.pt/titularidades/holder-4795/declaracoes",
-    "fetchedAt": "2026-04-22T17:10:24.999Z",
+    "fetchedAt": "2026-07-27T06:32:32.400Z",
     "extractorVersion": "ept-declarations@0.2.0"
   }
 }

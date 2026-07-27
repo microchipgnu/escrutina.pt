@@ -6,6 +6,18 @@
   "oppositionKeys": [],
   "declarations": [
     {
+      "declarationId": 13458,
+      "natureType": 2,
+      "natureTypeLabel": "Substituição",
+      "year": 2026,
+      "startDate": "2025-10-30T18:20:00.000Z",
+      "endDate": null,
+      "entity": "Câmara Municipal de Mira",
+      "board": "Câmara Municipal",
+      "role": "Presidente da Câmara Municipal",
+      "deliveryDate": "2026-04-04T22:28:24.590Z"
+    },
+    {
       "declarationId": 10025,
       "natureType": 32,
       "natureTypeLabel": "ReElection",
@@ -18,8 +30,105 @@
       "deliveryDate": "2025-12-21T12:33:25.877Z"
     }
   ],
-  "mostRecentDeclarationId": 10025,
+  "mostRecentDeclarationId": 13458,
   "content": [
+    {
+      "declarationId": 13458,
+      "fields": [
+        {
+          "uuid": "d34723dc-dc8f-4515-abc3-eb2a16d58ed1",
+          "label": "Outro Titular",
+          "type": "Text",
+          "value": "Artur Jorge Ribeiro Fresco"
+        },
+        {
+          "uuid": "b8de313d-cc0d-445d-b211-368794d7a2df",
+          "label": "Exercício de funções em regime de exclusividade",
+          "type": "RadioBtn",
+          "value": "1"
+        },
+        {
+          "uuid": "54854c64-5845-40bb-a536-8c03da55420a",
+          "label": "Sexo",
+          "type": "RadioBtn",
+          "value": "M"
+        },
+        {
+          "uuid": "a5bf96eb-8af0-4c05-bb76-a15f57f8490d",
+          "label": "Naturalidade",
+          "type": "Text",
+          "value": "Mira"
+        },
+        {
+          "uuid": "25fa81a1-70d2-4fca-8292-4717ba2e8cdb",
+          "label": "Data nascimento",
+          "type": "DatePicker",
+          "value": "1965-11-18T00:00:00"
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826211",
+          "label": "Estado Civil",
+          "type": "Multiselect",
+          "value": 1
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826212",
+          "label": "Regime de Bens",
+          "type": "Multiselect",
+          "value": 0
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826213",
+          "label": "Nome do cônjuge ou unido/a de facto",
+          "type": "Text",
+          "value": "Ana Gabriela da Silva Saraiva"
+        },
+        {
+          "uuid": "2b75bfd8-392e-49d7-866f-1353a5e765c3",
+          "label": "Concelho",
+          "type": "Text",
+          "value": "MIRA"
+        }
+      ],
+      "lists": [
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 0,
+          "cells": {
+            "col1": "Vice-presidente do Conselho de Administração",
+            "col2": "ABMG, Águas do Baixo Mondego e Gândara, E.I.M., S.A.",
+            "col3": "Águas de consumo e saneamento",
+            "col4": "Largo do Infantário, n.º 5, 3140-258 Montemor-o-Velho",
+            "col5": "0",
+            "col6": "2026-02-20T00:00:00Z",
+            "col7": null,
+            "col8": null,
+            "col9": " 515 620 491"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 1,
+          "cells": {
+            "col1": "Presidente do Conselho de Administração",
+            "col2": "Associação Incubadora Beira Atlântico Parque",
+            "col3": "Incubadora de empresas",
+            "col4": "Rua do Matadouro, Valeirinha 3070-436 MIRA",
+            "col5": "0",
+            "col6": "2021-12-02T00:00:00Z",
+            "col7": null,
+            "col8": null,
+            "col9": "506297373"
+          }
+        }
+      ],
+      "hiddenByReason": {
+        "0": 284,
+        "1": 134,
+        "4": 12,
+        "5": 1
+      }
+    },
     {
       "declarationId": 10025,
       "fields": [
@@ -121,7 +230,7 @@
   "provenance": {
     "sourceId": "entidade_transparencia",
     "sourceUrl": "https://entidadetransparencia.pt/titularidades/holder-6931/declaracoes",
-    "fetchedAt": "2026-04-22T16:35:03.519Z",
+    "fetchedAt": "2026-07-27T06:17:24.386Z",
     "extractorVersion": "ept-declarations@0.2.0"
   }
 }

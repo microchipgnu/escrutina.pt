@@ -6,6 +6,18 @@
   "oppositionKeys": [],
   "declarations": [
     {
+      "declarationId": 12962,
+      "natureType": 1,
+      "natureTypeLabel": "Inicial",
+      "year": 2026,
+      "startDate": "2023-03-09T00:00:00.000Z",
+      "endDate": "2025-11-03T12:08:00.000Z",
+      "entity": "Programa Operacional regional do Centro 2030",
+      "board": "Comissão Diretiva",
+      "role": "Vogal Executivo",
+      "deliveryDate": "2026-02-17T12:09:56.730Z"
+    },
+    {
       "declarationId": 12834,
       "natureType": 1,
       "natureTypeLabel": "Inicial",
@@ -18,8 +30,145 @@
       "deliveryDate": "2026-02-07T11:39:23.603Z"
     }
   ],
-  "mostRecentDeclarationId": 12834,
+  "mostRecentDeclarationId": 12962,
   "content": [
+    {
+      "declarationId": 12962,
+      "fields": [
+        {
+          "uuid": "22cdd43f-aebd-43c1-8b47-0eafedb644c8",
+          "label": "Outro Órgão",
+          "type": "Text",
+          "value": "Comissão Diretiva "
+        },
+        {
+          "uuid": "6a4b3e2d-c82c-49f8-a1c0-5ad86ddb0d67",
+          "label": "Outro Cargo/Função",
+          "type": "Text",
+          "value": "Vogal Executivo"
+        },
+        {
+          "uuid": "d34723dc-dc8f-4515-abc3-eb2a16d58ed1",
+          "label": "Outro Titular",
+          "type": "Text",
+          "value": "Luis Manuel Francisco Filipe"
+        },
+        {
+          "uuid": "b8de313d-cc0d-445d-b211-368794d7a2df",
+          "label": "Exercício de funções em regime de exclusividade",
+          "type": "RadioBtn",
+          "value": "0"
+        },
+        {
+          "uuid": "54854c64-5845-40bb-a536-8c03da55420a",
+          "label": "Sexo",
+          "type": "RadioBtn",
+          "value": "M"
+        },
+        {
+          "uuid": "a5bf96eb-8af0-4c05-bb76-a15f57f8490d",
+          "label": "Naturalidade",
+          "type": "Text",
+          "value": "São Miguel Penela"
+        },
+        {
+          "uuid": "25fa81a1-70d2-4fca-8292-4717ba2e8cdb",
+          "label": "Data nascimento",
+          "type": "DatePicker",
+          "value": "1974-04-27T00:00:00"
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826211",
+          "label": "Estado Civil",
+          "type": "Multiselect",
+          "value": 1
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826212",
+          "label": "Regime de Bens",
+          "type": "Multiselect",
+          "value": 0
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826213",
+          "label": "Nome do cônjuge ou unido/a de facto",
+          "type": "Text",
+          "value": "Mafalda Maria Patricio Gomes Filipe"
+        },
+        {
+          "uuid": "2b75bfd8-392e-49d7-866f-1353a5e765c3",
+          "label": "Concelho",
+          "type": "Text",
+          "value": "COIMBRA"
+        }
+      ],
+      "lists": [
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 0,
+          "cells": {
+            "col1": "Vogal Executivo",
+            "col2": "CCDRC",
+            "col3": "Desenvolvimento Regional",
+            "col4": "Coimbra",
+            "col5": "1",
+            "col6": "2023-03-09T00:00:00Z",
+            "col7": "2025-11-03T00:00:00Z",
+            "col8": null,
+            "col9": "517638754"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 1,
+          "cells": {
+            "col1": "Professor",
+            "col2": "IPC ESTGOH",
+            "col3": "Ensino superior",
+            "col4": "Coimbra",
+            "col5": "1",
+            "col6": "2025-08-31T23:00:00Z",
+            "col7": "2025-10-31T00:00:00Z",
+            "col8": null,
+            "col9": "600027350"
+          }
+        },
+        {
+          "templateUuid": "b1f8c095-fe0c-4bb3-b493-902dc0c31232",
+          "rowIndex": 0,
+          "cells": {
+            "col1": "Professor",
+            "col2": "UL ISCSP",
+            "col3": "Ensino superior",
+            "col4": "Lisboa",
+            "col5": "2024-08-31T23:00:00Z",
+            "col6": "600019152",
+            "col7": "2025-08-30T23:00:00Z",
+            "col8": "false"
+          }
+        },
+        {
+          "templateUuid": "b1f8c095-fe0c-4bb3-b493-902dc0c31232",
+          "rowIndex": 1,
+          "cells": {
+            "col1": "Professor",
+            "col2": "IPC ISCA ",
+            "col3": "Ensino superior",
+            "col4": "Coimbra",
+            "col5": "2024-08-31T23:00:00Z",
+            "col6": "501639373",
+            "col7": "2025-08-29T23:00:00Z",
+            "col8": "false"
+          }
+        }
+      ],
+      "hiddenByReason": {
+        "0": 218,
+        "1": 110,
+        "4": 11,
+        "5": 1
+      }
+    },
     {
       "declarationId": 12834,
       "fields": [
@@ -155,7 +304,7 @@
   "provenance": {
     "sourceId": "entidade_transparencia",
     "sourceUrl": "https://entidadetransparencia.pt/titularidades/holder-10480/declaracoes",
-    "fetchedAt": "2026-04-22T16:58:07.036Z",
+    "fetchedAt": "2026-07-27T06:26:55.636Z",
     "extractorVersion": "ept-declarations@0.2.0"
   }
 }

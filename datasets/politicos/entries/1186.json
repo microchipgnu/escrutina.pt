@@ -6,6 +6,18 @@
   "oppositionKeys": [],
   "declarations": [
     {
+      "declarationId": 14108,
+      "natureType": 32,
+      "natureTypeLabel": "ReElection",
+      "year": 2026,
+      "startDate": "2026-05-16T23:00:00.000Z",
+      "endDate": null,
+      "entity": "CDS - Partido Popular",
+      "board": "Comissão Executiva",
+      "role": "Secretário-Geral",
+      "deliveryDate": "2026-06-19T16:04:17.323Z"
+    },
+    {
       "declarationId": 9623,
       "natureType": 1,
       "natureTypeLabel": "Inicial",
@@ -30,8 +42,205 @@
       "deliveryDate": "2024-09-03T16:04:18.803Z"
     }
   ],
-  "mostRecentDeclarationId": 9623,
+  "mostRecentDeclarationId": 14108,
   "content": [
+    {
+      "declarationId": 14108,
+      "fields": [
+        {
+          "uuid": "d34723dc-dc8f-4515-abc3-eb2a16d58ed1",
+          "label": "Outro Titular",
+          "type": "Text",
+          "value": "António Pedro de Carvalho Morais Soares"
+        },
+        {
+          "uuid": "b8de313d-cc0d-445d-b211-368794d7a2df",
+          "label": "Exercício de funções em regime de exclusividade",
+          "type": "RadioBtn",
+          "value": "0"
+        },
+        {
+          "uuid": "54854c64-5845-40bb-a536-8c03da55420a",
+          "label": "Sexo",
+          "type": "RadioBtn",
+          "value": "M"
+        },
+        {
+          "uuid": "a5bf96eb-8af0-4c05-bb76-a15f57f8490d",
+          "label": "Naturalidade",
+          "type": "Text",
+          "value": "São Jorge de Arroios "
+        },
+        {
+          "uuid": "25fa81a1-70d2-4fca-8292-4717ba2e8cdb",
+          "label": "Data nascimento",
+          "type": "DatePicker",
+          "value": "1977-11-07T00:00:00"
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826211",
+          "label": "Estado Civil",
+          "type": "Multiselect",
+          "value": 4
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826213",
+          "label": "Nome do cônjuge ou unido/a de facto",
+          "type": "Text",
+          "value": "Cátia Alexandra Teixeira Domingos Morais Soares "
+        },
+        {
+          "uuid": "2b75bfd8-392e-49d7-866f-1353a5e765c3",
+          "label": "Concelho",
+          "type": "Text",
+          "value": "Cascais "
+        }
+      ],
+      "lists": [
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 0,
+          "cells": {
+            "col1": "DEPUTADO ",
+            "col2": "ASSEMBLEIA DA REPUBLICA ",
+            "col3": "POLITICA ",
+            "col4": "LISBOA ",
+            "col5": "1",
+            "col6": "2021-04-05T16:18:00Z",
+            "col7": "2022-03-28T16:18:00Z",
+            "col8": "false",
+            "col9": "0000000000"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 1,
+          "cells": {
+            "col1": "Presidente de Junta de Freguesia ",
+            "col2": "Freguesia de Cascais e Estoril ",
+            "col3": "poder local ",
+            "col4": "estoril",
+            "col5": "0",
+            "col6": "2021-10-12T16:22:00Z",
+            "col7": null,
+            "col8": "false",
+            "col9": "510835791"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 2,
+          "cells": {
+            "col1": "vogal ",
+            "col2": "anafre",
+            "col3": "privada ",
+            "col4": "benedita ",
+            "col5": "0",
+            "col6": "2022-03-13T17:24:00Z",
+            "col7": "2026-01-31T16:02:00Z",
+            "col8": "false",
+            "col9": "502176482"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 3,
+          "cells": {
+            "col1": "presidente de junta ",
+            "col2": "freguesia de cascais e estoril ",
+            "col3": "poder local ",
+            "col4": "estoril ",
+            "col5": "1",
+            "col6": "2022-03-29T16:35:00Z",
+            "col7": null,
+            "col8": "false",
+            "col9": "510835791"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 6,
+          "cells": {
+            "col1": "Secretário-Geral",
+            "col2": "CDS-PP",
+            "col3": "Partido Político",
+            "col4": "Lisboa",
+            "col5": "0",
+            "col6": "2026-05-16T23:00:00Z",
+            "col7": null,
+            "col8": null,
+            "col9": "501281436"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 7,
+          "cells": {
+            "col1": "Vereador",
+            "col2": "Câmara Municipal de Cascais",
+            "col3": "Poder Local",
+            "col4": "Largo 5 de Outubro",
+            "col5": "1",
+            "col6": "2025-10-24T23:00:00Z",
+            "col7": null,
+            "col8": null,
+            "col9": "505187531"
+          }
+        },
+        {
+          "templateUuid": "62fb0107-a68d-4ba2-822b-bc8adc54369b",
+          "rowIndex": 0,
+          "cells": {
+            "col1": "compensação para encargos ",
+            "col2": "freguesia de cascais e estoril",
+            "col3": "poder local ",
+            "col4": "compensação para encargos ",
+            "col5": "2021-04-05T16:28:00Z",
+            "col6": "510835791",
+            "col7": "2022-03-28T16:28:00Z",
+            "col8": 0,
+            "col9": null
+          }
+        },
+        {
+          "templateUuid": "62fb0107-a68d-4ba2-822b-bc8adc54369b",
+          "rowIndex": 1,
+          "cells": {
+            "col1": "senhas de presença ",
+            "col2": "municipio de cascais ",
+            "col3": "poder local ",
+            "col4": "assembleia municipal ",
+            "col5": "2021-10-12T16:29:00Z",
+            "col6": "505187531",
+            "col7": null,
+            "col8": 0,
+            "col9": null
+          }
+        },
+        {
+          "templateUuid": "62fb0107-a68d-4ba2-822b-bc8adc54369b",
+          "rowIndex": 2,
+          "cells": {
+            "col1": "senhas de presença ",
+            "col2": "ANAFRE",
+            "col3": "privada ",
+            "col4": "freguesias - poder local ",
+            "col5": "2022-03-13T17:33:00Z",
+            "col6": "502176482",
+            "col7": null,
+            "col8": 0,
+            "col9": null
+          }
+        }
+      ],
+      "hiddenByReason": {
+        "0": 238,
+        "1": 91,
+        "3": 18,
+        "4": 11,
+        "5": 1
+      }
+    },
     {
       "declarationId": 9623,
       "fields": [
@@ -384,7 +593,7 @@
   "provenance": {
     "sourceId": "entidade_transparencia",
     "sourceUrl": "https://entidadetransparencia.pt/titularidades/holder-1186/declaracoes",
-    "fetchedAt": "2026-04-22T16:34:29.174Z",
+    "fetchedAt": "2026-07-27T06:17:08.001Z",
     "extractorVersion": "ept-declarations@0.2.0"
   }
 }

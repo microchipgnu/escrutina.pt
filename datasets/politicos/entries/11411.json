@@ -1,0 +1,133 @@
+{
+  "schemaVersion": 1,
+  "holderId": 11411,
+  "name": "Sérgio Barbas Afonso",
+  "nif": "122258894",
+  "oppositionKeys": [],
+  "declarations": [
+    {
+      "declarationId": 12263,
+      "natureType": 1,
+      "natureTypeLabel": "Inicial",
+      "year": 2026,
+      "startDate": "2025-10-31T16:14:00.000Z",
+      "endDate": null,
+      "entity": "Junta de Freguesia de Ribeira de Nisa e Carreiras",
+      "board": "Junta de Freguesia",
+      "role": "Presidente da Junta de Freguesia",
+      "deliveryDate": "2026-01-12T23:33:10.270Z"
+    }
+  ],
+  "mostRecentDeclarationId": 12263,
+  "content": [
+    {
+      "declarationId": 12263,
+      "fields": [
+        {
+          "uuid": "c83b94a9-5d7a-4061-a001-0c3522d2e533",
+          "label": "Outra Entidade",
+          "type": "Text",
+          "value": "União Freguesias Ribeira de Nisa e Carreiras"
+        },
+        {
+          "uuid": "d34723dc-dc8f-4515-abc3-eb2a16d58ed1",
+          "label": "Outro Titular",
+          "type": "Text",
+          "value": "Sérgio Barbas Afonso"
+        },
+        {
+          "uuid": "b8de313d-cc0d-445d-b211-368794d7a2df",
+          "label": "Exercício de funções em regime de exclusividade",
+          "type": "RadioBtn",
+          "value": "0"
+        },
+        {
+          "uuid": "54854c64-5845-40bb-a536-8c03da55420a",
+          "label": "Sexo",
+          "type": "RadioBtn",
+          "value": "M"
+        },
+        {
+          "uuid": "a5bf96eb-8af0-4c05-bb76-a15f57f8490d",
+          "label": "Naturalidade",
+          "type": "Text",
+          "value": "Carreiras"
+        },
+        {
+          "uuid": "25fa81a1-70d2-4fca-8292-4717ba2e8cdb",
+          "label": "Data nascimento",
+          "type": "DatePicker",
+          "value": "1967-12-23T00:00:00"
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826211",
+          "label": "Estado Civil",
+          "type": "Multiselect",
+          "value": 1
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826212",
+          "label": "Regime de Bens",
+          "type": "Multiselect",
+          "value": 0
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826213",
+          "label": "Nome do cônjuge ou unido/a de facto",
+          "type": "Text",
+          "value": "Maria de Jesus Sequeira Gonçalves Afonso"
+        },
+        {
+          "uuid": "2b75bfd8-392e-49d7-866f-1353a5e765c3",
+          "label": "Concelho",
+          "type": "Text",
+          "value": "Portalegre"
+        }
+      ],
+      "lists": [
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 0,
+          "cells": {
+            "col1": "Team Leader/Gestor Mediadores/Seguros",
+            "col2": "Companhia Seguros Fidelidade",
+            "col3": "Seguros",
+            "col4": "Largo Calhariz 30 - Lisboa",
+            "col5": "1",
+            "col6": "1995-02-01T23:00:00Z",
+            "col7": null,
+            "col8": null,
+            "col9": "500918880"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 1,
+          "cells": {
+            "col1": "Presidente",
+            "col2": "União Freguesias Ribeira Nisa e Carreiras",
+            "col3": "Autarquia",
+            "col4": "Rua Prof Paulo Castelhano 5 a Monte Carvalho 7300-430 Ribeir",
+            "col5": "1",
+            "col6": "2025-10-31T23:31:00Z",
+            "col7": null,
+            "col8": null,
+            "col9": "510839223"
+          }
+        }
+      ],
+      "hiddenByReason": {
+        "0": 271,
+        "1": 157,
+        "4": 10,
+        "5": 1
+      }
+    }
+  ],
+  "provenance": {
+    "sourceId": "entidade_transparencia",
+    "sourceUrl": "https://entidadetransparencia.pt/titularidades/holder-11411/declaracoes",
+    "fetchedAt": "2026-07-27T06:35:01.872Z",
+    "extractorVersion": "ept-declarations@0.2.0"
+  }
+}

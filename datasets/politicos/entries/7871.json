@@ -6,6 +6,18 @@
   "oppositionKeys": [],
   "declarations": [
     {
+      "declarationId": 14008,
+      "natureType": 2,
+      "natureTypeLabel": "Substituição",
+      "year": 2026,
+      "startDate": "2025-06-05T23:00:00.000Z",
+      "endDate": null,
+      "entity": "Governo",
+      "board": "Governo da República",
+      "role": "Secretário de Estado da Cultura",
+      "deliveryDate": "2026-06-02T12:17:17.410Z"
+    },
+    {
       "declarationId": 12715,
       "natureType": 1,
       "natureTypeLabel": "Inicial",
@@ -24,7 +36,7 @@
       "year": 2026,
       "startDate": "2025-06-05T23:00:00.000Z",
       "endDate": null,
-      "entity": "Governo",
+      "entity": "XXV Governo Constitucional",
       "board": "Governo da República",
       "role": "Secretário de Estado da Cultura",
       "deliveryDate": "2026-01-30T12:01:02.363Z"
@@ -78,8 +90,275 @@
       "deliveryDate": "2025-04-10T18:11:42.307Z"
     }
   ],
-  "mostRecentDeclarationId": 12715,
+  "mostRecentDeclarationId": 14008,
   "content": [
+    {
+      "declarationId": 14008,
+      "fields": [
+        {
+          "uuid": "6a4b3e2d-c82c-49f8-a1c0-5ad86ddb0d67",
+          "label": "Outro Cargo/Função",
+          "type": "Text",
+          "value": "Secretário de Estado da Cultura"
+        },
+        {
+          "uuid": "d34723dc-dc8f-4515-abc3-eb2a16d58ed1",
+          "label": "Outro Titular",
+          "type": "Text",
+          "value": "ALBERTO FERNANDO DA SILVA SANTOS"
+        },
+        {
+          "uuid": "b8de313d-cc0d-445d-b211-368794d7a2df",
+          "label": "Exercício de funções em regime de exclusividade",
+          "type": "RadioBtn",
+          "value": "1"
+        },
+        {
+          "uuid": "54854c64-5845-40bb-a536-8c03da55420a",
+          "label": "Sexo",
+          "type": "RadioBtn",
+          "value": "M"
+        },
+        {
+          "uuid": "a5bf96eb-8af0-4c05-bb76-a15f57f8490d",
+          "label": "Naturalidade",
+          "type": "Text",
+          "value": "Paço de Sousa"
+        },
+        {
+          "uuid": "25fa81a1-70d2-4fca-8292-4717ba2e8cdb",
+          "label": "Data nascimento",
+          "type": "DatePicker",
+          "value": "1967-03-06T00:00:00"
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826211",
+          "label": "Estado Civil",
+          "type": "Multiselect",
+          "value": 2
+        },
+        {
+          "uuid": "2b75bfd8-392e-49d7-866f-1353a5e765c3",
+          "label": "Concelho",
+          "type": "Text",
+          "value": "PENAFIEL"
+        }
+      ],
+      "lists": [
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 1,
+          "cells": {
+            "col1": "Provedor do Estudante",
+            "col2": "CESPU - Coop. de Ensino Sup Politécnico e Univ",
+            "col3": "Ensino Superior Politécnico e Universitário",
+            "col4": "Gandra - Paredes",
+            "col5": "1",
+            "col6": "2020-03-01T00:00:00Z",
+            "col7": "2025-02-13T00:00:00Z",
+            "col8": "false",
+            "col9": "501577840"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 2,
+          "cells": {
+            "col1": "Administrador não executivo",
+            "col2": "Fundação do Futebol - Liga Portugal",
+            "col3": "Solidariedade",
+            "col4": "Porto",
+            "col5": "0",
+            "col6": "2019-06-30T23:00:00Z",
+            "col7": "2023-06-29T23:00:00Z",
+            "col8": "false",
+            "col9": "514446672"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 3,
+          "cells": {
+            "col1": "Presidente da Assembleia Municipal",
+            "col2": "Município de Penafiel",
+            "col3": "Autarquia local",
+            "col4": "Penafiel",
+            "col5": "1",
+            "col6": "2021-10-12T23:00:00Z",
+            "col7": null,
+            "col8": "false",
+            "col9": "501073663"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 4,
+          "cells": {
+            "col1": "Membro Assembleia Intermunicipal",
+            "col2": "Comunidade Intermunicipal do Tâmega e Sousa",
+            "col3": "Autarquia supramunicipal",
+            "col4": "Penafiel",
+            "col5": "1",
+            "col6": "2022-01-26T00:00:00Z",
+            "col7": null,
+            "col8": "false",
+            "col9": "508889910"
+          }
+        },
+        {
+          "templateUuid": "b1f8c095-fe0c-4bb3-b493-902dc0c31232",
+          "rowIndex": 0,
+          "cells": {
+            "col1": "Direitos de autor",
+            "col2": "Porto Editora, SA",
+            "col3": "Editora",
+            "col4": "Porto",
+            "col5": "2008-02-01T00:00:00Z",
+            "col6": "500221103",
+            "col7": null
+          }
+        },
+        {
+          "templateUuid": "b1f8c095-fe0c-4bb3-b493-902dc0c31232",
+          "rowIndex": 1,
+          "cells": {
+            "col1": "Participação em Festival Literário",
+            "col2": "Booktailors - The Book Company, Unipessoal, Lda",
+            "col3": "Promoção de eventos literários",
+            "col4": "Lisboa",
+            "col5": "2024-11-18T00:00:00Z",
+            "col6": "509811825",
+            "col7": "2024-11-18T00:00:00Z"
+          }
+        },
+        {
+          "templateUuid": "b1f8c095-fe0c-4bb3-b493-902dc0c31232",
+          "rowIndex": 2,
+          "cells": {
+            "col1": "Participação em Festival Literário",
+            "col2": "Cultureprint, CRL",
+            "col3": "Organização de eventos literários",
+            "col4": "Porto",
+            "col5": "2024-06-01T23:00:00Z",
+            "col6": "509841180",
+            "col7": "2024-06-01T23:00:00Z"
+          }
+        },
+        {
+          "templateUuid": "b1f8c095-fe0c-4bb3-b493-902dc0c31232",
+          "rowIndex": 3,
+          "cells": {
+            "col1": "Participação em Festival Literário",
+            "col2": "Moléculas ao Rubro, Artes e Espetáculos, Lda.",
+            "col3": "Organização de eventos literários",
+            "col4": "Vila Nova de Famalicão",
+            "col5": "2024-06-24T23:00:00Z",
+            "col6": "514378565",
+            "col7": "2024-06-24T23:00:00Z"
+          }
+        },
+        {
+          "templateUuid": "b1f8c095-fe0c-4bb3-b493-902dc0c31232",
+          "rowIndex": 4,
+          "cells": {
+            "col1": "Participação em Festival literário",
+            "col2": "Município de Gondomar",
+            "col3": "Município",
+            "col4": "Gondomar",
+            "col5": "2023-03-14T00:00:00Z",
+            "col6": "506848957",
+            "col7": "2023-03-14T00:00:00Z"
+          }
+        },
+        {
+          "templateUuid": "b1f8c095-fe0c-4bb3-b493-902dc0c31232",
+          "rowIndex": 5,
+          "cells": {
+            "col1": "Participação em Festival Literário",
+            "col2": "Município de Mafra",
+            "col3": "Município",
+            "col4": "Mafra",
+            "col5": "2023-11-02T00:00:00Z",
+            "col6": "502177080",
+            "col7": "2023-11-02T00:00:00Z"
+          }
+        },
+        {
+          "templateUuid": "b1f8c095-fe0c-4bb3-b493-902dc0c31232",
+          "rowIndex": 6,
+          "cells": {
+            "col1": "Formação ",
+            "col2": "Ass. Estudo e Defesa do Património Nat. Cultural Mértola",
+            "col3": "Associação",
+            "col4": "Mértola",
+            "col5": "2023-11-25T00:00:00Z",
+            "col6": "501283269",
+            "col7": "2023-12-02T00:00:00Z"
+          }
+        },
+        {
+          "templateUuid": "b1f8c095-fe0c-4bb3-b493-902dc0c31232",
+          "rowIndex": 7,
+          "cells": {
+            "col1": "Direitos de Autor",
+            "col2": "Francisco Manso – Produção de Audiovisuais, Unipessoal Lda,",
+            "col3": "Cinema e audiovisual",
+            "col4": "Lisboa",
+            "col5": "2025-02-07T00:00:00Z",
+            "col6": "507617215",
+            "col7": "2025-07-30T23:00:00Z"
+          }
+        },
+        {
+          "templateUuid": "b1f8c095-fe0c-4bb3-b493-902dc0c31232",
+          "rowIndex": 8,
+          "cells": {
+            "col1": "Curadoria Festival Literário",
+            "col2": "Município de Penafiel",
+            "col3": "Município",
+            "col4": "Penafiel",
+            "col5": "2013-09-30T23:00:00Z",
+            "col6": "501073663",
+            "col7": "2025-02-13T00:00:00Z"
+          }
+        },
+        {
+          "templateUuid": "b1f8c095-fe0c-4bb3-b493-902dc0c31232",
+          "rowIndex": 10,
+          "cells": {
+            "col1": "Direitos de autor",
+            "col2": "Porto Editora, S.A:",
+            "col3": "Edição literária",
+            "col4": "Rua da Restauração, 365, 4099-023 Porto",
+            "col5": "2025-08-15T11:00:00Z",
+            "col6": "500221103",
+            "col7": null,
+            "col8": "false"
+          }
+        },
+        {
+          "templateUuid": "9b58c917-b14c-4eed-9b3c-40c3d99d45da",
+          "rowIndex": 0,
+          "cells": {
+            "col1": "Villa Gallaecia - Mediação Imobiliária, SA",
+            "col2": "Mediação Imobiliária",
+            "col3": "Penafiel",
+            "col4": 100000,
+            "col5": 0.5,
+            "col6": 2,
+            "col7": "514150688",
+            "col8": 2
+          }
+        }
+      ],
+      "hiddenByReason": {
+        "0": 286,
+        "1": 119,
+        "3": 33,
+        "4": 14,
+        "5": 1
+      }
+    },
     {
       "declarationId": 12715,
       "fields": [
@@ -1624,7 +1903,7 @@
   "provenance": {
     "sourceId": "entidade_transparencia",
     "sourceUrl": "https://entidadetransparencia.pt/titularidades/holder-7871/declaracoes",
-    "fetchedAt": "2026-04-22T16:27:25.643Z",
+    "fetchedAt": "2026-07-27T06:14:10.180Z",
     "extractorVersion": "ept-declarations@0.2.0"
   }
 }

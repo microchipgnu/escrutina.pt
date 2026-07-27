@@ -18,6 +18,18 @@
       "deliveryDate": "2026-02-16T15:37:19.467Z"
     },
     {
+      "declarationId": 12950,
+      "natureType": 1,
+      "natureTypeLabel": "Inicial",
+      "year": 2026,
+      "startDate": "2026-01-01T00:00:00.000Z",
+      "endDate": "2027-12-31T15:27:00.000Z",
+      "entity": "HABEVORA Gestão Habitacional, E.E.M.",
+      "board": "Gerência",
+      "role": "Gerente",
+      "deliveryDate": "2026-02-16T15:31:57.577Z"
+    },
+    {
       "declarationId": 7914,
       "natureType": 1,
       "natureTypeLabel": "Inicial",
@@ -116,6 +128,103 @@
             "col7": "2027-12-31T00:00:00Z",
             "col8": null,
             "col9": "507013212"
+          }
+        }
+      ],
+      "hiddenByReason": {
+        "0": 200,
+        "1": 82,
+        "4": 10,
+        "5": 1
+      }
+    },
+    {
+      "declarationId": 12950,
+      "fields": [
+        {
+          "uuid": "d34723dc-dc8f-4515-abc3-eb2a16d58ed1",
+          "label": "Outro Titular",
+          "type": "Text",
+          "value": "Olímpio Manuel Vidigal Galvão"
+        },
+        {
+          "uuid": "b8de313d-cc0d-445d-b211-368794d7a2df",
+          "label": "Exercício de funções em regime de exclusividade",
+          "type": "RadioBtn",
+          "value": "1"
+        },
+        {
+          "uuid": "54854c64-5845-40bb-a536-8c03da55420a",
+          "label": "Sexo",
+          "type": "RadioBtn",
+          "value": "M"
+        },
+        {
+          "uuid": "a5bf96eb-8af0-4c05-bb76-a15f57f8490d",
+          "label": "Naturalidade",
+          "type": "Text",
+          "value": "Nossa Senhora do Bispo Montemor-o-Novo"
+        },
+        {
+          "uuid": "25fa81a1-70d2-4fca-8292-4717ba2e8cdb",
+          "label": "Data nascimento",
+          "type": "DatePicker",
+          "value": "1972-02-09T00:00:00"
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826211",
+          "label": "Estado Civil",
+          "type": "Multiselect",
+          "value": 1
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826212",
+          "label": "Regime de Bens",
+          "type": "Multiselect",
+          "value": 0
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826213",
+          "label": "Nome do cônjuge ou unido/a de facto",
+          "type": "Text",
+          "value": "Teresa Pepe dos Santos Galvão"
+        },
+        {
+          "uuid": "2b75bfd8-392e-49d7-866f-1353a5e765c3",
+          "label": "Concelho",
+          "type": "Text",
+          "value": "Montemor-o-Novo"
+        }
+      ],
+      "lists": [
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 0,
+          "cells": {
+            "col1": "Presidente da Câmara Municipal",
+            "col2": "Câmara Municipal de Montemor-o-Novo",
+            "col3": "Administração Pública Local",
+            "col4": "Largo dos Paços do Concelho, 7050-127 Montemor-o-Novo",
+            "col5": "1",
+            "col6": "2021-10-16T23:00:00Z",
+            "col7": "2025-11-02T00:00:00Z",
+            "col8": null,
+            "col9": "506609553"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 1,
+          "cells": {
+            "col1": "Vereador",
+            "col2": "Câmara Municipal de Montemor-o-Novo",
+            "col3": "Administração Pública Local",
+            "col4": "Largo dos Paços do Concelho, 7050-127 Montemor-o-Novo",
+            "col5": "0",
+            "col6": "2025-11-02T00:00:00Z",
+            "col7": null,
+            "col8": null,
+            "col9": "506609553"
           }
         }
       ],
@@ -256,7 +365,7 @@
   "provenance": {
     "sourceId": "entidade_transparencia",
     "sourceUrl": "https://entidadetransparencia.pt/titularidades/holder-1790/declaracoes",
-    "fetchedAt": "2026-04-22T17:07:48.402Z",
+    "fetchedAt": "2026-07-27T06:31:20.325Z",
     "extractorVersion": "ept-declarations@0.2.0"
   }
 }

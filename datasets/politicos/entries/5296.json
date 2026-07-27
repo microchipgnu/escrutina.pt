@@ -6,6 +6,18 @@
   "oppositionKeys": [],
   "declarations": [
     {
+      "declarationId": 13691,
+      "natureType": 2,
+      "natureTypeLabel": "Substituição",
+      "year": 2026,
+      "startDate": "2024-06-03T10:59:00.000Z",
+      "endDate": null,
+      "entity": "Assembleia da República",
+      "board": "Assembleia da República",
+      "role": "Deputado",
+      "deliveryDate": "2026-04-28T23:25:31.603Z"
+    },
+    {
       "declarationId": 6549,
       "natureType": 32,
       "natureTypeLabel": "ReElection",
@@ -54,8 +66,274 @@
       "deliveryDate": "2024-05-15T12:02:41.723Z"
     }
   ],
-  "mostRecentDeclarationId": 6549,
+  "mostRecentDeclarationId": 13691,
   "content": [
+    {
+      "declarationId": 13691,
+      "fields": [
+        {
+          "uuid": "b8de313d-cc0d-445d-b211-368794d7a2df",
+          "label": "Exercício de funções em regime de exclusividade",
+          "type": "RadioBtn",
+          "value": "0"
+        },
+        {
+          "uuid": "54854c64-5845-40bb-a536-8c03da55420a",
+          "label": "Sexo",
+          "type": "RadioBtn",
+          "value": "M"
+        },
+        {
+          "uuid": "a5bf96eb-8af0-4c05-bb76-a15f57f8490d",
+          "label": "Naturalidade",
+          "type": "Text",
+          "value": "Espinho"
+        },
+        {
+          "uuid": "25fa81a1-70d2-4fca-8292-4717ba2e8cdb",
+          "label": "Data nascimento",
+          "type": "DatePicker",
+          "value": "1983-08-21T00:00:00"
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826211",
+          "label": "Estado Civil",
+          "type": "Multiselect",
+          "value": 5
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826213",
+          "label": "Nome do cônjuge ou unido/a de facto",
+          "type": "Text",
+          "value": "Vanda Noémi Veréb"
+        },
+        {
+          "uuid": "2b75bfd8-392e-49d7-866f-1353a5e765c3",
+          "label": "Concelho",
+          "type": "Text",
+          "value": "Vila Nova de Gaia"
+        }
+      ],
+      "lists": [
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 0,
+          "cells": {
+            "col1": "Diretor Executivo",
+            "col2": "Instituto Mais Liberdade",
+            "col3": "Educação",
+            "col4": "Porto",
+            "col5": "0",
+            "col6": "2021-01-04T12:02:00Z",
+            "col7": "2021-12-16T12:02:00Z",
+            "col8": "false",
+            "col9": "516240366"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 1,
+          "cells": {
+            "col1": "Deputado",
+            "col2": "Assembleia da República",
+            "col3": "Instituição Pública",
+            "col4": "Lisboa",
+            "col5": "1",
+            "col6": "2022-03-29T21:04:00Z",
+            "col7": "2024-03-25T22:04:00Z",
+            "col8": "false",
+            "col9": "600054128"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 2,
+          "cells": {
+            "col1": "Comentador",
+            "col2": "Impresa",
+            "col3": "Comunicação",
+            "col4": "Paço de Arcos",
+            "col5": "1",
+            "col6": "2025-06-04T22:11:00Z",
+            "col7": null,
+            "col8": null,
+            "col9": "501940626"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 3,
+          "cells": {
+            "col1": "Orador",
+            "col2": "Independente",
+            "col3": "Independente",
+            "col4": "Vila Nova de Gaia",
+            "col5": "1",
+            "col6": "2025-06-01T22:12:00Z",
+            "col7": null,
+            "col8": null,
+            "col9": "234347813"
+          }
+        },
+        {
+          "templateUuid": "b1f8c095-fe0c-4bb3-b493-902dc0c31232",
+          "rowIndex": 0,
+          "cells": {
+            "col1": "Educação",
+            "col2": "Universidade do Porto",
+            "col3": "Educação",
+            "col4": "Porto",
+            "col5": "2021-02-01T00:00:00Z",
+            "col6": "501413197",
+            "col7": "2021-07-01T10:40:00Z"
+          }
+        },
+        {
+          "templateUuid": "b1f8c095-fe0c-4bb3-b493-902dc0c31232",
+          "rowIndex": 1,
+          "cells": {
+            "col1": "Educação",
+            "col2": "Universidade Lusófona",
+            "col3": "Educação",
+            "col4": "Porto",
+            "col5": "2021-09-01T10:41:00Z",
+            "col6": "509762905",
+            "col7": "2022-02-01T11:41:00Z"
+          }
+        },
+        {
+          "templateUuid": "b1f8c095-fe0c-4bb3-b493-902dc0c31232",
+          "rowIndex": 2,
+          "cells": {
+            "col1": "Consultoria",
+            "col2": "Fide Partners",
+            "col3": "consultoria",
+            "col4": "Madrid",
+            "col5": "2020-09-01T10:42:00Z",
+            "col6": "B87032090",
+            "col7": "2021-12-31T11:43:00Z"
+          }
+        },
+        {
+          "templateUuid": "b1f8c095-fe0c-4bb3-b493-902dc0c31232",
+          "rowIndex": 3,
+          "cells": {
+            "col1": "Opinião",
+            "col2": "MediaPar",
+            "col3": "Comunicação Social",
+            "col4": "Porto Salvo",
+            "col5": "2022-10-01T10:45:00Z",
+            "col6": "517031558",
+            "col7": "2024-06-01T10:50:00Z",
+            "col8": "false"
+          }
+        },
+        {
+          "templateUuid": "b1f8c095-fe0c-4bb3-b493-902dc0c31232",
+          "rowIndex": 4,
+          "cells": {
+            "col1": "Comentador",
+            "col2": "MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA S.A.",
+            "col3": "Comunicação Social",
+            "col4": "Lisboa",
+            "col5": "2025-03-01T11:50:00Z",
+            "col6": "504615947",
+            "col7": null,
+            "col8": "false"
+          }
+        },
+        {
+          "templateUuid": "b1f8c095-fe0c-4bb3-b493-902dc0c31232",
+          "rowIndex": 5,
+          "cells": {
+            "col1": "Comentador",
+            "col2": "TVI – Televisão Independente, SA",
+            "col3": "Comunicação Social",
+            "col4": "Queluz de Baixo",
+            "col5": "2024-05-01T10:53:00Z",
+            "col6": "502529750",
+            "col7": "2025-01-31T11:53:00Z",
+            "col8": "false"
+          }
+        },
+        {
+          "templateUuid": "b1f8c095-fe0c-4bb3-b493-902dc0c31232",
+          "rowIndex": 6,
+          "cells": {
+            "col1": "Comentador",
+            "col2": "SIC -SOCIEDADE INDEPENDENTE DE COMUNICAÇÃO, S.A.",
+            "col3": "Comunicação Social",
+            "col4": "Paço de Arcos",
+            "col5": "2025-06-01T10:54:00Z",
+            "col6": "501940626",
+            "col7": null,
+            "col8": "false"
+          }
+        },
+        {
+          "templateUuid": "b1f8c095-fe0c-4bb3-b493-902dc0c31232",
+          "rowIndex": 7,
+          "cells": {
+            "col1": "Conferências",
+            "col2": "PORTA DA FRENTE SOC DE MEDIAÇÃO IMOBILIARIA",
+            "col3": "Imobiliário",
+            "col4": "Cascais",
+            "col5": "2025-10-23T22:17:00Z",
+            "col6": "503552704",
+            "col7": "2026-04-22T22:18:00Z",
+            "col8": "false"
+          }
+        },
+        {
+          "templateUuid": "b1f8c095-fe0c-4bb3-b493-902dc0c31232",
+          "rowIndex": 8,
+          "cells": {
+            "col1": "Conferências",
+            "col2": "VITAS PORTUGAL, UNIPESSOAL LDA",
+            "col3": "Agricultura",
+            "col4": "Lisboa",
+            "col5": "2025-10-06T22:20:00Z",
+            "col6": "503274976",
+            "col7": "2025-10-06T22:20:00Z",
+            "col8": "false"
+          }
+        },
+        {
+          "templateUuid": "b1f8c095-fe0c-4bb3-b493-902dc0c31232",
+          "rowIndex": 9,
+          "cells": {
+            "col1": "Conferências",
+            "col2": "DIVINECHARM MEDIAÇÃO IMOBILIARIA LDA",
+            "col3": "Imobiliário",
+            "col4": "Torres Vedras",
+            "col5": "2026-01-15T23:22:00Z",
+            "col6": "514680911",
+            "col7": "2026-01-15T23:22:00Z",
+            "col8": "false"
+          }
+        },
+        {
+          "templateUuid": "b1f8c095-fe0c-4bb3-b493-902dc0c31232",
+          "rowIndex": 10,
+          "cells": {
+            "col1": "Conferências",
+            "col2": "3OLOGIA PARTNERS LDA",
+            "col3": "Eventos",
+            "col4": "Lisboa",
+            "col5": "2026-02-02T23:24:00Z",
+            "col6": "518157296",
+            "col7": "2026-02-02T23:24:00Z",
+            "col8": "false"
+          }
+        }
+      ],
+      "hiddenByReason": {
+        "0": 241,
+        "1": 134,
+        "4": 12,
+        "5": 1
+      }
+    },
     {
       "declarationId": 6549,
       "fields": [
@@ -635,7 +913,7 @@
   "provenance": {
     "sourceId": "entidade_transparencia",
     "sourceUrl": "https://entidadetransparencia.pt/titularidades/holder-5296/declaracoes",
-    "fetchedAt": "2026-04-22T16:13:06.959Z",
+    "fetchedAt": "2026-07-27T06:18:34.829Z",
     "extractorVersion": "ept-declarations@0.2.0"
   }
 }

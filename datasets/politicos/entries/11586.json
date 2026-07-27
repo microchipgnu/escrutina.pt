@@ -1,0 +1,84 @@
+{
+  "schemaVersion": 1,
+  "holderId": 11586,
+  "name": "Ângela Maria Cabral Teles",
+  "nif": "270458476",
+  "oppositionKeys": [],
+  "declarations": [
+    {
+      "declarationId": 12366,
+      "natureType": 1,
+      "natureTypeLabel": "Inicial",
+      "year": 2026,
+      "startDate": "2025-10-23T19:23:00.000Z",
+      "endDate": null,
+      "entity": "Junta de Freguesia de Meios",
+      "board": "Junta de Freguesia",
+      "role": "Presidente",
+      "deliveryDate": "2026-01-15T20:26:38.590Z"
+    }
+  ],
+  "mostRecentDeclarationId": 12366,
+  "content": [
+    {
+      "declarationId": 12366,
+      "fields": [
+        {
+          "uuid": "d34723dc-dc8f-4515-abc3-eb2a16d58ed1",
+          "label": "Outro Titular",
+          "type": "Text",
+          "value": "ANGELA MARIA CABRAL TELES"
+        },
+        {
+          "uuid": "b8de313d-cc0d-445d-b211-368794d7a2df",
+          "label": "Exercício de funções em regime de exclusividade",
+          "type": "RadioBtn",
+          "value": "0"
+        },
+        {
+          "uuid": "54854c64-5845-40bb-a536-8c03da55420a",
+          "label": "Sexo",
+          "type": "RadioBtn",
+          "value": "F"
+        },
+        {
+          "uuid": "a5bf96eb-8af0-4c05-bb76-a15f57f8490d",
+          "label": "Naturalidade",
+          "type": "Text",
+          "value": "portuguesa"
+        },
+        {
+          "uuid": "25fa81a1-70d2-4fca-8292-4717ba2e8cdb",
+          "label": "Data nascimento",
+          "type": "DatePicker",
+          "value": "1994-01-03T00:00:00"
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826211",
+          "label": "Estado Civil",
+          "type": "Multiselect",
+          "value": 0
+        },
+        {
+          "uuid": "2b75bfd8-392e-49d7-866f-1353a5e765c3",
+          "label": "Concelho",
+          "type": "Text",
+          "value": "GUARDA"
+        }
+      ],
+      "lists": [],
+      "hiddenByReason": {
+        "0": 200,
+        "1": 82,
+        "4": 10,
+        "5": 1
+      }
+    }
+  ],
+  "provenance": {
+    "sourceId": "entidade_transparencia",
+    "sourceUrl": "https://entidadetransparencia.pt/titularidades/holder-11586/declaracoes",
+    "fetchedAt": "2026-07-27T06:16:07.191Z",
+    "extractorVersion": "ept-declarations@0.2.0"
+  }
+}

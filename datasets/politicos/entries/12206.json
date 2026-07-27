@@ -1,0 +1,172 @@
+{
+  "schemaVersion": 1,
+  "holderId": 12206,
+  "name": "Susana Margarida dos Santos Ramos",
+  "nif": "217117775",
+  "oppositionKeys": [],
+  "declarations": [
+    {
+      "declarationId": 14130,
+      "natureType": 8,
+      "natureTypeLabel": "Final",
+      "year": 2026,
+      "startDate": "2017-03-13T16:42:00.000Z",
+      "endDate": "2023-05-27T15:43:00.000Z",
+      "entity": "Unidade Nacional de Gestão do Mecanismo Financeiro do Espaço Económico Europeu 2014-2021",
+      "board": "Coordenador",
+      "role": "Coordenador",
+      "deliveryDate": "2026-06-23T16:45:07.967Z"
+    }
+  ],
+  "mostRecentDeclarationId": 14130,
+  "content": [
+    {
+      "declarationId": 14130,
+      "fields": [
+        {
+          "uuid": "22cdd43f-aebd-43c1-8b47-0eafedb644c8",
+          "label": "Outro Órgão",
+          "type": "Text",
+          "value": "Coordenação"
+        },
+        {
+          "uuid": "c83b94a9-5d7a-4061-a001-0c3522d2e533",
+          "label": "Outra Entidade",
+          "type": "Text",
+          "value": "Unidade Nacional de Gestão do Mecanismo Financeiro do espaço Económico Europeu"
+        },
+        {
+          "uuid": "d34723dc-dc8f-4515-abc3-eb2a16d58ed1",
+          "label": "Outro Titular",
+          "type": "Text",
+          "value": "Susana Margarida dos Santos Ramos"
+        },
+        {
+          "uuid": "b8de313d-cc0d-445d-b211-368794d7a2df",
+          "label": "Exercício de funções em regime de exclusividade",
+          "type": "RadioBtn",
+          "value": "1"
+        },
+        {
+          "uuid": "54854c64-5845-40bb-a536-8c03da55420a",
+          "label": "Sexo",
+          "type": "RadioBtn",
+          "value": "F"
+        },
+        {
+          "uuid": "a5bf96eb-8af0-4c05-bb76-a15f57f8490d",
+          "label": "Naturalidade",
+          "type": "Text",
+          "value": "Queluz"
+        },
+        {
+          "uuid": "25fa81a1-70d2-4fca-8292-4717ba2e8cdb",
+          "label": "Data nascimento",
+          "type": "DatePicker",
+          "value": "1977-09-15T00:00:00"
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826211",
+          "label": "Estado Civil",
+          "type": "Multiselect",
+          "value": 1
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826212",
+          "label": "Regime de Bens",
+          "type": "Multiselect",
+          "value": 0
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826213",
+          "label": "Nome do cônjuge ou unido/a de facto",
+          "type": "Text",
+          "value": "José Duarte Piteira Rica Silvestre Cordeiro"
+        },
+        {
+          "uuid": "2b75bfd8-392e-49d7-866f-1353a5e765c3",
+          "label": "Concelho",
+          "type": "Text",
+          "value": "Lisboa"
+        }
+      ],
+      "lists": [
+        {
+          "templateUuid": "70fdd906-58d5-4682-967d-90ae90805436",
+          "rowIndex": 0,
+          "cells": {
+            "col4": 0.4,
+            "col17": null,
+            "col18": null,
+            "col19": null
+          }
+        },
+        {
+          "templateUuid": "70fdd906-58d5-4682-967d-90ae90805436",
+          "rowIndex": 1,
+          "cells": {
+            "col4": 0.225,
+            "col17": null,
+            "col18": null,
+            "col19": null
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 0,
+          "cells": {
+            "col1": "Gestora de Projetos Especiais",
+            "col2": "Ismaco",
+            "col3": "Gestão de Projetos/Prestação de Serviços",
+            "col4": "Lisboa",
+            "col5": "1",
+            "col6": "2023-06-01T15:35:00Z",
+            "col7": null,
+            "col8": null,
+            "col9": "514291303"
+          }
+        },
+        {
+          "templateUuid": "9b58c917-b14c-4eed-9b3c-40c3d99d45da",
+          "rowIndex": 0,
+          "cells": {
+            "col1": "Racord",
+            "col2": "Consultoria",
+            "col3": "Lisboa",
+            "col4": 200000,
+            "col5": 0.4,
+            "col6": 2,
+            "col7": "518120910",
+            "col8": 2
+          }
+        },
+        {
+          "templateUuid": "9b58c917-b14c-4eed-9b3c-40c3d99d45da",
+          "rowIndex": 1,
+          "cells": {
+            "col1": "Shiftify",
+            "col2": "Consultoria",
+            "col3": "Lisboa",
+            "col4": 1125000,
+            "col5": 0.225,
+            "col6": 2,
+            "col7": "518231690",
+            "col8": 2
+          }
+        }
+      ],
+      "hiddenByReason": {
+        "0": 220,
+        "1": 97,
+        "4": 12,
+        "5": 2
+      }
+    }
+  ],
+  "provenance": {
+    "sourceId": "entidade_transparencia",
+    "sourceUrl": "https://entidadetransparencia.pt/titularidades/holder-12206/declaracoes",
+    "fetchedAt": "2026-07-27T06:35:43.640Z",
+    "extractorVersion": "ept-declarations@0.2.0"
+  }
+}

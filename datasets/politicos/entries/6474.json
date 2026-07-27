@@ -6,6 +6,30 @@
   "oppositionKeys": [],
   "declarations": [
     {
+      "declarationId": 13486,
+      "natureType": 1,
+      "natureTypeLabel": "Inicial",
+      "year": 2026,
+      "startDate": "2025-11-17T12:41:00.000Z",
+      "endDate": null,
+      "entity": "Universidade de Lisboa",
+      "board": "Reitor",
+      "role": "Vice-Reitora",
+      "deliveryDate": "2026-04-07T11:05:04.927Z"
+    },
+    {
+      "declarationId": 13485,
+      "natureType": 4,
+      "natureTypeLabel": "Cessação",
+      "year": 2026,
+      "startDate": "2024-07-22T11:41:00.000Z",
+      "endDate": "2025-11-17T11:49:00.000Z",
+      "entity": "Instituto de Gestão Financeira da Educação, I.P.",
+      "board": "Conselho Diretivo",
+      "role": "Presidente",
+      "deliveryDate": "2026-04-07T10:47:47.420Z"
+    },
+    {
       "declarationId": 2538,
       "natureType": 1,
       "natureTypeLabel": "Inicial",
@@ -18,8 +42,209 @@
       "deliveryDate": "2024-09-16T14:22:25.997Z"
     }
   ],
-  "mostRecentDeclarationId": 2538,
+  "mostRecentDeclarationId": 13486,
   "content": [
+    {
+      "declarationId": 13486,
+      "fields": [
+        {
+          "uuid": "22cdd43f-aebd-43c1-8b47-0eafedb644c8",
+          "label": "Outro Órgão",
+          "type": "Text",
+          "value": "Reitoria"
+        },
+        {
+          "uuid": "c83b94a9-5d7a-4061-a001-0c3522d2e533",
+          "label": "Outra Entidade",
+          "type": "Text",
+          "value": "Universidade de Lisboa"
+        },
+        {
+          "uuid": "6a4b3e2d-c82c-49f8-a1c0-5ad86ddb0d67",
+          "label": "Outro Cargo/Função",
+          "type": "Text",
+          "value": "Vice-Reitora"
+        },
+        {
+          "uuid": "b8de313d-cc0d-445d-b211-368794d7a2df",
+          "label": "Exercício de funções em regime de exclusividade",
+          "type": "RadioBtn",
+          "value": "1"
+        },
+        {
+          "uuid": "54854c64-5845-40bb-a536-8c03da55420a",
+          "label": "Sexo",
+          "type": "RadioBtn",
+          "value": "F"
+        },
+        {
+          "uuid": "a5bf96eb-8af0-4c05-bb76-a15f57f8490d",
+          "label": "Naturalidade",
+          "type": "Text",
+          "value": "Portuguesa"
+        },
+        {
+          "uuid": "25fa81a1-70d2-4fca-8292-4717ba2e8cdb",
+          "label": "Data nascimento",
+          "type": "DatePicker",
+          "value": "1963-07-28T00:00:00"
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826211",
+          "label": "Estado Civil",
+          "type": "Multiselect",
+          "value": 1
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826212",
+          "label": "Regime de Bens",
+          "type": "Multiselect",
+          "value": 0
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826213",
+          "label": "Nome do cônjuge ou unido/a de facto",
+          "type": "Text",
+          "value": "João Carlos Lopes Rebelo"
+        },
+        {
+          "uuid": "2b75bfd8-392e-49d7-866f-1353a5e765c3",
+          "label": "Concelho",
+          "type": "Text",
+          "value": "Amadora"
+        }
+      ],
+      "lists": [
+        {
+          "templateUuid": "70fdd906-58d5-4682-967d-90ae90805436",
+          "rowIndex": 0,
+          "cells": {
+            "col4": 0.5,
+            "col17": null
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 0,
+          "cells": {
+            "col1": "Professora",
+            "col2": "ISCSP-ULisboa",
+            "col3": "Ensino Superior",
+            "col4": "Lisboa",
+            "col5": "1",
+            "col6": "2011-12-02T00:00:00Z",
+            "col7": null,
+            "col8": "false",
+            "col9": "600019152"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 1,
+          "cells": {
+            "col1": "Presidente",
+            "col2": "Instituto de Gestão financeira da Educação",
+            "col3": "Educação",
+            "col4": "Avenida 24 de Julho n.º 134 3.º/5.º andar, 1399-029 Lisboa",
+            "col5": "1",
+            "col6": "2024-07-22T10:01:00Z",
+            "col7": "2025-11-16T11:01:00Z",
+            "col8": null,
+            "col9": "600086631"
+          }
+        }
+      ],
+      "hiddenByReason": {
+        "0": 218,
+        "1": 87,
+        "4": 12,
+        "5": 1
+      }
+    },
+    {
+      "declarationId": 13485,
+      "fields": [
+        {
+          "uuid": "b8de313d-cc0d-445d-b211-368794d7a2df",
+          "label": "Exercício de funções em regime de exclusividade",
+          "type": "RadioBtn",
+          "value": "1"
+        },
+        {
+          "uuid": "54854c64-5845-40bb-a536-8c03da55420a",
+          "label": "Sexo",
+          "type": "RadioBtn",
+          "value": "F"
+        },
+        {
+          "uuid": "a5bf96eb-8af0-4c05-bb76-a15f57f8490d",
+          "label": "Naturalidade",
+          "type": "Text",
+          "value": "Portuguesa"
+        },
+        {
+          "uuid": "25fa81a1-70d2-4fca-8292-4717ba2e8cdb",
+          "label": "Data nascimento",
+          "type": "DatePicker",
+          "value": "1963-07-28T00:00:00"
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826211",
+          "label": "Estado Civil",
+          "type": "Multiselect",
+          "value": 1
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826212",
+          "label": "Regime de Bens",
+          "type": "Multiselect",
+          "value": 0
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826213",
+          "label": "Nome do cônjuge ou unido/a de facto",
+          "type": "Text",
+          "value": "João Carlos Lopes Rebelo"
+        },
+        {
+          "uuid": "2b75bfd8-392e-49d7-866f-1353a5e765c3",
+          "label": "Concelho",
+          "type": "Text",
+          "value": "Amadora"
+        }
+      ],
+      "lists": [
+        {
+          "templateUuid": "70fdd906-58d5-4682-967d-90ae90805436",
+          "rowIndex": 0,
+          "cells": {
+            "col4": 0.5,
+            "col17": null
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 0,
+          "cells": {
+            "col1": "Professora",
+            "col2": "ISCSP-ULisboa",
+            "col3": "Ensino Superior",
+            "col4": "Lisboa",
+            "col5": "1",
+            "col6": "2011-12-02T00:00:00Z",
+            "col7": null,
+            "col8": "false",
+            "col9": "600019152"
+          }
+        }
+      ],
+      "hiddenByReason": {
+        "0": 218,
+        "1": 87,
+        "4": 12,
+        "5": 1
+      }
+    },
     {
       "declarationId": 2538,
       "fields": [
@@ -108,7 +333,7 @@
   "provenance": {
     "sourceId": "entidade_transparencia",
     "sourceUrl": "https://entidadetransparencia.pt/titularidades/holder-6474/declaracoes",
-    "fetchedAt": "2026-04-22T16:43:08.672Z",
+    "fetchedAt": "2026-07-27T06:20:45.612Z",
     "extractorVersion": "ept-declarations@0.2.0"
   }
 }

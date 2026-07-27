@@ -1,0 +1,130 @@
+{
+  "schemaVersion": 1,
+  "holderId": 11737,
+  "name": "Nuno Miguel da Costa Araújo",
+  "nif": "218889445",
+  "oppositionKeys": [],
+  "declarations": [
+    {
+      "declarationId": 13268,
+      "natureType": 1,
+      "natureTypeLabel": "Inicial",
+      "year": 2026,
+      "startDate": "2026-02-01T13:43:00.000Z",
+      "endDate": null,
+      "entity": "AMBISOUSA - Empresa Intermunicipal de Tratamento e Gestão de Resíduos Sólidos, E.I.M.",
+      "board": "Conselho de Administração",
+      "role": "Vogal",
+      "deliveryDate": "2026-03-13T18:25:25.133Z"
+    }
+  ],
+  "mostRecentDeclarationId": 13268,
+  "content": [
+    {
+      "declarationId": 13268,
+      "fields": [
+        {
+          "uuid": "d34723dc-dc8f-4515-abc3-eb2a16d58ed1",
+          "label": "Outro Titular",
+          "type": "Text",
+          "value": "Nuno Miguel da Costa Araújo"
+        },
+        {
+          "uuid": "b8de313d-cc0d-445d-b211-368794d7a2df",
+          "label": "Exercício de funções em regime de exclusividade",
+          "type": "RadioBtn",
+          "value": "0"
+        },
+        {
+          "uuid": "54854c64-5845-40bb-a536-8c03da55420a",
+          "label": "Sexo",
+          "type": "RadioBtn",
+          "value": "M"
+        },
+        {
+          "uuid": "a5bf96eb-8af0-4c05-bb76-a15f57f8490d",
+          "label": "Naturalidade",
+          "type": "Text",
+          "value": "Sé-Porto"
+        },
+        {
+          "uuid": "25fa81a1-70d2-4fca-8292-4717ba2e8cdb",
+          "label": "Data nascimento",
+          "type": "DatePicker",
+          "value": "1978-01-01T00:00:00"
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826211",
+          "label": "Estado Civil",
+          "type": "Multiselect",
+          "value": 2
+        },
+        {
+          "uuid": "2b75bfd8-392e-49d7-866f-1353a5e765c3",
+          "label": "Concelho",
+          "type": "Text",
+          "value": "Penafiel"
+        }
+      ],
+      "lists": [
+        {
+          "templateUuid": "70fdd906-58d5-4682-967d-90ae90805436",
+          "rowIndex": 0,
+          "cells": {
+            "col4": 0.7,
+            "col17": null,
+            "col18": null,
+            "col19": null
+          }
+        },
+        {
+          "templateUuid": "70fdd906-58d5-4682-967d-90ae90805436",
+          "rowIndex": 1,
+          "cells": {
+            "col4": 0.33,
+            "col17": null,
+            "col18": null,
+            "col19": null
+          }
+        },
+        {
+          "templateUuid": "70fdd906-58d5-4682-967d-90ae90805436",
+          "rowIndex": 2,
+          "cells": {
+            "col4": 0.25,
+            "col17": null,
+            "col18": null,
+            "col19": null
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 0,
+          "cells": {
+            "col1": "Presidente da Fedederação Distrital do Porto",
+            "col2": "Partido Socialista",
+            "col3": "Politica",
+            "col4": "Lisboa - Largo do Rato",
+            "col5": "0",
+            "col6": "2024-10-01T17:22:00Z",
+            "col7": null,
+            "col8": null,
+            "col9": "501312188"
+          }
+        }
+      ],
+      "hiddenByReason": {
+        "0": 325,
+        "1": 227,
+        "4": 15,
+        "5": 3
+      }
+    }
+  ],
+  "provenance": {
+    "sourceId": "entidade_transparencia",
+    "sourceUrl": "https://entidadetransparencia.pt/titularidades/holder-11737/declaracoes",
+    "fetchedAt": "2026-07-27T06:31:02.184Z",
+    "extractorVersion": "ept-declarations@0.2.0"
+  }
+}

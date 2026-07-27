@@ -1,0 +1,129 @@
+{
+  "schemaVersion": 1,
+  "holderId": 9281,
+  "name": "José Carlos Tentugal Valente",
+  "nif": "115045147",
+  "oppositionKeys": [],
+  "declarations": [
+    {
+      "declarationId": 12207,
+      "natureType": 1,
+      "natureTypeLabel": "Inicial",
+      "year": 2026,
+      "startDate": "2025-11-17T16:12:00.000Z",
+      "endDate": null,
+      "entity": "Águas de Gaia, EM, S.A.",
+      "board": "Conselho de Administração",
+      "role": "Vogal não executivo",
+      "deliveryDate": "2026-01-11T16:55:33.960Z"
+    }
+  ],
+  "mostRecentDeclarationId": 12207,
+  "content": [
+    {
+      "declarationId": 12207,
+      "fields": [
+        {
+          "uuid": "d34723dc-dc8f-4515-abc3-eb2a16d58ed1",
+          "label": "Outro Titular",
+          "type": "Text",
+          "value": "José Carlos Tentúgal Valente"
+        },
+        {
+          "uuid": "b8de313d-cc0d-445d-b211-368794d7a2df",
+          "label": "Exercício de funções em regime de exclusividade",
+          "type": "RadioBtn",
+          "value": "0"
+        },
+        {
+          "uuid": "54854c64-5845-40bb-a536-8c03da55420a",
+          "label": "Sexo",
+          "type": "RadioBtn",
+          "value": "M"
+        },
+        {
+          "uuid": "a5bf96eb-8af0-4c05-bb76-a15f57f8490d",
+          "label": "Naturalidade",
+          "type": "Text",
+          "value": "Bonfim-Porto"
+        },
+        {
+          "uuid": "25fa81a1-70d2-4fca-8292-4717ba2e8cdb",
+          "label": "Data nascimento",
+          "type": "DatePicker",
+          "value": "1952-08-03T00:00:00"
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826211",
+          "label": "Estado Civil",
+          "type": "Multiselect",
+          "value": 1
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826212",
+          "label": "Regime de Bens",
+          "type": "Multiselect",
+          "value": 2
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826213",
+          "label": "Nome do cônjuge ou unido/a de facto",
+          "type": "Text",
+          "value": "Maria Madalena Pacheco dos Santos Costa"
+        },
+        {
+          "uuid": "2b75bfd8-392e-49d7-866f-1353a5e765c3",
+          "label": "Concelho",
+          "type": "Text",
+          "value": "Porto"
+        }
+      ],
+      "lists": [
+        {
+          "templateUuid": "70fdd906-58d5-4682-967d-90ae90805436",
+          "rowIndex": 0,
+          "cells": {
+            "col4": 0.1,
+            "col17": null,
+            "col18": null,
+            "col19": null
+          }
+        },
+        {
+          "templateUuid": "70fdd906-58d5-4682-967d-90ae90805436",
+          "rowIndex": 1,
+          "cells": {
+            "col4": 0.45,
+            "col17": null,
+            "col18": null,
+            "col19": null
+          }
+        },
+        {
+          "templateUuid": "fd85f91f-2803-41bc-b315-ede3a4a66d4e",
+          "rowIndex": 0,
+          "cells": {
+            "col1": 1,
+            "col2": "2025-03-04T16:19:00Z",
+            "col3": null,
+            "col4": "Conselho Fiscal da APESB- Associação Portuguesa de Engenharia Sanitária e Ambiental",
+            "col5": "Participação em conselhos consultivos, comissões de fiscalização ou outros organismos colegiais, quando previstos na lei ou no exercício de fiscalização e controlo de dinheiros públicos",
+            "col6": "false"
+          }
+        }
+      ],
+      "hiddenByReason": {
+        "0": 249,
+        "1": 107,
+        "4": 12,
+        "5": 2
+      }
+    }
+  ],
+  "provenance": {
+    "sourceId": "entidade_transparencia",
+    "sourceUrl": "https://entidadetransparencia.pt/titularidades/holder-9281/declaracoes",
+    "fetchedAt": "2026-07-27T06:25:20.303Z",
+    "extractorVersion": "ept-declarations@0.2.0"
+  }
+}

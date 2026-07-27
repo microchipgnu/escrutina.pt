@@ -6,6 +6,30 @@
   "oppositionKeys": [],
   "declarations": [
     {
+      "declarationId": 13879,
+      "natureType": 2,
+      "natureTypeLabel": "Substituição",
+      "year": 2026,
+      "startDate": "2025-10-11T23:00:00.000Z",
+      "endDate": null,
+      "entity": "Câmara Municipal de Lisboa",
+      "board": "Câmara Municipal",
+      "role": "Presidente da Câmara Municipal",
+      "deliveryDate": "2026-05-18T15:34:31.950Z"
+    },
+    {
+      "declarationId": 13878,
+      "natureType": 32,
+      "natureTypeLabel": "ReElection",
+      "year": 2026,
+      "startDate": "2026-04-16T23:00:00.000Z",
+      "endDate": null,
+      "entity": "Conselho de Estado",
+      "board": "Conselho de Estado",
+      "role": "Membro do Conselho de Estado",
+      "deliveryDate": "2026-05-18T15:34:03.657Z"
+    },
+    {
       "declarationId": 9780,
       "natureType": 32,
       "natureTypeLabel": "ReElection",
@@ -54,8 +78,520 @@
       "deliveryDate": "2024-12-02T13:01:14.463Z"
     }
   ],
-  "mostRecentDeclarationId": 9780,
+  "mostRecentDeclarationId": 13879,
   "content": [
+    {
+      "declarationId": 13879,
+      "fields": [
+        {
+          "uuid": "b8de313d-cc0d-445d-b211-368794d7a2df",
+          "label": "Exercício de funções em regime de exclusividade",
+          "type": "RadioBtn",
+          "value": "1"
+        },
+        {
+          "uuid": "54854c64-5845-40bb-a536-8c03da55420a",
+          "label": "Sexo",
+          "type": "RadioBtn",
+          "value": "M"
+        },
+        {
+          "uuid": "a5bf96eb-8af0-4c05-bb76-a15f57f8490d",
+          "label": "Naturalidade",
+          "type": "Text",
+          "value": "Beja"
+        },
+        {
+          "uuid": "25fa81a1-70d2-4fca-8292-4717ba2e8cdb",
+          "label": "Data nascimento",
+          "type": "DatePicker",
+          "value": "1970-08-10T00:00:00"
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826211",
+          "label": "Estado Civil",
+          "type": "Multiselect",
+          "value": 1
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826212",
+          "label": "Regime de Bens",
+          "type": "Multiselect",
+          "value": 1
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826213",
+          "label": "Nome do cônjuge ou unido/a de facto",
+          "type": "Text",
+          "value": "Celine Dora Judith Abecassis Moedas"
+        },
+        {
+          "uuid": "2b75bfd8-392e-49d7-866f-1353a5e765c3",
+          "label": "Concelho",
+          "type": "Text",
+          "value": "Lisboa"
+        }
+      ],
+      "lists": [
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 0,
+          "cells": {
+            "col1": "Presidente da Mesa da Assembleia Geral (inerência)",
+            "col2": "Lisboa E-Nova - Agência de Energia e Ambiente de Lisboa",
+            "col3": "Ambiente e Energia",
+            "col4": "Lisboa",
+            "col5": "0",
+            "col6": "2021-10-17T23:00:00Z",
+            "col7": null,
+            "col8": "false",
+            "col9": "504194569"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 1,
+          "cells": {
+            "col1": "Presidente da Direção (inerência)",
+            "col2": "Associação Turismo de Lisboa",
+            "col3": "Turismo",
+            "col4": "Lisboa",
+            "col5": "0",
+            "col6": "2021-10-17T23:00:00Z",
+            "col7": null,
+            "col8": "false",
+            "col9": "501880160"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 2,
+          "cells": {
+            "col1": "Presidente da Mesa do Congresso Nacional",
+            "col2": "Associação Nacional de Municípios Portugueses",
+            "col3": "Autárquica",
+            "col4": "Coimbra",
+            "col5": "0",
+            "col6": "2021-12-11T00:00:00Z",
+            "col7": "2025-12-13T00:00:00Z",
+            "col8": "false",
+            "col9": "501627413"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 3,
+          "cells": {
+            "col1": "Representante na Assembleia Geral",
+            "col2": "Águas do Tejo Atlântico SA",
+            "col3": "Tratamento de águas residuais",
+            "col4": "Lisboa",
+            "col5": "0",
+            "col6": "2021-10-17T23:00:00Z",
+            "col7": null,
+            "col8": "false",
+            "col9": "514387130"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 4,
+          "cells": {
+            "col1": "Representante na Assembleia Geral",
+            "col2": "ValorSul - Valorização e Tratamento de Resíduos Sólidos ",
+            "col3": "Tratamento de resíduos",
+            "col4": "Lisboa",
+            "col5": "0",
+            "col6": "2021-10-17T23:00:00Z",
+            "col7": null,
+            "col8": "false",
+            "col9": "509479600"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 5,
+          "cells": {
+            "col1": "Membro do Conselho de Escola",
+            "col2": "Instituto Superior Técnico",
+            "col3": "Ensino Superior",
+            "col4": "Lisboa",
+            "col5": "0",
+            "col6": "2021-01-01T00:00:00Z",
+            "col7": null,
+            "col8": "false",
+            "col9": "501507930"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 6,
+          "cells": {
+            "col1": "Vice-Presidente",
+            "col2": "Comissão Europeia",
+            "col3": "Conselho Consultivo para a Habitação",
+            "col4": "Bruxelas",
+            "col5": "0",
+            "col6": "2025-06-29T23:00:00Z",
+            "col7": null,
+            "col8": null,
+            "col9": "0"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 7,
+          "cells": {
+            "col1": "Atividade de Criação Artística e Literária",
+            "col2": "Profissional liberal em Prática Individual",
+            "col3": "Criação Artística e Literária",
+            "col4": "Lisboa",
+            "col5": "1",
+            "col6": "2025-11-24T00:00:00Z",
+            "col7": null,
+            "col8": null,
+            "col9": "207335117"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 8,
+          "cells": {
+            "col1": "Presidente ",
+            "col2": "Área Metropolitana de Lisboa",
+            "col3": "Autárquica",
+            "col4": "Lisboa",
+            "col5": "0",
+            "col6": "2025-11-20T00:00:00Z",
+            "col7": null,
+            "col8": null,
+            "col9": "502826126"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 9,
+          "cells": {
+            "col1": "Chefe da Delegação Portuguesa",
+            "col2": "Comité das Regiões",
+            "col3": "Comité das Regiões",
+            "col4": "Bruxelas",
+            "col5": "0",
+            "col6": "2026-05-05T23:00:00Z",
+            "col7": null,
+            "col8": null,
+            "col9": "0"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 10,
+          "cells": {
+            "col1": "Vice-Presidente do PPE",
+            "col2": "Comité das Regiões",
+            "col3": "Comité das Regiões",
+            "col4": "Bruxelas",
+            "col5": "0",
+            "col6": "2026-05-05T23:00:00Z",
+            "col7": null,
+            "col8": null,
+            "col9": "0"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 11,
+          "cells": {
+            "col1": "Vice-Presidente ",
+            "col2": "Comité das Regiões",
+            "col3": "Comité das Regiões",
+            "col4": "Bruxelas",
+            "col5": "0",
+            "col6": "2026-05-06T23:00:00Z",
+            "col7": null,
+            "col8": null,
+            "col9": "0"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 12,
+          "cells": {
+            "col1": "Rubrica de Autor",
+            "col2": "Media Livre",
+            "col3": "Meio de comunicação social",
+            "col4": "Lisboa",
+            "col5": "1",
+            "col6": "2026-04-21T23:00:00Z",
+            "col7": null,
+            "col8": null,
+            "col9": "502801034"
+          }
+        }
+      ],
+      "hiddenByReason": {
+        "0": 270,
+        "1": 138,
+        "4": 10,
+        "5": 1
+      }
+    },
+    {
+      "declarationId": 13878,
+      "fields": [
+        {
+          "uuid": "b8de313d-cc0d-445d-b211-368794d7a2df",
+          "label": "Exercício de funções em regime de exclusividade",
+          "type": "RadioBtn",
+          "value": "0"
+        },
+        {
+          "uuid": "54854c64-5845-40bb-a536-8c03da55420a",
+          "label": "Sexo",
+          "type": "RadioBtn",
+          "value": "M"
+        },
+        {
+          "uuid": "a5bf96eb-8af0-4c05-bb76-a15f57f8490d",
+          "label": "Naturalidade",
+          "type": "Text",
+          "value": "Beja"
+        },
+        {
+          "uuid": "25fa81a1-70d2-4fca-8292-4717ba2e8cdb",
+          "label": "Data nascimento",
+          "type": "DatePicker",
+          "value": "1970-08-10T00:00:00"
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826211",
+          "label": "Estado Civil",
+          "type": "Multiselect",
+          "value": 1
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826212",
+          "label": "Regime de Bens",
+          "type": "Multiselect",
+          "value": 1
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826213",
+          "label": "Nome do cônjuge ou unido/a de facto",
+          "type": "Text",
+          "value": "Celine Dora Judith Abecassis Moedas"
+        },
+        {
+          "uuid": "2b75bfd8-392e-49d7-866f-1353a5e765c3",
+          "label": "Concelho",
+          "type": "Text",
+          "value": "Lisboa"
+        }
+      ],
+      "lists": [
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 0,
+          "cells": {
+            "col1": "Presidente da Mesa da Assembleia Geral (inerência)",
+            "col2": "Lisboa E-Nova - Agência de Energia e Ambiente de Lisboa",
+            "col3": "Ambiente e Energia",
+            "col4": "Lisboa",
+            "col5": "0",
+            "col6": "2021-10-17T23:00:00Z",
+            "col7": null,
+            "col8": "false",
+            "col9": "504194569"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 1,
+          "cells": {
+            "col1": "Presidente da Direção (inerência)",
+            "col2": "Associação Turismo de Lisboa",
+            "col3": "Turismo",
+            "col4": "Lisboa",
+            "col5": "0",
+            "col6": "2021-10-17T23:00:00Z",
+            "col7": null,
+            "col8": "false",
+            "col9": "501880160"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 2,
+          "cells": {
+            "col1": "Presidente da Mesa do Congresso Nacional",
+            "col2": "Associação Nacional de Municípios Portugueses",
+            "col3": "Autárquica",
+            "col4": "Coimbra",
+            "col5": "0",
+            "col6": "2021-12-11T00:00:00Z",
+            "col7": "2025-12-13T00:00:00Z",
+            "col8": "false",
+            "col9": "501627413"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 3,
+          "cells": {
+            "col1": "Representante na Assembleia Geral",
+            "col2": "Águas do Tejo Atlântico SA",
+            "col3": "Tratamento de águas residuais",
+            "col4": "Lisboa",
+            "col5": "0",
+            "col6": "2021-10-17T23:00:00Z",
+            "col7": null,
+            "col8": "false",
+            "col9": "514387130"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 4,
+          "cells": {
+            "col1": "Representante na Assembleia Geral",
+            "col2": "ValorSul - Valorização e Tratamento de Resíduos Sólidos ",
+            "col3": "Tratamento de resíduos",
+            "col4": "Lisboa",
+            "col5": "0",
+            "col6": "2021-10-17T23:00:00Z",
+            "col7": null,
+            "col8": "false",
+            "col9": "509479600"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 5,
+          "cells": {
+            "col1": "Membro do Conselho de Escola",
+            "col2": "Instituto Superior Técnico",
+            "col3": "Ensino Superior",
+            "col4": "Lisboa",
+            "col5": "0",
+            "col6": "2021-01-01T00:00:00Z",
+            "col7": null,
+            "col8": "false",
+            "col9": "501507930"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 6,
+          "cells": {
+            "col1": "Vice-Presidente",
+            "col2": "Comissão Europeia",
+            "col3": "Conselho Consultivo para a Habitação",
+            "col4": "Bruxelas",
+            "col5": "0",
+            "col6": "2025-06-29T23:00:00Z",
+            "col7": null,
+            "col8": null,
+            "col9": "0"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 7,
+          "cells": {
+            "col1": "Atividade de Criação Artística e Literária",
+            "col2": "Profissional liberal em Prática Individual",
+            "col3": "Criação Artística e Literária",
+            "col4": "Lisboa",
+            "col5": "1",
+            "col6": "2025-11-24T00:00:00Z",
+            "col7": null,
+            "col8": null,
+            "col9": "207335117"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 8,
+          "cells": {
+            "col1": "Presidente",
+            "col2": "Área Metropolitana de Lisboa",
+            "col3": "Autárquica",
+            "col4": "Lisboa",
+            "col5": "0",
+            "col6": "2025-11-20T00:00:00Z",
+            "col7": null,
+            "col8": null,
+            "col9": "502826126"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 9,
+          "cells": {
+            "col1": "Chefe da Delegação Portuguesa ",
+            "col2": "Comissão europeia",
+            "col3": "Comité das Regiões",
+            "col4": "Bruxelas",
+            "col5": "0",
+            "col6": "2026-05-05T23:00:00Z",
+            "col7": null,
+            "col8": null,
+            "col9": "0"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 10,
+          "cells": {
+            "col1": "Vice-Presidente do PPE",
+            "col2": "Comissão Europeia",
+            "col3": "Comité das Regiões",
+            "col4": "Bruxelas",
+            "col5": "0",
+            "col6": "2026-05-05T23:00:00Z",
+            "col7": null,
+            "col8": null,
+            "col9": "0"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 11,
+          "cells": {
+            "col1": "Vice-Presidente ",
+            "col2": "Comissão Europeia",
+            "col3": "Comité das Regiões",
+            "col4": "Bruxelas",
+            "col5": "0",
+            "col6": "2026-05-06T23:00:00Z",
+            "col7": null,
+            "col8": null,
+            "col9": "0"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 12,
+          "cells": {
+            "col1": "Rubrica de Autor",
+            "col2": "Media Livre",
+            "col3": "Meio de comunicação Social",
+            "col4": "Lisboa",
+            "col5": "1",
+            "col6": "2026-04-22T14:33:00Z",
+            "col7": null,
+            "col8": null,
+            "col9": "502801034"
+          }
+        }
+      ],
+      "hiddenByReason": {
+        "0": 270,
+        "1": 138,
+        "4": 10,
+        "5": 1
+      }
+    },
     {
       "declarationId": 9780,
       "fields": [
@@ -754,7 +1290,7 @@
   "provenance": {
     "sourceId": "entidade_transparencia",
     "sourceUrl": "https://entidadetransparencia.pt/titularidades/holder-1799/declaracoes",
-    "fetchedAt": "2026-04-22T16:37:50.910Z",
+    "fetchedAt": "2026-07-27T06:18:31.430Z",
     "extractorVersion": "ept-declarations@0.2.0"
   }
 }

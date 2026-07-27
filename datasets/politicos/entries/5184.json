@@ -6,6 +6,18 @@
   "oppositionKeys": [],
   "declarations": [
     {
+      "declarationId": 13673,
+      "natureType": 16,
+      "natureTypeLabel": "Replace",
+      "year": 2026,
+      "startDate": "2024-03-26T12:20:00.000Z",
+      "endDate": "2025-06-03T13:42:00.000Z",
+      "entity": "Assembleia da República",
+      "board": "Assembleia da República",
+      "role": "Deputado",
+      "deliveryDate": "2026-04-27T16:50:20.503Z"
+    },
+    {
       "declarationId": 10709,
       "natureType": 1,
       "natureTypeLabel": "Inicial",
@@ -54,8 +66,129 @@
       "deliveryDate": "2024-05-23T19:37:58.640Z"
     }
   ],
-  "mostRecentDeclarationId": 10709,
+  "mostRecentDeclarationId": 13673,
   "content": [
+    {
+      "declarationId": 13673,
+      "fields": [
+        {
+          "uuid": "b8de313d-cc0d-445d-b211-368794d7a2df",
+          "label": "Exercício de funções em regime de exclusividade",
+          "type": "RadioBtn",
+          "value": "1"
+        },
+        {
+          "uuid": "54854c64-5845-40bb-a536-8c03da55420a",
+          "label": "Sexo",
+          "type": "RadioBtn",
+          "value": "F"
+        },
+        {
+          "uuid": "a5bf96eb-8af0-4c05-bb76-a15f57f8490d",
+          "label": "Naturalidade",
+          "type": "Text",
+          "value": "Braga"
+        },
+        {
+          "uuid": "25fa81a1-70d2-4fca-8292-4717ba2e8cdb",
+          "label": "Data nascimento",
+          "type": "DatePicker",
+          "value": "1961-11-24T00:00:00"
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826211",
+          "label": "Estado Civil",
+          "type": "Multiselect",
+          "value": 1
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826212",
+          "label": "Regime de Bens",
+          "type": "Multiselect",
+          "value": 0
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826213",
+          "label": "Nome do cônjuge ou unido/a de facto",
+          "type": "Text",
+          "value": "Jose António Ferreira da Costa"
+        },
+        {
+          "uuid": "2b75bfd8-392e-49d7-866f-1353a5e765c3",
+          "label": "Concelho",
+          "type": "Text",
+          "value": "Braga"
+        }
+      ],
+      "lists": [
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 0,
+          "cells": {
+            "col1": "Deputada",
+            "col2": "assembleia da Republica",
+            "col3": "Assembleia da Republica",
+            "col4": "LlSBOA",
+            "col5": "1",
+            "col6": "2015-11-27T00:00:00Z",
+            "col7": "2018-05-14T17:54:00Z",
+            "col8": "false",
+            "col9": "60054128"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 1,
+          "cells": {
+            "col1": "deputada",
+            "col2": "assembleia da Republica",
+            "col3": "Assembleia da Republica",
+            "col4": "LlSBOA",
+            "col5": "1",
+            "col6": "2019-06-16T23:00:00Z",
+            "col7": "2019-10-24T23:00:00Z",
+            "col8": "false",
+            "col9": "60054128"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 2,
+          "cells": {
+            "col1": "Deputada",
+            "col2": "assembleia da Republica",
+            "col3": "Assembleia da Republica",
+            "col4": "LlSBOA",
+            "col5": "1",
+            "col6": "2019-10-25T23:00:00Z",
+            "col7": "2022-03-27T23:00:00Z",
+            "col8": "false",
+            "col9": "60054128"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 3,
+          "cells": {
+            "col1": "deputada- secretária da mesa ",
+            "col2": "assembleia da Republica",
+            "col3": "Assembleia da Republica",
+            "col4": "LlSBOA",
+            "col5": "1",
+            "col6": "2024-03-23T00:00:00Z",
+            "col7": null,
+            "col8": "false",
+            "col9": "60054128"
+          }
+        }
+      ],
+      "hiddenByReason": {
+        "0": 257,
+        "1": 120,
+        "4": 13,
+        "5": 1
+      }
+    },
     {
       "declarationId": 10709,
       "fields": [
@@ -601,7 +734,7 @@
   "provenance": {
     "sourceId": "entidade_transparencia",
     "sourceUrl": "https://entidadetransparencia.pt/titularidades/holder-5184/declaracoes",
-    "fetchedAt": "2026-04-22T17:08:05.071Z",
+    "fetchedAt": "2026-07-27T06:31:30.866Z",
     "extractorVersion": "ept-declarations@0.2.0"
   }
 }

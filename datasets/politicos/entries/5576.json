@@ -6,6 +6,30 @@
   "oppositionKeys": [],
   "declarations": [
     {
+      "declarationId": 13646,
+      "natureType": 8,
+      "natureTypeLabel": "Final",
+      "year": 2026,
+      "startDate": "2020-06-14T23:00:00.000Z",
+      "endDate": "2023-04-25T23:00:00.000Z",
+      "entity": "AdRA - Águas da Região de Aveiro, S.A.",
+      "board": "Conselho de Administração",
+      "role": "Vogal não executiva",
+      "deliveryDate": "2026-04-25T19:46:00.343Z"
+    },
+    {
+      "declarationId": 13528,
+      "natureType": 32,
+      "natureTypeLabel": "ReElection",
+      "year": 2026,
+      "startDate": "2026-03-25T00:00:00.000Z",
+      "endDate": "2028-12-31T00:00:00.000Z",
+      "entity": "Águas do Alto Minho, S.A.",
+      "board": "Conselho de Administração",
+      "role": "Vogal não executivo",
+      "deliveryDate": "2026-04-14T22:56:48.027Z"
+    },
+    {
       "declarationId": 6986,
       "natureType": 32,
       "natureTypeLabel": "ReElection",
@@ -18,8 +42,260 @@
       "deliveryDate": "2025-08-11T19:53:28.943Z"
     }
   ],
-  "mostRecentDeclarationId": 6986,
+  "mostRecentDeclarationId": 13646,
   "content": [
+    {
+      "declarationId": 13646,
+      "fields": [
+        {
+          "uuid": "b8de313d-cc0d-445d-b211-368794d7a2df",
+          "label": "Exercício de funções em regime de exclusividade",
+          "type": "RadioBtn",
+          "value": "0"
+        },
+        {
+          "uuid": "54854c64-5845-40bb-a536-8c03da55420a",
+          "label": "Sexo",
+          "type": "RadioBtn",
+          "value": "F"
+        },
+        {
+          "uuid": "a5bf96eb-8af0-4c05-bb76-a15f57f8490d",
+          "label": "Naturalidade",
+          "type": "Text",
+          "value": "Vila Real"
+        },
+        {
+          "uuid": "25fa81a1-70d2-4fca-8292-4717ba2e8cdb",
+          "label": "Data nascimento",
+          "type": "DatePicker",
+          "value": "1972-07-15T00:00:00"
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826211",
+          "label": "Estado Civil",
+          "type": "Multiselect",
+          "value": 2
+        },
+        {
+          "uuid": "2b75bfd8-392e-49d7-866f-1353a5e765c3",
+          "label": "Concelho",
+          "type": "Text",
+          "value": "Porto"
+        }
+      ],
+      "lists": [
+        {
+          "templateUuid": "112c6561-4a51-4f79-b637-bbd8d2c0c74c",
+          "rowIndex": 1,
+          "cells": {
+            "col17": "745751725",
+            "col18": "1/3"
+          }
+        },
+        {
+          "templateUuid": "112c6561-4a51-4f79-b637-bbd8d2c0c74c",
+          "rowIndex": 2,
+          "cells": {
+            "col17": "745751725",
+            "col18": "1/3"
+          }
+        },
+        {
+          "templateUuid": "112c6561-4a51-4f79-b637-bbd8d2c0c74c",
+          "rowIndex": 4,
+          "cells": {
+            "col17": "745751725",
+            "col18": "1/3"
+          }
+        },
+        {
+          "templateUuid": "112c6561-4a51-4f79-b637-bbd8d2c0c74c",
+          "rowIndex": 5,
+          "cells": {
+            "col17": "745751725",
+            "col18": "1/3"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 0,
+          "cells": {
+            "col1": "Vogal Não Executivo do Conselho de Administração",
+            "col2": "Águas do Alto Minho, SA",
+            "col3": "Exploração e Gestão Sistemas de Águas",
+            "col4": "Viana do Castelo",
+            "col5": "0",
+            "col6": "2023-03-30T23:00:00Z",
+            "col7": "2026-03-25T20:12:00Z",
+            "col8": null,
+            "col9": "515486159"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 1,
+          "cells": {
+            "col1": "Vogal Não Executiva do Conselho de Administração",
+            "col2": "Águas da Região de Aveiro",
+            "col3": "Exploração e Gestão de Sistemas de Águas",
+            "col4": "Aveiro",
+            "col5": "0",
+            "col6": "2020-06-14T23:00:00Z",
+            "col7": "2023-04-25T23:00:00Z",
+            "col8": null,
+            "col9": "504534181"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 2,
+          "cells": {
+            "col1": "Vogal Executiva do Conselho de Administração",
+            "col2": "Águas do Norte",
+            "col3": "Exploração e Gestão Sistemas de Águas",
+            "col4": "Vila Real",
+            "col5": "1",
+            "col6": "2025-06-23T23:00:00Z",
+            "col7": "2027-12-31T00:00:00Z",
+            "col8": null,
+            "col9": "513606084"
+          }
+        }
+      ],
+      "hiddenByReason": {
+        "0": 341,
+        "1": 163,
+        "4": 12,
+        "5": 1
+      }
+    },
+    {
+      "declarationId": 13528,
+      "fields": [
+        {
+          "uuid": "b8de313d-cc0d-445d-b211-368794d7a2df",
+          "label": "Exercício de funções em regime de exclusividade",
+          "type": "RadioBtn",
+          "value": "0"
+        },
+        {
+          "uuid": "54854c64-5845-40bb-a536-8c03da55420a",
+          "label": "Sexo",
+          "type": "RadioBtn",
+          "value": "F"
+        },
+        {
+          "uuid": "a5bf96eb-8af0-4c05-bb76-a15f57f8490d",
+          "label": "Naturalidade",
+          "type": "Text",
+          "value": "Vila Real"
+        },
+        {
+          "uuid": "25fa81a1-70d2-4fca-8292-4717ba2e8cdb",
+          "label": "Data nascimento",
+          "type": "DatePicker",
+          "value": "1972-07-15T00:00:00"
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826211",
+          "label": "Estado Civil",
+          "type": "Multiselect",
+          "value": 2
+        },
+        {
+          "uuid": "2b75bfd8-392e-49d7-866f-1353a5e765c3",
+          "label": "Concelho",
+          "type": "Text",
+          "value": "Porto"
+        }
+      ],
+      "lists": [
+        {
+          "templateUuid": "112c6561-4a51-4f79-b637-bbd8d2c0c74c",
+          "rowIndex": 1,
+          "cells": {
+            "col17": "745751725",
+            "col18": "1/3"
+          }
+        },
+        {
+          "templateUuid": "112c6561-4a51-4f79-b637-bbd8d2c0c74c",
+          "rowIndex": 2,
+          "cells": {
+            "col17": "745751725",
+            "col18": "1/3"
+          }
+        },
+        {
+          "templateUuid": "112c6561-4a51-4f79-b637-bbd8d2c0c74c",
+          "rowIndex": 4,
+          "cells": {
+            "col17": "745751725",
+            "col18": "1/3"
+          }
+        },
+        {
+          "templateUuid": "112c6561-4a51-4f79-b637-bbd8d2c0c74c",
+          "rowIndex": 5,
+          "cells": {
+            "col17": "745751725",
+            "col18": "1/3"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 0,
+          "cells": {
+            "col1": "Vogal Não Executivo do Conselho de Administração",
+            "col2": "Águas do Alto Minho, SA",
+            "col3": "Exploração e Gestão Sistemas de Águas",
+            "col4": "Viana do Castelo",
+            "col5": "0",
+            "col6": "2023-03-30T23:00:00Z",
+            "col7": "2026-03-25T00:00:00Z",
+            "col8": null,
+            "col9": "515486159"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 1,
+          "cells": {
+            "col1": "Vogal Não Executiva do Conselho de Administração",
+            "col2": "Águas da Região de Aveiro",
+            "col3": "Exploração e Gestão de Sistemas de Águas",
+            "col4": "Aveiro",
+            "col5": "0",
+            "col6": "2020-06-14T23:00:00Z",
+            "col7": "2023-04-25T23:00:00Z",
+            "col8": null,
+            "col9": "504534181"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 2,
+          "cells": {
+            "col1": "Vogal Executivo do Conselho de Administração",
+            "col2": "Águas do Norte",
+            "col3": "Exploração e Gestão de Sistemas de Águas",
+            "col4": "Vila Real",
+            "col5": "1",
+            "col6": "2025-06-23T23:00:00Z",
+            "col7": "2027-12-31T00:00:00Z",
+            "col8": null,
+            "col9": "513606084"
+          }
+        }
+      ],
+      "hiddenByReason": {
+        "0": 341,
+        "1": 163,
+        "4": 12,
+        "5": 1
+      }
+    },
     {
       "declarationId": 6986,
       "fields": [
@@ -135,7 +411,7 @@
   "provenance": {
     "sourceId": "entidade_transparencia",
     "sourceUrl": "https://entidadetransparencia.pt/titularidades/holder-5576/declaracoes",
-    "fetchedAt": "2026-04-22T16:43:05.456Z",
+    "fetchedAt": "2026-07-27T06:20:43.231Z",
     "extractorVersion": "ept-declarations@0.2.0"
   }
 }

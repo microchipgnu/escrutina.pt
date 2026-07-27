@@ -6,15 +6,27 @@
   "oppositionKeys": [],
   "declarations": [
     {
+      "declarationId": 13464,
+      "natureType": 4,
+      "natureTypeLabel": "Cessação",
+      "year": 2026,
+      "startDate": "2025-05-17T23:00:00.000Z",
+      "endDate": "2026-01-01T00:00:00.000Z",
+      "entity": "Assembleia da República",
+      "board": "Assembleia da República",
+      "role": "Deputado",
+      "deliveryDate": "2026-04-06T10:23:00.167Z"
+    },
+    {
       "declarationId": 6431,
       "natureType": 32,
       "natureTypeLabel": "ReElection",
       "year": 2025,
       "startDate": "2025-05-17T23:00:00.000Z",
       "endDate": null,
-      "entity": "Assembleia da República",
+      "entity": "Assembleia da República - XVII Legislatura",
       "board": "Assembleia da República",
-      "role": "Deputado",
+      "role": "Deputada",
       "deliveryDate": "2025-07-01T12:28:04.180Z"
     },
     {
@@ -54,8 +66,190 @@
       "deliveryDate": "2024-05-25T21:00:44.240Z"
     }
   ],
-  "mostRecentDeclarationId": 6431,
+  "mostRecentDeclarationId": 13464,
   "content": [
+    {
+      "declarationId": 13464,
+      "fields": [
+        {
+          "uuid": "b8de313d-cc0d-445d-b211-368794d7a2df",
+          "label": "Exercício de funções em regime de exclusividade",
+          "type": "RadioBtn",
+          "value": "1"
+        },
+        {
+          "uuid": "54854c64-5845-40bb-a536-8c03da55420a",
+          "label": "Sexo",
+          "type": "RadioBtn",
+          "value": "F"
+        },
+        {
+          "uuid": "a5bf96eb-8af0-4c05-bb76-a15f57f8490d",
+          "label": "Naturalidade",
+          "type": "Text",
+          "value": "Alvito"
+        },
+        {
+          "uuid": "25fa81a1-70d2-4fca-8292-4717ba2e8cdb",
+          "label": "Data nascimento",
+          "type": "DatePicker",
+          "value": "1986-06-24T00:00:00"
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826211",
+          "label": "Estado Civil",
+          "type": "Multiselect",
+          "value": 0
+        },
+        {
+          "uuid": "2b75bfd8-392e-49d7-866f-1353a5e765c3",
+          "label": "Concelho",
+          "type": "Text",
+          "value": "Lisboa"
+        }
+      ],
+      "lists": [
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 0,
+          "cells": {
+            "col1": "Professora Convidada",
+            "col2": "ISCTE",
+            "col3": "Académica",
+            "col4": "Lisboa",
+            "col5": "0",
+            "col6": "2021-02-01T00:00:00Z",
+            "col7": null,
+            "col8": "false",
+            "col9": "501510184"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 1,
+          "cells": {
+            "col1": "Secretariado CP ",
+            "col2": "Bloco de Esquerda",
+            "col3": "Partidaria",
+            "col4": "Lisboa",
+            "col5": "0",
+            "col6": "2021-05-30T23:00:00Z",
+            "col7": null,
+            "col8": "false",
+            "col9": "504486721"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 2,
+          "cells": {
+            "col1": "Comissão politica",
+            "col2": "Bloco de Esquerda",
+            "col3": "Politica",
+            "col4": "Lisboa",
+            "col5": "0",
+            "col6": "2021-05-30T23:00:00Z",
+            "col7": null,
+            "col8": "false",
+            "col9": "504486"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 3,
+          "cells": {
+            "col1": "Comentadora SIC",
+            "col2": "SIC",
+            "col3": "Comentario politico",
+            "col4": "Carnaxide",
+            "col5": "1",
+            "col6": "2015-05-31T23:00:00Z",
+            "col7": "2019-12-31T00:00:00Z",
+            "col8": "false",
+            "col9": "501940626"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 4,
+          "cells": {
+            "col1": "Comentadora ",
+            "col2": "SIC ",
+            "col3": "Comentario politico ",
+            "col4": "Paço de Arcos",
+            "col5": "1",
+            "col6": "2021-09-30T23:00:00Z",
+            "col7": "2022-03-07T00:00:00Z",
+            "col8": "false",
+            "col9": "501940626"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 5,
+          "cells": {
+            "col1": "Comentadora",
+            "col2": "Sic",
+            "col3": "Comentario politico ",
+            "col4": "Paço de Arcos ",
+            "col5": "0",
+            "col6": "2023-03-07T00:00:00Z",
+            "col7": "2023-06-14T23:00:00Z",
+            "col8": "false",
+            "col9": "501940626"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 6,
+          "cells": {
+            "col1": "Colunista",
+            "col2": "Jornal Notícias",
+            "col3": "Comentario politico",
+            "col4": "Porto",
+            "col5": "1",
+            "col6": "2015-03-31T23:00:00Z",
+            "col7": "2022-04-25T23:00:00Z",
+            "col8": "false",
+            "col9": "502535369"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 7,
+          "cells": {
+            "col1": "Professora auxiliar",
+            "col2": "ISCTE",
+            "col3": "Ensino Superior Público",
+            "col4": "Lisboa",
+            "col5": "1",
+            "col6": "2026-01-01T00:00:00Z",
+            "col7": null,
+            "col8": null,
+            "col9": "501510184"
+          }
+        },
+        {
+          "templateUuid": "b1f8c095-fe0c-4bb3-b493-902dc0c31232",
+          "rowIndex": 0,
+          "cells": {
+            "col1": "Direitos de autor",
+            "col2": "tinta da china edições",
+            "col3": "direitos de autor",
+            "col4": "Lisboa",
+            "col5": "2023-12-01T00:00:00Z",
+            "col6": "507346947",
+            "col7": "2023-12-01T00:00:00Z"
+          }
+        }
+      ],
+      "hiddenByReason": {
+        "0": 218,
+        "1": 84,
+        "4": 10,
+        "5": 1
+      }
+    },
     {
       "declarationId": 6431,
       "fields": [
@@ -749,7 +943,7 @@
   "provenance": {
     "sourceId": "entidade_transparencia",
     "sourceUrl": "https://entidadetransparencia.pt/titularidades/holder-5169/declaracoes",
-    "fetchedAt": "2026-04-22T17:04:14.270Z",
+    "fetchedAt": "2026-07-27T06:29:33.840Z",
     "extractorVersion": "ept-declarations@0.2.0"
   }
 }

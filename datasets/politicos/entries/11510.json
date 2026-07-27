@@ -1,0 +1,130 @@
+{
+  "schemaVersion": 1,
+  "holderId": 11510,
+  "name": "Eduarda Micaela da Silva Pinto de Babo",
+  "nif": "221668462",
+  "oppositionKeys": [],
+  "declarations": [
+    {
+      "declarationId": 11940,
+      "natureType": 1,
+      "natureTypeLabel": "Inicial",
+      "year": 2026,
+      "startDate": "2025-10-27T12:34:00.000Z",
+      "endDate": null,
+      "entity": "Junta de Freguesia de Vila Nova da Telha",
+      "board": "Executivo de Junta de Freguesia",
+      "role": "Presidente",
+      "deliveryDate": "2026-01-05T20:05:47.097Z"
+    }
+  ],
+  "mostRecentDeclarationId": 11940,
+  "content": [
+    {
+      "declarationId": 11940,
+      "fields": [
+        {
+          "uuid": "c83b94a9-5d7a-4061-a001-0c3522d2e533",
+          "label": "Outra Entidade",
+          "type": "Text",
+          "value": "junta de freguesia de vila nova da telha"
+        },
+        {
+          "uuid": "d34723dc-dc8f-4515-abc3-eb2a16d58ed1",
+          "label": "Outro Titular",
+          "type": "Text",
+          "value": "Eduarda Micaela da Silva Pinto de Babo"
+        },
+        {
+          "uuid": "b8de313d-cc0d-445d-b211-368794d7a2df",
+          "label": "Exercício de funções em regime de exclusividade",
+          "type": "RadioBtn",
+          "value": "0"
+        },
+        {
+          "uuid": "54854c64-5845-40bb-a536-8c03da55420a",
+          "label": "Sexo",
+          "type": "RadioBtn",
+          "value": "F"
+        },
+        {
+          "uuid": "a5bf96eb-8af0-4c05-bb76-a15f57f8490d",
+          "label": "Naturalidade",
+          "type": "Text",
+          "value": "moreira da maia"
+        },
+        {
+          "uuid": "25fa81a1-70d2-4fca-8292-4717ba2e8cdb",
+          "label": "Data nascimento",
+          "type": "DatePicker",
+          "value": "1979-02-03T00:00:00"
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826211",
+          "label": "Estado Civil",
+          "type": "Multiselect",
+          "value": 2
+        },
+        {
+          "uuid": "2b75bfd8-392e-49d7-866f-1353a5e765c3",
+          "label": "Concelho",
+          "type": "Text",
+          "value": "MAIA"
+        }
+      ],
+      "lists": [
+        {
+          "templateUuid": "70fdd906-58d5-4682-967d-90ae90805436",
+          "rowIndex": 0,
+          "cells": {
+            "col4": 0.5,
+            "col17": null,
+            "col18": null,
+            "col19": null
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 0,
+          "cells": {
+            "col1": "socia gerente",
+            "col2": "vilaflor comercio de flores e plantas ornamentais lda",
+            "col3": "comercio e retalho",
+            "col4": "moreira da maia",
+            "col5": "1",
+            "col6": "2002-10-17T23:00:00Z",
+            "col7": null,
+            "col8": null,
+            "col9": "506349969"
+          }
+        },
+        {
+          "templateUuid": "9b58c917-b14c-4eed-9b3c-40c3d99d45da",
+          "rowIndex": 0,
+          "cells": {
+            "col1": "vilaflor comércio de flores e plantas ornamentais lda",
+            "col2": "comércio e retalho",
+            "col3": "moreira da maia",
+            "col4": 250000,
+            "col5": 0.5,
+            "col6": 2,
+            "col7": "506349969",
+            "col8": 2
+          }
+        }
+      ],
+      "hiddenByReason": {
+        "0": 292,
+        "1": 137,
+        "4": 14,
+        "5": 1
+      }
+    }
+  ],
+  "provenance": {
+    "sourceId": "entidade_transparencia",
+    "sourceUrl": "https://entidadetransparencia.pt/titularidades/holder-11510/declaracoes",
+    "fetchedAt": "2026-07-27T06:20:07.965Z",
+    "extractorVersion": "ept-declarations@0.2.0"
+  }
+}

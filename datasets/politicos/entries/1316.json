@@ -1,0 +1,130 @@
+{
+  "schemaVersion": 1,
+  "holderId": 1316,
+  "name": "Eduardo Elísio Silva Peralta Feio",
+  "nif": "185315402",
+  "oppositionKeys": [],
+  "declarations": [
+    {
+      "declarationId": 13347,
+      "natureType": 4,
+      "natureTypeLabel": "Cessação",
+      "year": 2026,
+      "startDate": "2022-09-18T23:00:00.000Z",
+      "endDate": "2025-12-31T12:36:00.000Z",
+      "entity": "APA - Administração do Porto de Aveiro, S.A.",
+      "board": "Conselho de Administração",
+      "role": "Presidente",
+      "deliveryDate": "2026-03-24T20:34:44.337Z"
+    }
+  ],
+  "mostRecentDeclarationId": 13347,
+  "content": [
+    {
+      "declarationId": 13347,
+      "fields": [
+        {
+          "uuid": "b8de313d-cc0d-445d-b211-368794d7a2df",
+          "label": "Exercício de funções em regime de exclusividade",
+          "type": "RadioBtn",
+          "value": "1"
+        },
+        {
+          "uuid": "54854c64-5845-40bb-a536-8c03da55420a",
+          "label": "Sexo",
+          "type": "RadioBtn",
+          "value": "M"
+        },
+        {
+          "uuid": "a5bf96eb-8af0-4c05-bb76-a15f57f8490d",
+          "label": "Naturalidade",
+          "type": "Text",
+          "value": "Portuguesa"
+        },
+        {
+          "uuid": "25fa81a1-70d2-4fca-8292-4717ba2e8cdb",
+          "label": "Data nascimento",
+          "type": "DatePicker",
+          "value": "1965-02-20T00:00:00"
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826211",
+          "label": "Estado Civil",
+          "type": "Multiselect",
+          "value": 1
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826212",
+          "label": "Regime de Bens",
+          "type": "Multiselect",
+          "value": 0
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826213",
+          "label": "Nome do cônjuge ou unido/a de facto",
+          "type": "Text",
+          "value": "Graça Maria Dias Pinheiro Peralta Feio"
+        },
+        {
+          "uuid": "2b75bfd8-392e-49d7-866f-1353a5e765c3",
+          "label": "Concelho",
+          "type": "Text",
+          "value": "Aveiro"
+        }
+      ],
+      "lists": [
+        {
+          "templateUuid": "70fdd906-58d5-4682-967d-90ae90805436",
+          "rowIndex": 0,
+          "cells": {
+            "col4": 0.1,
+            "col17": null,
+            "col18": null,
+            "col19": null
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 0,
+          "cells": {
+            "col1": "Coordenador Estrutura de Projeto",
+            "col2": "Universidade de Aveiro",
+            "col3": "Universidade",
+            "col4": "Aveiro",
+            "col5": "1",
+            "col6": "2026-02-18T00:00:00Z",
+            "col7": null,
+            "col8": null,
+            "col9": "501461108"
+          }
+        },
+        {
+          "templateUuid": "9b58c917-b14c-4eed-9b3c-40c3d99d45da",
+          "rowIndex": 0,
+          "cells": {
+            "col1": "Feio & Filho, Lda",
+            "col2": "comercialização de aços calibrados",
+            "col3": "Aveiro",
+            "col4": 50000,
+            "col5": 0.1,
+            "col6": 2,
+            "col7": "502481498",
+            "col8": 2
+          }
+        }
+      ],
+      "hiddenByReason": {
+        "0": 205,
+        "1": 100,
+        "4": 10,
+        "5": 1
+      }
+    }
+  ],
+  "provenance": {
+    "sourceId": "entidade_transparencia",
+    "sourceUrl": "https://entidadetransparencia.pt/titularidades/holder-1316/declaracoes",
+    "fetchedAt": "2026-07-27T06:20:09.975Z",
+    "extractorVersion": "ept-declarations@0.2.0"
+  }
+}

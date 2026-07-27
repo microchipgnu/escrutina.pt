@@ -1,6 +1,6 @@
 # Célia Margarida Gomes Marques × Odraude, construção civil e obras públicas,lda: 145 contratos públicos, 30 116 863 € (2012–2026)
 
-> **Status:** published  ·  Gerado em 2026-04-23
+> **Status:** published  ·  Gerado em 2026-05-03
 
 O titular declarou 50% de participação social; papel declarado: arquiteta e gerente (2021-10-15 → em curso). No mesmo período, a empresa figura como adjudicatária em 145 contratos públicos no Portal BASE, num total de 30 116 863 € (2012–2026), com 36 adjudicantes distintos. Cada facto é auditável através das ligações em "Fontes".
 

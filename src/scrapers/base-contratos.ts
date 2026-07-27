@@ -14,10 +14,9 @@
 
 import { createWriteStream } from "node:fs";
 import { mkdir, readFile, writeFile, stat } from "node:fs/promises";
-import { pipeline } from "node:stream/promises";
-import { Readable } from "node:stream";
 import ExcelJS from "exceljs";
 import { Contrato, type Contrato as ContratoT } from "@/core/types";
+import { downloadResource } from "@/sources/base/download";
 import {
   parseNifName,
   parseNifNameList,
@@ -28,23 +27,13 @@ import {
 } from "@/sources/base/normalize";
 
 const INGESTOR_VERSION = "base-contratos@0.1.0";
-const UA = "corrupto-pt-bot/0.1 (civic-tech research; contact: contact@corrupto.pt)";
 
 const DATASET_SLUG =
   "contratos-publicos-portal-base-impic-contratos-de-2012-a-2026";
 
-interface DatasetResource {
-  title: string;
-  format: string;
-  url: string;
-  id: string;
-  filesize?: number;
-}
-
 /**
- * Resolve the download URL for a given year from the dados.gov.pt udata API.
- * This lets us stay up-to-date with new uploads without hardcoded resource IDs.
- * Fallback: known mapping for years we've verified.
+ * Fallback resource IDs, used only when the dados.gov.pt API is unreachable.
+ * The API is the normal path — it also tells us when a file was republished.
  */
 const KNOWN_RESOURCE_IDS: Record<number, string> = {
   2012: "f6b81a07-9490-4b1a-9dfe-8ae89ab7d192",
@@ -64,35 +53,6 @@ const KNOWN_RESOURCE_IDS: Record<number, string> = {
   2026: "344d19b2-7dcf-4716-aa2d-4cec42a5c834",
 };
 
-let cachedResources: DatasetResource[] | null = null;
-
-async function listResources(): Promise<DatasetResource[]> {
-  if (cachedResources) return cachedResources;
-  const res = await fetch(
-    `https://dados.gov.pt/api/1/datasets/${DATASET_SLUG}/`,
-    { headers: { "User-Agent": UA } },
-  );
-  if (!res.ok) throw new Error(`dados.gov.pt API -> ${res.status}`);
-  const json = (await res.json()) as { resources: DatasetResource[] };
-  cachedResources = json.resources;
-  return json.resources;
-}
-
-async function downloadUrl(year: number): Promise<string> {
-  try {
-    const resources = await listResources();
-    const hit = resources.find(
-      (r) => r.format?.toLowerCase() === "xlsx" && r.title === `contratos${year}.xlsx`,
-    );
-    if (hit?.url) return hit.url;
-  } catch (e) {
-    console.warn(`  API resolution failed (${(e as Error).message}); falling back to known ID`);
-  }
-  const rid = KNOWN_RESOURCE_IDS[year];
-  if (!rid) throw new Error(`No known resource ID for year ${year}`);
-  return `https://dados.gov.pt/pt/datasets/r/${rid}`;
-}
-
 async function fileExists(path: string): Promise<boolean> {
   try {
     await stat(path);
@@ -100,31 +60,6 @@ async function fileExists(path: string): Promise<boolean> {
   } catch {
     return false;
   }
-}
-
-async function downloadXlsx(year: number): Promise<{ path: string; url: string }> {
-  await mkdir("raw/base", { recursive: true });
-  const path = `raw/base/contratos${year}.xlsx`;
-  const url = await downloadUrl(year);
-
-  if (await fileExists(path)) {
-    console.log(`  raw file already present: ${path}`);
-    return { path, url };
-  }
-
-  console.log(`  downloading ${url}`);
-  const res = await fetch(url, {
-    headers: { "User-Agent": UA },
-    redirect: "follow",
-  });
-  if (!res.ok || !res.body) {
-    throw new Error(`download failed: ${res.status} ${res.statusText}`);
-  }
-  const out = createWriteStream(path);
-  await pipeline(Readable.fromWeb(res.body as never), out);
-  const sz = (await stat(path)).size;
-  console.log(`  wrote ${path} (${(sz / 1024 / 1024).toFixed(1)} MB)`);
-  return { path, url };
 }
 
 /**
@@ -187,11 +122,26 @@ function normalizeRow(
   };
 }
 
-async function ingestYear(year: number) {
+async function ingestYear(year: number, opts: { force: boolean }) {
   const fetchedAt = new Date().toISOString();
   console.log(`→ BASE contratos ${year}`);
 
-  const { path: xlsxPath, url: sourceUrl } = await downloadXlsx(year);
+  const outPath = `datasets/contratos/contratos-${year}.ndjson`;
+  const dl = await downloadResource({
+    slug: DATASET_SLUG,
+    title: `contratos${year}.xlsx`,
+    fallbackResourceId: KNOWN_RESOURCE_IDS[year],
+    path: `raw/base/contratos${year}.xlsx`,
+    force: opts.force,
+  });
+  const { path: xlsxPath, url: sourceUrl } = dl;
+
+  // Nothing new upstream and we already have the NDJSON — the 8-minute XLSX
+  // parse would reproduce a byte-identical file.
+  if (!dl.downloaded && !opts.force && (await fileExists(outPath))) {
+    console.log(`  skipping parse: ${outPath} already reflects this file\n`);
+    return;
+  }
 
   console.log(`  reading XLSX...`);
   const wb = new ExcelJS.Workbook();
@@ -206,7 +156,6 @@ async function ingestYear(year: number) {
   });
 
   const outDir = "datasets/contratos";
-  const outPath = `${outDir}/contratos-${year}.ndjson`;
   await mkdir(outDir, { recursive: true });
   const outStream = createWriteStream(outPath);
 
@@ -311,21 +260,26 @@ function expandYears(args: string[]): number[] {
 }
 
 async function main() {
-  const args = process.argv.slice(2);
+  const argv = process.argv.slice(2);
+  const force = argv.includes("--force");
+  const args = argv.filter((a) => a !== "--force");
   if (args.length === 0) {
-    console.error("Usage: bun run src/scrapers/base-contratos.ts <year | range>");
+    console.error("Usage: bun run src/scrapers/base-contratos.ts <year | range> [--force]");
     console.error("  e.g.: bun run src/scrapers/base-contratos.ts 2026");
-    console.error("        bun run src/scrapers/base-contratos.ts 2012-2025");
+    console.error("        bun run src/scrapers/base-contratos.ts 2012-2026");
     console.error("        bun run src/scrapers/base-contratos.ts 2020 2023 2024");
+    console.error("");
+    console.error("  Years already matching the upstream publication date are skipped;");
+    console.error("  --force re-downloads and re-parses regardless.");
     process.exit(2);
   }
   const years = expandYears(args);
-  console.log(`→ ingesting ${years.length} year(s): ${years.join(", ")}`);
+  console.log(`→ ingesting ${years.length} year(s): ${years.join(", ")}${force ? " (force)" : ""}`);
 
   const batchStart = Date.now();
   for (const year of years) {
     try {
-      await ingestYear(year);
+      await ingestYear(year, { force });
     } catch (e) {
       console.error(`\n✗ year ${year} failed: ${(e as Error).message}`);
     }

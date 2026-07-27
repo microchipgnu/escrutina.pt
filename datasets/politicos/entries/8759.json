@@ -6,6 +6,18 @@
   "oppositionKeys": [],
   "declarations": [
     {
+      "declarationId": 13734,
+      "natureType": 2,
+      "natureTypeLabel": "Substituição",
+      "year": 2026,
+      "startDate": "2025-11-11T10:44:00.000Z",
+      "endDate": null,
+      "entity": "Câmara Municipal de Lisboa",
+      "board": "Câmara Municipal",
+      "role": "Vereador",
+      "deliveryDate": "2026-05-04T22:07:10.117Z"
+    },
+    {
       "declarationId": 10804,
       "natureType": 1,
       "natureTypeLabel": "Inicial",
@@ -18,8 +30,132 @@
       "deliveryDate": "2025-12-27T15:51:14.323Z"
     }
   ],
-  "mostRecentDeclarationId": 10804,
+  "mostRecentDeclarationId": 13734,
   "content": [
+    {
+      "declarationId": 13734,
+      "fields": [
+        {
+          "uuid": "b8de313d-cc0d-445d-b211-368794d7a2df",
+          "label": "Exercício de funções em regime de exclusividade",
+          "type": "RadioBtn",
+          "value": "1"
+        },
+        {
+          "uuid": "54854c64-5845-40bb-a536-8c03da55420a",
+          "label": "Sexo",
+          "type": "RadioBtn",
+          "value": "M"
+        },
+        {
+          "uuid": "a5bf96eb-8af0-4c05-bb76-a15f57f8490d",
+          "label": "Naturalidade",
+          "type": "Text",
+          "value": "Lisboa"
+        },
+        {
+          "uuid": "25fa81a1-70d2-4fca-8292-4717ba2e8cdb",
+          "label": "Data nascimento",
+          "type": "DatePicker",
+          "value": "1972-05-23T00:00:00"
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826211",
+          "label": "Estado Civil",
+          "type": "Multiselect",
+          "value": 1
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826212",
+          "label": "Regime de Bens",
+          "type": "Multiselect",
+          "value": 0
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826213",
+          "label": "Nome do cônjuge ou unido/a de facto",
+          "type": "Text",
+          "value": "Maria Margarida Santos de Matos"
+        },
+        {
+          "uuid": "2b75bfd8-392e-49d7-866f-1353a5e765c3",
+          "label": "Concelho",
+          "type": "Text",
+          "value": "Oeiras"
+        }
+      ],
+      "lists": [
+        {
+          "templateUuid": "70fdd906-58d5-4682-967d-90ae90805436",
+          "rowIndex": 0,
+          "cells": {
+            "col4": 0.2,
+            "col17": null,
+            "col18": null,
+            "col19": null
+          }
+        },
+        {
+          "templateUuid": "70fdd906-58d5-4682-967d-90ae90805436",
+          "rowIndex": 1,
+          "cells": {
+            "col4": 0.8,
+            "col17": null,
+            "col18": null,
+            "col19": null
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 0,
+          "cells": {
+            "col1": "Adjunto de vereação",
+            "col2": "Câmara Municipal de Lisboa",
+            "col3": "Autarquia local.",
+            "col4": "Praça do Município, Lisboa",
+            "col5": "1",
+            "col6": "2022-01-01T15:17:00Z",
+            "col7": "2025-08-15T14:18:00Z",
+            "col8": null,
+            "col9": "500051070"
+          }
+        },
+        {
+          "templateUuid": "9b58c917-b14c-4eed-9b3c-40c3d99d45da",
+          "rowIndex": 0,
+          "cells": {
+            "col1": "MMR-Mariana Moreira Rato Academia Equestre, Lda.",
+            "col2": "Atividades equestres, ensino, consultadoria.",
+            "col3": "Av. Bombeiros Voluntários Algés, 75-5Esq., 1495-027 Algés.",
+            "col4": 20000,
+            "col5": 0.2,
+            "col6": 2,
+            "col7": "518827992",
+            "col8": 2
+          }
+        },
+        {
+          "templateUuid": "9b58c917-b14c-4eed-9b3c-40c3d99d45da",
+          "rowIndex": 1,
+          "cells": {
+            "col1": "Margarida Matos Terapia Ocupacional, Lda.",
+            "col2": "Terapia ocupacional, apoio domiciliário e formação",
+            "col3": "Av. Bombeiros Voluntários Algés, 75-5Esq., 1495-027 Algés.",
+            "col4": 80000,
+            "col5": 0.8,
+            "col6": 2,
+            "col7": "519101111",
+            "col8": 3
+          }
+        }
+      ],
+      "hiddenByReason": {
+        "0": 422,
+        "1": 125,
+        "4": 13,
+        "5": 2
+      }
+    },
     {
       "declarationId": 10804,
       "fields": [
@@ -148,7 +284,7 @@
   "provenance": {
     "sourceId": "entidade_transparencia",
     "sourceUrl": "https://entidadetransparencia.pt/titularidades/holder-8759/declaracoes",
-    "fetchedAt": "2026-04-22T17:19:22.543Z",
+    "fetchedAt": "2026-07-27T06:36:34.347Z",
     "extractorVersion": "ept-declarations@0.2.0"
   }
 }

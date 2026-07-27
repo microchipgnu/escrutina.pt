@@ -6,6 +6,42 @@
   "oppositionKeys": [],
   "declarations": [
     {
+      "declarationId": 13820,
+      "natureType": 16,
+      "natureTypeLabel": "Replace",
+      "year": 2026,
+      "startDate": "2021-12-02T00:00:00.000Z",
+      "endDate": "2025-06-04T10:22:00.000Z",
+      "entity": "Provedoria de Justiça",
+      "board": "Provedor de Justiça",
+      "role": "Provedor de Justiça",
+      "deliveryDate": "2026-05-12T11:36:24.077Z"
+    },
+    {
+      "declarationId": 13819,
+      "natureType": 16,
+      "natureTypeLabel": "Replace",
+      "year": 2026,
+      "startDate": "2025-06-05T09:32:00.000Z",
+      "endDate": null,
+      "entity": "XXV Governo Constitucional",
+      "board": "Governo da República",
+      "role": "Ministra da Administração Interna",
+      "deliveryDate": "2026-05-12T11:29:22.450Z"
+    },
+    {
+      "declarationId": 13494,
+      "natureType": 4,
+      "natureTypeLabel": "Cessação",
+      "year": 2026,
+      "startDate": "2025-06-05T09:32:00.000Z",
+      "endDate": "2026-02-11T00:00:00.000Z",
+      "entity": "XXV Governo Constitucional",
+      "board": "Governo da República",
+      "role": "Ministra da Administração Interna",
+      "deliveryDate": "2026-04-08T11:06:20.067Z"
+    },
+    {
       "declarationId": 6813,
       "natureType": 4,
       "natureTypeLabel": "Cessação",
@@ -30,8 +66,242 @@
       "deliveryDate": "2025-08-01T11:11:09.627Z"
     }
   ],
-  "mostRecentDeclarationId": 6813,
+  "mostRecentDeclarationId": 13820,
   "content": [
+    {
+      "declarationId": 13820,
+      "fields": [
+        {
+          "uuid": "b8de313d-cc0d-445d-b211-368794d7a2df",
+          "label": "Exercício de funções em regime de exclusividade",
+          "type": "RadioBtn",
+          "value": "1"
+        },
+        {
+          "uuid": "54854c64-5845-40bb-a536-8c03da55420a",
+          "label": "Sexo",
+          "type": "RadioBtn",
+          "value": "F"
+        },
+        {
+          "uuid": "a5bf96eb-8af0-4c05-bb76-a15f57f8490d",
+          "label": "Naturalidade",
+          "type": "Text",
+          "value": "Angola"
+        },
+        {
+          "uuid": "25fa81a1-70d2-4fca-8292-4717ba2e8cdb",
+          "label": "Data nascimento",
+          "type": "DatePicker",
+          "value": "1957-06-10T00:00:00"
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826211",
+          "label": "Estado Civil",
+          "type": "Multiselect",
+          "value": 2
+        },
+        {
+          "uuid": "2b75bfd8-392e-49d7-866f-1353a5e765c3",
+          "label": "Concelho",
+          "type": "Text",
+          "value": "Lisboa"
+        }
+      ],
+      "lists": [
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 0,
+          "cells": {
+            "col1": "Provedor de Justiça",
+            "col2": "Provedor de Justiça",
+            "col3": "Provedor de Justiça",
+            "col4": "Lisboa",
+            "col5": "1",
+            "col6": "2021-12-02T00:00:00Z",
+            "col7": "2025-06-04T10:09:00Z",
+            "col8": null,
+            "col9": "600018954"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 1,
+          "cells": {
+            "col1": "Professora Catedrática",
+            "col2": "Universidade Nova de Lisboa",
+            "col3": "Direito",
+            "col4": "Lisboa",
+            "col5": "0",
+            "col6": "2008-04-01T23:00:00Z",
+            "col7": null,
+            "col8": null,
+            "col9": "501559094"
+          }
+        }
+      ],
+      "hiddenByReason": {
+        "0": 240,
+        "1": 87,
+        "4": 10,
+        "5": 1
+      }
+    },
+    {
+      "declarationId": 13819,
+      "fields": [
+        {
+          "uuid": "d34723dc-dc8f-4515-abc3-eb2a16d58ed1",
+          "label": "Outro Titular",
+          "type": "Text",
+          "value": "Maria Lúcia da Conceição Abrantes Amaral"
+        },
+        {
+          "uuid": "b8de313d-cc0d-445d-b211-368794d7a2df",
+          "label": "Exercício de funções em regime de exclusividade",
+          "type": "RadioBtn",
+          "value": "1"
+        },
+        {
+          "uuid": "54854c64-5845-40bb-a536-8c03da55420a",
+          "label": "Sexo",
+          "type": "RadioBtn",
+          "value": "F"
+        },
+        {
+          "uuid": "a5bf96eb-8af0-4c05-bb76-a15f57f8490d",
+          "label": "Naturalidade",
+          "type": "Text",
+          "value": "Angola"
+        },
+        {
+          "uuid": "25fa81a1-70d2-4fca-8292-4717ba2e8cdb",
+          "label": "Data nascimento",
+          "type": "DatePicker",
+          "value": "1957-06-10T00:00:00"
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826211",
+          "label": "Estado Civil",
+          "type": "Multiselect",
+          "value": 2
+        },
+        {
+          "uuid": "2b75bfd8-392e-49d7-866f-1353a5e765c3",
+          "label": "Concelho",
+          "type": "Text",
+          "value": "Lisboa"
+        }
+      ],
+      "lists": [
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 0,
+          "cells": {
+            "col1": "Provedor de Justiça",
+            "col2": "Provedor de Justiça",
+            "col3": "Provedor de Justiça",
+            "col4": "Palácio Vilalva",
+            "col5": "1",
+            "col6": "2021-12-02T00:00:00Z",
+            "col7": "2025-06-04T10:09:00Z",
+            "col8": null,
+            "col9": "600018954"
+          }
+        }
+      ],
+      "hiddenByReason": {
+        "0": 240,
+        "1": 87,
+        "4": 10,
+        "5": 1
+      }
+    },
+    {
+      "declarationId": 13494,
+      "fields": [
+        {
+          "uuid": "d34723dc-dc8f-4515-abc3-eb2a16d58ed1",
+          "label": "Outro Titular",
+          "type": "Text",
+          "value": "Maria Lúcia da Conceição Abrantes Amaral"
+        },
+        {
+          "uuid": "b8de313d-cc0d-445d-b211-368794d7a2df",
+          "label": "Exercício de funções em regime de exclusividade",
+          "type": "RadioBtn",
+          "value": "1"
+        },
+        {
+          "uuid": "54854c64-5845-40bb-a536-8c03da55420a",
+          "label": "Sexo",
+          "type": "RadioBtn",
+          "value": "F"
+        },
+        {
+          "uuid": "a5bf96eb-8af0-4c05-bb76-a15f57f8490d",
+          "label": "Naturalidade",
+          "type": "Text",
+          "value": "Angola"
+        },
+        {
+          "uuid": "25fa81a1-70d2-4fca-8292-4717ba2e8cdb",
+          "label": "Data nascimento",
+          "type": "DatePicker",
+          "value": "1957-06-10T00:00:00"
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826211",
+          "label": "Estado Civil",
+          "type": "Multiselect",
+          "value": 2
+        },
+        {
+          "uuid": "2b75bfd8-392e-49d7-866f-1353a5e765c3",
+          "label": "Concelho",
+          "type": "Text",
+          "value": "Lisboa"
+        }
+      ],
+      "lists": [
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 0,
+          "cells": {
+            "col1": "Provedor de Justiça",
+            "col2": "Provedor de Justiça",
+            "col3": "Provedor de Justiça",
+            "col4": "Palácio Vilalva",
+            "col5": "1",
+            "col6": "2021-12-02T00:00:00Z",
+            "col7": "2025-06-04T10:09:00Z",
+            "col8": null,
+            "col9": "600018954"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 1,
+          "cells": {
+            "col1": "Ministra da Administração Interna",
+            "col2": "Ministério da Administração Interna",
+            "col3": "Governo de Portugal",
+            "col4": "Lisboa",
+            "col5": "1",
+            "col6": "2025-06-05T10:04:00Z",
+            "col7": "2026-02-11T00:00:00Z",
+            "col8": null,
+            "col9": "600014665"
+          }
+        }
+      ],
+      "hiddenByReason": {
+        "0": 240,
+        "1": 87,
+        "4": 10,
+        "5": 1
+      }
+    },
     {
       "declarationId": 6813,
       "fields": [
@@ -185,7 +455,7 @@
   "provenance": {
     "sourceId": "entidade_transparencia",
     "sourceUrl": "https://entidadetransparencia.pt/titularidades/holder-1821/declaracoes",
-    "fetchedAt": "2026-04-22T17:03:25.897Z",
+    "fetchedAt": "2026-07-27T06:29:11.478Z",
     "extractorVersion": "ept-declarations@0.2.0"
   }
 }

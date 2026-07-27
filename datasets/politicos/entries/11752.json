@@ -1,0 +1,123 @@
+{
+  "schemaVersion": 1,
+  "holderId": 11752,
+  "name": "Pedro Ricardo Pires Coelho",
+  "nif": "220321590",
+  "oppositionKeys": [],
+  "declarations": [
+    {
+      "declarationId": 13314,
+      "natureType": 1,
+      "natureTypeLabel": "Inicial",
+      "year": 2026,
+      "startDate": "2025-12-01T17:25:00.000Z",
+      "endDate": null,
+      "entity": "Faro Gestão de Águas e Resíduos, E.M.",
+      "board": "Conselho de Administração",
+      "role": "Presidente",
+      "deliveryDate": "2026-03-22T00:06:55.260Z"
+    }
+  ],
+  "mostRecentDeclarationId": 13314,
+  "content": [
+    {
+      "declarationId": 13314,
+      "fields": [
+        {
+          "uuid": "d34723dc-dc8f-4515-abc3-eb2a16d58ed1",
+          "label": "Outro Titular",
+          "type": "Text",
+          "value": "Pedro Ricardo Pires Coelho"
+        },
+        {
+          "uuid": "b8de313d-cc0d-445d-b211-368794d7a2df",
+          "label": "Exercício de funções em regime de exclusividade",
+          "type": "RadioBtn",
+          "value": "0"
+        },
+        {
+          "uuid": "54854c64-5845-40bb-a536-8c03da55420a",
+          "label": "Sexo",
+          "type": "RadioBtn",
+          "value": "M"
+        },
+        {
+          "uuid": "a5bf96eb-8af0-4c05-bb76-a15f57f8490d",
+          "label": "Naturalidade",
+          "type": "Text",
+          "value": "Albufeira"
+        },
+        {
+          "uuid": "25fa81a1-70d2-4fca-8292-4717ba2e8cdb",
+          "label": "Data nascimento",
+          "type": "DatePicker",
+          "value": "1979-09-26T00:00:00"
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826211",
+          "label": "Estado Civil",
+          "type": "Multiselect",
+          "value": 0
+        },
+        {
+          "uuid": "2b75bfd8-392e-49d7-866f-1353a5e765c3",
+          "label": "Concelho",
+          "type": "Text",
+          "value": "FARO"
+        }
+      ],
+      "lists": [
+        {
+          "templateUuid": "112c6561-4a51-4f79-b637-bbd8d2c0c74c",
+          "rowIndex": 0,
+          "cells": {
+            "col17": "743708466",
+            "col18": "1/6"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 0,
+          "cells": {
+            "col1": "Administrador da Administração da Região Hidrográfica do Alg",
+            "col2": "Agência Portuguesa do Ambiente",
+            "col3": "Administração Indireta do Estado ",
+            "col4": "Lisboa",
+            "col5": "1",
+            "col6": "2020-02-18T20:14:00Z",
+            "col7": "2025-11-30T20:15:00Z",
+            "col8": null,
+            "col9": "510306624"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 1,
+          "cells": {
+            "col1": "Formador",
+            "col2": "Turismo de Portugal ",
+            "col3": "Escola de Hotelaria e Turismo ",
+            "col4": "Faro",
+            "col5": "1",
+            "col6": "2023-02-10T20:19:00Z",
+            "col7": "2023-04-29T23:04:00Z",
+            "col8": null,
+            "col9": "508666236"
+          }
+        }
+      ],
+      "hiddenByReason": {
+        "0": 214,
+        "1": 100,
+        "4": 10,
+        "5": 1
+      }
+    }
+  ],
+  "provenance": {
+    "sourceId": "entidade_transparencia",
+    "sourceUrl": "https://entidadetransparencia.pt/titularidades/holder-11752/declaracoes",
+    "fetchedAt": "2026-07-27T06:33:04.572Z",
+    "extractorVersion": "ept-declarations@0.2.0"
+  }
+}

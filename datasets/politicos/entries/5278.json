@@ -6,6 +6,18 @@
   "oppositionKeys": [],
   "declarations": [
     {
+      "declarationId": 14013,
+      "natureType": 16,
+      "natureTypeLabel": "Replace",
+      "year": 2026,
+      "startDate": "2025-06-03T09:29:00.000Z",
+      "endDate": null,
+      "entity": "Assembleia da República - XVII Legislatura",
+      "board": "Assembleia da República",
+      "role": "Deputado",
+      "deliveryDate": "2026-06-02T17:27:49.053Z"
+    },
+    {
       "declarationId": 11956,
       "natureType": 2,
       "natureTypeLabel": "Substituição",
@@ -102,8 +114,342 @@
       "deliveryDate": "2024-05-24T10:22:23.310Z"
     }
   ],
-  "mostRecentDeclarationId": 11956,
+  "mostRecentDeclarationId": 14013,
   "content": [
+    {
+      "declarationId": 14013,
+      "fields": [
+        {
+          "uuid": "b8de313d-cc0d-445d-b211-368794d7a2df",
+          "label": "Exercício de funções em regime de exclusividade",
+          "type": "RadioBtn",
+          "value": "0"
+        },
+        {
+          "uuid": "54854c64-5845-40bb-a536-8c03da55420a",
+          "label": "Sexo",
+          "type": "RadioBtn",
+          "value": "M"
+        },
+        {
+          "uuid": "a5bf96eb-8af0-4c05-bb76-a15f57f8490d",
+          "label": "Naturalidade",
+          "type": "Text",
+          "value": "Lisboa"
+        },
+        {
+          "uuid": "25fa81a1-70d2-4fca-8292-4717ba2e8cdb",
+          "label": "Data nascimento",
+          "type": "DatePicker",
+          "value": "1972-03-15T00:00:00"
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826211",
+          "label": "Estado Civil",
+          "type": "Multiselect",
+          "value": 1
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826212",
+          "label": "Regime de Bens",
+          "type": "Multiselect",
+          "value": 1
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826213",
+          "label": "Nome do cônjuge ou unido/a de facto",
+          "type": "Text",
+          "value": "Glória Miranda Gutierrez"
+        },
+        {
+          "uuid": "2b75bfd8-392e-49d7-866f-1353a5e765c3",
+          "label": "Concelho",
+          "type": "Text",
+          "value": "LISBOA"
+        }
+      ],
+      "lists": [
+        {
+          "templateUuid": "112c6561-4a51-4f79-b637-bbd8d2c0c74c",
+          "rowIndex": 2,
+          "cells": {
+            "col17": "752466496",
+            "col18": "2/9"
+          }
+        },
+        {
+          "templateUuid": "70fdd906-58d5-4682-967d-90ae90805436",
+          "rowIndex": 0,
+          "cells": {
+            "col4": 0.49,
+            "col17": null
+          }
+        },
+        {
+          "templateUuid": "53168cfb-433e-41e6-9b23-33c1eac7fa6f",
+          "rowIndex": 1,
+          "cells": {
+            "col29": "752466496",
+            "col30": "2/9"
+          }
+        },
+        {
+          "templateUuid": "873b46af-f3a5-4329-9aa0-a04fd1114467",
+          "rowIndex": 2,
+          "cells": {
+            "col11": "752466496",
+            "col12": "2/9"
+          }
+        },
+        {
+          "templateUuid": "873b46af-f3a5-4329-9aa0-a04fd1114467",
+          "rowIndex": 3,
+          "cells": {
+            "col11": "752466496",
+            "col12": "2/9"
+          }
+        },
+        {
+          "templateUuid": "873b46af-f3a5-4329-9aa0-a04fd1114467",
+          "rowIndex": 4,
+          "cells": {
+            "col11": "752466496",
+            "col12": "2/9"
+          }
+        },
+        {
+          "templateUuid": "8a7cfdae-1d47-41f9-a366-5ba020c1b90f",
+          "rowIndex": 0,
+          "cells": {
+            "col15": "752466496",
+            "col16": "2/9"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 0,
+          "cells": {
+            "col1": "Secretário de Estado da Internacionalização",
+            "col2": "Governo",
+            "col3": "Governo",
+            "col4": "Lisboa",
+            "col5": "1",
+            "col6": "2017-07-13T23:00:00Z",
+            "col7": "2022-03-28T23:00:00Z",
+            "col8": "false",
+            "col9": "600054128"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 1,
+          "cells": {
+            "col1": "Deputado",
+            "col2": "Assembleia da República",
+            "col3": "Órgão de Soberania - Legislativo",
+            "col4": "Lisboa",
+            "col5": "1",
+            "col6": "2022-03-28T23:00:00Z",
+            "col7": "2024-03-26T00:00:00Z",
+            "col8": "false",
+            "col9": "600054128"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 2,
+          "cells": {
+            "col1": "Professor",
+            "col2": "Universidade Europeia",
+            "col3": "Ensino Universitário",
+            "col4": "Lisboa",
+            "col5": "1",
+            "col6": "2022-09-30T23:00:00Z",
+            "col7": null,
+            "col8": "false",
+            "col9": "504669788"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 3,
+          "cells": {
+            "col1": "Membro do Conselho de Fundadores",
+            "col2": "Fundação Res Publica",
+            "col3": "Política",
+            "col4": "Lisboa",
+            "col5": "0",
+            "col6": "2013-01-10T00:00:00Z",
+            "col7": null,
+            "col8": "false",
+            "col9": "508519420"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 4,
+          "cells": {
+            "col1": "Secretário Nacional",
+            "col2": "Partido Socialista",
+            "col3": "Política",
+            "col4": "Lisboa",
+            "col5": "0",
+            "col6": "2016-06-14T23:00:00Z",
+            "col7": "2024-04-01T23:00:00Z",
+            "col8": "false",
+            "col9": "501312188"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 5,
+          "cells": {
+            "col1": "Professor",
+            "col2": "Universidade Lusófona",
+            "col3": "Ensino Superior",
+            "col4": "Lisboa",
+            "col5": "1",
+            "col6": "2024-10-07T14:20:00Z",
+            "col7": "2025-02-28T11:05:00Z",
+            "col8": "false",
+            "col9": "501679529"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 6,
+          "cells": {
+            "col1": "Professor",
+            "col2": "ISG",
+            "col3": "Ensino Superior",
+            "col4": "Lisboa",
+            "col5": "1",
+            "col6": "2025-02-11T11:04:00Z",
+            "col7": "2025-07-31T09:32:00Z",
+            "col8": "false",
+            "col9": "500743282"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 7,
+          "cells": {
+            "col1": "Deputado",
+            "col2": "Assembleia da República",
+            "col3": "Órgão de Soberania",
+            "col4": "Lisboa",
+            "col5": "1",
+            "col6": "2024-03-26T11:49:00Z",
+            "col7": "2025-06-02T10:49:00Z",
+            "col8": null,
+            "col9": "600054128"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 8,
+          "cells": {
+            "col1": "Professor",
+            "col2": "Universidade Lusófona",
+            "col3": "Ensino Superior",
+            "col4": "Lisboa",
+            "col5": "1",
+            "col6": "2025-10-01T09:30:00Z",
+            "col7": null,
+            "col8": null,
+            "col9": "501679529"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 9,
+          "cells": {
+            "col1": "Membro de Assembleia de Freguesia",
+            "col2": "Freguesia dos Olivais",
+            "col3": "Autárquico",
+            "col4": "Lisboa",
+            "col5": "0",
+            "col6": "2025-10-31T10:31:00Z",
+            "col7": null,
+            "col8": null,
+            "col9": "507001460"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 10,
+          "cells": {
+            "col1": "Vogal",
+            "col2": "Junta de Freguesia dos Olivais",
+            "col3": "Autárquico",
+            "col4": "Lisboa",
+            "col5": "0",
+            "col6": "2025-11-07T10:32:00Z",
+            "col7": null,
+            "col8": null,
+            "col9": "507001460"
+          }
+        },
+        {
+          "templateUuid": "62fb0107-a68d-4ba2-822b-bc8adc54369b",
+          "rowIndex": 0,
+          "cells": {
+            "col1": "Senha de Presença",
+            "col2": "Junta de Freguesia dos Olivais",
+            "col3": "Autarquia",
+            "col4": "Presidência da Assembleia de Freguesia",
+            "col5": "2025-10-31T16:11:00Z",
+            "col6": "507001460",
+            "col7": null,
+            "col8": 0,
+            "col9": null
+          }
+        },
+        {
+          "templateUuid": "9b58c917-b14c-4eed-9b3c-40c3d99d45da",
+          "rowIndex": 0,
+          "cells": {
+            "col1": "The Flow Game Company Consultores, Lda",
+            "col2": "Consultoria",
+            "col3": "Lisboa",
+            "col4": 245000,
+            "col5": 0.49,
+            "col6": 2,
+            "col7": "505675218"
+          }
+        },
+        {
+          "templateUuid": "9b58c917-b14c-4eed-9b3c-40c3d99d45da",
+          "rowIndex": 1,
+          "cells": {
+            "col1": "CCAM Loures",
+            "col2": "Banca Cooperativa",
+            "col3": "Loures",
+            "col4": 50000,
+            "col5": 0.0001,
+            "col6": 2,
+            "col7": "501055843"
+          }
+        },
+        {
+          "templateUuid": "fd85f91f-2803-41bc-b315-ede3a4a66d4e",
+          "rowIndex": 0,
+          "cells": {
+            "col1": 6,
+            "col2": "2001-08-31T23:00:00Z",
+            "col3": null,
+            "col4": "Ainda que com vínculo suspenso desde Outubro de 2015, sou profissionalmente Professor Universitário no ISCTE-IUL.",
+            "col5": "Outra situação"
+          }
+        }
+      ],
+      "hiddenByReason": {
+        "0": 278,
+        "1": 153,
+        "4": 11,
+        "5": 1
+      }
+    },
     {
       "declarationId": 11956,
       "fields": [
@@ -1832,7 +2178,7 @@
   "provenance": {
     "sourceId": "entidade_transparencia",
     "sourceUrl": "https://entidadetransparencia.pt/titularidades/holder-5278/declaracoes",
-    "fetchedAt": "2026-04-22T16:13:25.058Z",
+    "fetchedAt": "2026-07-27T06:20:32.371Z",
     "extractorVersion": "ept-declarations@0.2.0"
   }
 }

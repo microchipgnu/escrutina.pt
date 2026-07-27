@@ -6,6 +6,18 @@
   "oppositionKeys": [],
   "declarations": [
     {
+      "declarationId": 13872,
+      "natureType": 2,
+      "natureTypeLabel": "Substituição",
+      "year": 2026,
+      "startDate": "2025-10-30T15:50:00.000Z",
+      "endDate": null,
+      "entity": "Câmara Municipal de Montalegre",
+      "board": "Câmara Municipal",
+      "role": "Presidente da Câmara Municipal",
+      "deliveryDate": "2026-05-18T11:17:26.873Z"
+    },
+    {
       "declarationId": 12638,
       "natureType": 4,
       "natureTypeLabel": "Cessação",
@@ -78,8 +90,175 @@
       "deliveryDate": "2025-02-06T14:41:29.537Z"
     }
   ],
-  "mostRecentDeclarationId": 12638,
+  "mostRecentDeclarationId": 13872,
   "content": [
+    {
+      "declarationId": 13872,
+      "fields": [
+        {
+          "uuid": "b8de313d-cc0d-445d-b211-368794d7a2df",
+          "label": "Exercício de funções em regime de exclusividade",
+          "type": "RadioBtn",
+          "value": "1"
+        },
+        {
+          "uuid": "54854c64-5845-40bb-a536-8c03da55420a",
+          "label": "Sexo",
+          "type": "RadioBtn",
+          "value": "F"
+        },
+        {
+          "uuid": "a5bf96eb-8af0-4c05-bb76-a15f57f8490d",
+          "label": "Naturalidade",
+          "type": "Text",
+          "value": "S. Sebastião da Pedreira"
+        },
+        {
+          "uuid": "25fa81a1-70d2-4fca-8292-4717ba2e8cdb",
+          "label": "Data nascimento",
+          "type": "DatePicker",
+          "value": "1965-03-30T00:00:00"
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826211",
+          "label": "Estado Civil",
+          "type": "Multiselect",
+          "value": 1
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826212",
+          "label": "Regime de Bens",
+          "type": "Multiselect",
+          "value": 0
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826213",
+          "label": "Nome do cônjuge ou unido/a de facto",
+          "type": "Text",
+          "value": "Luis Filipe Pedreira Alves"
+        },
+        {
+          "uuid": "2b75bfd8-392e-49d7-866f-1353a5e765c3",
+          "label": "Concelho",
+          "type": "Text",
+          "value": "Montalegre"
+        }
+      ],
+      "lists": [
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 9,
+          "cells": {
+            "col1": "Presidente da Assembleia Geral ",
+            "col2": "EHATB, EIM, SA",
+            "col3": "Sociedade Anónima",
+            "col4": "Rua D. Nuno Álvares Pereira, nº 12A-4870-160 Ribeira de Pena",
+            "col5": "0",
+            "col6": "2026-01-01T15:23:00Z",
+            "col7": "2026-12-31T15:23:00Z",
+            "col8": null,
+            "col9": "502227842"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 10,
+          "cells": {
+            "col1": "Presidente da Assembleia Geral ",
+            "col2": "ADRAT",
+            "col3": "Associação Desenvolvimento - Alto Tâmega e Barroso",
+            "col4": "Chaves",
+            "col5": "0",
+            "col6": "2025-01-01T15:30:00Z",
+            "col7": "2025-12-31T15:30:00Z",
+            "col8": null,
+            "col9": "502787228"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 11,
+          "cells": {
+            "col1": "Presidente da Direção",
+            "col2": "ADRAT",
+            "col3": "Associação Desenvolvimento - Alto Tâmega e Barroso",
+            "col4": "Chaves",
+            "col5": "0",
+            "col6": "2026-01-27T15:31:00Z",
+            "col7": null,
+            "col8": null,
+            "col9": "502787228"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 12,
+          "cells": {
+            "col1": "Presidente do Conselho Intermunicipal",
+            "col2": "CIMAT",
+            "col3": "Pessoa Colectiva de Direito Público-Alto Tâmega e Barroso",
+            "col4": "Chaves",
+            "col5": "0",
+            "col6": "2026-01-01T15:34:00Z",
+            "col7": "2026-12-31T15:35:00Z",
+            "col8": null,
+            "col9": "510957579"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 13,
+          "cells": {
+            "col1": "Vogal da Direção",
+            "col2": "Aquavalor",
+            "col3": "Associação privada sem fins lucrativos",
+            "col4": "Chaves",
+            "col5": "0",
+            "col6": "2025-12-16T15:50:00Z",
+            "col7": "2028-12-16T15:50:00Z",
+            "col8": null,
+            "col9": "515134465"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 14,
+          "cells": {
+            "col1": "Vogal da Comissão Permanente",
+            "col2": "Conselho Regional do Norte",
+            "col3": " Instituto Público de regime especial",
+            "col4": "Porto",
+            "col5": "0",
+            "col6": "2025-12-02T11:16:00Z",
+            "col7": null,
+            "col8": null,
+            "col9": "517713233"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 15,
+          "cells": {
+            "col1": "Vogal do Conselho Diretivo",
+            "col2": "Associação de Municípios do Alto Tâmega",
+            "col3": "Pessoa Colectiva de Direito Público-Alto Tâmega e Barroso",
+            "col4": "Av. dos Aliados, 9 5400-038 Chaves",
+            "col5": "0",
+            "col6": "2026-01-01T15:53:00Z",
+            "col7": "2026-12-31T15:53:00Z",
+            "col8": null,
+            "col9": "502924055"
+          }
+        }
+      ],
+      "hiddenByReason": {
+        "0": 227,
+        "1": 92,
+        "3": 81,
+        "4": 11,
+        "5": 1
+      }
+    },
     {
       "declarationId": 12638,
       "fields": [
@@ -550,7 +729,7 @@
   "provenance": {
     "sourceId": "entidade_transparencia",
     "sourceUrl": "https://entidadetransparencia.pt/titularidades/holder-4119/declaracoes",
-    "fetchedAt": "2026-04-22T17:01:55.809Z",
+    "fetchedAt": "2026-07-27T06:28:22.941Z",
     "extractorVersion": "ept-declarations@0.2.0"
   }
 }

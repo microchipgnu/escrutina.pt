@@ -6,6 +6,18 @@
   "oppositionKeys": [],
   "declarations": [
     {
+      "declarationId": 13842,
+      "natureType": 2,
+      "natureTypeLabel": "Substituição",
+      "year": 2026,
+      "startDate": "2025-06-03T10:53:00.000Z",
+      "endDate": null,
+      "entity": "Assembleia da República - XVII Legislatura",
+      "board": "Assembleia da República",
+      "role": "Deputada",
+      "deliveryDate": "2026-05-13T15:42:51.610Z"
+    },
+    {
       "declarationId": 6962,
       "natureType": 1,
       "natureTypeLabel": "Inicial",
@@ -18,8 +30,117 @@
       "deliveryDate": "2025-08-06T12:34:39.070Z"
     }
   ],
-  "mostRecentDeclarationId": 6962,
+  "mostRecentDeclarationId": 13842,
   "content": [
+    {
+      "declarationId": 13842,
+      "fields": [
+        {
+          "uuid": "b8de313d-cc0d-445d-b211-368794d7a2df",
+          "label": "Exercício de funções em regime de exclusividade",
+          "type": "RadioBtn",
+          "value": "1"
+        },
+        {
+          "uuid": "54854c64-5845-40bb-a536-8c03da55420a",
+          "label": "Sexo",
+          "type": "RadioBtn",
+          "value": "F"
+        },
+        {
+          "uuid": "a5bf96eb-8af0-4c05-bb76-a15f57f8490d",
+          "label": "Naturalidade",
+          "type": "Text",
+          "value": "Portuguesa"
+        },
+        {
+          "uuid": "25fa81a1-70d2-4fca-8292-4717ba2e8cdb",
+          "label": "Data nascimento",
+          "type": "DatePicker",
+          "value": "1999-07-25T00:00:00"
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826211",
+          "label": "Estado Civil",
+          "type": "Multiselect",
+          "value": 0
+        },
+        {
+          "uuid": "2b75bfd8-392e-49d7-866f-1353a5e765c3",
+          "label": "Concelho",
+          "type": "Text",
+          "value": "Lamego"
+        }
+      ],
+      "lists": [
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 0,
+          "cells": {
+            "col1": "International shipping",
+            "col2": "Euromar",
+            "col3": "Shipping",
+            "col4": "Funchal ",
+            "col5": "1",
+            "col6": "2023-05-15T11:16:00Z",
+            "col7": "2025-06-02T14:23:00Z",
+            "col8": null,
+            "col9": "510874819"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 1,
+          "cells": {
+            "col1": "SG JS",
+            "col2": "PS",
+            "col3": "Política",
+            "col4": "Lisboa ",
+            "col5": "0",
+            "col6": "2025-03-01T12:24:00Z",
+            "col7": null,
+            "col8": null,
+            "col9": "501312188"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 2,
+          "cells": {
+            "col1": "Membro da Assembleia Municipal ",
+            "col2": "Município de Lamego ",
+            "col3": "Órgão Autárquico ",
+            "col4": "Lamego",
+            "col5": "1",
+            "col6": "2025-11-01T15:35:00Z",
+            "col7": null,
+            "col8": null,
+            "col9": "506572218"
+          }
+        },
+        {
+          "templateUuid": "62fb0107-a68d-4ba2-822b-bc8adc54369b",
+          "rowIndex": 0,
+          "cells": {
+            "col1": "Senhas de Presença ",
+            "col2": "Município de Lamego ",
+            "col3": "Órgão Autárquico ",
+            "col4": "Senhas de Presença",
+            "col5": "2025-11-01T15:41:00Z",
+            "col6": "506572218",
+            "col7": null,
+            "col8": 0,
+            "col9": null
+          }
+        }
+      ],
+      "hiddenByReason": {
+        "0": 200,
+        "1": 90,
+        "4": 10,
+        "5": 1
+      }
+    },
     {
       "declarationId": 6962,
       "fields": [
@@ -103,7 +224,7 @@
   "provenance": {
     "sourceId": "entidade_transparencia",
     "sourceUrl": "https://entidadetransparencia.pt/titularidades/holder-8091/declaracoes",
-    "fetchedAt": "2026-04-22T16:21:18.768Z",
+    "fetchedAt": "2026-07-27T06:35:18.958Z",
     "extractorVersion": "ept-declarations@0.2.0"
   }
 }

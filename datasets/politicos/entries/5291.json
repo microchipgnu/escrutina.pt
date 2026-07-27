@@ -6,6 +6,30 @@
   "oppositionKeys": [],
   "declarations": [
     {
+      "declarationId": 13517,
+      "natureType": 32,
+      "natureTypeLabel": "ReElection",
+      "year": 2026,
+      "startDate": "2025-11-04T00:00:00.000Z",
+      "endDate": null,
+      "entity": "Câmara Municipal de Barcelos",
+      "board": "Câmara Municipal",
+      "role": "Vereador",
+      "deliveryDate": "2026-04-14T16:39:24.727Z"
+    },
+    {
+      "declarationId": 13516,
+      "natureType": 1,
+      "natureTypeLabel": "Inicial",
+      "year": 2026,
+      "startDate": "2024-03-26T00:00:00.000Z",
+      "endDate": "2025-06-02T23:00:00.000Z",
+      "entity": "Assembleia da República",
+      "board": "Assembleia da República",
+      "role": "Deputado",
+      "deliveryDate": "2026-04-14T15:55:30.320Z"
+    },
+    {
       "declarationId": 4506,
       "natureType": 2,
       "natureTypeLabel": "Substituição",
@@ -30,8 +54,213 @@
       "deliveryDate": "2024-06-26T16:50:39.300Z"
     }
   ],
-  "mostRecentDeclarationId": 4506,
+  "mostRecentDeclarationId": 13517,
   "content": [
+    {
+      "declarationId": 13517,
+      "fields": [
+        {
+          "uuid": "22cdd43f-aebd-43c1-8b47-0eafedb644c8",
+          "label": "Outro Órgão",
+          "type": "Text",
+          "value": "Câmara Municipal"
+        },
+        {
+          "uuid": "c83b94a9-5d7a-4061-a001-0c3522d2e533",
+          "label": "Outra Entidade",
+          "type": "Text",
+          "value": "Município de Barcelos"
+        },
+        {
+          "uuid": "6a4b3e2d-c82c-49f8-a1c0-5ad86ddb0d67",
+          "label": "Outro Cargo/Função",
+          "type": "Text",
+          "value": "Vereador em regime de permanência"
+        },
+        {
+          "uuid": "b8de313d-cc0d-445d-b211-368794d7a2df",
+          "label": "Exercício de funções em regime de exclusividade",
+          "type": "RadioBtn",
+          "value": "1"
+        },
+        {
+          "uuid": "54854c64-5845-40bb-a536-8c03da55420a",
+          "label": "Sexo",
+          "type": "RadioBtn",
+          "value": "M"
+        },
+        {
+          "uuid": "a5bf96eb-8af0-4c05-bb76-a15f57f8490d",
+          "label": "Naturalidade",
+          "type": "Text",
+          "value": "Barcelos "
+        },
+        {
+          "uuid": "25fa81a1-70d2-4fca-8292-4717ba2e8cdb",
+          "label": "Data nascimento",
+          "type": "DatePicker",
+          "value": "1984-05-05T00:00:00"
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826211",
+          "label": "Estado Civil",
+          "type": "Multiselect",
+          "value": 0
+        },
+        {
+          "uuid": "2b75bfd8-392e-49d7-866f-1353a5e765c3",
+          "label": "Concelho",
+          "type": "Text",
+          "value": "Matosinhos "
+        }
+      ],
+      "lists": [
+        {
+          "templateUuid": "70fdd906-58d5-4682-967d-90ae90805436",
+          "rowIndex": 0,
+          "cells": {
+            "col4": 1,
+            "col17": null
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 0,
+          "cells": {
+            "col1": "Vereador com Pelouros em regime de não permanência ",
+            "col2": "Câmara Municipal de Barcelos ",
+            "col3": "Autarquia ",
+            "col4": "Largo do Município 4750-323 , Barcelos ",
+            "col5": "0",
+            "col6": "2019-10-24T23:00:00Z",
+            "col7": "2025-03-17T00:00:00Z",
+            "col8": "false",
+            "col9": "505584760"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 1,
+          "cells": {
+            "col1": "Deputado",
+            "col2": "Assembleia da República",
+            "col3": "Representante Poder Legislativo",
+            "col4": "Palácio de São Bento Lisboa",
+            "col5": "1",
+            "col6": "2019-10-25T15:34:00Z",
+            "col7": "2025-06-03T15:34:00Z",
+            "col8": null,
+            "col9": "600054128"
+          }
+        },
+        {
+          "templateUuid": "9b58c917-b14c-4eed-9b3c-40c3d99d45da",
+          "rowIndex": 0,
+          "cells": {
+            "col1": "Ambigold Invest lda",
+            "col2": "Limpeza Espaço Público; Consultoria Financeira",
+            "col3": "Vila Work Business Center Barcelos, Av. Quinta da Cal nr125",
+            "col4": 7500000,
+            "col5": 1,
+            "col6": 2,
+            "col7": "509048382",
+            "col8": 1
+          }
+        }
+      ],
+      "hiddenByReason": {
+        "0": 239,
+        "1": 99,
+        "4": 11,
+        "5": 1
+      }
+    },
+    {
+      "declarationId": 13516,
+      "fields": [
+        {
+          "uuid": "b8de313d-cc0d-445d-b211-368794d7a2df",
+          "label": "Exercício de funções em regime de exclusividade",
+          "type": "RadioBtn",
+          "value": "1"
+        },
+        {
+          "uuid": "54854c64-5845-40bb-a536-8c03da55420a",
+          "label": "Sexo",
+          "type": "RadioBtn",
+          "value": "M"
+        },
+        {
+          "uuid": "a5bf96eb-8af0-4c05-bb76-a15f57f8490d",
+          "label": "Naturalidade",
+          "type": "Text",
+          "value": "Barcelos "
+        },
+        {
+          "uuid": "25fa81a1-70d2-4fca-8292-4717ba2e8cdb",
+          "label": "Data nascimento",
+          "type": "DatePicker",
+          "value": "1984-05-05T00:00:00"
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826211",
+          "label": "Estado Civil",
+          "type": "Multiselect",
+          "value": 0
+        },
+        {
+          "uuid": "2b75bfd8-392e-49d7-866f-1353a5e765c3",
+          "label": "Concelho",
+          "type": "Text",
+          "value": "Matosinhos "
+        }
+      ],
+      "lists": [
+        {
+          "templateUuid": "70fdd906-58d5-4682-967d-90ae90805436",
+          "rowIndex": 0,
+          "cells": {
+            "col4": 1,
+            "col17": null
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 0,
+          "cells": {
+            "col1": "Vereador com Pelouros em regime de não permanência ",
+            "col2": "Câmara Municipal de Barcelos ",
+            "col3": "Autarquia ",
+            "col4": "Largo do Município 4750-323 , Barcelos ",
+            "col5": "0",
+            "col6": "2021-10-17T23:00:00Z",
+            "col7": null,
+            "col8": "false",
+            "col9": "505584760"
+          }
+        },
+        {
+          "templateUuid": "9b58c917-b14c-4eed-9b3c-40c3d99d45da",
+          "rowIndex": 0,
+          "cells": {
+            "col1": "Ambigold Invest lda",
+            "col2": "Limpeza Espaço Público; Consultoria Financeira",
+            "col3": "Vila Work Business Center Barcelos, Av. Quinta da Cal nr125",
+            "col4": 7500000,
+            "col5": 1,
+            "col6": 2,
+            "col7": "509048382",
+            "col8": 1
+          }
+        }
+      ],
+      "hiddenByReason": {
+        "0": 249,
+        "1": 100,
+        "4": 10,
+        "5": 1
+      }
+    },
     {
       "declarationId": 4506,
       "fields": [
@@ -208,7 +437,7 @@
   "provenance": {
     "sourceId": "entidade_transparencia",
     "sourceUrl": "https://entidadetransparencia.pt/titularidades/holder-5291/declaracoes",
-    "fetchedAt": "2026-04-22T16:37:25.748Z",
+    "fetchedAt": "2026-07-27T06:18:20.281Z",
     "extractorVersion": "ept-declarations@0.2.0"
   }
 }

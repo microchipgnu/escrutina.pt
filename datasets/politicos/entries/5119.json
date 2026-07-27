@@ -6,6 +6,18 @@
   "oppositionKeys": [],
   "declarations": [
     {
+      "declarationId": 13603,
+      "natureType": 16,
+      "natureTypeLabel": "Replace",
+      "year": 2026,
+      "startDate": "2025-06-03T16:48:00.000Z",
+      "endDate": null,
+      "entity": "Assembleia da República - XVII Legislatura",
+      "board": "Assembleia da República",
+      "role": "Deputado",
+      "deliveryDate": "2026-04-21T16:36:00.813Z"
+    },
+    {
       "declarationId": 8133,
       "natureType": 16,
       "natureTypeLabel": "Replace",
@@ -66,8 +78,159 @@
       "deliveryDate": "2024-05-26T16:41:04.243Z"
     }
   ],
-  "mostRecentDeclarationId": 8133,
+  "mostRecentDeclarationId": 13603,
   "content": [
+    {
+      "declarationId": 13603,
+      "fields": [
+        {
+          "uuid": "b8de313d-cc0d-445d-b211-368794d7a2df",
+          "label": "Exercício de funções em regime de exclusividade",
+          "type": "RadioBtn",
+          "value": "1"
+        },
+        {
+          "uuid": "54854c64-5845-40bb-a536-8c03da55420a",
+          "label": "Sexo",
+          "type": "RadioBtn",
+          "value": "M"
+        },
+        {
+          "uuid": "a5bf96eb-8af0-4c05-bb76-a15f57f8490d",
+          "label": "Naturalidade",
+          "type": "Text",
+          "value": "Paredes"
+        },
+        {
+          "uuid": "25fa81a1-70d2-4fca-8292-4717ba2e8cdb",
+          "label": "Data nascimento",
+          "type": "DatePicker",
+          "value": "1983-12-16T00:00:00"
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826211",
+          "label": "Estado Civil",
+          "type": "Multiselect",
+          "value": 1
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826212",
+          "label": "Regime de Bens",
+          "type": "Multiselect",
+          "value": 0
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826213",
+          "label": "Nome do cônjuge ou unido/a de facto",
+          "type": "Text",
+          "value": "Cristiana Filipa Moreira da Silva"
+        },
+        {
+          "uuid": "2b75bfd8-392e-49d7-866f-1353a5e765c3",
+          "label": "Concelho",
+          "type": "Text",
+          "value": "Paredes"
+        }
+      ],
+      "lists": [
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 0,
+          "cells": {
+            "col1": "Presidente ",
+            "col2": "CCF-Centro de Competências Ferroviário",
+            "col3": "Associação sem fins Lucrativos",
+            "col4": "Guifões",
+            "col5": "0",
+            "col6": "2021-10-20T18:57:00Z",
+            "col7": "2024-06-11T19:01:00Z",
+            "col8": "false",
+            "col9": "516264362"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 1,
+          "cells": {
+            "col1": "Presidente ",
+            "col2": "Junta de Freguesia de Beire",
+            "col3": "Junta de Freguesia ",
+            "col4": "Rua da Boavista 26",
+            "col5": "0",
+            "col6": "2021-10-19T23:00:00Z",
+            "col7": "2029-11-05T00:00:00Z",
+            "col8": "false",
+            "col9": "507550820"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 2,
+          "cells": {
+            "col1": "Membro da Assembleia Municipal ",
+            "col2": "Câmara Municipal de Paredes",
+            "col3": "Autarquia local",
+            "col4": "Paredes ",
+            "col5": "0",
+            "col6": "2021-10-19T23:00:00Z",
+            "col7": "2029-11-05T00:00:00Z",
+            "col8": null,
+            "col9": "506 656 128"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 3,
+          "cells": {
+            "col1": "Deputado ",
+            "col2": "Assembleia da Republica ",
+            "col3": "Órgão de soberania",
+            "col4": "Lisboa ",
+            "col5": "1",
+            "col6": "2025-11-29T18:18:00Z",
+            "col7": "2029-05-17T23:00:00Z",
+            "col8": null,
+            "col9": "600054128"
+          }
+        },
+        {
+          "templateUuid": "62fb0107-a68d-4ba2-822b-bc8adc54369b",
+          "rowIndex": 0,
+          "cells": {
+            "col1": "Senha Membro Assembleia Municipal ",
+            "col2": "Camara Municipal Paredes ",
+            "col3": "Autarquia ",
+            "col4": "Politica ",
+            "col5": "2021-10-19T23:00:00Z",
+            "col6": "506656128",
+            "col7": null,
+            "col8": 0,
+            "col9": null
+          }
+        },
+        {
+          "templateUuid": "62fb0107-a68d-4ba2-822b-bc8adc54369b",
+          "rowIndex": 1,
+          "cells": {
+            "col1": "Compensação para encargos presidentes de junta",
+            "col2": "Junta de Freguesia de Beire ",
+            "col3": "Freguesia ",
+            "col4": "Politica ",
+            "col5": "2021-10-19T23:00:00Z",
+            "col6": "507 550 820 ",
+            "col7": null,
+            "col8": 0,
+            "col9": null
+          }
+        }
+      ],
+      "hiddenByReason": {
+        "0": 241,
+        "1": 157,
+        "4": 12,
+        "5": 1
+      }
+    },
     {
       "declarationId": 8133,
       "fields": [
@@ -692,7 +855,7 @@
   "provenance": {
     "sourceId": "entidade_transparencia",
     "sourceUrl": "https://entidadetransparencia.pt/titularidades/holder-5119/declaracoes",
-    "fetchedAt": "2026-04-22T16:14:07.526Z",
+    "fetchedAt": "2026-07-27T06:25:18.290Z",
     "extractorVersion": "ept-declarations@0.2.0"
   }
 }

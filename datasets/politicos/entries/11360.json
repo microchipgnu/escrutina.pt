@@ -1,0 +1,106 @@
+{
+  "schemaVersion": 1,
+  "holderId": 11360,
+  "name": "Isaura Cristina da Silva Correia",
+  "nif": "214957683",
+  "oppositionKeys": [],
+  "declarations": [
+    {
+      "declarationId": 11123,
+      "natureType": 1,
+      "natureTypeLabel": "Inicial",
+      "year": 2025,
+      "startDate": "2025-10-29T09:47:00.000Z",
+      "endDate": "2029-10-29T00:00:00.000Z",
+      "entity": "Junta de Freguesia de Grândola e Santa Margarida da Serra",
+      "board": "Junta de Freguesia",
+      "role": "Presidente",
+      "deliveryDate": "2025-12-29T17:17:13.537Z"
+    }
+  ],
+  "mostRecentDeclarationId": 11123,
+  "content": [
+    {
+      "declarationId": 11123,
+      "fields": [
+        {
+          "uuid": "d34723dc-dc8f-4515-abc3-eb2a16d58ed1",
+          "label": "Outro Titular",
+          "type": "Text",
+          "value": "Isaura Cristina da Silva Correia"
+        },
+        {
+          "uuid": "b8de313d-cc0d-445d-b211-368794d7a2df",
+          "label": "Exercício de funções em regime de exclusividade",
+          "type": "RadioBtn",
+          "value": "0"
+        },
+        {
+          "uuid": "54854c64-5845-40bb-a536-8c03da55420a",
+          "label": "Sexo",
+          "type": "RadioBtn",
+          "value": "F"
+        },
+        {
+          "uuid": "a5bf96eb-8af0-4c05-bb76-a15f57f8490d",
+          "label": "Naturalidade",
+          "type": "Text",
+          "value": "Santiago do Cacém"
+        },
+        {
+          "uuid": "25fa81a1-70d2-4fca-8292-4717ba2e8cdb",
+          "label": "Data nascimento",
+          "type": "DatePicker",
+          "value": "1978-04-07T00:00:00"
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826211",
+          "label": "Estado Civil",
+          "type": "Multiselect",
+          "value": 5
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826213",
+          "label": "Nome do cônjuge ou unido/a de facto",
+          "type": "Text",
+          "value": "Luís Miguel Romana Duarte Ferreira  "
+        },
+        {
+          "uuid": "2b75bfd8-392e-49d7-866f-1353a5e765c3",
+          "label": "Concelho",
+          "type": "Text",
+          "value": "Grândola"
+        }
+      ],
+      "lists": [
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 0,
+          "cells": {
+            "col1": "Tecnica Superior",
+            "col2": "Municipio de Grândola<",
+            "col3": "Público",
+            "col4": "Grândola",
+            "col5": "1",
+            "col6": "2025-10-30T17:12:00Z",
+            "col7": "2026-05-29T16:12:00Z",
+            "col8": null,
+            "col9": "506823318"
+          }
+        }
+      ],
+      "hiddenByReason": {
+        "0": 200,
+        "1": 90,
+        "4": 10,
+        "5": 1
+      }
+    }
+  ],
+  "provenance": {
+    "sourceId": "entidade_transparencia",
+    "sourceUrl": "https://entidadetransparencia.pt/titularidades/holder-11360/declaracoes",
+    "fetchedAt": "2026-07-27T06:22:56.537Z",
+    "extractorVersion": "ept-declarations@0.2.0"
+  }
+}

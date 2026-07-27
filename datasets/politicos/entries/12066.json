@@ -1,0 +1,157 @@
+{
+  "schemaVersion": 1,
+  "holderId": 12066,
+  "name": "Rui Jorge dos Santos Anunciação",
+  "nif": "209499494",
+  "oppositionKeys": [],
+  "declarations": [
+    {
+      "declarationId": 13904,
+      "natureType": 1,
+      "natureTypeLabel": "Inicial",
+      "year": 2026,
+      "startDate": "2026-03-26T00:00:00.000Z",
+      "endDate": null,
+      "entity": "Câmara Municipal de Sintra",
+      "board": "Câmara Municipal",
+      "role": "Diretor Municipal",
+      "deliveryDate": "2026-05-20T21:10:37.000Z"
+    }
+  ],
+  "mostRecentDeclarationId": 13904,
+  "content": [
+    {
+      "declarationId": 13904,
+      "fields": [
+        {
+          "uuid": "6a4b3e2d-c82c-49f8-a1c0-5ad86ddb0d67",
+          "label": "Outro Cargo/Função",
+          "type": "Text",
+          "value": "Diretor Municipal"
+        },
+        {
+          "uuid": "d34723dc-dc8f-4515-abc3-eb2a16d58ed1",
+          "label": "Outro Titular",
+          "type": "Text",
+          "value": "Rui Jorge dos Santos Anunciação"
+        },
+        {
+          "uuid": "b8de313d-cc0d-445d-b211-368794d7a2df",
+          "label": "Exercício de funções em regime de exclusividade",
+          "type": "RadioBtn",
+          "value": "1"
+        },
+        {
+          "uuid": "54854c64-5845-40bb-a536-8c03da55420a",
+          "label": "Sexo",
+          "type": "RadioBtn",
+          "value": "M"
+        },
+        {
+          "uuid": "a5bf96eb-8af0-4c05-bb76-a15f57f8490d",
+          "label": "Naturalidade",
+          "type": "Text",
+          "value": "Lisboa"
+        },
+        {
+          "uuid": "25fa81a1-70d2-4fca-8292-4717ba2e8cdb",
+          "label": "Data nascimento",
+          "type": "DatePicker",
+          "value": "1980-01-22T00:00:00"
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826211",
+          "label": "Estado Civil",
+          "type": "Multiselect",
+          "value": 1
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826212",
+          "label": "Regime de Bens",
+          "type": "Multiselect",
+          "value": 0
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826213",
+          "label": "Nome do cônjuge ou unido/a de facto",
+          "type": "Text",
+          "value": "Diva Filipa da Silva Miranda"
+        },
+        {
+          "uuid": "2b75bfd8-392e-49d7-866f-1353a5e765c3",
+          "label": "Concelho",
+          "type": "Text",
+          "value": "Santa Cruz"
+        }
+      ],
+      "lists": [
+        {
+          "templateUuid": "70fdd906-58d5-4682-967d-90ae90805436",
+          "rowIndex": 0,
+          "cells": {
+            "col4": 1,
+            "col17": null,
+            "col18": null,
+            "col19": null
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 0,
+          "cells": {
+            "col1": "Procurador",
+            "col2": "Administração Conjunta AUGI 57 Casal de Cambra",
+            "col3": "Reconversão AUGI",
+            "col4": "Casal de Cambra",
+            "col5": "1",
+            "col6": "2015-10-22T19:42:00Z",
+            "col7": "2025-05-31T19:45:00Z",
+            "col8": null,
+            "col9": "902055623"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 1,
+          "cells": {
+            "col1": "Solicitador",
+            "col2": "Rui Santos",
+            "col3": "Serviços Juridicos",
+            "col4": "Casal de Cambra",
+            "col5": "1",
+            "col6": "2007-02-12T20:46:00Z",
+            "col7": "2026-03-24T20:48:00Z",
+            "col8": null,
+            "col9": "209499494"
+          }
+        },
+        {
+          "templateUuid": "9b58c917-b14c-4eed-9b3c-40c3d99d45da",
+          "rowIndex": 0,
+          "cells": {
+            "col1": "Passos Concretos Lda",
+            "col2": "Gestão de Arrendamentos",
+            "col3": "Casal de Cambra",
+            "col4": 2500000,
+            "col5": 1,
+            "col6": 2,
+            "col7": "510041370",
+            "col8": 1
+          }
+        }
+      ],
+      "hiddenByReason": {
+        "0": 215,
+        "1": 92,
+        "4": 10,
+        "5": 1
+      }
+    }
+  ],
+  "provenance": {
+    "sourceId": "entidade_transparencia",
+    "sourceUrl": "https://entidadetransparencia.pt/titularidades/holder-12066/declaracoes",
+    "fetchedAt": "2026-07-27T06:34:11.974Z",
+    "extractorVersion": "ept-declarations@0.2.0"
+  }
+}

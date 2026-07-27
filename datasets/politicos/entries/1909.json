@@ -6,6 +6,18 @@
   "oppositionKeys": [],
   "declarations": [
     {
+      "declarationId": 13724,
+      "natureType": 2,
+      "natureTypeLabel": "Substituição",
+      "year": 2026,
+      "startDate": "2021-05-10T16:11:00.000Z",
+      "endDate": null,
+      "entity": "Instituto Nacional de Administração, I.P.",
+      "board": "Conselho Diretivo",
+      "role": "Presidente",
+      "deliveryDate": "2026-05-02T16:17:24.637Z"
+    },
+    {
       "declarationId": 12901,
       "natureType": 2,
       "natureTypeLabel": "Substituição",
@@ -30,8 +42,99 @@
       "deliveryDate": "2025-03-30T22:54:12.420Z"
     }
   ],
-  "mostRecentDeclarationId": 12901,
+  "mostRecentDeclarationId": 13724,
   "content": [
+    {
+      "declarationId": 13724,
+      "fields": [
+        {
+          "uuid": "b8de313d-cc0d-445d-b211-368794d7a2df",
+          "label": "Exercício de funções em regime de exclusividade",
+          "type": "RadioBtn",
+          "value": "0"
+        },
+        {
+          "uuid": "54854c64-5845-40bb-a536-8c03da55420a",
+          "label": "Sexo",
+          "type": "RadioBtn",
+          "value": "F"
+        },
+        {
+          "uuid": "a5bf96eb-8af0-4c05-bb76-a15f57f8490d",
+          "label": "Naturalidade",
+          "type": "Text",
+          "value": "Portuguesa"
+        },
+        {
+          "uuid": "25fa81a1-70d2-4fca-8292-4717ba2e8cdb",
+          "label": "Data nascimento",
+          "type": "DatePicker",
+          "value": "1971-07-08T00:00:00"
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826211",
+          "label": "Estado Civil",
+          "type": "Multiselect",
+          "value": 1
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826212",
+          "label": "Regime de Bens",
+          "type": "Multiselect",
+          "value": 1
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826213",
+          "label": "Nome do cônjuge ou unido/a de facto",
+          "type": "Text",
+          "value": "Jaime Granado de Almeida Teixeira Botelho"
+        },
+        {
+          "uuid": "2b75bfd8-392e-49d7-866f-1353a5e765c3",
+          "label": "Concelho",
+          "type": "Text",
+          "value": "Lisboa"
+        }
+      ],
+      "lists": [
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 0,
+          "cells": {
+            "col1": "Docente universitária",
+            "col2": "FDUP",
+            "col3": "Universidade",
+            "col4": "Porto",
+            "col5": "1",
+            "col6": "1995-12-04T21:43:00Z",
+            "col7": null,
+            "col8": "false",
+            "col9": "501413197"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 1,
+          "cells": {
+            "col1": "Investigadora",
+            "col2": "CIJ FDUP",
+            "col3": "Centro de Investigação",
+            "col4": "Porto",
+            "col5": "0",
+            "col6": "2016-02-01T22:45:00Z",
+            "col7": null,
+            "col8": "false",
+            "col9": "501413197"
+          }
+        }
+      ],
+      "hiddenByReason": {
+        "0": 270,
+        "1": 116,
+        "4": 11,
+        "5": 1
+      }
+    },
     {
       "declarationId": 12901,
       "fields": [
@@ -218,7 +321,7 @@
   "provenance": {
     "sourceId": "entidade_transparencia",
     "sourceUrl": "https://entidadetransparencia.pt/titularidades/holder-1909/declaracoes",
-    "fetchedAt": "2026-04-22T17:03:27.333Z",
+    "fetchedAt": "2026-07-27T06:29:13.370Z",
     "extractorVersion": "ept-declarations@0.2.0"
   }
 }

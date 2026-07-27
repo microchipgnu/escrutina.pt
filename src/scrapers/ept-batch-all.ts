@@ -5,7 +5,10 @@
  *
  *   --limit N    Only process the first N holders (default: all).
  *   --offset N   Skip the first N holders (useful with --limit for chunked runs).
- *   --force      Re-ingest even when a dataset file already exists.
+ *   --refresh    Re-check holders we already have and re-ingest only those whose
+ *                declaration set changed. Two cheap API calls per unchanged
+ *                holder, versus a full re-crawl.
+ *   --force      Re-ingest every holder unconditionally (~12h).
  *
  * This is a long-running operation (~12 hours at serial pace for ~11k holders).
  * Resumable: reruns skip holders whose file already exists. Errors are logged
@@ -23,10 +26,11 @@ interface Args {
   limit: number | null;
   offset: number;
   force: boolean;
+  refresh: boolean;
 }
 
 function parseArgs(argv: string[]): Args {
-  const a: Args = { limit: null, offset: 0, force: false };
+  const a: Args = { limit: null, offset: 0, force: false, refresh: false };
   for (let i = 0; i < argv.length; i++) {
     const arg = argv[i];
     if (arg === "--limit") {
@@ -45,6 +49,8 @@ function parseArgs(argv: string[]): Args {
       a.offset = n;
     } else if (arg === "--force") {
       a.force = true;
+    } else if (arg === "--refresh") {
+      a.refresh = true;
     } else {
       console.error(`Unknown argument: ${arg}`);
       process.exit(2);
@@ -74,7 +80,7 @@ async function main() {
     .slice(args.offset)
     .slice(0, args.limit ?? undefined);
   console.log(
-    `→ processing ${slice.length} holders${args.offset ? ` (offset ${args.offset})` : ""}${args.force ? " (force)" : ""}`,
+    `→ processing ${slice.length} holders${args.offset ? ` (offset ${args.offset})` : ""}${args.force ? " (force)" : args.refresh ? " (refresh)" : ""}`,
   );
   console.log("");
 
@@ -82,6 +88,7 @@ async function main() {
     total: slice.length,
     ingested: 0,
     skipped: 0,
+    unchanged: 0,
     noDeclarations: 0,
     errors: 0,
   };
@@ -94,9 +101,13 @@ async function main() {
     const prefix = `[${String(pos).padStart(5, " ")}/${slice.length}]`;
 
     try {
-      const r = await ingestHolder(h.value, { skipIfExists: !args.force });
+      const r = await ingestHolder(h.value, {
+        skipIfExists: !args.force,
+        refreshIfChanged: args.refresh && !args.force,
+      });
       if (r.skipped) {
         stats.skipped++;
+        if (r.unchanged) stats.unchanged++;
       } else {
         stats.ingested++;
         console.log(
@@ -123,6 +134,7 @@ async function main() {
       console.log(
         `   ── ${pos}/${slice.length} (${(pos / slice.length * 100).toFixed(1)}%)  ` +
         `ingested=${stats.ingested}  skipped=${stats.skipped}  ` +
+        `unchanged=${stats.unchanged}  ` +
         `noDecls=${stats.noDeclarations}  errors=${stats.errors}  ` +
         `elapsed=${formatDuration(elapsed)}  eta=${formatDuration(remainingSec * 1000)}`,
       );
@@ -151,6 +163,7 @@ async function main() {
   console.log(`processed:   ${slice.length}`);
   console.log(`ingested:    ${stats.ingested}`);
   console.log(`skipped:     ${stats.skipped}`);
+  console.log(`unchanged:   ${stats.unchanged}`);
   console.log(`noDecls:     ${stats.noDeclarations}`);
   console.log(`errors:      ${stats.errors}`);
   console.log(`duration:    ${formatDuration(finishedAt - startedAt)}`);

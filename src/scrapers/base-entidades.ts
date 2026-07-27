@@ -3,7 +3,7 @@
  * cumulative directory of every entity that has ever appeared in a
  * Portal BASE contract (as buyer or supplier), not a yearly split.
  *
- * Usage: bun run src/scrapers/base-entidades.ts
+ * Usage: bun run src/scrapers/base-entidades.ts [--force]
  *
  * Writes:
  *   raw/base/entidades.xlsx                         — cached source
@@ -13,46 +13,15 @@
 
 import { createWriteStream } from "node:fs";
 import { mkdir, readFile, writeFile, stat } from "node:fs/promises";
-import { pipeline } from "node:stream/promises";
-import { Readable } from "node:stream";
 import ExcelJS from "exceljs";
 import { BaseEntidade, type BaseEntidade as BaseEntidadeT } from "@/core/types";
+import { downloadResource } from "@/sources/base/download";
 import { toNumber, toString as toStr } from "@/sources/base/normalize";
 
 const INGESTOR_VERSION = "base-entidades@0.1.0";
-const UA =
-  "escrutina-pt-bot/0.1 (civic-tech research; contact: contact@escrutina.pt)";
 
 const DATASET_SLUG = "contratos-publicos-portal-base-impic-entidades";
 const KNOWN_RESOURCE_ID = "fff99122-a6f7-40b1-8787-21a1b4e324eb";
-
-interface DatasetResource {
-  title: string;
-  format: string;
-  url: string;
-  id: string;
-  filesize?: number;
-}
-
-async function resolveDownloadUrl(): Promise<string> {
-  try {
-    const res = await fetch(
-      `https://dados.gov.pt/api/1/datasets/${DATASET_SLUG}/`,
-      { headers: { "User-Agent": UA } },
-    );
-    if (res.ok) {
-      const json = (await res.json()) as { resources: DatasetResource[] };
-      const hit = json.resources.find(
-        (r) =>
-          r.format?.toLowerCase() === "xlsx" && r.title === "entidades.xlsx",
-      );
-      if (hit?.url) return hit.url;
-    }
-  } catch (e) {
-    console.warn(`  API resolution failed (${(e as Error).message})`);
-  }
-  return `https://dados.gov.pt/pt/datasets/r/${KNOWN_RESOURCE_ID}`;
-}
 
 async function fileExists(path: string): Promise<boolean> {
   try {
@@ -61,31 +30,6 @@ async function fileExists(path: string): Promise<boolean> {
   } catch {
     return false;
   }
-}
-
-async function downloadXlsx(): Promise<{ path: string; url: string }> {
-  await mkdir("raw/base", { recursive: true });
-  const path = "raw/base/entidades.xlsx";
-  const url = await resolveDownloadUrl();
-
-  if (await fileExists(path)) {
-    console.log(`  raw file already present: ${path}`);
-    return { path, url };
-  }
-
-  console.log(`  downloading ${url}`);
-  const res = await fetch(url, {
-    headers: { "User-Agent": UA },
-    redirect: "follow",
-  });
-  if (!res.ok || !res.body) {
-    throw new Error(`download failed: ${res.status} ${res.statusText}`);
-  }
-  const out = createWriteStream(path);
-  await pipeline(Readable.fromWeb(res.body as never), out);
-  const sz = (await stat(path)).size;
-  console.log(`  wrote ${path} (${(sz / 1024 / 1024).toFixed(1)} MB)`);
-  return { path, url };
 }
 
 function normalizeRow(
@@ -125,10 +69,24 @@ function normalizeRow(
 }
 
 async function main() {
+  const force = process.argv.slice(2).includes("--force");
   const fetchedAt = new Date().toISOString();
-  console.log(`→ BASE entidades`);
+  console.log(`→ BASE entidades${force ? " (force)" : ""}`);
 
-  const { path: xlsxPath, url: sourceUrl } = await downloadXlsx();
+  const outPath = "datasets/base-entidades/entidades.ndjson";
+  const dl = await downloadResource({
+    slug: DATASET_SLUG,
+    title: "entidades.xlsx",
+    fallbackResourceId: KNOWN_RESOURCE_ID,
+    path: "raw/base/entidades.xlsx",
+    force,
+  });
+  const { path: xlsxPath, url: sourceUrl } = dl;
+
+  if (!dl.downloaded && !force && (await fileExists(outPath))) {
+    console.log(`  skipping parse: ${outPath} already reflects this file`);
+    return;
+  }
 
   console.log(`  reading XLSX...`);
   const wb = new ExcelJS.Workbook();
@@ -142,7 +100,6 @@ async function main() {
   });
 
   const outDir = "datasets/base-entidades";
-  const outPath = `${outDir}/entidades.ndjson`;
   await mkdir(outDir, { recursive: true });
   const outStream = createWriteStream(outPath);
 

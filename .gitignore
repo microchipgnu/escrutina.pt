@@ -20,9 +20,7 @@ tmp/
 *.tmp
 
 # ─ Large raw + derived data (lives in the GitHub Release) ──
-raw/base/
-raw/ept/
-raw/parlamento/
-raw/_probe-ept/
+# All of raw/ stays out — probe dirs can hold session cookies.
+raw/
 datasets/contratos/*.ndjson
 leads/

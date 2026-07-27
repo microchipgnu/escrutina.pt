@@ -6,6 +6,30 @@
   "oppositionKeys": [],
   "declarations": [
     {
+      "declarationId": 13890,
+      "natureType": 2,
+      "natureTypeLabel": "Substituição",
+      "year": 2026,
+      "startDate": "2025-10-25T09:25:00.000Z",
+      "endDate": null,
+      "entity": "Assembleia da República - XVII Legislatura",
+      "board": "Assembleia da República",
+      "role": "Deputado",
+      "deliveryDate": "2026-05-19T22:49:40.003Z"
+    },
+    {
+      "declarationId": 13889,
+      "natureType": 16,
+      "natureTypeLabel": "Replace",
+      "year": 2026,
+      "startDate": "2025-10-25T09:25:00.000Z",
+      "endDate": null,
+      "entity": "Assembleia da República - XVII Legislatura",
+      "board": "Assembleia da República",
+      "role": "Deputado",
+      "deliveryDate": "2026-05-19T22:47:23.663Z"
+    },
+    {
       "declarationId": 9232,
       "natureType": 2,
       "natureTypeLabel": "Substituição",
@@ -30,8 +54,160 @@
       "deliveryDate": "2025-11-06T12:25:17.763Z"
     }
   ],
-  "mostRecentDeclarationId": 9232,
+  "mostRecentDeclarationId": 13890,
   "content": [
+    {
+      "declarationId": 13890,
+      "fields": [
+        {
+          "uuid": "b8de313d-cc0d-445d-b211-368794d7a2df",
+          "label": "Exercício de funções em regime de exclusividade",
+          "type": "RadioBtn",
+          "value": "1"
+        },
+        {
+          "uuid": "54854c64-5845-40bb-a536-8c03da55420a",
+          "label": "Sexo",
+          "type": "RadioBtn",
+          "value": "M"
+        },
+        {
+          "uuid": "a5bf96eb-8af0-4c05-bb76-a15f57f8490d",
+          "label": "Naturalidade",
+          "type": "Text",
+          "value": "Canáda"
+        },
+        {
+          "uuid": "25fa81a1-70d2-4fca-8292-4717ba2e8cdb",
+          "label": "Data nascimento",
+          "type": "DatePicker",
+          "value": "1999-03-25T00:00:00"
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826211",
+          "label": "Estado Civil",
+          "type": "Multiselect",
+          "value": 1
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826212",
+          "label": "Regime de Bens",
+          "type": "Multiselect",
+          "value": 0
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826213",
+          "label": "Nome do cônjuge ou unido/a de facto",
+          "type": "Text",
+          "value": "Ana Rita da Silva Costa Carvalho"
+        },
+        {
+          "uuid": "2b75bfd8-392e-49d7-866f-1353a5e765c3",
+          "label": "Concelho",
+          "type": "Text",
+          "value": "BARCELOS"
+        }
+      ],
+      "lists": [
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 0,
+          "cells": {
+            "col1": "vogal da assembleia da freguesia ",
+            "col2": "junta de freguesia de Martim",
+            "col3": "assembleia de freguesia de martim",
+            "col4": "Av. de Martim 1566, 4755-313",
+            "col5": "1",
+            "col6": "2021-10-15T09:44:00Z",
+            "col7": "2025-10-12T09:44:00Z",
+            "col8": null,
+            "col9": "506 453 740"
+          }
+        }
+      ],
+      "hiddenByReason": {
+        "0": 222,
+        "1": 101,
+        "4": 12,
+        "5": 1
+      }
+    },
+    {
+      "declarationId": 13889,
+      "fields": [
+        {
+          "uuid": "b8de313d-cc0d-445d-b211-368794d7a2df",
+          "label": "Exercício de funções em regime de exclusividade",
+          "type": "RadioBtn",
+          "value": "1"
+        },
+        {
+          "uuid": "54854c64-5845-40bb-a536-8c03da55420a",
+          "label": "Sexo",
+          "type": "RadioBtn",
+          "value": "M"
+        },
+        {
+          "uuid": "a5bf96eb-8af0-4c05-bb76-a15f57f8490d",
+          "label": "Naturalidade",
+          "type": "Text",
+          "value": "Canáda"
+        },
+        {
+          "uuid": "25fa81a1-70d2-4fca-8292-4717ba2e8cdb",
+          "label": "Data nascimento",
+          "type": "DatePicker",
+          "value": "1999-03-25T00:00:00"
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826211",
+          "label": "Estado Civil",
+          "type": "Multiselect",
+          "value": 1
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826212",
+          "label": "Regime de Bens",
+          "type": "Multiselect",
+          "value": 0
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826213",
+          "label": "Nome do cônjuge ou unido/a de facto",
+          "type": "Text",
+          "value": "Ana Rita da Silva Costa Carvalho"
+        },
+        {
+          "uuid": "2b75bfd8-392e-49d7-866f-1353a5e765c3",
+          "label": "Concelho",
+          "type": "Text",
+          "value": "BARCELOS"
+        }
+      ],
+      "lists": [
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 0,
+          "cells": {
+            "col1": "vogal da assembleia da freguesia ",
+            "col2": "junta de freguesia de Martim",
+            "col3": "assembleia de freguesia de martim",
+            "col4": "Av. de Martim 1566, 4755-313",
+            "col5": "1",
+            "col6": "2021-10-15T09:44:00Z",
+            "col7": "2025-10-12T09:44:00Z",
+            "col8": null,
+            "col9": "506 453 740"
+          }
+        }
+      ],
+      "hiddenByReason": {
+        "0": 222,
+        "1": 101,
+        "4": 12,
+        "5": 1
+      }
+    },
     {
       "declarationId": 9232,
       "fields": [
@@ -188,7 +364,7 @@
   "provenance": {
     "sourceId": "entidade_transparencia",
     "sourceUrl": "https://entidadetransparencia.pt/titularidades/holder-5741/declaracoes",
-    "fetchedAt": "2026-04-22T16:14:12.798Z",
+    "fetchedAt": "2026-07-27T06:26:19.260Z",
     "extractorVersion": "ept-declarations@0.2.0"
   }
 }

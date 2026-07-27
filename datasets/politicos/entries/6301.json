@@ -6,6 +6,18 @@
   "oppositionKeys": [],
   "declarations": [
     {
+      "declarationId": 14150,
+      "natureType": 32,
+      "natureTypeLabel": "ReElection",
+      "year": 2026,
+      "startDate": "2026-05-16T23:00:00.000Z",
+      "endDate": "2028-05-17T15:16:00.000Z",
+      "entity": "CDS - Partido Popular",
+      "board": "Comissão Executiva",
+      "role": "Vogal da Executiva",
+      "deliveryDate": "2026-06-25T18:15:25.037Z"
+    },
+    {
       "declarationId": 12828,
       "natureType": 32,
       "natureTypeLabel": "ReElection",
@@ -30,8 +42,75 @@
       "deliveryDate": "2024-06-18T19:28:13.370Z"
     }
   ],
-  "mostRecentDeclarationId": 12828,
+  "mostRecentDeclarationId": 14150,
   "content": [
+    {
+      "declarationId": 14150,
+      "fields": [
+        {
+          "uuid": "d34723dc-dc8f-4515-abc3-eb2a16d58ed1",
+          "label": "Outro Titular",
+          "type": "Text",
+          "value": "ALFREDO CÉSAR VASCONCELLOS NAVIO"
+        },
+        {
+          "uuid": "b8de313d-cc0d-445d-b211-368794d7a2df",
+          "label": "Exercício de funções em regime de exclusividade",
+          "type": "RadioBtn",
+          "value": "0"
+        },
+        {
+          "uuid": "54854c64-5845-40bb-a536-8c03da55420a",
+          "label": "Sexo",
+          "type": "RadioBtn",
+          "value": "M"
+        },
+        {
+          "uuid": "a5bf96eb-8af0-4c05-bb76-a15f57f8490d",
+          "label": "Naturalidade",
+          "type": "Text",
+          "value": "Porto"
+        },
+        {
+          "uuid": "25fa81a1-70d2-4fca-8292-4717ba2e8cdb",
+          "label": "Data nascimento",
+          "type": "DatePicker",
+          "value": "1967-01-15T00:00:00"
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826211",
+          "label": "Estado Civil",
+          "type": "Multiselect",
+          "value": 1
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826212",
+          "label": "Regime de Bens",
+          "type": "Multiselect",
+          "value": 0
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826213",
+          "label": "Nome do cônjuge ou unido/a de facto",
+          "type": "Text",
+          "value": "Maria Joana dos Santos Barreiro de Meira Ramos de Vasconcellos Navio"
+        },
+        {
+          "uuid": "2b75bfd8-392e-49d7-866f-1353a5e765c3",
+          "label": "Concelho",
+          "type": "Text",
+          "value": "Porto"
+        }
+      ],
+      "lists": [],
+      "hiddenByReason": {
+        "0": 308,
+        "1": 136,
+        "3": 9,
+        "4": 16,
+        "5": 1
+      }
+    },
     {
       "declarationId": 12828,
       "fields": [
@@ -164,7 +243,7 @@
   "provenance": {
     "sourceId": "entidade_transparencia",
     "sourceUrl": "https://entidadetransparencia.pt/titularidades/holder-6301/declaracoes",
-    "fetchedAt": "2026-04-22T16:28:17.558Z",
+    "fetchedAt": "2026-07-27T06:14:36.899Z",
     "extractorVersion": "ept-declarations@0.2.0"
   }
 }
