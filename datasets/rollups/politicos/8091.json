@@ -1,0 +1,129 @@
+{
+  "schemaVersion": 1,
+  "holderId": 8091,
+  "name": "Sofia Alexandra Correia Pereira",
+  "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-8091/declaracoes",
+  "offices": [
+    {
+      "role": "Deputada",
+      "entity": "Assembleia da República - XVII Legislatura",
+      "board": "Assembleia da República",
+      "startDate": "2025-06-03T10:53:00.000Z",
+      "endDate": null,
+      "natureTypeLabel": "Substituição",
+      "year": 2026
+    },
+    {
+      "role": "Deputada",
+      "entity": "Assembleia da República - XVII Legislatura",
+      "board": "Assembleia da República",
+      "startDate": "2025-06-03T10:53:00.000Z",
+      "endDate": null,
+      "natureTypeLabel": "Inicial",
+      "year": 2025
+    }
+  ],
+  "declarationCount": 2,
+  "mostRecentDeclarationId": 13842,
+  "parliamentary": {
+    "matched": true,
+    "ambiguous": false,
+    "parties": [
+      "PS"
+    ],
+    "legislatures": [
+      "XIV",
+      "XV",
+      "XVI",
+      "XVII"
+    ],
+    "initiativeCount": 16,
+    "interventionCount": 15,
+    "committeeCount": 3
+  },
+  "companies": [
+    {
+      "nif": "510874819",
+      "displayName": "Euromar",
+      "canonicalName": "European Mar II, lda. & Comandita",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 13842,
+          "ongoing": false,
+          "declaredRole": "International shipping",
+          "declaredStartDate": "2023-05-15T11:16:00Z",
+          "declaredEndDate": "2025-06-02T14:23:00Z"
+        },
+        {
+          "kind": "activity",
+          "declarationId": 6962,
+          "ongoing": true,
+          "declaredRole": "International shipping",
+          "declaredStartDate": "2023-05-15T11:16:00Z"
+        }
+      ],
+      "tier": "C",
+      "exposure": {
+        "contractCount": 4,
+        "totalValueEUR": 743950,
+        "ajusteDiretoCount": 2,
+        "ajusteDiretoValueEUR": 53950,
+        "distinctBuyers": 2,
+        "firstYear": 2022,
+        "lastYear": 2025
+      }
+    },
+    {
+      "nif": "501312188",
+      "displayName": "PS",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 13842,
+          "ongoing": true,
+          "declaredRole": "SG JS",
+          "declaredStartDate": "2025-03-01T12:24:00Z"
+        },
+        {
+          "kind": "activity",
+          "declarationId": 6962,
+          "ongoing": true,
+          "declaredRole": "SG JS",
+          "declaredStartDate": "2025-03-01T12:24:00Z"
+        }
+      ],
+      "tier": "C",
+      "exposure": null
+    },
+    {
+      "nif": "506572218",
+      "displayName": "Município de Lamego",
+      "canonicalName": "Município de Lamego",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 13842,
+          "ongoing": true,
+          "declaredRole": "Membro da Assembleia Municipal",
+          "declaredStartDate": "2025-11-01T15:35:00Z"
+        },
+        {
+          "kind": "support",
+          "declarationId": 13842,
+          "ongoing": true,
+          "declaredRole": "Senhas de Presença",
+          "declaredStartDate": "2025-11-01T15:41:00Z"
+        }
+      ],
+      "tier": "C",
+      "exposure": null
+    }
+  ],
+  "selfContracting": null,
+  "totals": {
+    "linkedCompanies": 3,
+    "companiesWithContracts": 1,
+    "totalExposureEUR": 743950
+  }
+}

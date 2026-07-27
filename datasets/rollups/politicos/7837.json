@@ -1,0 +1,93 @@
+{
+  "schemaVersion": 1,
+  "holderId": 7837,
+  "name": "Hernâni Pombas Caniço",
+  "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-7837/declaracoes",
+  "offices": [
+    {
+      "role": "Vereador",
+      "entity": "Câmara Municipal de Coimbra",
+      "board": "Câmara Municipal",
+      "startDate": "2022-06-05T23:00:00.000Z",
+      "endDate": "2025-11-04T17:28:00.000Z",
+      "natureTypeLabel": "Cessação",
+      "year": 2025
+    },
+    {
+      "role": "Vereador",
+      "entity": "Câmara Municipal de Coimbra",
+      "board": "Câmara Municipal",
+      "startDate": "2022-06-05T23:00:00.000Z",
+      "endDate": null,
+      "natureTypeLabel": "Inicial",
+      "year": 2025
+    }
+  ],
+  "declarationCount": 2,
+  "mostRecentDeclarationId": 10700,
+  "parliamentary": null,
+  "companies": [
+    {
+      "nif": "506415082",
+      "displayName": "Câmara Municipal de Coimbra",
+      "canonicalName": "Município de Coimbra",
+      "links": [
+        {
+          "kind": "support",
+          "declarationId": 10700,
+          "ongoing": false,
+          "declaredRole": "Senhas de Presença / Rendimento",
+          "declaredStartDate": "2021-12-20T00:00:00Z",
+          "declaredEndDate": "2025-11-04T16:21:00Z"
+        },
+        {
+          "kind": "support",
+          "declarationId": 4942,
+          "ongoing": true,
+          "declaredRole": "Senhas de Presença / Rendimento",
+          "declaredStartDate": "2021-12-20T00:00:00Z"
+        }
+      ],
+      "tier": "C",
+      "exposure": {
+        "contractCount": 8,
+        "totalValueEUR": 210226.21,
+        "ajusteDiretoCount": 7,
+        "ajusteDiretoValueEUR": 195204.71,
+        "distinctBuyers": 5,
+        "firstYear": 2015,
+        "lastYear": 2024
+      }
+    },
+    {
+      "nif": "500745439",
+      "displayName": "Caixa de Previdência dos Advogados e Solicitadores",
+      "canonicalName": "Caixa de Previdência dos Advogados e Solicitadores",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 10700,
+          "ongoing": true,
+          "declaredRole": "Médico",
+          "declaredStartDate": "2025-12-02T16:19:00Z"
+        }
+      ],
+      "tier": "C",
+      "exposure": {
+        "contractCount": 1,
+        "totalValueEUR": 14221.44,
+        "ajusteDiretoCount": 0,
+        "ajusteDiretoValueEUR": 0,
+        "distinctBuyers": 1,
+        "firstYear": 2026,
+        "lastYear": 2026
+      }
+    }
+  ],
+  "selfContracting": null,
+  "totals": {
+    "linkedCompanies": 2,
+    "companiesWithContracts": 2,
+    "totalExposureEUR": 224447.65
+  }
+}

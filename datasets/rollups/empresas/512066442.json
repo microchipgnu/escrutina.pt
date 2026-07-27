@@ -1,0 +1,118 @@
+{
+  "schemaVersion": 1,
+  "nif": "512066442",
+  "canonicalName": "Freguesia de Achadinha",
+  "declaredNames": [
+    "Junta de Freguesia de Achadinha"
+  ],
+  "country": {
+    "name": "Portugal",
+    "code": "PT"
+  },
+  "lifetime": {
+    "totalContracts": 2,
+    "supplierCount": 0,
+    "supplierTotalEUR": 0,
+    "buyerCount": 2,
+    "buyerTotalEUR": 80842.99
+  },
+  "politicians": [
+    {
+      "holderId": 11041,
+      "name": "Elisabete Maria Soares Ferreira Ponte",
+      "tier": "C",
+      "kinds": [
+        "activity"
+      ],
+      "roles": [
+        "Secretária do Executivo"
+      ],
+      "ongoing": false,
+      "exposure": null
+    }
+  ],
+  "activity": {
+    "perYear": [
+      {
+        "year": 2014,
+        "supplier": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "buyer": {
+          "count": 1,
+          "valueEUR": 16889.24
+        },
+        "competitorCount": 0
+      },
+      {
+        "year": 2022,
+        "supplier": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "buyer": {
+          "count": 1,
+          "valueEUR": 63953.75
+        },
+        "competitorCount": 0
+      }
+    ],
+    "byProcedureType": {},
+    "supplierTop": [],
+    "buyerTop": [
+      {
+        "id": 10073379,
+        "date": "2022-12-19",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 63953.75,
+        "otherPartyNif": "515818534",
+        "otherPartyName": "Módulo Lda",
+        "object": "EMPREITADA DE CONSTRUÇÃO DE RECUPERAÇÃO DE MOINHO DAS RELVAS E TRILHO DE ACESSO"
+      },
+      {
+        "id": 1260595,
+        "date": "2014-07-25",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 16889.24,
+        "otherPartyNif": "512022798",
+        "otherPartyName": "José de Simas Moniz & Filhos, Lda.",
+        "object": "Aquisição de Relva Artificial para o Polidesportivo da Junta de Freguesia da Achadinha"
+      }
+    ],
+    "competitorTop": [],
+    "supplierNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "buyerNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "amendments": {
+      "amendedContractCount": 0,
+      "amendmentDeltaEUR": 0
+    },
+    "discounts": {
+      "withAnuncioCount": 0,
+      "meanDiscountPct": null
+    },
+    "distinctBuyers": 0,
+    "distinctSuppliers": 2,
+    "topBuyers": [],
+    "topSuppliers": [
+      {
+        "nif": "515818534",
+        "name": "Módulo Lda",
+        "count": 1,
+        "valueEUR": 63953.75
+      },
+      {
+        "nif": "512022798",
+        "name": "José de Simas Moniz & Filhos, Lda.",
+        "count": 1,
+        "valueEUR": 16889.24
+      }
+    ]
+  }
+}

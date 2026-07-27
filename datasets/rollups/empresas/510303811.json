@@ -1,0 +1,168 @@
+{
+  "schemaVersion": 1,
+  "nif": "510303811",
+  "canonicalName": "Affinity, S.A.",
+  "declaredNames": [
+    "Affinity SA"
+  ],
+  "country": {
+    "name": "Portugal",
+    "code": "PT"
+  },
+  "lifetime": {
+    "totalContracts": 2,
+    "supplierCount": 2,
+    "supplierTotalEUR": 241100,
+    "buyerCount": 0,
+    "buyerTotalEUR": 0
+  },
+  "politicians": [
+    {
+      "holderId": 8084,
+      "name": "Ricardo Lopes Reis",
+      "tier": "C",
+      "kinds": [
+        "activity"
+      ],
+      "roles": [
+        "Business Manager"
+      ],
+      "ongoing": false,
+      "exposure": {
+        "contractCount": 2,
+        "totalValueEUR": 241100,
+        "ajusteDiretoCount": 1,
+        "ajusteDiretoValueEUR": 19600,
+        "distinctBuyers": 2,
+        "firstYear": 2023,
+        "lastYear": 2025
+      }
+    }
+  ],
+  "activity": {
+    "perYear": [
+      {
+        "year": 2020,
+        "supplier": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 2
+      },
+      {
+        "year": 2023,
+        "supplier": {
+          "count": 1,
+          "valueEUR": 19600
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
+      },
+      {
+        "year": 2025,
+        "supplier": {
+          "count": 1,
+          "valueEUR": 221500
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
+      }
+    ],
+    "byProcedureType": {
+      "Setores especiais – isenção parte II": {
+        "count": 1,
+        "valueEUR": 221500
+      },
+      "Ajuste Direto Regime Geral": {
+        "count": 1,
+        "valueEUR": 19600
+      }
+    },
+    "supplierTop": [
+      {
+        "id": 12184827,
+        "date": "2025-12-22",
+        "procedureType": "Setores especiais – isenção parte II",
+        "valueEUR": 221500,
+        "otherPartyNif": "516150359",
+        "otherPartyName": "TML - Transportes Metropolitanos de Lisboa, EMT, SA",
+        "object": "SET31/2025 Aquisição de serviços de desenvolvimento informático"
+      },
+      {
+        "id": 10360099,
+        "date": "2023-11-08",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 19600,
+        "otherPartyNif": "500595313",
+        "otherPartyName": "Companhia Carris de Ferro de Lisboa, E. M., S. A.",
+        "object": "172/2023 AQUISIÇÃO SERVIÇOS CONSULTORIA INFORMÁTICA REGIME OUTSOURCING"
+      }
+    ],
+    "buyerTop": [],
+    "competitorTop": [
+      {
+        "id": 7153633,
+        "date": "2020-10-01",
+        "procedureType": "Concurso público",
+        "valueEUR": 38400,
+        "discountPct": 0.6667,
+        "otherPartyNif": "509540716",
+        "otherPartyName": "SPMS - Serviços Partilhados do Ministério da Saúde, E. P. E.",
+        "object": "Serviços de Consultoria e Analista Funcional para CEF EHDSI CROSS BORDER e MYSNS SELECÇÃO - Lote 1 - I"
+      },
+      {
+        "id": 7153681,
+        "date": "2020-09-18",
+        "procedureType": "Concurso público",
+        "valueEUR": 38400,
+        "discountPct": 0.6667,
+        "otherPartyNif": "509540716",
+        "otherPartyName": "SPMS - Serviços Partilhados do Ministério da Saúde, E. P. E.",
+        "object": "Serviços de Consultoria e Analista Funcional para CEF EHDSI CROSS BORDER e MYSNS SELECÇÃO - Lote 2 - II"
+      }
+    ],
+    "supplierNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "buyerNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "amendments": {
+      "amendedContractCount": 0,
+      "amendmentDeltaEUR": 0
+    },
+    "discounts": {
+      "withAnuncioCount": 0,
+      "meanDiscountPct": null
+    },
+    "distinctBuyers": 2,
+    "distinctSuppliers": 0,
+    "topBuyers": [
+      {
+        "nif": "516150359",
+        "name": "TML - Transportes Metropolitanos de Lisboa, EMT, SA",
+        "count": 1,
+        "valueEUR": 221500
+      },
+      {
+        "nif": "500595313",
+        "name": "Companhia Carris de Ferro de Lisboa, E. M., S. A.",
+        "count": 1,
+        "valueEUR": 19600
+      }
+    ],
+    "topSuppliers": []
+  }
+}

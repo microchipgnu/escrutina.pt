@@ -1,0 +1,634 @@
+{
+  "schemaVersion": 1,
+  "nif": "513513426",
+  "canonicalName": "Hospital da Luz - Guimarães, SA",
+  "declaredNames": [
+    "hospital da luz guimaraes"
+  ],
+  "country": {
+    "name": "Portugal",
+    "code": "PT"
+  },
+  "lifetime": {
+    "totalContracts": 23,
+    "supplierCount": 23,
+    "supplierTotalEUR": 142701.44,
+    "buyerCount": 0,
+    "buyerTotalEUR": 0
+  },
+  "politicians": [
+    {
+      "holderId": 8620,
+      "name": "Eva Patrícia Melo Teixeira",
+      "tier": "C",
+      "kinds": [
+        "activity"
+      ],
+      "roles": [
+        "enfermeira"
+      ],
+      "ongoing": true,
+      "exposure": {
+        "contractCount": 25,
+        "totalValueEUR": 150612.98,
+        "ajusteDiretoCount": 17,
+        "ajusteDiretoValueEUR": 29462.83,
+        "distinctBuyers": 4,
+        "firstYear": 2021,
+        "lastYear": 2026
+      }
+    }
+  ],
+  "activity": {
+    "perYear": [
+      {
+        "year": 2021,
+        "supplier": {
+          "count": 3,
+          "valueEUR": 7365.46
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
+      },
+      {
+        "year": 2022,
+        "supplier": {
+          "count": 1,
+          "valueEUR": 98739
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
+      },
+      {
+        "year": 2023,
+        "supplier": {
+          "count": 1,
+          "valueEUR": 1366.29
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
+      },
+      {
+        "year": 2024,
+        "supplier": {
+          "count": 1,
+          "valueEUR": 35
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
+      },
+      {
+        "year": 2025,
+        "supplier": {
+          "count": 17,
+          "valueEUR": 35195.69
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 49
+      },
+      {
+        "year": 2026,
+        "supplier": {
+          "count": 2,
+          "valueEUR": 7911.54
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 20
+      }
+    ],
+    "byProcedureType": {
+      "Concurso público": {
+        "count": 1,
+        "valueEUR": 98739
+      },
+      "Ajuste Direto Regime Geral": {
+        "count": 17,
+        "valueEUR": 29462.83
+      },
+      "Contratação excluída II": {
+        "count": 7,
+        "valueEUR": 22411.15
+      }
+    },
+    "supplierTop": [
+      {
+        "id": 9710187,
+        "date": "2022-08-01",
+        "procedureType": "Concurso público",
+        "valueEUR": 98739,
+        "discountPct": 0.0295,
+        "otherPartyNif": "508080827",
+        "otherPartyName": "Hospital da Senhora da Oliveira Guimarães, E. P. E.",
+        "object": "CP 15 0944/2022 - Aquisição de Exames de Colonoscopias no âmbito do Rastreio do Cancro do Colon e Reto (2022)"
+      },
+      {
+        "id": 11684543,
+        "date": "2025-09-02",
+        "procedureType": "Contratação excluída II",
+        "valueEUR": 9871.44,
+        "otherPartyNif": "508142156",
+        "otherPartyName": "Unidade Local de Saúde de Gaia/Espinho, E. P. E.",
+        "object": "Regularização SIGIC"
+      },
+      {
+        "id": 15306158,
+        "date": "2026-03-28",
+        "procedureType": "Contratação excluída II",
+        "valueEUR": 6054.34,
+        "otherPartyNif": "508142156",
+        "otherPartyName": "Unidade Local de Saúde de Gaia/Espinho, EPE",
+        "object": "Regularização de despesas no âmbito do SIGIC"
+      },
+      {
+        "id": 11748428,
+        "date": "2025-01-08",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 4750.53,
+        "otherPartyNif": "506362299",
+        "otherPartyName": "Instituto Português de Oncologia do Porto Francisco Gentil, E. P. E.",
+        "object": "71297625 - SIGIC"
+      },
+      {
+        "id": 8845194,
+        "date": "2021-11-03",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 4423.67,
+        "otherPartyNif": "506362299",
+        "otherPartyName": "Instituto Português de Oncologia do Porto Francisco Gentil, E. P. E.",
+        "object": "PCD 2021090054 - CIRURGIAS SIGIC"
+      },
+      {
+        "id": 12256422,
+        "date": "2025-10-03",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 2804.84,
+        "otherPartyNif": "506362299",
+        "otherPartyName": "Instituto Português de Oncologia do Porto Francisco Gentil, EPE",
+        "object": "71373225 - EXAMES AO EXTERIOR"
+      },
+      {
+        "id": 11658182,
+        "date": "2025-07-08",
+        "procedureType": "Contratação excluída II",
+        "valueEUR": 2365.55,
+        "otherPartyNif": "508142156",
+        "otherPartyName": "Unidade Local de Saúde de Gaia/Espinho, E. P. E.",
+        "object": "SIGIC"
+      },
+      {
+        "id": 7996405,
+        "date": "2021-04-30",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 1857.2,
+        "otherPartyNif": "506362299",
+        "otherPartyName": "Instituto Português de Oncologia do Porto Francisco Gentil, E. P. E.",
+        "object": "PCD2021040109 - CIRURGIAS NO AMBITO DO SIGIC"
+      },
+      {
+        "id": 15265077,
+        "date": "2026-06-16",
+        "procedureType": "Contratação excluída II",
+        "valueEUR": 1857.2,
+        "otherPartyNif": "508142156",
+        "otherPartyName": "Unidade Local de Saúde de Gaia/Espinho, EPE",
+        "object": "8299625-\tRegularização de SIGIC's"
+      },
+      {
+        "id": 11549843,
+        "date": "2025-06-12",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 1612.19,
+        "otherPartyNif": "506362299",
+        "otherPartyName": "Instituto Português de Oncologia do Porto Francisco Gentil, E. P. E.",
+        "object": "SIGIC d- 75501309 lic- 257948 gdh- 362"
+      },
+      {
+        "id": 11549882,
+        "date": "2025-06-12",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 1612.19,
+        "otherPartyNif": "506362299",
+        "otherPartyName": "Instituto Português de Oncologia do Porto Francisco Gentil, E. P. E.",
+        "object": "SIGIC d- 46536236 lic- 257170 gdh- 362"
+      },
+      {
+        "id": 11733307,
+        "date": "2025-09-01",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 1392.3,
+        "otherPartyNif": "506362299",
+        "otherPartyName": "Instituto Português de Oncologia do Porto Francisco Gentil, E. P. E.",
+        "object": "71212625 - SIGIC"
+      },
+      {
+        "id": 10843913,
+        "date": "2023-12-05",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 1366.29,
+        "otherPartyNif": "506362299",
+        "otherPartyName": "Instituto Português de Oncologia do Porto Francisco Gentil, E. P. E.",
+        "object": "SIGIC"
+      },
+      {
+        "id": 11515292,
+        "date": "2025-04-09",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 1366.29,
+        "otherPartyNif": "506362299",
+        "otherPartyName": "Instituto Português de Oncologia do Porto Francisco Gentil, E. P. E.",
+        "object": "EXAME"
+      },
+      {
+        "id": 11621563,
+        "date": "2025-07-16",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 1366.29,
+        "otherPartyNif": "506362299",
+        "otherPartyName": "Instituto Português de Oncologia do Porto Francisco Gentil, E. P. E.",
+        "object": "SIGIC d- 69981330 lic- 255521 gdh- 850"
+      },
+      {
+        "id": 11988457,
+        "date": "2025-11-27",
+        "procedureType": "Contratação excluída II",
+        "valueEUR": 1366.29,
+        "otherPartyNif": "508142156",
+        "otherPartyName": "Unidade Local de Saúde de Gaia/Espinho, EPE",
+        "object": "Regularização SIGIC"
+      },
+      {
+        "id": 11516517,
+        "date": "2025-03-25",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 1280.83,
+        "otherPartyNif": "506362299",
+        "otherPartyName": "Instituto Português de Oncologia do Porto Francisco Gentil, E. P. E.",
+        "object": "SIGIC d- 53274341 lic- 251447 gdh- 363"
+      },
+      {
+        "id": 11621577,
+        "date": "2025-07-16",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 1280.83,
+        "otherPartyNif": "506362299",
+        "otherPartyName": "Instituto Português de Oncologia do Porto Francisco Gentil, E. P. E.",
+        "object": "SIGIC d- 40685390 lic- 257351 gdh- 363"
+      },
+      {
+        "id": 11733576,
+        "date": "2025-09-01",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 1280.83,
+        "otherPartyNif": "506362299",
+        "otherPartyName": "IPO Porto FG, EPE",
+        "object": "71213225 - SIGIC"
+      },
+      {
+        "id": 7739850,
+        "date": "2021-04-16",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 1084.59,
+        "otherPartyNif": "506362299",
+        "otherPartyName": "Instituto Português de Oncologia do Porto Francisco Gentil, E. P. E.",
+        "object": "PCD2021040041 - CIRURGIAS SIGIC"
+      },
+      {
+        "id": 13617067,
+        "date": "2025-11-14",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 1014.35,
+        "otherPartyNif": "506362299",
+        "otherPartyName": "Instituto Português de Oncologia do Porto Francisco Gentil, EPE",
+        "object": "ADCM 4812/25 - Cirurgias Diversas\n71570725\n71572725\n71569825\n71572125\n71574425\n71575425\n71580425\n71580325\n71571925\n71569625\n71570325\n7157132"
+      },
+      {
+        "id": 11848735,
+        "date": "2025-05-14",
+        "procedureType": "Contratação excluída II",
+        "valueEUR": 861.33,
+        "otherPartyNif": "508142156",
+        "otherPartyName": "Unidade Local de Saúde de Gaia/Espinho, E. P. E.",
+        "object": "Aquisição de Serviços SIGIC"
+      },
+      {
+        "id": 11536460,
+        "date": "2025-05-21",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 834.3,
+        "otherPartyNif": "506362299",
+        "otherPartyName": "Instituto Português de Oncologia do Porto Francisco Gentil, E. P. E.",
+        "object": "SIGIC d- 110440709 lic- 250781gdh- 446"
+      },
+      {
+        "id": 11734790,
+        "date": "2025-09-01",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 135.31,
+        "otherPartyNif": "506362299",
+        "otherPartyName": "Instituto Português de Oncologia do Porto Francisco Gentil, E. P. E.",
+        "object": "71213325 - SIGIC"
+      },
+      {
+        "id": 11824833,
+        "date": "2024-12-03",
+        "procedureType": "Contratação excluída II",
+        "valueEUR": 35,
+        "otherPartyNif": "600054110",
+        "otherPartyName": "Serviços de Ação Social do Instituto Politécnico do Porto",
+        "object": "Programa Cheques Psicólogo/Nutricionista"
+      }
+    ],
+    "buyerTop": [],
+    "competitorTop": [
+      {
+        "id": 11625515,
+        "date": "2025-08-05",
+        "procedureType": "Concurso público",
+        "valueEUR": 55000,
+        "discountPct": 0.7031,
+        "otherPartyNif": "515545180",
+        "otherPartyName": "Unidade Local de Saúde de Braga, E. P. E.",
+        "object": "Aquisição de serviços médicos para a realização de exames para avaliação em consulta de obesidade."
+      },
+      {
+        "id": 15306423,
+        "date": "2026-03-28",
+        "procedureType": "Contratação excluída II",
+        "valueEUR": 30364.84,
+        "otherPartyNif": "508142156",
+        "otherPartyName": "Unidade Local de Saúde de Gaia/Espinho, EPE",
+        "object": "Regularização de despesas no âmbito do SIGIC"
+      },
+      {
+        "id": 15265106,
+        "date": "2026-06-16",
+        "procedureType": "Contratação excluída II",
+        "valueEUR": 30357.79,
+        "otherPartyNif": "508142156",
+        "otherPartyName": "Unidade Local de Saúde de Gaia/Espinho, EPE",
+        "object": "8299625-\tRegularização de SIGIC's"
+      },
+      {
+        "id": 11658106,
+        "date": "2025-07-08",
+        "procedureType": "Contratação excluída II",
+        "valueEUR": 29322.47,
+        "otherPartyNif": "508142156",
+        "otherPartyName": "Unidade Local de Saúde de Gaia/Espinho, E. P. E.",
+        "object": "SIGIC"
+      },
+      {
+        "id": 15306139,
+        "date": "2026-03-28",
+        "procedureType": "Contratação excluída II",
+        "valueEUR": 29279.27,
+        "otherPartyNif": "508142156",
+        "otherPartyName": "Unidade Local de Saúde de Gaia/Espinho, EPE",
+        "object": "Regularização de despesas no âmbito do SIGIC"
+      },
+      {
+        "id": 11988630,
+        "date": "2025-11-27",
+        "procedureType": "Contratação excluída II",
+        "valueEUR": 25007.9,
+        "otherPartyNif": "508142156",
+        "otherPartyName": "Unidade Local de Saúde de Gaia/Espinho, EPE",
+        "object": "Regularização SIGIC"
+      },
+      {
+        "id": 15306311,
+        "date": "2026-03-28",
+        "procedureType": "Contratação excluída II",
+        "valueEUR": 18862.14,
+        "otherPartyNif": "508142156",
+        "otherPartyName": "Unidade Local de Saúde de Gaia/Espinho, EPE",
+        "object": "Regularização de despesas no âmbito do SIGIC"
+      },
+      {
+        "id": 11684597,
+        "date": "2025-09-02",
+        "procedureType": "Contratação excluída II",
+        "valueEUR": 17407.27,
+        "otherPartyNif": "508142156",
+        "otherPartyName": "Unidade Local de Saúde de Gaia/Espinho, E. P. E.",
+        "object": "Regularização SIGIC"
+      },
+      {
+        "id": 11684485,
+        "date": "2025-09-02",
+        "procedureType": "Contratação excluída II",
+        "valueEUR": 16882.86,
+        "otherPartyNif": "508142156",
+        "otherPartyName": "Unidade Local de Saúde de Gaia/Espinho, E. P. E.",
+        "object": "Regularização SIGIC"
+      },
+      {
+        "id": 11658207,
+        "date": "2025-07-08",
+        "procedureType": "Contratação excluída II",
+        "valueEUR": 15022.16,
+        "otherPartyNif": "508142156",
+        "otherPartyName": "Unidade Local de Saúde de Gaia/Espinho, E. P. E.",
+        "object": "SIGIC"
+      },
+      {
+        "id": 11684590,
+        "date": "2025-09-02",
+        "procedureType": "Contratação excluída II",
+        "valueEUR": 12879.12,
+        "otherPartyNif": "508142156",
+        "otherPartyName": "Unidade Local de Saúde de Gaia/Espinho, E. P. E.",
+        "object": "Regularização SIGIC"
+      },
+      {
+        "id": 15306085,
+        "date": "2026-03-28",
+        "procedureType": "Contratação excluída II",
+        "valueEUR": 10779.98,
+        "otherPartyNif": "508142156",
+        "otherPartyName": "Unidade Local de Saúde de Gaia/Espinho, EPE",
+        "object": "Regularização de despesas no âmbito do SIGIC"
+      },
+      {
+        "id": 15306108,
+        "date": "2026-03-28",
+        "procedureType": "Contratação excluída II",
+        "valueEUR": 10174.73,
+        "otherPartyNif": "508142156",
+        "otherPartyName": "Unidade Local de Saúde de Gaia/Espinho, EPE",
+        "object": "Regularização de despesas no âmbito do SIGIC"
+      },
+      {
+        "id": 15265029,
+        "date": "2026-06-16",
+        "procedureType": "Contratação excluída II",
+        "valueEUR": 10050.01,
+        "otherPartyNif": "508142156",
+        "otherPartyName": "Unidade Local de Saúde de Gaia/Espinho, EPE",
+        "object": "8299625-\tRegularização de SIGIC's"
+      },
+      {
+        "id": 15306390,
+        "date": "2026-03-28",
+        "procedureType": "Contratação excluída II",
+        "valueEUR": 9654.03,
+        "otherPartyNif": "508142156",
+        "otherPartyName": "Unidade Local de Saúde de Gaia/Espinho, EPE",
+        "object": "Regularização de despesas no âmbito do SIGIC"
+      },
+      {
+        "id": 11658143,
+        "date": "2025-07-08",
+        "procedureType": "Contratação excluída II",
+        "valueEUR": 9246.41,
+        "otherPartyNif": "508142156",
+        "otherPartyName": "Unidade Local de Saúde de Gaia/Espinho, E. P. E.",
+        "object": "SIGIC"
+      },
+      {
+        "id": 11684481,
+        "date": "2025-09-02",
+        "procedureType": "Contratação excluída II",
+        "valueEUR": 8699.88,
+        "otherPartyNif": "508142156",
+        "otherPartyName": "Unidade Local de Saúde de Gaia/Espinho, E. P. E.",
+        "object": "Regularização SIGIC"
+      },
+      {
+        "id": 11848714,
+        "date": "2025-05-14",
+        "procedureType": "Contratação excluída II",
+        "valueEUR": 8677.91,
+        "otherPartyNif": "508142156",
+        "otherPartyName": "Unidade Local de Saúde de Gaia/Espinho, E. P. E.",
+        "object": "Aquisição de Serviços SIGIC"
+      },
+      {
+        "id": 11988592,
+        "date": "2025-11-27",
+        "procedureType": "Contratação excluída II",
+        "valueEUR": 7901.74,
+        "otherPartyNif": "508142156",
+        "otherPartyName": "Unidade Local de Saúde de Gaia/Espinho, EPE",
+        "object": "Regularização SIGIC"
+      },
+      {
+        "id": 11988646,
+        "date": "2025-11-27",
+        "procedureType": "Contratação excluída II",
+        "valueEUR": 7018.35,
+        "otherPartyNif": "508142156",
+        "otherPartyName": "Unidade Local de Saúde de Gaia/Espinho, EPE",
+        "object": "Regularização SIGIC"
+      },
+      {
+        "id": 11684475,
+        "date": "2025-09-02",
+        "procedureType": "Contratação excluída II",
+        "valueEUR": 5529.03,
+        "otherPartyNif": "508142156",
+        "otherPartyName": "Unidade Local de Saúde de Gaia/Espinho, E. P. E.",
+        "object": "Regularização SIGIC"
+      },
+      {
+        "id": 11988495,
+        "date": "2025-11-27",
+        "procedureType": "Contratação excluída II",
+        "valueEUR": 5284.22,
+        "otherPartyNif": "508142156",
+        "otherPartyName": "Unidade Local de Saúde de Gaia/Espinho, EPE",
+        "object": "Regularização SIGIC"
+      },
+      {
+        "id": 11658113,
+        "date": "2025-07-08",
+        "procedureType": "Contratação excluída II",
+        "valueEUR": 5139.53,
+        "otherPartyNif": "508142156",
+        "otherPartyName": "Unidade Local de Saúde de Gaia/Espinho, E. P. E.",
+        "object": "SIGIC"
+      },
+      {
+        "id": 11658244,
+        "date": "2025-07-08",
+        "procedureType": "Contratação excluída II",
+        "valueEUR": 4985.7,
+        "otherPartyNif": "508142156",
+        "otherPartyName": "Unidade Local de Saúde de Gaia/Espinho, E. P. E.",
+        "object": "SIGIC"
+      },
+      {
+        "id": 15306053,
+        "date": "2026-03-28",
+        "procedureType": "Contratação excluída II",
+        "valueEUR": 4905.82,
+        "otherPartyNif": "508142156",
+        "otherPartyName": "Unidade Local de Saúde de Gaia/Espinho, EPE",
+        "object": "Regularização de despesas no âmbito do SIGIC"
+      }
+    ],
+    "supplierNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "buyerNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "amendments": {
+      "amendedContractCount": 0,
+      "amendmentDeltaEUR": 0
+    },
+    "discounts": {
+      "withAnuncioCount": 1,
+      "meanDiscountPct": 0.0295
+    },
+    "distinctBuyers": 4,
+    "distinctSuppliers": 0,
+    "topBuyers": [
+      {
+        "nif": "508080827",
+        "name": "Hospital da Senhora da Oliveira Guimarães, E. P. E.",
+        "count": 1,
+        "valueEUR": 98739
+      },
+      {
+        "nif": "506362299",
+        "name": "Instituto Português de Oncologia do Porto Francisco Gentil, E. P. E.",
+        "count": 17,
+        "valueEUR": 29462.83
+      },
+      {
+        "nif": "508142156",
+        "name": "Unidade Local de Saúde de Gaia/Espinho, E. P. E.",
+        "count": 6,
+        "valueEUR": 22376.15
+      },
+      {
+        "nif": "600054110",
+        "name": "Serviços de Ação Social do Instituto Politécnico do Porto",
+        "count": 1,
+        "valueEUR": 35
+      }
+    ],
+    "topSuppliers": []
+  }
+}

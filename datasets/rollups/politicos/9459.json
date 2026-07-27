@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "holderId": 9459,
+  "name": "Manuel Joaquim Vieira",
+  "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-9459/declaracoes",
+  "offices": [
+    {
+      "role": "Presidente",
+      "entity": "Junta de Freguesia de Alcanede",
+      "board": "Junta de Freguesia",
+      "startDate": "2025-10-24T08:51:00.000Z",
+      "endDate": "2029-10-12T08:51:00.000Z",
+      "natureTypeLabel": "ReElection",
+      "year": 2025
+    }
+  ],
+  "declarationCount": 1,
+  "mostRecentDeclarationId": 9282,
+  "parliamentary": null,
+  "companies": [
+    {
+      "nif": "510853340",
+      "displayName": "Ferrialc, Lda",
+      "canonicalName": "Ferrialc, Lda",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 9282,
+          "ongoing": true,
+          "declaredRole": "Sócio-Gerente",
+          "declaredStartDate": "2023-10-08T09:55:00Z"
+        },
+        {
+          "kind": "shareholding",
+          "declarationId": 9282,
+          "ongoing": true,
+          "declaredSharePercent": 0.8,
+          "declaredSocialValueEUR": 160000
+        }
+      ],
+      "tier": "A",
+      "exposure": {
+        "contractCount": 2,
+        "totalValueEUR": 269.84,
+        "ajusteDiretoCount": 1,
+        "ajusteDiretoValueEUR": 107.09,
+        "distinctBuyers": 2,
+        "firstYear": 2017,
+        "lastYear": 2017
+      }
+    },
+    {
+      "nif": "121719120",
+      "displayName": "Manuel Joaquim Vieira",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 9282,
+          "ongoing": false,
+          "declaredRole": "Empresário",
+          "declaredStartDate": "1982-01-01T11:01:00Z",
+          "declaredEndDate": "2024-12-31T11:02:00Z"
+        }
+      ],
+      "tier": "C",
+      "exposure": null
+    }
+  ],
+  "selfContracting": null,
+  "totals": {
+    "linkedCompanies": 2,
+    "companiesWithContracts": 1,
+    "totalExposureEUR": 269.84
+  }
+}

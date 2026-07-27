@@ -1,0 +1,150 @@
+{
+  "schemaVersion": 1,
+  "nif": "507822412",
+  "canonicalName": "PFN PARTNERS LDA",
+  "declaredNames": [
+    "PFN, Partners, Lda."
+  ],
+  "country": {
+    "name": "Portugal",
+    "code": "PT"
+  },
+  "lifetime": {
+    "totalContracts": 3,
+    "supplierCount": 3,
+    "supplierTotalEUR": 97500,
+    "buyerCount": 0,
+    "buyerTotalEUR": 0
+  },
+  "politicians": [
+    {
+      "holderId": 2574,
+      "name": "Filipe Manuel Lourenço Pereira",
+      "tier": "A",
+      "kinds": [
+        "shareholding"
+      ],
+      "roles": [],
+      "ongoing": true,
+      "exposure": {
+        "contractCount": 3,
+        "totalValueEUR": 97500,
+        "ajusteDiretoCount": 3,
+        "ajusteDiretoValueEUR": 97500,
+        "distinctBuyers": 2,
+        "firstYear": 2015,
+        "lastYear": 2021
+      }
+    }
+  ],
+  "activity": {
+    "perYear": [
+      {
+        "year": 2015,
+        "supplier": {
+          "count": 1,
+          "valueEUR": 7000
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
+      },
+      {
+        "year": 2017,
+        "supplier": {
+          "count": 1,
+          "valueEUR": 73500
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
+      },
+      {
+        "year": 2021,
+        "supplier": {
+          "count": 1,
+          "valueEUR": 17000
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
+      }
+    ],
+    "byProcedureType": {
+      "Ajuste Direto Regime Geral": {
+        "count": 3,
+        "valueEUR": 97500
+      }
+    },
+    "supplierTop": [
+      {
+        "id": 3983520,
+        "date": "2017-11-30",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 73500,
+        "otherPartyNif": "500051070",
+        "otherPartyName": "Município de Lisboa",
+        "object": "AQUISIÇÃO DE SERVIÇOS PARA ELABORAÇÃO DO PROJECTO DE EXECUÇÃO DAS ESPECIALIDADES DOS ESPAÇOS EXTERIORES DA AV. INFANTE D. HENRIQUE ENTRE O C"
+      },
+      {
+        "id": 7390591,
+        "date": "2021-01-14",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 17000,
+        "otherPartyNif": "507023129",
+        "otherPartyName": "Lisboa Ocidental, SRU - Sociedade de Reabilitação Urbana E. M., S. A.",
+        "object": "EB Passos Manuel -Aquisição de Serviços para elaboração de projeto de segurança contra incêndios e outros estudos e projetos complementares "
+      },
+      {
+        "id": 1514816,
+        "date": "2015-07-10",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 7000,
+        "otherPartyNif": "500051070",
+        "otherPartyName": "Município de Lisboa",
+        "object": "AQUISIÇÃO DE SERVIÇOS Nº 2/DMPO/DCMIVP/DS/2015 - PROJETO DE EXECUÇÃO DE COLETORES NA ENVOLVENTE DO CAMPO DAS CEBOLAS. SEM CONTRATO ESCRITO"
+      }
+    ],
+    "buyerTop": [],
+    "competitorTop": [],
+    "supplierNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "buyerNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "amendments": {
+      "amendedContractCount": 0,
+      "amendmentDeltaEUR": 0
+    },
+    "discounts": {
+      "withAnuncioCount": 0,
+      "meanDiscountPct": null
+    },
+    "distinctBuyers": 2,
+    "distinctSuppliers": 0,
+    "topBuyers": [
+      {
+        "nif": "500051070",
+        "name": "Município de Lisboa",
+        "count": 2,
+        "valueEUR": 80500
+      },
+      {
+        "nif": "507023129",
+        "name": "Lisboa Ocidental, SRU - Sociedade de Reabilitação Urbana E. M., S. A.",
+        "count": 1,
+        "valueEUR": 17000
+      }
+    ],
+    "topSuppliers": []
+  }
+}

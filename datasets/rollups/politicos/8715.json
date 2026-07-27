@@ -1,0 +1,68 @@
+{
+  "schemaVersion": 1,
+  "holderId": 8715,
+  "name": "Ivo Moniz Ribeira",
+  "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-8715/declaracoes",
+  "offices": [
+    {
+      "role": "Presidente",
+      "entity": "Junta de Freguesia de Madalena do Mar",
+      "board": "Junta de Freguesia",
+      "startDate": "2025-10-28T00:00:00.000Z",
+      "endDate": "2029-10-28T08:24:00.000Z",
+      "natureTypeLabel": "ReElection",
+      "year": 2025
+    }
+  ],
+  "declarationCount": 1,
+  "mostRecentDeclarationId": 8796,
+  "parliamentary": null,
+  "companies": [
+    {
+      "nif": "509574513",
+      "displayName": "ARM - Água e Resíduos da Madeira",
+      "canonicalName": "A. R. M. - Águas e Resíduos da Madeira, SA",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 8796,
+          "ongoing": true,
+          "declaredRole": "Supervisor",
+          "declaredStartDate": "2023-11-08T00:00:00Z"
+        }
+      ],
+      "tier": "C",
+      "exposure": {
+        "contractCount": 51,
+        "totalValueEUR": 1052128.69,
+        "ajusteDiretoCount": 39,
+        "ajusteDiretoValueEUR": 192851.21,
+        "distinctBuyers": 7,
+        "firstYear": 2014,
+        "lastYear": 2026
+      }
+    },
+    {
+      "nif": "511232489",
+      "displayName": "Junta de Freguesia da Madalena do Mar",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 8796,
+          "ongoing": false,
+          "declaredRole": "Presidente",
+          "declaredStartDate": "2025-10-28T00:00:00Z",
+          "declaredEndDate": "2029-10-28T10:11:00Z"
+        }
+      ],
+      "tier": "B",
+      "exposure": null
+    }
+  ],
+  "selfContracting": null,
+  "totals": {
+    "linkedCompanies": 2,
+    "companiesWithContracts": 1,
+    "totalExposureEUR": 1052128.69
+  }
+}

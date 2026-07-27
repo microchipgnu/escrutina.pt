@@ -1,0 +1,149 @@
+{
+  "schemaVersion": 1,
+  "nif": "515163937",
+  "canonicalName": "S.B.A. METALÚRGICA, LDA",
+  "declaredNames": [
+    "S.B.A Metalúrgica, Lda."
+  ],
+  "country": {
+    "name": "Portugal",
+    "code": "PT"
+  },
+  "lifetime": {
+    "totalContracts": 3,
+    "supplierCount": 3,
+    "supplierTotalEUR": 102887.3,
+    "buyerCount": 0,
+    "buyerTotalEUR": 0
+  },
+  "politicians": [
+    {
+      "holderId": 816,
+      "name": "Álvaro José Monteiro Benjamim",
+      "tier": "A",
+      "kinds": [
+        "shareholding"
+      ],
+      "roles": [],
+      "ongoing": true,
+      "exposure": {
+        "contractCount": 3,
+        "totalValueEUR": 102887.3,
+        "ajusteDiretoCount": 2,
+        "ajusteDiretoValueEUR": 31498,
+        "distinctBuyers": 1,
+        "firstYear": 2020,
+        "lastYear": 2022
+      }
+    }
+  ],
+  "activity": {
+    "perYear": [
+      {
+        "year": 2020,
+        "supplier": {
+          "count": 1,
+          "valueEUR": 71389.3
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
+      },
+      {
+        "year": 2021,
+        "supplier": {
+          "count": 1,
+          "valueEUR": 11538
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
+      },
+      {
+        "year": 2022,
+        "supplier": {
+          "count": 1,
+          "valueEUR": 19960
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
+      }
+    ],
+    "byProcedureType": {
+      "Consulta Prévia": {
+        "count": 1,
+        "valueEUR": 71389.3
+      },
+      "Ajuste Direto Regime Geral": {
+        "count": 2,
+        "valueEUR": 31498
+      }
+    },
+    "supplierTop": [
+      {
+        "id": 6453385,
+        "date": "2020-03-18",
+        "procedureType": "Consulta Prévia",
+        "valueEUR": 71389.3,
+        "valueAmendedEUR": 71389.3,
+        "otherPartyNif": "505931192",
+        "otherPartyName": "Município de Aveiro",
+        "object": "Substituição dos 4 Duques D'Alba no Forte da Barra e em São Jacinto"
+      },
+      {
+        "id": 9275304,
+        "date": "2022-05-17",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 19960,
+        "otherPartyNif": "505931192",
+        "otherPartyName": "Município de Aveiro",
+        "object": "ALUGUER DE EQUIPAMENTO PARA ATRACAMENTO DA LANCHA DUNAS DE S.JACINTO NO CAIS DE EMBARQUE DO FORTE DA BARRA"
+      },
+      {
+        "id": 7571881,
+        "date": "2021-03-12",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 11538,
+        "otherPartyNif": "505931192",
+        "otherPartyName": "Município de Aveiro",
+        "object": "SUBSTITUIÇÃO E REPARAÇÃO DE EQUIPAMENTOS NOS CAIS DE EMBARQUE DE S. JACINTO E FORTE DA BARRA"
+      }
+    ],
+    "buyerTop": [],
+    "competitorTop": [],
+    "supplierNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "buyerNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "amendments": {
+      "amendedContractCount": 1,
+      "amendmentDeltaEUR": 0
+    },
+    "discounts": {
+      "withAnuncioCount": 0,
+      "meanDiscountPct": null
+    },
+    "distinctBuyers": 1,
+    "distinctSuppliers": 0,
+    "topBuyers": [
+      {
+        "nif": "505931192",
+        "name": "Município de Aveiro",
+        "count": 3,
+        "valueEUR": 102887.3
+      }
+    ],
+    "topSuppliers": []
+  }
+}

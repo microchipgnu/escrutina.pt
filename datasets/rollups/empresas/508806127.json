@@ -1,0 +1,155 @@
+{
+  "schemaVersion": 1,
+  "nif": "508806127",
+  "canonicalName": "Forum Florestal - Estrutura Federativa da Floresta Portuguesa",
+  "declaredNames": [
+    "Forum Florestal - Entidade Federativa da Floresta Portuguesa"
+  ],
+  "country": {
+    "name": "Portugal",
+    "code": "PT"
+  },
+  "lifetime": {
+    "totalContracts": 3,
+    "supplierCount": 1,
+    "supplierTotalEUR": 63500,
+    "buyerCount": 2,
+    "buyerTotalEUR": 37800
+  },
+  "politicians": [
+    {
+      "holderId": 6845,
+      "name": "António José Martins Louro",
+      "tier": "B",
+      "kinds": [
+        "activity"
+      ],
+      "roles": [
+        "Presidente da Direção"
+      ],
+      "ongoing": true,
+      "exposure": {
+        "contractCount": 1,
+        "totalValueEUR": 63500,
+        "ajusteDiretoCount": 0,
+        "ajusteDiretoValueEUR": 0,
+        "distinctBuyers": 1,
+        "firstYear": 2018,
+        "lastYear": 2018
+      }
+    }
+  ],
+  "activity": {
+    "perYear": [
+      {
+        "year": 2013,
+        "supplier": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "buyer": {
+          "count": 1,
+          "valueEUR": 18900
+        },
+        "competitorCount": 0
+      },
+      {
+        "year": 2014,
+        "supplier": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "buyer": {
+          "count": 1,
+          "valueEUR": 18900
+        },
+        "competitorCount": 0
+      },
+      {
+        "year": 2018,
+        "supplier": {
+          "count": 1,
+          "valueEUR": 63500
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
+      }
+    ],
+    "byProcedureType": {
+      "Consulta Prévia": {
+        "count": 1,
+        "valueEUR": 63500
+      }
+    },
+    "supplierTop": [
+      {
+        "id": 5851646,
+        "date": "2018-12-19",
+        "procedureType": "Consulta Prévia",
+        "valueEUR": 63500,
+        "otherPartyNif": "510119913",
+        "otherPartyName": "AEPCOURA - Associação Empresarial de Paredes de Coura",
+        "object": "Prestação de serviço de formação no âmbito da tipologia 1.08-Formação modular para empregados e desempregados."
+      }
+    ],
+    "buyerTop": [
+      {
+        "id": 1436711,
+        "date": "2013-07-08",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 18900,
+        "valueAmendedEUR": 37800,
+        "otherPartyNif": "504142186",
+        "otherPartyName": "Fz agrogestão- Consultoria em meio rural, Lda.",
+        "object": "Aquisição de serviços para formação e consultoria em gestão em empresas e/ou empresários agricolas no âmbito do projecto formação PME nº 087"
+      },
+      {
+        "id": 1467450,
+        "date": "2014-05-22",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 18900,
+        "otherPartyNif": "504142186",
+        "otherPartyName": "Fz agrogestão- Consultoria em meio rural, Lda.",
+        "object": "Aquisição de serviços para formação e consultoria em gestão em empresas e/ou empresários agricolas no âmbito do projecto formação PME nº 087"
+      }
+    ],
+    "competitorTop": [],
+    "supplierNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "buyerNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "amendments": {
+      "amendedContractCount": 0,
+      "amendmentDeltaEUR": 0
+    },
+    "discounts": {
+      "withAnuncioCount": 0,
+      "meanDiscountPct": null
+    },
+    "distinctBuyers": 1,
+    "distinctSuppliers": 1,
+    "topBuyers": [
+      {
+        "nif": "510119913",
+        "name": "AEPCOURA - Associação Empresarial de Paredes de Coura",
+        "count": 1,
+        "valueEUR": 63500
+      }
+    ],
+    "topSuppliers": [
+      {
+        "nif": "504142186",
+        "name": "Fz agrogestão- Consultoria em meio rural, Lda.",
+        "count": 2,
+        "valueEUR": 37800
+      }
+    ]
+  }
+}

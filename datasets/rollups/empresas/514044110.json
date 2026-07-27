@@ -1,0 +1,151 @@
+{
+  "schemaVersion": 1,
+  "nif": "514044110",
+  "canonicalName": "evpower charging solutions, lda",
+  "declaredNames": [
+    "EVPOWER, CHARGING SOLUTIONS LDA"
+  ],
+  "country": {
+    "name": "Portugal",
+    "code": "PT"
+  },
+  "lifetime": {
+    "totalContracts": 3,
+    "supplierCount": 3,
+    "supplierTotalEUR": 70349,
+    "buyerCount": 0,
+    "buyerTotalEUR": 0
+  },
+  "politicians": [
+    {
+      "holderId": 6644,
+      "name": "Francisco José Pereira Monteiro Gomes",
+      "tier": "A",
+      "kinds": [
+        "activity",
+        "shareholding"
+      ],
+      "roles": [
+        "Diretor Geral"
+      ],
+      "ongoing": true,
+      "exposure": {
+        "contractCount": 3,
+        "totalValueEUR": 70349,
+        "ajusteDiretoCount": 1,
+        "ajusteDiretoValueEUR": 0,
+        "distinctBuyers": 3,
+        "firstYear": 2018,
+        "lastYear": 2022
+      }
+    }
+  ],
+  "activity": {
+    "perYear": [
+      {
+        "year": 2018,
+        "supplier": {
+          "count": 1,
+          "valueEUR": 40249
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
+      },
+      {
+        "year": 2022,
+        "supplier": {
+          "count": 2,
+          "valueEUR": 30100
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
+      }
+    ],
+    "byProcedureType": {
+      "Consulta Prévia": {
+        "count": 2,
+        "valueEUR": 70349
+      },
+      "Ajuste Direto Regime Geral": {
+        "count": 1,
+        "valueEUR": 0
+      }
+    },
+    "supplierTop": [
+      {
+        "id": 4485683,
+        "date": "2018-03-12",
+        "procedureType": "Consulta Prévia",
+        "valueEUR": 40249,
+        "otherPartyNif": "504915266",
+        "otherPartyName": "Inframoura - Empresa de Infraestruturas de Vilamoura, E. M.",
+        "object": "Fornecimento, ligação e colocação em serviço de postos de carregamento de veículos elétricos em Vilamoura."
+      },
+      {
+        "id": 9651557,
+        "date": "2022-12-27",
+        "procedureType": "Consulta Prévia",
+        "valueEUR": 30100,
+        "otherPartyNif": "507396081",
+        "otherPartyName": "EMAC - Empresa Municipal de Ambiente de Cascais, E. M., S. A.",
+        "object": "CPREV024DTE_DGA 2022 - Aquisição de Carregador Ultra-Rápido para Veículos Elétricos"
+      },
+      {
+        "id": 9677676,
+        "date": "2022-11-28",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 0,
+        "otherPartyNif": "506796035",
+        "otherPartyName": "Município de Castelo de Vide",
+        "object": "Concessão para \"Operação de um Posto de Abastecimento para Veículos Elétricos em Castelo de Vide\""
+      }
+    ],
+    "buyerTop": [],
+    "competitorTop": [],
+    "supplierNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "buyerNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "amendments": {
+      "amendedContractCount": 0,
+      "amendmentDeltaEUR": 0
+    },
+    "discounts": {
+      "withAnuncioCount": 0,
+      "meanDiscountPct": null
+    },
+    "distinctBuyers": 3,
+    "distinctSuppliers": 0,
+    "topBuyers": [
+      {
+        "nif": "504915266",
+        "name": "Inframoura - Empresa de Infraestruturas de Vilamoura, E. M.",
+        "count": 1,
+        "valueEUR": 40249
+      },
+      {
+        "nif": "507396081",
+        "name": "EMAC - Empresa Municipal de Ambiente de Cascais, E. M., S. A.",
+        "count": 1,
+        "valueEUR": 30100
+      },
+      {
+        "nif": "506796035",
+        "name": "Município de Castelo de Vide",
+        "count": 1,
+        "valueEUR": 0
+      }
+    ],
+    "topSuppliers": []
+  }
+}

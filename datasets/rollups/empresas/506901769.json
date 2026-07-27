@@ -1,0 +1,148 @@
+{
+  "schemaVersion": 1,
+  "nif": "506901769",
+  "canonicalName": "Freguesia de São Félix da Marinha",
+  "declaredNames": [
+    "Junta de Freguesia"
+  ],
+  "country": {
+    "name": "Portugal",
+    "code": "PT"
+  },
+  "lifetime": {
+    "totalContracts": 1,
+    "supplierCount": 1,
+    "supplierTotalEUR": 6970,
+    "buyerCount": 0,
+    "buyerTotalEUR": 0
+  },
+  "politicians": [
+    {
+      "holderId": 8626,
+      "name": "Vítor Hugo da Silva Pereira",
+      "tier": "C",
+      "kinds": [
+        "activity"
+      ],
+      "roles": [
+        "Secretário"
+      ],
+      "ongoing": true,
+      "exposure": {
+        "contractCount": 1,
+        "totalValueEUR": 6970,
+        "ajusteDiretoCount": 1,
+        "ajusteDiretoValueEUR": 6970,
+        "distinctBuyers": 1,
+        "firstYear": 2016,
+        "lastYear": 2016
+      }
+    }
+  ],
+  "activity": {
+    "perYear": [
+      {
+        "year": 2016,
+        "supplier": {
+          "count": 1,
+          "valueEUR": 6970
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
+      },
+      {
+        "year": 2026,
+        "supplier": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "buyer": {
+          "count": 2,
+          "valueEUR": 11860.74
+        },
+        "competitorCount": 0
+      }
+    ],
+    "byProcedureType": {
+      "Ajuste Direto Regime Geral": {
+        "count": 1,
+        "valueEUR": 6970
+      }
+    },
+    "supplierTop": [
+      {
+        "id": 2758646,
+        "date": "2016-11-15",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 6970,
+        "otherPartyNif": "501442600",
+        "otherPartyName": "Instituto do Emprego e da Formação Profissional, I. P.",
+        "object": "Processo nº 20163710772 - Aquisição de serviços de cedência de instalações para formação profissional e serviços conexos, em Vila Nova de Ga"
+      }
+    ],
+    "buyerTop": [
+      {
+        "id": 15176870,
+        "date": "2026-06-19",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 6060.74,
+        "otherPartyNif": "502264179",
+        "otherPartyName": "Magrimal - Máquinas Agricolas de Mansores, Lda",
+        "object": "Prestação de serviços de revisão e reparação de trator"
+      },
+      {
+        "id": 15231887,
+        "date": "2026-07-01",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 5800,
+        "otherPartyNif": "514706791",
+        "otherPartyName": "RigorExclusivo, lda",
+        "object": "Serviços de consultoria na área Contabilística"
+      }
+    ],
+    "competitorTop": [],
+    "supplierNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "buyerNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "amendments": {
+      "amendedContractCount": 0,
+      "amendmentDeltaEUR": 0
+    },
+    "discounts": {
+      "withAnuncioCount": 0,
+      "meanDiscountPct": null
+    },
+    "distinctBuyers": 1,
+    "distinctSuppliers": 2,
+    "topBuyers": [
+      {
+        "nif": "501442600",
+        "name": "Instituto do Emprego e da Formação Profissional, I. P.",
+        "count": 1,
+        "valueEUR": 6970
+      }
+    ],
+    "topSuppliers": [
+      {
+        "nif": "502264179",
+        "name": "Magrimal - Máquinas Agricolas de Mansores, Lda",
+        "count": 1,
+        "valueEUR": 6060.74
+      },
+      {
+        "nif": "514706791",
+        "name": "RigorExclusivo, lda",
+        "count": 1,
+        "valueEUR": 5800
+      }
+    ]
+  }
+}

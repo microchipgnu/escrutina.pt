@@ -1,0 +1,98 @@
+{
+  "schemaVersion": 1,
+  "holderId": 1587,
+  "name": "Ricardo Xavier Gomes Vilas Boas",
+  "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-1587/declaracoes",
+  "offices": [
+    {
+      "role": "Presidente",
+      "entity": "Junta de Freguesia de Manhente",
+      "board": "Junta de Freguesia",
+      "startDate": "2021-10-02T15:20:00.000Z",
+      "endDate": "2025-11-02T16:20:00.000Z",
+      "natureTypeLabel": "Cessação",
+      "year": 2026
+    }
+  ],
+  "declarationCount": 1,
+  "mostRecentDeclarationId": 11917,
+  "parliamentary": null,
+  "companies": [
+    {
+      "nif": "514724650",
+      "displayName": "RVB Catering, Unip. Lda.",
+      "canonicalName": "RVB CATERING, UNIPESSOAL LDA",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 11917,
+          "ongoing": true,
+          "declaredRole": "Gerente",
+          "declaredStartDate": "2018-06-30T23:00:00Z"
+        },
+        {
+          "kind": "shareholding",
+          "declarationId": 11917,
+          "ongoing": true,
+          "declaredSharePercent": 1,
+          "declaredSocialValueEUR": 500000
+        }
+      ],
+      "tier": "A",
+      "exposure": {
+        "contractCount": 6,
+        "totalValueEUR": 325450.26,
+        "ajusteDiretoCount": 2,
+        "ajusteDiretoValueEUR": 15544.19,
+        "distinctBuyers": 4,
+        "firstYear": 2018,
+        "lastYear": 2022
+      }
+    },
+    {
+      "nif": "507173716",
+      "displayName": "Freguesia de Manhente",
+      "canonicalName": "Freguesia de Manhente",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 11917,
+          "ongoing": false,
+          "declaredRole": "Presidente",
+          "declaredStartDate": "2021-10-01T23:00:00Z",
+          "declaredEndDate": "2025-11-02T16:29:00Z"
+        }
+      ],
+      "tier": "B",
+      "exposure": null
+    },
+    {
+      "nif": "517286645",
+      "displayName": "Secret Empire, Lda.",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 11917,
+          "ongoing": true,
+          "declaredRole": "Gerente",
+          "declaredStartDate": "2023-02-01T15:30:00Z"
+        },
+        {
+          "kind": "shareholding",
+          "declarationId": 11917,
+          "ongoing": true,
+          "declaredSharePercent": 0.95,
+          "declaredSocialValueEUR": 475000
+        }
+      ],
+      "tier": "A",
+      "exposure": null
+    }
+  ],
+  "selfContracting": null,
+  "totals": {
+    "linkedCompanies": 3,
+    "companiesWithContracts": 1,
+    "totalExposureEUR": 325450.26
+  }
+}

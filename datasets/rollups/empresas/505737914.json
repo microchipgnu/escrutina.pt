@@ -1,0 +1,104 @@
+{
+  "schemaVersion": 1,
+  "nif": "505737914",
+  "canonicalName": "Futersil - Contabilidades, Lda",
+  "declaredNames": [
+    "Futersil Lda"
+  ],
+  "country": {
+    "name": "Portugal",
+    "code": "PT"
+  },
+  "lifetime": {
+    "totalContracts": 1,
+    "supplierCount": 1,
+    "supplierTotalEUR": 4200,
+    "buyerCount": 0,
+    "buyerTotalEUR": 0
+  },
+  "politicians": [
+    {
+      "holderId": 6966,
+      "name": "Márcia Cláudia Bessa Rocha",
+      "tier": "C",
+      "kinds": [
+        "activity"
+      ],
+      "roles": [
+        "Contabilista"
+      ],
+      "ongoing": true,
+      "exposure": {
+        "contractCount": 1,
+        "totalValueEUR": 4200,
+        "ajusteDiretoCount": 1,
+        "ajusteDiretoValueEUR": 4200,
+        "distinctBuyers": 1,
+        "firstYear": 2012,
+        "lastYear": 2012
+      }
+    }
+  ],
+  "activity": {
+    "perYear": [
+      {
+        "year": 2012,
+        "supplier": {
+          "count": 1,
+          "valueEUR": 4200
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
+      }
+    ],
+    "byProcedureType": {
+      "Ajuste Direto Regime Geral": {
+        "count": 1,
+        "valueEUR": 4200
+      }
+    },
+    "supplierTop": [
+      {
+        "id": 999717,
+        "date": "2012-09-01",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 4200,
+        "otherPartyNif": "507673638",
+        "otherPartyName": "Web4u, L.da",
+        "object": "Serviços de Técnico Oficial de Contas"
+      }
+    ],
+    "buyerTop": [],
+    "competitorTop": [],
+    "supplierNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "buyerNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "amendments": {
+      "amendedContractCount": 0,
+      "amendmentDeltaEUR": 0
+    },
+    "discounts": {
+      "withAnuncioCount": 0,
+      "meanDiscountPct": null
+    },
+    "distinctBuyers": 1,
+    "distinctSuppliers": 0,
+    "topBuyers": [
+      {
+        "nif": "507673638",
+        "name": "Web4u, L.da",
+        "count": 1,
+        "valueEUR": 4200
+      }
+    ],
+    "topSuppliers": []
+  }
+}

@@ -1,0 +1,131 @@
+{
+  "schemaVersion": 1,
+  "nif": "516437755",
+  "canonicalName": "TEAM-IT",
+  "declaredNames": [
+    "Moongy - Team It, S.a"
+  ],
+  "country": {
+    "name": "Portugal",
+    "code": "PT"
+  },
+  "lifetime": {
+    "totalContracts": 2,
+    "supplierCount": 2,
+    "supplierTotalEUR": 29190,
+    "buyerCount": 0,
+    "buyerTotalEUR": 0
+  },
+  "politicians": [
+    {
+      "holderId": 971,
+      "name": "Flávio Miguel Tacanho Massano",
+      "tier": "B",
+      "kinds": [
+        "activity"
+      ],
+      "roles": [
+        "Diretor"
+      ],
+      "ongoing": false,
+      "exposure": {
+        "contractCount": 2,
+        "totalValueEUR": 29190,
+        "ajusteDiretoCount": 2,
+        "ajusteDiretoValueEUR": 29190,
+        "distinctBuyers": 2,
+        "firstYear": 2021,
+        "lastYear": 2024
+      }
+    }
+  ],
+  "activity": {
+    "perYear": [
+      {
+        "year": 2021,
+        "supplier": {
+          "count": 1,
+          "valueEUR": 19200
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
+      },
+      {
+        "year": 2024,
+        "supplier": {
+          "count": 1,
+          "valueEUR": 9990
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
+      }
+    ],
+    "byProcedureType": {
+      "Ajuste Direto Regime Geral": {
+        "count": 2,
+        "valueEUR": 29190
+      }
+    },
+    "supplierTop": [
+      {
+        "id": 8461944,
+        "date": "2021-11-22",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 19200,
+        "otherPartyNif": "510089224",
+        "otherPartyName": "Instituto Português do Desporto e Juventude, I. P.",
+        "object": "DAP 2021.0154 - Renovação da licença anual da plataforma digital Sports ISM para integração e tratamento da informação dos serviços de apoio"
+      },
+      {
+        "id": 11029526,
+        "date": "2024-11-12",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 9990,
+        "otherPartyNif": "509107630",
+        "otherPartyName": "AdRA - Águas da Região de Aveiro, S.A.",
+        "object": "AD/2024/08_SI - aquisição de serviços de Team Project"
+      }
+    ],
+    "buyerTop": [],
+    "competitorTop": [],
+    "supplierNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "buyerNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "amendments": {
+      "amendedContractCount": 0,
+      "amendmentDeltaEUR": 0
+    },
+    "discounts": {
+      "withAnuncioCount": 0,
+      "meanDiscountPct": null
+    },
+    "distinctBuyers": 2,
+    "distinctSuppliers": 0,
+    "topBuyers": [
+      {
+        "nif": "510089224",
+        "name": "Instituto Português do Desporto e Juventude, I. P.",
+        "count": 1,
+        "valueEUR": 19200
+      },
+      {
+        "nif": "509107630",
+        "name": "AdRA - Águas da Região de Aveiro, S.A.",
+        "count": 1,
+        "valueEUR": 9990
+      }
+    ],
+    "topSuppliers": []
+  }
+}

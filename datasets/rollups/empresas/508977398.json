@@ -1,0 +1,153 @@
+{
+  "schemaVersion": 1,
+  "nif": "508977398",
+  "canonicalName": "Fertil.Com, Gestão e Valorização de Resíduos",
+  "declaredNames": [
+    "Fertil.com"
+  ],
+  "country": {
+    "name": "Portugal",
+    "code": "PT"
+  },
+  "lifetime": {
+    "totalContracts": 2,
+    "supplierCount": 2,
+    "supplierTotalEUR": 155711,
+    "buyerCount": 0,
+    "buyerTotalEUR": 0
+  },
+  "politicians": [
+    {
+      "holderId": 1523,
+      "name": "Manuel Januário dos Santos Velho",
+      "tier": "C",
+      "kinds": [
+        "activity"
+      ],
+      "roles": [
+        "Trabalhador agricola"
+      ],
+      "ongoing": true,
+      "exposure": {
+        "contractCount": 2,
+        "totalValueEUR": 155711,
+        "ajusteDiretoCount": 2,
+        "ajusteDiretoValueEUR": 155711,
+        "distinctBuyers": 2,
+        "firstYear": 2012,
+        "lastYear": 2019
+      }
+    },
+    {
+      "holderId": 10079,
+      "name": "Zita Maria da Costa Fernandes",
+      "tier": "A",
+      "kinds": [
+        "activity",
+        "shareholding"
+      ],
+      "roles": [
+        "Sócia Gerente"
+      ],
+      "ongoing": true,
+      "exposure": {
+        "contractCount": 2,
+        "totalValueEUR": 155711,
+        "ajusteDiretoCount": 2,
+        "ajusteDiretoValueEUR": 155711,
+        "distinctBuyers": 2,
+        "firstYear": 2012,
+        "lastYear": 2019
+      }
+    }
+  ],
+  "activity": {
+    "perYear": [
+      {
+        "year": 2012,
+        "supplier": {
+          "count": 1,
+          "valueEUR": 145711
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
+      },
+      {
+        "year": 2019,
+        "supplier": {
+          "count": 1,
+          "valueEUR": 10000
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
+      }
+    ],
+    "byProcedureType": {
+      "Ajuste Direto Regime Geral": {
+        "count": 2,
+        "valueEUR": 155711
+      }
+    },
+    "supplierTop": [
+      {
+        "id": 631684,
+        "date": "2012-10-10",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 145711,
+        "otherPartyNif": "509436595",
+        "otherPartyName": "Águas do Noroeste, S.A.",
+        "object": "Serviços de REMOÇÃO, TRANSPORTE E ENCAMINHAMENTE PARA VERMICOMPOSTAGEM DAS LAMAS PRODUZIDAS NALGUNS SUBSISITEMAS DE SANEAMENTO DA ÁGUAS DO N"
+      },
+      {
+        "id": 5810825,
+        "date": "2019-09-02",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 10000,
+        "otherPartyNif": "506811913",
+        "otherPartyName": "Município de Ponte de Lima",
+        "object": "Aquisição de recolha,transporte e valorização de resíduos biodegradáveis"
+      }
+    ],
+    "buyerTop": [],
+    "competitorTop": [],
+    "supplierNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "buyerNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "amendments": {
+      "amendedContractCount": 0,
+      "amendmentDeltaEUR": 0
+    },
+    "discounts": {
+      "withAnuncioCount": 0,
+      "meanDiscountPct": null
+    },
+    "distinctBuyers": 2,
+    "distinctSuppliers": 0,
+    "topBuyers": [
+      {
+        "nif": "509436595",
+        "name": "Águas do Noroeste, S.A.",
+        "count": 1,
+        "valueEUR": 145711
+      },
+      {
+        "nif": "506811913",
+        "name": "Município de Ponte de Lima",
+        "count": 1,
+        "valueEUR": 10000
+      }
+    ],
+    "topSuppliers": []
+  }
+}

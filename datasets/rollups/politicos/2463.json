@@ -1,0 +1,93 @@
+{
+  "schemaVersion": 1,
+  "holderId": 2463,
+  "name": "António Alberto da Costa Martins",
+  "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-2463/declaracoes",
+  "offices": [
+    {
+      "role": "Vereador",
+      "entity": "Câmara Municipal de Guimarães",
+      "board": "Câmara Municipal",
+      "startDate": "2025-10-25T11:10:00.000Z",
+      "endDate": null,
+      "natureTypeLabel": "Substituição",
+      "year": 2026
+    },
+    {
+      "role": "Vereador",
+      "entity": "Câmara Municipal de Guimarães",
+      "board": "Câmara Municipal",
+      "startDate": "2025-10-25T11:10:00.000Z",
+      "endDate": null,
+      "natureTypeLabel": "Inicial",
+      "year": 2025
+    }
+  ],
+  "declarationCount": 2,
+  "mostRecentDeclarationId": 14132,
+  "parliamentary": null,
+  "companies": [
+    {
+      "nif": "515379395",
+      "displayName": "socio",
+      "canonicalName": "Coming Future, Lda.",
+      "links": [
+        {
+          "kind": "shareholding",
+          "declarationId": 14132,
+          "ongoing": true,
+          "declaredSharePercent": 0.1,
+          "declaredSocialValueEUR": 5000
+        },
+        {
+          "kind": "shareholding",
+          "declarationId": 7844,
+          "ongoing": true,
+          "declaredSharePercent": 0.1,
+          "declaredSocialValueEUR": 5000
+        }
+      ],
+      "tier": "A",
+      "exposure": {
+        "contractCount": 4,
+        "totalValueEUR": 3900,
+        "ajusteDiretoCount": 4,
+        "ajusteDiretoValueEUR": 3900,
+        "distinctBuyers": 1,
+        "firstYear": 2019,
+        "lastYear": 2023
+      }
+    },
+    {
+      "nif": "506946150",
+      "displayName": "junta de freguesia de são torcato",
+      "canonicalName": "Freguesia de São Torcato",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 14132,
+          "ongoing": false,
+          "declaredRole": "presidente",
+          "declaredStartDate": "2021-10-16T11:53:00Z",
+          "declaredEndDate": "2025-10-24T11:53:00Z"
+        },
+        {
+          "kind": "activity",
+          "declarationId": 7844,
+          "ongoing": false,
+          "declaredRole": "presidente",
+          "declaredStartDate": "2021-10-16T11:53:00Z",
+          "declaredEndDate": "2025-10-24T11:53:00Z"
+        }
+      ],
+      "tier": "B",
+      "exposure": null
+    }
+  ],
+  "selfContracting": null,
+  "totals": {
+    "linkedCompanies": 2,
+    "companiesWithContracts": 1,
+    "totalExposureEUR": 3900
+  }
+}

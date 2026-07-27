@@ -1,0 +1,155 @@
+{
+  "schemaVersion": 1,
+  "nif": "509023029",
+  "canonicalName": "Associação de Produtores de Pão de Ló de Ovar - APPO",
+  "declaredNames": [
+    "Produtores de Pão de Ló de Ovar"
+  ],
+  "country": {
+    "name": "Portugal",
+    "code": "PT"
+  },
+  "lifetime": {
+    "totalContracts": 4,
+    "supplierCount": 4,
+    "supplierTotalEUR": 22000,
+    "buyerCount": 0,
+    "buyerTotalEUR": 0
+  },
+  "politicians": [
+    {
+      "holderId": 5287,
+      "name": "Carla Manuela de Sousa Madureira",
+      "tier": "B",
+      "kinds": [
+        "activity"
+      ],
+      "roles": [
+        "Presidente da Assembleia Geral dos Produtores de Pão de Ló d"
+      ],
+      "ongoing": true,
+      "exposure": {
+        "contractCount": 4,
+        "totalValueEUR": 22000,
+        "ajusteDiretoCount": 4,
+        "ajusteDiretoValueEUR": 22000,
+        "distinctBuyers": 1,
+        "firstYear": 2023,
+        "lastYear": 2025
+      }
+    }
+  ],
+  "activity": {
+    "perYear": [
+      {
+        "year": 2023,
+        "supplier": {
+          "count": 2,
+          "valueEUR": 10000
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
+      },
+      {
+        "year": 2024,
+        "supplier": {
+          "count": 1,
+          "valueEUR": 5000
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
+      },
+      {
+        "year": 2025,
+        "supplier": {
+          "count": 1,
+          "valueEUR": 7000
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
+      }
+    ],
+    "byProcedureType": {
+      "Ajuste Direto Regime Geral": {
+        "count": 4,
+        "valueEUR": 22000
+      }
+    },
+    "supplierTop": [
+      {
+        "id": 12011179,
+        "date": "2025-12-04",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 7000,
+        "otherPartyNif": "501306269",
+        "otherPartyName": "Município de Ovar",
+        "object": "Aquisição de Pão de Ló, durante o ano de 2026"
+      },
+      {
+        "id": 9717978,
+        "date": "2023-01-18",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 5000,
+        "otherPartyNif": "501306269",
+        "otherPartyName": "Município de Ovar",
+        "object": "Aquisição de Pão de ló, durante o ano de 2023"
+      },
+      {
+        "id": 10466170,
+        "date": "2023-12-28",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 5000,
+        "otherPartyNif": "501306269",
+        "otherPartyName": "Município de Ovar",
+        "object": "Aquisição de Pão de ló, durante o ano de 2024"
+      },
+      {
+        "id": 11078632,
+        "date": "2024-11-13",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 5000,
+        "otherPartyNif": "501306269",
+        "otherPartyName": "Município de Ovar",
+        "object": "Aquisição de Pão de Ló, durante o ano de 2025"
+      }
+    ],
+    "buyerTop": [],
+    "competitorTop": [],
+    "supplierNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "buyerNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "amendments": {
+      "amendedContractCount": 0,
+      "amendmentDeltaEUR": 0
+    },
+    "discounts": {
+      "withAnuncioCount": 0,
+      "meanDiscountPct": null
+    },
+    "distinctBuyers": 1,
+    "distinctSuppliers": 0,
+    "topBuyers": [
+      {
+        "nif": "501306269",
+        "name": "Município de Ovar",
+        "count": 4,
+        "valueEUR": 22000
+      }
+    ],
+    "topSuppliers": []
+  }
+}

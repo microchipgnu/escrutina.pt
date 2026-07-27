@@ -1,0 +1,126 @@
+{
+  "schemaVersion": 1,
+  "nif": "514239727",
+  "canonicalName": "Carlos Nunes Construção Civil Unipessoal,Ldª",
+  "declaredNames": [
+    "CARLOS NUNES CONSTRUÇÃO CIVIL UNIP Lda"
+  ],
+  "country": {
+    "name": "Portugal",
+    "code": "PT"
+  },
+  "lifetime": {
+    "totalContracts": 1,
+    "supplierCount": 1,
+    "supplierTotalEUR": 22652.1,
+    "buyerCount": 0,
+    "buyerTotalEUR": 0
+  },
+  "politicians": [
+    {
+      "holderId": 4563,
+      "name": "Pedro Miguel Pereira Nunes",
+      "tier": "C",
+      "kinds": [
+        "activity"
+      ],
+      "roles": [
+        "ENCARREGADO GERAL"
+      ],
+      "ongoing": true,
+      "exposure": {
+        "contractCount": 1,
+        "totalValueEUR": 22652.1,
+        "ajusteDiretoCount": 1,
+        "ajusteDiretoValueEUR": 22652.1,
+        "distinctBuyers": 1,
+        "firstYear": 2017,
+        "lastYear": 2017
+      }
+    }
+  ],
+  "activity": {
+    "perYear": [
+      {
+        "year": 2017,
+        "supplier": {
+          "count": 1,
+          "valueEUR": 22652.1
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
+      },
+      {
+        "year": 2025,
+        "supplier": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 1
+      }
+    ],
+    "byProcedureType": {
+      "Ajuste Direto Regime Geral": {
+        "count": 1,
+        "valueEUR": 22652.1
+      }
+    },
+    "supplierTop": [
+      {
+        "id": 3620089,
+        "date": "2017-08-22",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 22652.1,
+        "otherPartyNif": "501131140",
+        "otherPartyName": "Município da Guarda",
+        "object": "Reabilitação de moradia unifamiliar - intervenção de âmbito social"
+      }
+    ],
+    "buyerTop": [],
+    "competitorTop": [
+      {
+        "id": 11320126,
+        "date": "2025-03-26",
+        "procedureType": "Consulta Prévia",
+        "valueEUR": 51000,
+        "otherPartyNif": "510834752",
+        "otherPartyName": "União das Freguesias de Avelãs de Ambom e Rocamondo",
+        "object": "Requalificação do interior do 1º andar, das paredes exteriores do edifício e do telhado do salão de convívio em Rocamondo"
+      }
+    ],
+    "supplierNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "buyerNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "amendments": {
+      "amendedContractCount": 0,
+      "amendmentDeltaEUR": 0
+    },
+    "discounts": {
+      "withAnuncioCount": 0,
+      "meanDiscountPct": null
+    },
+    "distinctBuyers": 1,
+    "distinctSuppliers": 0,
+    "topBuyers": [
+      {
+        "nif": "501131140",
+        "name": "Município da Guarda",
+        "count": 1,
+        "valueEUR": 22652.1
+      }
+    ],
+    "topSuppliers": []
+  }
+}

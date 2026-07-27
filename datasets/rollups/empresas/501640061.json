@@ -1,0 +1,104 @@
+{
+  "schemaVersion": 1,
+  "nif": "501640061",
+  "canonicalName": "Centro de Assistência, Cultura e Recreio de Paços da Serra",
+  "declaredNames": [
+    "Centro de Assistência Cultura e Recreio de Paços da Serra"
+  ],
+  "country": {
+    "name": "Portugal",
+    "code": "PT"
+  },
+  "lifetime": {
+    "totalContracts": 1,
+    "supplierCount": 0,
+    "supplierTotalEUR": 0,
+    "buyerCount": 1,
+    "buyerTotalEUR": 32155.79
+  },
+  "politicians": [
+    {
+      "holderId": 10856,
+      "name": "António de Jesus Viegas Nogueira",
+      "tier": "B",
+      "kinds": [
+        "activity"
+      ],
+      "roles": [
+        "Presidente da Direção"
+      ],
+      "ongoing": true,
+      "exposure": null
+    },
+    {
+      "holderId": 10857,
+      "name": "Vítor Manuel dos Santos Quaresma",
+      "tier": "B",
+      "kinds": [
+        "activity"
+      ],
+      "roles": [
+        "Presidente da mesa da Assembleia"
+      ],
+      "ongoing": true,
+      "exposure": null
+    }
+  ],
+  "activity": {
+    "perYear": [
+      {
+        "year": 2022,
+        "supplier": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "buyer": {
+          "count": 1,
+          "valueEUR": 32155.79
+        },
+        "competitorCount": 0
+      }
+    ],
+    "byProcedureType": {},
+    "supplierTop": [],
+    "buyerTop": [
+      {
+        "id": 9602503,
+        "date": "2022-11-14",
+        "procedureType": "Consulta Prévia",
+        "valueEUR": 32155.79,
+        "otherPartyNif": "500048029",
+        "otherPartyName": "Ferreira Morais & Morais, Lda.",
+        "object": "Aquisição de viatura elétrica para SAD"
+      }
+    ],
+    "competitorTop": [],
+    "supplierNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "buyerNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "amendments": {
+      "amendedContractCount": 0,
+      "amendmentDeltaEUR": 0
+    },
+    "discounts": {
+      "withAnuncioCount": 0,
+      "meanDiscountPct": null
+    },
+    "distinctBuyers": 0,
+    "distinctSuppliers": 1,
+    "topBuyers": [],
+    "topSuppliers": [
+      {
+        "nif": "500048029",
+        "name": "Ferreira Morais & Morais, Lda.",
+        "count": 1,
+        "valueEUR": 32155.79
+      }
+    ]
+  }
+}

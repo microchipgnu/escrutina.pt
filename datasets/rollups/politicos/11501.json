@@ -1,0 +1,68 @@
+{
+  "schemaVersion": 1,
+  "holderId": 11501,
+  "name": "Pedro Morins Leigo",
+  "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-11501/declaracoes",
+  "offices": [
+    {
+      "role": "Presidente",
+      "entity": "Junta de Freguesia de Praia de Mira",
+      "board": "Junta de Freguesia",
+      "startDate": "2025-10-29T00:00:00.000Z",
+      "endDate": null,
+      "natureTypeLabel": "Inicial",
+      "year": 2026
+    }
+  ],
+  "declarationCount": 1,
+  "mostRecentDeclarationId": 11860,
+  "parliamentary": null,
+  "companies": [
+    {
+      "nif": "514790628",
+      "displayName": "Adamastor - ANSM",
+      "canonicalName": "ADAMASTOR - Associação Nadadores Salvadores de Mira",
+      "links": [
+        {
+          "kind": "other_activity",
+          "declarationId": 11860,
+          "ongoing": false,
+          "declaredRole": "Coordenação",
+          "declaredStartDate": "2024-05-31T23:00:00Z",
+          "declaredEndDate": "2024-09-30T21:06:00Z"
+        }
+      ],
+      "tier": "C",
+      "exposure": {
+        "contractCount": 1,
+        "totalValueEUR": 16128,
+        "ajusteDiretoCount": 1,
+        "ajusteDiretoValueEUR": 16128,
+        "distinctBuyers": 1,
+        "firstYear": 2023,
+        "lastYear": 2023
+      }
+    },
+    {
+      "nif": "518455874",
+      "displayName": "Garfo Divino, Lda",
+      "links": [
+        {
+          "kind": "shareholding",
+          "declarationId": 11860,
+          "ongoing": true,
+          "declaredSharePercent": 0.25,
+          "declaredSocialValueEUR": 425000
+        }
+      ],
+      "tier": "A",
+      "exposure": null
+    }
+  ],
+  "selfContracting": null,
+  "totals": {
+    "linkedCompanies": 2,
+    "companiesWithContracts": 1,
+    "totalExposureEUR": 16128
+  }
+}

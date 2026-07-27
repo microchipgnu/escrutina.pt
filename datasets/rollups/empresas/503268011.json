@@ -1,0 +1,132 @@
+{
+  "schemaVersion": 1,
+  "nif": "503268011",
+  "canonicalName": "Comissão de Acesso aos Documentos Administrativos",
+  "declaredNames": [
+    "CADA",
+    "CADA - Comissão Acesso Documentos Administrativos"
+  ],
+  "country": {
+    "name": "Portugal",
+    "code": "PT"
+  },
+  "lifetime": {
+    "totalContracts": 5,
+    "supplierCount": 0,
+    "supplierTotalEUR": 0,
+    "buyerCount": 5,
+    "buyerTotalEUR": 33917
+  },
+  "politicians": [
+    {
+      "holderId": 5663,
+      "name": "Carlos Eduardo Almeida de Abreu Amorim",
+      "tier": "C",
+      "kinds": [
+        "activity"
+      ],
+      "roles": [
+        "Membro"
+      ],
+      "ongoing": false,
+      "exposure": null
+    },
+    {
+      "holderId": 6389,
+      "name": "Francisco Roberto Cota Lima",
+      "tier": "C",
+      "kinds": [
+        "activity"
+      ],
+      "roles": [
+        "Membro"
+      ],
+      "ongoing": true,
+      "exposure": null
+    }
+  ],
+  "activity": {
+    "perYear": [
+      {
+        "year": 2023,
+        "supplier": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "buyer": {
+          "count": 1,
+          "valueEUR": 7488
+        },
+        "competitorCount": 0
+      },
+      {
+        "year": 2024,
+        "supplier": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "buyer": {
+          "count": 1,
+          "valueEUR": 8975
+        },
+        "competitorCount": 0
+      }
+    ],
+    "byProcedureType": {},
+    "supplierTop": [],
+    "buyerTop": [
+      {
+        "id": 10976595,
+        "date": "2024-10-14",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 8975,
+        "otherPartyNif": "510365710",
+        "otherPartyName": "Filedoc Software",
+        "object": "Solução de Gestão Documental, Processos, Workflow e arquivo, manutenção e serviços de assistência técnica"
+      },
+      {
+        "id": 10264441,
+        "date": "2023-09-26",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 7488,
+        "otherPartyNif": "504654748",
+        "otherPartyName": "BELTRAO COELHO, LDA.",
+        "object": "Aluguer operacional de 1 equipamento multifunções (impressão, cópia e digitalização), incluindo serviços de assistência técnica e fornecimen"
+      }
+    ],
+    "competitorTop": [],
+    "supplierNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "buyerNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "amendments": {
+      "amendedContractCount": 0,
+      "amendmentDeltaEUR": 0
+    },
+    "discounts": {
+      "withAnuncioCount": 0,
+      "meanDiscountPct": null
+    },
+    "distinctBuyers": 0,
+    "distinctSuppliers": 2,
+    "topBuyers": [],
+    "topSuppliers": [
+      {
+        "nif": "510365710",
+        "name": "Filedoc Software",
+        "count": 1,
+        "valueEUR": 8975
+      },
+      {
+        "nif": "504654748",
+        "name": "BELTRAO COELHO, LDA.",
+        "count": 1,
+        "valueEUR": 7488
+      }
+    ]
+  }
+}

@@ -1,0 +1,107 @@
+{
+  "schemaVersion": 1,
+  "holderId": 6462,
+  "name": "Vasco António Pinhão Ramos Teles Touguinha",
+  "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-6462/declaracoes",
+  "offices": [
+    {
+      "role": "Secretário Metropolitano",
+      "entity": "Área Metropolitana de Lisboa",
+      "board": "Comissão Executiva Metropolitana",
+      "startDate": "2026-01-22T16:20:00.000Z",
+      "endDate": null,
+      "natureTypeLabel": "Substituição",
+      "year": 2026
+    },
+    {
+      "role": "Vereador",
+      "entity": "Câmara Municipal de Loures",
+      "board": "Câmara Municipal",
+      "startDate": "2025-11-03T16:20:00.000Z",
+      "endDate": null,
+      "natureTypeLabel": "ReElection",
+      "year": 2025
+    }
+  ],
+  "declarationCount": 2,
+  "mostRecentDeclarationId": 12797,
+  "parliamentary": {
+    "matched": true,
+    "ambiguous": false,
+    "parties": [
+      "PSD"
+    ],
+    "legislatures": [
+      "XIV",
+      "XV",
+      "XVI",
+      "XVII"
+    ],
+    "initiativeCount": 0,
+    "interventionCount": 0,
+    "committeeCount": 0
+  },
+  "companies": [
+    {
+      "nif": "501294996",
+      "displayName": "Câmara Municipal de Loures",
+      "canonicalName": "Município de Loures",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 12797,
+          "ongoing": false,
+          "declaredRole": "Vereador",
+          "declaredStartDate": "2021-10-22T15:31:00Z",
+          "declaredEndDate": "2025-11-03T16:31:00Z"
+        },
+        {
+          "kind": "activity",
+          "declarationId": 7793,
+          "ongoing": false,
+          "declaredRole": "Vereador",
+          "declaredStartDate": "2021-10-22T15:31:00Z",
+          "declaredEndDate": "2025-11-03T16:31:00Z"
+        }
+      ],
+      "tier": "C",
+      "exposure": {
+        "contractCount": 10,
+        "totalValueEUR": 61802.58,
+        "ajusteDiretoCount": 10,
+        "ajusteDiretoValueEUR": 61802.58,
+        "distinctBuyers": 1,
+        "firstYear": 2012,
+        "lastYear": 2015
+      }
+    },
+    {
+      "nif": "516295462",
+      "displayName": "LEITE DE CAMPOS, TELES TOUGUINHA & ASSOCIADOS - SOCIEDADE DE",
+      "links": [
+        {
+          "kind": "shareholding",
+          "declarationId": 12797,
+          "ongoing": true,
+          "declaredSharePercent": 0.5,
+          "declaredSocialValueEUR": 25000
+        },
+        {
+          "kind": "shareholding",
+          "declarationId": 7793,
+          "ongoing": true,
+          "declaredSharePercent": 0.5,
+          "declaredSocialValueEUR": 25000
+        }
+      ],
+      "tier": "A",
+      "exposure": null
+    }
+  ],
+  "selfContracting": null,
+  "totals": {
+    "linkedCompanies": 2,
+    "companiesWithContracts": 1,
+    "totalExposureEUR": 61802.58
+  }
+}

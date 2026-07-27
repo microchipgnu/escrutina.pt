@@ -1,0 +1,104 @@
+{
+  "schemaVersion": 1,
+  "nif": "507657551",
+  "canonicalName": "Megafin - Sociedade Editora, S.A.",
+  "declaredNames": [
+    "Jornal Economico - Megafin"
+  ],
+  "country": {
+    "name": "Portugal",
+    "code": "PT"
+  },
+  "lifetime": {
+    "totalContracts": 5,
+    "supplierCount": 5,
+    "supplierTotalEUR": 42317.52,
+    "buyerCount": 0,
+    "buyerTotalEUR": 0
+  },
+  "politicians": [
+    {
+      "holderId": 5862,
+      "name": "Eduardo Alexandre Ribeiro Gonçalves Teixeira",
+      "tier": "C",
+      "kinds": [
+        "activity"
+      ],
+      "roles": [
+        "Colunista de Opinião"
+      ],
+      "ongoing": true,
+      "exposure": {
+        "contractCount": 1,
+        "totalValueEUR": 412.52,
+        "ajusteDiretoCount": 1,
+        "ajusteDiretoValueEUR": 412.52,
+        "distinctBuyers": 1,
+        "firstYear": 2015,
+        "lastYear": 2015
+      }
+    }
+  ],
+  "activity": {
+    "perYear": [
+      {
+        "year": 2015,
+        "supplier": {
+          "count": 1,
+          "valueEUR": 412.52
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
+      }
+    ],
+    "byProcedureType": {
+      "Ajuste Direto Regime Geral": {
+        "count": 1,
+        "valueEUR": 412.52
+      }
+    },
+    "supplierTop": [
+      {
+        "id": 1993000,
+        "date": "2015-02-11",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 412.52,
+        "otherPartyNif": "501328599",
+        "otherPartyName": "Autoridade de Supervisão de Seguros e Fundos de Pensões (ASF)",
+        "object": "Anúncio Institucional ASF"
+      }
+    ],
+    "buyerTop": [],
+    "competitorTop": [],
+    "supplierNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "buyerNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "amendments": {
+      "amendedContractCount": 0,
+      "amendmentDeltaEUR": 0
+    },
+    "discounts": {
+      "withAnuncioCount": 0,
+      "meanDiscountPct": null
+    },
+    "distinctBuyers": 1,
+    "distinctSuppliers": 0,
+    "topBuyers": [
+      {
+        "nif": "501328599",
+        "name": "Autoridade de Supervisão de Seguros e Fundos de Pensões (ASF)",
+        "count": 1,
+        "valueEUR": 412.52
+      }
+    ],
+    "topSuppliers": []
+  }
+}

@@ -1,0 +1,125 @@
+{
+  "schemaVersion": 1,
+  "nif": "500894191",
+  "canonicalName": "GPTUR - Gomes Pereira, Lda",
+  "declaredNames": [
+    "Gomes Pereira, Lda."
+  ],
+  "country": {
+    "name": "Portugal",
+    "code": "PT"
+  },
+  "lifetime": {
+    "totalContracts": 2,
+    "supplierCount": 2,
+    "supplierTotalEUR": 29000,
+    "buyerCount": 0,
+    "buyerTotalEUR": 0
+  },
+  "politicians": [
+    {
+      "holderId": 7399,
+      "name": "Filipa Maria Gomes Pereira Lemos Caldas",
+      "tier": "B",
+      "kinds": [
+        "activity"
+      ],
+      "roles": [
+        "Sócia"
+      ],
+      "ongoing": false,
+      "exposure": {
+        "contractCount": 2,
+        "totalValueEUR": 29000,
+        "ajusteDiretoCount": 2,
+        "ajusteDiretoValueEUR": 29000,
+        "distinctBuyers": 1,
+        "firstYear": 2018,
+        "lastYear": 2024
+      }
+    }
+  ],
+  "activity": {
+    "perYear": [
+      {
+        "year": 2018,
+        "supplier": {
+          "count": 1,
+          "valueEUR": 14000
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
+      },
+      {
+        "year": 2024,
+        "supplier": {
+          "count": 1,
+          "valueEUR": 15000
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
+      }
+    ],
+    "byProcedureType": {
+      "Ajuste Direto Regime Geral": {
+        "count": 2,
+        "valueEUR": 29000
+      }
+    },
+    "supplierTop": [
+      {
+        "id": 10641859,
+        "date": "2024-03-26",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 15000,
+        "otherPartyNif": "503692310",
+        "otherPartyName": "Ordem dos Contabilistas Certificados",
+        "object": "Aquisição de serviços de viagens, transportes aéreos, alojamentos e transferes"
+      },
+      {
+        "id": 5747458,
+        "date": "2018-10-17",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 14000,
+        "otherPartyNif": "503692310",
+        "otherPartyName": "Ordem dos Contabilistas Certificados",
+        "object": "Aquisição de serviços de viagens, transportes aéreos, tranferes e alojamentos"
+      }
+    ],
+    "buyerTop": [],
+    "competitorTop": [],
+    "supplierNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "buyerNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "amendments": {
+      "amendedContractCount": 0,
+      "amendmentDeltaEUR": 0
+    },
+    "discounts": {
+      "withAnuncioCount": 0,
+      "meanDiscountPct": null
+    },
+    "distinctBuyers": 1,
+    "distinctSuppliers": 0,
+    "topBuyers": [
+      {
+        "nif": "503692310",
+        "name": "Ordem dos Contabilistas Certificados",
+        "count": 2,
+        "valueEUR": 29000
+      }
+    ],
+    "topSuppliers": []
+  }
+}

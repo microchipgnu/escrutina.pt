@@ -1,0 +1,157 @@
+{
+  "schemaVersion": 1,
+  "nif": "500920869",
+  "canonicalName": "AAFDL Editora",
+  "declaredNames": [
+    "Editora da Associação Académica da FDL"
+  ],
+  "country": {
+    "name": "Portugal",
+    "code": "PT"
+  },
+  "lifetime": {
+    "totalContracts": 3,
+    "supplierCount": 3,
+    "supplierTotalEUR": 125045.28,
+    "buyerCount": 0,
+    "buyerTotalEUR": 0
+  },
+  "politicians": [
+    {
+      "holderId": 5632,
+      "name": "Maria do Rosário Valente Rebelo Pinto Palma Ramalho",
+      "tier": "C",
+      "kinds": [
+        "activity"
+      ],
+      "roles": [
+        "Autora"
+      ],
+      "ongoing": true,
+      "exposure": {
+        "contractCount": 3,
+        "totalValueEUR": 125045.28,
+        "ajusteDiretoCount": 1,
+        "ajusteDiretoValueEUR": 45.28,
+        "distinctBuyers": 2,
+        "firstYear": 2019,
+        "lastYear": 2024
+      }
+    }
+  ],
+  "activity": {
+    "perYear": [
+      {
+        "year": 2019,
+        "supplier": {
+          "count": 1,
+          "valueEUR": 45.28
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
+      },
+      {
+        "year": 2021,
+        "supplier": {
+          "count": 1,
+          "valueEUR": 50000
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
+      },
+      {
+        "year": 2024,
+        "supplier": {
+          "count": 1,
+          "valueEUR": 75000
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
+      }
+    ],
+    "byProcedureType": {
+      "Consulta Prévia": {
+        "count": 2,
+        "valueEUR": 125000
+      },
+      "Ajuste Direto Regime Geral": {
+        "count": 1,
+        "valueEUR": 45.28
+      }
+    },
+    "supplierTop": [
+      {
+        "id": 10740295,
+        "date": "2024-05-17",
+        "procedureType": "Consulta Prévia",
+        "valueEUR": 75000,
+        "otherPartyNif": "502736208",
+        "otherPartyName": "Faculdade de Direito da Universidade de Lisboa",
+        "object": "Aquisição de serviços de produção editorial à Imprensa da Faculdade de Direito da Universidade de Lisboa e outras obras de responsabilidade "
+      },
+      {
+        "id": 7792862,
+        "date": "2021-08-09",
+        "procedureType": "Consulta Prévia",
+        "valueEUR": 50000,
+        "valueAmendedEUR": 49691.75,
+        "otherPartyNif": "502736208",
+        "otherPartyName": "Faculdade de Direito da Universidade de Lisboa",
+        "object": "Aquisição de serviços de produção editorial à Imprensa da Faculdade de Direito da Universidade de Lisboa"
+      },
+      {
+        "id": 5405483,
+        "date": "2019-03-21",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 45.28,
+        "otherPartyNif": "501328599",
+        "otherPartyName": "Autoridade de Supervisão de Seguros e Fundos de Pensões (ASF)",
+        "object": "Assinatura da Revista de direito administrativo."
+      }
+    ],
+    "buyerTop": [],
+    "competitorTop": [],
+    "supplierNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "buyerNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "amendments": {
+      "amendedContractCount": 1,
+      "amendmentDeltaEUR": -308.25
+    },
+    "discounts": {
+      "withAnuncioCount": 0,
+      "meanDiscountPct": null
+    },
+    "distinctBuyers": 2,
+    "distinctSuppliers": 0,
+    "topBuyers": [
+      {
+        "nif": "502736208",
+        "name": "Faculdade de Direito da Universidade de Lisboa",
+        "count": 2,
+        "valueEUR": 125000
+      },
+      {
+        "nif": "501328599",
+        "name": "Autoridade de Supervisão de Seguros e Fundos de Pensões (ASF)",
+        "count": 1,
+        "valueEUR": 45.28
+      }
+    ],
+    "topSuppliers": []
+  }
+}

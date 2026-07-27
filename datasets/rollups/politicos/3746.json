@@ -1,0 +1,101 @@
+{
+  "schemaVersion": 1,
+  "holderId": 3746,
+  "name": "Arménio Maurino Correia Jardim",
+  "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-3746/declaracoes",
+  "offices": [
+    {
+      "role": "Vereador",
+      "entity": "Câmara Municipal de Vila Franca do Campo",
+      "board": "Câmara Municipal",
+      "startDate": "2026-01-01T01:00:00.000Z",
+      "endDate": null,
+      "natureTypeLabel": "Inicial",
+      "year": 2026
+    },
+    {
+      "role": "Presidente",
+      "entity": "Junta de Freguesia de Ribeira das Taínhas",
+      "board": "Junta de Freguesia",
+      "startDate": "2021-09-27T00:00:00.000Z",
+      "endDate": "2025-10-29T01:00:00.000Z",
+      "natureTypeLabel": "Cessação",
+      "year": 2025
+    }
+  ],
+  "declarationCount": 2,
+  "mostRecentDeclarationId": 11989,
+  "parliamentary": null,
+  "companies": [
+    {
+      "nif": "512066345",
+      "displayName": "Junta de Freguesia de Ribeira das Tainhas",
+      "canonicalName": "Freguesia de Ribeira das Tainhas",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 9893,
+          "ongoing": false,
+          "declaredRole": "Presidente",
+          "declaredStartDate": "2021-09-27T00:00:00Z",
+          "declaredEndDate": "2025-10-29T01:00:00Z"
+        }
+      ],
+      "tier": "B",
+      "exposure": {
+        "contractCount": 10,
+        "totalValueEUR": 109360.72,
+        "ajusteDiretoCount": 10,
+        "ajusteDiretoValueEUR": 109360.72,
+        "distinctBuyers": 1,
+        "firstYear": 2017,
+        "lastYear": 2026
+      }
+    },
+    {
+      "nif": "512043701",
+      "displayName": "Câmara Municipal de Vila Franca do Campo",
+      "canonicalName": "Município de Vila Franca do Campo",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 11989,
+          "ongoing": true,
+          "declaredRole": "Vereador",
+          "declaredStartDate": "2026-01-01T01:00:00Z"
+        }
+      ],
+      "tier": "C",
+      "exposure": {
+        "contractCount": 3,
+        "totalValueEUR": 37843.4,
+        "ajusteDiretoCount": 3,
+        "ajusteDiretoValueEUR": 37843.4,
+        "distinctBuyers": 1,
+        "firstYear": 2014,
+        "lastYear": 2015
+      }
+    },
+    {
+      "nif": "512002479",
+      "displayName": "Lima e Quental",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 9893,
+          "ongoing": true,
+          "declaredRole": "condutor",
+          "declaredStartDate": "2004-06-01T00:00:00Z"
+        }
+      ],
+      "tier": "C",
+      "exposure": null
+    }
+  ],
+  "selfContracting": null,
+  "totals": {
+    "linkedCompanies": 3,
+    "companiesWithContracts": 2,
+    "totalExposureEUR": 147204.12
+  }
+}

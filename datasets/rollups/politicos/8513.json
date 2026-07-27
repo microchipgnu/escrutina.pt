@@ -1,0 +1,67 @@
+{
+  "schemaVersion": 1,
+  "holderId": 8513,
+  "name": "Ricardo José Jorge Sobral",
+  "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-8513/declaracoes",
+  "offices": [
+    {
+      "role": "Presidente",
+      "entity": "Junta de Freguesia de Mexilhoeira Grande",
+      "board": "Junta de Freguesia",
+      "startDate": "2025-10-24T22:32:00.000Z",
+      "endDate": null,
+      "natureTypeLabel": "Inicial",
+      "year": 2025
+    }
+  ],
+  "declarationCount": 1,
+  "mostRecentDeclarationId": 10071,
+  "parliamentary": null,
+  "companies": [
+    {
+      "nif": "510012353",
+      "displayName": "Travessia Virtual Lda",
+      "canonicalName": "Travessia Virtual Lda",
+      "links": [
+        {
+          "kind": "shareholding",
+          "declarationId": 10071,
+          "ongoing": true,
+          "declaredSharePercent": 0.9,
+          "declaredSocialValueEUR": 450000
+        }
+      ],
+      "tier": "A",
+      "exposure": {
+        "contractCount": 2,
+        "totalValueEUR": 84000,
+        "ajusteDiretoCount": 1,
+        "ajusteDiretoValueEUR": 14000,
+        "distinctBuyers": 1,
+        "firstYear": 2024,
+        "lastYear": 2025
+      }
+    },
+    {
+      "nif": "513228322",
+      "displayName": "Mexilhoeira Grande Futebol Clube",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 10071,
+          "ongoing": true,
+          "declaredRole": "Presidente da direção",
+          "declaredStartDate": "2013-08-31T23:00:00Z"
+        }
+      ],
+      "tier": "B",
+      "exposure": null
+    }
+  ],
+  "selfContracting": null,
+  "totals": {
+    "linkedCompanies": 2,
+    "companiesWithContracts": 1,
+    "totalExposureEUR": 84000
+  }
+}

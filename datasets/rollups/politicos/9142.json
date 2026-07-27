@@ -1,0 +1,68 @@
+{
+  "schemaVersion": 1,
+  "holderId": 9142,
+  "name": "Maria do Carmo Pato Tiago",
+  "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-9142/declaracoes",
+  "offices": [
+    {
+      "role": "Vereadora",
+      "entity": "Câmara Municipal de Setúbal",
+      "board": "Câmara Municipal",
+      "startDate": "2025-10-30T16:09:00.000Z",
+      "endDate": "2029-10-01T15:10:00.000Z",
+      "natureTypeLabel": "Inicial",
+      "year": 2025
+    }
+  ],
+  "declarationCount": 1,
+  "mostRecentDeclarationId": 11317,
+  "parliamentary": null,
+  "companies": [
+    {
+      "nif": "500965099",
+      "displayName": "Oredm dos Advogados",
+      "canonicalName": "Ordem dos Advogados",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 11317,
+          "ongoing": false,
+          "declaredRole": "Advogada",
+          "declaredStartDate": "2015-10-15T23:00:00Z",
+          "declaredEndDate": "2025-10-30T00:00:00Z"
+        }
+      ],
+      "tier": "C",
+      "exposure": {
+        "contractCount": 16,
+        "totalValueEUR": 128000,
+        "ajusteDiretoCount": 16,
+        "ajusteDiretoValueEUR": 128000,
+        "distinctBuyers": 1,
+        "firstYear": 2025,
+        "lastYear": 2025
+      }
+    },
+    {
+      "nif": "506714390",
+      "displayName": "Quinta da Glória, Compra e Venda de Imóveis, Lda",
+      "links": [
+        {
+          "kind": "shareholding",
+          "declarationId": 11317,
+          "ongoing": true,
+          "declaredSharePercent": 0.3,
+          "declaredSocialValueEUR": 150000
+        }
+      ],
+      "tier": "A",
+      "exposure": null
+    }
+  ],
+  "selfContracting": null,
+  "totals": {
+    "linkedCompanies": 2,
+    "companiesWithContracts": 1,
+    "totalExposureEUR": 128000
+  }
+}

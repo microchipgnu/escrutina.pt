@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 1,
+  "nif": "514593113",
+  "canonicalName": "Niveis de saúde, Lda",
+  "declaredNames": [
+    "Níveis de Saúde, Lda"
+  ],
+  "country": {
+    "name": "Portugal",
+    "code": "PT"
+  },
+  "lifetime": {
+    "totalContracts": 1,
+    "supplierCount": 1,
+    "supplierTotalEUR": 8000,
+    "buyerCount": 0,
+    "buyerTotalEUR": 0
+  },
+  "politicians": [
+    {
+      "holderId": 1391,
+      "name": "Alexandre José Lourenço Carvalho",
+      "tier": "A",
+      "kinds": [
+        "shareholding"
+      ],
+      "roles": [],
+      "ongoing": true,
+      "exposure": {
+        "contractCount": 1,
+        "totalValueEUR": 8000,
+        "ajusteDiretoCount": 1,
+        "ajusteDiretoValueEUR": 8000,
+        "distinctBuyers": 1,
+        "firstYear": 2019,
+        "lastYear": 2019
+      }
+    }
+  ],
+  "activity": {
+    "perYear": [
+      {
+        "year": 2019,
+        "supplier": {
+          "count": 1,
+          "valueEUR": 8000
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
+      }
+    ],
+    "byProcedureType": {
+      "Ajuste Direto Regime Geral": {
+        "count": 1,
+        "valueEUR": 8000
+      }
+    },
+    "supplierTop": [
+      {
+        "id": 5903780,
+        "date": "2019-10-02",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 8000,
+        "otherPartyNif": "501559094",
+        "otherPartyName": "Universidade Nova de Lisboa",
+        "object": "Aquisição de serviços no ãmbito da APLO (Níveis de Saúde)"
+      }
+    ],
+    "buyerTop": [],
+    "competitorTop": [],
+    "supplierNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "buyerNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "amendments": {
+      "amendedContractCount": 0,
+      "amendmentDeltaEUR": 0
+    },
+    "discounts": {
+      "withAnuncioCount": 0,
+      "meanDiscountPct": null
+    },
+    "distinctBuyers": 1,
+    "distinctSuppliers": 0,
+    "topBuyers": [
+      {
+        "nif": "501559094",
+        "name": "Universidade Nova de Lisboa",
+        "count": 1,
+        "valueEUR": 8000
+      }
+    ],
+    "topSuppliers": []
+  }
+}

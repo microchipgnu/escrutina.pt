@@ -1,0 +1,156 @@
+{
+  "schemaVersion": 1,
+  "nif": "501189912",
+  "canonicalName": "Associação Humanitária dos Bombeiros Voluntários de Albufeira",
+  "declaredNames": [
+    "A.H.B.V. Albufeira",
+    "Associação Humanitária dos Bombeiros Voluntários  Albufeira"
+  ],
+  "country": {
+    "name": "Portugal",
+    "code": "PT"
+  },
+  "lifetime": {
+    "totalContracts": 6,
+    "supplierCount": 6,
+    "supplierTotalEUR": 474925,
+    "buyerCount": 0,
+    "buyerTotalEUR": 0
+  },
+  "politicians": [
+    {
+      "holderId": 10403,
+      "name": "Cláudio Filipe Guerreiro Marujo",
+      "tier": "C",
+      "kinds": [
+        "activity"
+      ],
+      "roles": [
+        "Bombeiro"
+      ],
+      "ongoing": true,
+      "exposure": {
+        "contractCount": 3,
+        "totalValueEUR": 473600,
+        "ajusteDiretoCount": 3,
+        "ajusteDiretoValueEUR": 473600,
+        "distinctBuyers": 1,
+        "firstYear": 2012,
+        "lastYear": 2013
+      }
+    },
+    {
+      "holderId": 10404,
+      "name": "Guilherme Samúdio Martins",
+      "tier": "C",
+      "kinds": [
+        "activity"
+      ],
+      "roles": [
+        "Bombeiro"
+      ],
+      "ongoing": true,
+      "exposure": {
+        "contractCount": 3,
+        "totalValueEUR": 473600,
+        "ajusteDiretoCount": 3,
+        "ajusteDiretoValueEUR": 473600,
+        "distinctBuyers": 1,
+        "firstYear": 2012,
+        "lastYear": 2013
+      }
+    }
+  ],
+  "activity": {
+    "perYear": [
+      {
+        "year": 2012,
+        "supplier": {
+          "count": 1,
+          "valueEUR": 470000
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
+      },
+      {
+        "year": 2013,
+        "supplier": {
+          "count": 2,
+          "valueEUR": 3600
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
+      }
+    ],
+    "byProcedureType": {
+      "Ajuste Direto Regime Geral": {
+        "count": 3,
+        "valueEUR": 473600
+      }
+    },
+    "supplierTop": [
+      {
+        "id": 507204,
+        "date": "2012-04-04",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 470000,
+        "otherPartyNif": "507062540",
+        "otherPartyName": "Centro Hospitalar do Barlavento Algarvio, E.P.E.",
+        "object": "Transporte de doentes em ambulancia de e para o CHBA"
+      },
+      {
+        "id": 809209,
+        "date": "2013-04-01",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 2600,
+        "otherPartyNif": "507062540",
+        "otherPartyName": "Centro Hospitalar do Barlavento Algarvio, E.P.E.",
+        "object": "Transporte Doentes"
+      },
+      {
+        "id": 711955,
+        "date": "2013-01-02",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 1000,
+        "otherPartyNif": "507062540",
+        "otherPartyName": "Centro Hospitalar do Barlavento Algarvio, E.P.E.",
+        "object": "Transporte de Doentes não Urgentes - 1º Trimestre 2013"
+      }
+    ],
+    "buyerTop": [],
+    "competitorTop": [],
+    "supplierNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "buyerNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "amendments": {
+      "amendedContractCount": 0,
+      "amendmentDeltaEUR": 0
+    },
+    "discounts": {
+      "withAnuncioCount": 0,
+      "meanDiscountPct": null
+    },
+    "distinctBuyers": 1,
+    "distinctSuppliers": 0,
+    "topBuyers": [
+      {
+        "nif": "507062540",
+        "name": "Centro Hospitalar do Barlavento Algarvio, E.P.E.",
+        "count": 3,
+        "valueEUR": 473600
+      }
+    ],
+    "topSuppliers": []
+  }
+}

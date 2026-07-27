@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "holderId": 5276,
+  "name": "Eduardo Salvador da Costa Oliveira",
+  "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-5276/declaracoes",
+  "offices": [
+    {
+      "role": "Vereador",
+      "entity": "Câmara Municipal de Vila Nova de Famalicão",
+      "board": "Câmara Municipal",
+      "startDate": "2025-10-25T23:00:00.000Z",
+      "endDate": "2025-11-25T19:05:00.000Z",
+      "natureTypeLabel": "ReElection",
+      "year": 2025
+    },
+    {
+      "role": "Deputado",
+      "entity": "Assembleia da República",
+      "board": "Assembleia da República",
+      "startDate": "2024-03-26T00:00:00.000Z",
+      "endDate": "2024-04-01T11:29:00.000Z",
+      "natureTypeLabel": "Cessação",
+      "year": 2024
+    }
+  ],
+  "declarationCount": 2,
+  "mostRecentDeclarationId": 8071,
+  "parliamentary": null,
+  "companies": [
+    {
+      "nif": "509941800",
+      "displayName": "Colunas da Fama Eventos, Lda",
+      "canonicalName": "Colunas da Fama - Eventos, Lda",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 8071,
+          "ongoing": false,
+          "declaredRole": "Socio-Gerente",
+          "declaredStartDate": "2012-01-31T12:57:00Z",
+          "declaredEndDate": "2023-01-26T12:58:00Z"
+        },
+        {
+          "kind": "activity",
+          "declarationId": 359,
+          "ongoing": false,
+          "declaredRole": "Socio-Gerente",
+          "declaredStartDate": "2012-01-31T12:57:00Z",
+          "declaredEndDate": "2023-01-26T12:58:00Z"
+        }
+      ],
+      "tier": "B",
+      "exposure": {
+        "contractCount": 7,
+        "totalValueEUR": 90799.9,
+        "ajusteDiretoCount": 5,
+        "ajusteDiretoValueEUR": 65999.9,
+        "distinctBuyers": 2,
+        "firstYear": 2012,
+        "lastYear": 2019
+      }
+    },
+    {
+      "nif": "600054128",
+      "displayName": "Assembleia da República",
+      "canonicalName": "Assembleia da República",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 8071,
+          "ongoing": false,
+          "declaredRole": "Deputado",
+          "declaredStartDate": "2022-03-29T18:02:00Z",
+          "declaredEndDate": "2024-03-27T19:02:00Z"
+        }
+      ],
+      "tier": "C",
+      "exposure": null
+    }
+  ],
+  "selfContracting": null,
+  "totals": {
+    "linkedCompanies": 2,
+    "companiesWithContracts": 1,
+    "totalExposureEUR": 90799.9
+  }
+}

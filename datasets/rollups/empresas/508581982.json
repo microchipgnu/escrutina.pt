@@ -1,0 +1,103 @@
+{
+  "schemaVersion": 1,
+  "nif": "508581982",
+  "canonicalName": "Farmácia Avenida",
+  "declaredNames": [
+    "FARMÁCIA"
+  ],
+  "country": {
+    "name": "Portugal",
+    "code": "PT"
+  },
+  "lifetime": {
+    "totalContracts": 1,
+    "supplierCount": 1,
+    "supplierTotalEUR": 333.34,
+    "buyerCount": 0,
+    "buyerTotalEUR": 0
+  },
+  "politicians": [
+    {
+      "holderId": 4804,
+      "name": "Albano José Dias Moreira Pereira",
+      "tier": "C",
+      "kinds": [
+        "activity"
+      ],
+      "roles": [
+        "TÉCNICO DE FARMÁCIA"
+      ],
+      "ongoing": true,
+      "exposure": {
+        "contractCount": 1,
+        "totalValueEUR": 333.34,
+        "ajusteDiretoCount": 0,
+        "ajusteDiretoValueEUR": 0,
+        "distinctBuyers": 1,
+        "firstYear": null,
+        "lastYear": null
+      }
+    }
+  ],
+  "activity": {
+    "perYear": [
+      {
+        "year": 2020,
+        "supplier": {
+          "count": 1,
+          "valueEUR": 333.34
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
+      }
+    ],
+    "byProcedureType": {
+      "Ajuste direto simplificado": {
+        "count": 1,
+        "valueEUR": 333.34
+      }
+    },
+    "supplierTop": [
+      {
+        "id": 7700415,
+        "procedureType": "Ajuste direto simplificado",
+        "valueEUR": 333.34,
+        "otherPartyNif": "500934290",
+        "otherPartyName": "Casa do Povo de Resende",
+        "object": "Aquisição de equipamentos e material de proteção individual - COVID_19 ao abrigo do Programa Adaptar Social +"
+      }
+    ],
+    "buyerTop": [],
+    "competitorTop": [],
+    "supplierNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "buyerNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "amendments": {
+      "amendedContractCount": 0,
+      "amendmentDeltaEUR": 0
+    },
+    "discounts": {
+      "withAnuncioCount": 0,
+      "meanDiscountPct": null
+    },
+    "distinctBuyers": 1,
+    "distinctSuppliers": 0,
+    "topBuyers": [
+      {
+        "nif": "500934290",
+        "name": "Casa do Povo de Resende",
+        "count": 1,
+        "valueEUR": 333.34
+      }
+    ],
+    "topSuppliers": []
+  }
+}

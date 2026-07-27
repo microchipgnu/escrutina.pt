@@ -1,0 +1,44 @@
+---
+/** List-page table over search-index politician tuples. */
+import HashPill from "./HashPill.astro";
+import { formatCompactEUR, formatCount } from "../lib/ui";
+
+interface Props {
+  /** [holderId, name, latest office role, total exposure EUR, linked companies] */
+  rows: [number, string, string | null, number, number][];
+  startRank: number;
+}
+
+const { rows, startRank } = Astro.props;
+---
+
+<div class="table-wrap">
+  <table class="data">
+    <thead>
+      <tr>
+        <th class="num">#</th>
+        <th>Titular</th>
+        <th>Cargo mais recente</th>
+        <th class="num">Empresas ligadas</th>
+        <th class="num">Exposição (fornecedor)</th>
+      </tr>
+    </thead>
+    <tbody>
+      {
+        rows.map(([holderId, name, role, exposureEUR, linkedCompanies], i) => (
+          <tr>
+            <td class="num mono tiny">{startRank + i}</td>
+            <td>
+              <a class="cell-main" href={`/politicos/${holderId}`}>{name}</a>
+            </td>
+            <td>
+              <span class="cell-sub" style="max-width:36ch;">{role ?? "—"}</span>
+            </td>
+            <td class="num">{formatCount(linkedCompanies)}</td>
+            <td class="num">{exposureEUR > 0 ? formatCompactEUR(exposureEUR) : "—"}</td>
+          </tr>
+        ))
+      }
+    </tbody>
+  </table>
+</div>

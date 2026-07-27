@@ -1,0 +1,104 @@
+{
+  "schemaVersion": 1,
+  "nif": "517391392",
+  "canonicalName": "Comba-Pedra, Unipessoal, Lda",
+  "declaredNames": [
+    "Comba Pedra Unipessoal, Lda"
+  ],
+  "country": {
+    "name": "Portugal",
+    "code": "PT"
+  },
+  "lifetime": {
+    "totalContracts": 1,
+    "supplierCount": 1,
+    "supplierTotalEUR": 20410,
+    "buyerCount": 0,
+    "buyerTotalEUR": 0
+  },
+  "politicians": [
+    {
+      "holderId": 7794,
+      "name": "Anabela Soares Veloso",
+      "tier": "B",
+      "kinds": [
+        "activity"
+      ],
+      "roles": [
+        "Gerente"
+      ],
+      "ongoing": true,
+      "exposure": {
+        "contractCount": 1,
+        "totalValueEUR": 20410,
+        "ajusteDiretoCount": 1,
+        "ajusteDiretoValueEUR": 20410,
+        "distinctBuyers": 1,
+        "firstYear": 2025,
+        "lastYear": 2025
+      }
+    }
+  ],
+  "activity": {
+    "perYear": [
+      {
+        "year": 2025,
+        "supplier": {
+          "count": 1,
+          "valueEUR": 20410
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
+      }
+    ],
+    "byProcedureType": {
+      "Ajuste Direto Regime Geral": {
+        "count": 1,
+        "valueEUR": 20410
+      }
+    },
+    "supplierTop": [
+      {
+        "id": 11267620,
+        "date": "2025-02-17",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 20410,
+        "otherPartyNif": "506637441",
+        "otherPartyName": "Município de Santa Comba Dão",
+        "object": "Empreitada para estabilização de plataforma na CM 1564 de acesso ao Granjal"
+      }
+    ],
+    "buyerTop": [],
+    "competitorTop": [],
+    "supplierNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "buyerNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "amendments": {
+      "amendedContractCount": 0,
+      "amendmentDeltaEUR": 0
+    },
+    "discounts": {
+      "withAnuncioCount": 0,
+      "meanDiscountPct": null
+    },
+    "distinctBuyers": 1,
+    "distinctSuppliers": 0,
+    "topBuyers": [
+      {
+        "nif": "506637441",
+        "name": "Município de Santa Comba Dão",
+        "count": 1,
+        "valueEUR": 20410
+      }
+    ],
+    "topSuppliers": []
+  }
+}

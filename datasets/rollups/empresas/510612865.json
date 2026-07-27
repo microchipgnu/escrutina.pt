@@ -1,0 +1,184 @@
+{
+  "schemaVersion": 1,
+  "nif": "510612865",
+  "canonicalName": "Valled, Lda.",
+  "declaredNames": [
+    "Valled"
+  ],
+  "country": {
+    "name": "Portugal",
+    "code": "PT"
+  },
+  "lifetime": {
+    "totalContracts": 4,
+    "supplierCount": 4,
+    "supplierTotalEUR": 99438.14,
+    "buyerCount": 0,
+    "buyerTotalEUR": 0
+  },
+  "politicians": [
+    {
+      "holderId": 3931,
+      "name": "António Eduardo Cruz Izeda",
+      "tier": "C",
+      "kinds": [
+        "activity"
+      ],
+      "roles": [
+        "Desenhador Projetista"
+      ],
+      "ongoing": true,
+      "exposure": {
+        "contractCount": 4,
+        "totalValueEUR": 99438.14,
+        "ajusteDiretoCount": 2,
+        "ajusteDiretoValueEUR": 35475.54,
+        "distinctBuyers": 2,
+        "firstYear": 2022,
+        "lastYear": 2023
+      }
+    }
+  ],
+  "activity": {
+    "perYear": [
+      {
+        "year": 2021,
+        "supplier": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 1
+      },
+      {
+        "year": 2022,
+        "supplier": {
+          "count": 2,
+          "valueEUR": 63962.6
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 1
+      },
+      {
+        "year": 2023,
+        "supplier": {
+          "count": 2,
+          "valueEUR": 35475.54
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
+      }
+    ],
+    "byProcedureType": {
+      "Consulta Prévia": {
+        "count": 2,
+        "valueEUR": 63962.6
+      },
+      "Ajuste Direto Regime Geral": {
+        "count": 2,
+        "valueEUR": 35475.54
+      }
+    },
+    "supplierTop": [
+      {
+        "id": 9488369,
+        "date": "2022-10-07",
+        "procedureType": "Consulta Prévia",
+        "valueEUR": 54437,
+        "otherPartyNif": "514310774",
+        "otherPartyName": "Águas do Douro e Paiva, S. A.",
+        "object": "PROC-DP-83/2022 - Consulta Prévia para Fornecimento de perfis metálicos para parque de estacionamento do Edifício de Exploração"
+      },
+      {
+        "id": 10265996,
+        "date": "2023-08-08",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 25598.58,
+        "otherPartyNif": "509932584",
+        "otherPartyName": "Unidade Local de Saúde do Nordeste, E. P. E.",
+        "object": "28230004 - Fornecimento e montagem de materiais noa Unidade de Cuidados Respiratórios"
+      },
+      {
+        "id": 10266572,
+        "date": "2023-08-08",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 9876.96,
+        "otherPartyNif": "509932584",
+        "otherPartyName": "Unidade Local de Saúde do Nordeste, E. P. E.",
+        "object": "28230003 - fornecimento e montagem de materiais  para conclusão da obra do bloco operatório"
+      },
+      {
+        "id": 9622362,
+        "date": "2022-12-16",
+        "procedureType": "Consulta Prévia",
+        "valueEUR": 9525.6,
+        "otherPartyNif": "514310774",
+        "otherPartyName": "Águas do Douro e Paiva, S.A.",
+        "object": "PROC-DP-128/2022 - Consulta Prévia para Aquisição de Serviços de colocação de painéis solares fotovoltaicos no parque de estacionamento do E"
+      }
+    ],
+    "buyerTop": [],
+    "competitorTop": [
+      {
+        "id": 7748434,
+        "date": "2021-02-26",
+        "procedureType": "Consulta Prévia",
+        "valueEUR": 132162.52,
+        "otherPartyNif": "506804240",
+        "otherPartyName": "Município de Lagoa",
+        "object": "Construção de estrutura metálica para a Centro Náutico da Praia da Angrinha"
+      },
+      {
+        "id": 9524486,
+        "date": "2022-10-20",
+        "procedureType": "Consulta Prévia",
+        "valueEUR": 30750,
+        "otherPartyNif": "506855368",
+        "otherPartyName": "Município de Mortágua",
+        "object": "Empreitada de construção de abrigo para a praça de táxis"
+      }
+    ],
+    "supplierNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "buyerNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "amendments": {
+      "amendedContractCount": 0,
+      "amendmentDeltaEUR": 0
+    },
+    "discounts": {
+      "withAnuncioCount": 0,
+      "meanDiscountPct": null
+    },
+    "distinctBuyers": 2,
+    "distinctSuppliers": 0,
+    "topBuyers": [
+      {
+        "nif": "514310774",
+        "name": "Águas do Douro e Paiva, S. A.",
+        "count": 2,
+        "valueEUR": 63962.6
+      },
+      {
+        "nif": "509932584",
+        "name": "Unidade Local de Saúde do Nordeste, E. P. E.",
+        "count": 2,
+        "valueEUR": 35475.54
+      }
+    ],
+    "topSuppliers": []
+  }
+}

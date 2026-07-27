@@ -14,9 +14,7 @@
 import { createReadStream } from "node:fs";
 import { createInterface } from "node:readline";
 import { readdir, writeFile } from "node:fs/promises";
-
-const DIRECTOR_ROLE_RE =
-  /\b(admin|administrador|administradora|gerente|presid|presidente|diretor|diretora|s[óo]cio|s[óo]cia|CEO|vogal|fundador|cofundador|dono|propriet[aá]ri)/i;
+import { classifyTier } from "@/analysis/lib/tiers";
 
 interface Lead {
   politicoHolderId: number;
@@ -68,13 +66,6 @@ async function latestLeadsFile(): Promise<string> {
   const last = files.at(-1);
   if (!last) throw new Error("no leads file");
   return `leads/${last}`;
-}
-
-function hasDirectorRole(roles: Set<string>): boolean {
-  for (const r of roles) {
-    if (DIRECTOR_ROLE_RE.test(r)) return true;
-  }
-  return false;
 }
 
 function formatEUR(n: number): string {
@@ -180,31 +171,17 @@ async function main() {
 
   // Tier A: shareholder
   const tierA = allPairs
-    .filter((p) => p.nifSources.has("declared_shareholding"))
+    .filter((p) => classifyTier(p.nifSources, p.declaredRoles) === "A")
     .sort((a, b) => b.totalValue - a.totalValue);
 
   // Tier B: director-level activity (not shareholder)
   const tierB = allPairs
-    .filter(
-      (p) =>
-        !p.nifSources.has("declared_shareholding") &&
-        (p.nifSources.has("declared_activity") ||
-          p.nifSources.has("declared_other_activity")) &&
-        hasDirectorRole(p.declaredRoles),
-    )
+    .filter((p) => classifyTier(p.nifSources, p.declaredRoles) === "B")
     .sort((a, b) => b.totalValue - a.totalValue);
 
   // Tier C: activity w/o director role + supports
   const tierC = allPairs
-    .filter(
-      (p) =>
-        !p.nifSources.has("declared_shareholding") &&
-        !(
-          (p.nifSources.has("declared_activity") ||
-            p.nifSources.has("declared_other_activity")) &&
-          hasDirectorRole(p.declaredRoles)
-        ),
-    )
+    .filter((p) => classifyTier(p.nifSources, p.declaredRoles) === "C")
     .sort((a, b) => b.totalValue - a.totalValue);
 
   console.log(`=== Tier A (shareholder): ${tierA.length} pairs ===`);

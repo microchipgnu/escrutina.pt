@@ -1,0 +1,146 @@
+{
+  "schemaVersion": 1,
+  "nif": "510655483",
+  "canonicalName": "Clitorremed-Saúde e Prevenção,Lda",
+  "declaredNames": [
+    "CLITORREMED - SAUDE E PREVENÇÃO LDA"
+  ],
+  "country": {
+    "name": "Portugal",
+    "code": "PT"
+  },
+  "lifetime": {
+    "totalContracts": 3,
+    "supplierCount": 3,
+    "supplierTotalEUR": 39403.34,
+    "buyerCount": 0,
+    "buyerTotalEUR": 0
+  },
+  "politicians": [
+    {
+      "holderId": 7137,
+      "name": "Ana Cristina Torres Varejão dos Reis",
+      "tier": "C",
+      "kinds": [
+        "activity"
+      ],
+      "roles": [
+        "Médica"
+      ],
+      "ongoing": false,
+      "exposure": {
+        "contractCount": 3,
+        "totalValueEUR": 39403.34,
+        "ajusteDiretoCount": 3,
+        "ajusteDiretoValueEUR": 39403.34,
+        "distinctBuyers": 1,
+        "firstYear": 2014,
+        "lastYear": 2016
+      }
+    }
+  ],
+  "activity": {
+    "perYear": [
+      {
+        "year": 2014,
+        "supplier": {
+          "count": 1,
+          "valueEUR": 5828.9
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
+      },
+      {
+        "year": 2015,
+        "supplier": {
+          "count": 1,
+          "valueEUR": 11191.48
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
+      },
+      {
+        "year": 2016,
+        "supplier": {
+          "count": 1,
+          "valueEUR": 22382.96
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
+      }
+    ],
+    "byProcedureType": {
+      "Ajuste Direto Regime Geral": {
+        "count": 3,
+        "valueEUR": 39403.34
+      }
+    },
+    "supplierTop": [
+      {
+        "id": 2076966,
+        "date": "2016-03-10",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 22382.96,
+        "otherPartyNif": "505279460",
+        "otherPartyName": "Município de Lousada",
+        "object": "Prestação de serviços de saúde no Trabalho"
+      },
+      {
+        "id": 1385779,
+        "date": "2015-02-11",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 11191.48,
+        "otherPartyNif": "505279460",
+        "otherPartyName": "Município de Lousada",
+        "object": "Serviços de Saúde no trabalho"
+      },
+      {
+        "id": 1147797,
+        "date": "2014-08-06",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 5828.9,
+        "otherPartyNif": "505279460",
+        "otherPartyName": "Município de Lousada",
+        "object": "Prestação de Serviços de saúde no trabalho"
+      }
+    ],
+    "buyerTop": [],
+    "competitorTop": [],
+    "supplierNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "buyerNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "amendments": {
+      "amendedContractCount": 0,
+      "amendmentDeltaEUR": 0
+    },
+    "discounts": {
+      "withAnuncioCount": 0,
+      "meanDiscountPct": null
+    },
+    "distinctBuyers": 1,
+    "distinctSuppliers": 0,
+    "topBuyers": [
+      {
+        "nif": "505279460",
+        "name": "Município de Lousada",
+        "count": 3,
+        "valueEUR": 39403.34
+      }
+    ],
+    "topSuppliers": []
+  }
+}

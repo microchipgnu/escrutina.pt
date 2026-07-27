@@ -1,0 +1,118 @@
+{
+  "schemaVersion": 1,
+  "nif": "503316610",
+  "canonicalName": "Casa do Povo da Cerdeira e Moura da Serra",
+  "declaredNames": [
+    "Casa do Povo de Cerdeira e Moura da Serra"
+  ],
+  "country": {
+    "name": "Portugal",
+    "code": "PT"
+  },
+  "lifetime": {
+    "totalContracts": 2,
+    "supplierCount": 0,
+    "supplierTotalEUR": 0,
+    "buyerCount": 2,
+    "buyerTotalEUR": 50448.7
+  },
+  "politicians": [
+    {
+      "holderId": 11175,
+      "name": "Bernardo Filipe dos Santos Figueiredo",
+      "tier": "C",
+      "kinds": [
+        "activity"
+      ],
+      "roles": [
+        "Tesoureiro"
+      ],
+      "ongoing": false,
+      "exposure": null
+    }
+  ],
+  "activity": {
+    "perYear": [
+      {
+        "year": 2012,
+        "supplier": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "buyer": {
+          "count": 1,
+          "valueEUR": 18873.7
+        },
+        "competitorCount": 0
+      },
+      {
+        "year": 2022,
+        "supplier": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "buyer": {
+          "count": 1,
+          "valueEUR": 31575
+        },
+        "competitorCount": 0
+      }
+    ],
+    "byProcedureType": {},
+    "supplierTop": [],
+    "buyerTop": [
+      {
+        "id": 10163598,
+        "date": "2022-08-02",
+        "procedureType": "Consulta Prévia",
+        "valueEUR": 31575,
+        "otherPartyNif": "513672273",
+        "otherPartyName": "ONDA PREDILETA, LDA",
+        "object": "Viatura 100% elétrica ligeiro de mercadorias com transformação para Serviço de Apoio Domiciliário."
+      },
+      {
+        "id": 578558,
+        "date": "2012-09-08",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 18873.7,
+        "otherPartyNif": "504863991",
+        "otherPartyName": "Climaserra - Comércio de Ar Condicionado e Equipamento Hoteleiro Lda.",
+        "object": "Aquisição de equipamentos de lavandaria."
+      }
+    ],
+    "competitorTop": [],
+    "supplierNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "buyerNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "amendments": {
+      "amendedContractCount": 0,
+      "amendmentDeltaEUR": 0
+    },
+    "discounts": {
+      "withAnuncioCount": 0,
+      "meanDiscountPct": null
+    },
+    "distinctBuyers": 0,
+    "distinctSuppliers": 2,
+    "topBuyers": [],
+    "topSuppliers": [
+      {
+        "nif": "513672273",
+        "name": "ONDA PREDILETA, LDA",
+        "count": 1,
+        "valueEUR": 31575
+      },
+      {
+        "nif": "504863991",
+        "name": "Climaserra - Comércio de Ar Condicionado e Equipamento Hoteleiro Lda.",
+        "count": 1,
+        "valueEUR": 18873.7
+      }
+    ]
+  }
+}

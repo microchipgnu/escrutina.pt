@@ -1,0 +1,132 @@
+{
+  "schemaVersion": 1,
+  "nif": "600087697",
+  "canonicalName": "Gabinete do SE da Modernização e Digitalização",
+  "declaredNames": [
+    "Gabinete SEMD no XXIV Governo",
+    "XXV Governo de Portugal"
+  ],
+  "country": {
+    "name": "Portugal",
+    "code": "PT"
+  },
+  "lifetime": {
+    "totalContracts": 2,
+    "supplierCount": 0,
+    "supplierTotalEUR": 0,
+    "buyerCount": 2,
+    "buyerTotalEUR": 12532.52
+  },
+  "politicians": [
+    {
+      "holderId": 5684,
+      "name": "Alberto Manuel Rodrigues da Silva",
+      "tier": "C",
+      "kinds": [
+        "activity"
+      ],
+      "roles": [
+        "Secretário de Estado"
+      ],
+      "ongoing": false,
+      "exposure": null
+    },
+    {
+      "holderId": 8095,
+      "name": "Bernardo Gomes Pereira Correia",
+      "tier": "C",
+      "kinds": [
+        "activity"
+      ],
+      "roles": [
+        "Secretário de Estado para a Digitalização"
+      ],
+      "ongoing": true,
+      "exposure": null
+    }
+  ],
+  "activity": {
+    "perYear": [
+      {
+        "year": 2024,
+        "supplier": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "buyer": {
+          "count": 1,
+          "valueEUR": 5615.96
+        },
+        "competitorCount": 0
+      },
+      {
+        "year": 2025,
+        "supplier": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "buyer": {
+          "count": 1,
+          "valueEUR": 6916.56
+        },
+        "competitorCount": 0
+      }
+    ],
+    "byProcedureType": {},
+    "supplierTop": [],
+    "buyerTop": [
+      {
+        "id": 12429624,
+        "date": "2025-12-12",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 6916.56,
+        "otherPartyNif": "502650230",
+        "otherPartyName": "Valpi Rent, Lda.",
+        "object": "11/UMC/2025 - Aquisição de rent-a-car para o GSEM"
+      },
+      {
+        "id": 11095220,
+        "date": "2024-12-04",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 5615.96,
+        "otherPartyNif": "501061126",
+        "otherPartyName": "Top Atlântico - Viagens & Turismo, S.A.",
+        "object": "Deslocação do Senhor Secretário de Estado da Modernização e Digitalização e do Adjunto Vasco Amaral a Brasília, entre os dias 2 e 6 de dezem"
+      }
+    ],
+    "competitorTop": [],
+    "supplierNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "buyerNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "amendments": {
+      "amendedContractCount": 0,
+      "amendmentDeltaEUR": 0
+    },
+    "discounts": {
+      "withAnuncioCount": 0,
+      "meanDiscountPct": null
+    },
+    "distinctBuyers": 0,
+    "distinctSuppliers": 2,
+    "topBuyers": [],
+    "topSuppliers": [
+      {
+        "nif": "502650230",
+        "name": "Valpi Rent, Lda.",
+        "count": 1,
+        "valueEUR": 6916.56
+      },
+      {
+        "nif": "501061126",
+        "name": "Top Atlântico - Viagens & Turismo, S.A.",
+        "count": 1,
+        "valueEUR": 5615.96
+      }
+    ]
+  }
+}

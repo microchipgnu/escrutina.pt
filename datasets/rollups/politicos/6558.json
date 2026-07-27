@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "holderId": 6558,
+  "name": "Manuel José Puerta da Costa",
+  "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-6558/declaracoes",
+  "offices": [
+    {
+      "role": "Vogal",
+      "entity": "Caixa Gestão de Ativos, SGOIC, S.A.",
+      "board": "Conselho de Administração",
+      "startDate": "2024-06-01T10:22:00.000Z",
+      "endDate": "2025-12-31T11:23:00.000Z",
+      "natureTypeLabel": "Inicial",
+      "year": 2024
+    }
+  ],
+  "declarationCount": 1,
+  "mostRecentDeclarationId": 2247,
+  "parliamentary": null,
+  "companies": [
+    {
+      "nif": "508541832",
+      "displayName": "PBS",
+      "canonicalName": "ASSOCIAÇÃO PORTO BUSINESS SCHOLL (PBS)",
+      "links": [
+        {
+          "kind": "other_activity",
+          "declarationId": 2247,
+          "ongoing": false,
+          "declaredRole": "DOCÊNCIA",
+          "declaredStartDate": "2023-11-02T13:36:00Z",
+          "declaredEndDate": "2023-11-02T00:00:00Z"
+        }
+      ],
+      "tier": "C",
+      "exposure": {
+        "contractCount": 70,
+        "totalValueEUR": 3213639.36,
+        "ajusteDiretoCount": 48,
+        "ajusteDiretoValueEUR": 781861.77,
+        "distinctBuyers": 40,
+        "firstYear": 2012,
+        "lastYear": 2026
+      }
+    },
+    {
+      "nif": "517396521",
+      "displayName": "BD2I INVESTIMENTOS, LDS",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 2247,
+          "ongoing": true,
+          "declaredRole": "GERENTE",
+          "declaredStartDate": "2023-04-27T23:00:00Z"
+        },
+        {
+          "kind": "shareholding",
+          "declarationId": 2247,
+          "ongoing": true,
+          "declaredSharePercent": 0.9,
+          "declaredSocialValueEUR": 90000
+        }
+      ],
+      "tier": "A",
+      "exposure": null
+    }
+  ],
+  "selfContracting": null,
+  "totals": {
+    "linkedCompanies": 2,
+    "companiesWithContracts": 1,
+    "totalExposureEUR": 3213639.36
+  }
+}

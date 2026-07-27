@@ -1,0 +1,134 @@
+{
+  "schemaVersion": 1,
+  "nif": "504709062",
+  "canonicalName": "Santana Lopes, Castro, Vieira, Telles, Silva Lopes, Calado, Cardoso e Associados, RL",
+  "declaredNames": [
+    "Santana Lopes & Associados"
+  ],
+  "country": {
+    "name": "Portugal",
+    "code": "PT"
+  },
+  "lifetime": {
+    "totalContracts": 6,
+    "supplierCount": 6,
+    "supplierTotalEUR": 88046.28,
+    "buyerCount": 0,
+    "buyerTotalEUR": 0
+  },
+  "politicians": [
+    {
+      "holderId": 2157,
+      "name": "Elisa Cristina Teixeira Cardoso",
+      "tier": "A",
+      "kinds": [
+        "shareholding"
+      ],
+      "roles": [],
+      "ongoing": true,
+      "exposure": {
+        "contractCount": 2,
+        "totalValueEUR": 32400,
+        "ajusteDiretoCount": 2,
+        "ajusteDiretoValueEUR": 32400,
+        "distinctBuyers": 1,
+        "firstYear": 2024,
+        "lastYear": 2025
+      }
+    }
+  ],
+  "activity": {
+    "perYear": [
+      {
+        "year": 2024,
+        "supplier": {
+          "count": 1,
+          "valueEUR": 16200
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 1
+      },
+      {
+        "year": 2025,
+        "supplier": {
+          "count": 1,
+          "valueEUR": 16200
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
+      }
+    ],
+    "byProcedureType": {
+      "Ajuste Direto Regime Geral": {
+        "count": 2,
+        "valueEUR": 32400
+      }
+    },
+    "supplierTop": [
+      {
+        "id": 10886222,
+        "date": "2024-08-19",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 16200,
+        "otherPartyNif": "506932273",
+        "otherPartyName": "Município de Vila de Rei",
+        "object": "Prestação de Serviços Jurídicos"
+      },
+      {
+        "id": 11685850,
+        "date": "2025-09-03",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 16200,
+        "otherPartyNif": "506932273",
+        "otherPartyName": "Município de Vila de Rei",
+        "object": "Prestação de Serviços Jurídicos"
+      }
+    ],
+    "buyerTop": [],
+    "competitorTop": [
+      {
+        "id": 11014481,
+        "date": "2024-11-08",
+        "procedureType": "Concurso público",
+        "valueEUR": 57176,
+        "discountPct": 0.1832,
+        "otherPartyNif": "515515507",
+        "otherPartyName": "APIN EIM, SA",
+        "object": "Aquisição de Serviços de Cobrança de Dívida Extrajudicial"
+      }
+    ],
+    "supplierNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "buyerNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "amendments": {
+      "amendedContractCount": 0,
+      "amendmentDeltaEUR": 0
+    },
+    "discounts": {
+      "withAnuncioCount": 0,
+      "meanDiscountPct": null
+    },
+    "distinctBuyers": 1,
+    "distinctSuppliers": 0,
+    "topBuyers": [
+      {
+        "nif": "506932273",
+        "name": "Município de Vila de Rei",
+        "count": 2,
+        "valueEUR": 32400
+      }
+    ],
+    "topSuppliers": []
+  }
+}

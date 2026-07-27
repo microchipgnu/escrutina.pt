@@ -1,0 +1,91 @@
+{
+  "schemaVersion": 1,
+  "nif": "506822974",
+  "canonicalName": "Freguesia de Cabril",
+  "declaredNames": [
+    "Junta de Freguesia de Cabril"
+  ],
+  "country": {
+    "name": "Portugal",
+    "code": "PT"
+  },
+  "lifetime": {
+    "totalContracts": 2,
+    "supplierCount": 1,
+    "supplierTotalEUR": 34400,
+    "buyerCount": 1,
+    "buyerTotalEUR": 33939.47
+  },
+  "politicians": [
+    {
+      "holderId": 8948,
+      "name": "Carlos Alberto Fernandes Antunes",
+      "tier": "C",
+      "kinds": [
+        "activity"
+      ],
+      "roles": [
+        "Secretário"
+      ],
+      "ongoing": false,
+      "exposure": null
+    }
+  ],
+  "activity": {
+    "perYear": [
+      {
+        "year": 2025,
+        "supplier": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "buyer": {
+          "count": 1,
+          "valueEUR": 33939.47
+        },
+        "competitorCount": 0
+      }
+    ],
+    "byProcedureType": {},
+    "supplierTop": [],
+    "buyerTop": [
+      {
+        "id": 11625058,
+        "date": "2025-06-30",
+        "procedureType": "Consulta Prévia",
+        "valueEUR": 33939.47,
+        "otherPartyNif": "500956685",
+        "otherPartyName": "Auto Mecânica Alcambar do Fundão, Lda.",
+        "object": "Aquisição de Veículo de Carga e Transporte"
+      }
+    ],
+    "competitorTop": [],
+    "supplierNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "buyerNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "amendments": {
+      "amendedContractCount": 0,
+      "amendmentDeltaEUR": 0
+    },
+    "discounts": {
+      "withAnuncioCount": 0,
+      "meanDiscountPct": null
+    },
+    "distinctBuyers": 0,
+    "distinctSuppliers": 1,
+    "topBuyers": [],
+    "topSuppliers": [
+      {
+        "nif": "500956685",
+        "name": "Auto Mecânica Alcambar do Fundão, Lda.",
+        "count": 1,
+        "valueEUR": 33939.47
+      }
+    ]
+  }
+}

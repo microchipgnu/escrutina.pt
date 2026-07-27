@@ -1,0 +1,106 @@
+{
+  "schemaVersion": 1,
+  "nif": "510859011",
+  "canonicalName": "Clara Silva - Contabilidade e Consultoria, Unipessoal Lda",
+  "declaredNames": [
+    "Clara Silva Constabilidade e Consultoria Unipessoal, Lda",
+    "Clara Silva Contabilidade e Consultoria Unipessoal, Lda"
+  ],
+  "country": {
+    "name": "Portugal",
+    "code": "PT"
+  },
+  "lifetime": {
+    "totalContracts": 1,
+    "supplierCount": 1,
+    "supplierTotalEUR": 18900,
+    "buyerCount": 0,
+    "buyerTotalEUR": 0
+  },
+  "politicians": [
+    {
+      "holderId": 3625,
+      "name": "Alice Clara Carneiro da Silva",
+      "tier": "A",
+      "kinds": [
+        "activity",
+        "shareholding"
+      ],
+      "roles": [
+        "SOCIO GERENTE"
+      ],
+      "ongoing": true,
+      "exposure": {
+        "contractCount": 1,
+        "totalValueEUR": 18900,
+        "ajusteDiretoCount": 0,
+        "ajusteDiretoValueEUR": 0,
+        "distinctBuyers": 1,
+        "firstYear": 2024,
+        "lastYear": 2024
+      }
+    }
+  ],
+  "activity": {
+    "perYear": [
+      {
+        "year": 2024,
+        "supplier": {
+          "count": 1,
+          "valueEUR": 18900
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
+      }
+    ],
+    "byProcedureType": {
+      "Consulta Prévia": {
+        "count": 1,
+        "valueEUR": 18900
+      }
+    },
+    "supplierTop": [
+      {
+        "id": 10867631,
+        "date": "2024-08-12",
+        "procedureType": "Consulta Prévia",
+        "valueEUR": 18900,
+        "otherPartyNif": "506866432",
+        "otherPartyName": "Porto Vivo, SRU - Sociedade de Reabilitação Urbana do Porto, E. M., S. A.",
+        "object": "Sserviços de consultoria em contabilidade"
+      }
+    ],
+    "buyerTop": [],
+    "competitorTop": [],
+    "supplierNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "buyerNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "amendments": {
+      "amendedContractCount": 0,
+      "amendmentDeltaEUR": 0
+    },
+    "discounts": {
+      "withAnuncioCount": 0,
+      "meanDiscountPct": null
+    },
+    "distinctBuyers": 1,
+    "distinctSuppliers": 0,
+    "topBuyers": [
+      {
+        "nif": "506866432",
+        "name": "Porto Vivo, SRU - Sociedade de Reabilitação Urbana do Porto, E. M., S. A.",
+        "count": 1,
+        "valueEUR": 18900
+      }
+    ],
+    "topSuppliers": []
+  }
+}

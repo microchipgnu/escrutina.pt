@@ -1,0 +1,160 @@
+{
+  "schemaVersion": 1,
+  "nif": "500892598",
+  "canonicalName": "Santa Casa da Misericórdia de Canha",
+  "declaredNames": [
+    "Santa Casa da Misericórdia de Canha"
+  ],
+  "country": {
+    "name": "Portugal",
+    "code": "PT"
+  },
+  "lifetime": {
+    "totalContracts": 3,
+    "supplierCount": 1,
+    "supplierTotalEUR": 200,
+    "buyerCount": 2,
+    "buyerTotalEUR": 336216.73
+  },
+  "politicians": [
+    {
+      "holderId": 11470,
+      "name": "Henrique do Nascimento Gomes",
+      "tier": "C",
+      "kinds": [
+        "activity"
+      ],
+      "roles": [
+        "Responsável Manutenção e equipamentos"
+      ],
+      "ongoing": true,
+      "exposure": {
+        "contractCount": 1,
+        "totalValueEUR": 200,
+        "ajusteDiretoCount": 1,
+        "ajusteDiretoValueEUR": 200,
+        "distinctBuyers": 1,
+        "firstYear": 2014,
+        "lastYear": 2014
+      }
+    }
+  ],
+  "activity": {
+    "perYear": [
+      {
+        "year": 2014,
+        "supplier": {
+          "count": 1,
+          "valueEUR": 200
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
+      },
+      {
+        "year": 2023,
+        "supplier": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "buyer": {
+          "count": 1,
+          "valueEUR": 51666.45
+        },
+        "competitorCount": 0
+      },
+      {
+        "year": 2026,
+        "supplier": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "buyer": {
+          "count": 1,
+          "valueEUR": 284550.28
+        },
+        "competitorCount": 0
+      }
+    ],
+    "byProcedureType": {
+      "Ajuste Direto Regime Geral": {
+        "count": 1,
+        "valueEUR": 200
+      }
+    },
+    "supplierTop": [
+      {
+        "id": 1518287,
+        "date": "2014-06-26",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 200,
+        "otherPartyNif": "506990346",
+        "otherPartyName": "Freguesia de Gâmbia - Pontes - Alto da Guerra",
+        "object": "Atuação musical na Festa de Verão do Clube Desportivo, Cultural e Recreativo de Gâmbia"
+      }
+    ],
+    "buyerTop": [
+      {
+        "id": 14432942,
+        "date": "2026-03-12",
+        "procedureType": "Consulta Prévia Simplificada",
+        "valueEUR": 284550.28,
+        "otherPartyNif": "518504131",
+        "otherPartyName": "Pinto & Cruz Hotelaria e Equipamentos, SA",
+        "object": "Procedimento da empreitada para requalificação e alargamento da rede de equipamentos e respostas sociais - instalações da SCMC"
+      },
+      {
+        "id": 10788286,
+        "date": "2023-07-20",
+        "procedureType": "Consulta Prévia",
+        "valueEUR": 51666.45,
+        "otherPartyNif": "505204118",
+        "otherPartyName": "SGS car,lda",
+        "object": "De acordo com as atividades que a SCMC terá de executar no âmbito da Candidatura ao PRR para as Comunidades Desfavorecidas, nomeadamente as "
+      }
+    ],
+    "competitorTop": [],
+    "supplierNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "buyerNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "amendments": {
+      "amendedContractCount": 0,
+      "amendmentDeltaEUR": 0
+    },
+    "discounts": {
+      "withAnuncioCount": 0,
+      "meanDiscountPct": null
+    },
+    "distinctBuyers": 1,
+    "distinctSuppliers": 2,
+    "topBuyers": [
+      {
+        "nif": "506990346",
+        "name": "Freguesia de Gâmbia - Pontes - Alto da Guerra",
+        "count": 1,
+        "valueEUR": 200
+      }
+    ],
+    "topSuppliers": [
+      {
+        "nif": "518504131",
+        "name": "Pinto & Cruz Hotelaria e Equipamentos, SA",
+        "count": 1,
+        "valueEUR": 284550.28
+      },
+      {
+        "nif": "505204118",
+        "name": "SGS car,lda",
+        "count": 1,
+        "valueEUR": 51666.45
+      }
+    ]
+  }
+}

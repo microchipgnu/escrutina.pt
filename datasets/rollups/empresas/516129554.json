@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 1,
+  "nif": "516129554",
+  "canonicalName": "YBN, LDA",
+  "declaredNames": [
+    "YNB LDA"
+  ],
+  "country": {
+    "name": "Portugal",
+    "code": "PT"
+  },
+  "lifetime": {
+    "totalContracts": 1,
+    "supplierCount": 1,
+    "supplierTotalEUR": 14150,
+    "buyerCount": 0,
+    "buyerTotalEUR": 0
+  },
+  "politicians": [
+    {
+      "holderId": 5992,
+      "name": "Ricardo Jorge Castro Ribeiro da Costa",
+      "tier": "A",
+      "kinds": [
+        "shareholding"
+      ],
+      "roles": [],
+      "ongoing": true,
+      "exposure": {
+        "contractCount": 1,
+        "totalValueEUR": 14150,
+        "ajusteDiretoCount": 0,
+        "ajusteDiretoValueEUR": 0,
+        "distinctBuyers": 1,
+        "firstYear": 2020,
+        "lastYear": 2020
+      }
+    }
+  ],
+  "activity": {
+    "perYear": [
+      {
+        "year": 2020,
+        "supplier": {
+          "count": 1,
+          "valueEUR": 14150
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
+      }
+    ],
+    "byProcedureType": {
+      "Consulta Prévia": {
+        "count": 1,
+        "valueEUR": 14150
+      }
+    },
+    "supplierTop": [
+      {
+        "id": 7361872,
+        "date": "2020-12-28",
+        "procedureType": "Consulta Prévia",
+        "valueEUR": 14150,
+        "otherPartyNif": "505948605",
+        "otherPartyName": "Município de Guimarães",
+        "object": "Aquisição de serviços - Comunicação e divulgação da plataforma \"Quiosque Eletrónico\""
+      }
+    ],
+    "buyerTop": [],
+    "competitorTop": [],
+    "supplierNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "buyerNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "amendments": {
+      "amendedContractCount": 0,
+      "amendmentDeltaEUR": 0
+    },
+    "discounts": {
+      "withAnuncioCount": 0,
+      "meanDiscountPct": null
+    },
+    "distinctBuyers": 1,
+    "distinctSuppliers": 0,
+    "topBuyers": [
+      {
+        "nif": "505948605",
+        "name": "Município de Guimarães",
+        "count": 1,
+        "valueEUR": 14150
+      }
+    ],
+    "topSuppliers": []
+  }
+}

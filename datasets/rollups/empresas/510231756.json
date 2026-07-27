@@ -1,0 +1,133 @@
+{
+  "schemaVersion": 1,
+  "nif": "510231756",
+  "canonicalName": "J A NUNES CARNEIRO UNIPESSOAL LDA",
+  "declaredNames": [
+    "J.A.Nunes Carneiro Unipessoal, Lda"
+  ],
+  "country": {
+    "name": "Portugal",
+    "code": "PT"
+  },
+  "lifetime": {
+    "totalContracts": 2,
+    "supplierCount": 2,
+    "supplierTotalEUR": 8700,
+    "buyerCount": 0,
+    "buyerTotalEUR": 0
+  },
+  "politicians": [
+    {
+      "holderId": 6886,
+      "name": "Dora Paula Henriques Ferreira da Maia",
+      "tier": "C",
+      "kinds": [
+        "activity",
+        "other_activity"
+      ],
+      "roles": [
+        "Formadora",
+        "Formação"
+      ],
+      "ongoing": false,
+      "exposure": {
+        "contractCount": 2,
+        "totalValueEUR": 8700,
+        "ajusteDiretoCount": 2,
+        "ajusteDiretoValueEUR": 8700,
+        "distinctBuyers": 2,
+        "firstYear": 2017,
+        "lastYear": 2022
+      }
+    }
+  ],
+  "activity": {
+    "perYear": [
+      {
+        "year": 2017,
+        "supplier": {
+          "count": 1,
+          "valueEUR": 3600
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
+      },
+      {
+        "year": 2022,
+        "supplier": {
+          "count": 1,
+          "valueEUR": 5100
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
+      }
+    ],
+    "byProcedureType": {
+      "Ajuste Direto Regime Geral": {
+        "count": 2,
+        "valueEUR": 8700
+      }
+    },
+    "supplierTop": [
+      {
+        "id": 9322744,
+        "date": "2022-04-28",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 5100,
+        "otherPartyNif": "501562966",
+        "otherPartyName": "Fenacerci - Federação Nacional de Cooperativas de Solidariedade Social, F .C. R. L.",
+        "object": "Aquisição de serviços de consultoria no âmbito do projeto DNA3 - Capacitação para a Sustentabilidade"
+      },
+      {
+        "id": 3247756,
+        "date": "2017-03-30",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 3600,
+        "otherPartyNif": "501651888",
+        "otherPartyName": "Associação de Municípios das Terras de Santa Maria",
+        "object": "Recolha, Análise e Tratamento dos Dados Estatísticos dos Municípios Integrantes da AMTSM"
+      }
+    ],
+    "buyerTop": [],
+    "competitorTop": [],
+    "supplierNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "buyerNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "amendments": {
+      "amendedContractCount": 0,
+      "amendmentDeltaEUR": 0
+    },
+    "discounts": {
+      "withAnuncioCount": 0,
+      "meanDiscountPct": null
+    },
+    "distinctBuyers": 2,
+    "distinctSuppliers": 0,
+    "topBuyers": [
+      {
+        "nif": "501562966",
+        "name": "Fenacerci - Federação Nacional de Cooperativas de Solidariedade Social, F .C. R. L.",
+        "count": 1,
+        "valueEUR": 5100
+      },
+      {
+        "nif": "501651888",
+        "name": "Associação de Municípios das Terras de Santa Maria",
+        "count": 1,
+        "valueEUR": 3600
+      }
+    ],
+    "topSuppliers": []
+  }
+}

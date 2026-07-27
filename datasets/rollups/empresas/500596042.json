@@ -1,0 +1,183 @@
+{
+  "schemaVersion": 1,
+  "nif": "500596042",
+  "canonicalName": "Cooperativa Agrícola da Maia. CRL",
+  "declaredNames": [
+    "Cooperativa Agrícola da Maia, CRL"
+  ],
+  "country": {
+    "name": "Portugal",
+    "code": "PT"
+  },
+  "lifetime": {
+    "totalContracts": 5,
+    "supplierCount": 5,
+    "supplierTotalEUR": 81662.68,
+    "buyerCount": 0,
+    "buyerTotalEUR": 0
+  },
+  "politicians": [
+    {
+      "holderId": 10941,
+      "name": "Manuel Tavares da Costa Cardoso Gomes",
+      "tier": "B",
+      "kinds": [
+        "activity"
+      ],
+      "roles": [
+        "Diretor de Serviços"
+      ],
+      "ongoing": true,
+      "exposure": {
+        "contractCount": 4,
+        "totalValueEUR": 73744.98,
+        "ajusteDiretoCount": 4,
+        "ajusteDiretoValueEUR": 73744.98,
+        "distinctBuyers": 2,
+        "firstYear": 2015,
+        "lastYear": 2024
+      }
+    }
+  ],
+  "activity": {
+    "perYear": [
+      {
+        "year": 2015,
+        "supplier": {
+          "count": 1,
+          "valueEUR": 16800
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
+      },
+      {
+        "year": 2019,
+        "supplier": {
+          "count": 2,
+          "valueEUR": 39112.36
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
+      },
+      {
+        "year": 2021,
+        "supplier": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 1
+      },
+      {
+        "year": 2024,
+        "supplier": {
+          "count": 1,
+          "valueEUR": 17832.62
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
+      }
+    ],
+    "byProcedureType": {
+      "Ajuste Direto Regime Geral": {
+        "count": 4,
+        "valueEUR": 73744.98
+      }
+    },
+    "supplierTop": [
+      {
+        "id": 5459784,
+        "date": "2019-02-20",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 19990,
+        "otherPartyNif": "501652299",
+        "otherPartyName": "CONFAGRI - Confederação Nacional das Cooperativas Agrícolas e do Crédito Agrícola de Portugal, C. C. R. L.",
+        "object": "1.23-2019 Aquisição de serviços de apoio à formação para o ano de 2019"
+      },
+      {
+        "id": 5476617,
+        "date": "2019-04-08",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 19122.36,
+        "otherPartyNif": "505387131",
+        "otherPartyName": "Município da Maia",
+        "object": "AQUISIÇÃO DE ALIMENTOS PARA ANIMAIS, FERTILIZANTES E OUTROS ARTIGOS SIMILARES, DESTINADOS AO COMPLEXO DE EDUCAÇÃO AMBIENTAL DA QUINTA DA GRU"
+      },
+      {
+        "id": 10699350,
+        "date": "2024-04-18",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 17832.62,
+        "otherPartyNif": "505387131",
+        "otherPartyName": "Município da Maia",
+        "object": "AQUISIÇÃO DE ALIMENTOS PARA ANIMAIS, FERTILIZANTES E OUTROS ARTIGOS SIMILARES, DESTINADOS AO COMPLEXO DE EDUCAÇÃO AMBIENTAL DA QUINTA DA GRU"
+      },
+      {
+        "id": 1908414,
+        "date": "2015-12-18",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 16800,
+        "otherPartyNif": "505387131",
+        "otherPartyName": "Município da Maia",
+        "object": "AQUISIÇÃO DE ALIMENTOS PARA ANIMAIS, FERTILIZANTES E OUTROS ARTIGOS SIMILARES, DESTINADOS AO COMPLEXO DE EDUCAÇÃO AMBIENTAL DA QUINTA DA GRU"
+      }
+    ],
+    "buyerTop": [],
+    "competitorTop": [
+      {
+        "id": 7749164,
+        "date": "2021-07-07",
+        "procedureType": "Consulta Prévia",
+        "valueEUR": 40500,
+        "otherPartyNif": "501306099",
+        "otherPartyName": "Município do Porto",
+        "object": "Fornecimento contínuo de produtos fitofarmacêuticos."
+      }
+    ],
+    "supplierNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "buyerNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "amendments": {
+      "amendedContractCount": 0,
+      "amendmentDeltaEUR": 0
+    },
+    "discounts": {
+      "withAnuncioCount": 0,
+      "meanDiscountPct": null
+    },
+    "distinctBuyers": 2,
+    "distinctSuppliers": 0,
+    "topBuyers": [
+      {
+        "nif": "505387131",
+        "name": "Município da Maia",
+        "count": 3,
+        "valueEUR": 53754.98
+      },
+      {
+        "nif": "501652299",
+        "name": "CONFAGRI - Confederação Nacional das Cooperativas Agrícolas e do Crédito Agrícola de Portugal, C. C. R. L.",
+        "count": 1,
+        "valueEUR": 19990
+      }
+    ],
+    "topSuppliers": []
+  }
+}

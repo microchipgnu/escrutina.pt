@@ -1,0 +1,105 @@
+{
+  "schemaVersion": 1,
+  "nif": "508142288",
+  "canonicalName": "One Audit Sociedade Unipessoal Lda",
+  "declaredNames": [
+    "One Audit, Lda."
+  ],
+  "country": {
+    "name": "Portugal",
+    "code": "PT"
+  },
+  "lifetime": {
+    "totalContracts": 1,
+    "supplierCount": 1,
+    "supplierTotalEUR": 18850,
+    "buyerCount": 0,
+    "buyerTotalEUR": 0
+  },
+  "politicians": [
+    {
+      "holderId": 6208,
+      "name": "Fernando Virgílio Cabral da Cruz Macedo",
+      "tier": "A",
+      "kinds": [
+        "activity",
+        "shareholding"
+      ],
+      "roles": [
+        "Gerente"
+      ],
+      "ongoing": true,
+      "exposure": {
+        "contractCount": 1,
+        "totalValueEUR": 18850,
+        "ajusteDiretoCount": 1,
+        "ajusteDiretoValueEUR": 18850,
+        "distinctBuyers": 1,
+        "firstYear": 2020,
+        "lastYear": 2020
+      }
+    }
+  ],
+  "activity": {
+    "perYear": [
+      {
+        "year": 2020,
+        "supplier": {
+          "count": 1,
+          "valueEUR": 18850
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
+      }
+    ],
+    "byProcedureType": {
+      "Ajuste Direto Regime Geral": {
+        "count": 1,
+        "valueEUR": 18850
+      }
+    },
+    "supplierTop": [
+      {
+        "id": 6313328,
+        "date": "2020-01-30",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 18850,
+        "otherPartyNif": "505335018",
+        "otherPartyName": "Município de Vila Nova de Gaia",
+        "object": "Aquisição de serviços de consultadoria no âmbito da implementação do SNC-AP no Município de Vila Nova de Gaia"
+      }
+    ],
+    "buyerTop": [],
+    "competitorTop": [],
+    "supplierNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "buyerNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "amendments": {
+      "amendedContractCount": 0,
+      "amendmentDeltaEUR": 0
+    },
+    "discounts": {
+      "withAnuncioCount": 0,
+      "meanDiscountPct": null
+    },
+    "distinctBuyers": 1,
+    "distinctSuppliers": 0,
+    "topBuyers": [
+      {
+        "nif": "505335018",
+        "name": "Município de Vila Nova de Gaia",
+        "count": 1,
+        "valueEUR": 18850
+      }
+    ],
+    "topSuppliers": []
+  }
+}

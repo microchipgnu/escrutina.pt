@@ -1,0 +1,173 @@
+{
+  "schemaVersion": 1,
+  "nif": "516354361",
+  "canonicalName": "Yotta - Consulting, Lda",
+  "declaredNames": [
+    "Yotta Consulting"
+  ],
+  "country": {
+    "name": "Portugal",
+    "code": "PT"
+  },
+  "lifetime": {
+    "totalContracts": 4,
+    "supplierCount": 4,
+    "supplierTotalEUR": 182400,
+    "buyerCount": 0,
+    "buyerTotalEUR": 0
+  },
+  "politicians": [
+    {
+      "holderId": 5696,
+      "name": "João Rodrigo Pinho de Almeida",
+      "tier": "C",
+      "kinds": [
+        "activity"
+      ],
+      "roles": [
+        "Director"
+      ],
+      "ongoing": false,
+      "exposure": {
+        "contractCount": 4,
+        "totalValueEUR": 182400,
+        "ajusteDiretoCount": 3,
+        "ajusteDiretoValueEUR": 137400,
+        "distinctBuyers": 1,
+        "firstYear": 2023,
+        "lastYear": 2025
+      }
+    }
+  ],
+  "activity": {
+    "perYear": [
+      {
+        "year": 2023,
+        "supplier": {
+          "count": 1,
+          "valueEUR": 45000
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 1
+      },
+      {
+        "year": 2024,
+        "supplier": {
+          "count": 1,
+          "valueEUR": 72000
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
+      },
+      {
+        "year": 2025,
+        "supplier": {
+          "count": 2,
+          "valueEUR": 65400
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
+      }
+    ],
+    "byProcedureType": {
+      "Ajuste Direto Regime Geral": {
+        "count": 3,
+        "valueEUR": 137400
+      },
+      "Consulta Prévia": {
+        "count": 1,
+        "valueEUR": 45000
+      }
+    },
+    "supplierTop": [
+      {
+        "id": 10764698,
+        "date": "2024-06-03",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 72000,
+        "valueAmendedEUR": 108000,
+        "otherPartyNif": "509540716",
+        "otherPartyName": "SPMS- Serviços Partilhados do M. da Saúde, E.P.E.",
+        "object": "Aquisição de serviços de Encarregado de Proteção de Dados (EPD) (2024)"
+      },
+      {
+        "id": 11593847,
+        "date": "2025-07-17",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 46200,
+        "valueAmendedEUR": 69300,
+        "otherPartyNif": "509540716",
+        "otherPartyName": "SPMS- Serviços Partilhados do M. da Saúde, E.P.E.",
+        "object": "Serviços de Encarregado de Proteção de Dados (2025) para continuidade do acompanhamento de processos de proteção de dados"
+      },
+      {
+        "id": 10058384,
+        "date": "2023-05-09",
+        "procedureType": "Consulta Prévia",
+        "valueEUR": 45000,
+        "valueAmendedEUR": 67500,
+        "otherPartyNif": "509540716",
+        "otherPartyName": "SPMS- Serviços Partilhados do M. da Saúde, E.P.E.",
+        "object": "Serviços de Encarregado de Proteção de Dados (EPD)"
+      },
+      {
+        "id": 11292914,
+        "date": "2025-03-17",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 19200,
+        "otherPartyNif": "509540716",
+        "otherPartyName": "SPMS- Serviços Partilhados do M. da Saúde, E.P.E.",
+        "object": "Serviços de Encarregado de Proteção de Dados"
+      }
+    ],
+    "buyerTop": [],
+    "competitorTop": [
+      {
+        "id": 10358071,
+        "date": "2023-11-23",
+        "procedureType": "Concurso público",
+        "valueEUR": 106920,
+        "discountPct": 0.01,
+        "otherPartyNif": "505584760",
+        "otherPartyName": "Município de Barcelos",
+        "object": "Aquisição de serviços de assessoria no âmbito de Fundos Comunitários"
+      }
+    ],
+    "supplierNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "buyerNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "amendments": {
+      "amendedContractCount": 3,
+      "amendmentDeltaEUR": 81600
+    },
+    "discounts": {
+      "withAnuncioCount": 0,
+      "meanDiscountPct": null
+    },
+    "distinctBuyers": 1,
+    "distinctSuppliers": 0,
+    "topBuyers": [
+      {
+        "nif": "509540716",
+        "name": "SPMS- Serviços Partilhados do M. da Saúde, E.P.E.",
+        "count": 4,
+        "valueEUR": 182400
+      }
+    ],
+    "topSuppliers": []
+  }
+}

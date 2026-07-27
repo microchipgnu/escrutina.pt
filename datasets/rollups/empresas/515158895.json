@@ -1,0 +1,445 @@
+{
+  "schemaVersion": 1,
+  "nif": "515158895",
+  "canonicalName": "MBT, Lda",
+  "declaredNames": [
+    "MBTN Unipessoal Lda.",
+    "MBTN Unipessoal, Lda."
+  ],
+  "country": {
+    "name": "Portugal",
+    "code": "PT"
+  },
+  "lifetime": {
+    "totalContracts": 3,
+    "supplierCount": 3,
+    "supplierTotalEUR": 48985,
+    "buyerCount": 0,
+    "buyerTotalEUR": 0
+  },
+  "politicians": [
+    {
+      "holderId": 1427,
+      "name": "Tiago José Carrilho Martins Pereira Nabais",
+      "tier": "A",
+      "kinds": [
+        "activity",
+        "shareholding"
+      ],
+      "roles": [
+        "Consultor"
+      ],
+      "ongoing": true,
+      "exposure": {
+        "contractCount": 3,
+        "totalValueEUR": 48985,
+        "ajusteDiretoCount": 1,
+        "ajusteDiretoValueEUR": 14890,
+        "distinctBuyers": 1,
+        "firstYear": 2022,
+        "lastYear": 2025
+      }
+    }
+  ],
+  "activity": {
+    "perYear": [
+      {
+        "year": 2020,
+        "supplier": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 5
+      },
+      {
+        "year": 2021,
+        "supplier": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 28
+      },
+      {
+        "year": 2022,
+        "supplier": {
+          "count": 1,
+          "valueEUR": 19975
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
+      },
+      {
+        "year": 2023,
+        "supplier": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 4
+      },
+      {
+        "year": 2024,
+        "supplier": {
+          "count": 1,
+          "valueEUR": 14120
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
+      },
+      {
+        "year": 2025,
+        "supplier": {
+          "count": 1,
+          "valueEUR": 14890
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
+      }
+    ],
+    "byProcedureType": {
+      "Consulta Prévia": {
+        "count": 1,
+        "valueEUR": 19975
+      },
+      "Ajuste Direto Regime Geral": {
+        "count": 1,
+        "valueEUR": 14890
+      },
+      "Concurso público": {
+        "count": 1,
+        "valueEUR": 14120
+      }
+    },
+    "supplierTop": [
+      {
+        "id": 9142845,
+        "date": "2022-03-14",
+        "procedureType": "Consulta Prévia",
+        "valueEUR": 19975,
+        "otherPartyNif": "506817997",
+        "otherPartyName": "Termalistur - Termas de S. Pedro do Sul, E. M., S. A.",
+        "object": "AQUISIÇÃO DE ROLOS DE TNT"
+      },
+      {
+        "id": 11822396,
+        "date": "2025-10-21",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 14890,
+        "otherPartyNif": "506817997",
+        "otherPartyName": "Termalistur - Termas de S. Pedro do Sul, E. M., S. A.",
+        "object": "FORNECIMENTO DE TNT (Tecido não Tecido)"
+      },
+      {
+        "id": 11010118,
+        "date": "2024-10-25",
+        "procedureType": "Concurso público",
+        "valueEUR": 14120,
+        "discountPct": 0.2156,
+        "otherPartyNif": "506817997",
+        "otherPartyName": "Termalistur - Termas de S. Pedro do Sul, E. M., S. A.",
+        "object": "Fornecimento de TNT (Tecido não Tecido)"
+      }
+    ],
+    "buyerTop": [],
+    "competitorTop": [
+      {
+        "id": 7361916,
+        "date": "2020-12-29",
+        "procedureType": "Concurso público",
+        "valueEUR": 1504500,
+        "discountPct": 0.8769,
+        "otherPartyNif": "500745471",
+        "otherPartyName": "Santa Casa da Misericórdia de Lisboa",
+        "object": "20DC33CPI031 - Aquisição de Equipamento de Proteção Individual e Desinfetantes para a Santa Casa da Misericórdia de Lisboa"
+      },
+      {
+        "id": 7368043,
+        "date": "2020-12-30",
+        "procedureType": "Concurso público",
+        "valueEUR": 465000,
+        "discountPct": 0.962,
+        "otherPartyNif": "500745471",
+        "otherPartyName": "Santa Casa da Misericórdia de Lisboa",
+        "object": "20DC33CPI031 - Aquisição de Equipamento de Proteção Individual e Desinfetantes para a Santa Casa da Misericórdia de Lisboa"
+      },
+      {
+        "id": 7601719,
+        "date": "2021-04-06",
+        "procedureType": "Concurso público",
+        "valueEUR": 382551,
+        "discountPct": 0.9687,
+        "otherPartyNif": "500745471",
+        "otherPartyName": "Santa Casa da Misericórdia de Lisboa",
+        "object": "20DC33CPI031 - Aquisição de Equipamento de Proteção Individual e Desinfetantes para a Santa Casa da Misericórdia de Lisboa"
+      },
+      {
+        "id": 7355613,
+        "date": "2020-12-22",
+        "procedureType": "Concurso público",
+        "valueEUR": 365234.58,
+        "discountPct": 0.9701,
+        "otherPartyNif": "500745471",
+        "otherPartyName": "Santa Casa da Misericórdia de Lisboa",
+        "object": "20DC33CPI031 - Aquisição de Equipamento de Proteção Individual e Desinfetantes para a Santa Casa da Misericórdia de Lisboa"
+      },
+      {
+        "id": 7392863,
+        "date": "2021-01-12",
+        "procedureType": "Concurso público",
+        "valueEUR": 301896,
+        "valueAmendedEUR": 422654.4,
+        "discountPct": 0.9753,
+        "otherPartyNif": "500745471",
+        "otherPartyName": "Santa Casa da Misericórdia de Lisboa",
+        "object": "20DC33CPI031 - Aquisição de Equipamento de Proteção Individual e Desinfetantes para a Santa Casa da Misericórdia de Lisboa"
+      },
+      {
+        "id": 7601741,
+        "date": "2021-04-06",
+        "procedureType": "Concurso público",
+        "valueEUR": 286339.5,
+        "discountPct": 0.9766,
+        "otherPartyNif": "500745471",
+        "otherPartyName": "Santa Casa da Misericórdia de Lisboa",
+        "object": "20DC33CPI031 - Aquisição de Equipamento de Proteção Individual e Desinfetantes para a Santa Casa da Misericórdia de Lisboa"
+      },
+      {
+        "id": 7400434,
+        "date": "2021-01-16",
+        "procedureType": "Concurso público",
+        "valueEUR": 274170,
+        "discountPct": 0.9776,
+        "otherPartyNif": "500745471",
+        "otherPartyName": "Santa Casa da Misericórdia de Lisboa",
+        "object": "20DC33CPI031 - Aquisição de Equipamento de Proteção Individual e Desinfetantes para a Santa Casa da Misericórdia de Lisboa"
+      },
+      {
+        "id": 7603153,
+        "date": "2021-03-31",
+        "procedureType": "Concurso público",
+        "valueEUR": 260130,
+        "discountPct": 0.9787,
+        "otherPartyNif": "500745471",
+        "otherPartyName": "Santa Casa da Misericórdia de Lisboa",
+        "object": "20DC33CPI031 - Aquisição de Equipamento de Proteção Individual e Desinfetantes para a Santa Casa da Misericórdia de Lisboa"
+      },
+      {
+        "id": 7426591,
+        "date": "2021-02-02",
+        "procedureType": "Concurso público",
+        "valueEUR": 192565.8,
+        "discountPct": 0.9842,
+        "otherPartyNif": "500745471",
+        "otherPartyName": "Santa Casa da Misericórdia de Lisboa",
+        "object": "20DC33CPI031 - Aquisição de Equipamento de Proteção Individual e Desinfetantes para a Santa Casa da Misericórdia de Lisboa"
+      },
+      {
+        "id": 7599447,
+        "date": "2021-04-01",
+        "procedureType": "Concurso público",
+        "valueEUR": 157683.15,
+        "discountPct": 0.9871,
+        "otherPartyNif": "500745471",
+        "otherPartyName": "Santa Casa da Misericórdia de Lisboa",
+        "object": "20DC33CPI031 - Aquisição de Equipamento de Proteção Individual e Desinfetantes para a Santa Casa da Misericórdia de Lisboa"
+      },
+      {
+        "id": 7409825,
+        "date": "2021-01-21",
+        "procedureType": "Concurso público",
+        "valueEUR": 94598.64,
+        "discountPct": 0.9923,
+        "otherPartyNif": "500745471",
+        "otherPartyName": "Santa Casa da Misericórdia de Lisboa",
+        "object": "20DC33CPI031 - Aquisição de Equipamento de Proteção Individual e Desinfetantes para a Santa Casa da Misericórdia de Lisboa"
+      },
+      {
+        "id": 7538302,
+        "date": "2021-02-19",
+        "procedureType": "Concurso público",
+        "valueEUR": 82520,
+        "discountPct": 0.4929,
+        "otherPartyNif": "501294996",
+        "otherPartyName": "Município de Loures",
+        "object": "Aquisição, por lotes, de material de proteção no âmbito da pandemia Covid-19 para o Município de Loures, respeitante aos Lote 4 Batas Imperm"
+      },
+      {
+        "id": 7392885,
+        "date": "2021-01-14",
+        "procedureType": "Concurso público",
+        "valueEUR": 77341.5,
+        "valueAmendedEUR": 93583.5,
+        "discountPct": 0.9937,
+        "otherPartyNif": "500745471",
+        "otherPartyName": "Santa Casa da Misericórdia de Lisboa",
+        "object": "20DC33CPI031 - Aquisição de Equipamento de Proteção Individual e Desinfetantes para a Santa Casa da Misericórdia de Lisboa"
+      },
+      {
+        "id": 7333701,
+        "date": "2020-12-07",
+        "procedureType": "Concurso público",
+        "valueEUR": 76650,
+        "discountPct": 0.9937,
+        "otherPartyNif": "500745471",
+        "otherPartyName": "Santa Casa da Misericórdia de Lisboa",
+        "object": "20DC33CPI031 - Aquisição de Equipamento de Proteção Individual e Desinfetantes para a Santa Casa da Misericórdia de Lisboa"
+      },
+      {
+        "id": 7498436,
+        "date": "2021-02-18",
+        "procedureType": "Concurso público",
+        "valueEUR": 62411.49,
+        "discountPct": 0.9949,
+        "otherPartyNif": "500745471",
+        "otherPartyName": "Santa Casa da Misericórdia de Lisboa",
+        "object": "20DC33CPI031 - Aquisição de Equipamento de Proteção Individual e Desinfetantes para a Santa Casa da Misericórdia de Lisboa"
+      },
+      {
+        "id": 7370122,
+        "date": "2021-01-05",
+        "procedureType": "Concurso público",
+        "valueEUR": 28529.64,
+        "discountPct": 0.6767,
+        "otherPartyNif": "600072525",
+        "otherPartyName": "Direção-Geral da Administração da Justiça",
+        "object": "Aquisição de 735.300 máscaras – janeiro a junho de 2021"
+      },
+      {
+        "id": 7538248,
+        "date": "2021-02-18",
+        "procedureType": "Concurso público",
+        "valueEUR": 17100,
+        "discountPct": 0.8949,
+        "otherPartyNif": "501294996",
+        "otherPartyName": "Município de Loures",
+        "object": "Aquisição, por lotes, de material de proteção no âmbito da pandemia Covid-19 para o Município de Loures, respeitante ao Lote 7-Máscaras cirú"
+      },
+      {
+        "id": 10150313,
+        "date": "2023-07-10",
+        "procedureType": "Consulta Prévia",
+        "valueEUR": 14790,
+        "otherPartyNif": "506817997",
+        "otherPartyName": "Termalistur - Termas de São Pedro do Sul, E.M, S.A.",
+        "object": "Aquisição de Rolos de TNT"
+      },
+      {
+        "id": 9949008,
+        "date": "2023-04-14",
+        "procedureType": "Concurso público",
+        "valueEUR": 12250,
+        "discountPct": 0.771,
+        "otherPartyNif": "509932584",
+        "otherPartyName": "Unidade Local de Saúde do Nordeste, E. P. E.",
+        "object": "50230013 - Aquisição de Máscaras FFP2, FFP2 Bico de Pato e Máscaras Tipo II R"
+      },
+      {
+        "id": 9948989,
+        "date": "2023-04-21",
+        "procedureType": "Concurso público",
+        "valueEUR": 10400,
+        "discountPct": 0.8056,
+        "otherPartyNif": "509932584",
+        "otherPartyName": "Unidade Local de Saúde do Nordeste, E. P. E.",
+        "object": "50230013 - Aquisição de Máscaras FFP2, FFP2 Bico de Pato e Máscaras Tipo II R"
+      },
+      {
+        "id": 7531837,
+        "date": "2021-02-11",
+        "procedureType": "Concurso público",
+        "valueEUR": 9159,
+        "discountPct": 0.9993,
+        "otherPartyNif": "500745471",
+        "otherPartyName": "Santa Casa da Misericórdia de Lisboa",
+        "object": "20DC33CPI031 - Aquisição de Equipamento de Proteção Individual e Desinfetantes para a Santa Casa da Misericórdia de Lisboa"
+      },
+      {
+        "id": 9949022,
+        "date": "2023-03-29",
+        "procedureType": "Concurso público",
+        "valueEUR": 8250,
+        "discountPct": 0.8458,
+        "otherPartyNif": "509932584",
+        "otherPartyName": "Unidade Local de Saúde do Nordeste, E. P. E.",
+        "object": "50230013 - Aquisição de Máscaras FFP2, FFP2 Bico de Pato e Máscaras Tipo II R"
+      },
+      {
+        "id": 7531841,
+        "date": "2021-02-11",
+        "procedureType": "Concurso público",
+        "valueEUR": 6250.86,
+        "discountPct": 0.9995,
+        "otherPartyNif": "500745471",
+        "otherPartyName": "Santa Casa da Misericórdia de Lisboa",
+        "object": "20DC33CPI031 - Aquisição de Equipamento de Proteção Individual e Desinfetantes para a Santa Casa da Misericórdia de Lisboa"
+      },
+      {
+        "id": 7370385,
+        "date": "2020-12-04",
+        "procedureType": "Concurso público",
+        "valueEUR": 4752,
+        "discountPct": 0.9996,
+        "otherPartyNif": "500745471",
+        "otherPartyName": "Santa Casa da Misericórdia de Lisboa",
+        "object": "20DC33CPI031 - Aquisição de Equipamento de Proteção Individual e Desinfetantes para a Santa Casa da Misericórdia de Lisboa"
+      },
+      {
+        "id": 7405096,
+        "date": "2021-01-07",
+        "procedureType": "Concurso público",
+        "valueEUR": 2269.5,
+        "discountPct": 0.9998,
+        "otherPartyNif": "500745471",
+        "otherPartyName": "Santa Casa da Misericórdia de Lisboa",
+        "object": "20DC33CPI031 - Aquisição de Equipamento de Proteção Individual e Desinfetantes para a Santa Casa da Misericórdia de Lisboa"
+      }
+    ],
+    "supplierNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "buyerNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "amendments": {
+      "amendedContractCount": 0,
+      "amendmentDeltaEUR": 0
+    },
+    "discounts": {
+      "withAnuncioCount": 1,
+      "meanDiscountPct": 0.2156
+    },
+    "distinctBuyers": 1,
+    "distinctSuppliers": 0,
+    "topBuyers": [
+      {
+        "nif": "506817997",
+        "name": "Termalistur - Termas de S. Pedro do Sul, E. M., S. A.",
+        "count": 3,
+        "valueEUR": 48985
+      }
+    ],
+    "topSuppliers": []
+  }
+}

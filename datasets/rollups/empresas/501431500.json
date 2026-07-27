@@ -1,0 +1,168 @@
+{
+  "schemaVersion": 1,
+  "nif": "501431500",
+  "canonicalName": "Santa Casa da Misericórdia de Odemira",
+  "declaredNames": [
+    "Santa Casa da Misericordia de odemira"
+  ],
+  "country": {
+    "name": "Portugal",
+    "code": "PT"
+  },
+  "lifetime": {
+    "totalContracts": 10,
+    "supplierCount": 2,
+    "supplierTotalEUR": 13527,
+    "buyerCount": 8,
+    "buyerTotalEUR": 1486517.39
+  },
+  "politicians": [
+    {
+      "holderId": 10783,
+      "name": "Ana Isabel Lopes Guerreiro Cortes",
+      "tier": "B",
+      "kinds": [
+        "activity"
+      ],
+      "roles": [
+        "secretária - corpos sociais"
+      ],
+      "ongoing": false,
+      "exposure": {
+        "contractCount": 1,
+        "totalValueEUR": 882,
+        "ajusteDiretoCount": 1,
+        "ajusteDiretoValueEUR": 882,
+        "distinctBuyers": 1,
+        "firstYear": 2013,
+        "lastYear": 2013
+      }
+    }
+  ],
+  "activity": {
+    "perYear": [
+      {
+        "year": 2012,
+        "supplier": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "buyer": {
+          "count": 2,
+          "valueEUR": 1192000
+        },
+        "competitorCount": 0
+      },
+      {
+        "year": 2013,
+        "supplier": {
+          "count": 1,
+          "valueEUR": 882
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
+      },
+      {
+        "year": 2014,
+        "supplier": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "buyer": {
+          "count": 1,
+          "valueEUR": 68714.14
+        },
+        "competitorCount": 0
+      }
+    ],
+    "byProcedureType": {
+      "Ajuste Direto Regime Geral": {
+        "count": 1,
+        "valueEUR": 882
+      }
+    },
+    "supplierTop": [
+      {
+        "id": 779515,
+        "date": "2013-04-24",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 882,
+        "otherPartyNif": "508338476",
+        "otherPartyName": "Centro Hospitalar Psiquiatrico de Lisboa",
+        "object": "Estadia de 3 Técnicos no Hotel Social de Vila Nova de Mil Fontes de 16-23 Setembro 2013"
+      }
+    ],
+    "buyerTop": [
+      {
+        "id": 587092,
+        "date": "2012-07-03",
+        "procedureType": "Concurso público",
+        "valueEUR": 1180000,
+        "discountPct": 0.3307,
+        "otherPartyNif": "501298100",
+        "otherPartyName": "COSTA & CARVALHO , SA",
+        "object": "Construção de raiz de um edifício com 2 pisos e uma semi-cave, com área total de construção de 2155 m2 e capacidade para 42 idosos, situado "
+      },
+      {
+        "id": 1099240,
+        "date": "2014-03-31",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 68714.14,
+        "otherPartyNif": "507248511",
+        "otherPartyName": "ERGOCARE- produtos ergonómicos, ajudas técnicas Lda",
+        "object": "Aquisição de equipamento e mobiliário para o novo lar de idosos de Odemira"
+      },
+      {
+        "id": 559165,
+        "date": "2012-07-05",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 12000,
+        "object": "Contratação de serviços de fiscalização da obra de construção do novo lar de idosos de Odemira"
+      }
+    ],
+    "competitorTop": [],
+    "supplierNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "buyerNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "amendments": {
+      "amendedContractCount": 0,
+      "amendmentDeltaEUR": 0
+    },
+    "discounts": {
+      "withAnuncioCount": 0,
+      "meanDiscountPct": null
+    },
+    "distinctBuyers": 1,
+    "distinctSuppliers": 2,
+    "topBuyers": [
+      {
+        "nif": "508338476",
+        "name": "Centro Hospitalar Psiquiatrico de Lisboa",
+        "count": 1,
+        "valueEUR": 882
+      }
+    ],
+    "topSuppliers": [
+      {
+        "nif": "501298100",
+        "name": "COSTA & CARVALHO , SA",
+        "count": 1,
+        "valueEUR": 1180000
+      },
+      {
+        "nif": "507248511",
+        "name": "ERGOCARE- produtos ergonómicos, ajudas técnicas Lda",
+        "count": 1,
+        "valueEUR": 68714.14
+      }
+    ]
+  }
+}

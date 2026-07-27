@@ -1,0 +1,118 @@
+{
+  "schemaVersion": 1,
+  "nif": "506970515",
+  "canonicalName": "Freguesia do Pó",
+  "declaredNames": [
+    "Freguesia de Pó"
+  ],
+  "country": {
+    "name": "Portugal",
+    "code": "PT"
+  },
+  "lifetime": {
+    "totalContracts": 2,
+    "supplierCount": 0,
+    "supplierTotalEUR": 0,
+    "buyerCount": 2,
+    "buyerTotalEUR": 16160
+  },
+  "politicians": [
+    {
+      "holderId": 816,
+      "name": "Álvaro José Monteiro Benjamim",
+      "tier": "B",
+      "kinds": [
+        "activity"
+      ],
+      "roles": [
+        "Presidente da Junta"
+      ],
+      "ongoing": true,
+      "exposure": null
+    }
+  ],
+  "activity": {
+    "perYear": [
+      {
+        "year": 2012,
+        "supplier": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "buyer": {
+          "count": 1,
+          "valueEUR": 8000
+        },
+        "competitorCount": 0
+      },
+      {
+        "year": 2024,
+        "supplier": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "buyer": {
+          "count": 1,
+          "valueEUR": 8160
+        },
+        "competitorCount": 0
+      }
+    ],
+    "byProcedureType": {},
+    "supplierTop": [],
+    "buyerTop": [
+      {
+        "id": 10943181,
+        "date": "2024-05-21",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 8160,
+        "otherPartyNif": "517897989",
+        "otherPartyName": "LHM - Aluguer de Máquinas e equipamentos",
+        "object": "Serviços de Gestão de Combustíveis para o corte de árvores e limpeza de vegetação no prédio propriedade desta Freguesia, inscrito na matriz "
+      },
+      {
+        "id": 476201,
+        "date": "2012-03-01",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 8000,
+        "otherPartyNif": "505680378",
+        "otherPartyName": "Transpipa - Transportes, Sociedade Unipessoal, Lda.",
+        "object": "Terraplanagem e abertura de caminho rural a que se dará o nome de “Caminho do Sapatinho”, com um comprimento aproximado de 1200mts de compri"
+      }
+    ],
+    "competitorTop": [],
+    "supplierNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "buyerNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "amendments": {
+      "amendedContractCount": 0,
+      "amendmentDeltaEUR": 0
+    },
+    "discounts": {
+      "withAnuncioCount": 0,
+      "meanDiscountPct": null
+    },
+    "distinctBuyers": 0,
+    "distinctSuppliers": 2,
+    "topBuyers": [],
+    "topSuppliers": [
+      {
+        "nif": "517897989",
+        "name": "LHM - Aluguer de Máquinas e equipamentos",
+        "count": 1,
+        "valueEUR": 8160
+      },
+      {
+        "nif": "505680378",
+        "name": "Transpipa - Transportes, Sociedade Unipessoal, Lda.",
+        "count": 1,
+        "valueEUR": 8000
+      }
+    ]
+  }
+}

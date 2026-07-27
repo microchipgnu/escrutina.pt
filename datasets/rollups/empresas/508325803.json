@@ -1,0 +1,104 @@
+{
+  "schemaVersion": 1,
+  "nif": "508325803",
+  "canonicalName": "SOFID - Sociedade para o financiamento do desenvolvimento  - Instituição Financeira de crédito, S.A.",
+  "declaredNames": [
+    "SOFID, SA"
+  ],
+  "country": {
+    "name": "Portugal",
+    "code": "PT"
+  },
+  "lifetime": {
+    "totalContracts": 1,
+    "supplierCount": 1,
+    "supplierTotalEUR": 90000,
+    "buyerCount": 0,
+    "buyerTotalEUR": 0
+  },
+  "politicians": [
+    {
+      "holderId": 1056,
+      "name": "Maria de Lurdes Pereira Moreira Correia de Castro",
+      "tier": "B",
+      "kinds": [
+        "activity"
+      ],
+      "roles": [
+        "Presidente da Mesa Assembleia Geral"
+      ],
+      "ongoing": true,
+      "exposure": {
+        "contractCount": 1,
+        "totalValueEUR": 90000,
+        "ajusteDiretoCount": 1,
+        "ajusteDiretoValueEUR": 90000,
+        "distinctBuyers": 1,
+        "firstYear": 2019,
+        "lastYear": 2019
+      }
+    }
+  ],
+  "activity": {
+    "perYear": [
+      {
+        "year": 2019,
+        "supplier": {
+          "count": 1,
+          "valueEUR": 90000
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
+      }
+    ],
+    "byProcedureType": {
+      "Ajuste Direto Regime Geral": {
+        "count": 1,
+        "valueEUR": 90000
+      }
+    },
+    "supplierTop": [
+      {
+        "id": 5747224,
+        "date": "2019-07-03",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 90000,
+        "otherPartyNif": "510322506",
+        "otherPartyName": "Camões - Instituto da Cooperação e da Lingua, I. P.",
+        "object": "Serviços de consultoria especializada para revitalização de pequenos e médios empreendimentos promovidos por pequenas e médias empresas moça"
+      }
+    ],
+    "buyerTop": [],
+    "competitorTop": [],
+    "supplierNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "buyerNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "amendments": {
+      "amendedContractCount": 0,
+      "amendmentDeltaEUR": 0
+    },
+    "discounts": {
+      "withAnuncioCount": 0,
+      "meanDiscountPct": null
+    },
+    "distinctBuyers": 1,
+    "distinctSuppliers": 0,
+    "topBuyers": [
+      {
+        "nif": "510322506",
+        "name": "Camões - Instituto da Cooperação e da Lingua, I. P.",
+        "count": 1,
+        "valueEUR": 90000
+      }
+    ],
+    "topSuppliers": []
+  }
+}

@@ -1,0 +1,124 @@
+{
+  "schemaVersion": 1,
+  "nif": "504882066",
+  "canonicalName": "Sport Lisboa Benfica -SAD",
+  "declaredNames": [
+    "SLBenfica Futebol - SAD",
+    "Sport Lisboa e Benfica Futebol SAD"
+  ],
+  "country": {
+    "name": "Portugal",
+    "code": "PT"
+  },
+  "lifetime": {
+    "totalContracts": 1,
+    "supplierCount": 1,
+    "supplierTotalEUR": 30000,
+    "buyerCount": 0,
+    "buyerTotalEUR": 0
+  },
+  "politicians": [
+    {
+      "holderId": 5123,
+      "name": "José Pedro Leitão Ferreira",
+      "tier": "A",
+      "kinds": [
+        "shareholding"
+      ],
+      "roles": [],
+      "ongoing": true,
+      "exposure": {
+        "contractCount": 1,
+        "totalValueEUR": 30000,
+        "ajusteDiretoCount": 1,
+        "ajusteDiretoValueEUR": 30000,
+        "distinctBuyers": 1,
+        "firstYear": 2015,
+        "lastYear": 2015
+      }
+    },
+    {
+      "holderId": 8255,
+      "name": "Eduardo José Stock da Cunha",
+      "tier": "B",
+      "kinds": [
+        "activity"
+      ],
+      "roles": [
+        "Administrador Nao Executivo"
+      ],
+      "ongoing": false,
+      "exposure": {
+        "contractCount": 1,
+        "totalValueEUR": 30000,
+        "ajusteDiretoCount": 1,
+        "ajusteDiretoValueEUR": 30000,
+        "distinctBuyers": 1,
+        "firstYear": 2015,
+        "lastYear": 2015
+      }
+    }
+  ],
+  "activity": {
+    "perYear": [
+      {
+        "year": 2015,
+        "supplier": {
+          "count": 1,
+          "valueEUR": 30000
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
+      }
+    ],
+    "byProcedureType": {
+      "Ajuste Direto Regime Geral": {
+        "count": 1,
+        "valueEUR": 30000
+      }
+    },
+    "supplierTop": [
+      {
+        "id": 1533798,
+        "date": "2015-08-20",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 30000,
+        "otherPartyNif": "510089224",
+        "otherPartyName": "Instituto Português do Desporto e Juventude, I. P.",
+        "object": "DAP 2015.0084 – Aquisição de Estágio para 20 elementos da equipam de futebol juvenil masculina da Região Autónoma e Especial de Macau."
+      }
+    ],
+    "buyerTop": [],
+    "competitorTop": [],
+    "supplierNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "buyerNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "amendments": {
+      "amendedContractCount": 0,
+      "amendmentDeltaEUR": 0
+    },
+    "discounts": {
+      "withAnuncioCount": 0,
+      "meanDiscountPct": null
+    },
+    "distinctBuyers": 1,
+    "distinctSuppliers": 0,
+    "topBuyers": [
+      {
+        "nif": "510089224",
+        "name": "Instituto Português do Desporto e Juventude, I. P.",
+        "count": 1,
+        "valueEUR": 30000
+      }
+    ],
+    "topSuppliers": []
+  }
+}

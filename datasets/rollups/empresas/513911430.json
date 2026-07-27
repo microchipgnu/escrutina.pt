@@ -1,0 +1,145 @@
+{
+  "schemaVersion": 1,
+  "nif": "513911430",
+  "canonicalName": "Associação de Empresários do Vale do Guadiana",
+  "declaredNames": [
+    "Associação de Empresários do Vale do Guadiana"
+  ],
+  "country": {
+    "name": "Portugal",
+    "code": "PT"
+  },
+  "lifetime": {
+    "totalContracts": 3,
+    "supplierCount": 3,
+    "supplierTotalEUR": 55021,
+    "buyerCount": 0,
+    "buyerTotalEUR": 0
+  },
+  "politicians": [
+    {
+      "holderId": 4031,
+      "name": "Luís Miguel Deodato Caetano",
+      "tier": "C",
+      "kinds": [
+        "activity"
+      ],
+      "roles": [
+        "Técnico de Turismo"
+      ],
+      "ongoing": false,
+      "exposure": {
+        "contractCount": 3,
+        "totalValueEUR": 55021,
+        "ajusteDiretoCount": 1,
+        "ajusteDiretoValueEUR": 6500,
+        "distinctBuyers": 2,
+        "firstYear": 2018,
+        "lastYear": 2020
+      }
+    }
+  ],
+  "activity": {
+    "perYear": [
+      {
+        "year": 2018,
+        "supplier": {
+          "count": 1,
+          "valueEUR": 6500
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
+      },
+      {
+        "year": 2020,
+        "supplier": {
+          "count": 2,
+          "valueEUR": 48521
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
+      }
+    ],
+    "byProcedureType": {
+      "Consulta Prévia": {
+        "count": 2,
+        "valueEUR": 48521
+      },
+      "Ajuste Direto Regime Geral": {
+        "count": 1,
+        "valueEUR": 6500
+      }
+    },
+    "supplierTop": [
+      {
+        "id": 10142520,
+        "date": "2020-12-22",
+        "procedureType": "Consulta Prévia",
+        "valueEUR": 29631,
+        "valueAmendedEUR": 29631,
+        "otherPartyNif": "503279765",
+        "otherPartyName": "Município de Mértola",
+        "object": "Plano de Comunicação do Hammam e Casa do Chá"
+      },
+      {
+        "id": 6883627,
+        "date": "2020-07-31",
+        "procedureType": "Consulta Prévia",
+        "valueEUR": 18890,
+        "otherPartyNif": "503279765",
+        "otherPartyName": "Município de Mértola",
+        "object": "Plano de Turismo Sustentável de Mértola"
+      },
+      {
+        "id": 4117406,
+        "date": "2018-01-11",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 6500,
+        "otherPartyNif": "506816184",
+        "otherPartyName": "Município de Almodôvar",
+        "object": "Ajuste Direto n.º 82/2017 – Contratação da ação de Levantamento do “Estado” da Fileira do Peixe do Rio, no âmbito do projeto PROVERE “Valori"
+      }
+    ],
+    "buyerTop": [],
+    "competitorTop": [],
+    "supplierNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "buyerNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "amendments": {
+      "amendedContractCount": 1,
+      "amendmentDeltaEUR": 0
+    },
+    "discounts": {
+      "withAnuncioCount": 0,
+      "meanDiscountPct": null
+    },
+    "distinctBuyers": 2,
+    "distinctSuppliers": 0,
+    "topBuyers": [
+      {
+        "nif": "503279765",
+        "name": "Município de Mértola",
+        "count": 2,
+        "valueEUR": 48521
+      },
+      {
+        "nif": "506816184",
+        "name": "Município de Almodôvar",
+        "count": 1,
+        "valueEUR": 6500
+      }
+    ],
+    "topSuppliers": []
+  }
+}

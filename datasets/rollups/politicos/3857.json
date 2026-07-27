@@ -1,0 +1,68 @@
+{
+  "schemaVersion": 1,
+  "holderId": 3857,
+  "name": "Vítor Lourenço Alves",
+  "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-3857/declaracoes",
+  "offices": [
+    {
+      "role": "Presidente",
+      "entity": "Junta de Freguesia de Rendo",
+      "board": "Junta de Freguesia",
+      "startDate": "2025-10-31T00:00:00.000Z",
+      "endDate": null,
+      "natureTypeLabel": "ReElection",
+      "year": 2025
+    }
+  ],
+  "declarationCount": 1,
+  "mostRecentDeclarationId": 11421,
+  "parliamentary": null,
+  "companies": [
+    {
+      "nif": "513505512",
+      "displayName": "Prosegur",
+      "canonicalName": "Prosegur, Logistica e Tratamento de Valores Portugal, SA",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 11421,
+          "ongoing": true,
+          "declaredRole": "Vigilante Trans. Valores",
+          "declaredStartDate": "2009-02-02T00:00:00Z"
+        }
+      ],
+      "tier": "C",
+      "exposure": {
+        "contractCount": 155,
+        "totalValueEUR": 12586516.08,
+        "ajusteDiretoCount": 97,
+        "ajusteDiretoValueEUR": 3174064.84,
+        "distinctBuyers": 62,
+        "firstYear": 2016,
+        "lastYear": 2026
+      }
+    },
+    {
+      "nif": "507194098",
+      "displayName": "Freguesia de Rendo",
+      "canonicalName": "Freguesia de Rendo",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 11421,
+          "ongoing": true,
+          "declaredRole": "Presidente",
+          "declaredStartDate": "2025-10-31T00:00:00Z"
+        }
+      ],
+      "tier": "B",
+      "exposure": null
+    }
+  ],
+  "selfContracting": null,
+  "totals": {
+    "linkedCompanies": 2,
+    "companiesWithContracts": 1,
+    "totalExposureEUR": 12586516.08
+  }
+}

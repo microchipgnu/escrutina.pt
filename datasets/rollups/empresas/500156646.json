@@ -1,0 +1,177 @@
+{
+  "schemaVersion": 1,
+  "nif": "500156646",
+  "canonicalName": "Galucho - Indústrias Metalomecânicas, S. A.",
+  "declaredNames": [
+    "Galucho-Industrias Metalomecanicas S.A."
+  ],
+  "country": {
+    "name": "Portugal",
+    "code": "PT"
+  },
+  "lifetime": {
+    "totalContracts": 4,
+    "supplierCount": 4,
+    "supplierTotalEUR": 74982.08,
+    "buyerCount": 0,
+    "buyerTotalEUR": 0
+  },
+  "politicians": [
+    {
+      "holderId": 2159,
+      "name": "José Miguel Morais de Azevedo Rodrigues",
+      "tier": "B",
+      "kinds": [
+        "activity"
+      ],
+      "roles": [
+        "Vogal do conselho fiscal"
+      ],
+      "ongoing": false,
+      "exposure": {
+        "contractCount": 4,
+        "totalValueEUR": 74982.08,
+        "ajusteDiretoCount": 3,
+        "ajusteDiretoValueEUR": 34495,
+        "distinctBuyers": 4,
+        "firstYear": 2013,
+        "lastYear": 2023
+      }
+    }
+  ],
+  "activity": {
+    "perYear": [
+      {
+        "year": 2013,
+        "supplier": {
+          "count": 1,
+          "valueEUR": 8500
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
+      },
+      {
+        "year": 2019,
+        "supplier": {
+          "count": 1,
+          "valueEUR": 6000
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
+      },
+      {
+        "year": 2023,
+        "supplier": {
+          "count": 2,
+          "valueEUR": 60482.08
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
+      }
+    ],
+    "byProcedureType": {
+      "Consulta Prévia": {
+        "count": 1,
+        "valueEUR": 40487.08
+      },
+      "Ajuste Direto Regime Geral": {
+        "count": 3,
+        "valueEUR": 34495
+      }
+    },
+    "supplierTop": [
+      {
+        "id": 9892841,
+        "date": "2023-03-02",
+        "procedureType": "Consulta Prévia",
+        "valueEUR": 40487.08,
+        "otherPartyNif": "501144218",
+        "otherPartyName": "Município de Sesimbra",
+        "object": "Aquisição de SemiReboque Basculante de 3 eixos"
+      },
+      {
+        "id": 9784281,
+        "date": "2023-02-08",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 19995,
+        "otherPartyNif": "506087000",
+        "otherPartyName": "Município de Cantanhede",
+        "object": "Fornecimento e montagem de carroçaria basculante na viatura Volvo FM 12-46 de matrícula 53-60-XC - AD-CCP-ABS n.º 74/2022"
+      },
+      {
+        "id": 815149,
+        "date": "2013-07-22",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 8500,
+        "otherPartyNif": "500051062",
+        "otherPartyName": "Municipio de Sintra",
+        "object": "Aquisição de coberturas para carroçarias"
+      },
+      {
+        "id": 5668244,
+        "date": "2019-06-06",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 6000,
+        "otherPartyNif": "501216839",
+        "otherPartyName": "Município de Ferreira do Zêzere",
+        "object": "Reparação da carroçaria da viatura Volvo 48-85-FL"
+      }
+    ],
+    "buyerTop": [],
+    "competitorTop": [],
+    "supplierNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "buyerNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "amendments": {
+      "amendedContractCount": 0,
+      "amendmentDeltaEUR": 0
+    },
+    "discounts": {
+      "withAnuncioCount": 0,
+      "meanDiscountPct": null
+    },
+    "distinctBuyers": 4,
+    "distinctSuppliers": 0,
+    "topBuyers": [
+      {
+        "nif": "501144218",
+        "name": "Município de Sesimbra",
+        "count": 1,
+        "valueEUR": 40487.08
+      },
+      {
+        "nif": "506087000",
+        "name": "Município de Cantanhede",
+        "count": 1,
+        "valueEUR": 19995
+      },
+      {
+        "nif": "500051062",
+        "name": "Municipio de Sintra",
+        "count": 1,
+        "valueEUR": 8500
+      },
+      {
+        "nif": "501216839",
+        "name": "Município de Ferreira do Zêzere",
+        "count": 1,
+        "valueEUR": 6000
+      }
+    ],
+    "topSuppliers": []
+  }
+}

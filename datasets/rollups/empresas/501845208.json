@@ -1,0 +1,88 @@
+{
+  "schemaVersion": 1,
+  "nif": "501845208",
+  "canonicalName": null,
+  "declaredNames": [
+    "Lusitania Vida - Companhia de Seguros SA",
+    "Lusitania Vida, Companhia de Seguros, S.A."
+  ],
+  "lifetime": null,
+  "politicians": [
+    {
+      "holderId": 2175,
+      "name": "Ricardo Filipe dos Santos Gaspar",
+      "tier": "C",
+      "kinds": [
+        "activity"
+      ],
+      "roles": [
+        "Agente de Seguros"
+      ],
+      "ongoing": true,
+      "exposure": null
+    },
+    {
+      "holderId": 10987,
+      "name": "Emília de Noronha Galvão Franco Frazão",
+      "tier": "B",
+      "kinds": [
+        "activity"
+      ],
+      "roles": [
+        "Vogal do Conselho Fiscal"
+      ],
+      "ongoing": true,
+      "exposure": null
+    }
+  ],
+  "activity": {
+    "perYear": [
+      {
+        "year": 2024,
+        "supplier": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 1
+      }
+    ],
+    "byProcedureType": {},
+    "supplierTop": [],
+    "buyerTop": [],
+    "competitorTop": [
+      {
+        "id": 10443278,
+        "date": "2024-01-09",
+        "procedureType": "Consulta Prévia",
+        "valueEUR": 15048.99,
+        "otherPartyNif": "503077089",
+        "otherPartyName": "Sol do Ave - Associação para o Desenvolvimento Integrado do Vale do Ave",
+        "object": "Aquisição de seguro de acidentes de trabalho"
+      }
+    ],
+    "supplierNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "buyerNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "amendments": {
+      "amendedContractCount": 0,
+      "amendmentDeltaEUR": 0
+    },
+    "discounts": {
+      "withAnuncioCount": 0,
+      "meanDiscountPct": null
+    },
+    "distinctBuyers": 0,
+    "distinctSuppliers": 0,
+    "topBuyers": [],
+    "topSuppliers": []
+  }
+}

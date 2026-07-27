@@ -1,0 +1,124 @@
+{
+  "schemaVersion": 1,
+  "nif": "517774887",
+  "canonicalName": "Infinite Elements, Lda.",
+  "declaredNames": [
+    "Infinite Elements Lda"
+  ],
+  "country": {
+    "name": "Portugal",
+    "code": "PT"
+  },
+  "lifetime": {
+    "totalContracts": 1,
+    "supplierCount": 1,
+    "supplierTotalEUR": 6350,
+    "buyerCount": 0,
+    "buyerTotalEUR": 0
+  },
+  "politicians": [
+    {
+      "holderId": 5929,
+      "name": "Luís Pedro Alves Caetano Newton Parreira",
+      "tier": "A",
+      "kinds": [
+        "shareholding"
+      ],
+      "roles": [],
+      "ongoing": true,
+      "exposure": {
+        "contractCount": 1,
+        "totalValueEUR": 6350,
+        "ajusteDiretoCount": 1,
+        "ajusteDiretoValueEUR": 6350,
+        "distinctBuyers": 1,
+        "firstYear": 2025,
+        "lastYear": 2025
+      }
+    }
+  ],
+  "activity": {
+    "perYear": [
+      {
+        "year": 2025,
+        "supplier": {
+          "count": 1,
+          "valueEUR": 6350
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
+      },
+      {
+        "year": 2026,
+        "supplier": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 1
+      }
+    ],
+    "byProcedureType": {
+      "Ajuste Direto Regime Geral": {
+        "count": 1,
+        "valueEUR": 6350
+      }
+    },
+    "supplierTop": [
+      {
+        "id": 11284012,
+        "date": "2025-02-28",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 6350,
+        "otherPartyNif": "600087247",
+        "otherPartyName": "Serviços Municipalizados de Águas e Saneamento de Mafra - SMAS de Mafra",
+        "object": "Serviços de consultoria no âmbito da certificação AQUA+"
+      }
+    ],
+    "buyerTop": [],
+    "competitorTop": [
+      {
+        "id": 14484960,
+        "date": "2026-03-04",
+        "procedureType": "Consulta Prévia",
+        "valueEUR": 43970,
+        "otherPartyNif": "508666236",
+        "otherPartyName": "Instituto do Turismo de Portugal, IP",
+        "object": "Aquisição de serviços de consultoria técnica para elaboração de auditorias hídricas a edifícios do Turismo de Portugal, I.P."
+      }
+    ],
+    "supplierNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "buyerNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "amendments": {
+      "amendedContractCount": 0,
+      "amendmentDeltaEUR": 0
+    },
+    "discounts": {
+      "withAnuncioCount": 0,
+      "meanDiscountPct": null
+    },
+    "distinctBuyers": 1,
+    "distinctSuppliers": 0,
+    "topBuyers": [
+      {
+        "nif": "600087247",
+        "name": "Serviços Municipalizados de Águas e Saneamento de Mafra - SMAS de Mafra",
+        "count": 1,
+        "valueEUR": 6350
+      }
+    ],
+    "topSuppliers": []
+  }
+}

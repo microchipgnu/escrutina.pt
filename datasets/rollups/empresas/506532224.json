@@ -1,0 +1,178 @@
+{
+  "schemaVersion": 1,
+  "nif": "506532224",
+  "canonicalName": "Brand P - Gestão de Marketing, Lda",
+  "declaredNames": [
+    "Brand P"
+  ],
+  "country": {
+    "name": "Portugal",
+    "code": "PT"
+  },
+  "lifetime": {
+    "totalContracts": 3,
+    "supplierCount": 3,
+    "supplierTotalEUR": 45073.63,
+    "buyerCount": 0,
+    "buyerTotalEUR": 0
+  },
+  "politicians": [
+    {
+      "holderId": 11848,
+      "name": "Isabel Margarida Afonso da Silva Baptista",
+      "tier": "C",
+      "kinds": [
+        "other_activity"
+      ],
+      "roles": [
+        "Formacao"
+      ],
+      "ongoing": false,
+      "exposure": {
+        "contractCount": 3,
+        "totalValueEUR": 45073.63,
+        "ajusteDiretoCount": 2,
+        "ajusteDiretoValueEUR": 24883.49,
+        "distinctBuyers": 2,
+        "firstYear": 2015,
+        "lastYear": 2024
+      }
+    }
+  ],
+  "activity": {
+    "perYear": [
+      {
+        "year": 2015,
+        "supplier": {
+          "count": 1,
+          "valueEUR": 18133.49
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
+      },
+      {
+        "year": 2019,
+        "supplier": {
+          "count": 1,
+          "valueEUR": 20190.14
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
+      },
+      {
+        "year": 2023,
+        "supplier": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 1
+      },
+      {
+        "year": 2024,
+        "supplier": {
+          "count": 1,
+          "valueEUR": 6750
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
+      }
+    ],
+    "byProcedureType": {
+      "Ajuste Direto Regime Geral": {
+        "count": 2,
+        "valueEUR": 24883.49
+      },
+      "Consulta Prévia": {
+        "count": 1,
+        "valueEUR": 20190.14
+      }
+    },
+    "supplierTop": [
+      {
+        "id": 5726333,
+        "date": "2019-06-26",
+        "procedureType": "Consulta Prévia",
+        "valueEUR": 20190.14,
+        "otherPartyNif": "502530863",
+        "otherPartyName": "Movijovem - Mobilidade Juvenil - Cooperativa de Interesse Público de Responsabilidade Limitada",
+        "object": "Fornecimento de bens e serviços para a ação Festivais de Verão - Pousadas de Juventude"
+      },
+      {
+        "id": 1510871,
+        "date": "2015-07-06",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 18133.49,
+        "otherPartyNif": "502530863",
+        "otherPartyName": "Movijovem, CIPRL",
+        "object": "Aquisição de serviços para produção do Projeto de Promoção nos Festivais de Verão 2015"
+      },
+      {
+        "id": 11042325,
+        "date": "2024-11-05",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 6750,
+        "otherPartyNif": "506007910",
+        "otherPartyName": "TESE - Associação para o Desenvolvimento pela Tecnologia, Engenharia, Saúde e Educação",
+        "object": "Vídeo e E-book"
+      }
+    ],
+    "buyerTop": [],
+    "competitorTop": [
+      {
+        "id": 12021194,
+        "date": "2023-11-17",
+        "procedureType": "Setores especiais – isenção parte II",
+        "valueEUR": 14950,
+        "otherPartyNif": "500192855",
+        "otherPartyName": "Metropolitano de Lisboa, EPE",
+        "object": "Aluguer de decoração de Natal Local: Estação Cais do Sodré"
+      }
+    ],
+    "supplierNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "buyerNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "amendments": {
+      "amendedContractCount": 0,
+      "amendmentDeltaEUR": 0
+    },
+    "discounts": {
+      "withAnuncioCount": 0,
+      "meanDiscountPct": null
+    },
+    "distinctBuyers": 2,
+    "distinctSuppliers": 0,
+    "topBuyers": [
+      {
+        "nif": "502530863",
+        "name": "Movijovem, CIPRL",
+        "count": 2,
+        "valueEUR": 38323.63
+      },
+      {
+        "nif": "506007910",
+        "name": "TESE - Associação para o Desenvolvimento pela Tecnologia, Engenharia, Saúde e Educação",
+        "count": 1,
+        "valueEUR": 6750
+      }
+    ],
+    "topSuppliers": []
+  }
+}

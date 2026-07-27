@@ -48,11 +48,11 @@ export const OG_WIDTH = 1200;
 export const OG_HEIGHT = 630;
 
 // Palette — intentionally darker than site to stand out in social feeds.
-const BG = "#0E0F0D";
-const FG = "#F4F3EE";
-const FG_MUTED = "#8A8880";
-const ACCENT = "#FF3D3D";
-const BORDER = "rgba(255,255,255,0.12)";
+const BG = "#0B0D10";
+const FG = "#E8EAED";
+const FG_MUTED = "#8B93A1";
+const ACCENT = "#FF5C5C";
+const BORDER = "rgba(255,255,255,0.10)";
 
 type Node = {
   type: string;
@@ -281,8 +281,8 @@ export async function renderFindingOg(f: FindingOgInput): Promise<Uint8Array> {
                 text({ color: FG_MUTED }, "Titular"),
                 text(
                   {
-                    fontFamily: "Instrument Serif",
-                    fontSize: 28,
+                    fontFamily: "Geist Mono",
+                    fontSize: 24,
                     letterSpacing: -0.3,
                     textTransform: "none",
                     color: FG,
@@ -302,8 +302,8 @@ export async function renderFindingOg(f: FindingOgInput): Promise<Uint8Array> {
                 text({ color: FG_MUTED }, "Empresa"),
                 text(
                   {
-                    fontFamily: "Instrument Serif",
-                    fontSize: 28,
+                    fontFamily: "Geist Mono",
+                    fontSize: 24,
                     letterSpacing: -0.3,
                     textTransform: "none",
                     color: FG,
@@ -358,9 +358,9 @@ export async function renderFindingOg(f: FindingOgInput): Promise<Uint8Array> {
                 ),
                 text(
                   {
-                    fontFamily: "Instrument Serif",
-                    fontSize: 68,
-                    letterSpacing: -2,
+                    fontFamily: "Geist Mono",
+                    fontSize: 56,
+                    letterSpacing: -1,
                     color: FG,
                     marginTop: 4,
                   },

@@ -1,0 +1,68 @@
+{
+  "schemaVersion": 1,
+  "holderId": 10348,
+  "name": "Pedro Jorge Ribeiro Teichgräber",
+  "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-10348/declaracoes",
+  "offices": [
+    {
+      "role": "Presidente",
+      "entity": "Junta de Freguesia de Lordelo do Ouro e Massarelos",
+      "board": "Junta de Freguesia",
+      "startDate": "2025-10-30T10:08:00.000Z",
+      "endDate": null,
+      "natureTypeLabel": "Inicial",
+      "year": 2025
+    }
+  ],
+  "declarationCount": 1,
+  "mostRecentDeclarationId": 9677,
+  "parliamentary": null,
+  "companies": [
+    {
+      "nif": "500225680",
+      "displayName": "RTP",
+      "canonicalName": "Rádio e Televisão de Portugal, SA",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 9677,
+          "ongoing": false,
+          "declaredRole": "Jornalista",
+          "declaredStartDate": "2001-09-09T23:00:00Z",
+          "declaredEndDate": "2025-10-30T00:00:00Z"
+        }
+      ],
+      "tier": "C",
+      "exposure": {
+        "contractCount": 114,
+        "totalValueEUR": 7141755.43,
+        "ajusteDiretoCount": 101,
+        "ajusteDiretoValueEUR": 1700935.3,
+        "distinctBuyers": 54,
+        "firstYear": 2012,
+        "lastYear": 2026
+      }
+    },
+    {
+      "nif": "513167307",
+      "displayName": "Gaveta de Pormenores Lda",
+      "links": [
+        {
+          "kind": "shareholding",
+          "declarationId": 9677,
+          "ongoing": true,
+          "declaredSharePercent": 0.5,
+          "declaredSocialValueEUR": 100000
+        }
+      ],
+      "tier": "A",
+      "exposure": null
+    }
+  ],
+  "selfContracting": null,
+  "totals": {
+    "linkedCompanies": 2,
+    "companiesWithContracts": 1,
+    "totalExposureEUR": 7141755.43
+  }
+}

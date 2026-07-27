@@ -1,0 +1,193 @@
+{
+  "schemaVersion": 1,
+  "nif": "507177479",
+  "canonicalName": "Oficinas Pinto Construções, Lda.",
+  "declaredNames": [
+    "Oficinas Pinto"
+  ],
+  "country": {
+    "name": "Portugal",
+    "code": "PT"
+  },
+  "lifetime": {
+    "totalContracts": 3,
+    "supplierCount": 3,
+    "supplierTotalEUR": 88333.79,
+    "buyerCount": 0,
+    "buyerTotalEUR": 0
+  },
+  "politicians": [
+    {
+      "holderId": 1503,
+      "name": "Américo Carlos Fernandes Pinto",
+      "tier": "B",
+      "kinds": [
+        "activity"
+      ],
+      "roles": [
+        "Sócio Gerente"
+      ],
+      "ongoing": true,
+      "exposure": {
+        "contractCount": 3,
+        "totalValueEUR": 88333.79,
+        "ajusteDiretoCount": 1,
+        "ajusteDiretoValueEUR": 14340.3,
+        "distinctBuyers": 3,
+        "firstYear": 2014,
+        "lastYear": 2025
+      }
+    }
+  ],
+  "activity": {
+    "perYear": [
+      {
+        "year": 2014,
+        "supplier": {
+          "count": 1,
+          "valueEUR": 14340.3
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
+      },
+      {
+        "year": 2015,
+        "supplier": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 2
+      },
+      {
+        "year": 2020,
+        "supplier": {
+          "count": 1,
+          "valueEUR": 23478.35
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
+      },
+      {
+        "year": 2025,
+        "supplier": {
+          "count": 1,
+          "valueEUR": 50515.14
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
+      }
+    ],
+    "byProcedureType": {
+      "Consulta Prévia": {
+        "count": 2,
+        "valueEUR": 73993.49
+      },
+      "Ajuste Direto Regime Geral": {
+        "count": 1,
+        "valueEUR": 14340.3
+      }
+    },
+    "supplierTop": [
+      {
+        "id": 11247282,
+        "date": "2025-02-07",
+        "procedureType": "Consulta Prévia",
+        "valueEUR": 50515.14,
+        "otherPartyNif": "510835090",
+        "otherPartyName": "União das Freguesias de Bico e Cristelo",
+        "object": "Ampliação do Cemitério de Cristelo"
+      },
+      {
+        "id": 6579013,
+        "date": "2020-05-08",
+        "procedureType": "Consulta Prévia",
+        "valueEUR": 23478.35,
+        "otherPartyNif": "510838596",
+        "otherPartyName": "União das Freguesias de Paredes de Coura e Resende",
+        "object": "Requalificação do Edifício da Antiga Sede da JF de Resende para Casa Mortuária."
+      },
+      {
+        "id": 1278054,
+        "date": "2014-10-13",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 14340.3,
+        "otherPartyNif": "506632938",
+        "otherPartyName": "Município de Paredes de Coura",
+        "object": "Reabilitação"
+      }
+    ],
+    "buyerTop": [],
+    "competitorTop": [
+      {
+        "id": 1354208,
+        "date": "2015-01-06",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 9923.3,
+        "otherPartyNif": "506632938",
+        "otherPartyName": "Município de Paredes de Coura",
+        "object": "Reabilitação de Antigo Edifício Escolar"
+      },
+      {
+        "id": 1346483,
+        "date": "2015-01-06",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 9098,
+        "otherPartyNif": "506632938",
+        "otherPartyName": "Município de Paredes de Coura",
+        "object": "Remodelação da Escola Primária"
+      }
+    ],
+    "supplierNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "buyerNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "amendments": {
+      "amendedContractCount": 0,
+      "amendmentDeltaEUR": 0
+    },
+    "discounts": {
+      "withAnuncioCount": 0,
+      "meanDiscountPct": null
+    },
+    "distinctBuyers": 3,
+    "distinctSuppliers": 0,
+    "topBuyers": [
+      {
+        "nif": "510835090",
+        "name": "União das Freguesias de Bico e Cristelo",
+        "count": 1,
+        "valueEUR": 50515.14
+      },
+      {
+        "nif": "510838596",
+        "name": "União das Freguesias de Paredes de Coura e Resende",
+        "count": 1,
+        "valueEUR": 23478.35
+      },
+      {
+        "nif": "506632938",
+        "name": "Município de Paredes de Coura",
+        "count": 1,
+        "valueEUR": 14340.3
+      }
+    ],
+    "topSuppliers": []
+  }
+}

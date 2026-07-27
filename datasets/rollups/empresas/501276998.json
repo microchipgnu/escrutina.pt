@@ -1,0 +1,186 @@
+{
+  "schemaVersion": 1,
+  "nif": "501276998",
+  "canonicalName": "Associação Humanitária de Bombeiros Voluntários de Figueiró dos Vinhos",
+  "declaredNames": [
+    "Associação Humanitária dos Bombeiros Voluntários de Figueiró"
+  ],
+  "country": {
+    "name": "Portugal",
+    "code": "PT"
+  },
+  "lifetime": {
+    "totalContracts": 5,
+    "supplierCount": 2,
+    "supplierTotalEUR": 12946.7,
+    "buyerCount": 3,
+    "buyerTotalEUR": 188788
+  },
+  "politicians": [
+    {
+      "holderId": 8542,
+      "name": "José Carlos Curado Quintas",
+      "tier": "B",
+      "kinds": [
+        "activity"
+      ],
+      "roles": [
+        "Presidente de Direção"
+      ],
+      "ongoing": true,
+      "exposure": {
+        "contractCount": 2,
+        "totalValueEUR": 12946.7,
+        "ajusteDiretoCount": 1,
+        "ajusteDiretoValueEUR": 10000,
+        "distinctBuyers": 1,
+        "firstYear": 2023,
+        "lastYear": 2025
+      }
+    }
+  ],
+  "activity": {
+    "perYear": [
+      {
+        "year": 2012,
+        "supplier": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "buyer": {
+          "count": 1,
+          "valueEUR": 8800
+        },
+        "competitorCount": 0
+      },
+      {
+        "year": 2018,
+        "supplier": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "buyer": {
+          "count": 1,
+          "valueEUR": 167500
+        },
+        "competitorCount": 0
+      },
+      {
+        "year": 2023,
+        "supplier": {
+          "count": 1,
+          "valueEUR": 2946.7
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
+      },
+      {
+        "year": 2025,
+        "supplier": {
+          "count": 1,
+          "valueEUR": 10000
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
+      }
+    ],
+    "byProcedureType": {
+      "Ajuste Direto Regime Geral": {
+        "count": 1,
+        "valueEUR": 10000
+      },
+      "Consulta Prévia": {
+        "count": 1,
+        "valueEUR": 2946.7
+      }
+    },
+    "supplierTop": [
+      {
+        "id": 14675715,
+        "date": "2025-12-15",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 10000,
+        "otherPartyNif": "515515507",
+        "otherPartyName": "APIN - Empresa Intermunicipal de Ambiente do Pinhal Interior, EIM, SA",
+        "object": "Aquisição de Serviços de transporte de água Figueiró dos Vinhos"
+      },
+      {
+        "id": 10320023,
+        "date": "2023-10-31",
+        "procedureType": "Consulta Prévia",
+        "valueEUR": 2946.7,
+        "otherPartyNif": "515515507",
+        "otherPartyName": "APIN - Empresa Intermunicipal de Ambiente do Pinhal Interior, E. I. M., S. A.",
+        "object": "Aquisição de serviços de transporte de água – Polo 3 – FVN"
+      }
+    ],
+    "buyerTop": [
+      {
+        "id": 4295097,
+        "date": "2018-02-26",
+        "procedureType": "Concurso público",
+        "valueEUR": 167500,
+        "discountPct": 0.0429,
+        "otherPartyNif": "502626470",
+        "otherPartyName": "Camionantunes - Comércio de Viaturas, Lda",
+        "object": "Aquisição de VTTF – Veículo Tanque Tático Florestal – AHBV de Figueiró dos Vinhos"
+      },
+      {
+        "id": 547488,
+        "date": "2012-06-18",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 8800,
+        "otherPartyNif": "504180886",
+        "otherPartyName": "Figueirótipo - Industrias Gráficas, Lda",
+        "object": "Impressão gráfica da Monografia Bombeiros Voluntários de Figueiró dos Vinhos História e Património de uma Corporação, 750 exemplares."
+      }
+    ],
+    "competitorTop": [],
+    "supplierNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "buyerNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "amendments": {
+      "amendedContractCount": 0,
+      "amendmentDeltaEUR": 0
+    },
+    "discounts": {
+      "withAnuncioCount": 0,
+      "meanDiscountPct": null
+    },
+    "distinctBuyers": 1,
+    "distinctSuppliers": 2,
+    "topBuyers": [
+      {
+        "nif": "515515507",
+        "name": "APIN - Empresa Intermunicipal de Ambiente do Pinhal Interior, E. I. M., S. A.",
+        "count": 2,
+        "valueEUR": 12946.7
+      }
+    ],
+    "topSuppliers": [
+      {
+        "nif": "502626470",
+        "name": "Camionantunes - Comércio de Viaturas, Lda",
+        "count": 1,
+        "valueEUR": 167500
+      },
+      {
+        "nif": "504180886",
+        "name": "Figueirótipo - Industrias Gráficas, Lda",
+        "count": 1,
+        "valueEUR": 8800
+      }
+    ]
+  }
+}

@@ -1,0 +1,121 @@
+{
+  "schemaVersion": 1,
+  "nif": "600006883",
+  "canonicalName": "Tribunal da Relação de Lisboa",
+  "declaredNames": [
+    "TRIBUNAL DA RELAÇÃO DE LISBOA",
+    "Tribunal da Relação de Lisboa"
+  ],
+  "country": {
+    "name": "Portugal",
+    "code": "PT"
+  },
+  "lifetime": {
+    "totalContracts": 3,
+    "supplierCount": 0,
+    "supplierTotalEUR": 0,
+    "buyerCount": 3,
+    "buyerTotalEUR": 147042.51
+  },
+  "politicians": [
+    {
+      "holderId": 9619,
+      "name": "Diogo Maria Alarcão Ravara",
+      "tier": "C",
+      "kinds": [
+        "activity"
+      ],
+      "roles": [
+        "Juiz Desembargador"
+      ],
+      "ongoing": true,
+      "exposure": null
+    },
+    {
+      "holderId": 10969,
+      "name": "Edgar Taborda Lopes",
+      "tier": "C",
+      "kinds": [
+        "activity"
+      ],
+      "roles": [
+        "JUIZ DESEMBARGADOR"
+      ],
+      "ongoing": false,
+      "exposure": null
+    }
+  ],
+  "activity": {
+    "perYear": [
+      {
+        "year": 2024,
+        "supplier": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "buyer": {
+          "count": 2,
+          "valueEUR": 134600.01
+        },
+        "competitorCount": 0
+      }
+    ],
+    "byProcedureType": {},
+    "supplierTop": [],
+    "buyerTop": [
+      {
+        "id": 11008991,
+        "date": "2024-10-14",
+        "procedureType": "Concurso público",
+        "valueEUR": 99350.4,
+        "discountPct": 0.1413,
+        "otherPartyNif": "502443880",
+        "otherPartyName": "LOCARENT - COMPANHIA PORTUGUESA DE ALUGUER DE VIATURAS, S.A.",
+        "object": "Concurso Público para locação de duas viaturas hibridas em regime de AOV"
+      },
+      {
+        "id": 11177397,
+        "date": "2024-10-01",
+        "procedureType": "Concurso público",
+        "valueEUR": 35249.61,
+        "otherPartyNif": "507159683",
+        "otherPartyName": "WorkView",
+        "object": "CPI/09/2023/UCMJ - SST"
+      }
+    ],
+    "competitorTop": [],
+    "supplierNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "buyerNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "amendments": {
+      "amendedContractCount": 0,
+      "amendmentDeltaEUR": 0
+    },
+    "discounts": {
+      "withAnuncioCount": 0,
+      "meanDiscountPct": null
+    },
+    "distinctBuyers": 0,
+    "distinctSuppliers": 2,
+    "topBuyers": [],
+    "topSuppliers": [
+      {
+        "nif": "502443880",
+        "name": "LOCARENT - COMPANHIA PORTUGUESA DE ALUGUER DE VIATURAS, S.A.",
+        "count": 1,
+        "valueEUR": 99350.4
+      },
+      {
+        "nif": "507159683",
+        "name": "WorkView",
+        "count": 1,
+        "valueEUR": 35249.61
+      }
+    ]
+  }
+}

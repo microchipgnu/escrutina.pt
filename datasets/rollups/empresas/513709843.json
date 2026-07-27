@@ -1,0 +1,199 @@
+{
+  "schemaVersion": 1,
+  "nif": "513709843",
+  "canonicalName": "Associação Madeira Clinical Simulation Center",
+  "declaredNames": [
+    "ASSOCIAÇÃO MADEIRA CLINICAL SIMULATION CENTER - AMCSC",
+    "Associação Madeira Clinical Simulation Center"
+  ],
+  "country": {
+    "name": "Portugal",
+    "code": "PT"
+  },
+  "lifetime": {
+    "totalContracts": 2,
+    "supplierCount": 2,
+    "supplierTotalEUR": 65000,
+    "buyerCount": 0,
+    "buyerTotalEUR": 0
+  },
+  "politicians": [
+    {
+      "holderId": 7908,
+      "name": "Richard Nunes Marques",
+      "tier": "C",
+      "kinds": [
+        "other_activity"
+      ],
+      "roles": [
+        "Formação"
+      ],
+      "ongoing": false,
+      "exposure": {
+        "contractCount": 2,
+        "totalValueEUR": 65000,
+        "ajusteDiretoCount": 1,
+        "ajusteDiretoValueEUR": 25000,
+        "distinctBuyers": 2,
+        "firstYear": 2021,
+        "lastYear": 2023
+      }
+    },
+    {
+      "holderId": 8878,
+      "name": "Luís Mendes Cabral",
+      "tier": "C",
+      "kinds": [
+        "activity"
+      ],
+      "roles": [
+        "Formador"
+      ],
+      "ongoing": false,
+      "exposure": {
+        "contractCount": 2,
+        "totalValueEUR": 65000,
+        "ajusteDiretoCount": 1,
+        "ajusteDiretoValueEUR": 25000,
+        "distinctBuyers": 2,
+        "firstYear": 2021,
+        "lastYear": 2023
+      }
+    }
+  ],
+  "activity": {
+    "perYear": [
+      {
+        "year": 2021,
+        "supplier": {
+          "count": 1,
+          "valueEUR": 40000
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 4
+      },
+      {
+        "year": 2023,
+        "supplier": {
+          "count": 1,
+          "valueEUR": 25000
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
+      }
+    ],
+    "byProcedureType": {
+      "Concurso público": {
+        "count": 1,
+        "valueEUR": 40000
+      },
+      "Ajuste Direto Regime Geral": {
+        "count": 1,
+        "valueEUR": 25000
+      }
+    },
+    "supplierTop": [
+      {
+        "id": 8827067,
+        "date": "2021-12-20",
+        "procedureType": "Concurso público",
+        "valueEUR": 40000,
+        "discountPct": 0.8227,
+        "otherPartyNif": "508786193",
+        "otherPartyName": "Unidade Local de Saúde do Alto Minho, E. P. E.",
+        "object": "Serviços de Formação para a ULSAM - Áreas Específicas"
+      },
+      {
+        "id": 9940586,
+        "date": "2023-04-13",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 25000,
+        "otherPartyNif": "500051070",
+        "otherPartyName": "Município de Lisboa",
+        "object": "Aquisição do Curso Medical Response to Major Incidents (MRMI) no âmbito da Jornada Mundial da Juventude - Lisboa 2023."
+      }
+    ],
+    "buyerTop": [],
+    "competitorTop": [
+      {
+        "id": 8826898,
+        "date": "2021-12-20",
+        "procedureType": "Concurso público",
+        "valueEUR": 44000,
+        "discountPct": 0.805,
+        "otherPartyNif": "508786193",
+        "otherPartyName": "Unidade Local de Saúde do Alto Minho, E. P. E.",
+        "object": "Serviços de Formação para a ULSAM - Áreas Específicas"
+      },
+      {
+        "id": 8826794,
+        "date": "2021-12-20",
+        "procedureType": "Concurso público",
+        "valueEUR": 26800,
+        "discountPct": 0.8812,
+        "otherPartyNif": "508786193",
+        "otherPartyName": "Unidade Local de Saúde do Alto Minho, E. P. E.",
+        "object": "Serviços de Formação para a ULSAM - Áreas Específicas"
+      },
+      {
+        "id": 8827163,
+        "date": "2021-12-20",
+        "procedureType": "Concurso público",
+        "valueEUR": 21600,
+        "discountPct": 0.9043,
+        "otherPartyNif": "508786193",
+        "otherPartyName": "Unidade Local de Saúde do Alto Minho, E. P. E.",
+        "object": "Serviços de Formação para a ULSAM - Áreas Específicas"
+      },
+      {
+        "id": 8825663,
+        "date": "2021-12-20",
+        "procedureType": "Concurso público",
+        "valueEUR": 18560,
+        "discountPct": 0.9177,
+        "otherPartyNif": "508786193",
+        "otherPartyName": "Unidade Local de Saúde do Alto Minho, E. P. E.",
+        "object": "Serviços de Formação para a ULSAM - Áreas Específicas"
+      }
+    ],
+    "supplierNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "buyerNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "amendments": {
+      "amendedContractCount": 0,
+      "amendmentDeltaEUR": 0
+    },
+    "discounts": {
+      "withAnuncioCount": 1,
+      "meanDiscountPct": 0.8227
+    },
+    "distinctBuyers": 2,
+    "distinctSuppliers": 0,
+    "topBuyers": [
+      {
+        "nif": "508786193",
+        "name": "Unidade Local de Saúde do Alto Minho, E. P. E.",
+        "count": 1,
+        "valueEUR": 40000
+      },
+      {
+        "nif": "500051070",
+        "name": "Município de Lisboa",
+        "count": 1,
+        "valueEUR": 25000
+      }
+    ],
+    "topSuppliers": []
+  }
+}

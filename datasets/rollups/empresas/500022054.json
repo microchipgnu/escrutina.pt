@@ -1,0 +1,160 @@
+{
+  "schemaVersion": 1,
+  "nif": "500022054",
+  "canonicalName": "Antero CA, SA",
+  "declaredNames": [
+    "ANTERO & CA, S.A."
+  ],
+  "country": {
+    "name": "Portugal",
+    "code": "PT"
+  },
+  "lifetime": {
+    "totalContracts": 3,
+    "supplierCount": 3,
+    "supplierTotalEUR": 56762.11,
+    "buyerCount": 0,
+    "buyerTotalEUR": 0
+  },
+  "politicians": [
+    {
+      "holderId": 6560,
+      "name": "Gabriela Maria Azevedo Pinheiro",
+      "tier": "A",
+      "kinds": [
+        "shareholding"
+      ],
+      "roles": [],
+      "ongoing": true,
+      "exposure": {
+        "contractCount": 3,
+        "totalValueEUR": 56762.11,
+        "ajusteDiretoCount": 2,
+        "ajusteDiretoValueEUR": 22527.21,
+        "distinctBuyers": 3,
+        "firstYear": 2014,
+        "lastYear": 2026
+      }
+    }
+  ],
+  "activity": {
+    "perYear": [
+      {
+        "year": 2014,
+        "supplier": {
+          "count": 1,
+          "valueEUR": 7397.61
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
+      },
+      {
+        "year": 2019,
+        "supplier": {
+          "count": 1,
+          "valueEUR": 15129.6
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
+      },
+      {
+        "year": 2026,
+        "supplier": {
+          "count": 1,
+          "valueEUR": 34234.9
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
+      }
+    ],
+    "byProcedureType": {
+      "Consulta Prévia": {
+        "count": 1,
+        "valueEUR": 34234.9
+      },
+      "Ajuste Direto Regime Geral": {
+        "count": 2,
+        "valueEUR": 22527.21
+      }
+    },
+    "supplierTop": [
+      {
+        "id": 13508624,
+        "date": "2026-02-10",
+        "procedureType": "Consulta Prévia",
+        "valueEUR": 34234.9,
+        "otherPartyNif": "506848957",
+        "otherPartyName": "Município de Gondomar",
+        "object": "CPR 45/25 - Aquisição de varão de ferro nervurado"
+      },
+      {
+        "id": 5888658,
+        "date": "2019-02-11",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 15129.6,
+        "otherPartyNif": "508881048",
+        "otherPartyName": "Arsenal do Alfeite, S. A.",
+        "object": "aquisição de chapa de construção naval para a NRP Sagres"
+      },
+      {
+        "id": 1030191,
+        "date": "2014-04-04",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 7397.61,
+        "otherPartyNif": "502678917",
+        "otherPartyName": "Município de Castelo de Paiva",
+        "object": "AQUISIÇÃO DE FERRO E AÇO DIVERSO"
+      }
+    ],
+    "buyerTop": [],
+    "competitorTop": [],
+    "supplierNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "buyerNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "amendments": {
+      "amendedContractCount": 0,
+      "amendmentDeltaEUR": 0
+    },
+    "discounts": {
+      "withAnuncioCount": 0,
+      "meanDiscountPct": null
+    },
+    "distinctBuyers": 3,
+    "distinctSuppliers": 0,
+    "topBuyers": [
+      {
+        "nif": "506848957",
+        "name": "Município de Gondomar",
+        "count": 1,
+        "valueEUR": 34234.9
+      },
+      {
+        "nif": "508881048",
+        "name": "Arsenal do Alfeite, S. A.",
+        "count": 1,
+        "valueEUR": 15129.6
+      },
+      {
+        "nif": "502678917",
+        "name": "Município de Castelo de Paiva",
+        "count": 1,
+        "valueEUR": 7397.61
+      }
+    ],
+    "topSuppliers": []
+  }
+}

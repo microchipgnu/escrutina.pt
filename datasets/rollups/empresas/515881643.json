@@ -1,0 +1,168 @@
+{
+  "schemaVersion": 1,
+  "nif": "515881643",
+  "canonicalName": "Montes D'Enigmas, Lda",
+  "declaredNames": [
+    "MONTES D`ENIGMAS LDA",
+    "Montes D'Enigmas, Lda"
+  ],
+  "country": {
+    "name": "Portugal",
+    "code": "PT"
+  },
+  "lifetime": {
+    "totalContracts": 4,
+    "supplierCount": 4,
+    "supplierTotalEUR": 93395,
+    "buyerCount": 0,
+    "buyerTotalEUR": 0
+  },
+  "politicians": [
+    {
+      "holderId": 8411,
+      "name": "Paulo Jorge Luís dos Reis",
+      "tier": "A",
+      "kinds": [
+        "activity",
+        "shareholding"
+      ],
+      "roles": [
+        "Sócio Gerente"
+      ],
+      "ongoing": true,
+      "exposure": {
+        "contractCount": 4,
+        "totalValueEUR": 93395,
+        "ajusteDiretoCount": 2,
+        "ajusteDiretoValueEUR": 13900,
+        "distinctBuyers": 2,
+        "firstYear": 2020,
+        "lastYear": 2022
+      }
+    }
+  ],
+  "activity": {
+    "perYear": [
+      {
+        "year": 2020,
+        "supplier": {
+          "count": 1,
+          "valueEUR": 8500
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
+      },
+      {
+        "year": 2021,
+        "supplier": {
+          "count": 1,
+          "valueEUR": 11995
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
+      },
+      {
+        "year": 2022,
+        "supplier": {
+          "count": 2,
+          "valueEUR": 72900
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
+      }
+    ],
+    "byProcedureType": {
+      "Consulta Prévia": {
+        "count": 2,
+        "valueEUR": 79495
+      },
+      "Ajuste Direto Regime Geral": {
+        "count": 2,
+        "valueEUR": 13900
+      }
+    },
+    "supplierTop": [
+      {
+        "id": 9324859,
+        "date": "2022-06-08",
+        "procedureType": "Consulta Prévia",
+        "valueEUR": 67500,
+        "valueAmendedEUR": 79500,
+        "otherPartyNif": "506149811",
+        "otherPartyName": "Município de Montalegre",
+        "object": "Aquisição de serviços de som, imagem e iluminação para eventos"
+      },
+      {
+        "id": 7983203,
+        "date": "2021-10-15",
+        "procedureType": "Consulta Prévia",
+        "valueEUR": 11995,
+        "otherPartyNif": "506149811",
+        "otherPartyName": "Município de Montalegre",
+        "object": "Aquisição de estruturas e sistemas de áudio e de vídeo para o evento Mundial de Rallycross"
+      },
+      {
+        "id": 6746562,
+        "date": "2020-07-07",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 8500,
+        "otherPartyNif": "506149811",
+        "otherPartyName": "Município de Montalegre",
+        "object": "Aquisição de serviços de recolha de conteúdos com drone para promoção do território"
+      },
+      {
+        "id": 9139091,
+        "date": "2022-03-22",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 5400,
+        "otherPartyNif": "505406403",
+        "otherPartyName": "Associação dos Produtores de Fumeiro da Terra Fria Barrosã",
+        "object": "Contratação de Especialista para o Corte de Presunto"
+      }
+    ],
+    "buyerTop": [],
+    "competitorTop": [],
+    "supplierNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "buyerNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "amendments": {
+      "amendedContractCount": 1,
+      "amendmentDeltaEUR": 12000
+    },
+    "discounts": {
+      "withAnuncioCount": 0,
+      "meanDiscountPct": null
+    },
+    "distinctBuyers": 2,
+    "distinctSuppliers": 0,
+    "topBuyers": [
+      {
+        "nif": "506149811",
+        "name": "Município de Montalegre",
+        "count": 3,
+        "valueEUR": 87995
+      },
+      {
+        "nif": "505406403",
+        "name": "Associação dos Produtores de Fumeiro da Terra Fria Barrosã",
+        "count": 1,
+        "valueEUR": 5400
+      }
+    ],
+    "topSuppliers": []
+  }
+}

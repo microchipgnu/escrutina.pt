@@ -1,0 +1,137 @@
+{
+  "schemaVersion": 1,
+  "nif": "507183169",
+  "canonicalName": "Freguesia do Parâmio",
+  "declaredNames": [
+    "JUNTA FREGUESIA PARAMIO"
+  ],
+  "country": {
+    "name": "Portugal",
+    "code": "PT"
+  },
+  "lifetime": {
+    "totalContracts": 3,
+    "supplierCount": 0,
+    "supplierTotalEUR": 0,
+    "buyerCount": 3,
+    "buyerTotalEUR": 82795
+  },
+  "politicians": [
+    {
+      "holderId": 1650,
+      "name": "Carlos Joaquim Pires Fernandes",
+      "tier": "B",
+      "kinds": [
+        "activity"
+      ],
+      "roles": [
+        "PRESIDENTE JUNTA"
+      ],
+      "ongoing": true,
+      "exposure": null
+    }
+  ],
+  "activity": {
+    "perYear": [
+      {
+        "year": 2012,
+        "supplier": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "buyer": {
+          "count": 1,
+          "valueEUR": 20580
+        },
+        "competitorCount": 0
+      },
+      {
+        "year": 2013,
+        "supplier": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "buyer": {
+          "count": 1,
+          "valueEUR": 11215
+        },
+        "competitorCount": 0
+      },
+      {
+        "year": 2024,
+        "supplier": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "buyer": {
+          "count": 1,
+          "valueEUR": 51000
+        },
+        "competitorCount": 0
+      }
+    ],
+    "byProcedureType": {},
+    "supplierTop": [],
+    "buyerTop": [
+      {
+        "id": 10985392,
+        "date": "2024-01-02",
+        "procedureType": "Consulta Prévia",
+        "valueEUR": 51000,
+        "otherPartyNif": "513643222",
+        "otherPartyName": "Paulo Martins Vaz , Lda",
+        "object": "Ampliação de Edificio da Sede de Junta de Freguesia"
+      },
+      {
+        "id": 780922,
+        "date": "2012-10-02",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 20580,
+        "otherPartyNif": "506461181",
+        "otherPartyName": "Horácio Crisostomo, Unipessoal, Lda",
+        "object": "Requalificação do largo de Maçãs."
+      },
+      {
+        "id": 780894,
+        "date": "2013-04-15",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 11215,
+        "object": "Requalificação da zona envolvente à escola na aldeia de Zeive"
+      }
+    ],
+    "competitorTop": [],
+    "supplierNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "buyerNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "amendments": {
+      "amendedContractCount": 0,
+      "amendmentDeltaEUR": 0
+    },
+    "discounts": {
+      "withAnuncioCount": 0,
+      "meanDiscountPct": null
+    },
+    "distinctBuyers": 0,
+    "distinctSuppliers": 2,
+    "topBuyers": [],
+    "topSuppliers": [
+      {
+        "nif": "513643222",
+        "name": "Paulo Martins Vaz , Lda",
+        "count": 1,
+        "valueEUR": 51000
+      },
+      {
+        "nif": "506461181",
+        "name": "Horácio Crisostomo, Unipessoal, Lda",
+        "count": 1,
+        "valueEUR": 20580
+      }
+    ]
+  }
+}

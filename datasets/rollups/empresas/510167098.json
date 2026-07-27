@@ -1,0 +1,177 @@
+{
+  "schemaVersion": 1,
+  "nif": "510167098",
+  "canonicalName": "Unidade de Saúde da Ilha das Flores",
+  "declaredNames": [
+    "Unidade de Saúde da Ilha das Flores"
+  ],
+  "country": {
+    "name": "Portugal",
+    "code": "PT"
+  },
+  "lifetime": {
+    "totalContracts": 5,
+    "supplierCount": 0,
+    "supplierTotalEUR": 0,
+    "buyerCount": 5,
+    "buyerTotalEUR": 920242.98
+  },
+  "politicians": [
+    {
+      "holderId": 7249,
+      "name": "Carla Sofia Almeida Reis",
+      "tier": "B",
+      "kinds": [
+        "activity"
+      ],
+      "roles": [
+        "Vogal Executiva"
+      ],
+      "ongoing": true,
+      "exposure": null
+    }
+  ],
+  "activity": {
+    "perYear": [
+      {
+        "year": 2021,
+        "supplier": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "buyer": {
+          "count": 1,
+          "valueEUR": 122142.98
+        },
+        "competitorCount": 0
+      },
+      {
+        "year": 2025,
+        "supplier": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "buyer": {
+          "count": 1,
+          "valueEUR": 449800
+        },
+        "competitorCount": 0
+      },
+      {
+        "year": 2026,
+        "supplier": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "buyer": {
+          "count": 3,
+          "valueEUR": 348300
+        },
+        "competitorCount": 0
+      }
+    ],
+    "byProcedureType": {},
+    "supplierTop": [],
+    "buyerTop": [
+      {
+        "id": 11258151,
+        "date": "2025-02-24",
+        "procedureType": "Concurso público",
+        "valueEUR": 449800,
+        "discountPct": 0.0004,
+        "otherPartyNif": "507925173",
+        "otherPartyName": "SIEMENS HEALTHCARE, UNIPESSOAL, LDA.",
+        "object": "FORNECIMENTO, INSTALAÇÃO E MANUTENÇÃO DE EQUIPAMENTO DETOMOGRAFIA COMPUTORIZADA PARA A UNIDADE DE SAÚDE DE ILHADAS FLORES, NO ÂMBITO DO PLAN"
+      },
+      {
+        "id": 14413020,
+        "date": "2026-03-30",
+        "procedureType": "Concurso público",
+        "valueEUR": 224300,
+        "discountPct": 0.0319,
+        "otherPartyNif": "501605770",
+        "otherPartyName": "Micromil - Sistemas Médicos e Industriais, Lda.",
+        "object": "CONCURSO PÚBLICO PARA FORNECIMENTO, INSTALAÇÃO E MANUTENÇÃO DE EQUIPAMENTO DE RAIO‑X PARA A UNIDADE DE SAÚDE DA ILHA DAS FLORES - NO ÂMBITO "
+      },
+      {
+        "id": 7652657,
+        "date": "2021-04-13",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 122142.98,
+        "otherPartyNif": "510866123",
+        "otherPartyName": "TREPA Construção Civil, Lda",
+        "object": "IMPLEMENTAÇÃO DE MEDIDAS DE SEGURANÇA CONTRA INCÊNDIOS NO CENTRO DE SAÚDE DE SANTA CRUZ DAS FLORES"
+      },
+      {
+        "id": 14266448,
+        "date": "2026-03-17",
+        "procedureType": "Ao abrigo de acordo-quadro (art.º 258.º)",
+        "valueEUR": 105000,
+        "otherPartyNif": "513672273",
+        "otherPartyName": "Onda Predileta Lda.",
+        "object": "Ajuste Direto ao abrigo de acordo quadro para aluguer operacional e aquisição direta de 3 viaturas elétricas para prestação de cuidados de s"
+      },
+      {
+        "id": 14912819,
+        "date": "2026-05-18",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 19000,
+        "otherPartyNif": "500196494",
+        "otherPartyName": "Montellano Lda",
+        "object": "Aquisição de Uma Cadeira de Dentista no Âmbito do PRR"
+      }
+    ],
+    "competitorTop": [],
+    "supplierNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "buyerNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "amendments": {
+      "amendedContractCount": 0,
+      "amendmentDeltaEUR": 0
+    },
+    "discounts": {
+      "withAnuncioCount": 0,
+      "meanDiscountPct": null
+    },
+    "distinctBuyers": 0,
+    "distinctSuppliers": 5,
+    "topBuyers": [],
+    "topSuppliers": [
+      {
+        "nif": "507925173",
+        "name": "SIEMENS HEALTHCARE, UNIPESSOAL, LDA.",
+        "count": 1,
+        "valueEUR": 449800
+      },
+      {
+        "nif": "501605770",
+        "name": "Micromil - Sistemas Médicos e Industriais, Lda.",
+        "count": 1,
+        "valueEUR": 224300
+      },
+      {
+        "nif": "510866123",
+        "name": "TREPA Construção Civil, Lda",
+        "count": 1,
+        "valueEUR": 122142.98
+      },
+      {
+        "nif": "513672273",
+        "name": "Onda Predileta Lda.",
+        "count": 1,
+        "valueEUR": 105000
+      },
+      {
+        "nif": "500196494",
+        "name": "Montellano Lda",
+        "count": 1,
+        "valueEUR": 19000
+      }
+    ]
+  }
+}

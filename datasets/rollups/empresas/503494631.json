@@ -1,0 +1,109 @@
+{
+  "schemaVersion": 1,
+  "nif": "503494631",
+  "canonicalName": "Agência de Desenvolvimento Integrado de Lordelo do Ouro",
+  "declaredNames": [
+    "ADILO"
+  ],
+  "country": {
+    "name": "Portugal",
+    "code": "PT"
+  },
+  "lifetime": {
+    "totalContracts": 3,
+    "supplierCount": 0,
+    "supplierTotalEUR": 0,
+    "buyerCount": 3,
+    "buyerTotalEUR": 42544.34
+  },
+  "politicians": [
+    {
+      "holderId": 7735,
+      "name": "Luís Miguel Bonifácio Osório",
+      "tier": "C",
+      "kinds": [
+        "activity"
+      ],
+      "roles": [
+        "Direção"
+      ],
+      "ongoing": true,
+      "exposure": null
+    }
+  ],
+  "activity": {
+    "perYear": [
+      {
+        "year": 2016,
+        "supplier": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "buyer": {
+          "count": 1,
+          "valueEUR": 9100
+        },
+        "competitorCount": 0
+      },
+      {
+        "year": 2022,
+        "supplier": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "buyer": {
+          "count": 1,
+          "valueEUR": 15853.66
+        },
+        "competitorCount": 0
+      }
+    ],
+    "byProcedureType": {},
+    "supplierTop": [],
+    "buyerTop": [
+      {
+        "id": 10471075,
+        "procedureType": "Ajuste direto simplificado ao abrigo da Lei n.º 30/2021, de 21.05",
+        "valueEUR": 15853.66,
+        "otherPartyNif": "501082522",
+        "otherPartyName": "Universidade Católica Portuguesa- Centro Regional Do Porto",
+        "object": "Realização de estudo de diagnóstico social da parte ocidental do Porto."
+      },
+      {
+        "id": 3097374,
+        "date": "2016-05-02",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 9100,
+        "object": "Aluguer de 10 computadores por 28 meses no âmbito do Contrato Local de Desenvolvimento Social de Lordelo do Ouro - CLDS 3G"
+      }
+    ],
+    "competitorTop": [],
+    "supplierNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "buyerNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "amendments": {
+      "amendedContractCount": 0,
+      "amendmentDeltaEUR": 0
+    },
+    "discounts": {
+      "withAnuncioCount": 0,
+      "meanDiscountPct": null
+    },
+    "distinctBuyers": 0,
+    "distinctSuppliers": 1,
+    "topBuyers": [],
+    "topSuppliers": [
+      {
+        "nif": "501082522",
+        "name": "Universidade Católica Portuguesa- Centro Regional Do Porto",
+        "count": 1,
+        "valueEUR": 15853.66
+      }
+    ]
+  }
+}

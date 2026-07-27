@@ -1,0 +1,145 @@
+{
+  "schemaVersion": 1,
+  "nif": "513913394",
+  "canonicalName": "Associação Geopark Estrela",
+  "declaredNames": [
+    "Associação Geopark Estrela",
+    "Geopark Estrela"
+  ],
+  "country": {
+    "name": "Portugal",
+    "code": "PT"
+  },
+  "lifetime": {
+    "totalContracts": 2,
+    "supplierCount": 2,
+    "supplierTotalEUR": 42000,
+    "buyerCount": 0,
+    "buyerTotalEUR": 0
+  },
+  "politicians": [
+    {
+      "holderId": 8234,
+      "name": "João Carlos Correia Leitão",
+      "tier": "C",
+      "kinds": [
+        "activity"
+      ],
+      "roles": [
+        "Membro da Direção"
+      ],
+      "ongoing": true,
+      "exposure": {
+        "contractCount": 2,
+        "totalValueEUR": 42000,
+        "ajusteDiretoCount": 1,
+        "ajusteDiretoValueEUR": 16000,
+        "distinctBuyers": 2,
+        "firstYear": 2018,
+        "lastYear": 2018
+      }
+    },
+    {
+      "holderId": 9758,
+      "name": "José Nuno Ribeiro Saraiva Silva Santos",
+      "tier": "C",
+      "kinds": [
+        "activity"
+      ],
+      "roles": [
+        "Tesoureiro"
+      ],
+      "ongoing": true,
+      "exposure": {
+        "contractCount": 2,
+        "totalValueEUR": 42000,
+        "ajusteDiretoCount": 1,
+        "ajusteDiretoValueEUR": 16000,
+        "distinctBuyers": 2,
+        "firstYear": 2018,
+        "lastYear": 2018
+      }
+    }
+  ],
+  "activity": {
+    "perYear": [
+      {
+        "year": 2018,
+        "supplier": {
+          "count": 2,
+          "valueEUR": 42000
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
+      }
+    ],
+    "byProcedureType": {
+      "Consulta Prévia": {
+        "count": 1,
+        "valueEUR": 26000
+      },
+      "Ajuste Direto Regime Geral": {
+        "count": 1,
+        "valueEUR": 16000
+      }
+    },
+    "supplierTop": [
+      {
+        "id": 4558211,
+        "date": "2018-06-11",
+        "procedureType": "Consulta Prévia",
+        "valueEUR": 26000,
+        "otherPartyNif": "513025766",
+        "otherPartyName": "Comunidade Intermunicipal das Beiras e Serra da Estrela",
+        "object": "Consulta Prévia - Consulta “Aquisição de serviços especializados para maquetagem e produção de conteúdos para os suportes comunicacionais da"
+      },
+      {
+        "id": 4839234,
+        "date": "2018-09-18",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 16000,
+        "otherPartyNif": "506510476",
+        "otherPartyName": "Município de Gouveia",
+        "object": "Aquisição de Serviços para Organização do Observaestrela 2018"
+      }
+    ],
+    "buyerTop": [],
+    "competitorTop": [],
+    "supplierNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "buyerNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "amendments": {
+      "amendedContractCount": 0,
+      "amendmentDeltaEUR": 0
+    },
+    "discounts": {
+      "withAnuncioCount": 0,
+      "meanDiscountPct": null
+    },
+    "distinctBuyers": 2,
+    "distinctSuppliers": 0,
+    "topBuyers": [
+      {
+        "nif": "513025766",
+        "name": "Comunidade Intermunicipal das Beiras e Serra da Estrela",
+        "count": 1,
+        "valueEUR": 26000
+      },
+      {
+        "nif": "506510476",
+        "name": "Município de Gouveia",
+        "count": 1,
+        "valueEUR": 16000
+      }
+    ],
+    "topSuppliers": []
+  }
+}

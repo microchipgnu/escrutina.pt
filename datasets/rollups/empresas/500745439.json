@@ -1,0 +1,155 @@
+{
+  "schemaVersion": 1,
+  "nif": "500745439",
+  "canonicalName": "Caixa de Previdência dos Advogados e Solicitadores",
+  "declaredNames": [
+    "CPAS - Caixa de Previdência dos Advogados e Solicitadores",
+    "Caixa de Previdência dos Advogados e Solicitadores"
+  ],
+  "country": {
+    "name": "Portugal",
+    "code": "PT"
+  },
+  "lifetime": {
+    "totalContracts": 2,
+    "supplierCount": 1,
+    "supplierTotalEUR": 14221.44,
+    "buyerCount": 1,
+    "buyerTotalEUR": 18400
+  },
+  "politicians": [
+    {
+      "holderId": 7837,
+      "name": "Hernâni Pombas Caniço",
+      "tier": "C",
+      "kinds": [
+        "activity"
+      ],
+      "roles": [
+        "Médico"
+      ],
+      "ongoing": true,
+      "exposure": {
+        "contractCount": 1,
+        "totalValueEUR": 14221.44,
+        "ajusteDiretoCount": 0,
+        "ajusteDiretoValueEUR": 0,
+        "distinctBuyers": 1,
+        "firstYear": 2026,
+        "lastYear": 2026
+      }
+    },
+    {
+      "holderId": 10719,
+      "name": "Sónia Cristina Morais Machado",
+      "tier": "C",
+      "kinds": [
+        "activity"
+      ],
+      "roles": [
+        "Secretária de Direção"
+      ],
+      "ongoing": true,
+      "exposure": {
+        "contractCount": 1,
+        "totalValueEUR": 14221.44,
+        "ajusteDiretoCount": 0,
+        "ajusteDiretoValueEUR": 0,
+        "distinctBuyers": 1,
+        "firstYear": 2026,
+        "lastYear": 2026
+      }
+    }
+  ],
+  "activity": {
+    "perYear": [
+      {
+        "year": 2025,
+        "supplier": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "buyer": {
+          "count": 1,
+          "valueEUR": 18400
+        },
+        "competitorCount": 0
+      },
+      {
+        "year": 2026,
+        "supplier": {
+          "count": 1,
+          "valueEUR": 14221.44
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
+      }
+    ],
+    "byProcedureType": {
+      "Contratação excluída II": {
+        "count": 1,
+        "valueEUR": 14221.44
+      }
+    },
+    "supplierTop": [
+      {
+        "id": 13237879,
+        "date": "2026-02-09",
+        "procedureType": "Contratação excluída II",
+        "valueEUR": 14221.44,
+        "otherPartyNif": "508481287",
+        "otherPartyName": "Unidade Local de Saúde de Santa Maria, EPE",
+        "object": "Quotização da Caixa de Previdência dos Advogados relativas ao ano de 2026, referentes às advogadas em exercício de funções no Gabinete Juríd"
+      }
+    ],
+    "buyerTop": [
+      {
+        "id": 11978823,
+        "date": "2025-11-11",
+        "procedureType": "Consulta Prévia",
+        "valueEUR": 18400,
+        "otherPartyNif": "505002892",
+        "otherPartyName": "INOV - Instituto de Engenharia de Sistemas e Computadores Inovação",
+        "object": "AC-CPAS/OSAE/OA/2025/02_Contratação conjunta da prestação de serviços de auditoria no âmbito do processo de votação eletrónica para eleição "
+      }
+    ],
+    "competitorTop": [],
+    "supplierNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "buyerNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "amendments": {
+      "amendedContractCount": 0,
+      "amendmentDeltaEUR": 0
+    },
+    "discounts": {
+      "withAnuncioCount": 0,
+      "meanDiscountPct": null
+    },
+    "distinctBuyers": 1,
+    "distinctSuppliers": 1,
+    "topBuyers": [
+      {
+        "nif": "508481287",
+        "name": "Unidade Local de Saúde de Santa Maria, EPE",
+        "count": 1,
+        "valueEUR": 14221.44
+      }
+    ],
+    "topSuppliers": [
+      {
+        "nif": "505002892",
+        "name": "INOV - Instituto de Engenharia de Sistemas e Computadores Inovação",
+        "count": 1,
+        "valueEUR": 18400
+      }
+    ]
+  }
+}

@@ -1,0 +1,126 @@
+{
+  "schemaVersion": 1,
+  "nif": "508671418",
+  "canonicalName": "BWIZER, LDA.",
+  "declaredNames": [
+    "Bwizer Lda."
+  ],
+  "country": {
+    "name": "Portugal",
+    "code": "PT"
+  },
+  "lifetime": {
+    "totalContracts": 1,
+    "supplierCount": 1,
+    "supplierTotalEUR": 682.92,
+    "buyerCount": 0,
+    "buyerTotalEUR": 0
+  },
+  "politicians": [
+    {
+      "holderId": 4888,
+      "name": "José António da Silva Vidrago",
+      "tier": "A",
+      "kinds": [
+        "activity",
+        "other_activity",
+        "shareholding"
+      ],
+      "roles": [
+        "Consultor",
+        "Consultoria"
+      ],
+      "ongoing": true,
+      "exposure": {
+        "contractCount": 1,
+        "totalValueEUR": 682.92,
+        "ajusteDiretoCount": 0,
+        "ajusteDiretoValueEUR": 0,
+        "distinctBuyers": 1,
+        "firstYear": 2020,
+        "lastYear": 2020
+      }
+    }
+  ],
+  "activity": {
+    "perYear": [
+      {
+        "year": 2020,
+        "supplier": {
+          "count": 1,
+          "valueEUR": 682.92
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 2
+      }
+    ],
+    "byProcedureType": {
+      "Consulta Prévia": {
+        "count": 1,
+        "valueEUR": 682.92
+      }
+    },
+    "supplierTop": [
+      {
+        "id": 7322066,
+        "date": "2020-12-01",
+        "procedureType": "Consulta Prévia",
+        "valueEUR": 682.92,
+        "otherPartyNif": "503606251",
+        "otherPartyName": "Instituto Politécnico do Porto",
+        "object": "Aquisição de serviço de formadores no âmbito da realização de seminários temáticos específicos na Escola Superior de Saúde do Politécnico do"
+      }
+    ],
+    "buyerTop": [],
+    "competitorTop": [
+      {
+        "id": 7322068,
+        "date": "2020-12-01",
+        "procedureType": "Consulta Prévia",
+        "valueEUR": 682.92,
+        "otherPartyNif": "503606251",
+        "otherPartyName": "Instituto Politécnico do Porto",
+        "object": "Aquisição de serviço de formadores no âmbito da realização de seminários temáticos específicos na Escola Superior de Saúde do Politécnico do"
+      },
+      {
+        "id": 7322069,
+        "date": "2020-12-01",
+        "procedureType": "Consulta Prévia",
+        "valueEUR": 682.92,
+        "otherPartyNif": "503606251",
+        "otherPartyName": "Instituto Politécnico do Porto",
+        "object": "Aquisição de serviço de formadores no âmbito da realização de seminários temáticos específicos na Escola Superior de Saúde do Politécnico do"
+      }
+    ],
+    "supplierNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "buyerNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "amendments": {
+      "amendedContractCount": 0,
+      "amendmentDeltaEUR": 0
+    },
+    "discounts": {
+      "withAnuncioCount": 0,
+      "meanDiscountPct": null
+    },
+    "distinctBuyers": 1,
+    "distinctSuppliers": 0,
+    "topBuyers": [
+      {
+        "nif": "503606251",
+        "name": "Instituto Politécnico do Porto",
+        "count": 1,
+        "valueEUR": 682.92
+      }
+    ],
+    "topSuppliers": []
+  }
+}

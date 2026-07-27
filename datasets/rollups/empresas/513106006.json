@@ -1,0 +1,123 @@
+{
+  "schemaVersion": 1,
+  "nif": "513106006",
+  "canonicalName": "Consort 4B Lda",
+  "declaredNames": [
+    "Consort4B Lda"
+  ],
+  "country": {
+    "name": "Portugal",
+    "code": "PT"
+  },
+  "lifetime": {
+    "totalContracts": 2,
+    "supplierCount": 2,
+    "supplierTotalEUR": 16884.75,
+    "buyerCount": 0,
+    "buyerTotalEUR": 0
+  },
+  "politicians": [
+    {
+      "holderId": 1855,
+      "name": "Flávio Gomes Borges Tiago",
+      "tier": "A",
+      "kinds": [
+        "shareholding"
+      ],
+      "roles": [],
+      "ongoing": true,
+      "exposure": {
+        "contractCount": 2,
+        "totalValueEUR": 16884.75,
+        "ajusteDiretoCount": 2,
+        "ajusteDiretoValueEUR": 16884.75,
+        "distinctBuyers": 1,
+        "firstYear": 2015,
+        "lastYear": 2016
+      }
+    }
+  ],
+  "activity": {
+    "perYear": [
+      {
+        "year": 2015,
+        "supplier": {
+          "count": 1,
+          "valueEUR": 5084.75
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
+      },
+      {
+        "year": 2016,
+        "supplier": {
+          "count": 1,
+          "valueEUR": 11800
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
+      }
+    ],
+    "byProcedureType": {
+      "Ajuste Direto Regime Geral": {
+        "count": 2,
+        "valueEUR": 16884.75
+      }
+    },
+    "supplierTop": [
+      {
+        "id": 2284538,
+        "date": "2016-06-27",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 11800,
+        "otherPartyNif": "512074410",
+        "otherPartyName": "Município de Lagoa (Açores)",
+        "object": "Ajuste direto \"Prestação de serviços de assessoria técnica no âmbito das smartcities - 2.ª fase\""
+      },
+      {
+        "id": 1730690,
+        "date": "2015-10-07",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 5084.75,
+        "otherPartyNif": "512074410",
+        "otherPartyName": "Município de Lagoa (Açores)",
+        "object": "Ajuste direto \"Prestação de serviços de assessoria técnica\""
+      }
+    ],
+    "buyerTop": [],
+    "competitorTop": [],
+    "supplierNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "buyerNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "amendments": {
+      "amendedContractCount": 0,
+      "amendmentDeltaEUR": 0
+    },
+    "discounts": {
+      "withAnuncioCount": 0,
+      "meanDiscountPct": null
+    },
+    "distinctBuyers": 1,
+    "distinctSuppliers": 0,
+    "topBuyers": [
+      {
+        "nif": "512074410",
+        "name": "Município de Lagoa (Açores)",
+        "count": 2,
+        "valueEUR": 16884.75
+      }
+    ],
+    "topSuppliers": []
+  }
+}

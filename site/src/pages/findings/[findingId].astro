@@ -1,11 +1,15 @@
 ---
 import Base from "../../layouts/Base.astro";
+import Badge from "../../components/Badge.astro";
+import HashPill from "../../components/HashPill.astro";
+import StatPanel from "../../components/StatPanel.astro";
 import {
   listFindings,
   getFinding,
   formatEUR,
   formatDate,
 } from "../../lib/data";
+import { badgeForProcedure, shortProcedure } from "../../lib/ui";
 
 export const prerender = true;
 
@@ -23,10 +27,9 @@ if (!f) throw new Error(`Finding not found: ${findingId}`);
 <Base
   title={f.editorial?.title ?? f.editorial?.headline ?? f.title}
   description={f.editorial?.lede ?? f.summary}
-  narrow={true}
   ogImage={`/og/${f.findingId}.png`}
 >
-  <a href="/findings" class="backlink">← casos</a>
+  <a href="/findings" class="backlink">casos / {f.findingId}</a>
 
   {f.parliamentary?.matched && (
     <div style="margin-bottom:1.25rem;">
@@ -43,11 +46,18 @@ if (!f) throw new Error(`Finding not found: ${findingId}`);
         <dl class="entity-strip">
           <div>
             <dt>Titular</dt>
-            <dd>{f.politico.name}</dd>
+            <dd>
+              <a href={`/politicos/${f.politico.holderId}`}>{f.politico.name}</a>
+            </dd>
           </div>
           <div>
             <dt>Empresa</dt>
-            <dd>{f.company.declaredNames[0] ?? f.company.nif}</dd>
+            <dd style="display:flex; align-items:center; gap:0.5rem; flex-wrap:wrap;">
+              <a href={`/empresas/${f.company.nif}`}>
+                {f.company.declaredNames[0] ?? f.company.nif}
+              </a>
+              <HashPill value={f.company.nif} href={`/empresas/${f.company.nif}`} />
+            </dd>
           </div>
         </dl>
 
@@ -75,21 +85,14 @@ if (!f) throw new Error(`Finding not found: ${findingId}`);
 
       <section data-reveal>
         <p class="eyebrow">Números essenciais</p>
-        <div class="bento" style="grid-template-columns: repeat(2, 1fr);">
-          {f.editorial.keyFacts.map((kf: any) => (
-            <div class="card" data-reveal>
-              <div>
-                <div class="stat" style="font-size:1.75rem;">{kf.value}</div>
-                <div class="stat-label">{kf.label}</div>
-              </div>
-              {kf.note && (
-                <p class="tiny muted" style="margin:0; line-height:1.4;">
-                  {kf.note}
-                </p>
-              )}
-            </div>
-          ))}
-        </div>
+        <StatPanel
+          columns={2}
+          items={f.editorial.keyFacts.map((kf: any) => ({
+            label: kf.label,
+            value: kf.value,
+            note: kf.note ?? undefined,
+          }))}
+        />
       </section>
 
       <section data-reveal>
@@ -166,29 +169,38 @@ if (!f) throw new Error(`Finding not found: ${findingId}`);
               return (
                 <div class="card" data-reveal style="padding: 1rem 1.25rem;">
                   <div style="display: flex; justify-content: space-between; align-items: baseline; gap: 1rem; flex-wrap: wrap;">
-                    <div>
-                      <div class="mono tiny muted" style="letter-spacing:0.06em;">
-                        {formatDate(contract.signingDate)} · {contract.procedureType}
-                      </div>
-                      <div style="font-family: var(--font-serif); font-size: 1.1rem; letter-spacing:-0.015em; color: var(--fg); margin-top: 0.2rem;">
-                        {contract.buyerName}
-                      </div>
+                    <div style="display:flex; align-items:center; gap:0.6rem; flex-wrap:wrap;">
+                      <span class="mono tiny muted" style="letter-spacing:0.06em;">
+                        {formatDate(contract.signingDate)}
+                      </span>
+                      <Badge
+                        variant={badgeForProcedure(contract.procedureType)}
+                        label={shortProcedure(contract.procedureType)}
+                        title={contract.procedureType}
+                      />
                     </div>
                     <span class="mono" style="font-weight:500;">
                       {contract.contractValue !== null ? formatEUR(contract.contractValue) : "—"}
                     </span>
                   </div>
+                  <div style="font-weight: 600; font-size: 1rem; letter-spacing:-0.01em; color: var(--fg); margin-top: 0.35rem;">
+                    {contract.buyerName}
+                  </div>
                   <p class="small" style="margin: 0.6rem 0 0.4rem; color: var(--fg-body);">
                     {contract.object}
                   </p>
                   <p class="small" style="margin: 0.6rem 0 0; color: var(--fg);">
-                    <strong style="font-family: var(--font-sans); font-weight: 600;">Nota:</strong>{" "}
+                    <strong style="font-weight: 600;">Nota:</strong>{" "}
                     {nc.annotation}
                   </p>
-                  <p class="tiny" style="margin: 0.5rem 0 0;">
-                    <a href={contract.baseUrl} rel="external" class="mono" style="letter-spacing: 0.04em;">
-                      ficha BASE #{contract.contractId} ↗
-                    </a>
+                  <p class="tiny" style="margin: 0.6rem 0 0;">
+                    <HashPill
+                      value={contract.contractId}
+                      label={`ficha BASE #${contract.contractId}`}
+                      href={contract.baseUrl}
+                      external
+                      copy={false}
+                    />
                   </p>
                 </div>
               );
@@ -228,9 +240,9 @@ if (!f) throw new Error(`Finding not found: ${findingId}`);
   )}
 
   <h2 data-reveal>Fontes</h2>
-  <ul>
+  <ul class="mono small" style="line-height: 1.9; overflow-wrap: anywhere;">
     {f.sources.map((s: string) => (
-      <li><a href={s} rel="external">{s}</a></li>
+      <li><a href={s} rel="external" class="subtle-link">{s} ↗</a></li>
     ))}
   </ul>
 

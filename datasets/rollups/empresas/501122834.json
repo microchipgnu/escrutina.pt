@@ -1,0 +1,92 @@
+{
+  "schemaVersion": 1,
+  "nif": "501122834",
+  "canonicalName": "Futebol Clube do Porto",
+  "declaredNames": [
+    "Futebol Clube do Porto"
+  ],
+  "country": {
+    "name": "Portugal",
+    "code": "PT"
+  },
+  "lifetime": {
+    "totalContracts": 3,
+    "supplierCount": 2,
+    "supplierTotalEUR": 120000,
+    "buyerCount": 1,
+    "buyerTotalEUR": 2297886.29
+  },
+  "politicians": [
+    {
+      "holderId": 5003,
+      "name": "Manuel Francisco Pizarro de Sampaio e Castro",
+      "tier": "C",
+      "kinds": [
+        "activity"
+      ],
+      "roles": [
+        "Membro Conselho Superior"
+      ],
+      "ongoing": true,
+      "exposure": null
+    }
+  ],
+  "activity": {
+    "perYear": [
+      {
+        "year": 2015,
+        "supplier": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "buyer": {
+          "count": 1,
+          "valueEUR": 2297886.29
+        },
+        "competitorCount": 0
+      }
+    ],
+    "byProcedureType": {},
+    "supplierTop": [],
+    "buyerTop": [
+      {
+        "id": 1360603,
+        "date": "2015-01-22",
+        "procedureType": "Concurso público",
+        "valueEUR": 2297886.29,
+        "discountPct": 0.03,
+        "otherPartyNif": "502057246",
+        "otherPartyName": "António da Silva Campos, S.A.",
+        "object": "Remodelação e Cobertura da Piscina Municipal de Campamhã"
+      }
+    ],
+    "competitorTop": [],
+    "supplierNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "buyerNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "amendments": {
+      "amendedContractCount": 0,
+      "amendmentDeltaEUR": 0
+    },
+    "discounts": {
+      "withAnuncioCount": 0,
+      "meanDiscountPct": null
+    },
+    "distinctBuyers": 0,
+    "distinctSuppliers": 1,
+    "topBuyers": [],
+    "topSuppliers": [
+      {
+        "nif": "502057246",
+        "name": "António da Silva Campos, S.A.",
+        "count": 1,
+        "valueEUR": 2297886.29
+      }
+    ]
+  }
+}

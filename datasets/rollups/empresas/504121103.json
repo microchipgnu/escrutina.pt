@@ -1,0 +1,137 @@
+{
+  "schemaVersion": 1,
+  "nif": "504121103",
+  "canonicalName": "Carpilux - Industria de Carpintaria, Lda.",
+  "declaredNames": [
+    "Carpilux - Indústria de Carpintarias, Lda.",
+    "Carpilux- Indústria de Carpintaria, Lda"
+  ],
+  "country": {
+    "name": "Portugal",
+    "code": "PT"
+  },
+  "lifetime": {
+    "totalContracts": 2,
+    "supplierCount": 2,
+    "supplierTotalEUR": 73402.68,
+    "buyerCount": 0,
+    "buyerTotalEUR": 0
+  },
+  "politicians": [
+    {
+      "holderId": 9924,
+      "name": "Serafim António Louraço da Silva",
+      "tier": "A",
+      "kinds": [
+        "activity",
+        "shareholding"
+      ],
+      "roles": [
+        "Gerente"
+      ],
+      "ongoing": true,
+      "exposure": {
+        "contractCount": 2,
+        "totalValueEUR": 73402.68,
+        "ajusteDiretoCount": 1,
+        "ajusteDiretoValueEUR": 17990,
+        "distinctBuyers": 2,
+        "firstYear": 2018,
+        "lastYear": 2024
+      }
+    }
+  ],
+  "activity": {
+    "perYear": [
+      {
+        "year": 2018,
+        "supplier": {
+          "count": 1,
+          "valueEUR": 17990
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
+      },
+      {
+        "year": 2024,
+        "supplier": {
+          "count": 1,
+          "valueEUR": 55412.68
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
+      }
+    ],
+    "byProcedureType": {
+      "Consulta Prévia": {
+        "count": 1,
+        "valueEUR": 55412.68
+      },
+      "Ajuste Direto Regime Geral": {
+        "count": 1,
+        "valueEUR": 17990
+      }
+    },
+    "supplierTop": [
+      {
+        "id": 11088357,
+        "date": "2024-10-17",
+        "procedureType": "Consulta Prévia",
+        "valueEUR": 55412.68,
+        "otherPartyNif": "503956546",
+        "otherPartyName": "Município de Borba",
+        "object": "“Substituição de caixilharias do Cineteatro”"
+      },
+      {
+        "id": 5013910,
+        "date": "2018-11-26",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 17990,
+        "otherPartyNif": "500122237",
+        "otherPartyName": "Fundação INATEL",
+        "object": "Substituição de caixilharia exterior no edifício da Fundação INATEL, em Évora"
+      }
+    ],
+    "buyerTop": [],
+    "competitorTop": [],
+    "supplierNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "buyerNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "amendments": {
+      "amendedContractCount": 0,
+      "amendmentDeltaEUR": 0
+    },
+    "discounts": {
+      "withAnuncioCount": 0,
+      "meanDiscountPct": null
+    },
+    "distinctBuyers": 2,
+    "distinctSuppliers": 0,
+    "topBuyers": [
+      {
+        "nif": "503956546",
+        "name": "Município de Borba",
+        "count": 1,
+        "valueEUR": 55412.68
+      },
+      {
+        "nif": "500122237",
+        "name": "Fundação INATEL",
+        "count": 1,
+        "valueEUR": 17990
+      }
+    ],
+    "topSuppliers": []
+  }
+}

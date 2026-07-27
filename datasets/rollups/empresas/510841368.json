@@ -1,0 +1,122 @@
+{
+  "schemaVersion": 1,
+  "nif": "510841368",
+  "canonicalName": "União das Freguesias do Vade",
+  "declaredNames": [
+    "Autarquia",
+    "Junta de Freguesia da União de Freguesias do Vade"
+  ],
+  "country": {
+    "name": "Portugal",
+    "code": "PT"
+  },
+  "lifetime": {
+    "totalContracts": 2,
+    "supplierCount": 0,
+    "supplierTotalEUR": 0,
+    "buyerCount": 2,
+    "buyerTotalEUR": 183284.49
+  },
+  "politicians": [
+    {
+      "holderId": 5295,
+      "name": "Carlos Manuel de Brito Cação",
+      "tier": "B",
+      "kinds": [
+        "activity",
+        "support"
+      ],
+      "roles": [
+        "Compensação",
+        "Presidente"
+      ],
+      "ongoing": true,
+      "exposure": null
+    }
+  ],
+  "activity": {
+    "perYear": [
+      {
+        "year": 2025,
+        "supplier": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "buyer": {
+          "count": 1,
+          "valueEUR": 74811
+        },
+        "competitorCount": 0
+      },
+      {
+        "year": 2026,
+        "supplier": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "buyer": {
+          "count": 1,
+          "valueEUR": 108473.49
+        },
+        "competitorCount": 0
+      }
+    ],
+    "byProcedureType": {},
+    "supplierTop": [],
+    "buyerTop": [
+      {
+        "id": 14122235,
+        "date": "2026-02-09",
+        "procedureType": "Consulta Prévia",
+        "valueEUR": 108473.49,
+        "otherPartyNif": "501489126",
+        "otherPartyName": "Domingos da Silva teixeira, S.A.",
+        "object": "Correção de Caminho de acesso ao Oural"
+      },
+      {
+        "id": 11468440,
+        "date": "2025-05-07",
+        "procedureType": "Consulta Prévia",
+        "valueEUR": 74811,
+        "valueAmendedEUR": 96609,
+        "otherPartyNif": "502205962",
+        "otherPartyName": "SEBASTIÃO DA ROCHA BARBOSA, LDA",
+        "object": "Requalificação da envolvente da capela - Premedelos"
+      }
+    ],
+    "competitorTop": [],
+    "supplierNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "buyerNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "amendments": {
+      "amendedContractCount": 0,
+      "amendmentDeltaEUR": 0
+    },
+    "discounts": {
+      "withAnuncioCount": 0,
+      "meanDiscountPct": null
+    },
+    "distinctBuyers": 0,
+    "distinctSuppliers": 2,
+    "topBuyers": [],
+    "topSuppliers": [
+      {
+        "nif": "501489126",
+        "name": "Domingos da Silva teixeira, S.A.",
+        "count": 1,
+        "valueEUR": 108473.49
+      },
+      {
+        "nif": "502205962",
+        "name": "SEBASTIÃO DA ROCHA BARBOSA, LDA",
+        "count": 1,
+        "valueEUR": 74811
+      }
+    ]
+  }
+}

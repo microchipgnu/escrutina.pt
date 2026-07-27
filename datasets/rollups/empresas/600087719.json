@@ -1,0 +1,95 @@
+{
+  "schemaVersion": 1,
+  "nif": "600087719",
+  "canonicalName": null,
+  "declaredNames": [
+    "Gabinete do Secretário de Estado da PCM",
+    "Governo de Portugal - Presidência do Conselho de Ministros"
+  ],
+  "lifetime": null,
+  "politicians": [
+    {
+      "holderId": 5635,
+      "name": "Paulo José Martins Raposo Lopes Marcelo",
+      "tier": "B",
+      "kinds": [
+        "activity"
+      ],
+      "roles": [
+        "Secretário de Estado da Presidência do Conselho de Ministros"
+      ],
+      "ongoing": false,
+      "exposure": null
+    },
+    {
+      "holderId": 7397,
+      "name": "Raul José Relvas Ferraz Correia Moreira",
+      "tier": "C",
+      "kinds": [
+        "activity"
+      ],
+      "roles": [
+        "Chefe de Gabinete"
+      ],
+      "ongoing": false,
+      "exposure": null
+    }
+  ],
+  "activity": {
+    "perYear": [
+      {
+        "year": 2026,
+        "supplier": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "buyer": {
+          "count": 1,
+          "valueEUR": 8000
+        },
+        "competitorCount": 0
+      }
+    ],
+    "byProcedureType": {},
+    "supplierTop": [],
+    "buyerTop": [
+      {
+        "id": 15297826,
+        "date": "2026-03-06",
+        "procedureType": "Concurso público",
+        "valueEUR": 8000,
+        "otherPartyNif": "506019608",
+        "otherPartyName": "SMILE - VIAGENS E TURISMO, UNIPESSOAL LDA",
+        "object": "CP/1394/2025- Serviço de viagens e alojamento"
+      }
+    ],
+    "competitorTop": [],
+    "supplierNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "buyerNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "amendments": {
+      "amendedContractCount": 0,
+      "amendmentDeltaEUR": 0
+    },
+    "discounts": {
+      "withAnuncioCount": 0,
+      "meanDiscountPct": null
+    },
+    "distinctBuyers": 0,
+    "distinctSuppliers": 1,
+    "topBuyers": [],
+    "topSuppliers": [
+      {
+        "nif": "506019608",
+        "name": "SMILE - VIAGENS E TURISMO, UNIPESSOAL LDA",
+        "count": 1,
+        "valueEUR": 8000
+      }
+    ]
+  }
+}

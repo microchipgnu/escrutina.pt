@@ -1,0 +1,104 @@
+{
+  "schemaVersion": 1,
+  "nif": "501182608",
+  "canonicalName": "CA - Caixa de Crédito Agrícola Mútuo de Alcácer do Sal e Montemor-o-Novo",
+  "declaredNames": [
+    "CCAM de Alcácer do Sal e Montemor-O-Novo, CRL"
+  ],
+  "country": {
+    "name": "Portugal",
+    "code": "PT"
+  },
+  "lifetime": {
+    "totalContracts": 1,
+    "supplierCount": 1,
+    "supplierTotalEUR": 13440,
+    "buyerCount": 0,
+    "buyerTotalEUR": 0
+  },
+  "politicians": [
+    {
+      "holderId": 10458,
+      "name": "Mário Alberto Martins Caixas",
+      "tier": "C",
+      "kinds": [
+        "activity"
+      ],
+      "roles": [
+        "Contabilista Certificado/Financeira/Bancária"
+      ],
+      "ongoing": false,
+      "exposure": {
+        "contractCount": 1,
+        "totalValueEUR": 13440,
+        "ajusteDiretoCount": 1,
+        "ajusteDiretoValueEUR": 13440,
+        "distinctBuyers": 1,
+        "firstYear": 2019,
+        "lastYear": 2019
+      }
+    }
+  ],
+  "activity": {
+    "perYear": [
+      {
+        "year": 2019,
+        "supplier": {
+          "count": 1,
+          "valueEUR": 13440
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
+      }
+    ],
+    "byProcedureType": {
+      "Ajuste Direto Regime Geral": {
+        "count": 1,
+        "valueEUR": 13440
+      }
+    },
+    "supplierTop": [
+      {
+        "id": 5789158,
+        "date": "2019-08-22",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 13440,
+        "otherPartyNif": "506609553",
+        "otherPartyName": "Município de Montemor-O-Novo",
+        "object": "Implementação / Realização de pagamentos via multibanco"
+      }
+    ],
+    "buyerTop": [],
+    "competitorTop": [],
+    "supplierNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "buyerNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "amendments": {
+      "amendedContractCount": 0,
+      "amendmentDeltaEUR": 0
+    },
+    "discounts": {
+      "withAnuncioCount": 0,
+      "meanDiscountPct": null
+    },
+    "distinctBuyers": 1,
+    "distinctSuppliers": 0,
+    "topBuyers": [
+      {
+        "nif": "506609553",
+        "name": "Município de Montemor-O-Novo",
+        "count": 1,
+        "valueEUR": 13440
+      }
+    ],
+    "topSuppliers": []
+  }
+}

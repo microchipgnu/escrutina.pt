@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 1,
+  "nif": "516229869",
+  "canonicalName": "A&CB Advisors - Consultoria, Estratégia e Gestão, Lda",
+  "declaredNames": [
+    "A & CB Advisors, Lda"
+  ],
+  "country": {
+    "name": "Portugal",
+    "code": "PT"
+  },
+  "lifetime": {
+    "totalContracts": 1,
+    "supplierCount": 1,
+    "supplierTotalEUR": 13900,
+    "buyerCount": 0,
+    "buyerTotalEUR": 0
+  },
+  "politicians": [
+    {
+      "holderId": 9813,
+      "name": "Agostinho Correia Branquinho",
+      "tier": "A",
+      "kinds": [
+        "shareholding"
+      ],
+      "roles": [],
+      "ongoing": true,
+      "exposure": {
+        "contractCount": 1,
+        "totalValueEUR": 13900,
+        "ajusteDiretoCount": 0,
+        "ajusteDiretoValueEUR": 0,
+        "distinctBuyers": 1,
+        "firstYear": 2022,
+        "lastYear": 2022
+      }
+    }
+  ],
+  "activity": {
+    "perYear": [
+      {
+        "year": 2022,
+        "supplier": {
+          "count": 1,
+          "valueEUR": 13900
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
+      }
+    ],
+    "byProcedureType": {
+      "Consulta Prévia": {
+        "count": 1,
+        "valueEUR": 13900
+      }
+    },
+    "supplierTop": [
+      {
+        "id": 9194597,
+        "date": "2022-04-22",
+        "procedureType": "Consulta Prévia",
+        "valueEUR": 13900,
+        "otherPartyNif": "506783146",
+        "otherPartyName": "Município de Albergaria-a-Velha",
+        "object": "Revisão da Carta Educativa"
+      }
+    ],
+    "buyerTop": [],
+    "competitorTop": [],
+    "supplierNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "buyerNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "amendments": {
+      "amendedContractCount": 0,
+      "amendmentDeltaEUR": 0
+    },
+    "discounts": {
+      "withAnuncioCount": 0,
+      "meanDiscountPct": null
+    },
+    "distinctBuyers": 1,
+    "distinctSuppliers": 0,
+    "topBuyers": [
+      {
+        "nif": "506783146",
+        "name": "Município de Albergaria-a-Velha",
+        "count": 1,
+        "valueEUR": 13900
+      }
+    ],
+    "topSuppliers": []
+  }
+}

@@ -1,0 +1,124 @@
+{
+  "schemaVersion": 1,
+  "nif": "503053155",
+  "canonicalName": "Telaflor, Lda",
+  "declaredNames": [
+    "TELAFLOR, LDA"
+  ],
+  "country": {
+    "name": "Portugal",
+    "code": "PT"
+  },
+  "lifetime": {
+    "totalContracts": 1,
+    "supplierCount": 1,
+    "supplierTotalEUR": 4476.5,
+    "buyerCount": 0,
+    "buyerTotalEUR": 0
+  },
+  "politicians": [
+    {
+      "holderId": 9165,
+      "name": "Antonio Manuel Cardador Lança",
+      "tier": "A",
+      "kinds": [
+        "shareholding"
+      ],
+      "roles": [],
+      "ongoing": true,
+      "exposure": {
+        "contractCount": 1,
+        "totalValueEUR": 4476.5,
+        "ajusteDiretoCount": 1,
+        "ajusteDiretoValueEUR": 4476.5,
+        "distinctBuyers": 1,
+        "firstYear": 2021,
+        "lastYear": 2021
+      }
+    }
+  ],
+  "activity": {
+    "perYear": [
+      {
+        "year": 2021,
+        "supplier": {
+          "count": 1,
+          "valueEUR": 4476.5
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
+      },
+      {
+        "year": 2022,
+        "supplier": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 1
+      }
+    ],
+    "byProcedureType": {
+      "Ajuste Direto Regime Geral": {
+        "count": 1,
+        "valueEUR": 4476.5
+      }
+    },
+    "supplierTop": [
+      {
+        "id": 7734529,
+        "date": "2021-06-14",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 4476.5,
+        "otherPartyNif": "501227490",
+        "otherPartyName": "Município de Ferreira do Alentejo",
+        "object": "Aquisição de Plantas para vários espaços públicos"
+      }
+    ],
+    "buyerTop": [],
+    "competitorTop": [
+      {
+        "id": 9416764,
+        "date": "2022-08-08",
+        "procedureType": "Consulta Prévia",
+        "valueEUR": 39600,
+        "otherPartyNif": "501227490",
+        "otherPartyName": "Município de Ferreira do Alentejo",
+        "object": "Manutenção dos espaços verdes da zona ribeirinha de Santa Margarida do Sado"
+      }
+    ],
+    "supplierNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "buyerNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "amendments": {
+      "amendedContractCount": 0,
+      "amendmentDeltaEUR": 0
+    },
+    "discounts": {
+      "withAnuncioCount": 0,
+      "meanDiscountPct": null
+    },
+    "distinctBuyers": 1,
+    "distinctSuppliers": 0,
+    "topBuyers": [
+      {
+        "nif": "501227490",
+        "name": "Município de Ferreira do Alentejo",
+        "count": 1,
+        "valueEUR": 4476.5
+      }
+    ],
+    "topSuppliers": []
+  }
+}

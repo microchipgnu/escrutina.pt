@@ -1,0 +1,150 @@
+{
+  "schemaVersion": 1,
+  "nif": "500713227",
+  "canonicalName": "FACONTA – Gabinete de Contabilidade e Informática, Lda.",
+  "declaredNames": [
+    "Faconta, Lda"
+  ],
+  "country": {
+    "name": "Portugal",
+    "code": "PT"
+  },
+  "lifetime": {
+    "totalContracts": 3,
+    "supplierCount": 3,
+    "supplierTotalEUR": 66120,
+    "buyerCount": 0,
+    "buyerTotalEUR": 0
+  },
+  "politicians": [
+    {
+      "holderId": 4733,
+      "name": "José Castro Novais",
+      "tier": "A",
+      "kinds": [
+        "shareholding"
+      ],
+      "roles": [],
+      "ongoing": true,
+      "exposure": {
+        "contractCount": 3,
+        "totalValueEUR": 66120,
+        "ajusteDiretoCount": 3,
+        "ajusteDiretoValueEUR": 66120,
+        "distinctBuyers": 2,
+        "firstYear": 2012,
+        "lastYear": 2017
+      }
+    }
+  ],
+  "activity": {
+    "perYear": [
+      {
+        "year": 2012,
+        "supplier": {
+          "count": 1,
+          "valueEUR": 46008
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
+      },
+      {
+        "year": 2016,
+        "supplier": {
+          "count": 1,
+          "valueEUR": 5112
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
+      },
+      {
+        "year": 2017,
+        "supplier": {
+          "count": 1,
+          "valueEUR": 15000
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
+      }
+    ],
+    "byProcedureType": {
+      "Ajuste Direto Regime Geral": {
+        "count": 3,
+        "valueEUR": 66120
+      }
+    },
+    "supplierTop": [
+      {
+        "id": 1456712,
+        "date": "2012-12-27",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 46008,
+        "otherPartyNif": "500860602",
+        "otherPartyName": "Cooperativa de Educação e Reabilitação de Crianças Inadaptadas de Fafe, C. R. L.",
+        "object": "Aquisição de Serviços de Contabilidade e Assessoria Fiscal"
+      },
+      {
+        "id": 3031767,
+        "date": "2017-01-12",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 15000,
+        "otherPartyNif": "503692310",
+        "otherPartyName": "Ordem dos Contabilistas Certificados",
+        "object": "Aquisição de serviços de controlo de qualidade"
+      },
+      {
+        "id": 2403034,
+        "date": "2016-01-04",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 5112,
+        "otherPartyNif": "500860602",
+        "otherPartyName": "Cooperativa de Educação e Reabilitação de Crianças Inadaptadas de Fafe, C. R. L.",
+        "object": "Aquisição de Serviços de Contabilidade e Assessoria Fiscal"
+      }
+    ],
+    "buyerTop": [],
+    "competitorTop": [],
+    "supplierNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "buyerNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "amendments": {
+      "amendedContractCount": 0,
+      "amendmentDeltaEUR": 0
+    },
+    "discounts": {
+      "withAnuncioCount": 0,
+      "meanDiscountPct": null
+    },
+    "distinctBuyers": 2,
+    "distinctSuppliers": 0,
+    "topBuyers": [
+      {
+        "nif": "500860602",
+        "name": "Cooperativa de Educação e Reabilitação de Crianças Inadaptadas de Fafe, C. R. L.",
+        "count": 2,
+        "valueEUR": 51120
+      },
+      {
+        "nif": "503692310",
+        "name": "Ordem dos Contabilistas Certificados",
+        "count": 1,
+        "valueEUR": 15000
+      }
+    ],
+    "topSuppliers": []
+  }
+}

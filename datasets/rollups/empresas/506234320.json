@@ -1,0 +1,104 @@
+{
+  "schemaVersion": 1,
+  "nif": "506234320",
+  "canonicalName": "Centro Comunitário São Cirilo",
+  "declaredNames": [
+    "Centro Comunitário São Cirilo"
+  ],
+  "country": {
+    "name": "Portugal",
+    "code": "PT"
+  },
+  "lifetime": {
+    "totalContracts": 1,
+    "supplierCount": 1,
+    "supplierTotalEUR": 300,
+    "buyerCount": 0,
+    "buyerTotalEUR": 0
+  },
+  "politicians": [
+    {
+      "holderId": 11799,
+      "name": "Ana Isabel Pinto da Rocha Mena de Matos Lessa Ferreira",
+      "tier": "C",
+      "kinds": [
+        "activity"
+      ],
+      "roles": [
+        "Tesoureira"
+      ],
+      "ongoing": true,
+      "exposure": {
+        "contractCount": 1,
+        "totalValueEUR": 300,
+        "ajusteDiretoCount": 1,
+        "ajusteDiretoValueEUR": 300,
+        "distinctBuyers": 1,
+        "firstYear": 2014,
+        "lastYear": 2014
+      }
+    }
+  ],
+  "activity": {
+    "perYear": [
+      {
+        "year": 2014,
+        "supplier": {
+          "count": 1,
+          "valueEUR": 300
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
+      }
+    ],
+    "byProcedureType": {
+      "Ajuste Direto Regime Geral": {
+        "count": 1,
+        "valueEUR": 300
+      }
+    },
+    "supplierTop": [
+      {
+        "id": 1298938,
+        "date": "2014-11-12",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 300,
+        "otherPartyNif": "508198534",
+        "otherPartyName": "Alto Comissariado para a Imigração e Diálogo Intercultural, I. P.",
+        "object": "Aquisição de serviços de catering para o Workshop Regional do Porto para formação inicial dos técnicos das entidades que constituem a rede d"
+      }
+    ],
+    "buyerTop": [],
+    "competitorTop": [],
+    "supplierNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "buyerNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "amendments": {
+      "amendedContractCount": 0,
+      "amendmentDeltaEUR": 0
+    },
+    "discounts": {
+      "withAnuncioCount": 0,
+      "meanDiscountPct": null
+    },
+    "distinctBuyers": 1,
+    "distinctSuppliers": 0,
+    "topBuyers": [
+      {
+        "nif": "508198534",
+        "name": "Alto Comissariado para a Imigração e Diálogo Intercultural, I. P.",
+        "count": 1,
+        "valueEUR": 300
+      }
+    ],
+    "topSuppliers": []
+  }
+}

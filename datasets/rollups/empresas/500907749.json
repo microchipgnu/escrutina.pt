@@ -1,0 +1,146 @@
+{
+  "schemaVersion": 1,
+  "nif": "500907749",
+  "canonicalName": "Casa do Povo de Pinhel",
+  "declaredNames": [
+    "Casa do Povo de Pinhel"
+  ],
+  "country": {
+    "name": "Portugal",
+    "code": "PT"
+  },
+  "lifetime": {
+    "totalContracts": 3,
+    "supplierCount": 3,
+    "supplierTotalEUR": 21405,
+    "buyerCount": 0,
+    "buyerTotalEUR": 0
+  },
+  "politicians": [
+    {
+      "holderId": 10019,
+      "name": "Carlos Alberto Videira dos Santos",
+      "tier": "B",
+      "kinds": [
+        "activity"
+      ],
+      "roles": [
+        "Presidente da Direção"
+      ],
+      "ongoing": true,
+      "exposure": {
+        "contractCount": 3,
+        "totalValueEUR": 21405,
+        "ajusteDiretoCount": 3,
+        "ajusteDiretoValueEUR": 21405,
+        "distinctBuyers": 1,
+        "firstYear": 2019,
+        "lastYear": 2022
+      }
+    }
+  ],
+  "activity": {
+    "perYear": [
+      {
+        "year": 2019,
+        "supplier": {
+          "count": 1,
+          "valueEUR": 8855
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
+      },
+      {
+        "year": 2021,
+        "supplier": {
+          "count": 1,
+          "valueEUR": 4000
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
+      },
+      {
+        "year": 2022,
+        "supplier": {
+          "count": 1,
+          "valueEUR": 8550
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
+      }
+    ],
+    "byProcedureType": {
+      "Ajuste Direto Regime Geral": {
+        "count": 3,
+        "valueEUR": 21405
+      }
+    },
+    "supplierTop": [
+      {
+        "id": 6251808,
+        "date": "2019-12-05",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 8855,
+        "otherPartyNif": "501442600",
+        "otherPartyName": "Instituto do Emprego e da Formação Profissional, I. P.",
+        "object": "Aquisição de serviços de formação - Aluguer de espaço formativo (Pinhel)"
+      },
+      {
+        "id": 9162979,
+        "date": "2022-03-15",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 8550,
+        "otherPartyNif": "501442600",
+        "otherPartyName": "Instituto do Emprego e da Formação Profissional, I. P.",
+        "object": "Aquisição de Serviços de Formação - Aluguer de Espaço Formativo - Pinhel - Procº 2022431/188 - Tec. de Logística"
+      },
+      {
+        "id": 8490622,
+        "date": "2021-06-14",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 4000,
+        "otherPartyNif": "501442600",
+        "otherPartyName": "Instituto do Emprego e da Formação Profissional, I. P.",
+        "object": "Aquisição Serviços Formação - Aluguer espaço formativo - Vida Ativa - Pinhel - Procº 2021431/273"
+      }
+    ],
+    "buyerTop": [],
+    "competitorTop": [],
+    "supplierNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "buyerNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "amendments": {
+      "amendedContractCount": 0,
+      "amendmentDeltaEUR": 0
+    },
+    "discounts": {
+      "withAnuncioCount": 0,
+      "meanDiscountPct": null
+    },
+    "distinctBuyers": 1,
+    "distinctSuppliers": 0,
+    "topBuyers": [
+      {
+        "nif": "501442600",
+        "name": "Instituto do Emprego e da Formação Profissional, I. P.",
+        "count": 3,
+        "valueEUR": 21405
+      }
+    ],
+    "topSuppliers": []
+  }
+}

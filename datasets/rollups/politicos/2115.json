@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 1,
+  "holderId": 2115,
+  "name": "António João Coelho de Sousa",
+  "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-2115/declaracoes",
+  "offices": [
+    {
+      "role": "Presidente",
+      "entity": "Companhia das Lezírias, S.A.",
+      "board": "Conselho de Administração",
+      "startDate": "2024-07-31T23:00:00.000Z",
+      "endDate": "2024-07-30T23:00:00.000Z",
+      "natureTypeLabel": "Cessação",
+      "year": 2024
+    }
+  ],
+  "declarationCount": 1,
+  "mostRecentDeclarationId": 2584,
+  "parliamentary": null,
+  "companies": [
+    {
+      "nif": "501201920",
+      "displayName": "Universidade de Évora",
+      "canonicalName": "Universidade de Évora",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 2584,
+          "ongoing": false,
+          "declaredRole": "Professor Universitário",
+          "declaredStartDate": "1988-08-31T23:00:00Z",
+          "declaredEndDate": "2027-12-31T00:00:00Z"
+        },
+        {
+          "kind": "other_activity",
+          "declarationId": 2584,
+          "ongoing": false,
+          "declaredRole": "Professor Universitário (de carreira)",
+          "declaredStartDate": "1988-08-31T23:00:00Z",
+          "declaredEndDate": "2027-12-31T00:00:00Z"
+        }
+      ],
+      "tier": "C",
+      "exposure": {
+        "contractCount": 159,
+        "totalValueEUR": 11977325.79,
+        "ajusteDiretoCount": 111,
+        "ajusteDiretoValueEUR": 2982116.66,
+        "distinctBuyers": 81,
+        "firstYear": 2012,
+        "lastYear": 2026
+      }
+    },
+    {
+      "nif": "502222611",
+      "displayName": "Contaprojeto, Lda",
+      "links": [
+        {
+          "kind": "shareholding",
+          "declarationId": 2584,
+          "ongoing": true,
+          "declaredSharePercent": 0.2,
+          "declaredSocialValueEUR": 100000
+        }
+      ],
+      "tier": "A",
+      "exposure": null
+    }
+  ],
+  "selfContracting": null,
+  "totals": {
+    "linkedCompanies": 2,
+    "companiesWithContracts": 1,
+    "totalExposureEUR": 11977325.79
+  }
+}

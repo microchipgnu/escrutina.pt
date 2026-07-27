@@ -1,0 +1,105 @@
+{
+  "schemaVersion": 1,
+  "nif": "517091402",
+  "canonicalName": "GALO SAÚDE - PARCERIAS CASCAIS, S.A.",
+  "declaredNames": [
+    "Hospital de Cascais"
+  ],
+  "country": {
+    "name": "Portugal",
+    "code": "PT"
+  },
+  "lifetime": {
+    "totalContracts": 1,
+    "supplierCount": 1,
+    "supplierTotalEUR": 881534656.11,
+    "buyerCount": 0,
+    "buyerTotalEUR": 0
+  },
+  "politicians": [
+    {
+      "holderId": 7832,
+      "name": "Sofía Ataíde Rodrigues Pereira de Penha Monteiro",
+      "tier": "C",
+      "kinds": [
+        "activity"
+      ],
+      "roles": [
+        "Psicóloga Clínica"
+      ],
+      "ongoing": false,
+      "exposure": {
+        "contractCount": 1,
+        "totalValueEUR": 881534656.11,
+        "ajusteDiretoCount": 0,
+        "ajusteDiretoValueEUR": 0,
+        "distinctBuyers": 1,
+        "firstYear": 2022,
+        "lastYear": 2022
+      }
+    }
+  ],
+  "activity": {
+    "perYear": [
+      {
+        "year": 2022,
+        "supplier": {
+          "count": 1,
+          "valueEUR": 881534656.11
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
+      }
+    ],
+    "byProcedureType": {
+      "Concurso limitado por prévia qualificação": {
+        "count": 1,
+        "valueEUR": 881534656.11
+      }
+    },
+    "supplierTop": [
+      {
+        "id": 9516320,
+        "date": "2022-09-30",
+        "procedureType": "Concurso limitado por prévia qualificação",
+        "valueEUR": 881534656.11,
+        "discountPct": -0.57,
+        "otherPartyNif": "503148776",
+        "otherPartyName": "Administração Regional de Saúde de Lisboa e Vale do Tejo, I. P.",
+        "object": "Gestão e Prestação de Cuidados de Saúde no Hospital de Cascais em Regime de Parceria Publico-Privada"
+      }
+    ],
+    "buyerTop": [],
+    "competitorTop": [],
+    "supplierNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "buyerNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "amendments": {
+      "amendedContractCount": 0,
+      "amendmentDeltaEUR": 0
+    },
+    "discounts": {
+      "withAnuncioCount": 1,
+      "meanDiscountPct": -0.57
+    },
+    "distinctBuyers": 1,
+    "distinctSuppliers": 0,
+    "topBuyers": [
+      {
+        "nif": "503148776",
+        "name": "Administração Regional de Saúde de Lisboa e Vale do Tejo, I. P.",
+        "count": 1,
+        "valueEUR": 881534656.11
+      }
+    ],
+    "topSuppliers": []
+  }
+}

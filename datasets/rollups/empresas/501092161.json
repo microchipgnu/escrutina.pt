@@ -1,0 +1,133 @@
+{
+  "schemaVersion": 1,
+  "nif": "501092161",
+  "canonicalName": "ASSOCIAÇÃO OLIVEIRENSE DE SOCORROS MUTUOS",
+  "declaredNames": [
+    "Associação Oliveirense de Socorros Mútuos"
+  ],
+  "country": {
+    "name": "Portugal",
+    "code": "PT"
+  },
+  "lifetime": {
+    "totalContracts": 2,
+    "supplierCount": 1,
+    "supplierTotalEUR": 3370,
+    "buyerCount": 1,
+    "buyerTotalEUR": 74700
+  },
+  "politicians": [
+    {
+      "holderId": 10337,
+      "name": "Fábio Emanuel Sá Rocha Oliveira Pinto",
+      "tier": "C",
+      "kinds": [
+        "activity"
+      ],
+      "roles": [
+        "Assessor Técnico Mutualista"
+      ],
+      "ongoing": true,
+      "exposure": {
+        "contractCount": 1,
+        "totalValueEUR": 3370,
+        "ajusteDiretoCount": 1,
+        "ajusteDiretoValueEUR": 3370,
+        "distinctBuyers": 1,
+        "firstYear": 2017,
+        "lastYear": 2017
+      }
+    }
+  ],
+  "activity": {
+    "perYear": [
+      {
+        "year": 2013,
+        "supplier": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "buyer": {
+          "count": 1,
+          "valueEUR": 74700
+        },
+        "competitorCount": 0
+      },
+      {
+        "year": 2017,
+        "supplier": {
+          "count": 1,
+          "valueEUR": 3370
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
+      }
+    ],
+    "byProcedureType": {
+      "Ajuste Direto Regime Geral": {
+        "count": 1,
+        "valueEUR": 3370
+      }
+    },
+    "supplierTop": [
+      {
+        "id": 4050919,
+        "date": "2017-11-21",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 3370,
+        "otherPartyNif": "501442600",
+        "otherPartyName": "Instituto do Emprego e da Formação Profissional, I. P.",
+        "object": "Processo n.º 20173710756 - Aquisição de serviços de cedência de instalações para formação profissional e serviços conexos, em Vila Nova de G"
+      }
+    ],
+    "buyerTop": [
+      {
+        "id": 1267648,
+        "date": "2013-11-14",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 74700,
+        "otherPartyNif": "508490421",
+        "otherPartyName": "Equações Variáveis, Lda.",
+        "object": "Aquisição de equipamento para Lar de 40 utentes e creche de 66 utentes"
+      }
+    ],
+    "competitorTop": [],
+    "supplierNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "buyerNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "amendments": {
+      "amendedContractCount": 0,
+      "amendmentDeltaEUR": 0
+    },
+    "discounts": {
+      "withAnuncioCount": 0,
+      "meanDiscountPct": null
+    },
+    "distinctBuyers": 1,
+    "distinctSuppliers": 1,
+    "topBuyers": [
+      {
+        "nif": "501442600",
+        "name": "Instituto do Emprego e da Formação Profissional, I. P.",
+        "count": 1,
+        "valueEUR": 3370
+      }
+    ],
+    "topSuppliers": [
+      {
+        "nif": "508490421",
+        "name": "Equações Variáveis, Lda.",
+        "count": 1,
+        "valueEUR": 74700
+      }
+    ]
+  }
+}

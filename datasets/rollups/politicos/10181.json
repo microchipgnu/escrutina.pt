@@ -1,0 +1,92 @@
+{
+  "schemaVersion": 1,
+  "holderId": 10181,
+  "name": "José Francisco Sobral Abrantes",
+  "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-10181/declaracoes",
+  "offices": [
+    {
+      "role": "Vereador",
+      "entity": "Câmara Municipal de Mangualde",
+      "board": "Câmara Municipal",
+      "startDate": "2025-10-25T17:52:00.000Z",
+      "endDate": "2029-10-24T15:59:00.000Z",
+      "natureTypeLabel": "Inicial",
+      "year": 2025
+    }
+  ],
+  "declarationCount": 1,
+  "mostRecentDeclarationId": 10213,
+  "parliamentary": null,
+  "companies": [
+    {
+      "nif": "508136644",
+      "displayName": "IFAP",
+      "canonicalName": "Instituto de Financiamento da Agricultura e Pescas, Instituto Público - I.F.A.P. - I.P.",
+      "links": [
+        {
+          "kind": "support",
+          "declarationId": 10213,
+          "ongoing": true,
+          "declaredRole": "AGRICULTURA",
+          "declaredStartDate": "2026-01-01T16:28:00Z"
+        }
+      ],
+      "tier": "C",
+      "exposure": {
+        "contractCount": 1,
+        "totalValueEUR": 22497,
+        "ajusteDiretoCount": 1,
+        "ajusteDiretoValueEUR": 22497,
+        "distinctBuyers": 1,
+        "firstYear": 2013,
+        "lastYear": 2013
+      }
+    },
+    {
+      "nif": "501442600",
+      "displayName": "IEFP",
+      "canonicalName": "Instituto do Emprego e da Formação Profissional, IP",
+      "links": [
+        {
+          "kind": "support",
+          "declarationId": 10213,
+          "ongoing": false,
+          "declaredRole": "APOIO EMPREGO",
+          "declaredStartDate": "2024-04-01T15:24:00Z",
+          "declaredEndDate": "2024-12-31T16:24:00Z"
+        }
+      ],
+      "tier": "C",
+      "exposure": {
+        "contractCount": 6,
+        "totalValueEUR": 21724.27,
+        "ajusteDiretoCount": 6,
+        "ajusteDiretoValueEUR": 21724.27,
+        "distinctBuyers": 1,
+        "firstYear": 2014,
+        "lastYear": 2017
+      }
+    },
+    {
+      "nif": "126370117",
+      "displayName": "SOBRAL ABRANTES ADVOGADOS",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 10213,
+          "ongoing": true,
+          "declaredRole": "PROFISSIONAL LIBERAL EM PRATICA INDIVIDUAL",
+          "declaredStartDate": "1988-08-29T15:13:00Z"
+        }
+      ],
+      "tier": "C",
+      "exposure": null
+    }
+  ],
+  "selfContracting": null,
+  "totals": {
+    "linkedCompanies": 3,
+    "companiesWithContracts": 2,
+    "totalExposureEUR": 44221.27
+  }
+}

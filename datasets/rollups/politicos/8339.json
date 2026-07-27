@@ -1,0 +1,74 @@
+{
+  "schemaVersion": 1,
+  "holderId": 8339,
+  "name": "Rute Isabel Rodrigues Carvalhal Costa André",
+  "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-8339/declaracoes",
+  "offices": [
+    {
+      "role": "Vogal",
+      "entity": "Junta de Freguesia de Laranjeiro e Feijó",
+      "board": "Executivo de Junta de Freguesia",
+      "startDate": "2025-11-05T14:43:00.000Z",
+      "endDate": null,
+      "natureTypeLabel": "Inicial",
+      "year": 2025
+    }
+  ],
+  "declarationCount": 1,
+  "mostRecentDeclarationId": 8243,
+  "parliamentary": null,
+  "companies": [
+    {
+      "nif": "500965099",
+      "displayName": "Ordem dos Advogados",
+      "canonicalName": "Ordem dos Advogados",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 8243,
+          "ongoing": true,
+          "declaredRole": "Advogada",
+          "declaredStartDate": "2006-11-01T00:00:00Z"
+        }
+      ],
+      "tier": "C",
+      "exposure": {
+        "contractCount": 16,
+        "totalValueEUR": 128000,
+        "ajusteDiretoCount": 16,
+        "ajusteDiretoValueEUR": 128000,
+        "distinctBuyers": 1,
+        "firstYear": 2025,
+        "lastYear": 2025
+      }
+    },
+    {
+      "nif": "503632538",
+      "displayName": "Audijuris, Lda.",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 8243,
+          "ongoing": true,
+          "declaredRole": "Sócia trabalhadora",
+          "declaredStartDate": "2017-06-30T23:00:00Z"
+        },
+        {
+          "kind": "shareholding",
+          "declarationId": 8243,
+          "ongoing": true,
+          "declaredSharePercent": 0.55,
+          "declaredSocialValueEUR": 275000
+        }
+      ],
+      "tier": "A",
+      "exposure": null
+    }
+  ],
+  "selfContracting": null,
+  "totals": {
+    "linkedCompanies": 2,
+    "companiesWithContracts": 1,
+    "totalExposureEUR": 128000
+  }
+}

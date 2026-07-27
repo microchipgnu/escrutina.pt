@@ -1,0 +1,160 @@
+{
+  "schemaVersion": 1,
+  "nif": "502616695",
+  "canonicalName": "VOLKSWAGEN AUTOEUROPA, LDA.",
+  "declaredNames": [
+    "Volkswagen Autoeuropa, Lda",
+    "volkswagen autoeuropa"
+  ],
+  "country": {
+    "name": "Portugal",
+    "code": "PT"
+  },
+  "lifetime": {
+    "totalContracts": 3,
+    "supplierCount": 3,
+    "supplierTotalEUR": 119149.4,
+    "buyerCount": 0,
+    "buyerTotalEUR": 0
+  },
+  "politicians": [
+    {
+      "holderId": 6659,
+      "name": "Carlos Manuel Mestre Valente Martins",
+      "tier": "C",
+      "kinds": [
+        "activity"
+      ],
+      "roles": [
+        "Tecnico de Engenharia"
+      ],
+      "ongoing": true,
+      "exposure": {
+        "contractCount": 2,
+        "totalValueEUR": 91649.4,
+        "ajusteDiretoCount": 1,
+        "ajusteDiretoValueEUR": 25884.4,
+        "distinctBuyers": 1,
+        "firstYear": 2025,
+        "lastYear": 2025
+      }
+    },
+    {
+      "holderId": 9860,
+      "name": "Rui César da Silva Carvalheira",
+      "tier": "C",
+      "kinds": [
+        "activity"
+      ],
+      "roles": [
+        "Supervisor de Produção"
+      ],
+      "ongoing": false,
+      "exposure": {
+        "contractCount": 2,
+        "totalValueEUR": 91649.4,
+        "ajusteDiretoCount": 1,
+        "ajusteDiretoValueEUR": 25884.4,
+        "distinctBuyers": 1,
+        "firstYear": 2025,
+        "lastYear": 2025
+      }
+    },
+    {
+      "holderId": 12160,
+      "name": "António Manuel Garrido Candeias Magrinho",
+      "tier": "C",
+      "kinds": [
+        "activity"
+      ],
+      "roles": [
+        "operário fabril"
+      ],
+      "ongoing": true,
+      "exposure": {
+        "contractCount": 2,
+        "totalValueEUR": 91649.4,
+        "ajusteDiretoCount": 1,
+        "ajusteDiretoValueEUR": 25884.4,
+        "distinctBuyers": 1,
+        "firstYear": 2025,
+        "lastYear": 2025
+      }
+    }
+  ],
+  "activity": {
+    "perYear": [
+      {
+        "year": 2025,
+        "supplier": {
+          "count": 2,
+          "valueEUR": 91649.4
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
+      }
+    ],
+    "byProcedureType": {
+      "Consulta Prévia": {
+        "count": 1,
+        "valueEUR": 65765
+      },
+      "Ajuste Direto Regime Geral": {
+        "count": 1,
+        "valueEUR": 25884.4
+      }
+    },
+    "supplierTop": [
+      {
+        "id": 11587987,
+        "date": "2025-07-16",
+        "procedureType": "Consulta Prévia",
+        "valueEUR": 65765,
+        "otherPartyNif": "506803228",
+        "otherPartyName": "ATEC - Associação de Formação para a Indústria",
+        "object": "Aquisição de serviços de aluguer de 4 (quatro) viaturas ligeiras de passageiros"
+      },
+      {
+        "id": 12043060,
+        "date": "2025-12-04",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 25884.4,
+        "otherPartyNif": "506803228",
+        "otherPartyName": "ATEC - Associação de Formação para a Indústria",
+        "object": "Aquisição de viaturas protótipo e serviços de transporte das mesmas"
+      }
+    ],
+    "buyerTop": [],
+    "competitorTop": [],
+    "supplierNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "buyerNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "amendments": {
+      "amendedContractCount": 0,
+      "amendmentDeltaEUR": 0
+    },
+    "discounts": {
+      "withAnuncioCount": 0,
+      "meanDiscountPct": null
+    },
+    "distinctBuyers": 1,
+    "distinctSuppliers": 0,
+    "topBuyers": [
+      {
+        "nif": "506803228",
+        "name": "ATEC - Associação de Formação para a Indústria",
+        "count": 2,
+        "valueEUR": 91649.4
+      }
+    ],
+    "topSuppliers": []
+  }
+}

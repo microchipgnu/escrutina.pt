@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "holderId": 9859,
+  "name": "Paulo Alexandre Ribeiro Sabino",
+  "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-9859/declaracoes",
+  "offices": [
+    {
+      "role": "Vereador",
+      "entity": "Câmara Municipal de Almada",
+      "board": "Câmara Municipal",
+      "startDate": "2025-10-30T10:38:00.000Z",
+      "endDate": null,
+      "natureTypeLabel": "Inicial",
+      "year": 2026
+    }
+  ],
+  "declarationCount": 1,
+  "mostRecentDeclarationId": 12443,
+  "parliamentary": null,
+  "companies": [
+    {
+      "nif": "500122237",
+      "displayName": "INATEL",
+      "canonicalName": "Fundação INATEL",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 12443,
+          "ongoing": true,
+          "declaredRole": "Técnico Administrativo",
+          "declaredStartDate": "2015-01-01T10:00:00Z"
+        }
+      ],
+      "tier": "B",
+      "exposure": {
+        "contractCount": 154,
+        "totalValueEUR": 3458110.5,
+        "ajusteDiretoCount": 119,
+        "ajusteDiretoValueEUR": 2112402.68,
+        "distinctBuyers": 59,
+        "firstYear": 2012,
+        "lastYear": 2026
+      }
+    },
+    {
+      "nif": "500051054",
+      "displayName": "Assembleia Municipal",
+      "canonicalName": "Município de Almada",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 12443,
+          "ongoing": false,
+          "declaredRole": "Deputado municipal",
+          "declaredStartDate": "2021-09-25T23:00:00Z",
+          "declaredEndDate": "2025-10-11T23:00:00Z"
+        }
+      ],
+      "tier": "C",
+      "exposure": {
+        "contractCount": 1,
+        "totalValueEUR": 23.15,
+        "ajusteDiretoCount": 1,
+        "ajusteDiretoValueEUR": 23.15,
+        "distinctBuyers": 1,
+        "firstYear": 2019,
+        "lastYear": 2019
+      }
+    }
+  ],
+  "selfContracting": null,
+  "totals": {
+    "linkedCompanies": 2,
+    "companiesWithContracts": 2,
+    "totalExposureEUR": 3458133.65
+  }
+}

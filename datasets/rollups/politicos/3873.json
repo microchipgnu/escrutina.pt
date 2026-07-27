@@ -1,0 +1,84 @@
+{
+  "schemaVersion": 1,
+  "holderId": 3873,
+  "name": "Pedro Miguel dos Santos",
+  "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-3873/declaracoes",
+  "offices": [
+    {
+      "role": "Presidente",
+      "entity": "Junta de Freguesia de Granja (Trancoso)",
+      "board": "Junta de Freguesia",
+      "startDate": "2025-10-26T19:18:00.000Z",
+      "endDate": null,
+      "natureTypeLabel": "Substituição",
+      "year": 2025
+    }
+  ],
+  "declarationCount": 1,
+  "mostRecentDeclarationId": 9600,
+  "parliamentary": {
+    "matched": true,
+    "ambiguous": true,
+    "parties": [
+      "CH",
+      "PAN"
+    ],
+    "legislatures": [
+      "XIV",
+      "XV",
+      "XVI",
+      "XVII"
+    ],
+    "initiativeCount": 206,
+    "interventionCount": 6,
+    "committeeCount": 3
+  },
+  "companies": [
+    {
+      "nif": "502245140",
+      "displayName": "Real vida seguros, S.A",
+      "canonicalName": "Real Vida Seguros, SA",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 9600,
+          "ongoing": true,
+          "declaredRole": "Agente de seguros",
+          "declaredStartDate": "2016-12-01T18:43:00Z"
+        }
+      ],
+      "tier": "C",
+      "exposure": {
+        "contractCount": 2,
+        "totalValueEUR": 87637.81,
+        "ajusteDiretoCount": 0,
+        "ajusteDiretoValueEUR": 0,
+        "distinctBuyers": 1,
+        "firstYear": 2022,
+        "lastYear": 2025
+      }
+    },
+    {
+      "nif": "506930777",
+      "displayName": "Junta de Freguesia da Granja",
+      "canonicalName": "Freguesia de Granja",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 9600,
+          "ongoing": true,
+          "declaredRole": "Presidente",
+          "declaredStartDate": "2017-10-22T17:44:00Z"
+        }
+      ],
+      "tier": "B",
+      "exposure": null
+    }
+  ],
+  "selfContracting": null,
+  "totals": {
+    "linkedCompanies": 2,
+    "companiesWithContracts": 1,
+    "totalExposureEUR": 87637.81
+  }
+}

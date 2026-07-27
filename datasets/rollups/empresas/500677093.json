@@ -1,0 +1,105 @@
+{
+  "schemaVersion": 1,
+  "nif": "500677093",
+  "canonicalName": "OLIPAL -CENTRO COM. MAQ. FERRAMENTAS SABUGAL, LDA",
+  "declaredNames": [
+    "olipal"
+  ],
+  "country": {
+    "name": "Portugal",
+    "code": "PT"
+  },
+  "lifetime": {
+    "totalContracts": 2,
+    "supplierCount": 2,
+    "supplierTotalEUR": 151953.91,
+    "buyerCount": 0,
+    "buyerTotalEUR": 0
+  },
+  "politicians": [
+    {
+      "holderId": 10824,
+      "name": "Tiago Manuel Tourais Nobre",
+      "tier": "C",
+      "kinds": [
+        "activity"
+      ],
+      "roles": [
+        "tecnico manutençao"
+      ],
+      "ongoing": true,
+      "exposure": {
+        "contractCount": 1,
+        "totalValueEUR": 149237.91,
+        "ajusteDiretoCount": 1,
+        "ajusteDiretoValueEUR": 149237.91,
+        "distinctBuyers": 1,
+        "firstYear": 2025,
+        "lastYear": 2025
+      }
+    }
+  ],
+  "activity": {
+    "perYear": [
+      {
+        "year": 2025,
+        "supplier": {
+          "count": 1,
+          "valueEUR": 149237.91
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
+      }
+    ],
+    "byProcedureType": {
+      "Ajuste Direto Regime Geral": {
+        "count": 1,
+        "valueEUR": 149237.91
+      }
+    },
+    "supplierTop": [
+      {
+        "id": 12431552,
+        "date": "2025-11-28",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 149237.91,
+        "valueAmendedEUR": 149237.91,
+        "otherPartyNif": "600076407",
+        "otherPartyName": "Agrupamento de Escolas de Sever do Vouga",
+        "object": "Aquisição de Equipamento para corte e quinagem no âmbito do CTE"
+      }
+    ],
+    "buyerTop": [],
+    "competitorTop": [],
+    "supplierNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "buyerNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "amendments": {
+      "amendedContractCount": 1,
+      "amendmentDeltaEUR": 0
+    },
+    "discounts": {
+      "withAnuncioCount": 0,
+      "meanDiscountPct": null
+    },
+    "distinctBuyers": 1,
+    "distinctSuppliers": 0,
+    "topBuyers": [
+      {
+        "nif": "600076407",
+        "name": "Agrupamento de Escolas de Sever do Vouga",
+        "count": 1,
+        "valueEUR": 149237.91
+      }
+    ],
+    "topSuppliers": []
+  }
+}

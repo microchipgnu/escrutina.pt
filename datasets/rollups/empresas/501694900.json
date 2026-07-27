@@ -1,0 +1,104 @@
+{
+  "schemaVersion": 1,
+  "nif": "501694900",
+  "canonicalName": "Carpintaria Mofreita, Lda.",
+  "declaredNames": [
+    "Carpintaria Mofreita LDA"
+  ],
+  "country": {
+    "name": "Portugal",
+    "code": "PT"
+  },
+  "lifetime": {
+    "totalContracts": 1,
+    "supplierCount": 1,
+    "supplierTotalEUR": 8960,
+    "buyerCount": 0,
+    "buyerTotalEUR": 0
+  },
+  "politicians": [
+    {
+      "holderId": 11677,
+      "name": "Natália da Graça da Costa Carrazedo",
+      "tier": "B",
+      "kinds": [
+        "activity"
+      ],
+      "roles": [
+        "Administrativa Financeira"
+      ],
+      "ongoing": true,
+      "exposure": {
+        "contractCount": 1,
+        "totalValueEUR": 8960,
+        "ajusteDiretoCount": 1,
+        "ajusteDiretoValueEUR": 8960,
+        "distinctBuyers": 1,
+        "firstYear": 2025,
+        "lastYear": 2025
+      }
+    }
+  ],
+  "activity": {
+    "perYear": [
+      {
+        "year": 2025,
+        "supplier": {
+          "count": 1,
+          "valueEUR": 8960
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
+      }
+    ],
+    "byProcedureType": {
+      "Ajuste Direto Regime Geral": {
+        "count": 1,
+        "valueEUR": 8960
+      }
+    },
+    "supplierTop": [
+      {
+        "id": 13196582,
+        "date": "2025-11-21",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 8960,
+        "otherPartyNif": "600013758",
+        "otherPartyName": "Instituto Politécnico de Bragança",
+        "object": "81/AJDB/2025 - Aquisição de mesa para sala de reuniões-Serviços Centrais"
+      }
+    ],
+    "buyerTop": [],
+    "competitorTop": [],
+    "supplierNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "buyerNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "amendments": {
+      "amendedContractCount": 0,
+      "amendmentDeltaEUR": 0
+    },
+    "discounts": {
+      "withAnuncioCount": 0,
+      "meanDiscountPct": null
+    },
+    "distinctBuyers": 1,
+    "distinctSuppliers": 0,
+    "topBuyers": [
+      {
+        "nif": "600013758",
+        "name": "Instituto Politécnico de Bragança",
+        "count": 1,
+        "valueEUR": 8960
+      }
+    ],
+    "topSuppliers": []
+  }
+}

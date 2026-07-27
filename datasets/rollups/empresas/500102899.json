@@ -1,0 +1,105 @@
+{
+  "schemaVersion": 1,
+  "nif": "500102899",
+  "canonicalName": "Extra - Explosivos da Trafaria, S. A.",
+  "declaredNames": [
+    "Extra - Explosivos da Trafaria, S.A.",
+    "Extra Explosivos da Trafaria, S.A."
+  ],
+  "country": {
+    "name": "Portugal",
+    "code": "PT"
+  },
+  "lifetime": {
+    "totalContracts": 1,
+    "supplierCount": 0,
+    "supplierTotalEUR": 0,
+    "buyerCount": 1,
+    "buyerTotalEUR": 10400
+  },
+  "politicians": [
+    {
+      "holderId": 1302,
+      "name": "Maria José Gomes Monteiro Jesus de Almeida",
+      "tier": "B",
+      "kinds": [
+        "activity"
+      ],
+      "roles": [
+        "Vogal"
+      ],
+      "ongoing": false,
+      "exposure": null
+    },
+    {
+      "holderId": 5374,
+      "name": "Luís Miguel Silva Ribeiro",
+      "tier": "B",
+      "kinds": [
+        "activity"
+      ],
+      "roles": [
+        "Vogal"
+      ],
+      "ongoing": false,
+      "exposure": null
+    }
+  ],
+  "activity": {
+    "perYear": [
+      {
+        "year": 2013,
+        "supplier": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "buyer": {
+          "count": 1,
+          "valueEUR": 10400
+        },
+        "competitorCount": 0
+      }
+    ],
+    "byProcedureType": {},
+    "supplierTop": [],
+    "buyerTop": [
+      {
+        "id": 863702,
+        "date": "2013-10-11",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 10400,
+        "otherPartyNif": "506628752",
+        "otherPartyName": "PricewaterhouseCoopers & Associados - Sociedade de Revisores Oficiais de Contas, Lda.",
+        "object": "Prestação de serviços de revisão legal de contas"
+      }
+    ],
+    "competitorTop": [],
+    "supplierNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "buyerNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "amendments": {
+      "amendedContractCount": 0,
+      "amendmentDeltaEUR": 0
+    },
+    "discounts": {
+      "withAnuncioCount": 0,
+      "meanDiscountPct": null
+    },
+    "distinctBuyers": 0,
+    "distinctSuppliers": 1,
+    "topBuyers": [],
+    "topSuppliers": [
+      {
+        "nif": "506628752",
+        "name": "PricewaterhouseCoopers & Associados - Sociedade de Revisores Oficiais de Contas, Lda.",
+        "count": 1,
+        "valueEUR": 10400
+      }
+    ]
+  }
+}

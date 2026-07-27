@@ -1,0 +1,131 @@
+{
+  "schemaVersion": 1,
+  "nif": "502514027",
+  "canonicalName": "Rodocargo Transportes Rodoviários Mercadorias SA",
+  "declaredNames": [
+    "Rodo Cargo, SA - Transportes Rodoviários de Mercadorias"
+  ],
+  "country": {
+    "name": "Portugal",
+    "code": "PT"
+  },
+  "lifetime": {
+    "totalContracts": 2,
+    "supplierCount": 2,
+    "supplierTotalEUR": 122625,
+    "buyerCount": 0,
+    "buyerTotalEUR": 0
+  },
+  "politicians": [
+    {
+      "holderId": 10708,
+      "name": "Marco André Rodrigues Coelho",
+      "tier": "C",
+      "kinds": [
+        "activity"
+      ],
+      "roles": [
+        "Motorista"
+      ],
+      "ongoing": true,
+      "exposure": {
+        "contractCount": 2,
+        "totalValueEUR": 122625,
+        "ajusteDiretoCount": 2,
+        "ajusteDiretoValueEUR": 122625,
+        "distinctBuyers": 2,
+        "firstYear": 2017,
+        "lastYear": 2024
+      }
+    }
+  ],
+  "activity": {
+    "perYear": [
+      {
+        "year": 2017,
+        "supplier": {
+          "count": 1,
+          "valueEUR": 125
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
+      },
+      {
+        "year": 2024,
+        "supplier": {
+          "count": 1,
+          "valueEUR": 122500
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
+      }
+    ],
+    "byProcedureType": {
+      "Ajuste Direto Regime Geral": {
+        "count": 2,
+        "valueEUR": 122625
+      }
+    },
+    "supplierTop": [
+      {
+        "id": 10612296,
+        "date": "2024-03-07",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 122500,
+        "otherPartyNif": "510361242",
+        "otherPartyName": "Instituto de Gestão Financeira e Equipamentos da Justiça, I. P.",
+        "object": "24AS00006574-Aquisição de serviços de parqueamento de veículos automóveis do GAB em parque exterior na área metropolitana de\nLisboa"
+      },
+      {
+        "id": 3462787,
+        "date": "2017-02-13",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 125,
+        "otherPartyNif": "501510150",
+        "otherPartyName": "Hospital Dr. Francisco Zagalo",
+        "object": "49002517-Outros Serviços Especializados no transporte de viatura"
+      }
+    ],
+    "buyerTop": [],
+    "competitorTop": [],
+    "supplierNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "buyerNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "amendments": {
+      "amendedContractCount": 0,
+      "amendmentDeltaEUR": 0
+    },
+    "discounts": {
+      "withAnuncioCount": 0,
+      "meanDiscountPct": null
+    },
+    "distinctBuyers": 2,
+    "distinctSuppliers": 0,
+    "topBuyers": [
+      {
+        "nif": "510361242",
+        "name": "Instituto de Gestão Financeira e Equipamentos da Justiça, I. P.",
+        "count": 1,
+        "valueEUR": 122500
+      },
+      {
+        "nif": "501510150",
+        "name": "Hospital Dr. Francisco Zagalo",
+        "count": 1,
+        "valueEUR": 125
+      }
+    ],
+    "topSuppliers": []
+  }
+}

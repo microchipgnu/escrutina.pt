@@ -1,0 +1,106 @@
+{
+  "schemaVersion": 1,
+  "nif": "512073953",
+  "canonicalName": "Freguesia de Norte Grande",
+  "declaredNames": [
+    "Junta de Freguesia do Norte Grande"
+  ],
+  "country": {
+    "name": "Portugal",
+    "code": "PT"
+  },
+  "lifetime": {
+    "totalContracts": 2,
+    "supplierCount": 0,
+    "supplierTotalEUR": 0,
+    "buyerCount": 2,
+    "buyerTotalEUR": 192800.86
+  },
+  "politicians": [
+    {
+      "holderId": 9227,
+      "name": "André Bernardo Silva",
+      "tier": "B",
+      "kinds": [
+        "activity"
+      ],
+      "roles": [
+        "Presidente"
+      ],
+      "ongoing": true,
+      "exposure": null
+    }
+  ],
+  "activity": {
+    "perYear": [
+      {
+        "year": 2025,
+        "supplier": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "buyer": {
+          "count": 2,
+          "valueEUR": 192800.86
+        },
+        "competitorCount": 0
+      }
+    ],
+    "byProcedureType": {},
+    "supplierTop": [],
+    "buyerTop": [
+      {
+        "id": 11777094,
+        "date": "2025-10-07",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 145600,
+        "otherPartyNif": "512047235",
+        "otherPartyName": "Tecnovia Açores, Sociedade de Empreitadas, S.A.",
+        "object": "Empreitada do Parque de Estacionamento do Cemitério, Freguesia Norte Grande"
+      },
+      {
+        "id": 11768020,
+        "date": "2025-10-02",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 47200.86,
+        "otherPartyNif": "514675241",
+        "otherPartyName": "Jorge Miguel Mendonça, Unipessoal, Lda.",
+        "object": "Aquisição de Uma Viatura Ligeira de Transporte de Mercadorias"
+      }
+    ],
+    "competitorTop": [],
+    "supplierNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "buyerNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "amendments": {
+      "amendedContractCount": 0,
+      "amendmentDeltaEUR": 0
+    },
+    "discounts": {
+      "withAnuncioCount": 0,
+      "meanDiscountPct": null
+    },
+    "distinctBuyers": 0,
+    "distinctSuppliers": 2,
+    "topBuyers": [],
+    "topSuppliers": [
+      {
+        "nif": "512047235",
+        "name": "Tecnovia Açores, Sociedade de Empreitadas, S.A.",
+        "count": 1,
+        "valueEUR": 145600
+      },
+      {
+        "nif": "514675241",
+        "name": "Jorge Miguel Mendonça, Unipessoal, Lda.",
+        "count": 1,
+        "valueEUR": 47200.86
+      }
+    ]
+  }
+}

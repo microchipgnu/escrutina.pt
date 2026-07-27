@@ -1,0 +1,92 @@
+{
+  "schemaVersion": 1,
+  "nif": "510833144",
+  "canonicalName": "FREGUESIA DE FREIXO DE NUMÃO",
+  "declaredNames": [
+    "Freguesia freixo de Numão"
+  ],
+  "country": {
+    "name": "Portugal",
+    "code": "PT"
+  },
+  "lifetime": {
+    "totalContracts": 1,
+    "supplierCount": 0,
+    "supplierTotalEUR": 0,
+    "buyerCount": 1,
+    "buyerTotalEUR": 157651.24
+  },
+  "politicians": [
+    {
+      "holderId": 11121,
+      "name": "Paulo António Sadio Sobral",
+      "tier": "B",
+      "kinds": [
+        "activity"
+      ],
+      "roles": [
+        "Presidente"
+      ],
+      "ongoing": true,
+      "exposure": null
+    }
+  ],
+  "activity": {
+    "perYear": [
+      {
+        "year": 2020,
+        "supplier": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "buyer": {
+          "count": 1,
+          "valueEUR": 157651.24
+        },
+        "competitorCount": 0
+      }
+    ],
+    "byProcedureType": {},
+    "supplierTop": [],
+    "buyerTop": [
+      {
+        "id": 7421150,
+        "date": "2020-12-28",
+        "procedureType": "Concurso público",
+        "valueEUR": 157651.24,
+        "discountPct": 0.0146,
+        "otherPartyNif": "514455241",
+        "otherPartyName": "CONWAY, LDA",
+        "object": "Centro Interpretativo de Freixo de Numão"
+      }
+    ],
+    "competitorTop": [],
+    "supplierNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "buyerNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "amendments": {
+      "amendedContractCount": 0,
+      "amendmentDeltaEUR": 0
+    },
+    "discounts": {
+      "withAnuncioCount": 0,
+      "meanDiscountPct": null
+    },
+    "distinctBuyers": 0,
+    "distinctSuppliers": 1,
+    "topBuyers": [],
+    "topSuppliers": [
+      {
+        "nif": "514455241",
+        "name": "CONWAY, LDA",
+        "count": 1,
+        "valueEUR": 157651.24
+      }
+    ]
+  }
+}

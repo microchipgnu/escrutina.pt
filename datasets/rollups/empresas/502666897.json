@@ -1,0 +1,104 @@
+{
+  "schemaVersion": 1,
+  "nif": "502666897",
+  "canonicalName": "Associação Círculo Dr. José de Figueiredo - Amigos do Museu Nacional Soares Dos Reis",
+  "declaredNames": [
+    "Amigos Museu Soares dos Reis"
+  ],
+  "country": {
+    "name": "Portugal",
+    "code": "PT"
+  },
+  "lifetime": {
+    "totalContracts": 1,
+    "supplierCount": 1,
+    "supplierTotalEUR": 5410.52,
+    "buyerCount": 0,
+    "buyerTotalEUR": 0
+  },
+  "politicians": [
+    {
+      "holderId": 5152,
+      "name": "Maria do Rosário Gamboa Lopes de Carvalho",
+      "tier": "C",
+      "kinds": [
+        "activity"
+      ],
+      "roles": [
+        "Membro da Associação Circulo Dr. Jose Figueiredo"
+      ],
+      "ongoing": true,
+      "exposure": {
+        "contractCount": 1,
+        "totalValueEUR": 5410.52,
+        "ajusteDiretoCount": 1,
+        "ajusteDiretoValueEUR": 5410.52,
+        "distinctBuyers": 1,
+        "firstYear": 2020,
+        "lastYear": 2020
+      }
+    }
+  ],
+  "activity": {
+    "perYear": [
+      {
+        "year": 2020,
+        "supplier": {
+          "count": 1,
+          "valueEUR": 5410.52
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
+      }
+    ],
+    "byProcedureType": {
+      "Ajuste Direto Regime Geral": {
+        "count": 1,
+        "valueEUR": 5410.52
+      }
+    },
+    "supplierTop": [
+      {
+        "id": 6543813,
+        "date": "2020-04-20",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 5410.52,
+        "otherPartyNif": "501306099",
+        "otherPartyName": "Município do Porto",
+        "object": "Coprodução da Exposição de Graça Sarsfield e Francisca Siza - \"Nem 3 dias o mundo vê passar\" - Museu Nacional de Soares dos Reis."
+      }
+    ],
+    "buyerTop": [],
+    "competitorTop": [],
+    "supplierNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "buyerNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "amendments": {
+      "amendedContractCount": 0,
+      "amendmentDeltaEUR": 0
+    },
+    "discounts": {
+      "withAnuncioCount": 0,
+      "meanDiscountPct": null
+    },
+    "distinctBuyers": 1,
+    "distinctSuppliers": 0,
+    "topBuyers": [
+      {
+        "nif": "501306099",
+        "name": "Município do Porto",
+        "count": 1,
+        "valueEUR": 5410.52
+      }
+    ],
+    "topSuppliers": []
+  }
+}

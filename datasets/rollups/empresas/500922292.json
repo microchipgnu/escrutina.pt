@@ -1,0 +1,104 @@
+{
+  "schemaVersion": 1,
+  "nif": "500922292",
+  "canonicalName": "Cooagrical - Cooperativa Agricola das Caldas da Rainha, CRL",
+  "declaredNames": [
+    "Cooagrical - Coop. Agrícola do Concelho de Caldas da Rainha"
+  ],
+  "country": {
+    "name": "Portugal",
+    "code": "PT"
+  },
+  "lifetime": {
+    "totalContracts": 1,
+    "supplierCount": 1,
+    "supplierTotalEUR": 11174.96,
+    "buyerCount": 0,
+    "buyerTotalEUR": 0
+  },
+  "politicians": [
+    {
+      "holderId": 9283,
+      "name": "Tânia Margarida Camacho Formiga",
+      "tier": "B",
+      "kinds": [
+        "activity"
+      ],
+      "roles": [
+        "Administrativa"
+      ],
+      "ongoing": true,
+      "exposure": {
+        "contractCount": 1,
+        "totalValueEUR": 11174.96,
+        "ajusteDiretoCount": 1,
+        "ajusteDiretoValueEUR": 11174.96,
+        "distinctBuyers": 1,
+        "firstYear": 2021,
+        "lastYear": 2021
+      }
+    }
+  ],
+  "activity": {
+    "perYear": [
+      {
+        "year": 2021,
+        "supplier": {
+          "count": 1,
+          "valueEUR": 11174.96
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
+      }
+    ],
+    "byProcedureType": {
+      "Ajuste Direto Regime Geral": {
+        "count": 1,
+        "valueEUR": 11174.96
+      }
+    },
+    "supplierTop": [
+      {
+        "id": 7738013,
+        "date": "2021-06-07",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 11174.96,
+        "otherPartyNif": "600067963",
+        "otherPartyName": "Escola Profissional de Agricultura e Desenvolvimento Rural de Cister",
+        "object": "Aquisição de fertilizantes, fitoprotetores, adubos, plantas e sementes, para apoio à projetos de formação cofinanciados pelo POCH."
+      }
+    ],
+    "buyerTop": [],
+    "competitorTop": [],
+    "supplierNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "buyerNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "amendments": {
+      "amendedContractCount": 0,
+      "amendmentDeltaEUR": 0
+    },
+    "discounts": {
+      "withAnuncioCount": 0,
+      "meanDiscountPct": null
+    },
+    "distinctBuyers": 1,
+    "distinctSuppliers": 0,
+    "topBuyers": [
+      {
+        "nif": "600067963",
+        "name": "Escola Profissional de Agricultura e Desenvolvimento Rural de Cister",
+        "count": 1,
+        "valueEUR": 11174.96
+      }
+    ],
+    "topSuppliers": []
+  }
+}

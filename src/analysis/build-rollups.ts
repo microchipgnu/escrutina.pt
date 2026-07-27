@@ -1,0 +1,1355 @@
+/**
+ * Precompute site-ready rollups: one JSON per politico, one per declared
+ * company NIF, plus a global search index and corpus stats.
+ *
+ * Modeled on join-base-politicos.ts — an in-memory NIF index over the EpT
+ * declarations plus a single streaming pass over the BASE contratos NDJSON —
+ * enriched with the same joins findings.ts performs (modificações, anúncios,
+ * entidades, parlamento).
+ *
+ * Outputs (datasets/rollups/):
+ *   politicos/<holderId>.json   — declared links + per-company exposure
+ *   empresas/<nif>.json         — full BASE activity profile + linked politicos
+ *   search-index.json           — compact tuple arrays for site search/build
+ *   stats.json                  — corpus stats + global feeds
+ *
+ * Determinism: EUR rounded to cents, null/empty optional fields omitted,
+ * arrays deterministically sorted, and per-entity files carry no timestamp —
+ * combined with write-if-changed, reruns over unchanged data are no-ops.
+ * `generatedAt` lives only in stats.json and search-index.json.
+ *
+ * Privacy: personal (top-level) NIFs are matched for the selfContracting
+ * rollup but are never written to any output file.
+ *
+ * Usage:
+ *   bun run rollups
+ */
+
+import { createReadStream } from "node:fs";
+import { mkdir, readFile, readdir } from "node:fs/promises";
+import { createInterface } from "node:readline";
+import {
+  Politico,
+  ParlamentoDeputyActivity,
+  type Contrato,
+} from "@/core/types";
+import {
+  collectDeclaredLinksByNif,
+  type DeclaredLink,
+} from "@/analysis/lib/declared-links";
+import { classifyTier, type Tier } from "@/analysis/lib/tiers";
+
+const ROLLUPS_DIR = "datasets/rollups";
+const SUPPLIER_TOP_CAP = 100;
+const BUYER_TOP_CAP = 50;
+const COMPETITOR_TOP_CAP = 25;
+const OBJECT_MAX_CHARS = 140;
+const RECENT_FEED_CAP = 25;
+
+const KIND_TO_SOURCE: Record<DeclaredLink["kind"], string> = {
+  activity: "declared_activity",
+  shareholding: "declared_shareholding",
+  support: "declared_support",
+  other_activity: "declared_other_activity",
+};
+
+function r2(n: number): number {
+  return Math.round(n * 100) / 100;
+}
+
+function r4(n: number): number {
+  return Math.round(n * 10_000) / 10_000;
+}
+
+function yearOf(signingDate: string | null): number | null {
+  if (!signingDate) return null;
+  const y = parseInt(signingDate.slice(0, 4), 10);
+  return Number.isFinite(y) ? y : null;
+}
+
+// ── politicos ────────────────────────────────────────────────
+
+interface LinkOut {
+  kind: DeclaredLink["kind"];
+  declarationId: number;
+  declaredRole?: string;
+  declaredStartDate?: string;
+  declaredEndDate?: string;
+  ongoing: boolean;
+  declaredSharePercent?: number;
+  declaredSocialValueEUR?: number;
+}
+
+interface OfficeOut {
+  role: string;
+  entity: string;
+  board: string | null;
+  startDate: string | null;
+  endDate: string | null;
+  natureTypeLabel: string;
+  year: number;
+}
+
+interface CompanyLinkAgg {
+  links: LinkOut[];
+  sources: Set<string>;
+  roles: Set<string>;
+  kinds: Set<string>;
+  ongoing: boolean;
+  displayName: string | null;
+  /** Every declared entity-name variant this politico used for the NIF. */
+  names: Set<string>;
+}
+
+interface PoliticoSummary {
+  holderId: number;
+  name: string;
+  offices: OfficeOut[];
+  declarationCount: number;
+  mostRecentDeclarationId: number | null;
+  latestOfficeRole: string | null;
+  companies: Map<string, CompanyLinkAgg>;
+  selfContracting: {
+    contractCount: number;
+    totalValueEUR: number;
+    firstYear: number | null;
+    lastYear: number | null;
+  } | null;
+}
+
+function linkOut(l: DeclaredLink): LinkOut {
+  const out: LinkOut = {
+    kind: l.kind,
+    declarationId: l.declarationId,
+    ongoing: !l.declaredEndDate,
+  };
+  if (l.declaredRole) out.declaredRole = l.declaredRole;
+  if (l.declaredStartDate) out.declaredStartDate = l.declaredStartDate;
+  if (l.declaredEndDate) out.declaredEndDate = l.declaredEndDate;
+  if (l.declaredSharePercent !== null) out.declaredSharePercent = l.declaredSharePercent;
+  if (l.declaredSocialValueEUR !== null) out.declaredSocialValueEUR = l.declaredSocialValueEUR;
+  return out;
+}
+
+async function loadPoliticos(dir: string): Promise<{
+  politicos: Map<number, PoliticoSummary>;
+  companyHolders: Map<string, number[]>;
+  personalHolders: Map<string, number[]>;
+}> {
+  const politicos = new Map<number, PoliticoSummary>();
+  const companyHolders = new Map<string, number[]>();
+  const personalHolders = new Map<string, number[]>();
+
+  const files = (await readdir(dir))
+    .filter((f) => f.endsWith(".json"))
+    .sort((a, b) => parseInt(a, 10) - parseInt(b, 10));
+
+  for (const file of files) {
+    const raw = JSON.parse(await readFile(`${dir}/${file}`, "utf8")) as unknown;
+    const parsed = Politico.safeParse(raw);
+    if (!parsed.success) continue;
+    const p = parsed.data;
+
+    // Office history, deduped across declarations.
+    const seen = new Set<string>();
+    const offices: OfficeOut[] = [];
+    for (const d of p.declarations) {
+      const o: OfficeOut = {
+        role: d.role,
+        entity: d.entity,
+        board: d.board,
+        startDate: d.startDate,
+        endDate: d.endDate,
+        natureTypeLabel: d.natureTypeLabel,
+        year: d.year,
+      };
+      const key = JSON.stringify([o.role, o.entity, o.board, o.startDate, o.endDate, o.natureTypeLabel, o.year]);
+      if (seen.has(key)) continue;
+      seen.add(key);
+      offices.push(o);
+    }
+    offices.sort((a, b) => {
+      if (a.year !== b.year) return b.year - a.year;
+      const sd = (b.startDate ?? "").localeCompare(a.startDate ?? "");
+      if (sd !== 0) return sd;
+      return a.role.localeCompare(b.role);
+    });
+
+    const latestDecl =
+      p.declarations.find((d) => d.declarationId === p.mostRecentDeclarationId) ??
+      p.declarations[0];
+
+    const companies = new Map<string, CompanyLinkAgg>();
+    for (const [nif, links] of collectDeclaredLinksByNif(p)) {
+      if (!/^\d{9}$/.test(nif)) continue; // company NIFs must be 9-digit
+      const agg: CompanyLinkAgg = {
+        links: [],
+        sources: new Set(),
+        roles: new Set(),
+        kinds: new Set(),
+        ongoing: false,
+        displayName: null,
+        names: new Set(),
+      };
+      for (const l of links) {
+        agg.links.push(linkOut(l));
+        agg.sources.add(KIND_TO_SOURCE[l.kind]);
+        agg.kinds.add(l.kind);
+        if (l.declaredRole) agg.roles.add(l.declaredRole);
+        if (!l.declaredEndDate) agg.ongoing = true;
+        if (l.declaredEntityName) {
+          agg.names.add(l.declaredEntityName);
+          if (agg.displayName === null) agg.displayName = l.declaredEntityName;
+        }
+      }
+      companies.set(nif, agg);
+      const holders = companyHolders.get(nif) ?? [];
+      holders.push(p.holderId);
+      companyHolders.set(nif, holders);
+    }
+
+    // Personal top-level NIF — tracked for selfContracting only, never emitted.
+    if (p.nif) {
+      const nif = String(p.nif).trim();
+      if (nif) {
+        const holders = personalHolders.get(nif) ?? [];
+        holders.push(p.holderId);
+        personalHolders.set(nif, holders);
+      }
+    }
+
+    politicos.set(p.holderId, {
+      holderId: p.holderId,
+      name: p.name,
+      offices,
+      declarationCount: p.declarations.length,
+      mostRecentDeclarationId: p.mostRecentDeclarationId,
+      latestOfficeRole: latestDecl?.role ?? null,
+      companies,
+      selfContracting: null,
+    });
+  }
+
+  return { politicos, companyHolders, personalHolders };
+}
+
+// ── modificações ─────────────────────────────────────────────
+
+interface ModsInfo {
+  count: number;
+  /** priceAfterModification of the latest (by modifDate ASC order) price-carrying mod. */
+  lastPriceAfterModification: number | null;
+}
+
+async function loadModifications(dir: string): Promise<Map<number, ModsInfo>> {
+  const raw = new Map<number, Array<{ modifDate: string | null; price: number | null }>>();
+  let files: string[] = [];
+  try {
+    files = (await readdir(dir))
+      .filter((f) => /^modificacoes-\d{4}\.ndjson$/.test(f))
+      .sort();
+  } catch {
+    return new Map(); // directory missing → no amendments known
+  }
+  for (const file of files) {
+    const rl = createInterface({
+      input: createReadStream(`${dir}/${file}`, { encoding: "utf8" }),
+      crlfDelay: Infinity,
+    });
+    for await (const line of rl) {
+      if (!line.trim()) continue;
+      const m = JSON.parse(line) as {
+        contractId: number;
+        modifDate: string | null;
+        priceAfterModification: number | null;
+      };
+      const arr = raw.get(m.contractId) ?? [];
+      arr.push({ modifDate: m.modifDate, price: m.priceAfterModification });
+      raw.set(m.contractId, arr);
+    }
+  }
+  const out = new Map<number, ModsInfo>();
+  for (const [contractId, arr] of raw) {
+    // Same semantics as findings.ts: sort by modifDate ASC, then the last
+    // mod with a non-null price defines the amended value.
+    arr.sort((a, b) => (a.modifDate ?? "").localeCompare(b.modifDate ?? ""));
+    const lastPriceMod = [...arr].reverse().find((m) => m.price !== null);
+    out.set(contractId, {
+      count: arr.length,
+      lastPriceAfterModification: lastPriceMod?.price ?? null,
+    });
+  }
+  return out;
+}
+
+// ── anúncios ─────────────────────────────────────────────────
+
+/**
+ * Map keyed by "announcementNumber|buyerNif" → basePriceEUR of the earliest
+ * (by publicationDate) announcement for that procedure. Same join + earliest
+ * semantics as findings.ts loadAnunciosByNumber, but only the base price is
+ * retained — the heavy text fields are dropped.
+ */
+async function loadAnuncioBasePrices(dir: string): Promise<Map<string, number | null>> {
+  const earliest = new Map<string, { pubDate: string; base: number | null }>();
+  let files: string[] = [];
+  try {
+    files = (await readdir(dir))
+      .filter((f) => /^anuncios-\d{4}\.ndjson$/.test(f))
+      .sort();
+  } catch {
+    return new Map();
+  }
+  for (const file of files) {
+    const rl = createInterface({
+      input: createReadStream(`${dir}/${file}`, { encoding: "utf8" }),
+      crlfDelay: Infinity,
+    });
+    for await (const line of rl) {
+      if (!line.trim()) continue;
+      const a = JSON.parse(line) as {
+        announcementNumber: string;
+        buyerNif: string | null;
+        publicationDate: string | null;
+        basePriceEUR: number | null;
+      };
+      if (!a.buyerNif) continue;
+      const key = `${a.announcementNumber}|${a.buyerNif}`;
+      const pd = a.publicationDate ?? "";
+      const prev = earliest.get(key);
+      if (!prev || pd < prev.pubDate) {
+        earliest.set(key, { pubDate: pd, base: a.basePriceEUR });
+      }
+    }
+  }
+  const out = new Map<string, number | null>();
+  for (const [key, { base }] of earliest) out.set(key, base);
+  return out;
+}
+
+// ── entidades ────────────────────────────────────────────────
+
+interface EntidadeInfo {
+  canonicalName: string;
+  totalContracts: number;
+  supplierCount: number;
+  supplierTotalEUR: number;
+  buyerCount: number;
+  buyerTotalEUR: number;
+  countryName: string | null;
+  countryCode: string | null;
+}
+
+async function loadEntidades(
+  path: string,
+  wanted: ReadonlySet<string>,
+): Promise<{ byNif: Map<string, EntidadeInfo>; totalLines: number }> {
+  const byNif = new Map<string, EntidadeInfo>();
+  let totalLines = 0;
+  if (!(await Bun.file(path).exists())) return { byNif, totalLines };
+  const rl = createInterface({
+    input: createReadStream(path, { encoding: "utf8" }),
+    crlfDelay: Infinity,
+  });
+  for await (const line of rl) {
+    if (!line.trim()) continue;
+    totalLines++;
+    try {
+      const e = JSON.parse(line) as {
+        nif: string;
+        name: string;
+        totalContracts: number;
+        supplierCount: number;
+        supplierTotalEUR: number;
+        buyerCount: number;
+        buyerTotalEUR: number;
+        countryName: string | null;
+        countryCode: string | null;
+      };
+      if (wanted.has(e.nif) && !byNif.has(e.nif)) {
+        byNif.set(e.nif, {
+          canonicalName: e.name,
+          totalContracts: e.totalContracts,
+          supplierCount: e.supplierCount,
+          supplierTotalEUR: e.supplierTotalEUR,
+          buyerCount: e.buyerCount,
+          buyerTotalEUR: e.buyerTotalEUR,
+          countryName: e.countryName,
+          countryCode: e.countryCode,
+        });
+      }
+    } catch {
+      // skip malformed
+    }
+  }
+  return { byNif, totalLines };
+}
+
+// ── parlamento ───────────────────────────────────────────────
+
+interface DeputyAgg {
+  tokens: Set<string>;
+  legislatures: Set<string>;
+  parties: Set<string>;
+  initiativeCount: number;
+  interventionCount: number;
+  committeeCount: number;
+}
+
+interface ParliamentaryOut {
+  matched: true;
+  ambiguous: boolean;
+  parties: string[];
+  legislatures: string[];
+  initiativeCount: number;
+  interventionCount: number;
+  committeeCount: number;
+}
+
+function tokenizeName(name: string): Set<string> {
+  return new Set(
+    name
+      .toLowerCase()
+      .normalize("NFD")
+      .replace(/\p{Diacritic}/gu, "")
+      .replace(/[^a-z\s]/g, " ")
+      .split(/\s+/)
+      .filter((t) => t.length > 1),
+  );
+}
+
+const LEGISLATURE_ORDER: Record<string, number> = {
+  I: 1,  II: 2,  III: 3,  IV: 4,  V: 5,
+  VI: 6, VII: 7, VIII: 8, IX: 9,  X: 10,
+  XI: 11, XII: 12, XIII: 13, XIV: 14, XV: 15, XVI: 16, XVII: 17,
+};
+
+async function loadDeputyAggregates(dir = "datasets/parlamento"): Promise<Map<number, DeputyAgg> | null> {
+  let files: string[] = [];
+  try {
+    files = (await readdir(dir))
+      .filter((f) => f.startsWith("atividade-") && f.endsWith(".ndjson"))
+      .sort();
+  } catch {
+    return null;
+  }
+  if (files.length === 0) return null;
+
+  const byBid = new Map<number, DeputyAgg>();
+  for (const f of files) {
+    const rl = createInterface({
+      input: createReadStream(`${dir}/${f}`, { encoding: "utf8" }),
+      crlfDelay: Infinity,
+    });
+    for await (const line of rl) {
+      if (!line.trim()) continue;
+      const parsed = ParlamentoDeputyActivity.safeParse(JSON.parse(line));
+      if (!parsed.success) continue;
+      const a = parsed.data;
+      let agg = byBid.get(a.deputyBid);
+      if (!agg) {
+        agg = {
+          tokens: new Set(),
+          legislatures: new Set(),
+          parties: new Set(),
+          initiativeCount: 0,
+          interventionCount: 0,
+          committeeCount: 0,
+        };
+        byBid.set(a.deputyBid, agg);
+      }
+      for (const t of tokenizeName(a.parliamentaryName)) agg.tokens.add(t);
+      if (a.fullName) for (const t of tokenizeName(a.fullName)) agg.tokens.add(t);
+      agg.legislatures.add(a.legislature);
+      for (const p of a.partyHistory) agg.parties.add(p.party);
+      agg.initiativeCount += a.initiativeCount;
+      agg.interventionCount += a.interventionCount;
+      agg.committeeCount += a.committeeCount;
+    }
+  }
+  return byBid;
+}
+
+function matchParliamentary(
+  politicoName: string,
+  byBid: Map<number, DeputyAgg>,
+): ParliamentaryOut | null {
+  const pTokens = tokenizeName(politicoName);
+  if (pTokens.size < 2) return null;
+  const matched: DeputyAgg[] = [];
+  for (const agg of byBid.values()) {
+    let allPresent = true;
+    for (const t of pTokens) {
+      if (!agg.tokens.has(t)) {
+        allPresent = false;
+        break;
+      }
+    }
+    if (allPresent) matched.push(agg);
+  }
+  if (matched.length === 0) return null;
+
+  const parties = new Set<string>();
+  const legislatures = new Set<string>();
+  let initiativeCount = 0;
+  let interventionCount = 0;
+  let committeeCount = 0;
+  for (const m of matched) {
+    for (const p of m.parties) parties.add(p);
+    for (const l of m.legislatures) legislatures.add(l);
+    initiativeCount += m.initiativeCount;
+    interventionCount += m.interventionCount;
+    committeeCount += m.committeeCount;
+  }
+  return {
+    matched: true,
+    ambiguous: matched.length > 1,
+    parties: Array.from(parties).sort(),
+    legislatures: Array.from(legislatures).sort(
+      (a, b) => (LEGISLATURE_ORDER[a] ?? 0) - (LEGISLATURE_ORDER[b] ?? 0),
+    ),
+    initiativeCount,
+    interventionCount,
+    committeeCount,
+  };
+}
+
+// ── company accumulators ─────────────────────────────────────
+
+interface RowOut {
+  id: number;
+  date?: string;
+  procedureType?: string;
+  valueEUR?: number;
+  valueAmendedEUR?: number;
+  discountPct?: number;
+  otherPartyNif?: string;
+  otherPartyName?: string;
+  object?: string;
+}
+
+/** Bounded top-N buffer: insert freely; at 2N, sort desc and trim to N.
+ *  Dropped rows can never re-enter the true top-N, so the final result is exact. */
+class TopRows {
+  rows: RowOut[] = [];
+  constructor(private cap: number) {}
+  push(row: RowOut) {
+    this.rows.push(row);
+    if (this.rows.length >= this.cap * 2) {
+      this.rows.sort(rowCmp);
+      this.rows.length = this.cap;
+    }
+  }
+  finish(): RowOut[] {
+    this.rows.sort(rowCmp);
+    if (this.rows.length > this.cap) this.rows.length = this.cap;
+    return this.rows;
+  }
+}
+
+function rowCmp(a: RowOut, b: RowOut): number {
+  const av = a.valueEUR ?? 0;
+  const bv = b.valueEUR ?? 0;
+  if (av !== bv) return bv - av;
+  return a.id - b.id;
+}
+
+interface YearAcc {
+  supplierCount: number;
+  supplierValue: number;
+  buyerCount: number;
+  buyerValue: number;
+  competitorCount: number;
+}
+
+interface PartyAcc {
+  nif: string | null;
+  name: string;
+  count: number;
+  value: number;
+}
+
+interface CompanyAcc {
+  nif: string;
+  perYear: Map<number, YearAcc>;
+  byProc: Map<string, { count: number; value: number }>;
+  topBuyers: Map<string, PartyAcc>;
+  topSuppliers: Map<string, PartyAcc>;
+  supplierRows: TopRows;
+  buyerRows: TopRows;
+  competitorRows: TopRows;
+  amendedContractCount: number;
+  amendmentDelta: number;
+  withAnuncioCount: number;
+  discountSum: number;
+  discountN: number;
+  // Supplier-side exposure, deduped by contractId (rank-leads semantics).
+  expIds: Set<number>;
+  expValue: number;
+  adCount: number;
+  adValue: number;
+  expBuyers: Set<string>;
+  firstYear: number;
+  lastYear: number;
+  /** Supplier contracts in the trailing window, for the 365d pair feed. */
+  recent: Array<{ date: string; value: number }>;
+}
+
+function newCompanyAcc(nif: string): CompanyAcc {
+  return {
+    nif,
+    perYear: new Map(),
+    byProc: new Map(),
+    topBuyers: new Map(),
+    topSuppliers: new Map(),
+    supplierRows: new TopRows(SUPPLIER_TOP_CAP),
+    buyerRows: new TopRows(BUYER_TOP_CAP),
+    competitorRows: new TopRows(COMPETITOR_TOP_CAP),
+    amendedContractCount: 0,
+    amendmentDelta: 0,
+    withAnuncioCount: 0,
+    discountSum: 0,
+    discountN: 0,
+    expIds: new Set(),
+    expValue: 0,
+    adCount: 0,
+    adValue: 0,
+    expBuyers: new Set(),
+    firstYear: 3000,
+    lastYear: 0,
+    recent: [],
+  };
+}
+
+function yearAcc(acc: CompanyAcc, year: number): YearAcc {
+  let y = acc.perYear.get(year);
+  if (!y) {
+    y = { supplierCount: 0, supplierValue: 0, buyerCount: 0, buyerValue: 0, competitorCount: 0 };
+    acc.perYear.set(year, y);
+  }
+  return y;
+}
+
+interface RecentFeedItem {
+  contractId: number;
+  date: string;
+  valueEUR: number | null;
+  procedureType: string | null;
+  companyNif: string;
+  buyerName: string | null;
+}
+
+// ── output helpers ───────────────────────────────────────────
+
+const writeStats = { created: 0, updated: 0, unchanged: 0, bytes: 0 };
+
+async function writeIfChanged(path: string, content: string): Promise<void> {
+  let existing: string | null = null;
+  try {
+    existing = await Bun.file(path).text();
+  } catch {
+    // new file
+  }
+  if (existing === content) {
+    writeStats.unchanged++;
+    return;
+  }
+  await Bun.write(path, content);
+  writeStats.bytes += Buffer.byteLength(content, "utf8");
+  if (existing === null) writeStats.created++;
+  else writeStats.updated++;
+}
+
+function exposureOut(acc: CompanyAcc | undefined) {
+  if (!acc || acc.expIds.size === 0) return null;
+  return {
+    contractCount: acc.expIds.size,
+    totalValueEUR: r2(acc.expValue),
+    ajusteDiretoCount: acc.adCount,
+    ajusteDiretoValueEUR: r2(acc.adValue),
+    distinctBuyers: acc.expBuyers.size,
+    firstYear: acc.firstYear === 3000 ? null : acc.firstYear,
+    lastYear: acc.lastYear === 0 ? null : acc.lastYear,
+  };
+}
+
+function formatEUR(n: number): string {
+  return new Intl.NumberFormat("pt-PT", {
+    style: "currency",
+    currency: "EUR",
+    maximumFractionDigits: 0,
+  }).format(n);
+}
+
+// ── main ─────────────────────────────────────────────────────
+
+async function main() {
+  const startedAt = Date.now();
+  const generatedAt = new Date().toISOString();
+
+  console.log("→ indexing politicos (template-aware)…");
+  const { politicos, companyHolders, personalHolders } = await loadPoliticos(
+    "datasets/politicos/entries",
+  );
+  for (const holders of companyHolders.values()) holders.sort((a, b) => a - b);
+  const politicosWithLinks = Array.from(politicos.values()).filter(
+    (p) => p.companies.size > 0,
+  ).length;
+  console.log(`  ${politicos.size} politicos loaded (${politicosWithLinks} with declared company links)`);
+  console.log(`  ${companyHolders.size} distinct company NIFs tracked`);
+  console.log(`  ${personalHolders.size} personal NIFs tracked (selfContracting only)`);
+
+  console.log("→ loading modificações…");
+  const modsByContract = await loadModifications("datasets/contratos-modificacoes");
+  console.log(`  ${modsByContract.size} contracts with amendments`);
+
+  console.log("→ loading anúncios…");
+  const anuncioBase = await loadAnuncioBasePrices("datasets/anuncios");
+  console.log(`  ${anuncioBase.size} announcement keys`);
+
+  console.log("→ streaming entidades…");
+  const wantedEntidades = new Set(companyHolders.keys());
+  const { byNif: entidades, totalLines: entidadesTotal } = await loadEntidades(
+    "datasets/base-entidades/entidades.ndjson",
+    wantedEntidades,
+  );
+  console.log(`  ${entidadesTotal} scanned, ${entidades.size}/${wantedEntidades.size} tracked NIFs matched`);
+
+  console.log("→ loading parlamento…");
+  const deputyAggs = await loadDeputyAggregates();
+  console.log(deputyAggs ? `  ${deputyAggs.size} deputies indexed` : "  (no parlamento data)");
+
+  // ── the streaming pass ─────────────────────────────────────
+  console.log("→ streaming contratos (all years)…");
+  const companies = new Map<string, CompanyAcc>();
+  for (const nif of companyHolders.keys()) companies.set(nif, newCompanyAcc(nif));
+
+  const contratosDir = "datasets/contratos";
+  const yearFiles = (await readdir(contratosDir))
+    .filter((f) => /^contratos-\d{4}\.ndjson$/.test(f))
+    .sort();
+  const fileYears = yearFiles
+    .map((f) => parseInt(f.match(/contratos-(\d{4})/)?.[1] ?? "0", 10))
+    .filter((y) => y > 0);
+  const minYear = Math.min(...fileYears);
+  const maxYear = Math.max(...fileYears);
+  // Lower bound for the trailing-365d window buffers; the true cutoff is
+  // computed from the max tracked signingDate after the pass.
+  const recentBound = `${maxYear - 1}-01-01`;
+  console.log(`  found ${yearFiles.length} year files (${minYear}–${maxYear})`);
+
+  let contractsScanned = 0;
+  let lastContractDate = "";
+  let maxTrackedSigningDate = "";
+  const recentFeed: RecentFeedItem[] = [];
+
+  const selfAcc = new Map<
+    number,
+    { contractCount: number; totalValueEUR: number; firstYear: number; lastYear: number }
+  >();
+
+  for (const file of yearFiles) {
+    console.log(`  → ${file}`);
+    const stream = createReadStream(`${contratosDir}/${file}`, { encoding: "utf8" });
+    const rl = createInterface({ input: stream, crlfDelay: Infinity });
+
+    for await (const line of rl) {
+      if (!line.trim()) continue;
+      contractsScanned++;
+      if (contractsScanned % 250_000 === 0) {
+        console.log(`    … ${contractsScanned} contracts scanned`);
+      }
+      const c = JSON.parse(line) as Contrato;
+
+      if (c.signingDate && c.signingDate > lastContractDate) lastContractDate = c.signingDate;
+
+      const buyerNif = c.buyer?.nif ?? null;
+      const supplierNifs = new Set<string>();
+      for (const s of c.suppliers) supplierNifs.add(s.nif);
+      const competitorNifs = new Set<string>();
+      for (const s of c.competitors) {
+        if (!supplierNifs.has(s.nif)) competitorNifs.add(s.nif); // supplier side wins
+      }
+
+      let anyTracked = buyerNif !== null && companies.has(buyerNif);
+      if (!anyTracked) {
+        for (const nif of supplierNifs) {
+          if (companies.has(nif) || personalHolders.has(nif)) {
+            anyTracked = true;
+            break;
+          }
+        }
+      }
+      if (!anyTracked) {
+        for (const nif of competitorNifs) {
+          if (companies.has(nif)) {
+            anyTracked = true;
+            break;
+          }
+        }
+      }
+      if (!anyTracked) continue;
+
+      // Enrichment (once per matched contract) — mirrors findings.ts.
+      const cv = c.contractValue;
+      const mods = modsByContract.get(c.contractId);
+      const amendedValue = mods?.lastPriceAfterModification ?? null;
+      let anuncioMatched = false;
+      let discountPct: number | null = null;
+      if (c.announcementNumber && buyerNif) {
+        const base = anuncioBase.get(`${c.announcementNumber}|${buyerNif}`);
+        if (base !== undefined && base !== null && base > 0) {
+          anuncioMatched = true;
+          if (cv !== null) discountPct = 1 - cv / base;
+        }
+      }
+
+      const makeRow = (otherNif: string | null, otherName: string | null): RowOut => {
+        const row: RowOut = { id: c.contractId };
+        const d = c.signingDate?.slice(0, 10);
+        if (d) row.date = d;
+        if (c.procedureType) row.procedureType = c.procedureType;
+        if (cv !== null) row.valueEUR = r2(cv);
+        if (amendedValue !== null) row.valueAmendedEUR = r2(amendedValue);
+        if (discountPct !== null) row.discountPct = r4(discountPct);
+        if (otherNif) row.otherPartyNif = otherNif;
+        if (otherName) row.otherPartyName = otherName;
+        if (c.object) row.object = c.object.slice(0, OBJECT_MAX_CHARS);
+        return row;
+      };
+
+      // Supplier side.
+      for (const nif of supplierNifs) {
+        const acc = companies.get(nif);
+        if (acc) {
+          const y = yearAcc(acc, c.year);
+          y.supplierCount++;
+          y.supplierValue += cv ?? 0;
+
+          const procKey = c.procedureType ?? "—";
+          const proc = acc.byProc.get(procKey) ?? { count: 0, value: 0 };
+          proc.count++;
+          proc.value += cv ?? 0;
+          acc.byProc.set(procKey, proc);
+
+          const buyerKey = buyerNif ?? c.buyer?.name ?? "—";
+          const buyer = acc.topBuyers.get(buyerKey) ?? {
+            nif: buyerNif,
+            name: c.buyer?.name ?? "—",
+            count: 0,
+            value: 0,
+          };
+          buyer.count++;
+          buyer.value += cv ?? 0;
+          acc.topBuyers.set(buyerKey, buyer);
+
+          acc.supplierRows.push(makeRow(buyerNif, c.buyer?.name ?? null));
+
+          if (mods && mods.count > 0) {
+            acc.amendedContractCount++;
+            acc.amendmentDelta += (amendedValue ?? cv ?? 0) - (cv ?? 0);
+          }
+          if (anuncioMatched) {
+            acc.withAnuncioCount++;
+            if (discountPct !== null) {
+              acc.discountSum += discountPct;
+              acc.discountN++;
+            }
+          }
+
+          // Exposure — deduped by contractId (rank-leads semantics).
+          if (!acc.expIds.has(c.contractId)) {
+            acc.expIds.add(c.contractId);
+            acc.expValue += cv ?? 0;
+            if (c.procedureType?.includes("Ajuste Direto")) {
+              acc.adCount++;
+              acc.adValue += cv ?? 0;
+            }
+            if (buyerNif) acc.expBuyers.add(buyerNif);
+            const yr = yearOf(c.signingDate);
+            if (yr !== null) {
+              if (yr < acc.firstYear) acc.firstYear = yr;
+              if (yr > acc.lastYear) acc.lastYear = yr;
+            }
+            if (c.signingDate) {
+              if (c.signingDate > maxTrackedSigningDate) maxTrackedSigningDate = c.signingDate;
+              if (c.signingDate >= recentBound) {
+                acc.recent.push({ date: c.signingDate, value: cv ?? 0 });
+              }
+            }
+          }
+
+          if (c.signingDate) {
+            recentFeed.push({
+              contractId: c.contractId,
+              date: c.signingDate,
+              valueEUR: cv,
+              procedureType: c.procedureType,
+              companyNif: nif,
+              buyerName: c.buyer?.name ?? null,
+            });
+            if (recentFeed.length >= RECENT_FEED_CAP * 4) {
+              recentFeed.sort(recentFeedCmp);
+              recentFeed.length = RECENT_FEED_CAP;
+            }
+          }
+        }
+
+        // Personal-NIF supplier match → selfContracting.
+        const selfHolders = personalHolders.get(nif);
+        if (selfHolders) {
+          for (const holderId of selfHolders) {
+            let s = selfAcc.get(holderId);
+            if (!s) {
+              s = { contractCount: 0, totalValueEUR: 0, firstYear: 3000, lastYear: 0 };
+              selfAcc.set(holderId, s);
+            }
+            s.contractCount++;
+            s.totalValueEUR += cv ?? 0;
+            const yr = yearOf(c.signingDate);
+            if (yr !== null) {
+              if (yr < s.firstYear) s.firstYear = yr;
+              if (yr > s.lastYear) s.lastYear = yr;
+            }
+          }
+        }
+      }
+
+      // Buyer side.
+      if (buyerNif) {
+        const acc = companies.get(buyerNif);
+        if (acc) {
+          const y = yearAcc(acc, c.year);
+          y.buyerCount++;
+          y.buyerValue += cv ?? 0;
+          for (const s of c.suppliers) {
+            const sup = acc.topSuppliers.get(s.nif) ?? {
+              nif: s.nif,
+              name: s.name,
+              count: 0,
+              value: 0,
+            };
+            sup.count++;
+            sup.value += cv ?? 0;
+            acc.topSuppliers.set(s.nif, sup);
+          }
+          const first = c.suppliers[0];
+          acc.buyerRows.push(makeRow(first?.nif ?? null, first?.name ?? null));
+        }
+      }
+
+      // Competitor side (non-winning bids).
+      for (const nif of competitorNifs) {
+        const acc = companies.get(nif);
+        if (!acc) continue;
+        yearAcc(acc, c.year).competitorCount++;
+        acc.competitorRows.push(makeRow(buyerNif, c.buyer?.name ?? null));
+      }
+    }
+  }
+  console.log(`  ${contractsScanned} contracts scanned`);
+
+  for (const [holderId, s] of selfAcc) {
+    const p = politicos.get(holderId);
+    if (!p) continue;
+    p.selfContracting = {
+      contractCount: s.contractCount,
+      totalValueEUR: r2(s.totalValueEUR),
+      firstYear: s.firstYear === 3000 ? null : s.firstYear,
+      lastYear: s.lastYear === 0 ? null : s.lastYear,
+    };
+  }
+
+  // ── derived: tiers, pairs, feeds ───────────────────────────
+  console.log("→ computing pairs + feeds…");
+
+  const companyName = (nif: string): string => {
+    const canonical = entidades.get(nif)?.canonicalName;
+    if (canonical) return canonical;
+    for (const holderId of companyHolders.get(nif) ?? []) {
+      const dn = politicos.get(holderId)?.companies.get(nif)?.displayName;
+      if (dn) return dn;
+    }
+    return `NIF ${nif}`;
+  };
+
+  interface PairOut {
+    holderId: number;
+    politicoName: string;
+    companyNif: string;
+    companyName: string;
+    contractCount: number;
+    totalValueEUR: number;
+  }
+  const pairsAllTime: PairOut[] = [];
+  const pairs365d: PairOut[] = [];
+
+  // 365d window cutoff, anchored on the max tracked signingDate.
+  let cutoff365 = "";
+  if (maxTrackedSigningDate) {
+    cutoff365 = new Date(
+      new Date(maxTrackedSigningDate).getTime() - 365 * 24 * 3600 * 1000,
+    ).toISOString();
+    if (cutoff365 < recentBound) {
+      console.warn(
+        `  ⚠ 365d cutoff ${cutoff365.slice(0, 10)} precedes the buffered window (${recentBound}); clamping`,
+      );
+      cutoff365 = recentBound;
+    }
+  }
+
+  for (const [nif, holders] of companyHolders) {
+    const acc = companies.get(nif)!;
+    if (acc.expIds.size === 0) continue;
+    let windowCount = 0;
+    let windowValue = 0;
+    if (cutoff365) {
+      for (const rc of acc.recent) {
+        if (rc.date >= cutoff365) {
+          windowCount++;
+          windowValue += rc.value;
+        }
+      }
+    }
+    const name = companyName(nif);
+    for (const holderId of holders) {
+      const p = politicos.get(holderId);
+      if (!p) continue;
+      pairsAllTime.push({
+        holderId,
+        politicoName: p.name,
+        companyNif: nif,
+        companyName: name,
+        contractCount: acc.expIds.size,
+        totalValueEUR: r2(acc.expValue),
+      });
+      if (windowCount > 0) {
+        pairs365d.push({
+          holderId,
+          politicoName: p.name,
+          companyNif: nif,
+          companyName: name,
+          contractCount: windowCount,
+          totalValueEUR: r2(windowValue),
+        });
+      }
+    }
+  }
+  const pairCmp = (a: PairOut, b: PairOut) => {
+    if (a.totalValueEUR !== b.totalValueEUR) return b.totalValueEUR - a.totalValueEUR;
+    if (a.holderId !== b.holderId) return a.holderId - b.holderId;
+    return a.companyNif.localeCompare(b.companyNif);
+  };
+  pairsAllTime.sort(pairCmp);
+  pairs365d.sort(pairCmp);
+
+  const companiesWithContracts = Array.from(companies.values()).filter(
+    (a) => a.expIds.size > 0,
+  );
+  const topCompanies = [...companiesWithContracts]
+    .sort((a, b) => {
+      if (a.expValue !== b.expValue) return b.expValue - a.expValue;
+      return a.nif.localeCompare(b.nif);
+    })
+    .slice(0, 10)
+    .map((a) => ({
+      nif: a.nif,
+      name: companyName(a.nif),
+      contractCount: a.expIds.size,
+      totalValueEUR: r2(a.expValue),
+      politicianCount: (companyHolders.get(a.nif) ?? []).length,
+    }));
+
+  recentFeed.sort(recentFeedCmp);
+  recentFeed.length = Math.min(recentFeed.length, RECENT_FEED_CAP);
+  const recentTrackedContracts = recentFeed.map((f) => {
+    const item: Record<string, unknown> = {
+      contractId: f.contractId,
+      date: f.date.slice(0, 10),
+    };
+    if (f.valueEUR !== null) item.valueEUR = r2(f.valueEUR);
+    if (f.procedureType) item.procedureType = f.procedureType;
+    item.companyNif = f.companyNif;
+    item.companyName = companyName(f.companyNif);
+    item.holderIds = companyHolders.get(f.companyNif) ?? [];
+    if (f.buyerName) item.buyerName = f.buyerName;
+    return item;
+  });
+
+  // ── emit: politicos/<holderId>.json ────────────────────────
+  console.log("→ writing rollups…");
+  await mkdir(`${ROLLUPS_DIR}/politicos`, { recursive: true });
+  await mkdir(`${ROLLUPS_DIR}/empresas`, { recursive: true });
+
+  const politicoTuples: Array<[number, string, string | null, number, number]> = [];
+
+  for (const p of politicos.values()) {
+    const parliamentary = deputyAggs ? matchParliamentary(p.name, deputyAggs) : null;
+
+    const companiesOut = Array.from(p.companies.entries()).map(([nif, agg]) => {
+      const acc = companies.get(nif);
+      const exposure = exposureOut(acc);
+      const tier: Tier = classifyTier(agg.sources, agg.roles);
+      const canonical = entidades.get(nif)?.canonicalName ?? null;
+      const out: Record<string, unknown> = {
+        nif,
+        displayName: agg.displayName ?? canonical ?? `NIF ${nif}`,
+      };
+      if (canonical) out.canonicalName = canonical;
+      out.links = agg.links;
+      out.tier = tier;
+      out.exposure = exposure;
+      return { out, sortValue: exposure?.totalValueEUR ?? -1, nif };
+    });
+    companiesOut.sort((a, b) => {
+      if (a.sortValue !== b.sortValue) return b.sortValue - a.sortValue;
+      return a.nif.localeCompare(b.nif);
+    });
+
+    let totalExposure = 0;
+    let withContracts = 0;
+    for (const c of companiesOut) {
+      if (c.sortValue > -1) {
+        withContracts++;
+        totalExposure += c.sortValue;
+      }
+    }
+
+    const doc = {
+      schemaVersion: 1,
+      holderId: p.holderId,
+      name: p.name,
+      eptUrl: `https://entidadetransparencia.pt/titularidades/holder-${p.holderId}/declaracoes`,
+      offices: p.offices,
+      declarationCount: p.declarationCount,
+      mostRecentDeclarationId: p.mostRecentDeclarationId,
+      parliamentary,
+      companies: companiesOut.map((c) => c.out),
+      selfContracting: p.selfContracting,
+      totals: {
+        linkedCompanies: p.companies.size,
+        companiesWithContracts: withContracts,
+        totalExposureEUR: r2(totalExposure),
+      },
+    };
+    await writeIfChanged(
+      `${ROLLUPS_DIR}/politicos/${p.holderId}.json`,
+      JSON.stringify(doc, null, 2) + "\n",
+    );
+
+    politicoTuples.push([
+      p.holderId,
+      p.name,
+      p.latestOfficeRole,
+      r2(totalExposure),
+      p.companies.size,
+    ]);
+  }
+  console.log(`  politicos: ${politicos.size} files`);
+
+  // ── emit: empresas/<nif>.json ──────────────────────────────
+  const empresaTuples: Array<[string, string, number, number]> = [];
+
+  const partyTop = (m: Map<string, PartyAcc>, n: number) =>
+    Array.from(m.values())
+      .sort((a, b) => {
+        if (a.value !== b.value) return b.value - a.value;
+        return (a.nif ?? a.name).localeCompare(b.nif ?? b.name);
+      })
+      .slice(0, n)
+      .map((e) => ({ nif: e.nif, name: e.name, count: e.count, valueEUR: r2(e.value) }));
+
+  for (const [nif, holders] of companyHolders) {
+    const acc = companies.get(nif)!;
+    const ent = entidades.get(nif) ?? null;
+    const exposure = exposureOut(acc);
+
+    const declaredNames = new Set<string>();
+    const politiciansOut = holders
+      .map((holderId) => {
+        const p = politicos.get(holderId)!;
+        const agg = p.companies.get(nif)!;
+        for (const n of agg.names) declaredNames.add(n);
+        return {
+          holderId,
+          name: p.name,
+          tier: classifyTier(agg.sources, agg.roles),
+          kinds: Array.from(agg.kinds).sort(),
+          roles: Array.from(agg.roles).sort(),
+          ongoing: agg.ongoing,
+          exposure,
+        };
+      })
+      .sort((a, b) => a.holderId - b.holderId);
+
+    const supplierTop = acc.supplierRows.finish();
+    const buyerTop = acc.buyerRows.finish();
+    const competitorTop = acc.competitorRows.finish();
+
+    let supplierCount = 0;
+    let supplierValue = 0;
+    let buyerCount = 0;
+    let buyerValue = 0;
+    for (const y of acc.perYear.values()) {
+      supplierCount += y.supplierCount;
+      supplierValue += y.supplierValue;
+      buyerCount += y.buyerCount;
+      buyerValue += y.buyerValue;
+    }
+    const supplierShownValue = supplierTop.reduce((a, r) => a + (r.valueEUR ?? 0), 0);
+    const buyerShownValue = buyerTop.reduce((a, r) => a + (r.valueEUR ?? 0), 0);
+
+    const perYear = Array.from(acc.perYear.entries())
+      .sort((a, b) => a[0] - b[0])
+      .map(([year, y]) => ({
+        year,
+        supplier: { count: y.supplierCount, valueEUR: r2(y.supplierValue) },
+        buyer: { count: y.buyerCount, valueEUR: r2(y.buyerValue) },
+        competitorCount: y.competitorCount,
+      }));
+
+    const byProcedureType: Record<string, { count: number; valueEUR: number }> = {};
+    for (const [proc, e] of Array.from(acc.byProc.entries()).sort((a, b) => {
+      if (a[1].value !== b[1].value) return b[1].value - a[1].value;
+      return a[0].localeCompare(b[0]);
+    })) {
+      byProcedureType[proc] = { count: e.count, valueEUR: r2(e.value) };
+    }
+
+    const doc: Record<string, unknown> = {
+      schemaVersion: 1,
+      nif,
+      canonicalName: ent?.canonicalName ?? null,
+      declaredNames: Array.from(declaredNames).sort(),
+    };
+    if (ent && (ent.countryName || ent.countryCode)) {
+      doc.country = { name: ent.countryName, code: ent.countryCode };
+    }
+    doc.lifetime = ent
+      ? {
+          totalContracts: ent.totalContracts,
+          supplierCount: ent.supplierCount,
+          supplierTotalEUR: r2(ent.supplierTotalEUR),
+          buyerCount: ent.buyerCount,
+          buyerTotalEUR: r2(ent.buyerTotalEUR),
+        }
+      : null;
+    doc.politicians = politiciansOut;
+    doc.activity = {
+      perYear,
+      byProcedureType,
+      supplierTop,
+      buyerTop,
+      competitorTop,
+      supplierNotShown: {
+        count: supplierCount - supplierTop.length,
+        valueEUR: r2(supplierValue - supplierShownValue),
+      },
+      buyerNotShown: {
+        count: buyerCount - buyerTop.length,
+        valueEUR: r2(buyerValue - buyerShownValue),
+      },
+      amendments: {
+        amendedContractCount: acc.amendedContractCount,
+        amendmentDeltaEUR: r2(acc.amendmentDelta),
+      },
+      discounts: {
+        withAnuncioCount: acc.withAnuncioCount,
+        meanDiscountPct: acc.discountN > 0 ? r4(acc.discountSum / acc.discountN) : null,
+      },
+      distinctBuyers: acc.topBuyers.size,
+      distinctSuppliers: acc.topSuppliers.size,
+      topBuyers: partyTop(acc.topBuyers, 10),
+      topSuppliers: partyTop(acc.topSuppliers, 10),
+    };
+
+    await writeIfChanged(
+      `${ROLLUPS_DIR}/empresas/${nif}.json`,
+      JSON.stringify(doc, null, 2) + "\n",
+    );
+
+    empresaTuples.push([
+      nif,
+      ent?.canonicalName ?? companyName(nif),
+      r2(supplierValue),
+      holders.length,
+    ]);
+  }
+  console.log(`  empresas: ${companyHolders.size} files`);
+
+  // ── emit: search-index.json + stats.json ───────────────────
+  politicoTuples.sort((a, b) => {
+    if (a[3] !== b[3]) return b[3] - a[3];
+    return a[0] - b[0];
+  });
+  empresaTuples.sort((a, b) => {
+    if (a[2] !== b[2]) return b[2] - a[2];
+    return a[0].localeCompare(b[0]);
+  });
+
+  const searchIndex = {
+    v: 1,
+    generatedAt,
+    p: politicoTuples,
+    e: empresaTuples,
+  };
+  await writeIfChanged(
+    `${ROLLUPS_DIR}/search-index.json`,
+    JSON.stringify(searchIndex) + "\n",
+  );
+
+  let totalTrackedSupplierEUR = 0;
+  for (const a of companiesWithContracts) totalTrackedSupplierEUR += a.expValue;
+
+  const stats = {
+    v: 1,
+    generatedAt,
+    corpus: {
+      contracts: contractsScanned,
+      contractYears: [minYear, maxYear],
+      entidades: entidadesTotal,
+      politicos: politicos.size,
+      politicosWithLinks,
+      companiesTracked: companyHolders.size,
+      companiesWithContracts: companiesWithContracts.length,
+      totalTrackedSupplierEUR: r2(totalTrackedSupplierEUR),
+      lastContractDate: lastContractDate ? lastContractDate.slice(0, 10) : null,
+    },
+    feeds: {
+      recentTrackedContracts,
+      topPairsAllTime: pairsAllTime.slice(0, 10),
+      topPairs365d: pairs365d.slice(0, 10),
+      topCompaniesByValue: topCompanies,
+    },
+  };
+  await writeIfChanged(`${ROLLUPS_DIR}/stats.json`, JSON.stringify(stats, null, 2) + "\n");
+
+  // ── summary ────────────────────────────────────────────────
+  const elapsed = ((Date.now() - startedAt) / 1000).toFixed(1);
+  console.log("");
+  console.log("=== summary ===");
+  console.log(`contracts scanned:      ${contractsScanned}`);
+  console.log(`politicos:              ${politicos.size} (${politicosWithLinks} with links)`);
+  console.log(`companies tracked:      ${companyHolders.size} (${companiesWithContracts.length} with supplier contracts)`);
+  console.log(`tracked supplier value: ${formatEUR(totalTrackedSupplierEUR)}`);
+  console.log(`files created:          ${writeStats.created}`);
+  console.log(`files updated:          ${writeStats.updated}`);
+  console.log(`files unchanged:        ${writeStats.unchanged}`);
+  console.log(`bytes written:          ${writeStats.bytes}`);
+  console.log(`elapsed:                ${elapsed}s`);
+}
+
+function recentFeedCmp(a: RecentFeedItem, b: RecentFeedItem): number {
+  const d = b.date.localeCompare(a.date);
+  if (d !== 0) return d;
+  const av = a.valueEUR ?? 0;
+  const bv = b.valueEUR ?? 0;
+  if (av !== bv) return bv - av;
+  if (a.contractId !== b.contractId) return a.contractId - b.contractId;
+  return a.companyNif.localeCompare(b.companyNif);
+}
+
+main().catch((e) => {
+  console.error(e);
+  process.exit(1);
+});

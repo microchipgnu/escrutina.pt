@@ -1,0 +1,84 @@
+{
+  "schemaVersion": 1,
+  "holderId": 8052,
+  "name": "Cristina Maria Vieira Henriques",
+  "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-8052/declaracoes",
+  "offices": [
+    {
+      "role": "Deputada",
+      "entity": "Assembleia da República",
+      "board": "Assembleia da República",
+      "startDate": "2025-06-03T11:00:00.000Z",
+      "endDate": null,
+      "natureTypeLabel": "Inicial",
+      "year": 2025
+    }
+  ],
+  "declarationCount": 1,
+  "mostRecentDeclarationId": 7307,
+  "parliamentary": {
+    "matched": true,
+    "ambiguous": false,
+    "parties": [
+      "CH"
+    ],
+    "legislatures": [
+      "XIV",
+      "XV",
+      "XVI",
+      "XVII"
+    ],
+    "initiativeCount": 214,
+    "interventionCount": 11,
+    "committeeCount": 2
+  },
+  "companies": [
+    {
+      "nif": "502057602",
+      "displayName": "Hospital Fernando Da Fonseca",
+      "canonicalName": "Fundação Ensino e Cultura Fernando Pessoa",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 7307,
+          "ongoing": false,
+          "declaredRole": "Médica",
+          "declaredStartDate": "1996-10-23T23:00:00Z",
+          "declaredEndDate": "2025-06-02T23:00:00Z"
+        }
+      ],
+      "tier": "C",
+      "exposure": {
+        "contractCount": 23,
+        "totalValueEUR": 1283511.89,
+        "ajusteDiretoCount": 19,
+        "ajusteDiretoValueEUR": 1204064.73,
+        "distinctBuyers": 9,
+        "firstYear": 2015,
+        "lastYear": 2026
+      }
+    },
+    {
+      "nif": "600054128",
+      "displayName": "Assembleia Républica",
+      "canonicalName": "Assembleia da República",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 7307,
+          "ongoing": true,
+          "declaredRole": "Deputada",
+          "declaredStartDate": "2025-06-02T23:00:00Z"
+        }
+      ],
+      "tier": "C",
+      "exposure": null
+    }
+  ],
+  "selfContracting": null,
+  "totals": {
+    "linkedCompanies": 2,
+    "companiesWithContracts": 1,
+    "totalExposureEUR": 1283511.89
+  }
+}

@@ -1,0 +1,91 @@
+{
+  "schemaVersion": 1,
+  "nif": "600087743",
+  "canonicalName": "Gabinete do Ministro dos Assuntos Parlamentares",
+  "declaredNames": [
+    "XXIV Governo - MAP"
+  ],
+  "country": {
+    "name": "Portugal",
+    "code": "PT"
+  },
+  "lifetime": {
+    "totalContracts": 1,
+    "supplierCount": 0,
+    "supplierTotalEUR": 0,
+    "buyerCount": 1,
+    "buyerTotalEUR": 15000
+  },
+  "politicians": [
+    {
+      "holderId": 6123,
+      "name": "Francisco José Fernandes Martins",
+      "tier": "C",
+      "kinds": [
+        "activity"
+      ],
+      "roles": [
+        "Chefe de Gabinete"
+      ],
+      "ongoing": false,
+      "exposure": null
+    }
+  ],
+  "activity": {
+    "perYear": [
+      {
+        "year": 2026,
+        "supplier": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "buyer": {
+          "count": 1,
+          "valueEUR": 15000
+        },
+        "competitorCount": 0
+      }
+    ],
+    "byProcedureType": {},
+    "supplierTop": [],
+    "buyerTop": [
+      {
+        "id": 14267954,
+        "date": "2026-01-29",
+        "procedureType": "Concurso público",
+        "valueEUR": 15000,
+        "otherPartyNif": "506019608",
+        "otherPartyName": "SMILE - VIAGENS E TURISMO UNIPESSOAL LDA",
+        "object": "CP/1394/2025- Serviço de viagens, transporte aéreo, ferroviário e rodoviário e alojamento"
+      }
+    ],
+    "competitorTop": [],
+    "supplierNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "buyerNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "amendments": {
+      "amendedContractCount": 0,
+      "amendmentDeltaEUR": 0
+    },
+    "discounts": {
+      "withAnuncioCount": 0,
+      "meanDiscountPct": null
+    },
+    "distinctBuyers": 0,
+    "distinctSuppliers": 1,
+    "topBuyers": [],
+    "topSuppliers": [
+      {
+        "nif": "506019608",
+        "name": "SMILE - VIAGENS E TURISMO UNIPESSOAL LDA",
+        "count": 1,
+        "valueEUR": 15000
+      }
+    ]
+  }
+}

@@ -1,0 +1,129 @@
+{
+  "schemaVersion": 1,
+  "nif": "515833860",
+  "canonicalName": "BLUE SEPTEMBER - CONSULTORIA E GESTÃO, LDA",
+  "declaredNames": [
+    "Blue September"
+  ],
+  "country": {
+    "name": "Portugal",
+    "code": "PT"
+  },
+  "lifetime": {
+    "totalContracts": 2,
+    "supplierCount": 2,
+    "supplierTotalEUR": 74800,
+    "buyerCount": 0,
+    "buyerTotalEUR": 0
+  },
+  "politicians": [
+    {
+      "holderId": 6386,
+      "name": "Carina João Reis Oliveira",
+      "tier": "C",
+      "kinds": [
+        "other_activity"
+      ],
+      "roles": [
+        "Formação e consultoria"
+      ],
+      "ongoing": false,
+      "exposure": {
+        "contractCount": 2,
+        "totalValueEUR": 74800,
+        "ajusteDiretoCount": 1,
+        "ajusteDiretoValueEUR": 18400,
+        "distinctBuyers": 1,
+        "firstYear": 2023,
+        "lastYear": 2024
+      }
+    }
+  ],
+  "activity": {
+    "perYear": [
+      {
+        "year": 2023,
+        "supplier": {
+          "count": 1,
+          "valueEUR": 18400
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
+      },
+      {
+        "year": 2024,
+        "supplier": {
+          "count": 1,
+          "valueEUR": 56400
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
+      }
+    ],
+    "byProcedureType": {
+      "Consulta Prévia": {
+        "count": 1,
+        "valueEUR": 56400
+      },
+      "Ajuste Direto Regime Geral": {
+        "count": 1,
+        "valueEUR": 18400
+      }
+    },
+    "supplierTop": [
+      {
+        "id": 10871479,
+        "date": "2024-08-12",
+        "procedureType": "Consulta Prévia",
+        "valueEUR": 56400,
+        "otherPartyNif": "503311332",
+        "otherPartyName": "EMEL - Empresa Municipal de Mobilidade e Estacionamento de Lisboa, E. M., S. A.",
+        "object": "Prestação de serviços de consultoria para apoio técnico à Academia EMEL e à Direção de Recursos Humanos (DRH)"
+      },
+      {
+        "id": 9892038,
+        "date": "2023-03-21",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 18400,
+        "otherPartyNif": "503311332",
+        "otherPartyName": "EMEL - Empresa Municipal de Mobilidade e Estacionamento de Lisboa, E. M., S. A.",
+        "object": "Aquisição de serviços de consultoria para apoio ao desenvolvimento e funcionamento da Academia EMEL"
+      }
+    ],
+    "buyerTop": [],
+    "competitorTop": [],
+    "supplierNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "buyerNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "amendments": {
+      "amendedContractCount": 0,
+      "amendmentDeltaEUR": 0
+    },
+    "discounts": {
+      "withAnuncioCount": 0,
+      "meanDiscountPct": null
+    },
+    "distinctBuyers": 1,
+    "distinctSuppliers": 0,
+    "topBuyers": [
+      {
+        "nif": "503311332",
+        "name": "EMEL - Empresa Municipal de Mobilidade e Estacionamento de Lisboa, E. M., S. A.",
+        "count": 2,
+        "valueEUR": 74800
+      }
+    ],
+    "topSuppliers": []
+  }
+}

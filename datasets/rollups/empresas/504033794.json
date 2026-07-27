@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 1,
+  "nif": "504033794",
+  "canonicalName": "D H C - SERVIÇOS MÉDICOS LDA",
+  "declaredNames": [
+    "DHC - serviços médicos, Lda."
+  ],
+  "country": {
+    "name": "Portugal",
+    "code": "PT"
+  },
+  "lifetime": {
+    "totalContracts": 1,
+    "supplierCount": 1,
+    "supplierTotalEUR": 5513.02,
+    "buyerCount": 0,
+    "buyerTotalEUR": 0
+  },
+  "politicians": [
+    {
+      "holderId": 7,
+      "name": "Helena Cristina de Matos Canhão",
+      "tier": "A",
+      "kinds": [
+        "shareholding"
+      ],
+      "roles": [],
+      "ongoing": true,
+      "exposure": {
+        "contractCount": 1,
+        "totalValueEUR": 5513.02,
+        "ajusteDiretoCount": 1,
+        "ajusteDiretoValueEUR": 5513.02,
+        "distinctBuyers": 1,
+        "firstYear": 2013,
+        "lastYear": 2013
+      }
+    }
+  ],
+  "activity": {
+    "perYear": [
+      {
+        "year": 2013,
+        "supplier": {
+          "count": 1,
+          "valueEUR": 5513.02
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
+      }
+    ],
+    "byProcedureType": {
+      "Ajuste Direto Regime Geral": {
+        "count": 1,
+        "valueEUR": 5513.02
+      }
+    },
+    "supplierTop": [
+      {
+        "id": 752889,
+        "date": "2013-01-02",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 5513.02,
+        "otherPartyNif": "508085888",
+        "otherPartyName": "Hospital do Espírito Santo de Évora, E.P.E.",
+        "object": "Prestação de serviços medicos"
+      }
+    ],
+    "buyerTop": [],
+    "competitorTop": [],
+    "supplierNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "buyerNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "amendments": {
+      "amendedContractCount": 0,
+      "amendmentDeltaEUR": 0
+    },
+    "discounts": {
+      "withAnuncioCount": 0,
+      "meanDiscountPct": null
+    },
+    "distinctBuyers": 1,
+    "distinctSuppliers": 0,
+    "topBuyers": [
+      {
+        "nif": "508085888",
+        "name": "Hospital do Espírito Santo de Évora, E.P.E.",
+        "count": 1,
+        "valueEUR": 5513.02
+      }
+    ],
+    "topSuppliers": []
+  }
+}

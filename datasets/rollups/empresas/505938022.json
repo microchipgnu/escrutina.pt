@@ -1,0 +1,129 @@
+{
+  "schemaVersion": 1,
+  "nif": "505938022",
+  "canonicalName": "EDP Valor - Gestão Integrada de Serviços, SA.",
+  "declaredNames": [
+    "EDP Global Solutions"
+  ],
+  "country": {
+    "name": "Portugal",
+    "code": "PT"
+  },
+  "lifetime": {
+    "totalContracts": 5,
+    "supplierCount": 5,
+    "supplierTotalEUR": 90345.8,
+    "buyerCount": 0,
+    "buyerTotalEUR": 0
+  },
+  "politicians": [
+    {
+      "holderId": 10485,
+      "name": "Sara Afonso Serôdio Simões",
+      "tier": "C",
+      "kinds": [
+        "activity"
+      ],
+      "roles": [
+        "TÉCNICO SUPERIOR ESPECIALISTA"
+      ],
+      "ongoing": true,
+      "exposure": {
+        "contractCount": 2,
+        "totalValueEUR": 43330,
+        "ajusteDiretoCount": 1,
+        "ajusteDiretoValueEUR": 18970,
+        "distinctBuyers": 1,
+        "firstYear": 2020,
+        "lastYear": 2022
+      }
+    }
+  ],
+  "activity": {
+    "perYear": [
+      {
+        "year": 2020,
+        "supplier": {
+          "count": 1,
+          "valueEUR": 18970
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
+      },
+      {
+        "year": 2022,
+        "supplier": {
+          "count": 1,
+          "valueEUR": 24360
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
+      }
+    ],
+    "byProcedureType": {
+      "Consulta Prévia": {
+        "count": 1,
+        "valueEUR": 24360
+      },
+      "Ajuste Direto Regime Geral": {
+        "count": 1,
+        "valueEUR": 18970
+      }
+    },
+    "supplierTop": [
+      {
+        "id": 9620669,
+        "date": "2022-12-14",
+        "procedureType": "Consulta Prévia",
+        "valueEUR": 24360,
+        "otherPartyNif": "500051070",
+        "otherPartyName": "Município de Lisboa",
+        "object": "Serviços especializados – assessoria e manutenção em Robotic Process Automation (RPA)"
+      },
+      {
+        "id": 7109883,
+        "date": "2020-10-02",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 18970,
+        "otherPartyNif": "500051070",
+        "otherPartyName": "Município de Lisboa",
+        "object": "Serviços de Assessoria"
+      }
+    ],
+    "buyerTop": [],
+    "competitorTop": [],
+    "supplierNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "buyerNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "amendments": {
+      "amendedContractCount": 0,
+      "amendmentDeltaEUR": 0
+    },
+    "discounts": {
+      "withAnuncioCount": 0,
+      "meanDiscountPct": null
+    },
+    "distinctBuyers": 1,
+    "distinctSuppliers": 0,
+    "topBuyers": [
+      {
+        "nif": "500051070",
+        "name": "Município de Lisboa",
+        "count": 2,
+        "valueEUR": 43330
+      }
+    ],
+    "topSuppliers": []
+  }
+}

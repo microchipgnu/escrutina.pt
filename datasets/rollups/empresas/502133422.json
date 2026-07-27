@@ -1,0 +1,91 @@
+{
+  "schemaVersion": 1,
+  "nif": "502133422",
+  "canonicalName": "Santa Casa da Misericórdia de Vila de Frades",
+  "declaredNames": [
+    "Santa casa da Misericordia da Vila de Frades"
+  ],
+  "country": {
+    "name": "Portugal",
+    "code": "PT"
+  },
+  "lifetime": {
+    "totalContracts": 3,
+    "supplierCount": 0,
+    "supplierTotalEUR": 0,
+    "buyerCount": 3,
+    "buyerTotalEUR": 179652.69
+  },
+  "politicians": [
+    {
+      "holderId": 8494,
+      "name": "Nelson Filipe Jordão Roque",
+      "tier": "C",
+      "kinds": [
+        "activity"
+      ],
+      "roles": [
+        "tesoureiro"
+      ],
+      "ongoing": true,
+      "exposure": null
+    }
+  ],
+  "activity": {
+    "perYear": [
+      {
+        "year": 2013,
+        "supplier": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "buyer": {
+          "count": 1,
+          "valueEUR": 20269.21
+        },
+        "competitorCount": 0
+      }
+    ],
+    "byProcedureType": {},
+    "supplierTop": [],
+    "buyerTop": [
+      {
+        "id": 765869,
+        "date": "2013-02-20",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 20269.21,
+        "otherPartyNif": "500990441",
+        "otherPartyName": "SORISA, S.A.",
+        "object": "Equipamento móvel para sala de fisioterapia"
+      }
+    ],
+    "competitorTop": [],
+    "supplierNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "buyerNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "amendments": {
+      "amendedContractCount": 0,
+      "amendmentDeltaEUR": 0
+    },
+    "discounts": {
+      "withAnuncioCount": 0,
+      "meanDiscountPct": null
+    },
+    "distinctBuyers": 0,
+    "distinctSuppliers": 1,
+    "topBuyers": [],
+    "topSuppliers": [
+      {
+        "nif": "500990441",
+        "name": "SORISA, S.A.",
+        "count": 1,
+        "valueEUR": 20269.21
+      }
+    ]
+  }
+}

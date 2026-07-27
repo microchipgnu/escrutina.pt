@@ -1,0 +1,156 @@
+{
+  "schemaVersion": 1,
+  "nif": "500892784",
+  "canonicalName": "Crédito Agrícola",
+  "declaredNames": [
+    "CCAM da Costa Azul, CRL"
+  ],
+  "country": {
+    "name": "Portugal",
+    "code": "PT"
+  },
+  "lifetime": {
+    "totalContracts": 3,
+    "supplierCount": 3,
+    "supplierTotalEUR": 56532.93,
+    "buyerCount": 0,
+    "buyerTotalEUR": 0
+  },
+  "politicians": [
+    {
+      "holderId": 10458,
+      "name": "Mário Alberto Martins Caixas",
+      "tier": "C",
+      "kinds": [
+        "activity"
+      ],
+      "roles": [
+        "Área de Reporte/Financeira/Bancária"
+      ],
+      "ongoing": false,
+      "exposure": {
+        "contractCount": 3,
+        "totalValueEUR": 56532.93,
+        "ajusteDiretoCount": 2,
+        "ajusteDiretoValueEUR": 10388,
+        "distinctBuyers": 2,
+        "firstYear": 2021,
+        "lastYear": 2024
+      }
+    }
+  ],
+  "activity": {
+    "perYear": [
+      {
+        "year": 2021,
+        "supplier": {
+          "count": 1,
+          "valueEUR": 46144.93
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
+      },
+      {
+        "year": 2023,
+        "supplier": {
+          "count": 1,
+          "valueEUR": 5194
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
+      },
+      {
+        "year": 2024,
+        "supplier": {
+          "count": 1,
+          "valueEUR": 5194
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
+      }
+    ],
+    "byProcedureType": {
+      "Consulta Prévia": {
+        "count": 1,
+        "valueEUR": 46144.93
+      },
+      "Ajuste Direto Regime Geral": {
+        "count": 2,
+        "valueEUR": 10388
+      }
+    },
+    "supplierTop": [
+      {
+        "id": 10853621,
+        "date": "2021-04-23",
+        "procedureType": "Consulta Prévia",
+        "valueEUR": 46144.93,
+        "otherPartyNif": "501091815",
+        "otherPartyName": "Freguesia de Alvalade",
+        "object": "O presente procedimento tem por objeto a locação financeira de veículo automóvel com báscula tribasculante."
+      },
+      {
+        "id": 10093549,
+        "date": "2023-06-27",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 5194,
+        "otherPartyNif": "506823318",
+        "otherPartyName": "Município de Grândola",
+        "object": "ALUGUER DE 2 ATM PARA FEIRA DE AGOSTO 2023"
+      },
+      {
+        "id": 10866634,
+        "date": "2024-08-12",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 5194,
+        "otherPartyNif": "506823318",
+        "otherPartyName": "Município de Grândola",
+        "object": "AJUSTE DIRETO - ALUGUER DE ATM'S PARA A FEIRA DE AGOSTO DE 2024"
+      }
+    ],
+    "buyerTop": [],
+    "competitorTop": [],
+    "supplierNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "buyerNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "amendments": {
+      "amendedContractCount": 0,
+      "amendmentDeltaEUR": 0
+    },
+    "discounts": {
+      "withAnuncioCount": 0,
+      "meanDiscountPct": null
+    },
+    "distinctBuyers": 2,
+    "distinctSuppliers": 0,
+    "topBuyers": [
+      {
+        "nif": "501091815",
+        "name": "Freguesia de Alvalade",
+        "count": 1,
+        "valueEUR": 46144.93
+      },
+      {
+        "nif": "506823318",
+        "name": "Município de Grândola",
+        "count": 2,
+        "valueEUR": 10388
+      }
+    ],
+    "topSuppliers": []
+  }
+}

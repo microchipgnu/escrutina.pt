@@ -1,0 +1,84 @@
+{
+  "schemaVersion": 1,
+  "holderId": 11465,
+  "name": "Rita Sofia Vieira da Mota",
+  "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-11465/declaracoes",
+  "offices": [
+    {
+      "role": "Presidente",
+      "entity": "Junta de Freguesia de Santa Clara (Ponta Delgada)",
+      "board": "Junta de Freguesia",
+      "startDate": "2025-10-24T13:45:00.000Z",
+      "endDate": null,
+      "natureTypeLabel": "Inicial",
+      "year": 2026
+    }
+  ],
+  "declarationCount": 1,
+  "mostRecentDeclarationId": 11697,
+  "parliamentary": null,
+  "companies": [
+    {
+      "nif": "500225680",
+      "displayName": "RTP",
+      "canonicalName": "Rádio e Televisão de Portugal, SA",
+      "links": [
+        {
+          "kind": "other_activity",
+          "declarationId": 11697,
+          "ongoing": true,
+          "declaredRole": "Apresentação Meteorologia",
+          "declaredStartDate": "2023-05-30T00:00:00Z"
+        }
+      ],
+      "tier": "C",
+      "exposure": {
+        "contractCount": 114,
+        "totalValueEUR": 7141755.43,
+        "ajusteDiretoCount": 101,
+        "ajusteDiretoValueEUR": 1700935.3,
+        "distinctBuyers": 54,
+        "firstYear": 2012,
+        "lastYear": 2026
+      }
+    },
+    {
+      "nif": "512093245",
+      "displayName": "Junta de Freguesia de Santa Clara",
+      "canonicalName": "Freguesia de Santa Clara",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 11697,
+          "ongoing": false,
+          "declaredRole": "Secretária",
+          "declaredStartDate": "2021-09-30T00:00:00Z",
+          "declaredEndDate": "2025-10-23T00:00:00Z"
+        }
+      ],
+      "tier": "C",
+      "exposure": null
+    },
+    {
+      "nif": "512265600",
+      "displayName": "IPMA",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 11697,
+          "ongoing": true,
+          "declaredRole": "Técnica Superior",
+          "declaredStartDate": "2009-12-01T01:00:00Z"
+        }
+      ],
+      "tier": "C",
+      "exposure": null
+    }
+  ],
+  "selfContracting": null,
+  "totals": {
+    "linkedCompanies": 3,
+    "companiesWithContracts": 1,
+    "totalExposureEUR": 7141755.43
+  }
+}

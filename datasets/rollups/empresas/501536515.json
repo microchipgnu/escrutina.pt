@@ -1,0 +1,176 @@
+{
+  "schemaVersion": 1,
+  "nif": "501536515",
+  "canonicalName": "Cineclube de Guimarães",
+  "declaredNames": [
+    "Comissão Liquidatária Fundação Cidade de Guimarães"
+  ],
+  "country": {
+    "name": "Portugal",
+    "code": "PT"
+  },
+  "lifetime": {
+    "totalContracts": 5,
+    "supplierCount": 5,
+    "supplierTotalEUR": 104640,
+    "buyerCount": 0,
+    "buyerTotalEUR": 0
+  },
+  "politicians": [
+    {
+      "holderId": 8079,
+      "name": "Paulo Rui Lopes Pereira da Silva",
+      "tier": "B",
+      "kinds": [
+        "activity"
+      ],
+      "roles": [
+        "Presidente"
+      ],
+      "ongoing": false,
+      "exposure": {
+        "contractCount": 5,
+        "totalValueEUR": 104640,
+        "ajusteDiretoCount": 5,
+        "ajusteDiretoValueEUR": 104640,
+        "distinctBuyers": 3,
+        "firstYear": 2012,
+        "lastYear": 2025
+      }
+    }
+  ],
+  "activity": {
+    "perYear": [
+      {
+        "year": 2012,
+        "supplier": {
+          "count": 2,
+          "valueEUR": 73000
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
+      },
+      {
+        "year": 2013,
+        "supplier": {
+          "count": 2,
+          "valueEUR": 25640
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
+      },
+      {
+        "year": 2025,
+        "supplier": {
+          "count": 1,
+          "valueEUR": 6000
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
+      }
+    ],
+    "byProcedureType": {
+      "Ajuste Direto Regime Geral": {
+        "count": 5,
+        "valueEUR": 104640
+      }
+    },
+    "supplierTop": [
+      {
+        "id": 571999,
+        "date": "2012-05-21",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 47000,
+        "otherPartyNif": "503190985",
+        "otherPartyName": "A Oficina Centro de Artes e Mesteres Tradicionais de Guimarães, CIPRL",
+        "object": "Aquisição de serviços de exibição de programação de cinema e produção de documentário"
+      },
+      {
+        "id": 501724,
+        "date": "2012-04-24",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 26000,
+        "otherPartyNif": "501143645",
+        "otherPartyName": "Círculo de Arte e Recreio",
+        "object": "Prestação de Serviços Técnicos e artísticos especializados de cobertura, em vídeo e fotografia, de todos os projectos, acções e actividades "
+      },
+      {
+        "id": 702878,
+        "date": "2013-02-15",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 14640,
+        "otherPartyNif": "501143645",
+        "otherPartyName": "Círculo de Arte e Recreio",
+        "object": "O contrato tem por objecto a aquisição de serviços de desenvolvimento e produção do documentário cinematográfico - “Rio de Couros”, inserido"
+      },
+      {
+        "id": 768393,
+        "date": "2013-05-22",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 11000,
+        "otherPartyNif": "503190985",
+        "otherPartyName": "A Oficina Centro de Artes e Mesteres Tradicionais de Guimarães, CIPRL",
+        "object": "Aquisição de serviços de edição de livro"
+      },
+      {
+        "id": 11539124,
+        "date": "2025-06-26",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 6000,
+        "otherPartyNif": "505948605",
+        "otherPartyName": "Município de Guimarães",
+        "object": "Aquisição de serviços - Reedição da obra \"Guimarães Daqui Houve Resistência\""
+      }
+    ],
+    "buyerTop": [],
+    "competitorTop": [],
+    "supplierNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "buyerNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "amendments": {
+      "amendedContractCount": 0,
+      "amendmentDeltaEUR": 0
+    },
+    "discounts": {
+      "withAnuncioCount": 0,
+      "meanDiscountPct": null
+    },
+    "distinctBuyers": 3,
+    "distinctSuppliers": 0,
+    "topBuyers": [
+      {
+        "nif": "503190985",
+        "name": "A Oficina Centro de Artes e Mesteres Tradicionais de Guimarães, CIPRL",
+        "count": 2,
+        "valueEUR": 58000
+      },
+      {
+        "nif": "501143645",
+        "name": "Círculo de Arte e Recreio",
+        "count": 2,
+        "valueEUR": 40640
+      },
+      {
+        "nif": "505948605",
+        "name": "Município de Guimarães",
+        "count": 1,
+        "valueEUR": 6000
+      }
+    ],
+    "topSuppliers": []
+  }
+}

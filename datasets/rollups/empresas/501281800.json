@@ -1,0 +1,106 @@
+{
+  "schemaVersion": 1,
+  "nif": "501281800",
+  "canonicalName": "Irmandade da Santa Casa da Misericórdia de Tavira",
+  "declaredNames": [
+    "Santa Casa da Misericordia de Tavira",
+    "Santa Casa da Misericórdia de Tavira"
+  ],
+  "country": {
+    "name": "Portugal",
+    "code": "PT"
+  },
+  "lifetime": {
+    "totalContracts": 5,
+    "supplierCount": 0,
+    "supplierTotalEUR": 0,
+    "buyerCount": 5,
+    "buyerTotalEUR": 984235.95
+  },
+  "politicians": [
+    {
+      "holderId": 6383,
+      "name": "Elsa Maria Simas Cordeiro",
+      "tier": "C",
+      "kinds": [
+        "activity"
+      ],
+      "roles": [
+        "Secretaria da Mesa"
+      ],
+      "ongoing": false,
+      "exposure": null
+    },
+    {
+      "holderId": 7596,
+      "name": "José Manuel Madeira Guerreiro",
+      "tier": "C",
+      "kinds": [
+        "activity"
+      ],
+      "roles": [
+        "Vice-Provedor"
+      ],
+      "ongoing": true,
+      "exposure": null
+    }
+  ],
+  "activity": {
+    "perYear": [
+      {
+        "year": 2025,
+        "supplier": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "buyer": {
+          "count": 1,
+          "valueEUR": 870313.47
+        },
+        "competitorCount": 0
+      }
+    ],
+    "byProcedureType": {},
+    "supplierTop": [],
+    "buyerTop": [
+      {
+        "id": 14436441,
+        "date": "2025-10-03",
+        "procedureType": "Concurso público",
+        "valueEUR": 870313.47,
+        "discountPct": 0.0057,
+        "otherPartyNif": "517640058",
+        "otherPartyName": "ECMP - Engenharia e Construção, Unipessoal Lda",
+        "object": "A empreitada compreende trabalhos de ampliação e remodelação de edifício - Creche Pinóquio"
+      }
+    ],
+    "competitorTop": [],
+    "supplierNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "buyerNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "amendments": {
+      "amendedContractCount": 0,
+      "amendmentDeltaEUR": 0
+    },
+    "discounts": {
+      "withAnuncioCount": 0,
+      "meanDiscountPct": null
+    },
+    "distinctBuyers": 0,
+    "distinctSuppliers": 1,
+    "topBuyers": [],
+    "topSuppliers": [
+      {
+        "nif": "517640058",
+        "name": "ECMP - Engenharia e Construção, Unipessoal Lda",
+        "count": 1,
+        "valueEUR": 870313.47
+      }
+    ]
+  }
+}

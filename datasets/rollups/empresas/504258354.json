@@ -1,0 +1,135 @@
+{
+  "schemaVersion": 1,
+  "nif": "504258354",
+  "canonicalName": "SAFEGENE",
+  "declaredNames": [
+    "Safegene"
+  ],
+  "country": {
+    "name": "Portugal",
+    "code": "PT"
+  },
+  "lifetime": {
+    "totalContracts": 2,
+    "supplierCount": 2,
+    "supplierTotalEUR": 17004,
+    "buyerCount": 0,
+    "buyerTotalEUR": 0
+  },
+  "politicians": [
+    {
+      "holderId": 7270,
+      "name": "Patrícia Andreia Weber Marcelino",
+      "tier": "C",
+      "kinds": [
+        "activity"
+      ],
+      "roles": [
+        "Psicologa"
+      ],
+      "ongoing": false,
+      "exposure": {
+        "contractCount": 2,
+        "totalValueEUR": 17004,
+        "ajusteDiretoCount": 1,
+        "ajusteDiretoValueEUR": 9900,
+        "distinctBuyers": 2,
+        "firstYear": 2019,
+        "lastYear": 2020
+      }
+    }
+  ],
+  "activity": {
+    "perYear": [
+      {
+        "year": 2019,
+        "supplier": {
+          "count": 1,
+          "valueEUR": 7104
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
+      },
+      {
+        "year": 2020,
+        "supplier": {
+          "count": 1,
+          "valueEUR": 9900
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
+      }
+    ],
+    "byProcedureType": {
+      "Ajuste Direto Regime Geral": {
+        "count": 1,
+        "valueEUR": 9900
+      },
+      "Consulta Prévia": {
+        "count": 1,
+        "valueEUR": 7104
+      }
+    },
+    "supplierTop": [
+      {
+        "id": 7331936,
+        "date": "2020-11-12",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 9900,
+        "otherPartyNif": "514280956",
+        "otherPartyName": "Empresa Municipal de Ambiente do Porto, E. M., S. A.",
+        "object": "Aquisição de máscaras sociais e cirúrgicas para fornecer aos colaboradores"
+      },
+      {
+        "id": 6169492,
+        "date": "2019-12-30",
+        "procedureType": "Consulta Prévia",
+        "valueEUR": 7104,
+        "otherPartyNif": "680015019",
+        "otherPartyName": "Serviços Intermunicipalizados de Água e Saneamento dos Municípios de Oeiras e Amadora",
+        "object": "Aquisição de serviços de enfermagem e exames complementares de diagnóstico"
+      }
+    ],
+    "buyerTop": [],
+    "competitorTop": [],
+    "supplierNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "buyerNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "amendments": {
+      "amendedContractCount": 0,
+      "amendmentDeltaEUR": 0
+    },
+    "discounts": {
+      "withAnuncioCount": 0,
+      "meanDiscountPct": null
+    },
+    "distinctBuyers": 2,
+    "distinctSuppliers": 0,
+    "topBuyers": [
+      {
+        "nif": "514280956",
+        "name": "Empresa Municipal de Ambiente do Porto, E. M., S. A.",
+        "count": 1,
+        "valueEUR": 9900
+      },
+      {
+        "nif": "680015019",
+        "name": "Serviços Intermunicipalizados de Água e Saneamento dos Municípios de Oeiras e Amadora",
+        "count": 1,
+        "valueEUR": 7104
+      }
+    ],
+    "topSuppliers": []
+  }
+}

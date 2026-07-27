@@ -1,0 +1,172 @@
+{
+  "schemaVersion": 1,
+  "nif": "513163786",
+  "canonicalName": "FARMÁCIA CENTRAL DO CARTAXO, SOCIEDADE UNIPESSOAL, LDA.",
+  "declaredNames": [
+    "FARMACIA"
+  ],
+  "country": {
+    "name": "Portugal",
+    "code": "PT"
+  },
+  "lifetime": {
+    "totalContracts": 3,
+    "supplierCount": 3,
+    "supplierTotalEUR": 25500,
+    "buyerCount": 0,
+    "buyerTotalEUR": 0
+  },
+  "politicians": [
+    {
+      "holderId": 9576,
+      "name": "Ana Sofia Félix Pires",
+      "tier": "B",
+      "kinds": [
+        "activity"
+      ],
+      "roles": [
+        "DIRETOR TECNICO"
+      ],
+      "ongoing": true,
+      "exposure": {
+        "contractCount": 3,
+        "totalValueEUR": 25500,
+        "ajusteDiretoCount": 2,
+        "ajusteDiretoValueEUR": 16000,
+        "distinctBuyers": 1,
+        "firstYear": 2018,
+        "lastYear": 2020
+      }
+    }
+  ],
+  "activity": {
+    "perYear": [
+      {
+        "year": 2018,
+        "supplier": {
+          "count": 1,
+          "valueEUR": 9500
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
+      },
+      {
+        "year": 2019,
+        "supplier": {
+          "count": 1,
+          "valueEUR": 8000
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
+      },
+      {
+        "year": 2020,
+        "supplier": {
+          "count": 1,
+          "valueEUR": 8000
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
+      },
+      {
+        "year": 2023,
+        "supplier": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 1
+      }
+    ],
+    "byProcedureType": {
+      "Ajuste Direto Regime Geral": {
+        "count": 2,
+        "valueEUR": 16000
+      },
+      "Consulta Prévia": {
+        "count": 1,
+        "valueEUR": 9500
+      }
+    },
+    "supplierTop": [
+      {
+        "id": 4467689,
+        "date": "2018-02-26",
+        "procedureType": "Consulta Prévia",
+        "valueEUR": 9500,
+        "otherPartyNif": "600085171",
+        "otherPartyName": "Direção-Geral de Reinserção e Serviços Prisionais",
+        "object": "Medicamentos para reclusos"
+      },
+      {
+        "id": 5709359,
+        "date": "2019-02-22",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 8000,
+        "otherPartyNif": "600085171",
+        "otherPartyName": "Direção-Geral de Reinserção e Serviços Prisionais",
+        "object": "Aquisição medicamentos uso humano 01/2019 - EP Alcoentre"
+      },
+      {
+        "id": 6575166,
+        "date": "2020-04-20",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 8000,
+        "otherPartyNif": "600085171",
+        "otherPartyName": "Direção-Geral de Reinserção e Serviços Prisionais",
+        "object": "Aquisição medicamentos uso humano 01/2020 - EP Alcoentre"
+      }
+    ],
+    "buyerTop": [],
+    "competitorTop": [
+      {
+        "id": 9871693,
+        "date": "2023-02-01",
+        "procedureType": "Consulta Prévia",
+        "valueEUR": 12000,
+        "otherPartyNif": "600085171",
+        "otherPartyName": "Direção-Geral de Reinserção e Serviços Prisionais",
+        "object": "Aquisição de medicamentos de uso humano para os reclusos do EP de Alcoentre para o ano 2023"
+      }
+    ],
+    "supplierNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "buyerNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "amendments": {
+      "amendedContractCount": 0,
+      "amendmentDeltaEUR": 0
+    },
+    "discounts": {
+      "withAnuncioCount": 0,
+      "meanDiscountPct": null
+    },
+    "distinctBuyers": 1,
+    "distinctSuppliers": 0,
+    "topBuyers": [
+      {
+        "nif": "600085171",
+        "name": "Direção-Geral de Reinserção e Serviços Prisionais",
+        "count": 3,
+        "valueEUR": 25500
+      }
+    ],
+    "topSuppliers": []
+  }
+}

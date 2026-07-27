@@ -1,0 +1,104 @@
+{
+  "schemaVersion": 1,
+  "nif": "506997286",
+  "canonicalName": "Fundação EDP",
+  "declaredNames": [
+    "Fundação EDP"
+  ],
+  "country": {
+    "name": "Portugal",
+    "code": "PT"
+  },
+  "lifetime": {
+    "totalContracts": 1,
+    "supplierCount": 1,
+    "supplierTotalEUR": 1230,
+    "buyerCount": 0,
+    "buyerTotalEUR": 0
+  },
+  "politicians": [
+    {
+      "holderId": 2600,
+      "name": "Rui André Catarino Fernandes Rodrigues Gonçalves",
+      "tier": "C",
+      "kinds": [
+        "other_activity"
+      ],
+      "roles": [
+        "Moderação de debate"
+      ],
+      "ongoing": false,
+      "exposure": {
+        "contractCount": 1,
+        "totalValueEUR": 1230,
+        "ajusteDiretoCount": 1,
+        "ajusteDiretoValueEUR": 1230,
+        "distinctBuyers": 1,
+        "firstYear": 2015,
+        "lastYear": 2015
+      }
+    }
+  ],
+  "activity": {
+    "perYear": [
+      {
+        "year": 2015,
+        "supplier": {
+          "count": 1,
+          "valueEUR": 1230
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
+      }
+    ],
+    "byProcedureType": {
+      "Ajuste Direto Regime Geral": {
+        "count": 1,
+        "valueEUR": 1230
+      }
+    },
+    "supplierTop": [
+      {
+        "id": 1883652,
+        "date": "2015-10-02",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 1230,
+        "otherPartyNif": "501390642",
+        "otherPartyName": "Casa Pia de Lisboa, I. P.",
+        "object": "5001/15/0000755 Aluguer de Auditório"
+      }
+    ],
+    "buyerTop": [],
+    "competitorTop": [],
+    "supplierNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "buyerNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "amendments": {
+      "amendedContractCount": 0,
+      "amendmentDeltaEUR": 0
+    },
+    "discounts": {
+      "withAnuncioCount": 0,
+      "meanDiscountPct": null
+    },
+    "distinctBuyers": 1,
+    "distinctSuppliers": 0,
+    "topBuyers": [
+      {
+        "nif": "501390642",
+        "name": "Casa Pia de Lisboa, I. P.",
+        "count": 1,
+        "valueEUR": 1230
+      }
+    ],
+    "topSuppliers": []
+  }
+}

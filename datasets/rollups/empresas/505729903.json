@@ -1,0 +1,167 @@
+{
+  "schemaVersion": 1,
+  "nif": "505729903",
+  "canonicalName": "Proençatorno - Tornearia, Lda",
+  "declaredNames": [
+    "Proencatorno - Tornearia Lda",
+    "Proencatorno - Tornearia lda"
+  ],
+  "country": {
+    "name": "Portugal",
+    "code": "PT"
+  },
+  "lifetime": {
+    "totalContracts": 3,
+    "supplierCount": 3,
+    "supplierTotalEUR": 22550.25,
+    "buyerCount": 0,
+    "buyerTotalEUR": 0
+  },
+  "politicians": [
+    {
+      "holderId": 9439,
+      "name": "Custódio Francisco Lopes",
+      "tier": "A",
+      "kinds": [
+        "activity",
+        "shareholding"
+      ],
+      "roles": [
+        "Sócio - Gerente"
+      ],
+      "ongoing": true,
+      "exposure": {
+        "contractCount": 3,
+        "totalValueEUR": 22550.25,
+        "ajusteDiretoCount": 1,
+        "ajusteDiretoValueEUR": 7500,
+        "distinctBuyers": 3,
+        "firstYear": 2020,
+        "lastYear": 2025
+      }
+    }
+  ],
+  "activity": {
+    "perYear": [
+      {
+        "year": 2020,
+        "supplier": {
+          "count": 1,
+          "valueEUR": 14975.25
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
+      },
+      {
+        "year": 2022,
+        "supplier": {
+          "count": 1,
+          "valueEUR": 75
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
+      },
+      {
+        "year": 2025,
+        "supplier": {
+          "count": 1,
+          "valueEUR": 7500
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
+      }
+    ],
+    "byProcedureType": {
+      "Consulta Prévia": {
+        "count": 1,
+        "valueEUR": 14975.25
+      },
+      "Ajuste Direto Regime Geral": {
+        "count": 1,
+        "valueEUR": 7500
+      },
+      "Ajuste direto simplificado": {
+        "count": 1,
+        "valueEUR": 75
+      }
+    },
+    "supplierTop": [
+      {
+        "id": 6537772,
+        "date": "2020-05-05",
+        "procedureType": "Consulta Prévia",
+        "valueEUR": 14975.25,
+        "otherPartyNif": "505377802",
+        "otherPartyName": "Município de Proença-a-Nova",
+        "object": "Reparação de até 150 contentores de resíduos sólidos urbanos e fornecimento/colocação/substituição de rodas"
+      },
+      {
+        "id": 11266929,
+        "date": "2025-03-07",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 7500,
+        "otherPartyNif": "506642798",
+        "otherPartyName": "Município de Vila Velha de Ródão",
+        "object": "Prestação de Serviços para Grande Reparação do Camião Mercedes (05-67-ZX)"
+      },
+      {
+        "id": 9501987,
+        "procedureType": "Ajuste direto simplificado",
+        "valueEUR": 75,
+        "otherPartyNif": "600082490",
+        "otherPartyName": "Autoridade Nacional de Emergência e Proteção Civil",
+        "object": "Aquisição de regulador de pressão"
+      }
+    ],
+    "buyerTop": [],
+    "competitorTop": [],
+    "supplierNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "buyerNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "amendments": {
+      "amendedContractCount": 0,
+      "amendmentDeltaEUR": 0
+    },
+    "discounts": {
+      "withAnuncioCount": 0,
+      "meanDiscountPct": null
+    },
+    "distinctBuyers": 3,
+    "distinctSuppliers": 0,
+    "topBuyers": [
+      {
+        "nif": "505377802",
+        "name": "Município de Proença-a-Nova",
+        "count": 1,
+        "valueEUR": 14975.25
+      },
+      {
+        "nif": "506642798",
+        "name": "Município de Vila Velha de Ródão",
+        "count": 1,
+        "valueEUR": 7500
+      },
+      {
+        "nif": "600082490",
+        "name": "Autoridade Nacional de Emergência e Proteção Civil",
+        "count": 1,
+        "valueEUR": 75
+      }
+    ],
+    "topSuppliers": []
+  }
+}

@@ -1,0 +1,91 @@
+{
+  "schemaVersion": 1,
+  "nif": "507000854",
+  "canonicalName": "Freguesia de Cunha",
+  "declaredNames": [
+    "Freguesia de Cunha"
+  ],
+  "country": {
+    "name": "Portugal",
+    "code": "PT"
+  },
+  "lifetime": {
+    "totalContracts": 1,
+    "supplierCount": 0,
+    "supplierTotalEUR": 0,
+    "buyerCount": 1,
+    "buyerTotalEUR": 136864.57
+  },
+  "politicians": [
+    {
+      "holderId": 1503,
+      "name": "Américo Carlos Fernandes Pinto",
+      "tier": "B",
+      "kinds": [
+        "activity"
+      ],
+      "roles": [
+        "Presidente da Junta"
+      ],
+      "ongoing": true,
+      "exposure": null
+    }
+  ],
+  "activity": {
+    "perYear": [
+      {
+        "year": 2023,
+        "supplier": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "buyer": {
+          "count": 1,
+          "valueEUR": 136864.57
+        },
+        "competitorCount": 0
+      }
+    ],
+    "byProcedureType": {},
+    "supplierTop": [],
+    "buyerTop": [
+      {
+        "id": 10260002,
+        "date": "2023-09-22",
+        "procedureType": "Consulta Prévia Simplificada",
+        "valueEUR": 136864.57,
+        "otherPartyNif": "504965140",
+        "otherPartyName": "Vaz & Barbosa, Lda",
+        "object": "PRESTAÇÃO DE SERVIÇOS DE GESTÃO DO COMBUSTÍVEL/REDUÇÃO DE VULNERABILIDADES NA UNIDADE DE BALDIO DE CUNHA"
+      }
+    ],
+    "competitorTop": [],
+    "supplierNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "buyerNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "amendments": {
+      "amendedContractCount": 0,
+      "amendmentDeltaEUR": 0
+    },
+    "discounts": {
+      "withAnuncioCount": 0,
+      "meanDiscountPct": null
+    },
+    "distinctBuyers": 0,
+    "distinctSuppliers": 1,
+    "topBuyers": [],
+    "topSuppliers": [
+      {
+        "nif": "504965140",
+        "name": "Vaz & Barbosa, Lda",
+        "count": 1,
+        "valueEUR": 136864.57
+      }
+    ]
+  }
+}

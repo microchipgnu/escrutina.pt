@@ -1,0 +1,91 @@
+{
+  "schemaVersion": 1,
+  "nif": "901337480",
+  "canonicalName": "Assembleia de Compartes dos Baldios do Louriçal do Campo",
+  "declaredNames": [
+    "Assembleia dos compartes dos Baldios de Louriçal do Campo"
+  ],
+  "country": {
+    "name": "Portugal",
+    "code": "PT"
+  },
+  "lifetime": {
+    "totalContracts": 1,
+    "supplierCount": 0,
+    "supplierTotalEUR": 0,
+    "buyerCount": 1,
+    "buyerTotalEUR": 49121.66
+  },
+  "politicians": [
+    {
+      "holderId": 5189,
+      "name": "Paula Maria Fernandes Custódio Reis",
+      "tier": "B",
+      "kinds": [
+        "activity"
+      ],
+      "roles": [
+        "Presidente da Assembleia"
+      ],
+      "ongoing": false,
+      "exposure": null
+    }
+  ],
+  "activity": {
+    "perYear": [
+      {
+        "year": 2018,
+        "supplier": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "buyer": {
+          "count": 1,
+          "valueEUR": 49121.66
+        },
+        "competitorCount": 0
+      }
+    ],
+    "byProcedureType": {},
+    "supplierTop": [],
+    "buyerTop": [
+      {
+        "id": 5307374,
+        "date": "2018-10-18",
+        "procedureType": "Consulta Prévia",
+        "valueEUR": 49121.66,
+        "otherPartyNif": "507068211",
+        "otherPartyName": "Floresta Bem Cuidada, Lda",
+        "object": "Implementação de medidas de estabilização de emergência após incêndio nos baldios de Louriçal do Campo"
+      }
+    ],
+    "competitorTop": [],
+    "supplierNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "buyerNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "amendments": {
+      "amendedContractCount": 0,
+      "amendmentDeltaEUR": 0
+    },
+    "discounts": {
+      "withAnuncioCount": 0,
+      "meanDiscountPct": null
+    },
+    "distinctBuyers": 0,
+    "distinctSuppliers": 1,
+    "topBuyers": [],
+    "topSuppliers": [
+      {
+        "nif": "507068211",
+        "name": "Floresta Bem Cuidada, Lda",
+        "count": 1,
+        "valueEUR": 49121.66
+      }
+    ]
+  }
+}

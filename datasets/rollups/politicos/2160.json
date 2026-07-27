@@ -1,0 +1,86 @@
+{
+  "schemaVersion": 1,
+  "holderId": 2160,
+  "name": "Hélder da Costa Cabecinha",
+  "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-2160/declaracoes",
+  "offices": [
+    {
+      "role": "Gerente",
+      "entity": "HABEVORA Gestão Habitacional, E.E.M.",
+      "board": "Gerência",
+      "startDate": "2026-03-31T23:00:00.000Z",
+      "endDate": null,
+      "natureTypeLabel": "Inicial",
+      "year": 2026
+    },
+    {
+      "role": "Vogal",
+      "entity": "Junta de Freguesia de Malagueira e Horta das Figueiras",
+      "board": "Junta de Freguesia",
+      "startDate": "2025-10-29T16:47:00.000Z",
+      "endDate": "2029-10-12T15:47:00.000Z",
+      "natureTypeLabel": "Inicial",
+      "year": 2025
+    }
+  ],
+  "declarationCount": 2,
+  "mostRecentDeclarationId": 13860,
+  "parliamentary": null,
+  "companies": [
+    {
+      "nif": "502978481",
+      "displayName": "FUNDAÇÃO ALENTEJO",
+      "canonicalName": "Fundação Alentejo",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 13860,
+          "ongoing": false,
+          "declaredRole": "DOCENTE",
+          "declaredStartDate": "2021-10-11T15:36:00Z",
+          "declaredEndDate": "2025-10-31T00:00:00Z"
+        },
+        {
+          "kind": "activity",
+          "declarationId": 8016,
+          "ongoing": false,
+          "declaredRole": "DOCENTE",
+          "declaredStartDate": "2021-10-11T15:36:00Z",
+          "declaredEndDate": "2025-10-31T00:00:00Z"
+        }
+      ],
+      "tier": "C",
+      "exposure": {
+        "contractCount": 3,
+        "totalValueEUR": 23480,
+        "ajusteDiretoCount": 3,
+        "ajusteDiretoValueEUR": 23480,
+        "distinctBuyers": 1,
+        "firstYear": 2024,
+        "lastYear": 2026
+      }
+    },
+    {
+      "nif": "510837697",
+      "displayName": "Junta de Freguesia de Malagueira e Horta das Figueiras",
+      "canonicalName": "União das Freguesias de Malagueira e Horta das Figueiras",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 13860,
+          "ongoing": true,
+          "declaredRole": "Vogal",
+          "declaredStartDate": "2025-10-29T00:00:00Z"
+        }
+      ],
+      "tier": "B",
+      "exposure": null
+    }
+  ],
+  "selfContracting": null,
+  "totals": {
+    "linkedCompanies": 2,
+    "companiesWithContracts": 1,
+    "totalExposureEUR": 23480
+  }
+}

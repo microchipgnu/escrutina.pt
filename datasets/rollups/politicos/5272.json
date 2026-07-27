@@ -1,0 +1,79 @@
+{
+  "schemaVersion": 1,
+  "holderId": 5272,
+  "name": "Duarte Rogério Matos Ventura Pacheco",
+  "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-5272/declaracoes",
+  "offices": [
+    {
+      "role": "Vogal Executivo",
+      "entity": "AdP Valor - Serviços Ambientais, S.A.",
+      "board": "Conselho de Administração",
+      "startDate": "2025-02-18T00:00:00.000Z",
+      "endDate": "2025-12-31T00:00:00.000Z",
+      "natureTypeLabel": "Inicial",
+      "year": 2025
+    },
+    {
+      "role": "Deputado",
+      "entity": "Assembleia da República",
+      "board": "Assembleia da República",
+      "startDate": "2022-03-29T20:20:00.000Z",
+      "endDate": "2024-03-25T21:18:00.000Z",
+      "natureTypeLabel": "Cessação",
+      "year": 2024
+    }
+  ],
+  "declarationCount": 2,
+  "mostRecentDeclarationId": 5411,
+  "parliamentary": null,
+  "companies": [
+    {
+      "nif": "502173653",
+      "displayName": "Camara Municipal de Torres Vedras",
+      "canonicalName": "Município de Torres Vedras",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 5411,
+          "ongoing": false,
+          "declaredRole": "Vereador sem tempo",
+          "declaredStartDate": "2021-11-03T00:00:00Z",
+          "declaredEndDate": "2025-02-17T00:00:00Z"
+        }
+      ],
+      "tier": "C",
+      "exposure": {
+        "contractCount": 1,
+        "totalValueEUR": 16902.86,
+        "ajusteDiretoCount": 0,
+        "ajusteDiretoValueEUR": 0,
+        "distinctBuyers": 1,
+        "firstYear": 2024,
+        "lastYear": 2024
+      }
+    },
+    {
+      "nif": "600054128",
+      "displayName": "Assembleia da Republica",
+      "canonicalName": "Assembleia da República",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 5411,
+          "ongoing": false,
+          "declaredRole": "Deputado AR",
+          "declaredStartDate": "2022-03-29T23:00:00Z",
+          "declaredEndDate": "2024-03-25T00:00:00Z"
+        }
+      ],
+      "tier": "C",
+      "exposure": null
+    }
+  ],
+  "selfContracting": null,
+  "totals": {
+    "linkedCompanies": 2,
+    "companiesWithContracts": 1,
+    "totalExposureEUR": 16902.86
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 1,
+  "holderId": 9874,
+  "name": "Luís Gabriel Madruga Magalhães",
+  "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-9874/declaracoes",
+  "offices": [
+    {
+      "role": "Presidente",
+      "entity": "Junta de Freguesia da Praia do Norte",
+      "board": "Junta de Freguesia",
+      "startDate": "2025-10-28T10:32:00.000Z",
+      "endDate": null,
+      "natureTypeLabel": "Inicial",
+      "year": 2025
+    }
+  ],
+  "declarationCount": 1,
+  "mostRecentDeclarationId": 10295,
+  "parliamentary": null,
+  "companies": [
+    {
+      "nif": "512012032",
+      "displayName": "EDA",
+      "canonicalName": "EDA - Electricidade dos Açores, SA",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 10295,
+          "ongoing": true,
+          "declaredRole": "MAQUINISTA",
+          "declaredStartDate": "1993-09-09T00:00:00Z"
+        }
+      ],
+      "tier": "C",
+      "exposure": {
+        "contractCount": 20,
+        "totalValueEUR": 1167531.16,
+        "ajusteDiretoCount": 10,
+        "ajusteDiretoValueEUR": 435080.46,
+        "distinctBuyers": 8,
+        "firstYear": 2012,
+        "lastYear": 2026
+      }
+    },
+    {
+      "nif": "508659892",
+      "displayName": "ILHA DAS ESSENCIAS",
+      "canonicalName": "Ilha das Essências, Lda",
+      "links": [
+        {
+          "kind": "shareholding",
+          "declarationId": 10295,
+          "ongoing": true,
+          "declaredSharePercent": 0.5,
+          "declaredSocialValueEUR": 250000
+        }
+      ],
+      "tier": "A",
+      "exposure": {
+        "contractCount": 1,
+        "totalValueEUR": 159375,
+        "ajusteDiretoCount": 0,
+        "ajusteDiretoValueEUR": 0,
+        "distinctBuyers": 1,
+        "firstYear": 2025,
+        "lastYear": 2025
+      }
+    }
+  ],
+  "selfContracting": null,
+  "totals": {
+    "linkedCompanies": 2,
+    "companiesWithContracts": 2,
+    "totalExposureEUR": 1326906.16
+  }
+}

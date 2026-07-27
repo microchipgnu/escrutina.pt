@@ -1,0 +1,122 @@
+{
+  "schemaVersion": 1,
+  "holderId": 5302,
+  "name": "Firmino Jorge Anjos Pereira",
+  "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-5302/declaracoes",
+  "offices": [
+    {
+      "role": "Vereador",
+      "entity": "Câmara Municipal de Vila Nova de Gaia",
+      "board": "Câmara Municipal",
+      "startDate": "2025-11-04T15:03:00.000Z",
+      "endDate": null,
+      "natureTypeLabel": "Substituição",
+      "year": 2025
+    },
+    {
+      "role": "Deputado",
+      "entity": "Assembleia da República",
+      "board": "Assembleia da República",
+      "startDate": "2022-03-28T23:00:00.000Z",
+      "endDate": "2022-03-25T00:00:00.000Z",
+      "natureTypeLabel": "Substituição",
+      "year": 2024
+    }
+  ],
+  "declarationCount": 2,
+  "mostRecentDeclarationId": 10194,
+  "parliamentary": null,
+  "companies": [
+    {
+      "nif": "513268308",
+      "displayName": "Albuquerque & Pereira Lda",
+      "canonicalName": "ALBUQUERQUE & PEREIRA, LDA",
+      "links": [
+        {
+          "kind": "shareholding",
+          "declarationId": 10194,
+          "ongoing": true,
+          "declaredSharePercent": 0.3,
+          "declaredSocialValueEUR": 150000
+        },
+        {
+          "kind": "shareholding",
+          "declarationId": 633,
+          "ongoing": true,
+          "declaredSharePercent": 0.003,
+          "declaredSocialValueEUR": 150000
+        }
+      ],
+      "tier": "A",
+      "exposure": {
+        "contractCount": 2,
+        "totalValueEUR": 36189.1,
+        "ajusteDiretoCount": 2,
+        "ajusteDiretoValueEUR": 36189.1,
+        "distinctBuyers": 1,
+        "firstYear": 2019,
+        "lastYear": 2020
+      }
+    },
+    {
+      "nif": "513495657",
+      "displayName": "Hostel Oporto das Artes, Lda.",
+      "links": [
+        {
+          "kind": "shareholding",
+          "declarationId": 10194,
+          "ongoing": true,
+          "declaredSharePercent": 0.25,
+          "declaredSocialValueEUR": 125000
+        },
+        {
+          "kind": "shareholding",
+          "declarationId": 633,
+          "ongoing": true,
+          "declaredSharePercent": 0.0025,
+          "declaredSocialValueEUR": 125000
+        }
+      ],
+      "tier": "A",
+      "exposure": null
+    },
+    {
+      "nif": "600054128",
+      "displayName": "Assembleia da República",
+      "canonicalName": "Assembleia da República",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 10194,
+          "ongoing": false,
+          "declaredRole": "Deputado",
+          "declaredStartDate": "2022-03-28T23:00:00Z",
+          "declaredEndDate": "2024-03-25T00:00:00Z"
+        },
+        {
+          "kind": "activity",
+          "declarationId": 633,
+          "ongoing": true,
+          "declaredRole": "Deputado",
+          "declaredStartDate": "2022-03-28T23:00:00Z"
+        },
+        {
+          "kind": "activity",
+          "declarationId": 633,
+          "ongoing": false,
+          "declaredRole": "Deputado",
+          "declaredStartDate": "2015-10-22T23:00:00Z",
+          "declaredEndDate": "2019-10-23T23:00:00Z"
+        }
+      ],
+      "tier": "C",
+      "exposure": null
+    }
+  ],
+  "selfContracting": null,
+  "totals": {
+    "linkedCompanies": 3,
+    "companiesWithContracts": 1,
+    "totalExposureEUR": 36189.1
+  }
+}

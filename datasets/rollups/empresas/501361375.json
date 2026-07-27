@@ -1,0 +1,171 @@
+{
+  "schemaVersion": 1,
+  "nif": "501361375",
+  "canonicalName": "Federação de Andebol de Portugal",
+  "declaredNames": [
+    "Federação Andebol de Portugal"
+  ],
+  "country": {
+    "name": "Portugal",
+    "code": "PT"
+  },
+  "lifetime": {
+    "totalContracts": 7,
+    "supplierCount": 7,
+    "supplierTotalEUR": 291470,
+    "buyerCount": 0,
+    "buyerTotalEUR": 0
+  },
+  "politicians": [
+    {
+      "holderId": 1981,
+      "name": "Manuel António Varela da Conceição",
+      "tier": "B",
+      "kinds": [
+        "activity"
+      ],
+      "roles": [
+        "Diretor"
+      ],
+      "ongoing": true,
+      "exposure": {
+        "contractCount": 4,
+        "totalValueEUR": 287730.8,
+        "ajusteDiretoCount": 3,
+        "ajusteDiretoValueEUR": 37730.8,
+        "distinctBuyers": 3,
+        "firstYear": 2014,
+        "lastYear": 2025
+      }
+    }
+  ],
+  "activity": {
+    "perYear": [
+      {
+        "year": 2014,
+        "supplier": {
+          "count": 1,
+          "valueEUR": 25000.8
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
+      },
+      {
+        "year": 2023,
+        "supplier": {
+          "count": 1,
+          "valueEUR": 9000
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
+      },
+      {
+        "year": 2025,
+        "supplier": {
+          "count": 2,
+          "valueEUR": 253730
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
+      }
+    ],
+    "byProcedureType": {
+      "Contratação excluída II": {
+        "count": 1,
+        "valueEUR": 250000
+      },
+      "Ajuste Direto Regime Geral": {
+        "count": 3,
+        "valueEUR": 37730.8
+      }
+    },
+    "supplierTop": [
+      {
+        "id": 11326500,
+        "date": "2025-01-15",
+        "procedureType": "Contratação excluída II",
+        "valueEUR": 250000,
+        "otherPartyNif": "500745471",
+        "otherPartyName": "Santa Casa da Misericórdia de Lisboa",
+        "object": "patrocínio à Federação de Andebol de Portugal"
+      },
+      {
+        "id": 1118531,
+        "date": "2014-07-04",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 25000.8,
+        "otherPartyNif": "505387131",
+        "otherPartyName": "Município da Maia",
+        "object": "MAIA CIDADE EUROPEIA DE DESPORTO 2014: CONTRATOS PARA A ORGANIZAÇÃO DE COMPETIÇÕES OFICIAIS DA FEDERAÇÃO DE ANDEBOL DE PORTUGAL"
+      },
+      {
+        "id": 10092291,
+        "date": "2023-06-12",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 9000,
+        "otherPartyNif": "500122237",
+        "otherPartyName": "Fundação INATEL",
+        "object": "Aquisição de serviços de arbitragem"
+      },
+      {
+        "id": 11714740,
+        "date": "2025-07-30",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 3730,
+        "otherPartyNif": "500122237",
+        "otherPartyName": "Fundação INATEL",
+        "object": "Aquisição de serviços de Arbitragem Andebol"
+      }
+    ],
+    "buyerTop": [],
+    "competitorTop": [],
+    "supplierNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "buyerNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "amendments": {
+      "amendedContractCount": 0,
+      "amendmentDeltaEUR": 0
+    },
+    "discounts": {
+      "withAnuncioCount": 0,
+      "meanDiscountPct": null
+    },
+    "distinctBuyers": 3,
+    "distinctSuppliers": 0,
+    "topBuyers": [
+      {
+        "nif": "500745471",
+        "name": "Santa Casa da Misericórdia de Lisboa",
+        "count": 1,
+        "valueEUR": 250000
+      },
+      {
+        "nif": "505387131",
+        "name": "Município da Maia",
+        "count": 1,
+        "valueEUR": 25000.8
+      },
+      {
+        "nif": "500122237",
+        "name": "Fundação INATEL",
+        "count": 2,
+        "valueEUR": 12730
+      }
+    ],
+    "topSuppliers": []
+  }
+}

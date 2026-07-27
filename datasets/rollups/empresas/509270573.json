@@ -1,0 +1,111 @@
+{
+  "schemaVersion": 1,
+  "nif": "509270573",
+  "canonicalName": "Ert Textil Portugal, S.A.",
+  "declaredNames": [
+    "ERT Têxtil portugal S.A."
+  ],
+  "country": {
+    "name": "Portugal",
+    "code": "PT"
+  },
+  "lifetime": {
+    "totalContracts": 2,
+    "supplierCount": 2,
+    "supplierTotalEUR": 34100,
+    "buyerCount": 0,
+    "buyerTotalEUR": 0
+  },
+  "politicians": [
+    {
+      "holderId": 346,
+      "name": "David Paulo Torres Macário",
+      "tier": "C",
+      "kinds": [
+        "activity"
+      ],
+      "roles": [
+        "Responsável de depaartamento de Inovação"
+      ],
+      "ongoing": true,
+      "exposure": {
+        "contractCount": 2,
+        "totalValueEUR": 34100,
+        "ajusteDiretoCount": 0,
+        "ajusteDiretoValueEUR": 0,
+        "distinctBuyers": 1,
+        "firstYear": null,
+        "lastYear": null
+      }
+    }
+  ],
+  "activity": {
+    "perYear": [
+      {
+        "year": 2020,
+        "supplier": {
+          "count": 2,
+          "valueEUR": 34100
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
+      }
+    ],
+    "byProcedureType": {
+      "Ajuste direto simplificado": {
+        "count": 2,
+        "valueEUR": 34100
+      }
+    },
+    "supplierTop": [
+      {
+        "id": 6735800,
+        "procedureType": "Ajuste direto simplificado",
+        "valueEUR": 28600,
+        "otherPartyNif": "506538575",
+        "otherPartyName": "Município de São João da Madeira",
+        "object": "Aquisição de Máscaras Comunitárias"
+      },
+      {
+        "id": 6735855,
+        "procedureType": "Ajuste direto simplificado",
+        "valueEUR": 5500,
+        "otherPartyNif": "506538575",
+        "otherPartyName": "Município de São João da Madeira",
+        "object": "Aquisição de Máscaras Comunitárias"
+      }
+    ],
+    "buyerTop": [],
+    "competitorTop": [],
+    "supplierNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "buyerNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "amendments": {
+      "amendedContractCount": 0,
+      "amendmentDeltaEUR": 0
+    },
+    "discounts": {
+      "withAnuncioCount": 0,
+      "meanDiscountPct": null
+    },
+    "distinctBuyers": 1,
+    "distinctSuppliers": 0,
+    "topBuyers": [
+      {
+        "nif": "506538575",
+        "name": "Município de São João da Madeira",
+        "count": 2,
+        "valueEUR": 34100
+      }
+    ],
+    "topSuppliers": []
+  }
+}

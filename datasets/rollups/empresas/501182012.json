@@ -1,0 +1,190 @@
+{
+  "schemaVersion": 1,
+  "nif": "501182012",
+  "canonicalName": "Casa do Povo de Bendada",
+  "declaredNames": [
+    "Casa do Povo da Bendada"
+  ],
+  "country": {
+    "name": "Portugal",
+    "code": "PT"
+  },
+  "lifetime": {
+    "totalContracts": 5,
+    "supplierCount": 1,
+    "supplierTotalEUR": 5560,
+    "buyerCount": 4,
+    "buyerTotalEUR": 322858.26
+  },
+  "politicians": [
+    {
+      "holderId": 11483,
+      "name": "Jorge Manuel Dias",
+      "tier": "B",
+      "kinds": [
+        "activity"
+      ],
+      "roles": [
+        "Presidente",
+        "Tesoureiro"
+      ],
+      "ongoing": true,
+      "exposure": {
+        "contractCount": 1,
+        "totalValueEUR": 5560,
+        "ajusteDiretoCount": 0,
+        "ajusteDiretoValueEUR": 0,
+        "distinctBuyers": 1,
+        "firstYear": null,
+        "lastYear": null
+      }
+    }
+  ],
+  "activity": {
+    "perYear": [
+      {
+        "year": 2013,
+        "supplier": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "buyer": {
+          "count": 2,
+          "valueEUR": 142208.26
+        },
+        "competitorCount": 0
+      },
+      {
+        "year": 2022,
+        "supplier": {
+          "count": 1,
+          "valueEUR": 5560
+        },
+        "buyer": {
+          "count": 1,
+          "valueEUR": 31750
+        },
+        "competitorCount": 0
+      },
+      {
+        "year": 2023,
+        "supplier": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "buyer": {
+          "count": 1,
+          "valueEUR": 148900
+        },
+        "competitorCount": 0
+      }
+    ],
+    "byProcedureType": {
+      "Ajuste direto simplificado": {
+        "count": 1,
+        "valueEUR": 5560
+      }
+    },
+    "supplierTop": [
+      {
+        "id": 9285387,
+        "procedureType": "Ajuste direto simplificado",
+        "valueEUR": 5560,
+        "otherPartyNif": "506811662",
+        "otherPartyName": "Município de Sabugal",
+        "object": "Aquisição de 1112 Refeições para a ERPI de Casteleiro"
+      }
+    ],
+    "buyerTop": [
+      {
+        "id": 9950289,
+        "date": "2023-04-11",
+        "procedureType": "Consulta Prévia",
+        "valueEUR": 148900,
+        "otherPartyNif": "504601083",
+        "otherPartyName": "CubosBeira - Soc. Transf. e Venda de Granitos, Lda",
+        "object": "Obras de requalificação do espaço exterior ao edifício do Lar de Santa Luzia, que inclui a drenagem e pavimentação do espaço, ajardinamento "
+      },
+      {
+        "id": 806262,
+        "date": "2013-07-29",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 131098.26,
+        "otherPartyNif": "502849819",
+        "otherPartyName": "LUÍS PAIS DOS SANTOS - CONSTRUÇÕES PÚBLICAS, PRIVADAS E TERRAPLANAGENS, LDA",
+        "object": "Conclusão de Lar e Arranjos Exteriores - Casa do Povo da Bendada - 2ª Fase"
+      },
+      {
+        "id": 9621814,
+        "date": "2022-11-17",
+        "procedureType": "Consulta Prévia",
+        "valueEUR": 31750,
+        "otherPartyNif": "502377615",
+        "otherPartyName": "Soviauto 2000 - Comércio Automóveis Maquinas E Equipamentos, Lda",
+        "object": "Veículo Elétrico Ligeiro de Mercadorias  com Transformação , no âmbito da medida Investimento RE-C03-I01 - Nova Geração de equipamentos e Re"
+      },
+      {
+        "id": 748072,
+        "date": "2013-04-24",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 11110,
+        "otherPartyNif": "506552675",
+        "otherPartyName": "Alberto Carvalho e Filhos, S.A.",
+        "object": "Aquisição de uma viatura"
+      }
+    ],
+    "competitorTop": [],
+    "supplierNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "buyerNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "amendments": {
+      "amendedContractCount": 0,
+      "amendmentDeltaEUR": 0
+    },
+    "discounts": {
+      "withAnuncioCount": 0,
+      "meanDiscountPct": null
+    },
+    "distinctBuyers": 1,
+    "distinctSuppliers": 4,
+    "topBuyers": [
+      {
+        "nif": "506811662",
+        "name": "Município de Sabugal",
+        "count": 1,
+        "valueEUR": 5560
+      }
+    ],
+    "topSuppliers": [
+      {
+        "nif": "504601083",
+        "name": "CubosBeira - Soc. Transf. e Venda de Granitos, Lda",
+        "count": 1,
+        "valueEUR": 148900
+      },
+      {
+        "nif": "502849819",
+        "name": "LUÍS PAIS DOS SANTOS - CONSTRUÇÕES PÚBLICAS, PRIVADAS E TERRAPLANAGENS, LDA",
+        "count": 1,
+        "valueEUR": 131098.26
+      },
+      {
+        "nif": "502377615",
+        "name": "Soviauto 2000 - Comércio Automóveis Maquinas E Equipamentos, Lda",
+        "count": 1,
+        "valueEUR": 31750
+      },
+      {
+        "nif": "506552675",
+        "name": "Alberto Carvalho e Filhos, S.A.",
+        "count": 1,
+        "valueEUR": 11110
+      }
+    ]
+  }
+}

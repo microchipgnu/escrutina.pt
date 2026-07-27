@@ -1,0 +1,131 @@
+{
+  "schemaVersion": 1,
+  "nif": "515113530",
+  "canonicalName": "Primalgoal, Lda",
+  "declaredNames": [
+    "Primalgoal, Lda"
+  ],
+  "country": {
+    "name": "Portugal",
+    "code": "PT"
+  },
+  "lifetime": {
+    "totalContracts": 2,
+    "supplierCount": 2,
+    "supplierTotalEUR": 63792.52,
+    "buyerCount": 0,
+    "buyerTotalEUR": 0
+  },
+  "politicians": [
+    {
+      "holderId": 8096,
+      "name": "Paulo António Magro da Luz",
+      "tier": "A",
+      "kinds": [
+        "activity",
+        "shareholding"
+      ],
+      "roles": [
+        "Socio e Funcionário",
+        "Socio e Gerente"
+      ],
+      "ongoing": true,
+      "exposure": {
+        "contractCount": 2,
+        "totalValueEUR": 63792.52,
+        "ajusteDiretoCount": 1,
+        "ajusteDiretoValueEUR": 18762.52,
+        "distinctBuyers": 1,
+        "firstYear": 2024,
+        "lastYear": 2025
+      }
+    }
+  ],
+  "activity": {
+    "perYear": [
+      {
+        "year": 2024,
+        "supplier": {
+          "count": 1,
+          "valueEUR": 45030
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
+      },
+      {
+        "year": 2025,
+        "supplier": {
+          "count": 1,
+          "valueEUR": 18762.52
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
+      }
+    ],
+    "byProcedureType": {
+      "Consulta Prévia": {
+        "count": 1,
+        "valueEUR": 45030
+      },
+      "Ajuste Direto Regime Geral": {
+        "count": 1,
+        "valueEUR": 18762.52
+      }
+    },
+    "supplierTop": [
+      {
+        "id": 10772717,
+        "date": "2024-05-22",
+        "procedureType": "Consulta Prévia",
+        "valueEUR": 45030,
+        "otherPartyNif": "500051070",
+        "otherPartyName": "Município de Lisboa",
+        "object": "Aquisição de prestação de serviços de consultoria de transformação e tecnologia para o Gabinete do senhor Presidente da CML"
+      },
+      {
+        "id": 11448054,
+        "date": "2025-05-12",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 18762.52,
+        "otherPartyNif": "500051070",
+        "otherPartyName": "Município de Lisboa",
+        "object": "Serviços de consultoria de transformação e tecnologia"
+      }
+    ],
+    "buyerTop": [],
+    "competitorTop": [],
+    "supplierNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "buyerNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "amendments": {
+      "amendedContractCount": 0,
+      "amendmentDeltaEUR": 0
+    },
+    "discounts": {
+      "withAnuncioCount": 0,
+      "meanDiscountPct": null
+    },
+    "distinctBuyers": 1,
+    "distinctSuppliers": 0,
+    "topBuyers": [
+      {
+        "nif": "500051070",
+        "name": "Município de Lisboa",
+        "count": 2,
+        "valueEUR": 63792.52
+      }
+    ],
+    "topSuppliers": []
+  }
+}

@@ -1,0 +1,142 @@
+{
+  "schemaVersion": 1,
+  "holderId": 5857,
+  "name": "Daniel Madeira Caetano Batista Teixeira",
+  "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-5857/declaracoes",
+  "offices": [
+    {
+      "role": "Deputado",
+      "entity": "Assembleia da República",
+      "board": "Assembleia da República",
+      "startDate": "2025-06-02T23:00:00.000Z",
+      "endDate": null,
+      "natureTypeLabel": "ReElection",
+      "year": 2025
+    },
+    {
+      "role": "Deputado",
+      "entity": "Assembleia da República",
+      "board": "Assembleia da República",
+      "startDate": "2024-03-26T12:46:00.000Z",
+      "endDate": null,
+      "natureTypeLabel": "Inicial",
+      "year": 2024
+    }
+  ],
+  "declarationCount": 2,
+  "mostRecentDeclarationId": 6671,
+  "parliamentary": {
+    "matched": true,
+    "ambiguous": false,
+    "parties": [
+      "CH"
+    ],
+    "legislatures": [
+      "XIV",
+      "XV",
+      "XVI",
+      "XVII"
+    ],
+    "initiativeCount": 245,
+    "interventionCount": 21,
+    "committeeCount": 7
+  },
+  "companies": [
+    {
+      "nif": "507925173",
+      "displayName": "Siemens Healthineers",
+      "canonicalName": "SIEMENS HEALTHCARE, LDA.",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 6671,
+          "ongoing": false,
+          "declaredRole": "Contabilista",
+          "declaredStartDate": "2023-01-01T00:00:00Z",
+          "declaredEndDate": "2023-12-31T00:00:00Z"
+        },
+        {
+          "kind": "activity",
+          "declarationId": 406,
+          "ongoing": false,
+          "declaredRole": "Contabilista",
+          "declaredStartDate": "2023-01-01T00:00:00Z",
+          "declaredEndDate": "2023-12-31T00:00:00Z"
+        }
+      ],
+      "tier": "C",
+      "exposure": {
+        "contractCount": 3093,
+        "totalValueEUR": 341486979.66,
+        "ajusteDiretoCount": 2538,
+        "ajusteDiretoValueEUR": 129682073.14,
+        "distinctBuyers": 102,
+        "firstYear": 2012,
+        "lastYear": 2026
+      }
+    },
+    {
+      "nif": "500247480",
+      "displayName": "Siemens GBS",
+      "canonicalName": "SIEMENS, SA",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 6671,
+          "ongoing": false,
+          "declaredRole": "Finance Administrator",
+          "declaredStartDate": "2021-01-01T00:00:00Z",
+          "declaredEndDate": "2022-12-31T13:57:00Z"
+        },
+        {
+          "kind": "activity",
+          "declarationId": 406,
+          "ongoing": false,
+          "declaredRole": "Finance Administrator",
+          "declaredStartDate": "2021-01-01T00:00:00Z",
+          "declaredEndDate": "2022-12-31T13:57:00Z"
+        }
+      ],
+      "tier": "B",
+      "exposure": {
+        "contractCount": 1059,
+        "totalValueEUR": 260549838.77,
+        "ajusteDiretoCount": 903,
+        "ajusteDiretoValueEUR": 92147763.31,
+        "distinctBuyers": 163,
+        "firstYear": 2012,
+        "lastYear": 2026
+      }
+    },
+    {
+      "nif": "600054128",
+      "displayName": "Assembleia da Republica",
+      "canonicalName": "Assembleia da República",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 6671,
+          "ongoing": false,
+          "declaredRole": "Deputado",
+          "declaredStartDate": "2024-03-26T00:00:00Z",
+          "declaredEndDate": "2025-06-02T23:00:00Z"
+        },
+        {
+          "kind": "activity",
+          "declarationId": 6671,
+          "ongoing": true,
+          "declaredRole": "Deputado",
+          "declaredStartDate": "2025-06-02T23:00:00Z"
+        }
+      ],
+      "tier": "C",
+      "exposure": null
+    }
+  ],
+  "selfContracting": null,
+  "totals": {
+    "linkedCompanies": 3,
+    "companiesWithContracts": 2,
+    "totalExposureEUR": 602036818.43
+  }
+}

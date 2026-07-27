@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "holderId": 3211,
+  "name": "José Manuel Silva Rocha",
+  "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-3211/declaracoes",
+  "offices": [
+    {
+      "role": "Secretário",
+      "entity": "Junta de Freguesia da Venteira",
+      "board": "Junta de Freguesia",
+      "startDate": "2025-11-04T16:36:00.000Z",
+      "endDate": "2029-11-04T16:36:00.000Z",
+      "natureTypeLabel": "Inicial",
+      "year": 2025
+    }
+  ],
+  "declarationCount": 1,
+  "mostRecentDeclarationId": 8260,
+  "parliamentary": null,
+  "companies": [
+    {
+      "nif": "501385932",
+      "displayName": "Haitong Bank, SA",
+      "canonicalName": "BANCO ESPIRITO SANTO DE INVESTIMENTO, S.A.",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 8260,
+          "ongoing": true,
+          "declaredRole": "Bancário",
+          "declaredStartDate": "1987-08-01T16:16:00Z"
+        }
+      ],
+      "tier": "C",
+      "exposure": {
+        "contractCount": 3,
+        "totalValueEUR": 174999,
+        "ajusteDiretoCount": 3,
+        "ajusteDiretoValueEUR": 174999,
+        "distinctBuyers": 2,
+        "firstYear": 2013,
+        "lastYear": 2014
+      }
+    },
+    {
+      "nif": "510841430",
+      "displayName": "Junta de Freguesia da Venteira",
+      "canonicalName": "Freguesia de Venteira",
+      "links": [
+        {
+          "kind": "support",
+          "declarationId": 8260,
+          "ongoing": false,
+          "declaredRole": "Senha de Presença",
+          "declaredStartDate": "2021-10-01T16:23:00Z",
+          "declaredEndDate": "2025-10-12T16:23:00Z"
+        }
+      ],
+      "tier": "C",
+      "exposure": {
+        "contractCount": 1,
+        "totalValueEUR": 4500,
+        "ajusteDiretoCount": 1,
+        "ajusteDiretoValueEUR": 4500,
+        "distinctBuyers": 1,
+        "firstYear": 2018,
+        "lastYear": 2018
+      }
+    }
+  ],
+  "selfContracting": null,
+  "totals": {
+    "linkedCompanies": 2,
+    "companiesWithContracts": 2,
+    "totalExposureEUR": 179499
+  }
+}

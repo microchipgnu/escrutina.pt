@@ -1,0 +1,132 @@
+{
+  "schemaVersion": 1,
+  "nif": "503129569",
+  "canonicalName": "Fernandes Pereira & Filhos, Lda",
+  "declaredNames": [
+    "Fernandes Pereira & Filhos Lda"
+  ],
+  "country": {
+    "name": "Portugal",
+    "code": "PT"
+  },
+  "lifetime": {
+    "totalContracts": 2,
+    "supplierCount": 2,
+    "supplierTotalEUR": 20746,
+    "buyerCount": 0,
+    "buyerTotalEUR": 0
+  },
+  "politicians": [
+    {
+      "holderId": 5928,
+      "name": "Luís Paulo Pereira Fernandes",
+      "tier": "A",
+      "kinds": [
+        "activity",
+        "shareholding"
+      ],
+      "roles": [
+        "Gerente"
+      ],
+      "ongoing": true,
+      "exposure": {
+        "contractCount": 2,
+        "totalValueEUR": 20746,
+        "ajusteDiretoCount": 2,
+        "ajusteDiretoValueEUR": 20746,
+        "distinctBuyers": 2,
+        "firstYear": 2018,
+        "lastYear": 2024
+      }
+    }
+  ],
+  "activity": {
+    "perYear": [
+      {
+        "year": 2018,
+        "supplier": {
+          "count": 1,
+          "valueEUR": 11800
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
+      },
+      {
+        "year": 2024,
+        "supplier": {
+          "count": 1,
+          "valueEUR": 8946
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
+      }
+    ],
+    "byProcedureType": {
+      "Ajuste Direto Regime Geral": {
+        "count": 2,
+        "valueEUR": 20746
+      }
+    },
+    "supplierTop": [
+      {
+        "id": 4958911,
+        "date": "2018-11-19",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 11800,
+        "otherPartyNif": "501190082",
+        "otherPartyName": "Município de Estarreja",
+        "object": "Locação de Carrossel Parisiense, no âmbito do Natalim da Cidade de Estarreja"
+      },
+      {
+        "id": 11096642,
+        "date": "2024-12-16",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 8946,
+        "otherPartyNif": "501305580",
+        "otherPartyName": "Município da Figueira da Foz",
+        "object": "ADG 367/2024-Aquisição de bilhetes para a Roda Gigante, no âmbito das festividades de Natal 2024, para alunos do 1º e 2º CEB"
+      }
+    ],
+    "buyerTop": [],
+    "competitorTop": [],
+    "supplierNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "buyerNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "amendments": {
+      "amendedContractCount": 0,
+      "amendmentDeltaEUR": 0
+    },
+    "discounts": {
+      "withAnuncioCount": 0,
+      "meanDiscountPct": null
+    },
+    "distinctBuyers": 2,
+    "distinctSuppliers": 0,
+    "topBuyers": [
+      {
+        "nif": "501190082",
+        "name": "Município de Estarreja",
+        "count": 1,
+        "valueEUR": 11800
+      },
+      {
+        "nif": "501305580",
+        "name": "Município da Figueira da Foz",
+        "count": 1,
+        "valueEUR": 8946
+      }
+    ],
+    "topSuppliers": []
+  }
+}

@@ -1,0 +1,110 @@
+{
+  "schemaVersion": 1,
+  "nif": "510834035",
+  "canonicalName": "União das Freguesias de Alcórrego e Maranhão",
+  "declaredNames": [
+    "União de FReguesias de Alcórrego e Maranhão"
+  ],
+  "country": {
+    "name": "Portugal",
+    "code": "PT"
+  },
+  "lifetime": {
+    "totalContracts": 2,
+    "supplierCount": 0,
+    "supplierTotalEUR": 0,
+    "buyerCount": 2,
+    "buyerTotalEUR": 134333.03
+  },
+  "politicians": [
+    {
+      "holderId": 3571,
+      "name": "Jorge Martins Cortes Borlinhas",
+      "tier": "B",
+      "kinds": [
+        "activity"
+      ],
+      "roles": [
+        "Presidente de Junta de Freguesia"
+      ],
+      "ongoing": false,
+      "exposure": null
+    }
+  ],
+  "activity": {
+    "perYear": [
+      {
+        "year": 2012,
+        "supplier": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "buyer": {
+          "count": 1,
+          "valueEUR": 119739.53
+        },
+        "competitorCount": 0
+      },
+      {
+        "year": 2026,
+        "supplier": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "buyer": {
+          "count": 1,
+          "valueEUR": 14593.5
+        },
+        "competitorCount": 0
+      }
+    ],
+    "byProcedureType": {},
+    "supplierTop": [],
+    "buyerTop": [
+      {
+        "id": 1731338,
+        "date": "2012-09-10",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 119739.53,
+        "object": "Requalificação de moradias no Núcleo de Santo António."
+      },
+      {
+        "id": 14996555,
+        "date": "2026-04-21",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 14593.5,
+        "otherPartyNif": "509800696",
+        "otherPartyName": "A MatosCar BEIRAS, S.A.",
+        "object": "Aquisição de veículo ligeiro de mercadorias"
+      }
+    ],
+    "competitorTop": [],
+    "supplierNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "buyerNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "amendments": {
+      "amendedContractCount": 0,
+      "amendmentDeltaEUR": 0
+    },
+    "discounts": {
+      "withAnuncioCount": 0,
+      "meanDiscountPct": null
+    },
+    "distinctBuyers": 0,
+    "distinctSuppliers": 1,
+    "topBuyers": [],
+    "topSuppliers": [
+      {
+        "nif": "509800696",
+        "name": "A MatosCar BEIRAS, S.A.",
+        "count": 1,
+        "valueEUR": 14593.5
+      }
+    ]
+  }
+}

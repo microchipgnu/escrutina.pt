@@ -1,0 +1,118 @@
+{
+  "schemaVersion": 1,
+  "nif": "509019650",
+  "canonicalName": "Freguesia de Baldos",
+  "declaredNames": [
+    "Junta de Freguesia de Baldos"
+  ],
+  "country": {
+    "name": "Portugal",
+    "code": "PT"
+  },
+  "lifetime": {
+    "totalContracts": 3,
+    "supplierCount": 0,
+    "supplierTotalEUR": 0,
+    "buyerCount": 3,
+    "buyerTotalEUR": 101280.3
+  },
+  "politicians": [
+    {
+      "holderId": 11388,
+      "name": "Miguel Ângelo Gonçalves Teixeira",
+      "tier": "C",
+      "kinds": [
+        "activity"
+      ],
+      "roles": [
+        "Tesoureiro"
+      ],
+      "ongoing": false,
+      "exposure": null
+    }
+  ],
+  "activity": {
+    "perYear": [
+      {
+        "year": 2017,
+        "supplier": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "buyer": {
+          "count": 1,
+          "valueEUR": 54787.2
+        },
+        "competitorCount": 0
+      },
+      {
+        "year": 2020,
+        "supplier": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "buyer": {
+          "count": 1,
+          "valueEUR": 12500
+        },
+        "competitorCount": 0
+      }
+    ],
+    "byProcedureType": {},
+    "supplierTop": [],
+    "buyerTop": [
+      {
+        "id": 3364363,
+        "date": "2017-03-21",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 54787.2,
+        "otherPartyNif": "503335096",
+        "otherPartyName": "Irmãos Almeida Cabral, Lda",
+        "object": "Pavimentação de ruas"
+      },
+      {
+        "id": 7264290,
+        "date": "2020-11-03",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 12500,
+        "otherPartyNif": "502691093",
+        "otherPartyName": "Insercol - Indústria de Serralharia e Coberturas, Lda",
+        "object": "FORNECIMENTO E APLICAÇÃO DE COBERTURA NO PALCO DO LARGO DE N.ª SR.ª DA AGONIA"
+      }
+    ],
+    "competitorTop": [],
+    "supplierNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "buyerNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "amendments": {
+      "amendedContractCount": 0,
+      "amendmentDeltaEUR": 0
+    },
+    "discounts": {
+      "withAnuncioCount": 0,
+      "meanDiscountPct": null
+    },
+    "distinctBuyers": 0,
+    "distinctSuppliers": 2,
+    "topBuyers": [],
+    "topSuppliers": [
+      {
+        "nif": "503335096",
+        "name": "Irmãos Almeida Cabral, Lda",
+        "count": 1,
+        "valueEUR": 54787.2
+      },
+      {
+        "nif": "502691093",
+        "name": "Insercol - Indústria de Serralharia e Coberturas, Lda",
+        "count": 1,
+        "valueEUR": 12500
+      }
+    ]
+  }
+}

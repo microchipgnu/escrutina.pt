@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "holderId": 9694,
+  "name": "Paulo César da Costa Lourenço",
+  "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-9694/declaracoes",
+  "offices": [
+    {
+      "role": "Vereador",
+      "entity": "Câmara Municipal de Portalegre",
+      "board": "Câmara Municipal",
+      "startDate": "2025-10-29T21:09:00.000Z",
+      "endDate": null,
+      "natureTypeLabel": "Inicial",
+      "year": 2025
+    }
+  ],
+  "declarationCount": 1,
+  "mostRecentDeclarationId": 10581,
+  "parliamentary": null,
+  "companies": [
+    {
+      "nif": "502496878",
+      "displayName": "Construções Pragosa SA",
+      "canonicalName": "Construções Pragosa, S.A.",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 10581,
+          "ongoing": true,
+          "declaredRole": "Director de Obra",
+          "declaredStartDate": "2023-12-04T17:40:00Z"
+        }
+      ],
+      "tier": "C",
+      "exposure": {
+        "contractCount": 750,
+        "totalValueEUR": 313822321.73,
+        "ajusteDiretoCount": 265,
+        "ajusteDiretoValueEUR": 13746330.44,
+        "distinctBuyers": 116,
+        "firstYear": 2012,
+        "lastYear": 2026
+      }
+    },
+    {
+      "nif": "506498980",
+      "displayName": "Real Estate Manaldi SA",
+      "canonicalName": "aldi portugal,lda",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 10581,
+          "ongoing": false,
+          "declaredRole": "Construction manager",
+          "declaredStartDate": "2019-06-01T16:43:00Z",
+          "declaredEndDate": "2023-11-17T17:44:00Z"
+        }
+      ],
+      "tier": "C",
+      "exposure": {
+        "contractCount": 3,
+        "totalValueEUR": 30.59,
+        "ajusteDiretoCount": 2,
+        "ajusteDiretoValueEUR": 9.8,
+        "distinctBuyers": 2,
+        "firstYear": 2014,
+        "lastYear": 2014
+      }
+    }
+  ],
+  "selfContracting": null,
+  "totals": {
+    "linkedCompanies": 2,
+    "companiesWithContracts": 2,
+    "totalExposureEUR": 313822352.32
+  }
+}

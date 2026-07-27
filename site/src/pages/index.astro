@@ -1,23 +1,29 @@
 ---
 import Base from "../layouts/Base.astro";
+import Omnibox from "../components/Omnibox.astro";
+import StatPanel from "../components/StatPanel.astro";
 import {
   getCorpusStats,
+  getSiteStats,
   listFindings,
   formatEUR,
   formatDate,
 } from "../lib/data";
+import {
+  shortProcedure,
+  formatCompactEUR,
+  formatCount,
+} from "../lib/ui";
 
 const stats = getCorpusStats();
+const site = getSiteStats();
 const allFindings = listFindings();
 const recentFindings = allFindings.slice(0, 6);
 const spotlight = allFindings[0] ?? null;
 
-const lastUpdatedIso = [
-  ...allFindings.map((f) => f.lastReviewedAt ?? f.generatedAt),
-]
-  .filter((s): s is string => !!s)
-  .sort()
-  .at(-1);
+const recentContracts = (site?.feeds?.recentTrackedContracts ?? []).slice(0, 8);
+const topPairs = (site?.feeds?.topPairsAllTime ?? []).slice(0, 8);
+const topPairs365 = (site?.feeds?.topPairs365d ?? []).slice(0, 8);
 
 const maxValue = allFindings.reduce(
   (a, f) => Math.max(a, f.supplierValueEUR),
@@ -27,18 +33,19 @@ const maxValue = allFindings.reduce(
 
 <Base
   title="escrutina.pt"
-  description="Registo factual dos casos em que titulares de cargos políticos declaram interesses em empresas que contratam com o Estado."
-  ambient={true}
+  description="Explorador de referências cruzadas entre as declarações de titulares de cargos políticos e os contratos públicos adjudicados desde 2012."
   wide={true}
 >
   <section class="hero" data-reveal>
     <p class="eyebrow with-dot">
       <span class="live-dot" aria-hidden="true"></span>
       Escrutínio público · Portugal
-      <span class="sep" aria-hidden="true">·</span>
-      Atualizado em <time datetime={lastUpdatedIso ?? undefined}>
-        {lastUpdatedIso ? formatDate(lastUpdatedIso) : "—"}
-      </time>
+      {stats.asOf && (
+        <>
+          <span class="sep" aria-hidden="true">·</span>
+          dados até <time datetime={stats.asOf}>{stats.asOf}</time>
+        </>
+      )}
     </p>
 
     <h1 class="display">
@@ -47,103 +54,123 @@ const maxValue = allFindings.reduce(
     </h1>
 
     <p class="deck">
-      Cruzamos as declarações únicas dos titulares de cargos políticos com
-      os contratos públicos adjudicados desde 2012. Cada caso é datado,
-      nomeado e auditável — a sobreposição entre factos declarados e
-      contratos celebrados não constitui, por si, uma acusação de
-      ilegalidade.
+      Cruzamos as declarações dos titulares de cargos políticos com os
+      contratos públicos adjudicados desde 2012. Pesquise um político, uma
+      empresa ou um NIF — cada página é datada, nomeada e auditável.
     </p>
 
-    <div class="hero-actions">
-      <a href="/findings" class="btn btn-primary">
-        Ver {stats.findings} caso{stats.findings === 1 ? "" : "s"}
-        <span aria-hidden="true">→</span>
-      </a>
-      <a href="/about" class="btn btn-ghost">Metodologia</a>
+    <div style="max-width: 640px; margin: 1.5rem 0 0.75rem;">
+      <Omnibox big id="omnibox-hero" placeholder="Pesquisar político, empresa ou NIF…" />
     </div>
+    <p class="tiny muted" style="margin-bottom: 0;">
+      Prima <kbd>/</kbd> em qualquer página para pesquisar.
+    </p>
   </section>
 
   <section data-reveal>
-    <div class="kpi-slab">
-      <div>
-        <div class="stat xl">
-          {formatEUR(stats.totalSupplierValueEUR)}
-        </div>
-        <div class="stat-label">
-          Valor total de contratos públicos nos casos documentados
-        </div>
-      </div>
-      <p class="tiny muted" style="margin:0; max-width: 32ch;">
-        Somatório dos contratos em que empresas declaradas por titulares
-        de cargos figuram como adjudicatárias, em {stats.findings}
-        cruzamentos publicados.
-      </p>
-    </div>
+    <StatPanel
+      columns={4}
+      items={[
+        {
+          label: "Contratos públicos",
+          value: formatCount(stats.contractRowCount),
+          note: `Portal BASE · ${stats.contractYears[0]}–${stats.contractYears.at(-1)}`,
+        },
+        {
+          label: "Titulares",
+          value: formatCount(site?.corpus?.politicos ?? stats.politicos),
+          note: site?.corpus?.politicosWithLinks
+            ? `${formatCount(site.corpus.politicosWithLinks)} com empresas declaradas`
+            : "declarações EpT decodificadas",
+        },
+        {
+          label: "Empresas seguidas",
+          value: formatCount(site?.corpus?.companiesTracked ?? 0),
+          note: site?.corpus?.companiesWithContracts
+            ? `${formatCount(site.corpus.companiesWithContracts)} com contratos públicos`
+            : "NIFs declarados por titulares",
+        },
+        {
+          label: "Valor sob escrutínio",
+          value: formatCompactEUR(
+            site?.corpus?.totalTrackedSupplierEUR ?? stats.totalSupplierValueEUR,
+          ),
+          note: "contratos de empresas declaradas, lado fornecedor",
+        },
+      ]}
+    />
   </section>
 
-  <section data-reveal>
-    <p class="eyebrow">Corpus indexado</p>
-    <div class="bento">
-      <div class="card" data-reveal>
-        <div>
-          <div class="stat">{stats.politicos.toLocaleString("pt-PT")}</div>
-          <div class="stat-label">Titulares · EpT</div>
-        </div>
-        <p class="tiny muted" style="margin:0;">
-          Decodificados a partir da plataforma eletrónica, com registo
-          completo de cargos e declarações por NIF.
-        </p>
-      </div>
-
-      <div class="card span-2" data-reveal>
-        <div>
-          <div class="stat">{stats.contractRowCount.toLocaleString("pt-PT")}</div>
-          <div class="stat-label">
-            Contratos públicos · {stats.contractYears[0]}–{stats.contractYears.at(-1)}
+  {(recentContracts.length > 0 || topPairs.length > 0) && (
+    <section data-reveal>
+      <div
+        style="display:grid; grid-template-columns: repeat(auto-fit, minmax(340px, 1fr)); gap: 1rem;"
+      >
+        {recentContracts.length > 0 && (
+          <div class="feed">
+            <div class="feed-head">
+              <h3>Contratos recentes · empresas seguidas</h3>
+              <a href="/empresas" class="subtle-link">ver empresas →</a>
+            </div>
+            {recentContracts.map((c: any) => (
+              <a class="feed-row" href={`/empresas/${c.companyNif}`}>
+                <span class="feed-icon" aria-hidden="true">TX</span>
+                <span class="feed-main">
+                  <span class="feed-title">{c.companyName}</span>
+                  <span class="feed-meta">
+                    {formatDate(c.date)} · {shortProcedure(c.procedureType)} ·{" "}
+                    {c.buyerName}
+                  </span>
+                </span>
+                <span class="feed-value">{formatCompactEUR(c.valueEUR)}</span>
+              </a>
+            ))}
           </div>
-        </div>
-        <p class="tiny muted" style="margin:0;">
-          Integrados a partir do Portal BASE (IMPIC) via dados.gov.pt.
-          NIFs de adjudicantes e adjudicatários, valores, procedimento, objeto.
-        </p>
-      </div>
+        )}
 
-      <div class="card beam" data-reveal>
-        <div>
-          <div class="stat">{stats.findings}</div>
-          <div class="stat-label">Casos curados</div>
-        </div>
-        <p class="tiny muted" style="margin:0;">
-          Em revisão editorial — novos casos a publicar.
-        </p>
-      </div>
-
-      <div class="card span-2" data-reveal>
-        <div>
-          <div class="stat">{stats.parlamentoDeputyRecords.toLocaleString("pt-PT")}</div>
-          <div class="stat-label">
-            Registos parlamentares · {stats.parlamentoLegislatures} legislaturas
+        {topPairs.length > 0 && (
+          <div class="feed">
+            <div class="feed-head">
+              <h3>Maiores exposições</h3>
+              <a href="/politicos" class="subtle-link">ver políticos →</a>
+            </div>
+            {topPairs.map((p: any) => (
+              <a class="feed-row" href={`/politicos/${p.holderId}`}>
+                <span class="feed-icon" aria-hidden="true">P×E</span>
+                <span class="feed-main">
+                  <span class="feed-title">{p.politicoName}</span>
+                  <span class="feed-meta">
+                    {p.companyName} · {formatCount(p.contractCount)} contratos
+                  </span>
+                </span>
+                <span class="feed-value">{formatCompactEUR(p.totalValueEUR)}</span>
+              </a>
+            ))}
           </div>
-        </div>
-        <p class="tiny muted" style="margin:0;">
-          Iniciativas patrocinadas, intervenções em plenário, histórico de
-          grupos parlamentares — XIV a XVII.
-        </p>
-      </div>
+        )}
 
-      <div class="card span-2" data-reveal>
-        <div style="display:flex; flex-direction:column; gap:0.5rem;">
-          <div class="eyebrow" style="margin:0;">Três fontes, uma pergunta</div>
-          <p class="small" style="margin:0; color: var(--fg);">
-            Isoladamente, as três fontes são inertes.<br />
-            Cruzadas, permitem perguntar: <em>quando um titular declarou
-            um interesse, o que é que a empresa em causa fez nos contratos
-            públicos — e, se era deputado, o que levou ao plenário?</em>
-          </p>
-        </div>
+        {topPairs365.length > 0 && (
+          <div class="feed">
+            <div class="feed-head">
+              <h3>Movimentos · últimos 12 meses</h3>
+            </div>
+            {topPairs365.map((p: any) => (
+              <a class="feed-row" href={`/politicos/${p.holderId}`}>
+                <span class="feed-icon" aria-hidden="true">↑</span>
+                <span class="feed-main">
+                  <span class="feed-title">{p.politicoName}</span>
+                  <span class="feed-meta">
+                    {p.companyName} · {formatCount(p.contractCount)} contratos
+                  </span>
+                </span>
+                <span class="feed-value">{formatCompactEUR(p.totalValueEUR)}</span>
+              </a>
+            ))}
+          </div>
+        )}
       </div>
-    </div>
-  </section>
+    </section>
+  )}
 
   {spotlight && (
     <section data-reveal>
@@ -169,7 +196,7 @@ const maxValue = allFindings.reduce(
         )}
         <div class="spotlight-foot">
           <div class="spotlight-num">
-            <span class="stat" style="font-size:1.9rem;">
+            <span class="stat" style="font-size:1.6rem;">
               {formatEUR(spotlight.supplierValueEUR)}
             </span>
             <span class="stat-label">
@@ -246,30 +273,6 @@ const maxValue = allFindings.reduce(
         ))}
       </div>
     )}
-  </section>
-
-  <section data-reveal>
-    <h2>Como explorar</h2>
-    <div class="bento" style="grid-template-columns: repeat(2, 1fr);">
-      <div class="card" data-reveal>
-        <h3 style="margin-top:0;">Casos</h3>
-        <p class="small muted">
-          {stats.findings} cruzamentos documentados, cada um com fontes,
-          totais por tipo de procedimento e ligações diretas ao Portal
-          BASE e à EpT.
-        </p>
-        <a href="/findings" class="mono small">abrir casos →</a>
-      </div>
-      <div class="card" data-reveal>
-        <h3 style="margin-top:0;">Metodologia</h3>
-        <p class="small muted">
-          Fontes primárias, como se cruzam, e as limitações conhecidas —
-          enumeradas honestamente, sem esconder o que a base de dados
-          não sabe.
-        </p>
-        <a href="/about" class="mono small">ler metodologia →</a>
-      </div>
-    </div>
   </section>
 
   <section data-reveal>

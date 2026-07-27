@@ -1,0 +1,154 @@
+{
+  "schemaVersion": 1,
+  "nif": "510479570",
+  "canonicalName": "M. Pereira & Associados, SROC, Lda.",
+  "declaredNames": [
+    "M. Pereira & Associados, SROC, Lda"
+  ],
+  "country": {
+    "name": "Portugal",
+    "code": "PT"
+  },
+  "lifetime": {
+    "totalContracts": 2,
+    "supplierCount": 2,
+    "supplierTotalEUR": 65896.74,
+    "buyerCount": 0,
+    "buyerTotalEUR": 0
+  },
+  "politicians": [
+    {
+      "holderId": 4791,
+      "name": "Duarte dos Santos Almeida Novo",
+      "tier": "C",
+      "kinds": [
+        "activity"
+      ],
+      "roles": [
+        "Estágio para Revisor Oficial de Contas"
+      ],
+      "ongoing": true,
+      "exposure": {
+        "contractCount": 2,
+        "totalValueEUR": 65896.74,
+        "ajusteDiretoCount": 2,
+        "ajusteDiretoValueEUR": 65896.74,
+        "distinctBuyers": 2,
+        "firstYear": 2016,
+        "lastYear": 2026
+      }
+    }
+  ],
+  "activity": {
+    "perYear": [
+      {
+        "year": 2014,
+        "supplier": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 1
+      },
+      {
+        "year": 2016,
+        "supplier": {
+          "count": 1,
+          "valueEUR": 56458.74
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
+      },
+      {
+        "year": 2026,
+        "supplier": {
+          "count": 1,
+          "valueEUR": 9438
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
+      }
+    ],
+    "byProcedureType": {
+      "Ajuste Direto Regime Geral": {
+        "count": 2,
+        "valueEUR": 65896.74
+      }
+    },
+    "supplierTop": [
+      {
+        "id": 2460803,
+        "date": "2016-08-12",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 56458.74,
+        "otherPartyNif": "501461108",
+        "otherPartyName": "Universidade de Aveiro",
+        "object": "Aquisição de serviços de Fiscal Único para a Universidade de Aveiro."
+      },
+      {
+        "id": 14123160,
+        "date": "2026-03-10",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 9438,
+        "otherPartyNif": "508188423",
+        "otherPartyName": "ACSS-Administração Central do Sistema de Saúde,IP",
+        "object": "Fiscal único Centro contas 2025"
+      }
+    ],
+    "buyerTop": [],
+    "competitorTop": [
+      {
+        "id": 1357073,
+        "date": "2014-10-28",
+        "procedureType": "Concurso público",
+        "valueEUR": 67500,
+        "discountPct": 0.55,
+        "otherPartyNif": "501208950",
+        "otherPartyName": "APS - Administração dos Portos de Sines e do Algarve, S. A.",
+        "object": "Aquisição de Serviços para a Elaboração de Avaliação, Auditoria; e Histórico de Realização aos Portos Comerciais de Faro e Portimão."
+      }
+    ],
+    "supplierNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "buyerNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "amendments": {
+      "amendedContractCount": 0,
+      "amendmentDeltaEUR": 0
+    },
+    "discounts": {
+      "withAnuncioCount": 0,
+      "meanDiscountPct": null
+    },
+    "distinctBuyers": 2,
+    "distinctSuppliers": 0,
+    "topBuyers": [
+      {
+        "nif": "501461108",
+        "name": "Universidade de Aveiro",
+        "count": 1,
+        "valueEUR": 56458.74
+      },
+      {
+        "nif": "508188423",
+        "name": "ACSS-Administração Central do Sistema de Saúde,IP",
+        "count": 1,
+        "valueEUR": 9438
+      }
+    ],
+    "topSuppliers": []
+  }
+}

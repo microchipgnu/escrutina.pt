@@ -1,0 +1,105 @@
+{
+  "schemaVersion": 1,
+  "nif": "509297544",
+  "canonicalName": "Associação de Criadores de Gado Bons e Valentes",
+  "declaredNames": [
+    "BONS E VALENTES ASSOCIAÇÃO DE CRIADORES DE GADO"
+  ],
+  "country": {
+    "name": "Portugal",
+    "code": "PT"
+  },
+  "lifetime": {
+    "totalContracts": 1,
+    "supplierCount": 1,
+    "supplierTotalEUR": 3900,
+    "buyerCount": 0,
+    "buyerTotalEUR": 0
+  },
+  "politicians": [
+    {
+      "holderId": 496,
+      "name": "Miguel Jorge Fernandes Lopes",
+      "tier": "C",
+      "kinds": [
+        "activity"
+      ],
+      "roles": [
+        "MÉDICO VETERINÁRIO EXECUTOR"
+      ],
+      "ongoing": false,
+      "exposure": {
+        "contractCount": 1,
+        "totalValueEUR": 3900,
+        "ajusteDiretoCount": 1,
+        "ajusteDiretoValueEUR": 3900,
+        "distinctBuyers": 1,
+        "firstYear": 2020,
+        "lastYear": 2020
+      }
+    }
+  ],
+  "activity": {
+    "perYear": [
+      {
+        "year": 2020,
+        "supplier": {
+          "count": 1,
+          "valueEUR": 3900
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
+      }
+    ],
+    "byProcedureType": {
+      "Ajuste Direto Regime Geral": {
+        "count": 1,
+        "valueEUR": 3900
+      }
+    },
+    "supplierTop": [
+      {
+        "id": 6546776,
+        "date": "2020-03-10",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 3900,
+        "valueAmendedEUR": 3900,
+        "otherPartyNif": "501155350",
+        "otherPartyName": "Confederação dos Agricultores de Portugal",
+        "object": "Ajuste Directo aquisição de serviços de apoio às actividades formativas Bons e Valentes Associação de Criadores de Gado"
+      }
+    ],
+    "buyerTop": [],
+    "competitorTop": [],
+    "supplierNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "buyerNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "amendments": {
+      "amendedContractCount": 1,
+      "amendmentDeltaEUR": 0
+    },
+    "discounts": {
+      "withAnuncioCount": 0,
+      "meanDiscountPct": null
+    },
+    "distinctBuyers": 1,
+    "distinctSuppliers": 0,
+    "topBuyers": [
+      {
+        "nif": "501155350",
+        "name": "Confederação dos Agricultores de Portugal",
+        "count": 1,
+        "valueEUR": 3900
+      }
+    ],
+    "topSuppliers": []
+  }
+}

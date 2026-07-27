@@ -1,0 +1,125 @@
+{
+  "schemaVersion": 1,
+  "nif": "500766630",
+  "canonicalName": "Sporting Clube de Portugal",
+  "declaredNames": [
+    "Sporting Clube de Portugal"
+  ],
+  "country": {
+    "name": "Portugal",
+    "code": "PT"
+  },
+  "lifetime": {
+    "totalContracts": 2,
+    "supplierCount": 2,
+    "supplierTotalEUR": 17700,
+    "buyerCount": 0,
+    "buyerTotalEUR": 0
+  },
+  "politicians": [
+    {
+      "holderId": 6058,
+      "name": "Carlos Manuel das Neves Reis dos Santos",
+      "tier": "B",
+      "kinds": [
+        "activity"
+      ],
+      "roles": [
+        "Sócio"
+      ],
+      "ongoing": true,
+      "exposure": {
+        "contractCount": 1,
+        "totalValueEUR": 15000,
+        "ajusteDiretoCount": 1,
+        "ajusteDiretoValueEUR": 15000,
+        "distinctBuyers": 1,
+        "firstYear": 2023,
+        "lastYear": 2023
+      }
+    },
+    {
+      "holderId": 6785,
+      "name": "Carlos Manuel Martins do Vale César",
+      "tier": "B",
+      "kinds": [
+        "activity"
+      ],
+      "roles": [
+        "Socio"
+      ],
+      "ongoing": true,
+      "exposure": {
+        "contractCount": 1,
+        "totalValueEUR": 15000,
+        "ajusteDiretoCount": 1,
+        "ajusteDiretoValueEUR": 15000,
+        "distinctBuyers": 1,
+        "firstYear": 2023,
+        "lastYear": 2023
+      }
+    }
+  ],
+  "activity": {
+    "perYear": [
+      {
+        "year": 2023,
+        "supplier": {
+          "count": 1,
+          "valueEUR": 15000
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
+      }
+    ],
+    "byProcedureType": {
+      "Ajuste Direto Regime Geral": {
+        "count": 1,
+        "valueEUR": 15000
+      }
+    },
+    "supplierTop": [
+      {
+        "id": 10396197,
+        "date": "2023-11-08",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 15000,
+        "otherPartyNif": "500051070",
+        "otherPartyName": "Município de Lisboa",
+        "object": "Aquisição de serviços de apoio à organização do Projeto \"No Fire\""
+      }
+    ],
+    "buyerTop": [],
+    "competitorTop": [],
+    "supplierNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "buyerNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "amendments": {
+      "amendedContractCount": 0,
+      "amendmentDeltaEUR": 0
+    },
+    "discounts": {
+      "withAnuncioCount": 0,
+      "meanDiscountPct": null
+    },
+    "distinctBuyers": 1,
+    "distinctSuppliers": 0,
+    "topBuyers": [
+      {
+        "nif": "500051070",
+        "name": "Município de Lisboa",
+        "count": 1,
+        "valueEUR": 15000
+      }
+    ],
+    "topSuppliers": []
+  }
+}

@@ -1,0 +1,183 @@
+{
+  "schemaVersion": 1,
+  "nif": "507869923",
+  "canonicalName": "Centro Ciência Viva de Lagos",
+  "declaredNames": [
+    "Centro Ciência Viva de Lagos"
+  ],
+  "country": {
+    "name": "Portugal",
+    "code": "PT"
+  },
+  "lifetime": {
+    "totalContracts": 5,
+    "supplierCount": 1,
+    "supplierTotalEUR": 9000,
+    "buyerCount": 4,
+    "buyerTotalEUR": 38947.43
+  },
+  "politicians": [
+    {
+      "holderId": 526,
+      "name": "Sara Maria Horta Nogueira Coelho",
+      "tier": "B",
+      "kinds": [
+        "activity"
+      ],
+      "roles": [
+        "Presidente da Direção"
+      ],
+      "ongoing": true,
+      "exposure": {
+        "contractCount": 1,
+        "totalValueEUR": 9000,
+        "ajusteDiretoCount": 1,
+        "ajusteDiretoValueEUR": 9000,
+        "distinctBuyers": 1,
+        "firstYear": 2024,
+        "lastYear": 2024
+      }
+    }
+  ],
+  "activity": {
+    "perYear": [
+      {
+        "year": 2023,
+        "supplier": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "buyer": {
+          "count": 3,
+          "valueEUR": 36197.43
+        },
+        "competitorCount": 0
+      },
+      {
+        "year": 2024,
+        "supplier": {
+          "count": 1,
+          "valueEUR": 9000
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
+      },
+      {
+        "year": 2025,
+        "supplier": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "buyer": {
+          "count": 1,
+          "valueEUR": 2750
+        },
+        "competitorCount": 0
+      }
+    ],
+    "byProcedureType": {
+      "Ajuste Direto Regime Geral": {
+        "count": 1,
+        "valueEUR": 9000
+      }
+    },
+    "supplierTop": [
+      {
+        "id": 10992212,
+        "date": "2024-10-08",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 9000,
+        "otherPartyNif": "504300156",
+        "otherPartyName": "Ciência Viva - Agência Nacional para a Cultura Científica e Tecnológica",
+        "object": "Aquisição de Serviços de Divulgação Científica e Tecnológica"
+      }
+    ],
+    "buyerTop": [
+      {
+        "id": 10314425,
+        "date": "2023-09-26",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 15490,
+        "otherPartyNif": "505805758",
+        "otherPartyName": "nerve atelier de design, lda.",
+        "object": "criação e produção de livros digitais, folhetos e leitores de paisagem no âmbito dos Projetos PaNReD e Scitour"
+      },
+      {
+        "id": 10175380,
+        "date": "2023-05-31",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 14407.43,
+        "otherPartyNif": "503583162",
+        "otherPartyName": "CODI - comercio desig industrial, Lda.",
+        "object": "aquisição de equipamento de scanner portátil 3d para digitalizar objetos de pequenas dimensões, conforme previsto no âmbito do Projeto PaNRe"
+      },
+      {
+        "id": 10335400,
+        "date": "2023-09-27",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 6300,
+        "object": "serviço de criação de ilustrações científicas para produtos digitais, livros, folhetos e videos a produzir no âmbito do Projeto PaNReD"
+      },
+      {
+        "id": 11536594,
+        "date": "2025-06-20",
+        "procedureType": "Concurso público",
+        "valueEUR": 2750,
+        "discountPct": -0.1,
+        "otherPartyNif": "513477497",
+        "otherPartyName": "Spring Melody - Lda",
+        "object": "Concessão de exploração de espaço de restauração no ultimo piso do Edifício do Mercado Municipal"
+      }
+    ],
+    "competitorTop": [],
+    "supplierNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "buyerNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "amendments": {
+      "amendedContractCount": 0,
+      "amendmentDeltaEUR": 0
+    },
+    "discounts": {
+      "withAnuncioCount": 0,
+      "meanDiscountPct": null
+    },
+    "distinctBuyers": 1,
+    "distinctSuppliers": 3,
+    "topBuyers": [
+      {
+        "nif": "504300156",
+        "name": "Ciência Viva - Agência Nacional para a Cultura Científica e Tecnológica",
+        "count": 1,
+        "valueEUR": 9000
+      }
+    ],
+    "topSuppliers": [
+      {
+        "nif": "505805758",
+        "name": "nerve atelier de design, lda.",
+        "count": 1,
+        "valueEUR": 15490
+      },
+      {
+        "nif": "503583162",
+        "name": "CODI - comercio desig industrial, Lda.",
+        "count": 1,
+        "valueEUR": 14407.43
+      },
+      {
+        "nif": "513477497",
+        "name": "Spring Melody - Lda",
+        "count": 1,
+        "valueEUR": 2750
+      }
+    ]
+  }
+}

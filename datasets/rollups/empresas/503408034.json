@@ -1,0 +1,104 @@
+{
+  "schemaVersion": 1,
+  "nif": "503408034",
+  "canonicalName": "Associação Portuguesa de Fundos de Investimento, Pensões e Patrimónios",
+  "declaredNames": [
+    "APFIPP"
+  ],
+  "country": {
+    "name": "Portugal",
+    "code": "PT"
+  },
+  "lifetime": {
+    "totalContracts": 1,
+    "supplierCount": 1,
+    "supplierTotalEUR": 40.65,
+    "buyerCount": 0,
+    "buyerTotalEUR": 0
+  },
+  "politicians": [
+    {
+      "holderId": 4359,
+      "name": "Paula Cristina Cândido Geada",
+      "tier": "C",
+      "kinds": [
+        "activity"
+      ],
+      "roles": [
+        "Membro da Direção"
+      ],
+      "ongoing": false,
+      "exposure": {
+        "contractCount": 1,
+        "totalValueEUR": 40.65,
+        "ajusteDiretoCount": 1,
+        "ajusteDiretoValueEUR": 40.65,
+        "distinctBuyers": 1,
+        "firstYear": 2016,
+        "lastYear": 2016
+      }
+    }
+  ],
+  "activity": {
+    "perYear": [
+      {
+        "year": 2016,
+        "supplier": {
+          "count": 1,
+          "valueEUR": 40.65
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
+      }
+    ],
+    "byProcedureType": {
+      "Ajuste Direto Regime Geral": {
+        "count": 1,
+        "valueEUR": 40.65
+      }
+    },
+    "supplierTop": [
+      {
+        "id": 2253609,
+        "date": "2016-06-17",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 40.65,
+        "otherPartyNif": "501328599",
+        "otherPartyName": "Autoridade de Supervisão de Seguros e Fundos de Pensões (ASF)",
+        "object": "Inscrição em Conferência Lord Turner - NRO  2016/483"
+      }
+    ],
+    "buyerTop": [],
+    "competitorTop": [],
+    "supplierNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "buyerNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "amendments": {
+      "amendedContractCount": 0,
+      "amendmentDeltaEUR": 0
+    },
+    "discounts": {
+      "withAnuncioCount": 0,
+      "meanDiscountPct": null
+    },
+    "distinctBuyers": 1,
+    "distinctSuppliers": 0,
+    "topBuyers": [
+      {
+        "nif": "501328599",
+        "name": "Autoridade de Supervisão de Seguros e Fundos de Pensões (ASF)",
+        "count": 1,
+        "valueEUR": 40.65
+      }
+    ],
+    "topSuppliers": []
+  }
+}

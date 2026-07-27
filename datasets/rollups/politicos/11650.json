@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 1,
+  "holderId": 11650,
+  "name": "Samuel Pedro da Silva Cruz",
+  "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-11650/declaracoes",
+  "offices": [
+    {
+      "role": "Vogal",
+      "entity": "Silotagus, S.A.",
+      "board": "Conselho de Administração",
+      "startDate": "2026-01-01T00:00:00.000Z",
+      "endDate": null,
+      "natureTypeLabel": "Inicial",
+      "year": 2026
+    },
+    {
+      "role": "Vogal",
+      "entity": "SILOPOR – Empresa de Silos Portuários, S.A. – (em liquidação)",
+      "board": "Comissão Liquidatária",
+      "startDate": "2017-07-16T23:00:00.000Z",
+      "endDate": "2025-12-30T16:44:00.000Z",
+      "natureTypeLabel": "Cessação",
+      "year": 2026
+    }
+  ],
+  "declarationCount": 2,
+  "mostRecentDeclarationId": 12838,
+  "parliamentary": null,
+  "companies": [
+    {
+      "nif": "506173968",
+      "displayName": "Municipio do Seixal",
+      "canonicalName": "Município do Seixal",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 12838,
+          "ongoing": true,
+          "declaredRole": "Membro da Assembleia Municipal",
+          "declaredStartDate": "2025-11-03T17:59:00Z"
+        },
+        {
+          "kind": "activity",
+          "declarationId": 12837,
+          "ongoing": true,
+          "declaredRole": "Membro da Assembleia Municipal",
+          "declaredStartDate": "2025-11-03T17:59:00Z"
+        }
+      ],
+      "tier": "C",
+      "exposure": {
+        "contractCount": 8,
+        "totalValueEUR": 172512.33,
+        "ajusteDiretoCount": 6,
+        "ajusteDiretoValueEUR": 140512.33,
+        "distinctBuyers": 2,
+        "firstYear": 2013,
+        "lastYear": 2026
+      }
+    },
+    {
+      "nif": "508428998",
+      "displayName": "Bempura - Investimentos Imobiliarios, Lda",
+      "links": [
+        {
+          "kind": "shareholding",
+          "declarationId": 12838,
+          "ongoing": true,
+          "declaredSharePercent": 0.6666,
+          "declaredSocialValueEUR": 1100000
+        },
+        {
+          "kind": "shareholding",
+          "declarationId": 12837,
+          "ongoing": true,
+          "declaredSharePercent": 0.6666,
+          "declaredSocialValueEUR": 1100000
+        }
+      ],
+      "tier": "A",
+      "exposure": null
+    }
+  ],
+  "selfContracting": null,
+  "totals": {
+    "linkedCompanies": 2,
+    "companiesWithContracts": 1,
+    "totalExposureEUR": 172512.33
+  }
+}

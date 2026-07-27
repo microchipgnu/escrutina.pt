@@ -1,0 +1,105 @@
+{
+  "schemaVersion": 1,
+  "nif": "506271340",
+  "canonicalName": "Sandra Lopes Consultoria, Lda.",
+  "declaredNames": [
+    "Sandra Lopes Consultoria, Lda"
+  ],
+  "country": {
+    "name": "Portugal",
+    "code": "PT"
+  },
+  "lifetime": {
+    "totalContracts": 1,
+    "supplierCount": 1,
+    "supplierTotalEUR": 255000,
+    "buyerCount": 0,
+    "buyerTotalEUR": 0
+  },
+  "politicians": [
+    {
+      "holderId": 8089,
+      "name": "Sandra Maria Sousa Lopes",
+      "tier": "B",
+      "kinds": [
+        "activity"
+      ],
+      "roles": [
+        "Sócia Gerente"
+      ],
+      "ongoing": false,
+      "exposure": {
+        "contractCount": 1,
+        "totalValueEUR": 255000,
+        "ajusteDiretoCount": 0,
+        "ajusteDiretoValueEUR": 0,
+        "distinctBuyers": 1,
+        "firstYear": 2017,
+        "lastYear": 2017
+      }
+    }
+  ],
+  "activity": {
+    "perYear": [
+      {
+        "year": 2017,
+        "supplier": {
+          "count": 1,
+          "valueEUR": 255000
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
+      }
+    ],
+    "byProcedureType": {
+      "Concurso público": {
+        "count": 1,
+        "valueEUR": 255000
+      }
+    },
+    "supplierTop": [
+      {
+        "id": 3710099,
+        "date": "2017-08-30",
+        "procedureType": "Concurso público",
+        "valueEUR": 255000,
+        "discountPct": 0.1356,
+        "otherPartyNif": "500988935",
+        "otherPartyName": "Associação Comercial e Industrial do Concelho de Santo Tirso",
+        "object": "Aquisição de Serviços de Formação - Ação"
+      }
+    ],
+    "buyerTop": [],
+    "competitorTop": [],
+    "supplierNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "buyerNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "amendments": {
+      "amendedContractCount": 0,
+      "amendmentDeltaEUR": 0
+    },
+    "discounts": {
+      "withAnuncioCount": 1,
+      "meanDiscountPct": 0.1356
+    },
+    "distinctBuyers": 1,
+    "distinctSuppliers": 0,
+    "topBuyers": [
+      {
+        "nif": "500988935",
+        "name": "Associação Comercial e Industrial do Concelho de Santo Tirso",
+        "count": 1,
+        "valueEUR": 255000
+      }
+    ],
+    "topSuppliers": []
+  }
+}

@@ -1,0 +1,141 @@
+{
+  "schemaVersion": 1,
+  "nif": "514411686",
+  "canonicalName": "Pautas Constantes, Lda.",
+  "declaredNames": [
+    "Pautas Constantes Lda"
+  ],
+  "country": {
+    "name": "Portugal",
+    "code": "PT"
+  },
+  "lifetime": {
+    "totalContracts": 3,
+    "supplierCount": 3,
+    "supplierTotalEUR": 125000,
+    "buyerCount": 0,
+    "buyerTotalEUR": 0
+  },
+  "politicians": [
+    {
+      "holderId": 5196,
+      "name": "Paulo Cardoso Correia da Mota Pinto",
+      "tier": "A",
+      "kinds": [
+        "activity",
+        "shareholding"
+      ],
+      "roles": [
+        "Gerente"
+      ],
+      "ongoing": true,
+      "exposure": {
+        "contractCount": 3,
+        "totalValueEUR": 125000,
+        "ajusteDiretoCount": 3,
+        "ajusteDiretoValueEUR": 125000,
+        "distinctBuyers": 2,
+        "firstYear": 2021,
+        "lastYear": 2022
+      }
+    }
+  ],
+  "activity": {
+    "perYear": [
+      {
+        "year": 2021,
+        "supplier": {
+          "count": 2,
+          "valueEUR": 85000
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
+      },
+      {
+        "year": 2022,
+        "supplier": {
+          "count": 1,
+          "valueEUR": 40000
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
+      }
+    ],
+    "byProcedureType": {
+      "Ajuste Direto Regime Geral": {
+        "count": 3,
+        "valueEUR": 125000
+      }
+    },
+    "supplierTop": [
+      {
+        "id": 7534255,
+        "date": "2021-02-18",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 45000,
+        "otherPartyNif": "500792771",
+        "otherPartyName": "Banco de Portugal",
+        "object": "Aquisição de serviços de assessoria jurídica - OA002921"
+      },
+      {
+        "id": 7762101,
+        "date": "2021-07-07",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 40000,
+        "otherPartyNif": "500792771",
+        "otherPartyName": "Banco de Portugal",
+        "object": "Serviços de assessoria jurídica - OA025021"
+      },
+      {
+        "id": 9162397,
+        "date": "2022-01-31",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 40000,
+        "otherPartyNif": "510338461",
+        "otherPartyName": "Fundo de Resolução",
+        "object": "Serviços de assessoria jurídica - FDR/2021/002"
+      }
+    ],
+    "buyerTop": [],
+    "competitorTop": [],
+    "supplierNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "buyerNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "amendments": {
+      "amendedContractCount": 0,
+      "amendmentDeltaEUR": 0
+    },
+    "discounts": {
+      "withAnuncioCount": 0,
+      "meanDiscountPct": null
+    },
+    "distinctBuyers": 2,
+    "distinctSuppliers": 0,
+    "topBuyers": [
+      {
+        "nif": "500792771",
+        "name": "Banco de Portugal",
+        "count": 2,
+        "valueEUR": 85000
+      },
+      {
+        "nif": "510338461",
+        "name": "Fundo de Resolução",
+        "count": 1,
+        "valueEUR": 40000
+      }
+    ],
+    "topSuppliers": []
+  }
+}

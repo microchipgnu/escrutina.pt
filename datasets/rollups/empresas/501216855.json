@@ -1,0 +1,129 @@
+{
+  "schemaVersion": 1,
+  "nif": "501216855",
+  "canonicalName": "ONIRODRIGUES, S.A",
+  "declaredNames": [
+    "Onirodrigues SA"
+  ],
+  "country": {
+    "name": "Portugal",
+    "code": "PT"
+  },
+  "lifetime": {
+    "totalContracts": 2,
+    "supplierCount": 2,
+    "supplierTotalEUR": 529435.06,
+    "buyerCount": 0,
+    "buyerTotalEUR": 0
+  },
+  "politicians": [
+    {
+      "holderId": 5347,
+      "name": "João Carlos Araújo Rego Montenegro",
+      "tier": "C",
+      "kinds": [
+        "other_activity"
+      ],
+      "roles": [
+        "Consultoria"
+      ],
+      "ongoing": false,
+      "exposure": {
+        "contractCount": 2,
+        "totalValueEUR": 529435.06,
+        "ajusteDiretoCount": 1,
+        "ajusteDiretoValueEUR": 461700.07,
+        "distinctBuyers": 1,
+        "firstYear": 2021,
+        "lastYear": 2022
+      }
+    }
+  ],
+  "activity": {
+    "perYear": [
+      {
+        "year": 2021,
+        "supplier": {
+          "count": 1,
+          "valueEUR": 461700.07
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
+      },
+      {
+        "year": 2022,
+        "supplier": {
+          "count": 1,
+          "valueEUR": 67734.99
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
+      }
+    ],
+    "byProcedureType": {
+      "Ajuste Direto Regime Geral": {
+        "count": 1,
+        "valueEUR": 461700.07
+      },
+      "Consulta Prévia": {
+        "count": 1,
+        "valueEUR": 67734.99
+      }
+    },
+    "supplierTop": [
+      {
+        "id": 7467368,
+        "date": "2021-01-27",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 461700.07,
+        "otherPartyNif": "506187543",
+        "otherPartyName": "Município de Palmela",
+        "object": "Os trabalhos a realizar englobam a reabilitação do edifício de três pisos na Av. da Liberdade ao nível dos acessos verticais, com a construç"
+      },
+      {
+        "id": 9605373,
+        "date": "2022-11-09",
+        "procedureType": "Consulta Prévia",
+        "valueEUR": 67734.99,
+        "otherPartyNif": "506187543",
+        "otherPartyName": "Camara Municipal de Palmela",
+        "object": "execução de trabalhos de gesso cartonado, reparações em fachadas, ligações de esgotos pluviais, guardas de escada em inox e trabalhos na ins"
+      }
+    ],
+    "buyerTop": [],
+    "competitorTop": [],
+    "supplierNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "buyerNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "amendments": {
+      "amendedContractCount": 0,
+      "amendmentDeltaEUR": 0
+    },
+    "discounts": {
+      "withAnuncioCount": 0,
+      "meanDiscountPct": null
+    },
+    "distinctBuyers": 1,
+    "distinctSuppliers": 0,
+    "topBuyers": [
+      {
+        "nif": "506187543",
+        "name": "Município de Palmela",
+        "count": 2,
+        "valueEUR": 529435.06
+      }
+    ],
+    "topSuppliers": []
+  }
+}

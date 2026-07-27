@@ -1,0 +1,175 @@
+{
+  "schemaVersion": 1,
+  "nif": "503275913",
+  "canonicalName": "PPE - Planeamento e Projetos de Engenharia, Lda",
+  "declaredNames": [
+    "Ppe - Planeamento e  Projectos de Engenharia Lda"
+  ],
+  "country": {
+    "name": "Portugal",
+    "code": "PT"
+  },
+  "lifetime": {
+    "totalContracts": 2,
+    "supplierCount": 2,
+    "supplierTotalEUR": 78100,
+    "buyerCount": 0,
+    "buyerTotalEUR": 0
+  },
+  "politicians": [
+    {
+      "holderId": 7078,
+      "name": "Alexandra Cristina Nabais Ribeiro Toscano",
+      "tier": "A",
+      "kinds": [
+        "shareholding"
+      ],
+      "roles": [],
+      "ongoing": true,
+      "exposure": {
+        "contractCount": 2,
+        "totalValueEUR": 78100,
+        "ajusteDiretoCount": 1,
+        "ajusteDiretoValueEUR": 10200,
+        "distinctBuyers": 2,
+        "firstYear": 2018,
+        "lastYear": 2020
+      }
+    }
+  ],
+  "activity": {
+    "perYear": [
+      {
+        "year": 2018,
+        "supplier": {
+          "count": 1,
+          "valueEUR": 67900
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
+      },
+      {
+        "year": 2020,
+        "supplier": {
+          "count": 1,
+          "valueEUR": 10200
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
+      },
+      {
+        "year": 2023,
+        "supplier": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 3
+      }
+    ],
+    "byProcedureType": {
+      "Consulta Prévia": {
+        "count": 1,
+        "valueEUR": 67900
+      },
+      "Ajuste Direto Regime Geral": {
+        "count": 1,
+        "valueEUR": 10200
+      }
+    },
+    "supplierTop": [
+      {
+        "id": 4998762,
+        "date": "2018-11-29",
+        "procedureType": "Consulta Prévia",
+        "valueEUR": 67900,
+        "otherPartyNif": "506806456",
+        "otherPartyName": "Município de Ponte de Sor",
+        "object": "Elaboração de Projetos de Execução do Pavilhão B, Arruamentos e Infraestruturas referentes à Ampliação do Centro de Negócios do Aeródromo de"
+      },
+      {
+        "id": 7119605,
+        "date": "2020-05-16",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 10200,
+        "otherPartyNif": "505207117",
+        "otherPartyName": "Freguesia de Carnide",
+        "object": "Procedimento de ajuste directo para a aquisição de serviços para a Revisão do Projecto de Especialidade de Requalificação e Revitalização do"
+      }
+    ],
+    "buyerTop": [],
+    "competitorTop": [
+      {
+        "id": 11537139,
+        "date": "2023-06-21",
+        "procedureType": "Concurso público",
+        "valueEUR": 300000,
+        "discountPct": 0.2105,
+        "otherPartyNif": "500051070",
+        "otherPartyName": "Município de Lisboa",
+        "object": "Aquisição de Serviços nº 7/AQS//DMMC/DHM/DPH/2022 - AQUISIÇÃO DE SERVIÇOS DE ELABORAÇÃO E REVISÃO DE PROJECTOS DE ARQUITECTURA E ESPECIALID"
+      },
+      {
+        "id": 10149589,
+        "date": "2023-07-05",
+        "procedureType": "Concurso público",
+        "valueEUR": 80000,
+        "discountPct": 0.7895,
+        "otherPartyNif": "500051070",
+        "otherPartyName": "Município de Lisboa",
+        "object": "Aquisição de Serviços nº 7/AQS//DMMC/DHM/DPH/2022 - “AQUISIÇÃO DE SERVIÇOS DE ELABORAÇÃO E REVISÃO DE PROJECTOS DE ARQUITECTURA E ESPECIALID"
+      },
+      {
+        "id": 9986273,
+        "date": "2023-03-14",
+        "procedureType": "Consulta Prévia",
+        "valueEUR": 39900,
+        "otherPartyNif": "502444010",
+        "otherPartyName": "TRATOLIXO - Tratamento de Resíduos Sólidos, EIM",
+        "object": "22.DEX-DPO.07_A - Aquisição de serviços de elaboração do projeto de execução para a Empreitada de Requalificação das Estruturas Metálicas e "
+      }
+    ],
+    "supplierNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "buyerNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "amendments": {
+      "amendedContractCount": 0,
+      "amendmentDeltaEUR": 0
+    },
+    "discounts": {
+      "withAnuncioCount": 0,
+      "meanDiscountPct": null
+    },
+    "distinctBuyers": 2,
+    "distinctSuppliers": 0,
+    "topBuyers": [
+      {
+        "nif": "506806456",
+        "name": "Município de Ponte de Sor",
+        "count": 1,
+        "valueEUR": 67900
+      },
+      {
+        "nif": "505207117",
+        "name": "Freguesia de Carnide",
+        "count": 1,
+        "valueEUR": 10200
+      }
+    ],
+    "topSuppliers": []
+  }
+}

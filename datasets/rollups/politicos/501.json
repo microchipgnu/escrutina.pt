@@ -1,0 +1,125 @@
+{
+  "schemaVersion": 1,
+  "holderId": 501,
+  "name": "Sérgio Alberto Castro da Rocha",
+  "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-501/declaracoes",
+  "offices": [
+    {
+      "role": "Secretário Executivo Intermunicipal",
+      "entity": "Comunidade Intermunicipal do Ave",
+      "board": "Conselho Intermunicipal",
+      "startDate": "2026-01-24T00:00:00.000Z",
+      "endDate": null,
+      "natureTypeLabel": "Inicial",
+      "year": 2026
+    },
+    {
+      "role": "Presidente",
+      "entity": "Junta de Freguesia de Ponte",
+      "board": "Junta de Freguesia",
+      "startDate": "2021-10-15T23:00:00.000Z",
+      "endDate": "2025-10-25T23:00:00.000Z",
+      "natureTypeLabel": "Cessação",
+      "year": 2025
+    },
+    {
+      "role": "Presidente",
+      "entity": "VITRUS AMBIENTE, E.M., S.A.",
+      "board": "Conselho de Administração",
+      "startDate": "2017-11-26T00:00:00.000Z",
+      "endDate": "2025-11-21T00:00:00.000Z",
+      "natureTypeLabel": "Cessação",
+      "year": 2025
+    }
+  ],
+  "declarationCount": 3,
+  "mostRecentDeclarationId": 13336,
+  "parliamentary": null,
+  "companies": [
+    {
+      "nif": "509584888",
+      "displayName": "VITRUS AMBIENTE EM SA",
+      "canonicalName": "Vitrus Ambiente, EM, SA",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 13336,
+          "ongoing": false,
+          "declaredRole": "PRESIDENTE",
+          "declaredStartDate": "2017-11-24T00:00:00Z",
+          "declaredEndDate": "2025-11-21T00:00:00Z"
+        },
+        {
+          "kind": "activity",
+          "declarationId": 9847,
+          "ongoing": false,
+          "declaredRole": "PRESIDENTE",
+          "declaredStartDate": "2017-11-24T00:00:00Z",
+          "declaredEndDate": "2025-11-21T00:00:00Z"
+        }
+      ],
+      "tier": "B",
+      "exposure": {
+        "contractCount": 22,
+        "totalValueEUR": 5145003.5,
+        "ajusteDiretoCount": 5,
+        "ajusteDiretoValueEUR": 44050,
+        "distinctBuyers": 3,
+        "firstYear": 2012,
+        "lastYear": 2026
+      }
+    },
+    {
+      "nif": "506994961",
+      "displayName": "FREGUESIA DE PONTE",
+      "canonicalName": "Freguesia de Ponte",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 9846,
+          "ongoing": false,
+          "declaredRole": "PRESIDENTE DE JUNTA",
+          "declaredStartDate": "2013-10-28T00:00:00Z",
+          "declaredEndDate": "2025-10-25T23:00:00Z"
+        }
+      ],
+      "tier": "B",
+      "exposure": null
+    },
+    {
+      "nif": "517601117",
+      "displayName": "Ecogreentur - Turismo e Eventos, Unipessoal Lda",
+      "links": [
+        {
+          "kind": "shareholding",
+          "declarationId": 13336,
+          "ongoing": true,
+          "declaredSharePercent": 1,
+          "declaredSocialValueEUR": 500000
+        },
+        {
+          "kind": "shareholding",
+          "declarationId": 9847,
+          "ongoing": true,
+          "declaredSharePercent": 1,
+          "declaredSocialValueEUR": 500000
+        },
+        {
+          "kind": "shareholding",
+          "declarationId": 9846,
+          "ongoing": true,
+          "declaredSharePercent": 1,
+          "declaredSocialValueEUR": 500000
+        }
+      ],
+      "tier": "A",
+      "exposure": null
+    }
+  ],
+  "selfContracting": null,
+  "totals": {
+    "linkedCompanies": 3,
+    "companiesWithContracts": 1,
+    "totalExposureEUR": 5145003.5
+  }
+}

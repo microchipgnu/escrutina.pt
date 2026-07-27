@@ -1,0 +1,148 @@
+{
+  "schemaVersion": 1,
+  "nif": "516364014",
+  "canonicalName": "DOMUSVALLE, LDA",
+  "declaredNames": [
+    "Domusvalle, Lda",
+    "Domusvallle, Lda"
+  ],
+  "country": {
+    "name": "Portugal",
+    "code": "PT"
+  },
+  "lifetime": {
+    "totalContracts": 2,
+    "supplierCount": 2,
+    "supplierTotalEUR": 41825,
+    "buyerCount": 0,
+    "buyerTotalEUR": 0
+  },
+  "politicians": [
+    {
+      "holderId": 2075,
+      "name": "Frederico da Costa Martins",
+      "tier": "A",
+      "kinds": [
+        "activity",
+        "shareholding"
+      ],
+      "roles": [
+        "Sócio-gerente"
+      ],
+      "ongoing": true,
+      "exposure": {
+        "contractCount": 2,
+        "totalValueEUR": 41825,
+        "ajusteDiretoCount": 1,
+        "ajusteDiretoValueEUR": 19325,
+        "distinctBuyers": 2,
+        "firstYear": 2023,
+        "lastYear": 2025
+      }
+    }
+  ],
+  "activity": {
+    "perYear": [
+      {
+        "year": 2023,
+        "supplier": {
+          "count": 1,
+          "valueEUR": 19325
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 1
+      },
+      {
+        "year": 2025,
+        "supplier": {
+          "count": 1,
+          "valueEUR": 22500
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
+      }
+    ],
+    "byProcedureType": {
+      "Consulta Prévia": {
+        "count": 1,
+        "valueEUR": 22500
+      },
+      "Ajuste Direto Regime Geral": {
+        "count": 1,
+        "valueEUR": 19325
+      }
+    },
+    "supplierTop": [
+      {
+        "id": 11688684,
+        "date": "2025-09-01",
+        "procedureType": "Consulta Prévia",
+        "valueEUR": 22500,
+        "otherPartyNif": "503720402",
+        "otherPartyName": "Centro Social e Paroquial de Macieira de Lousada",
+        "object": "Aquisição de Serviços para Fiscalização da Obra e Coordenação de Segurança e Saúde durante a Execução da Obra"
+      },
+      {
+        "id": 10110593,
+        "date": "2023-07-04",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 19325,
+        "valueAmendedEUR": 19325,
+        "otherPartyNif": "504402331",
+        "otherPartyName": "ADASM - Associação de Desenvolvimento e Apoio Social de Meinedo",
+        "object": "Aquisição de serviços para a Fiscalização da Obra e Coordenação de Segurança e Saúde durante a Execução da Obra"
+      }
+    ],
+    "buyerTop": [],
+    "competitorTop": [
+      {
+        "id": 10399639,
+        "date": "2023-12-15",
+        "procedureType": "Consulta Prévia",
+        "valueEUR": 26500,
+        "otherPartyNif": "502173297",
+        "otherPartyName": "Município de Paços de Ferreira",
+        "object": "Elaboração de Projeto de Execução para o “Plano Viário na Envolvente ao Campo de Futebol de Carvalhosa”,"
+      }
+    ],
+    "supplierNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "buyerNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "amendments": {
+      "amendedContractCount": 1,
+      "amendmentDeltaEUR": 0
+    },
+    "discounts": {
+      "withAnuncioCount": 0,
+      "meanDiscountPct": null
+    },
+    "distinctBuyers": 2,
+    "distinctSuppliers": 0,
+    "topBuyers": [
+      {
+        "nif": "503720402",
+        "name": "Centro Social e Paroquial de Macieira de Lousada",
+        "count": 1,
+        "valueEUR": 22500
+      },
+      {
+        "nif": "504402331",
+        "name": "ADASM - Associação de Desenvolvimento e Apoio Social de Meinedo",
+        "count": 1,
+        "valueEUR": 19325
+      }
+    ],
+    "topSuppliers": []
+  }
+}

@@ -1,0 +1,113 @@
+{
+  "schemaVersion": 1,
+  "nif": "514393440",
+  "canonicalName": "Magnório Unipessoal Lda",
+  "declaredNames": [
+    "Magnório Lda"
+  ],
+  "country": {
+    "name": "Portugal",
+    "code": "PT"
+  },
+  "lifetime": {
+    "totalContracts": 2,
+    "supplierCount": 2,
+    "supplierTotalEUR": 7215,
+    "buyerCount": 0,
+    "buyerTotalEUR": 0
+  },
+  "politicians": [
+    {
+      "holderId": 10811,
+      "name": "Carla Maria Rodrigues Costa",
+      "tier": "C",
+      "kinds": [
+        "other_activity"
+      ],
+      "roles": [
+        "Contabilista Certificado"
+      ],
+      "ongoing": false,
+      "exposure": {
+        "contractCount": 2,
+        "totalValueEUR": 7215,
+        "ajusteDiretoCount": 2,
+        "ajusteDiretoValueEUR": 7215,
+        "distinctBuyers": 1,
+        "firstYear": 2022,
+        "lastYear": 2022
+      }
+    }
+  ],
+  "activity": {
+    "perYear": [
+      {
+        "year": 2022,
+        "supplier": {
+          "count": 2,
+          "valueEUR": 7215
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
+      }
+    ],
+    "byProcedureType": {
+      "Ajuste Direto Regime Geral": {
+        "count": 2,
+        "valueEUR": 7215
+      }
+    },
+    "supplierTop": [
+      {
+        "id": 8979854,
+        "date": "2022-01-12",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 5650,
+        "otherPartyNif": "507636295",
+        "otherPartyName": "Fundação Casa da Música",
+        "object": "ABS/2021/109 - Contratação da prestação de serviços artísticos de \nmúsico/formador no âmbito da programação do serviço educativo da Fundação"
+      },
+      {
+        "id": 9157246,
+        "date": "2022-03-18",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 1565,
+        "otherPartyNif": "507636295",
+        "otherPartyName": "Fundação Casa da Música",
+        "object": "ABS/2022/83 - Contratação da prestação de serviços artísticos referente a formação e espetáculo"
+      }
+    ],
+    "buyerTop": [],
+    "competitorTop": [],
+    "supplierNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "buyerNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "amendments": {
+      "amendedContractCount": 0,
+      "amendmentDeltaEUR": 0
+    },
+    "discounts": {
+      "withAnuncioCount": 0,
+      "meanDiscountPct": null
+    },
+    "distinctBuyers": 1,
+    "distinctSuppliers": 0,
+    "topBuyers": [
+      {
+        "nif": "507636295",
+        "name": "Fundação Casa da Música",
+        "count": 2,
+        "valueEUR": 7215
+      }
+    ],
+    "topSuppliers": []
+  }
+}

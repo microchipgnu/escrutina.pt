@@ -1,0 +1,181 @@
+{
+  "schemaVersion": 1,
+  "nif": "512007551",
+  "canonicalName": "Câmara do Comércio e Indústria de Angra do Heroísmo",
+  "declaredNames": [
+    "Câmara do Comércio e Indústria de Angra do Heroísm"
+  ],
+  "country": {
+    "name": "Portugal",
+    "code": "PT"
+  },
+  "lifetime": {
+    "totalContracts": 4,
+    "supplierCount": 4,
+    "supplierTotalEUR": 157594.13,
+    "buyerCount": 0,
+    "buyerTotalEUR": 0
+  },
+  "politicians": [
+    {
+      "holderId": 6380,
+      "name": "Carlos Miguel Fernandes Mateus",
+      "tier": "C",
+      "kinds": [
+        "activity"
+      ],
+      "roles": [
+        "Formador"
+      ],
+      "ongoing": true,
+      "exposure": {
+        "contractCount": 4,
+        "totalValueEUR": 157594.13,
+        "ajusteDiretoCount": 3,
+        "ajusteDiretoValueEUR": 82694.13,
+        "distinctBuyers": 3,
+        "firstYear": 2018,
+        "lastYear": 2025
+      }
+    }
+  ],
+  "activity": {
+    "perYear": [
+      {
+        "year": 2018,
+        "supplier": {
+          "count": 1,
+          "valueEUR": 49750
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
+      },
+      {
+        "year": 2019,
+        "supplier": {
+          "count": 1,
+          "valueEUR": 25423.73
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
+      },
+      {
+        "year": 2025,
+        "supplier": {
+          "count": 2,
+          "valueEUR": 82420.4
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 1
+      }
+    ],
+    "byProcedureType": {
+      "Ajuste Direto Regime Geral": {
+        "count": 3,
+        "valueEUR": 82694.13
+      },
+      "Consulta Prévia": {
+        "count": 1,
+        "valueEUR": 74900
+      }
+    },
+    "supplierTop": [
+      {
+        "id": 11577653,
+        "date": "2025-07-08",
+        "procedureType": "Consulta Prévia",
+        "valueEUR": 74900,
+        "otherPartyNif": "501306099",
+        "otherPartyName": "Município do Porto",
+        "object": "Aquisição de um plano de marketing com vista à estruturação e a promoção de um roteiro sob o tema do liberalismo na rota aérea entre Nova Io"
+      },
+      {
+        "id": 4694346,
+        "date": "2018-07-24",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 49750,
+        "otherPartyNif": "512044040",
+        "otherPartyName": "Município de Angra do Heroísmo",
+        "object": "Aquisição de Serviços de Coordenação, Organização, Dinamização e Serviços de Comunicação, Publicidade e Marketing para a Noite Branca/Feira "
+      },
+      {
+        "id": 5829178,
+        "date": "2019-08-23",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 25423.73,
+        "otherPartyNif": "512044040",
+        "otherPartyName": "Município de Angra do Heroísmo",
+        "object": "Aquisição de Serviços de Coordenação, Organização, Dinamização e Serviços de Comunicação, Publicidade e Marketing - Atividades Integradas no"
+      },
+      {
+        "id": 11793300,
+        "date": "2025-08-25",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 7520.4,
+        "otherPartyNif": "600083713",
+        "otherPartyName": "Direção Regional da Juventude",
+        "object": "Aquisição de Serviços de Formação de Jovens - Academia J, agosto e setembro de 2025."
+      }
+    ],
+    "buyerTop": [],
+    "competitorTop": [
+      {
+        "id": 11793334,
+        "date": "2025-08-22",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 1100,
+        "otherPartyNif": "600083713",
+        "otherPartyName": "Direção Regional da Juventude",
+        "object": "Aquisição de Serviços de Formação de Jovens - Academia J, agosto e setembro de 2025."
+      }
+    ],
+    "supplierNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "buyerNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "amendments": {
+      "amendedContractCount": 0,
+      "amendmentDeltaEUR": 0
+    },
+    "discounts": {
+      "withAnuncioCount": 0,
+      "meanDiscountPct": null
+    },
+    "distinctBuyers": 3,
+    "distinctSuppliers": 0,
+    "topBuyers": [
+      {
+        "nif": "512044040",
+        "name": "Município de Angra do Heroísmo",
+        "count": 2,
+        "valueEUR": 75173.73
+      },
+      {
+        "nif": "501306099",
+        "name": "Município do Porto",
+        "count": 1,
+        "valueEUR": 74900
+      },
+      {
+        "nif": "600083713",
+        "name": "Direção Regional da Juventude",
+        "count": 1,
+        "valueEUR": 7520.4
+      }
+    ],
+    "topSuppliers": []
+  }
+}

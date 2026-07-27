@@ -1,0 +1,406 @@
+{
+  "schemaVersion": 1,
+  "nif": "510212913",
+  "canonicalName": "HSL - Hotel Serra da Lousã, Unipessoal Lda",
+  "declaredNames": [
+    "HSL"
+  ],
+  "country": {
+    "name": "Portugal",
+    "code": "PT"
+  },
+  "lifetime": {
+    "totalContracts": 1,
+    "supplierCount": 1,
+    "supplierTotalEUR": 1800,
+    "buyerCount": 0,
+    "buyerTotalEUR": 0
+  },
+  "politicians": [
+    {
+      "holderId": 9800,
+      "name": "José Miguel Ramos Ferreira",
+      "tier": "C",
+      "kinds": [
+        "activity"
+      ],
+      "roles": [
+        "Advogado"
+      ],
+      "ongoing": false,
+      "exposure": {
+        "contractCount": 2,
+        "totalValueEUR": 19506.67,
+        "ajusteDiretoCount": 2,
+        "ajusteDiretoValueEUR": 19506.67,
+        "distinctBuyers": 2,
+        "firstYear": 2019,
+        "lastYear": 2026
+      }
+    }
+  ],
+  "activity": {
+    "perYear": [
+      {
+        "year": 2019,
+        "supplier": {
+          "count": 1,
+          "valueEUR": 1800
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
+      },
+      {
+        "year": 2020,
+        "supplier": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 19
+      },
+      {
+        "year": 2021,
+        "supplier": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 8
+      },
+      {
+        "year": 2026,
+        "supplier": {
+          "count": 1,
+          "valueEUR": 17706.67
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
+      }
+    ],
+    "byProcedureType": {
+      "Ajuste Direto Regime Geral": {
+        "count": 2,
+        "valueEUR": 19506.67
+      }
+    },
+    "supplierTop": [
+      {
+        "id": 15169633,
+        "date": "2026-06-18",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 17706.67,
+        "otherPartyNif": "501121528",
+        "otherPartyName": "Município da Lousã",
+        "object": "AD 84/26 - Prestação de serviços de alojamento, refeições e catering para os camarins"
+      },
+      {
+        "id": 5855882,
+        "date": "2019-09-12",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 1800,
+        "otherPartyNif": "501442600",
+        "otherPartyName": "Instituto do Emprego e da Formação Profissional, I. P.",
+        "object": "C-EFPI - AJUSTE DIRETO Nº20194420563 - Aquisição de cedência temporária de instalações e serviços conexos para o desenvolvimento da ação de "
+      }
+    ],
+    "buyerTop": [],
+    "competitorTop": [
+      {
+        "id": 7385725,
+        "date": "2021-01-12",
+        "procedureType": "Concurso público",
+        "valueEUR": 290697.93,
+        "discountPct": 0.9359,
+        "otherPartyNif": "500122237",
+        "otherPartyName": "Fundação INATEL",
+        "object": "Aquisição de serviços de hotelaria no âmbito do Programa \"INATEL 55+.pt - 2021\""
+      },
+      {
+        "id": 7379696,
+        "date": "2021-01-08",
+        "procedureType": "Concurso público",
+        "valueEUR": 185177.7,
+        "discountPct": 0.9592,
+        "otherPartyNif": "500122237",
+        "otherPartyName": "Fundação INATEL",
+        "object": "Aquisição de serviços de hotelaria no âmbito do Programa \"INATEL 55+.pt - 2021\""
+      },
+      {
+        "id": 7332228,
+        "date": "2020-12-04",
+        "procedureType": "Concurso público",
+        "valueEUR": 179299.8,
+        "discountPct": 0.9605,
+        "otherPartyNif": "500122237",
+        "otherPartyName": "Fundação INATEL",
+        "object": "Aquisição de serviços de hotelaria no âmbito do Programa \"INATEL 55+.pt - 2021\""
+      },
+      {
+        "id": 7332219,
+        "date": "2020-12-04",
+        "procedureType": "Concurso público",
+        "valueEUR": 103086,
+        "discountPct": 0.9773,
+        "otherPartyNif": "500122237",
+        "otherPartyName": "Fundação INATEL",
+        "object": "Aquisição de serviços de hotelaria no âmbito do Programa \"INATEL 55+.pt - 2021\""
+      },
+      {
+        "id": 7332258,
+        "date": "2020-12-04",
+        "procedureType": "Concurso público",
+        "valueEUR": 103086,
+        "discountPct": 0.9773,
+        "otherPartyNif": "500122237",
+        "otherPartyName": "Fundação INATEL",
+        "object": "Aquisição de serviços de hotelaria no âmbito do Programa \"INATEL 55+.pt - 2021\""
+      },
+      {
+        "id": 7339236,
+        "date": "2020-12-15",
+        "procedureType": "Concurso público",
+        "valueEUR": 103086,
+        "discountPct": 0.9773,
+        "otherPartyNif": "500122237",
+        "otherPartyName": "Fundação INATEL",
+        "object": "Aquisição de serviços de hotelaria no âmbito do Programa \"INATEL 55+.pt - 2021\""
+      },
+      {
+        "id": 7332196,
+        "date": "2020-12-04",
+        "procedureType": "Concurso público",
+        "valueEUR": 103084.2,
+        "discountPct": 0.9773,
+        "otherPartyNif": "500122237",
+        "otherPartyName": "Fundação INATEL",
+        "object": "Aquisição de serviços de hotelaria no âmbito do Programa \"INATEL 55+.pt - 2021\""
+      },
+      {
+        "id": 7332222,
+        "date": "2020-12-04",
+        "procedureType": "Concurso público",
+        "valueEUR": 102566.61,
+        "discountPct": 0.9774,
+        "otherPartyNif": "500122237",
+        "otherPartyName": "Fundação INATEL",
+        "object": "Aquisição de serviços de hotelaria no âmbito do Programa \"INATEL 55+.pt - 2021\""
+      },
+      {
+        "id": 7332207,
+        "date": "2020-12-04",
+        "procedureType": "Concurso público",
+        "valueEUR": 102441.42,
+        "discountPct": 0.9774,
+        "otherPartyNif": "500122237",
+        "otherPartyName": "Fundação INATEL",
+        "object": "Aquisição de serviços de hotelaria no âmbito do Programa \"INATEL 55+.pt - 2021\""
+      },
+      {
+        "id": 7332230,
+        "date": "2020-12-04",
+        "procedureType": "Concurso público",
+        "valueEUR": 102296.7,
+        "discountPct": 0.9774,
+        "otherPartyNif": "500122237",
+        "otherPartyName": "Fundação INATEL",
+        "object": "Aquisição de serviços de hotelaria no âmbito do Programa \"INATEL 55+.pt - 2021\""
+      },
+      {
+        "id": 7332233,
+        "date": "2020-12-04",
+        "procedureType": "Concurso público",
+        "valueEUR": 101988.45,
+        "discountPct": 0.9775,
+        "otherPartyNif": "500122237",
+        "otherPartyName": "Fundação INATEL",
+        "object": "Aquisição de serviços de hotelaria no âmbito do Programa \"INATEL 55+.pt - 2021\""
+      },
+      {
+        "id": 7332225,
+        "date": "2020-12-04",
+        "procedureType": "Concurso público",
+        "valueEUR": 100880.64,
+        "discountPct": 0.9778,
+        "otherPartyNif": "500122237",
+        "otherPartyName": "Fundação INATEL",
+        "object": "Aquisição de serviços de hotelaria no âmbito do Programa \"INATEL 55+.pt - 2021\""
+      },
+      {
+        "id": 7334911,
+        "date": "2020-12-11",
+        "procedureType": "Concurso público",
+        "valueEUR": 100693.53,
+        "discountPct": 0.9778,
+        "otherPartyNif": "500122237",
+        "otherPartyName": "Fundação INATEL",
+        "object": "Aquisição de serviços de hotelaria no âmbito do Programa \"INATEL 55+.pt - 2021\""
+      },
+      {
+        "id": 7334926,
+        "date": "2020-12-11",
+        "procedureType": "Concurso público",
+        "valueEUR": 99431.91,
+        "discountPct": 0.9781,
+        "otherPartyNif": "500122237",
+        "otherPartyName": "Fundação INATEL",
+        "object": "Aquisição de serviços de hotelaria no âmbito do Programa \"INATEL 55+.pt - 2021\""
+      },
+      {
+        "id": 7332195,
+        "date": "2020-12-04",
+        "procedureType": "Concurso público",
+        "valueEUR": 97389,
+        "discountPct": 0.9785,
+        "otherPartyNif": "500122237",
+        "otherPartyName": "Fundação INATEL",
+        "object": "Aquisição de serviços de hotelaria no âmbito do Programa \"INATEL 55+.pt - 2021\""
+      },
+      {
+        "id": 7334932,
+        "date": "2020-12-11",
+        "procedureType": "Concurso público",
+        "valueEUR": 96899.31,
+        "discountPct": 0.9786,
+        "otherPartyNif": "500122237",
+        "otherPartyName": "Fundação INATEL",
+        "object": "Aquisição de serviços de hotelaria no âmbito do Programa \"INATEL 55+.pt - 2021\""
+      },
+      {
+        "id": 7334941,
+        "date": "2020-12-11",
+        "procedureType": "Concurso público",
+        "valueEUR": 96899.31,
+        "discountPct": 0.9786,
+        "otherPartyNif": "500122237",
+        "otherPartyName": "Fundação INATEL",
+        "object": "Aquisição de serviços de hotelaria no âmbito do Programa \"INATEL 55+.pt - 2021\""
+      },
+      {
+        "id": 7379660,
+        "date": "2021-01-08",
+        "procedureType": "Concurso público",
+        "valueEUR": 96673.5,
+        "discountPct": 0.9787,
+        "otherPartyNif": "500122237",
+        "otherPartyName": "Fundação INATEL",
+        "object": "Aquisição de serviços de hotelaria no âmbito do Programa \"INATEL 55+.pt - 2021\""
+      },
+      {
+        "id": 7379795,
+        "date": "2021-01-08",
+        "procedureType": "Concurso público",
+        "valueEUR": 88414.2,
+        "discountPct": 0.9805,
+        "otherPartyNif": "500122237",
+        "otherPartyName": "Fundação INATEL",
+        "object": "Aquisição de serviços de hotelaria no âmbito do Programa \"INATEL 55+.pt - 2021\""
+      },
+      {
+        "id": 7379751,
+        "date": "2021-01-08",
+        "procedureType": "Concurso público",
+        "valueEUR": 88000.2,
+        "discountPct": 0.9806,
+        "otherPartyNif": "500122237",
+        "otherPartyName": "Fundação INATEL",
+        "object": "Aquisição de serviços de hotelaria no âmbito do Programa \"INATEL 55+.pt - 2021\""
+      },
+      {
+        "id": 7379732,
+        "date": "2021-01-08",
+        "procedureType": "Concurso público",
+        "valueEUR": 87793.2,
+        "discountPct": 0.9806,
+        "otherPartyNif": "500122237",
+        "otherPartyName": "Fundação INATEL",
+        "object": "Aquisição de serviços de hotelaria no âmbito do Programa \"INATEL 55+.pt - 2021\""
+      },
+      {
+        "id": 7379773,
+        "date": "2021-01-08",
+        "procedureType": "Concurso público",
+        "valueEUR": 87586.2,
+        "discountPct": 0.9807,
+        "otherPartyNif": "500122237",
+        "otherPartyName": "Fundação INATEL",
+        "object": "Aquisição de serviços de hotelaria no âmbito do Programa \"INATEL 55+.pt - 2021\""
+      },
+      {
+        "id": 7379720,
+        "date": "2021-01-08",
+        "procedureType": "Concurso público",
+        "valueEUR": 87379.2,
+        "discountPct": 0.9807,
+        "otherPartyNif": "500122237",
+        "otherPartyName": "Fundação INATEL",
+        "object": "Aquisição de serviços de hotelaria no âmbito do Programa \"INATEL 55+.pt - 2021\""
+      },
+      {
+        "id": 7332210,
+        "date": "2020-12-04",
+        "procedureType": "Concurso público",
+        "valueEUR": 84168,
+        "discountPct": 0.9814,
+        "otherPartyNif": "500122237",
+        "otherPartyName": "Fundação INATEL",
+        "object": "Aquisição de serviços de hotelaria no âmbito do Programa \"INATEL 55+.pt - 2021\""
+      },
+      {
+        "id": 7332213,
+        "date": "2020-12-04",
+        "procedureType": "Concurso público",
+        "valueEUR": 82788.12,
+        "discountPct": 0.9817,
+        "otherPartyNif": "500122237",
+        "otherPartyName": "Fundação INATEL",
+        "object": "Aquisição de serviços de hotelaria no âmbito do Programa \"INATEL 55+.pt - 2021\""
+      }
+    ],
+    "supplierNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "buyerNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "amendments": {
+      "amendedContractCount": 0,
+      "amendmentDeltaEUR": 0
+    },
+    "discounts": {
+      "withAnuncioCount": 0,
+      "meanDiscountPct": null
+    },
+    "distinctBuyers": 2,
+    "distinctSuppliers": 0,
+    "topBuyers": [
+      {
+        "nif": "501121528",
+        "name": "Município da Lousã",
+        "count": 1,
+        "valueEUR": 17706.67
+      },
+      {
+        "nif": "501442600",
+        "name": "Instituto do Emprego e da Formação Profissional, I. P.",
+        "count": 1,
+        "valueEUR": 1800
+      }
+    ],
+    "topSuppliers": []
+  }
+}

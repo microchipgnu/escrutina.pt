@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 1,
+  "nif": "516617508",
+  "canonicalName": "HOTEL ROTA MALHOA, UNIPESSOAL, LDA",
+  "declaredNames": [
+    "Hotel Rota Malhoa, Unipessoal Lda"
+  ],
+  "country": {
+    "name": "Portugal",
+    "code": "PT"
+  },
+  "lifetime": {
+    "totalContracts": 1,
+    "supplierCount": 1,
+    "supplierTotalEUR": 7735.85,
+    "buyerCount": 0,
+    "buyerTotalEUR": 0
+  },
+  "politicians": [
+    {
+      "holderId": 8542,
+      "name": "José Carlos Curado Quintas",
+      "tier": "A",
+      "kinds": [
+        "shareholding"
+      ],
+      "roles": [],
+      "ongoing": true,
+      "exposure": {
+        "contractCount": 1,
+        "totalValueEUR": 7735.85,
+        "ajusteDiretoCount": 1,
+        "ajusteDiretoValueEUR": 7735.85,
+        "distinctBuyers": 1,
+        "firstYear": 2024,
+        "lastYear": 2024
+      }
+    }
+  ],
+  "activity": {
+    "perYear": [
+      {
+        "year": 2024,
+        "supplier": {
+          "count": 1,
+          "valueEUR": 7735.85
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
+      }
+    ],
+    "byProcedureType": {
+      "Ajuste Direto Regime Geral": {
+        "count": 1,
+        "valueEUR": 7735.85
+      }
+    },
+    "supplierTop": [
+      {
+        "id": 10790191,
+        "date": "2024-06-24",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 7735.85,
+        "otherPartyNif": "600012662",
+        "otherPartyName": "Ministério da Defesa Nacional - Marinha",
+        "object": "3024006846/Serviço_alojamento_dia_de_Portugal"
+      }
+    ],
+    "buyerTop": [],
+    "competitorTop": [],
+    "supplierNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "buyerNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "amendments": {
+      "amendedContractCount": 0,
+      "amendmentDeltaEUR": 0
+    },
+    "discounts": {
+      "withAnuncioCount": 0,
+      "meanDiscountPct": null
+    },
+    "distinctBuyers": 1,
+    "distinctSuppliers": 0,
+    "topBuyers": [
+      {
+        "nif": "600012662",
+        "name": "Ministério da Defesa Nacional - Marinha",
+        "count": 1,
+        "valueEUR": 7735.85
+      }
+    ],
+    "topSuppliers": []
+  }
+}

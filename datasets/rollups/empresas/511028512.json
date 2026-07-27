@@ -1,0 +1,106 @@
+{
+  "schemaVersion": 1,
+  "nif": "511028512",
+  "canonicalName": "Casa do Povo de Santa Cruz",
+  "declaredNames": [
+    "CPSC Casa do Povo Santa Cruz"
+  ],
+  "country": {
+    "name": "Portugal",
+    "code": "PT"
+  },
+  "lifetime": {
+    "totalContracts": 2,
+    "supplierCount": 0,
+    "supplierTotalEUR": 0,
+    "buyerCount": 2,
+    "buyerTotalEUR": 42489.61
+  },
+  "politicians": [
+    {
+      "holderId": 3422,
+      "name": "João Pedro Barreto de Sousa",
+      "tier": "B",
+      "kinds": [
+        "activity"
+      ],
+      "roles": [
+        "Presidente do Conselho Fiscal"
+      ],
+      "ongoing": true,
+      "exposure": null
+    }
+  ],
+  "activity": {
+    "perYear": [
+      {
+        "year": 2022,
+        "supplier": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "buyer": {
+          "count": 2,
+          "valueEUR": 42489.61
+        },
+        "competitorCount": 0
+      }
+    ],
+    "byProcedureType": {},
+    "supplierTop": [],
+    "buyerTop": [
+      {
+        "id": 9807077,
+        "date": "2022-01-19",
+        "procedureType": "Consulta Prévia",
+        "valueEUR": 34689.61,
+        "otherPartyNif": "511007779",
+        "otherPartyName": "Madeira Auto Car",
+        "object": "Aquisição de Viatura de 18 lugares"
+      },
+      {
+        "id": 9791030,
+        "date": "2022-09-19",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 7800,
+        "otherPartyNif": "511097751",
+        "otherPartyName": "Os Amigos da Música - Conjunto Musical LDA",
+        "object": "Luz e Assistência técnica Ledwall Palco e Tenda"
+      }
+    ],
+    "competitorTop": [],
+    "supplierNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "buyerNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "amendments": {
+      "amendedContractCount": 0,
+      "amendmentDeltaEUR": 0
+    },
+    "discounts": {
+      "withAnuncioCount": 0,
+      "meanDiscountPct": null
+    },
+    "distinctBuyers": 0,
+    "distinctSuppliers": 2,
+    "topBuyers": [],
+    "topSuppliers": [
+      {
+        "nif": "511007779",
+        "name": "Madeira Auto Car",
+        "count": 1,
+        "valueEUR": 34689.61
+      },
+      {
+        "nif": "511097751",
+        "name": "Os Amigos da Música - Conjunto Musical LDA",
+        "count": 1,
+        "valueEUR": 7800
+      }
+    ]
+  }
+}

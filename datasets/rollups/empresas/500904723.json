@@ -1,0 +1,74 @@
+{
+  "schemaVersion": 1,
+  "nif": "500904723",
+  "canonicalName": null,
+  "declaredNames": [
+    "Caixa Crédito Agrícola Mútuo Alcobaça"
+  ],
+  "lifetime": null,
+  "politicians": [
+    {
+      "holderId": 9591,
+      "name": "Gonçalo Filipe Carvalho Monteiro",
+      "tier": "C",
+      "kinds": [
+        "activity"
+      ],
+      "roles": [
+        "Bancário"
+      ],
+      "ongoing": true,
+      "exposure": null
+    }
+  ],
+  "activity": {
+    "perYear": [
+      {
+        "year": 2022,
+        "supplier": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 1
+      }
+    ],
+    "byProcedureType": {},
+    "supplierTop": [],
+    "buyerTop": [],
+    "competitorTop": [
+      {
+        "id": 9286758,
+        "date": "2022-05-19",
+        "procedureType": "Consulta Prévia",
+        "valueEUR": 47281.7,
+        "otherPartyNif": "505656000",
+        "otherPartyName": "Município de Rio Maior",
+        "object": "Operação de financiamento, por meio de Leasing, para aquisição de 2 viaturas antecipadamente escolhidas através do procedimento designado “A"
+      }
+    ],
+    "supplierNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "buyerNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "amendments": {
+      "amendedContractCount": 0,
+      "amendmentDeltaEUR": 0
+    },
+    "discounts": {
+      "withAnuncioCount": 0,
+      "meanDiscountPct": null
+    },
+    "distinctBuyers": 0,
+    "distinctSuppliers": 0,
+    "topBuyers": [],
+    "topSuppliers": []
+  }
+}

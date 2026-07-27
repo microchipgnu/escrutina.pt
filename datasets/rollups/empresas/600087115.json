@@ -1,0 +1,162 @@
+{
+  "schemaVersion": 1,
+  "nif": "600087115",
+  "canonicalName": "Serviço Regional de Estatística dos Açores",
+  "declaredNames": [
+    "Serviço Regional de Estatística dos Açores"
+  ],
+  "country": {
+    "name": "Portugal",
+    "code": "PT"
+  },
+  "lifetime": {
+    "totalContracts": 3,
+    "supplierCount": 0,
+    "supplierTotalEUR": 0,
+    "buyerCount": 3,
+    "buyerTotalEUR": 293598
+  },
+  "politicians": [
+    {
+      "holderId": 3188,
+      "name": "Ivo Luís de La Cerda Garcia e Sousa",
+      "tier": "B",
+      "kinds": [
+        "activity"
+      ],
+      "roles": [
+        "Diretor Regional"
+      ],
+      "ongoing": true,
+      "exposure": null
+    },
+    {
+      "holderId": 8193,
+      "name": "Vasco Ricardo Martins da Silva",
+      "tier": "C",
+      "kinds": [
+        "activity"
+      ],
+      "roles": [
+        "Técnico Superior"
+      ],
+      "ongoing": false,
+      "exposure": null
+    }
+  ],
+  "activity": {
+    "perYear": [
+      {
+        "year": 2023,
+        "supplier": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "buyer": {
+          "count": 1,
+          "valueEUR": 44600
+        },
+        "competitorCount": 0
+      },
+      {
+        "year": 2024,
+        "supplier": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "buyer": {
+          "count": 1,
+          "valueEUR": 139998
+        },
+        "competitorCount": 0
+      },
+      {
+        "year": 2025,
+        "supplier": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "buyer": {
+          "count": 1,
+          "valueEUR": 109000
+        },
+        "competitorCount": 0
+      }
+    ],
+    "byProcedureType": {},
+    "supplierTop": [],
+    "buyerTop": [
+      {
+        "id": 10492282,
+        "date": "2024-01-19",
+        "procedureType": "Concurso público",
+        "valueEUR": 139998,
+        "valueAmendedEUR": 139998,
+        "discountPct": 0.0968,
+        "otherPartyNif": "504099388",
+        "otherPartyName": "Pamafe - Informática, Lda",
+        "object": "Concurso Público para a aquisição de bens e serviços para o desenho, desenvolvimento e implementação de um novo Data Warehouse para o Serviç"
+      },
+      {
+        "id": 11468785,
+        "date": "2025-05-28",
+        "procedureType": "Concurso público",
+        "valueEUR": 109000,
+        "discountPct": 0.1926,
+        "otherPartyNif": "505355108",
+        "otherPartyName": "Leadership Business Consulting, S.A",
+        "object": "Aquisição de serviços para o desenho, desenvolvimento e implementação de um novo Portal para o Serviço Regional de Estatística dos Açores, n"
+      },
+      {
+        "id": 10201820,
+        "date": "2023-08-09",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 44600,
+        "valueAmendedEUR": 44600,
+        "otherPartyNif": "513662332",
+        "otherPartyName": "Unipartner IT Services, S.A",
+        "object": "Aquisição de serviços de consultoria relativos ao Redesenho do SREA - Projeto “Estatística + Acessível”"
+      }
+    ],
+    "competitorTop": [],
+    "supplierNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "buyerNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "amendments": {
+      "amendedContractCount": 0,
+      "amendmentDeltaEUR": 0
+    },
+    "discounts": {
+      "withAnuncioCount": 0,
+      "meanDiscountPct": null
+    },
+    "distinctBuyers": 0,
+    "distinctSuppliers": 3,
+    "topBuyers": [],
+    "topSuppliers": [
+      {
+        "nif": "504099388",
+        "name": "Pamafe - Informática, Lda",
+        "count": 1,
+        "valueEUR": 139998
+      },
+      {
+        "nif": "505355108",
+        "name": "Leadership Business Consulting, S.A",
+        "count": 1,
+        "valueEUR": 109000
+      },
+      {
+        "nif": "513662332",
+        "name": "Unipartner IT Services, S.A",
+        "count": 1,
+        "valueEUR": 44600
+      }
+    ]
+  }
+}

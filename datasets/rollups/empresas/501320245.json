@@ -1,0 +1,104 @@
+{
+  "schemaVersion": 1,
+  "nif": "501320245",
+  "canonicalName": "Grupo Desportivo Boticas",
+  "declaredNames": [
+    "GRUPO DESPORTIVO DE BOTICAS"
+  ],
+  "country": {
+    "name": "Portugal",
+    "code": "PT"
+  },
+  "lifetime": {
+    "totalContracts": 1,
+    "supplierCount": 1,
+    "supplierTotalEUR": 90000,
+    "buyerCount": 0,
+    "buyerTotalEUR": 0
+  },
+  "politicians": [
+    {
+      "holderId": 10213,
+      "name": "Hélio Romeu Monteiro Pereira Martins",
+      "tier": "B",
+      "kinds": [
+        "activity"
+      ],
+      "roles": [
+        "PRESIDENTE ASSEMBLEIA GERAL"
+      ],
+      "ongoing": false,
+      "exposure": {
+        "contractCount": 1,
+        "totalValueEUR": 90000,
+        "ajusteDiretoCount": 1,
+        "ajusteDiretoValueEUR": 90000,
+        "distinctBuyers": 1,
+        "firstYear": 2012,
+        "lastYear": 2012
+      }
+    }
+  ],
+  "activity": {
+    "perYear": [
+      {
+        "year": 2012,
+        "supplier": {
+          "count": 1,
+          "valueEUR": 90000
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
+      }
+    ],
+    "byProcedureType": {
+      "Ajuste Direto Regime Geral": {
+        "count": 1,
+        "valueEUR": 90000
+      }
+    },
+    "supplierTop": [
+      {
+        "id": 475031,
+        "date": "2012-03-06",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 90000,
+        "otherPartyNif": "502227842",
+        "otherPartyName": "Empreendimentos Hidroeléctricos do Alto Tâmega e Barroso, S. A.",
+        "object": "Contrato de prestação de serviços par a implementação de um plano de desenvolvimento desportivo, no concelho de Boticas."
+      }
+    ],
+    "buyerTop": [],
+    "competitorTop": [],
+    "supplierNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "buyerNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "amendments": {
+      "amendedContractCount": 0,
+      "amendmentDeltaEUR": 0
+    },
+    "discounts": {
+      "withAnuncioCount": 0,
+      "meanDiscountPct": null
+    },
+    "distinctBuyers": 1,
+    "distinctSuppliers": 0,
+    "topBuyers": [
+      {
+        "nif": "502227842",
+        "name": "Empreendimentos Hidroeléctricos do Alto Tâmega e Barroso, S. A.",
+        "count": 1,
+        "valueEUR": 90000
+      }
+    ],
+    "topSuppliers": []
+  }
+}

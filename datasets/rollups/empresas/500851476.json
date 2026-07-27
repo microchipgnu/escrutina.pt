@@ -1,0 +1,182 @@
+{
+  "schemaVersion": 1,
+  "nif": "500851476",
+  "canonicalName": "Santa Casa da Misericordia Portel",
+  "declaredNames": [
+    "Santa Casa da Misericórdia de Portel",
+    "Santa Casada Misericórdia de Portel"
+  ],
+  "country": {
+    "name": "Portugal",
+    "code": "PT"
+  },
+  "lifetime": {
+    "totalContracts": 3,
+    "supplierCount": 1,
+    "supplierTotalEUR": 13500,
+    "buyerCount": 2,
+    "buyerTotalEUR": 96634.32
+  },
+  "politicians": [
+    {
+      "holderId": 5180,
+      "name": "Norberto António Lopes Patinho",
+      "tier": "B",
+      "kinds": [
+        "activity"
+      ],
+      "roles": [
+        "Presidente da Assembleia Geral"
+      ],
+      "ongoing": false,
+      "exposure": {
+        "contractCount": 1,
+        "totalValueEUR": 13500,
+        "ajusteDiretoCount": 0,
+        "ajusteDiretoValueEUR": 0,
+        "distinctBuyers": 1,
+        "firstYear": 2019,
+        "lastYear": 2019
+      }
+    },
+    {
+      "holderId": 9316,
+      "name": "Maria Luísa Leonço Farinha",
+      "tier": "C",
+      "kinds": [
+        "activity"
+      ],
+      "roles": [
+        "Provedor"
+      ],
+      "ongoing": false,
+      "exposure": {
+        "contractCount": 1,
+        "totalValueEUR": 13500,
+        "ajusteDiretoCount": 0,
+        "ajusteDiretoValueEUR": 0,
+        "distinctBuyers": 1,
+        "firstYear": 2019,
+        "lastYear": 2019
+      }
+    }
+  ],
+  "activity": {
+    "perYear": [
+      {
+        "year": 2019,
+        "supplier": {
+          "count": 1,
+          "valueEUR": 13500
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
+      },
+      {
+        "year": 2022,
+        "supplier": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "buyer": {
+          "count": 1,
+          "valueEUR": 64200
+        },
+        "competitorCount": 0
+      },
+      {
+        "year": 2023,
+        "supplier": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "buyer": {
+          "count": 1,
+          "valueEUR": 32434.32
+        },
+        "competitorCount": 0
+      }
+    ],
+    "byProcedureType": {
+      "Consulta Prévia": {
+        "count": 1,
+        "valueEUR": 13500
+      }
+    },
+    "supplierTop": [
+      {
+        "id": 5983875,
+        "date": "2019-09-11",
+        "procedureType": "Consulta Prévia",
+        "valueEUR": 13500,
+        "otherPartyNif": "506196445",
+        "otherPartyName": "Município de Portel",
+        "object": "Fornecimento de serviços no âmbito do Projeto de Promoção do Sucesso Escolar \"Cremilde - Conhecimento sobre Rodas\""
+      }
+    ],
+    "buyerTop": [
+      {
+        "id": 10652120,
+        "date": "2022-07-15",
+        "procedureType": "Consulta Prévia",
+        "valueEUR": 64200,
+        "otherPartyNif": "515425702",
+        "otherPartyName": "VRTOTEACH, LDA",
+        "object": "O presente procedimento por CONSULTA PRÉVIA tem por objeto a aquisição de serviços de\nElaboração de estudo que analise o impacto da realidad"
+      },
+      {
+        "id": 10059017,
+        "date": "2023-02-27",
+        "procedureType": "Consulta Prévia",
+        "valueEUR": 32434.32,
+        "otherPartyNif": "509800696",
+        "otherPartyName": "Amatoscar, S.A.",
+        "object": "Aquisição de viatura eléctrica para SAD Mobilidade Verde"
+      }
+    ],
+    "competitorTop": [],
+    "supplierNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "buyerNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "amendments": {
+      "amendedContractCount": 0,
+      "amendmentDeltaEUR": 0
+    },
+    "discounts": {
+      "withAnuncioCount": 0,
+      "meanDiscountPct": null
+    },
+    "distinctBuyers": 1,
+    "distinctSuppliers": 2,
+    "topBuyers": [
+      {
+        "nif": "506196445",
+        "name": "Município de Portel",
+        "count": 1,
+        "valueEUR": 13500
+      }
+    ],
+    "topSuppliers": [
+      {
+        "nif": "515425702",
+        "name": "VRTOTEACH, LDA",
+        "count": 1,
+        "valueEUR": 64200
+      },
+      {
+        "nif": "509800696",
+        "name": "Amatoscar, S.A.",
+        "count": 1,
+        "valueEUR": 32434.32
+      }
+    ]
+  }
+}

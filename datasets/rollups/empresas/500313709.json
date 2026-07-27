@@ -1,0 +1,152 @@
+{
+  "schemaVersion": 1,
+  "nif": "500313709",
+  "canonicalName": "ANTÓNIO MANUEL & DAVID ALEXANDRE, LDA.",
+  "declaredNames": [
+    "António Manuel & David Alexandre, Lda"
+  ],
+  "country": {
+    "name": "Portugal",
+    "code": "PT"
+  },
+  "lifetime": {
+    "totalContracts": 3,
+    "supplierCount": 3,
+    "supplierTotalEUR": 8293.12,
+    "buyerCount": 0,
+    "buyerTotalEUR": 0
+  },
+  "politicians": [
+    {
+      "holderId": 11442,
+      "name": "Sílvia Gonçalves Nabais",
+      "tier": "A",
+      "kinds": [
+        "shareholding"
+      ],
+      "roles": [],
+      "ongoing": true,
+      "exposure": {
+        "contractCount": 3,
+        "totalValueEUR": 8293.12,
+        "ajusteDiretoCount": 1,
+        "ajusteDiretoValueEUR": 7033.42,
+        "distinctBuyers": 2,
+        "firstYear": 2014,
+        "lastYear": 2014
+      }
+    }
+  ],
+  "activity": {
+    "perYear": [
+      {
+        "year": 2014,
+        "supplier": {
+          "count": 1,
+          "valueEUR": 7033.42
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
+      },
+      {
+        "year": 2020,
+        "supplier": {
+          "count": 1,
+          "valueEUR": 251.63
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
+      },
+      {
+        "year": 2021,
+        "supplier": {
+          "count": 1,
+          "valueEUR": 1008.07
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
+      }
+    ],
+    "byProcedureType": {
+      "Ajuste Direto Regime Geral": {
+        "count": 1,
+        "valueEUR": 7033.42
+      },
+      "Ajuste direto simplificado": {
+        "count": 2,
+        "valueEUR": 1259.7
+      }
+    },
+    "supplierTop": [
+      {
+        "id": 1087027,
+        "date": "2014-05-13",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 7033.42,
+        "otherPartyNif": "501155503",
+        "otherPartyName": "Santa Casa da Misericórdia do Sabugal",
+        "object": "forno e ferro"
+      },
+      {
+        "id": 8522575,
+        "procedureType": "Ajuste direto simplificado",
+        "valueEUR": 1008.07,
+        "otherPartyNif": "506811662",
+        "otherPartyName": "Município de Sabugal",
+        "object": "Vouchers - Apoio aos profissionais do Concelho nas Intervenções ao nível do COVID 19"
+      },
+      {
+        "id": 7338618,
+        "procedureType": "Ajuste direto simplificado",
+        "valueEUR": 251.63,
+        "otherPartyNif": "506811662",
+        "otherPartyName": "Município de Sabugal",
+        "object": "Aquisição de Aquecedores"
+      }
+    ],
+    "buyerTop": [],
+    "competitorTop": [],
+    "supplierNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "buyerNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "amendments": {
+      "amendedContractCount": 0,
+      "amendmentDeltaEUR": 0
+    },
+    "discounts": {
+      "withAnuncioCount": 0,
+      "meanDiscountPct": null
+    },
+    "distinctBuyers": 2,
+    "distinctSuppliers": 0,
+    "topBuyers": [
+      {
+        "nif": "501155503",
+        "name": "Santa Casa da Misericórdia do Sabugal",
+        "count": 1,
+        "valueEUR": 7033.42
+      },
+      {
+        "nif": "506811662",
+        "name": "Município de Sabugal",
+        "count": 2,
+        "valueEUR": 1259.7
+      }
+    ],
+    "topSuppliers": []
+  }
+}

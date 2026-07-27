@@ -1,0 +1,141 @@
+{
+  "schemaVersion": 1,
+  "nif": "501954864",
+  "canonicalName": "Electro Moitense  - Aquilino S. Neves & Filhos Lda",
+  "declaredNames": [
+    "ElectroMoitense Aquilino S. Neves & Filhos Lda"
+  ],
+  "country": {
+    "name": "Portugal",
+    "code": "PT"
+  },
+  "lifetime": {
+    "totalContracts": 3,
+    "supplierCount": 3,
+    "supplierTotalEUR": 33356.07,
+    "buyerCount": 0,
+    "buyerTotalEUR": 0
+  },
+  "politicians": [
+    {
+      "holderId": 3926,
+      "name": "Manuel Augusto Seabra Salgueiro Neves",
+      "tier": "A",
+      "kinds": [
+        "activity",
+        "shareholding"
+      ],
+      "roles": [
+        "Sócio-Gerente"
+      ],
+      "ongoing": true,
+      "exposure": {
+        "contractCount": 3,
+        "totalValueEUR": 33356.07,
+        "ajusteDiretoCount": 3,
+        "ajusteDiretoValueEUR": 33356.07,
+        "distinctBuyers": 2,
+        "firstYear": 2013,
+        "lastYear": 2023
+      }
+    }
+  ],
+  "activity": {
+    "perYear": [
+      {
+        "year": 2013,
+        "supplier": {
+          "count": 1,
+          "valueEUR": 26580
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
+      },
+      {
+        "year": 2023,
+        "supplier": {
+          "count": 2,
+          "valueEUR": 6776.07
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
+      }
+    ],
+    "byProcedureType": {
+      "Ajuste Direto Regime Geral": {
+        "count": 3,
+        "valueEUR": 33356.07
+      }
+    },
+    "supplierTop": [
+      {
+        "id": 905289,
+        "date": "2013-09-02",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 26580,
+        "otherPartyNif": "501163476",
+        "otherPartyName": "Centro Social e Paroquial da Moita de Anadia",
+        "object": "Implementação de solução no âmbito da utilização racional de energia e eficiência energético - ambiental em equipamentos colectivos"
+      },
+      {
+        "id": 10166971,
+        "date": "2023-06-28",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 6141.4,
+        "otherPartyNif": "600082466",
+        "otherPartyName": "Direção Regional de Agricultura e Pescas do Centro",
+        "object": "Aquisição de serviços de reparação da instalação elétrica parao abastecimento de água do poço do Polo de Inovação de Anadia"
+      },
+      {
+        "id": 10408949,
+        "date": "2023-12-22",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 634.67,
+        "otherPartyNif": "600082466",
+        "otherPartyName": "Direção Regional de Agricultura e Pescas do Centro",
+        "object": "Aquisição de serviços para reparação do chiler na Adega de Anadia, da DRAPC"
+      }
+    ],
+    "buyerTop": [],
+    "competitorTop": [],
+    "supplierNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "buyerNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "amendments": {
+      "amendedContractCount": 0,
+      "amendmentDeltaEUR": 0
+    },
+    "discounts": {
+      "withAnuncioCount": 0,
+      "meanDiscountPct": null
+    },
+    "distinctBuyers": 2,
+    "distinctSuppliers": 0,
+    "topBuyers": [
+      {
+        "nif": "501163476",
+        "name": "Centro Social e Paroquial da Moita de Anadia",
+        "count": 1,
+        "valueEUR": 26580
+      },
+      {
+        "nif": "600082466",
+        "name": "Direção Regional de Agricultura e Pescas do Centro",
+        "count": 2,
+        "valueEUR": 6776.07
+      }
+    ],
+    "topSuppliers": []
+  }
+}

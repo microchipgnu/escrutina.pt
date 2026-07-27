@@ -1,0 +1,150 @@
+{
+  "schemaVersion": 1,
+  "nif": "501385932",
+  "canonicalName": "BANCO ESPIRITO SANTO DE INVESTIMENTO, S.A.",
+  "declaredNames": [
+    "Haitong Bank, SA"
+  ],
+  "country": {
+    "name": "Portugal",
+    "code": "PT"
+  },
+  "lifetime": {
+    "totalContracts": 4,
+    "supplierCount": 4,
+    "supplierTotalEUR": 204999,
+    "buyerCount": 0,
+    "buyerTotalEUR": 0
+  },
+  "politicians": [
+    {
+      "holderId": 3211,
+      "name": "José Manuel Silva Rocha",
+      "tier": "C",
+      "kinds": [
+        "activity"
+      ],
+      "roles": [
+        "Bancário"
+      ],
+      "ongoing": true,
+      "exposure": {
+        "contractCount": 3,
+        "totalValueEUR": 174999,
+        "ajusteDiretoCount": 3,
+        "ajusteDiretoValueEUR": 174999,
+        "distinctBuyers": 2,
+        "firstYear": 2013,
+        "lastYear": 2014
+      }
+    }
+  ],
+  "activity": {
+    "perYear": [
+      {
+        "year": 2013,
+        "supplier": {
+          "count": 2,
+          "valueEUR": 100000
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
+      },
+      {
+        "year": 2014,
+        "supplier": {
+          "count": 1,
+          "valueEUR": 74999
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 1
+      }
+    ],
+    "byProcedureType": {
+      "Ajuste Direto Regime Geral": {
+        "count": 3,
+        "valueEUR": 174999
+      }
+    },
+    "supplierTop": [
+      {
+        "id": 911108,
+        "date": "2013-08-30",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 75000,
+        "otherPartyNif": "500100527",
+        "otherPartyName": "Estaleiros Navais de Viana do Castelo, S. A.",
+        "object": "Serviços de assessoria financeira"
+      },
+      {
+        "id": 1271264,
+        "date": "2014-05-14",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 74999,
+        "otherPartyNif": "500100527",
+        "otherPartyName": "Estaleiros Navais de Viana do Castelo, S. A.",
+        "object": "AQUISIÇÃO DE SERVIÇOS DE ASSESSORIA FINANCEIRA"
+      },
+      {
+        "id": 672638,
+        "date": "2013-01-16",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 25000,
+        "otherPartyNif": "503852090",
+        "otherPartyName": "EMPORDEF - Empresa Portuguesa de Defesa SGPS, S. A.",
+        "object": "Contrato para a elaboração de estudo de avaliação da privatização dos Estaleiros Navais de Viana do Castelo por comparação com cenários alte"
+      }
+    ],
+    "buyerTop": [],
+    "competitorTop": [
+      {
+        "id": 1391931,
+        "date": "2014-12-16",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 22500,
+        "otherPartyNif": "503000019",
+        "otherPartyName": "Parque EXPO 98, S. A.",
+        "object": "Prestação de Serviços de Avaliação da Participação Financeira na Oceanário de Lisboa, S.A."
+      }
+    ],
+    "supplierNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "buyerNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "amendments": {
+      "amendedContractCount": 0,
+      "amendmentDeltaEUR": 0
+    },
+    "discounts": {
+      "withAnuncioCount": 0,
+      "meanDiscountPct": null
+    },
+    "distinctBuyers": 2,
+    "distinctSuppliers": 0,
+    "topBuyers": [
+      {
+        "nif": "500100527",
+        "name": "Estaleiros Navais de Viana do Castelo, S. A.",
+        "count": 2,
+        "valueEUR": 149999
+      },
+      {
+        "nif": "503852090",
+        "name": "EMPORDEF - Empresa Portuguesa de Defesa SGPS, S. A.",
+        "count": 1,
+        "valueEUR": 25000
+      }
+    ],
+    "topSuppliers": []
+  }
+}

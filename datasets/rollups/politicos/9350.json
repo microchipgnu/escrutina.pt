@@ -1,0 +1,82 @@
+{
+  "schemaVersion": 1,
+  "holderId": 9350,
+  "name": "Pedro Miguel Segura Gonçalves de Jesus",
+  "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-9350/declaracoes",
+  "offices": [
+    {
+      "role": "Tesoureiro",
+      "entity": "Junta de Freguesia de Vila Real de Santo António",
+      "board": "Junta de Freguesia",
+      "startDate": "2025-10-30T11:31:00.000Z",
+      "endDate": null,
+      "natureTypeLabel": "Inicial",
+      "year": 2025
+    }
+  ],
+  "declarationCount": 1,
+  "mostRecentDeclarationId": 9197,
+  "parliamentary": null,
+  "companies": [
+    {
+      "nif": "502245816",
+      "displayName": "mapfre seguros gerais",
+      "canonicalName": "MAPFRE SEGUROS GERAIS, S.A.",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 9197,
+          "ongoing": true,
+          "declaredRole": "mediador seguros",
+          "declaredStartDate": "2009-08-12T23:00:00Z"
+        }
+      ],
+      "tier": "C",
+      "exposure": {
+        "contractCount": 136,
+        "totalValueEUR": 9658491.03,
+        "ajusteDiretoCount": 87,
+        "ajusteDiretoValueEUR": 4033278.98,
+        "distinctBuyers": 51,
+        "firstYear": 2012,
+        "lastYear": 2026
+      }
+    },
+    {
+      "nif": "508096707",
+      "displayName": "junta freguesia vila real santo antónio",
+      "canonicalName": "Freguesia de Vila Real de Santo António",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 9197,
+          "ongoing": true,
+          "declaredRole": "tesoureiro",
+          "declaredStartDate": "2025-10-30T00:00:00Z"
+        },
+        {
+          "kind": "support",
+          "declarationId": 9197,
+          "ongoing": true,
+          "declaredRole": "compensação para encargos",
+          "declaredStartDate": "2005-10-29T23:00:00Z"
+        },
+        {
+          "kind": "support",
+          "declarationId": 9197,
+          "ongoing": true,
+          "declaredRole": "senhas de presença",
+          "declaredStartDate": "2025-10-30T00:00:00Z"
+        }
+      ],
+      "tier": "C",
+      "exposure": null
+    }
+  ],
+  "selfContracting": null,
+  "totals": {
+    "linkedCompanies": 2,
+    "companiesWithContracts": 1,
+    "totalExposureEUR": 9658491.03
+  }
+}

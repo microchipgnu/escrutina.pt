@@ -1,0 +1,85 @@
+{
+  "schemaVersion": 1,
+  "holderId": 7105,
+  "name": "José Eduardo de Oliveira Figueiredo Dias",
+  "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-7105/declaracoes",
+  "offices": [
+    {
+      "role": "Presidente",
+      "entity": "Entidade das Contas e Financiamentos Políticos",
+      "board": "Entidade das Contas e Financiamentos Políticos",
+      "startDate": "2017-10-03T12:12:00.000Z",
+      "endDate": "2021-10-11T23:00:00.000Z",
+      "natureTypeLabel": "Final",
+      "year": 2024
+    }
+  ],
+  "declarationCount": 1,
+  "mostRecentDeclarationId": 2888,
+  "parliamentary": null,
+  "companies": [
+    {
+      "nif": "503535630",
+      "displayName": "CEDOUA",
+      "canonicalName": "CEDOUA - Centro Estudos de Direito ordenamento Urb. Ambiente",
+      "links": [
+        {
+          "kind": "other_activity",
+          "declarationId": 2888,
+          "ongoing": false,
+          "declaredRole": "Docência \"pro bono\"",
+          "declaredStartDate": "2021-09-14T11:50:00Z",
+          "declaredEndDate": "2022-05-20T11:51:00Z"
+        }
+      ],
+      "tier": "C",
+      "exposure": {
+        "contractCount": 3,
+        "totalValueEUR": 191750,
+        "ajusteDiretoCount": 3,
+        "ajusteDiretoValueEUR": 191750,
+        "distinctBuyers": 3,
+        "firstYear": 2019,
+        "lastYear": 2026
+      }
+    },
+    {
+      "nif": "513916296",
+      "displayName": "Malta & Figueiredo Dias, Ldª",
+      "links": [
+        {
+          "kind": "shareholding",
+          "declarationId": 2888,
+          "ongoing": true,
+          "declaredSharePercent": 0.5,
+          "declaredSocialValueEUR": 2000000
+        }
+      ],
+      "tier": "A",
+      "exposure": null
+    },
+    {
+      "nif": "600014193",
+      "displayName": "Tribunal Constitucional",
+      "canonicalName": "Tribunal Constitucional",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 2888,
+          "ongoing": false,
+          "declaredRole": "Juiz-Conselheiro",
+          "declaredStartDate": "2021-10-11T23:00:00Z",
+          "declaredEndDate": "2030-10-10T23:00:00Z"
+        }
+      ],
+      "tier": "C",
+      "exposure": null
+    }
+  ],
+  "selfContracting": null,
+  "totals": {
+    "linkedCompanies": 3,
+    "companiesWithContracts": 1,
+    "totalExposureEUR": 191750
+  }
+}

@@ -1,0 +1,104 @@
+{
+  "schemaVersion": 1,
+  "nif": "502085592",
+  "canonicalName": "BANCO EFISA SA",
+  "declaredNames": [
+    "Banco Efisa"
+  ],
+  "country": {
+    "name": "Portugal",
+    "code": "PT"
+  },
+  "lifetime": {
+    "totalContracts": 9,
+    "supplierCount": 9,
+    "supplierTotalEUR": 158325,
+    "buyerCount": 0,
+    "buyerTotalEUR": 0
+  },
+  "politicians": [
+    {
+      "holderId": 3693,
+      "name": "Filipe Carlos Mendes de Sousa",
+      "tier": "B",
+      "kinds": [
+        "activity"
+      ],
+      "roles": [
+        "Vice Presidente Conselho Administração"
+      ],
+      "ongoing": false,
+      "exposure": {
+        "contractCount": 1,
+        "totalValueEUR": 12500,
+        "ajusteDiretoCount": 1,
+        "ajusteDiretoValueEUR": 12500,
+        "distinctBuyers": 1,
+        "firstYear": 2012,
+        "lastYear": 2012
+      }
+    }
+  ],
+  "activity": {
+    "perYear": [
+      {
+        "year": 2012,
+        "supplier": {
+          "count": 1,
+          "valueEUR": 12500
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
+      }
+    ],
+    "byProcedureType": {
+      "Ajuste Direto Regime Geral": {
+        "count": 1,
+        "valueEUR": 12500
+      }
+    },
+    "supplierTop": [
+      {
+        "id": 548457,
+        "date": "2012-07-24",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 12500,
+        "otherPartyNif": "504598686",
+        "otherPartyName": "EP Estradas de Portugal, S.A.",
+        "object": "ASSESSORIA ECONÓMICO-FINANCEIRA CONCESSÃO TÚNEL DO MARÃO"
+      }
+    ],
+    "buyerTop": [],
+    "competitorTop": [],
+    "supplierNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "buyerNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "amendments": {
+      "amendedContractCount": 0,
+      "amendmentDeltaEUR": 0
+    },
+    "discounts": {
+      "withAnuncioCount": 0,
+      "meanDiscountPct": null
+    },
+    "distinctBuyers": 1,
+    "distinctSuppliers": 0,
+    "topBuyers": [
+      {
+        "nif": "504598686",
+        "name": "EP Estradas de Portugal, S.A.",
+        "count": 1,
+        "valueEUR": 12500
+      }
+    ],
+    "topSuppliers": []
+  }
+}

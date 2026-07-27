@@ -1,0 +1,158 @@
+{
+  "schemaVersion": 1,
+  "nif": "511057822",
+  "canonicalName": "EuroAtlanticAirways - Transportes Aéreos, S.A.",
+  "declaredNames": [
+    "euroAtlantic airways Transportes Aereos SA"
+  ],
+  "country": {
+    "name": "Portugal",
+    "code": "PT"
+  },
+  "lifetime": {
+    "totalContracts": 5,
+    "supplierCount": 5,
+    "supplierTotalEUR": 1652428.25,
+    "buyerCount": 0,
+    "buyerTotalEUR": 0
+  },
+  "politicians": [
+    {
+      "holderId": 9883,
+      "name": "Eugénio de Campos Ferreira Fernandes",
+      "tier": "B",
+      "kinds": [
+        "activity"
+      ],
+      "roles": [
+        "Administrador"
+      ],
+      "ongoing": false,
+      "exposure": {
+        "contractCount": 5,
+        "totalValueEUR": 1652428.25,
+        "ajusteDiretoCount": 5,
+        "ajusteDiretoValueEUR": 1652428.25,
+        "distinctBuyers": 2,
+        "firstYear": 2019,
+        "lastYear": 2023
+      }
+    }
+  ],
+  "activity": {
+    "perYear": [
+      {
+        "year": 2019,
+        "supplier": {
+          "count": 4,
+          "valueEUR": 792428.25
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
+      },
+      {
+        "year": 2023,
+        "supplier": {
+          "count": 1,
+          "valueEUR": 860000
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
+      }
+    ],
+    "byProcedureType": {
+      "Ajuste Direto Regime Geral": {
+        "count": 5,
+        "valueEUR": 1652428.25
+      }
+    },
+    "supplierTop": [
+      {
+        "id": 9809805,
+        "date": "2023-02-10",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 860000,
+        "otherPartyNif": "600082490",
+        "otherPartyName": "Autoridade Nacional de Emergência e Proteção Civil",
+        "object": "Aquisição dos serviços consubstanciados na viagem, por via aérea, da Força Operacional Conjunta disponibilizada por Portugal para apoio no c"
+      },
+      {
+        "id": 5534700,
+        "date": "2019-04-16",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 210761.59,
+        "otherPartyNif": "501356126",
+        "otherPartyName": "Instituto Nacional de Emergência Médica, I. P.",
+        "object": "Transporte de pessoas e bens"
+      },
+      {
+        "id": 5430548,
+        "date": "2019-03-29",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 210000,
+        "otherPartyNif": "600082490",
+        "otherPartyName": "Autoridade Nacional de Protecção Civil",
+        "object": "Aquisição de serviços para frete de aeronave no âmbito da Missão de apoio a Moçambique na sequência da passagem do ciclone IDAI para transpo"
+      },
+      {
+        "id": 5423499,
+        "date": "2019-03-21",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 205000,
+        "otherPartyNif": "600082490",
+        "otherPartyName": "Autoridade Nacional de Protecção Civil",
+        "object": "Aquisição de serviços para frete de aeronave no âmbito da Missão de apoio a Moçambique na sequência da passagem do ciclone IDAI"
+      },
+      {
+        "id": 5410750,
+        "date": "2019-03-22",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 166666.66,
+        "otherPartyNif": "600082490",
+        "otherPartyName": "Autoridade Nacional de Protecção Civil",
+        "object": "Aluguer de meio aéreo, no âmbito da Missão Moçambique"
+      }
+    ],
+    "buyerTop": [],
+    "competitorTop": [],
+    "supplierNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "buyerNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "amendments": {
+      "amendedContractCount": 0,
+      "amendmentDeltaEUR": 0
+    },
+    "discounts": {
+      "withAnuncioCount": 0,
+      "meanDiscountPct": null
+    },
+    "distinctBuyers": 2,
+    "distinctSuppliers": 0,
+    "topBuyers": [
+      {
+        "nif": "600082490",
+        "name": "Autoridade Nacional de Protecção Civil",
+        "count": 4,
+        "valueEUR": 1441666.66
+      },
+      {
+        "nif": "501356126",
+        "name": "Instituto Nacional de Emergência Médica, I. P.",
+        "count": 1,
+        "valueEUR": 210761.59
+      }
+    ],
+    "topSuppliers": []
+  }
+}

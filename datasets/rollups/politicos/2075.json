@@ -1,0 +1,74 @@
+{
+  "schemaVersion": 1,
+  "holderId": 2075,
+  "name": "Frederico da Costa Martins",
+  "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-2075/declaracoes",
+  "offices": [
+    {
+      "role": "Vereador",
+      "entity": "Câmara Municipal de Vale de Cambra",
+      "board": "Câmara Municipal",
+      "startDate": "2021-10-15T23:00:00.000Z",
+      "endDate": "2025-11-02T00:00:00.000Z",
+      "natureTypeLabel": "Cessação",
+      "year": 2025
+    }
+  ],
+  "declarationCount": 1,
+  "mostRecentDeclarationId": 7963,
+  "parliamentary": null,
+  "companies": [
+    {
+      "nif": "516364014",
+      "displayName": "Domusvalle, Lda",
+      "canonicalName": "DOMUSVALLE, LDA",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 7963,
+          "ongoing": true,
+          "declaredRole": "Sócio-gerente",
+          "declaredStartDate": "2021-03-04T18:21:00Z"
+        },
+        {
+          "kind": "shareholding",
+          "declarationId": 7963,
+          "ongoing": true,
+          "declaredSharePercent": 0.64,
+          "declaredSocialValueEUR": 320000
+        }
+      ],
+      "tier": "A",
+      "exposure": {
+        "contractCount": 2,
+        "totalValueEUR": 41825,
+        "ajusteDiretoCount": 1,
+        "ajusteDiretoValueEUR": 19325,
+        "distinctBuyers": 2,
+        "firstYear": 2023,
+        "lastYear": 2025
+      }
+    },
+    {
+      "nif": "203128478",
+      "displayName": "Frederico da Costa Martins ENI",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 7963,
+          "ongoing": true,
+          "declaredRole": "Eng. Civil",
+          "declaredStartDate": "1999-08-31T23:00:00Z"
+        }
+      ],
+      "tier": "C",
+      "exposure": null
+    }
+  ],
+  "selfContracting": null,
+  "totals": {
+    "linkedCompanies": 2,
+    "companiesWithContracts": 1,
+    "totalExposureEUR": 41825
+  }
+}

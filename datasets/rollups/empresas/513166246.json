@@ -1,0 +1,101 @@
+{
+  "schemaVersion": 1,
+  "nif": "513166246",
+  "canonicalName": "Farmácia Central, Notablewisdom-LDA",
+  "declaredNames": [
+    "Notablewisdom, lda"
+  ],
+  "country": {
+    "name": "Portugal",
+    "code": "PT"
+  },
+  "lifetime": {
+    "totalContracts": 1,
+    "supplierCount": 1,
+    "supplierTotalEUR": 399.99,
+    "buyerCount": 0,
+    "buyerTotalEUR": 0
+  },
+  "politicians": [
+    {
+      "holderId": 10334,
+      "name": "Ricardo Manuel Veia Calé",
+      "tier": "A",
+      "kinds": [
+        "shareholding"
+      ],
+      "roles": [],
+      "ongoing": true,
+      "exposure": {
+        "contractCount": 1,
+        "totalValueEUR": 399.99,
+        "ajusteDiretoCount": 0,
+        "ajusteDiretoValueEUR": 0,
+        "distinctBuyers": 1,
+        "firstYear": null,
+        "lastYear": null
+      }
+    }
+  ],
+  "activity": {
+    "perYear": [
+      {
+        "year": 2020,
+        "supplier": {
+          "count": 1,
+          "valueEUR": 399.99
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
+      }
+    ],
+    "byProcedureType": {
+      "Ajuste direto simplificado": {
+        "count": 1,
+        "valueEUR": 399.99
+      }
+    },
+    "supplierTop": [
+      {
+        "id": 6552266,
+        "procedureType": "Ajuste direto simplificado",
+        "valueEUR": 399.99,
+        "otherPartyNif": "600083012",
+        "otherPartyName": "Direcção Regional de Cultura do Algarve",
+        "object": "Aquisição de máscaras cirúrgicas e faciais, luvas e kit de proteção facial."
+      }
+    ],
+    "buyerTop": [],
+    "competitorTop": [],
+    "supplierNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "buyerNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "amendments": {
+      "amendedContractCount": 0,
+      "amendmentDeltaEUR": 0
+    },
+    "discounts": {
+      "withAnuncioCount": 0,
+      "meanDiscountPct": null
+    },
+    "distinctBuyers": 1,
+    "distinctSuppliers": 0,
+    "topBuyers": [
+      {
+        "nif": "600083012",
+        "name": "Direcção Regional de Cultura do Algarve",
+        "count": 1,
+        "valueEUR": 399.99
+      }
+    ],
+    "topSuppliers": []
+  }
+}

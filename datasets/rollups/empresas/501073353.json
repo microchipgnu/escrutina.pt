@@ -1,0 +1,103 @@
+{
+  "schemaVersion": 1,
+  "nif": "501073353",
+  "canonicalName": "CASA DO POVO DE VALONGO DO VOUGA",
+  "declaredNames": [
+    "Casa do Povo de Valongo do Vouga"
+  ],
+  "country": {
+    "name": "Portugal",
+    "code": "PT"
+  },
+  "lifetime": {
+    "totalContracts": 1,
+    "supplierCount": 1,
+    "supplierTotalEUR": 10.24,
+    "buyerCount": 0,
+    "buyerTotalEUR": 0
+  },
+  "politicians": [
+    {
+      "holderId": 9830,
+      "name": "Daniela Alexandra Pereira Herculano",
+      "tier": "B",
+      "kinds": [
+        "activity"
+      ],
+      "roles": [
+        "1ª Vogal do Conselho Fiscal"
+      ],
+      "ongoing": false,
+      "exposure": {
+        "contractCount": 1,
+        "totalValueEUR": 10.24,
+        "ajusteDiretoCount": 0,
+        "ajusteDiretoValueEUR": 0,
+        "distinctBuyers": 1,
+        "firstYear": null,
+        "lastYear": null
+      }
+    }
+  ],
+  "activity": {
+    "perYear": [
+      {
+        "year": 2020,
+        "supplier": {
+          "count": 1,
+          "valueEUR": 10.24
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
+      }
+    ],
+    "byProcedureType": {
+      "Ajuste direto simplificado": {
+        "count": 1,
+        "valueEUR": 10.24
+      }
+    },
+    "supplierTop": [
+      {
+        "id": 6795519,
+        "procedureType": "Ajuste direto simplificado",
+        "valueEUR": 10.24,
+        "otherPartyNif": "600078051",
+        "otherPartyName": "Agrupamento de Escolas de Valongo do Vouga, Águeda",
+        "object": "Aquisição de luvas"
+      }
+    ],
+    "buyerTop": [],
+    "competitorTop": [],
+    "supplierNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "buyerNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "amendments": {
+      "amendedContractCount": 0,
+      "amendmentDeltaEUR": 0
+    },
+    "discounts": {
+      "withAnuncioCount": 0,
+      "meanDiscountPct": null
+    },
+    "distinctBuyers": 1,
+    "distinctSuppliers": 0,
+    "topBuyers": [
+      {
+        "nif": "600078051",
+        "name": "Agrupamento de Escolas de Valongo do Vouga, Águeda",
+        "count": 1,
+        "valueEUR": 10.24
+      }
+    ],
+    "topSuppliers": []
+  }
+}

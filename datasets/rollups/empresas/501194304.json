@@ -1,0 +1,118 @@
+{
+  "schemaVersion": 1,
+  "nif": "501194304",
+  "canonicalName": "Santa Casa de Misericórdia de Vidigueira",
+  "declaredNames": [
+    "Santa Casa Misericordia Vidigueira"
+  ],
+  "country": {
+    "name": "Portugal",
+    "code": "PT"
+  },
+  "lifetime": {
+    "totalContracts": 2,
+    "supplierCount": 0,
+    "supplierTotalEUR": 0,
+    "buyerCount": 2,
+    "buyerTotalEUR": 53358.13
+  },
+  "politicians": [
+    {
+      "holderId": 7004,
+      "name": "António Ricardo Bico Rosa Mendes",
+      "tier": "C",
+      "kinds": [
+        "activity"
+      ],
+      "roles": [
+        "Vice Provedor"
+      ],
+      "ongoing": true,
+      "exposure": null
+    }
+  ],
+  "activity": {
+    "perYear": [
+      {
+        "year": 2013,
+        "supplier": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "buyer": {
+          "count": 1,
+          "valueEUR": 19918.69
+        },
+        "competitorCount": 0
+      },
+      {
+        "year": 2023,
+        "supplier": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "buyer": {
+          "count": 1,
+          "valueEUR": 33439.44
+        },
+        "competitorCount": 0
+      }
+    ],
+    "byProcedureType": {},
+    "supplierTop": [],
+    "buyerTop": [
+      {
+        "id": 10411552,
+        "date": "2023-09-11",
+        "procedureType": "Consulta Prévia",
+        "valueEUR": 33439.44,
+        "otherPartyNif": "509373747",
+        "otherPartyName": "Boutigest-Mobilidade Automóvel,SA",
+        "object": "AQUISIÇÃO DE VIATURAS ELÉCTRICA PARA SERVIÇO DE APOIO DOMICILIÁRIO"
+      },
+      {
+        "id": 800012,
+        "date": "2013-04-15",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 19918.69,
+        "otherPartyNif": "503252484",
+        "otherPartyName": "Garrido & Camacho Lda",
+        "object": "Aquisição de Viatura de 9 Lugares para transporte de crianças"
+      }
+    ],
+    "competitorTop": [],
+    "supplierNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "buyerNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "amendments": {
+      "amendedContractCount": 0,
+      "amendmentDeltaEUR": 0
+    },
+    "discounts": {
+      "withAnuncioCount": 0,
+      "meanDiscountPct": null
+    },
+    "distinctBuyers": 0,
+    "distinctSuppliers": 2,
+    "topBuyers": [],
+    "topSuppliers": [
+      {
+        "nif": "509373747",
+        "name": "Boutigest-Mobilidade Automóvel,SA",
+        "count": 1,
+        "valueEUR": 33439.44
+      },
+      {
+        "nif": "503252484",
+        "name": "Garrido & Camacho Lda",
+        "count": 1,
+        "valueEUR": 19918.69
+      }
+    ]
+  }
+}

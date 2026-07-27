@@ -1,0 +1,100 @@
+{
+  "schemaVersion": 1,
+  "nif": "512039240",
+  "canonicalName": "Freguesia de Ginetes",
+  "declaredNames": [
+    "Junta de Freguesia de Ginetes"
+  ],
+  "country": {
+    "name": "Portugal",
+    "code": "PT"
+  },
+  "lifetime": {
+    "totalContracts": 2,
+    "supplierCount": 0,
+    "supplierTotalEUR": 0,
+    "buyerCount": 2,
+    "buyerTotalEUR": 41274.62
+  },
+  "politicians": [
+    {
+      "holderId": 3754,
+      "name": "Paulo César Araújo Pavão",
+      "tier": "B",
+      "kinds": [
+        "activity"
+      ],
+      "roles": [
+        "Presidente"
+      ],
+      "ongoing": false,
+      "exposure": null
+    }
+  ],
+  "activity": {
+    "perYear": [
+      {
+        "year": 2015,
+        "supplier": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "buyer": {
+          "count": 2,
+          "valueEUR": 41274.62
+        },
+        "competitorCount": 0
+      }
+    ],
+    "byProcedureType": {},
+    "supplierTop": [],
+    "buyerTop": [
+      {
+        "id": 1507965,
+        "date": "2015-03-19",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 20787.71,
+        "otherPartyNif": "512006237",
+        "otherPartyName": "montalverne e ca, sa",
+        "object": "34000000-7 - equipamento e produtos auxiliares de transporte"
+      },
+      {
+        "id": 1507566,
+        "date": "2015-03-20",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 20486.91,
+        "otherPartyNif": "512006237",
+        "otherPartyName": "Mont'Alverne & C.ª, S.A.",
+        "object": "34000000-7 - Equipamento e produtos auxiliares de transporte"
+      }
+    ],
+    "competitorTop": [],
+    "supplierNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "buyerNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "amendments": {
+      "amendedContractCount": 0,
+      "amendmentDeltaEUR": 0
+    },
+    "discounts": {
+      "withAnuncioCount": 0,
+      "meanDiscountPct": null
+    },
+    "distinctBuyers": 0,
+    "distinctSuppliers": 1,
+    "topBuyers": [],
+    "topSuppliers": [
+      {
+        "nif": "512006237",
+        "name": "Mont'Alverne & C.ª, S.A.",
+        "count": 2,
+        "valueEUR": 41274.62
+      }
+    ]
+  }
+}

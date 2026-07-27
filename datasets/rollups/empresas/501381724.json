@@ -1,0 +1,359 @@
+{
+  "schemaVersion": 1,
+  "nif": "501381724",
+  "canonicalName": "Santa Casa da Misericórdia de Alegrete",
+  "declaredNames": [
+    "Santa Casa da Misericordia de Alegrete"
+  ],
+  "country": {
+    "name": "Portugal",
+    "code": "PT"
+  },
+  "lifetime": {
+    "totalContracts": 14,
+    "supplierCount": 8,
+    "supplierTotalEUR": 75082.69,
+    "buyerCount": 6,
+    "buyerTotalEUR": 128869.19
+  },
+  "politicians": [
+    {
+      "holderId": 10426,
+      "name": "António José Morais Pombo",
+      "tier": "C",
+      "kinds": [
+        "activity"
+      ],
+      "roles": [
+        "Tesoureiro"
+      ],
+      "ongoing": true,
+      "exposure": {
+        "contractCount": 8,
+        "totalValueEUR": 75082.69,
+        "ajusteDiretoCount": 5,
+        "ajusteDiretoValueEUR": 38326.63,
+        "distinctBuyers": 1,
+        "firstYear": 2013,
+        "lastYear": 2021
+      }
+    }
+  ],
+  "activity": {
+    "perYear": [
+      {
+        "year": 2012,
+        "supplier": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "buyer": {
+          "count": 1,
+          "valueEUR": 13311.44
+        },
+        "competitorCount": 0
+      },
+      {
+        "year": 2013,
+        "supplier": {
+          "count": 2,
+          "valueEUR": 15612.35
+        },
+        "buyer": {
+          "count": 1,
+          "valueEUR": 9160
+        },
+        "competitorCount": 0
+      },
+      {
+        "year": 2016,
+        "supplier": {
+          "count": 1,
+          "valueEUR": 6130
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
+      },
+      {
+        "year": 2018,
+        "supplier": {
+          "count": 2,
+          "valueEUR": 16584.28
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
+      },
+      {
+        "year": 2019,
+        "supplier": {
+          "count": 1,
+          "valueEUR": 10016.94
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 3
+      },
+      {
+        "year": 2020,
+        "supplier": {
+          "count": 1,
+          "valueEUR": 14320.78
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 3
+      },
+      {
+        "year": 2021,
+        "supplier": {
+          "count": 1,
+          "valueEUR": 12418.34
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 2
+      }
+    ],
+    "byProcedureType": {
+      "Ajuste Direto Regime Geral": {
+        "count": 5,
+        "valueEUR": 38326.63
+      },
+      "Concurso público": {
+        "count": 3,
+        "valueEUR": 36756.06
+      }
+    },
+    "supplierTop": [
+      {
+        "id": 7250411,
+        "date": "2020-10-14",
+        "procedureType": "Concurso público",
+        "valueEUR": 14320.78,
+        "discountPct": 0.9342,
+        "otherPartyNif": "501143718",
+        "otherPartyName": "Município de Portalegre",
+        "object": "Aquisição de serviços de confeção, fornecimento e transporte de refeições"
+      },
+      {
+        "id": 7886566,
+        "date": "2021-09-24",
+        "procedureType": "Concurso público",
+        "valueEUR": 12418.34,
+        "discountPct": 0.9436,
+        "otherPartyNif": "501143718",
+        "otherPartyName": "Município de Portalegre",
+        "object": "Aquisição de serviços de confeção, fornecimento e transporte de refeições para estabelecimentos de educação pré-escolar e 1ºciclo, ano letiv"
+      },
+      {
+        "id": 5084904,
+        "date": "2018-11-20",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 11414.28,
+        "otherPartyNif": "501143718",
+        "otherPartyName": "Município de Portalegre",
+        "object": "Aquisição de serviços de confeção fornecimento e transporte de refeições para estabelecimentos de educação pré-escolar e 1. ciclo para o ano"
+      },
+      {
+        "id": 6011645,
+        "date": "2019-10-22",
+        "procedureType": "Concurso público",
+        "valueEUR": 10016.94,
+        "discountPct": 0.9496,
+        "otherPartyNif": "501143718",
+        "otherPartyName": "Município de Portalegre",
+        "object": "Aquisição de serviços de confeção, fornecimento e transporte de refeições a estabelecimentos de educação pré-escolar e 1º ciclo, para o ano "
+      },
+      {
+        "id": 719426,
+        "date": "2013-03-18",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 8362.76,
+        "otherPartyNif": "501143718",
+        "otherPartyName": "Município de Portalegre",
+        "object": "fornecimento de refeições"
+      },
+      {
+        "id": 979758,
+        "date": "2013-12-13",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 7249.59,
+        "otherPartyNif": "501143718",
+        "otherPartyName": "Município de Portalegre",
+        "object": "Aquisição de diverso mobiliário e material escolar para o funcionamento do JI de Alegrete"
+      },
+      {
+        "id": 2178697,
+        "date": "2016-04-27",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 6130,
+        "otherPartyNif": "501143718",
+        "otherPartyName": "Município de Portalegre",
+        "object": "Fornecimento de refeições à JI e EB1 de Alegrete e Vale de Cavalos"
+      },
+      {
+        "id": 4749852,
+        "date": "2018-06-18",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 5170,
+        "otherPartyNif": "501143718",
+        "otherPartyName": "Município de Portalegre",
+        "object": "Fornecimento de refeições à EB de Alegrete"
+      }
+    ],
+    "buyerTop": [
+      {
+        "id": 614242,
+        "date": "2012-11-08",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 13311.44,
+        "otherPartyNif": "502946679",
+        "otherPartyName": "Competir - Formação e Serviços, S.A.",
+        "object": "1 – O presente caderno de encargos tem por objeto a aquisição de serviços de formação profissional de formações modulares certificadas de ní"
+      },
+      {
+        "id": 992069,
+        "date": "2013-11-13",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 9160,
+        "otherPartyNif": "507583515",
+        "otherPartyName": "Silvestre Tavares Unipessoal, Lda",
+        "object": "O fornecimento deste contrato compreende a abertura e colocação de uma porta, execução de 48m2 de alvenarias, execução de 96m2 de rebocos, c"
+      }
+    ],
+    "competitorTop": [
+      {
+        "id": 7272327,
+        "date": "2020-10-22",
+        "procedureType": "Concurso público",
+        "valueEUR": 50019.51,
+        "discountPct": 0.77,
+        "otherPartyNif": "501143718",
+        "otherPartyName": "Município de Portalegre",
+        "object": "Aquisição de serviços de confeção, fornecimento e transporte de refeições"
+      },
+      {
+        "id": 7886585,
+        "date": "2021-09-24",
+        "procedureType": "Concurso público",
+        "valueEUR": 46673.78,
+        "discountPct": 0.7881,
+        "otherPartyNif": "501143718",
+        "otherPartyName": "Município de Portalegre",
+        "object": "Aquisição de serviços de confeção, fornecimento e transporte de refeições para estabelecimentos de educação pré-escolar e 1ºciclo, ano letiv"
+      },
+      {
+        "id": 6011687,
+        "date": "2019-10-22",
+        "procedureType": "Concurso público",
+        "valueEUR": 46439.83,
+        "discountPct": 0.7664,
+        "otherPartyNif": "501143718",
+        "otherPartyName": "Município de Portalegre",
+        "object": "Aquisição de serviços de confeção, fornecimento e transporte de refeições a estabelecimentos de educação pré-escolar e 1º ciclo, para o ano "
+      },
+      {
+        "id": 7886597,
+        "date": "2021-09-24",
+        "procedureType": "Concurso público",
+        "valueEUR": 38458.21,
+        "discountPct": 0.8254,
+        "otherPartyNif": "501143718",
+        "otherPartyName": "Município de Portalegre",
+        "object": "Aquisição de serviços de confeção, fornecimento e transporte de refeições para estabelecimentos de educação pré-escolar e 1ºciclo, ano letiv"
+      },
+      {
+        "id": 7250488,
+        "date": "2020-10-12",
+        "procedureType": "Concurso público",
+        "valueEUR": 37426.41,
+        "discountPct": 0.8279,
+        "otherPartyNif": "501143718",
+        "otherPartyName": "Município de Portalegre",
+        "object": "Aquisição de serviços de confeção, fornecimento e transporte de refeições"
+      },
+      {
+        "id": 6011711,
+        "date": "2019-10-22",
+        "procedureType": "Concurso público",
+        "valueEUR": 32850.98,
+        "discountPct": 0.8348,
+        "otherPartyNif": "501143718",
+        "otherPartyName": "Município de Portalegre",
+        "object": "Aquisição de serviços de confeção, fornecimento e transporte de refeições a estabelecimentos de educação pré-escolar e 1º ciclo, para o ano "
+      },
+      {
+        "id": 7250369,
+        "date": "2020-10-12",
+        "procedureType": "Concurso público",
+        "valueEUR": 28096.08,
+        "discountPct": 0.8708,
+        "otherPartyNif": "501143718",
+        "otherPartyName": "Município de Portalegre",
+        "object": "Aquisição de serviços de confeção, fornecimento e transporte de refeições"
+      },
+      {
+        "id": 6002053,
+        "date": "2019-10-22",
+        "procedureType": "Concurso público",
+        "valueEUR": 22807.53,
+        "discountPct": 0.8853,
+        "otherPartyNif": "501143718",
+        "otherPartyName": "Município de Portalegre",
+        "object": "Aquisição de serviços de confeção, fornecimento e transporte de refeições a estabelecimentos de educação pré-escolar e 1º ciclo, para o ano "
+      }
+    ],
+    "supplierNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "buyerNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "amendments": {
+      "amendedContractCount": 0,
+      "amendmentDeltaEUR": 0
+    },
+    "discounts": {
+      "withAnuncioCount": 3,
+      "meanDiscountPct": 0.9425
+    },
+    "distinctBuyers": 1,
+    "distinctSuppliers": 2,
+    "topBuyers": [
+      {
+        "nif": "501143718",
+        "name": "Município de Portalegre",
+        "count": 8,
+        "valueEUR": 75082.69
+      }
+    ],
+    "topSuppliers": [
+      {
+        "nif": "502946679",
+        "name": "Competir - Formação e Serviços, S.A.",
+        "count": 1,
+        "valueEUR": 13311.44
+      },
+      {
+        "nif": "507583515",
+        "name": "Silvestre Tavares Unipessoal, Lda",
+        "count": 1,
+        "valueEUR": 9160
+      }
+    ]
+  }
+}

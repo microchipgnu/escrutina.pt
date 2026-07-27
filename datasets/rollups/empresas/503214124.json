@@ -1,0 +1,153 @@
+{
+  "schemaVersion": 1,
+  "nif": "503214124",
+  "canonicalName": "Confraria Gastronómica do Alentejo",
+  "declaredNames": [
+    "Confraria Gastronómica do Alentejo"
+  ],
+  "country": {
+    "name": "Portugal",
+    "code": "PT"
+  },
+  "lifetime": {
+    "totalContracts": 3,
+    "supplierCount": 3,
+    "supplierTotalEUR": 123450,
+    "buyerCount": 0,
+    "buyerTotalEUR": 0
+  },
+  "politicians": [
+    {
+      "holderId": 5246,
+      "name": "Sónia Cristina Silva dos Ramos",
+      "tier": "C",
+      "kinds": [
+        "activity"
+      ],
+      "roles": [
+        "Confrade"
+      ],
+      "ongoing": true,
+      "exposure": {
+        "contractCount": 2,
+        "totalValueEUR": 102450,
+        "ajusteDiretoCount": 2,
+        "ajusteDiretoValueEUR": 102450,
+        "distinctBuyers": 2,
+        "firstYear": 2012,
+        "lastYear": 2016
+      }
+    }
+  ],
+  "activity": {
+    "perYear": [
+      {
+        "year": 2012,
+        "supplier": {
+          "count": 1,
+          "valueEUR": 74900
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
+      },
+      {
+        "year": 2015,
+        "supplier": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 1
+      },
+      {
+        "year": 2016,
+        "supplier": {
+          "count": 1,
+          "valueEUR": 27550
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
+      }
+    ],
+    "byProcedureType": {
+      "Ajuste Direto Regime Geral": {
+        "count": 2,
+        "valueEUR": 102450
+      }
+    },
+    "supplierTop": [
+      {
+        "id": 458942,
+        "date": "2012-02-01",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 74900,
+        "otherPartyNif": "508817897",
+        "otherPartyName": "Turismo do Alentejo, E.R.T.",
+        "object": "Ajuste directo nº 26, com convite a um interessado para Elaboração de Carta Gastronómica do Alentejo - Desenvolvimento do Produto Gatronomia"
+      },
+      {
+        "id": 2274458,
+        "date": "2016-05-17",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 27550,
+        "otherPartyNif": "502605367",
+        "otherPartyName": "Terras Dentro Associação para o Desenvolvimento Integrado",
+        "object": "O objeto do contrato compreende a elaboração de um diagnóstico da fileira do pão\n1.A execução da prestação de serviços deverá ter em conta a"
+      }
+    ],
+    "buyerTop": [],
+    "competitorTop": [
+      {
+        "id": 1533063,
+        "date": "2015-06-30",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 13900,
+        "otherPartyNif": "600075826",
+        "otherPartyName": "Comissão de Coordenação e Desenvolvimento Regional do Alentejo",
+        "object": "Aquisição de Serviços para Caderno de Doçaria Conventual"
+      }
+    ],
+    "supplierNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "buyerNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "amendments": {
+      "amendedContractCount": 0,
+      "amendmentDeltaEUR": 0
+    },
+    "discounts": {
+      "withAnuncioCount": 0,
+      "meanDiscountPct": null
+    },
+    "distinctBuyers": 2,
+    "distinctSuppliers": 0,
+    "topBuyers": [
+      {
+        "nif": "508817897",
+        "name": "Turismo do Alentejo, E.R.T.",
+        "count": 1,
+        "valueEUR": 74900
+      },
+      {
+        "nif": "502605367",
+        "name": "Terras Dentro Associação para o Desenvolvimento Integrado",
+        "count": 1,
+        "valueEUR": 27550
+      }
+    ],
+    "topSuppliers": []
+  }
+}

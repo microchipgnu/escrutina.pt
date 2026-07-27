@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "holderId": 1075,
+  "name": "Pedro Tiago Teixeira Saleiro Maranhão",
+  "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-1075/declaracoes",
+  "offices": [
+    {
+      "role": "Chefe de Gabinete",
+      "entity": "Gabinete da Secretária de Estado do Orçamento",
+      "board": "Chefe de Gabinete",
+      "startDate": "2022-03-30T11:12:00.000Z",
+      "endDate": "2024-04-01T12:59:00.000Z",
+      "natureTypeLabel": "Cessação",
+      "year": 2025
+    }
+  ],
+  "declarationCount": 1,
+  "mostRecentDeclarationId": 4989,
+  "parliamentary": null,
+  "companies": [
+    {
+      "nif": "505305500",
+      "displayName": "Segurança Social",
+      "canonicalName": "Instituto da Segurança Social, IP",
+      "links": [
+        {
+          "kind": "support",
+          "declarationId": 4989,
+          "ongoing": false,
+          "declaredRole": "Subsídio de Desemprego",
+          "declaredStartDate": "2024-08-01T13:42:00Z",
+          "declaredEndDate": "2025-01-05T14:44:00Z"
+        }
+      ],
+      "tier": "C",
+      "exposure": {
+        "contractCount": 4,
+        "totalValueEUR": 90214.54,
+        "ajusteDiretoCount": 4,
+        "ajusteDiretoValueEUR": 90214.54,
+        "distinctBuyers": 1,
+        "firstYear": 2020,
+        "lastYear": 2024
+      }
+    },
+    {
+      "nif": "505592940",
+      "displayName": "Município de Melgaço",
+      "canonicalName": "Município de Melgaço",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 4989,
+          "ongoing": true,
+          "declaredRole": "Técnico Superior (jurista)",
+          "declaredStartDate": "2025-01-06T00:00:00Z"
+        }
+      ],
+      "tier": "C",
+      "exposure": null
+    }
+  ],
+  "selfContracting": null,
+  "totals": {
+    "linkedCompanies": 2,
+    "companiesWithContracts": 1,
+    "totalExposureEUR": 90214.54
+  }
+}

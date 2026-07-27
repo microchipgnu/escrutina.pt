@@ -1,0 +1,304 @@
+---
+import Base from "../../layouts/Base.astro";
+import Badge from "../../components/Badge.astro";
+import HashPill from "../../components/HashPill.astro";
+import StatPanel from "../../components/StatPanel.astro";
+import Tabs from "../../components/Tabs.astro";
+import TableSort from "../../components/TableSort.astro";
+import {
+  getSearchIndex,
+  getPoliticoRollup,
+  getFindingsForPolitico,
+  formatEUR,
+  formatDate,
+} from "../../lib/data";
+import {
+  tierVariant,
+  linkKindLabel,
+  formatCompactEUR,
+  formatCount,
+} from "../../lib/ui";
+
+export async function getStaticPaths() {
+  const idx = getSearchIndex();
+  if (!idx) return [];
+  return idx.p.map(([holderId]) => ({
+    params: { holderId: String(holderId) },
+  }));
+}
+
+const holderId = Number(Astro.params.holderId);
+const p = getPoliticoRollup(holderId);
+if (!p) throw new Error(`rollup em falta para o titular ${holderId}`);
+
+const findings = getFindingsForPolitico(holderId);
+const companies = (p.companies ?? []) as any[];
+const currentOffice =
+  (p.offices ?? []).find((o: any) => !o.endDate) ?? (p.offices ?? [])[0] ?? null;
+
+const tabs = [
+  { id: "empresas", label: "Empresas declaradas", count: companies.length },
+  ...(p.selfContracting
+    ? [{ id: "nome-proprio", label: "Em nome próprio", count: p.selfContracting.contractCount }]
+    : []),
+  ...(p.parliamentary?.matched
+    ? [{ id: "parlamento", label: "Parlamento" }]
+    : []),
+  ...(findings.length ? [{ id: "casos", label: "Casos", count: findings.length }] : []),
+  { id: "declaracoes", label: "Declarações", count: p.declarationCount },
+];
+
+const description =
+  `${p.name}: ${companies.length} empresa${companies.length === 1 ? "" : "s"} declarada` +
+  `${companies.length === 1 ? "" : "s"}, exposição de ${formatEUR(p.totals?.totalExposureEUR ?? 0)} em contratos públicos.`;
+---
+
+<Base title={p.name} description={description} wide={true}>
+  <a href="/politicos" class="backlink">políticos / {holderId}</a>
+
+  <div style="display:flex; align-items:center; gap:0.75rem; flex-wrap:wrap; margin-bottom:0.5rem;">
+    <Badge variant="info" label="político" />
+    {p.parliamentary?.matched && (
+      <Badge
+        variant="neutral"
+        label={`deputado · ${(p.parliamentary.parties ?? []).join("/")}`}
+      />
+    )}
+  </div>
+  <h1 style="margin-bottom:0.35rem;">{p.name}</h1>
+  {currentOffice && (
+    <p class="muted" style="margin-bottom:0.75rem;">
+      {currentOffice.role}
+      {currentOffice.entity ? ` · ${currentOffice.entity}` : ""}
+    </p>
+  )}
+  {p.eptUrl && (
+    <HashPill
+      value={`titular ${holderId}`}
+      label="declarações na EpT"
+      href={p.eptUrl}
+      external
+      copy={false}
+    />
+  )}
+
+  <StatPanel
+    items={[
+      {
+        label: "Empresas declaradas",
+        value: formatCount(p.totals?.linkedCompanies ?? companies.length),
+        note: `${formatCount(p.totals?.companiesWithContracts ?? 0)} com contratos públicos no corpus`,
+      },
+      {
+        label: "Exposição total",
+        value: formatEUR(p.totals?.totalExposureEUR ?? 0),
+        note: "contratos de empresas declaradas, lado fornecedor, 2012–2026",
+      },
+      {
+        label: "Declarações",
+        value: formatCount(p.declarationCount ?? 0),
+        note: currentOffice
+          ? `cargo mais recente: ${currentOffice.role}`
+          : undefined,
+      },
+    ]}
+  />
+
+  <Tabs tabs={tabs}>
+    <section role="tabpanel" id="empresas" aria-labelledby="tab-empresas">
+      <h3 class="tabs-title">Empresas declaradas</h3>
+      {companies.length === 0 ? (
+        <p class="muted">Sem NIFs de empresas nas declarações decodificadas.</p>
+      ) : (
+        <div class="table-wrap">
+          <table class="data" data-sortable data-page-size="25">
+            <thead>
+              <tr>
+                <th data-sort-key="nome">
+                  <button type="button" class="sort-btn">Empresa</button>
+                </th>
+                <th>NIF</th>
+                <th>Tier</th>
+                <th>Vínculo</th>
+                <th class="num" data-sort-key="contratos" data-sort-num>
+                  <button type="button" class="sort-btn">Contratos</button>
+                </th>
+                <th class="num" data-sort-key="valor" data-sort-num>
+                  <button type="button" class="sort-btn">Valor</button>
+                </th>
+                <th class="num">Anos</th>
+              </tr>
+            </thead>
+            <tbody>
+              {companies.map((c) => (
+                <tr
+                  data-nome={c.displayName ?? c.canonicalName ?? c.nif}
+                  data-contratos={c.exposure?.contractCount ?? 0}
+                  data-valor={c.exposure?.totalValueEUR ?? 0}
+                >
+                  <td>
+                    <a class="cell-main" href={`/empresas/${c.nif}`}>
+                      {c.displayName ?? c.canonicalName ?? c.nif}
+                    </a>
+                    <span class="cell-sub">
+                      {(c.links ?? [])
+                        .map((l: any) =>
+                          [linkKindLabel(l.kind), l.declaredRole]
+                            .filter(Boolean)
+                            .join(": "),
+                        )
+                        .join(" · ")}
+                    </span>
+                  </td>
+                  <td><HashPill value={c.nif} href={`/empresas/${c.nif}`} /></td>
+                  <td>
+                    {c.tier && <Badge variant={tierVariant(c.tier)} label={`tier ${c.tier}`} />}
+                  </td>
+                  <td class="mono tiny">
+                    {(c.links ?? [])
+                      .map((l: any) => {
+                        if (l.kind === "shareholding" && l.declaredSharePercent != null) {
+                          return `${(l.declaredSharePercent * 100).toLocaleString("pt-PT", { maximumFractionDigits: 2 })}%`;
+                        }
+                        return linkKindLabel(l.kind);
+                      })
+                      .filter((v: string, i: number, a: string[]) => a.indexOf(v) === i)
+                      .join(" · ")}
+                  </td>
+                  <td class="num">{c.exposure ? formatCount(c.exposure.contractCount) : "—"}</td>
+                  <td class="num">{c.exposure ? formatCompactEUR(c.exposure.totalValueEUR) : "—"}</td>
+                  <td class="num mono tiny">
+                    {c.exposure?.firstYear
+                      ? c.exposure.firstYear === c.exposure.lastYear
+                        ? c.exposure.firstYear
+                        : `${c.exposure.firstYear}–${c.exposure.lastYear}`
+                      : "—"}
+                  </td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+      )}
+      <p class="tiny muted" style="margin-top:0.75rem;">
+        Vínculos extraídos das declarações EpT do titular. A exposição soma os
+        contratos públicos (lado fornecedor) das empresas declaradas — não
+        implica, por si, qualquer ilegalidade.
+      </p>
+    </section>
+
+    {p.selfContracting && (
+      <section role="tabpanel" id="nome-proprio" aria-labelledby="tab-nome-proprio">
+        <h3 class="tabs-title">Contratos em nome próprio</h3>
+        <StatPanel
+          columns={2}
+          items={[
+            {
+              label: "Contratos",
+              value: formatCount(p.selfContracting.contractCount),
+              note:
+                p.selfContracting.firstYear
+                  ? `${p.selfContracting.firstYear}–${p.selfContracting.lastYear}`
+                  : undefined,
+            },
+            {
+              label: "Valor",
+              value: formatEUR(p.selfContracting.totalValueEUR),
+              note: "adjudicações ao NIF individual do titular",
+            },
+          ]}
+        />
+      </section>
+    )}
+
+    {p.parliamentary?.matched && (
+      <section role="tabpanel" id="parlamento" aria-labelledby="tab-parlamento">
+        <h3 class="tabs-title">Parlamento</h3>
+        <StatPanel
+          items={[
+            {
+              label: "Iniciativas",
+              value: formatCount(p.parliamentary.initiativeCount ?? 0),
+              note: `legislaturas ${(p.parliamentary.legislatures ?? []).join(", ")}`,
+            },
+            {
+              label: "Intervenções",
+              value: formatCount(p.parliamentary.interventionCount ?? 0),
+              note: (p.parliamentary.parties ?? []).join(" / "),
+            },
+            {
+              label: "Comissões",
+              value: formatCount(p.parliamentary.committeeCount ?? 0),
+              note: p.parliamentary.ambiguous
+                ? "correspondência por nome — pode ser ambígua"
+                : "correspondência por nome",
+            },
+          ]}
+        />
+      </section>
+    )}
+
+    {findings.length > 0 && (
+      <section role="tabpanel" id="casos" aria-labelledby="tab-casos">
+        <h3 class="tabs-title">Casos</h3>
+        <div class="feed">
+          {findings.map((f) => (
+            <a class="feed-row" href={`/findings/${f.findingId}`}>
+              <span class="feed-icon" aria-hidden="true">C</span>
+              <span class="feed-main">
+                <span class="feed-title">{f.headline ?? f.title}</span>
+                <span class="feed-meta">
+                  {f.companyNames[0] ?? f.companyNif} ·{" "}
+                  {f.yearRange ? `${f.yearRange[0]}–${f.yearRange[1]}` : "—"}
+                </span>
+              </span>
+              <span class="feed-value">{formatCompactEUR(f.supplierValueEUR)}</span>
+            </a>
+          ))}
+        </div>
+      </section>
+    )}
+
+    <section role="tabpanel" id="declaracoes" aria-labelledby="tab-declaracoes">
+      <h3 class="tabs-title">Declarações</h3>
+      {(p.offices ?? []).length === 0 ? (
+        <p class="muted">Sem cargos registados.</p>
+      ) : (
+        <div class="table-wrap">
+          <table class="data">
+            <thead>
+              <tr>
+                <th>Cargo</th>
+                <th>Entidade</th>
+                <th>Início</th>
+                <th>Fim</th>
+                <th>Natureza</th>
+              </tr>
+            </thead>
+            <tbody>
+              {(p.offices ?? []).map((o: any) => (
+                <tr>
+                  <td><span class="cell-main">{o.role ?? "—"}</span></td>
+                  <td>
+                    <span class="cell-main">{o.entity ?? "—"}</span>
+                    {o.board && <span class="cell-sub">{o.board}</span>}
+                  </td>
+                  <td class="mono tiny">{formatDate(o.startDate)}</td>
+                  <td class="mono tiny">{o.endDate ? formatDate(o.endDate) : "em funções"}</td>
+                  <td class="mono tiny">{o.natureTypeLabel ?? "—"}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+      )}
+      {p.eptUrl && (
+        <p class="tiny muted" style="margin-top:0.75rem;">
+          Fonte: <a href={p.eptUrl} rel="external">registo do titular na Entidade para a Transparência ↗</a>
+        </p>
+      )}
+    </section>
+  </Tabs>
+
+  <TableSort />
+</Base>

@@ -1,0 +1,169 @@
+{
+  "schemaVersion": 1,
+  "nif": "600074471",
+  "canonicalName": "Agrupamento de Escolas «A Lã e a Neve», Covilhã - Castelo Branco (160702)",
+  "declaredNames": [
+    "AE A Lã e a Neve"
+  ],
+  "country": {
+    "name": "Portugal",
+    "code": "PT"
+  },
+  "lifetime": {
+    "totalContracts": 6,
+    "supplierCount": 3,
+    "supplierTotalEUR": 37408.2,
+    "buyerCount": 3,
+    "buyerTotalEUR": 12252.19
+  },
+  "politicians": [
+    {
+      "holderId": 7226,
+      "name": "Ricardo Miguel Correia Leitão Ferreira da Silva",
+      "tier": "B",
+      "kinds": [
+        "activity"
+      ],
+      "roles": [
+        "Diretor do Agrupamento de Escolas"
+      ],
+      "ongoing": false,
+      "exposure": {
+        "contractCount": 1,
+        "totalValueEUR": 14886.6,
+        "ajusteDiretoCount": 1,
+        "ajusteDiretoValueEUR": 14886.6,
+        "distinctBuyers": 1,
+        "firstYear": 2020,
+        "lastYear": 2020
+      }
+    }
+  ],
+  "activity": {
+    "perYear": [
+      {
+        "year": 2018,
+        "supplier": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "buyer": {
+          "count": 1,
+          "valueEUR": 4860
+        },
+        "competitorCount": 0
+      },
+      {
+        "year": 2019,
+        "supplier": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "buyer": {
+          "count": 1,
+          "valueEUR": 3417.99
+        },
+        "competitorCount": 0
+      },
+      {
+        "year": 2020,
+        "supplier": {
+          "count": 1,
+          "valueEUR": 14886.6
+        },
+        "buyer": {
+          "count": 1,
+          "valueEUR": 3974.2
+        },
+        "competitorCount": 0
+      }
+    ],
+    "byProcedureType": {
+      "Ajuste Direto Regime Geral": {
+        "count": 1,
+        "valueEUR": 14886.6
+      }
+    },
+    "supplierTop": [
+      {
+        "id": 6657127,
+        "date": "2020-05-18",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 14886.6,
+        "otherPartyNif": "505330768",
+        "otherPartyName": "Município da Covilhã",
+        "object": "Confeção e distribuição das refeições escolares"
+      }
+    ],
+    "buyerTop": [
+      {
+        "id": 5247030,
+        "date": "2018-01-11",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 4860,
+        "otherPartyNif": "502406020",
+        "otherPartyName": "Parmalat",
+        "object": "Aquisição de leite escolar às Escolas do 1º Ciclo e Jardins de Infância do Agrupamento"
+      },
+      {
+        "id": 6633920,
+        "date": "2020-01-07",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 3974.2,
+        "otherPartyNif": "507072855",
+        "otherPartyName": "Parmalat Portugal - Produtos Alimentares, Lda",
+        "object": "Procedimento concursal - leite escolar"
+      },
+      {
+        "id": 5403392,
+        "date": "2019-01-07",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 3417.99,
+        "otherPartyNif": "507072855",
+        "otherPartyName": "Parmalat",
+        "object": "Aquisição de leite escolar"
+      }
+    ],
+    "competitorTop": [],
+    "supplierNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "buyerNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "amendments": {
+      "amendedContractCount": 0,
+      "amendmentDeltaEUR": 0
+    },
+    "discounts": {
+      "withAnuncioCount": 0,
+      "meanDiscountPct": null
+    },
+    "distinctBuyers": 1,
+    "distinctSuppliers": 2,
+    "topBuyers": [
+      {
+        "nif": "505330768",
+        "name": "Município da Covilhã",
+        "count": 1,
+        "valueEUR": 14886.6
+      }
+    ],
+    "topSuppliers": [
+      {
+        "nif": "507072855",
+        "name": "Parmalat",
+        "count": 2,
+        "valueEUR": 7392.19
+      },
+      {
+        "nif": "502406020",
+        "name": "Parmalat",
+        "count": 1,
+        "valueEUR": 4860
+      }
+    ]
+  }
+}

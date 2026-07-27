@@ -1,0 +1,105 @@
+{
+  "schemaVersion": 1,
+  "nif": "509683908",
+  "canonicalName": "Next Level - Consultoria e Serviços",
+  "declaredNames": [
+    "Next Level - Consultoria e Serviços, Lda"
+  ],
+  "country": {
+    "name": "Portugal",
+    "code": "PT"
+  },
+  "lifetime": {
+    "totalContracts": 1,
+    "supplierCount": 1,
+    "supplierTotalEUR": 9800,
+    "buyerCount": 0,
+    "buyerTotalEUR": 0
+  },
+  "politicians": [
+    {
+      "holderId": 8758,
+      "name": "Rodrigo Maria Santos de Mello Gonçalves",
+      "tier": "A",
+      "kinds": [
+        "activity",
+        "shareholding"
+      ],
+      "roles": [
+        "Gerente"
+      ],
+      "ongoing": true,
+      "exposure": {
+        "contractCount": 1,
+        "totalValueEUR": 9800,
+        "ajusteDiretoCount": 1,
+        "ajusteDiretoValueEUR": 9800,
+        "distinctBuyers": 1,
+        "firstYear": 2016,
+        "lastYear": 2016
+      }
+    }
+  ],
+  "activity": {
+    "perYear": [
+      {
+        "year": 2016,
+        "supplier": {
+          "count": 1,
+          "valueEUR": 9800
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
+      }
+    ],
+    "byProcedureType": {
+      "Ajuste Direto Regime Geral": {
+        "count": 1,
+        "valueEUR": 9800
+      }
+    },
+    "supplierTop": [
+      {
+        "id": 2142496,
+        "date": "2016-02-24",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 9800,
+        "otherPartyNif": "500440131",
+        "otherPartyName": "IP - Engenharia, S. A.",
+        "object": "5010023261 - Prestação de Serviços Jurídicos e Fiscais Locais"
+      }
+    ],
+    "buyerTop": [],
+    "competitorTop": [],
+    "supplierNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "buyerNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "amendments": {
+      "amendedContractCount": 0,
+      "amendmentDeltaEUR": 0
+    },
+    "discounts": {
+      "withAnuncioCount": 0,
+      "meanDiscountPct": null
+    },
+    "distinctBuyers": 1,
+    "distinctSuppliers": 0,
+    "topBuyers": [
+      {
+        "nif": "500440131",
+        "name": "IP - Engenharia, S. A.",
+        "count": 1,
+        "valueEUR": 9800
+      }
+    ],
+    "topSuppliers": []
+  }
+}

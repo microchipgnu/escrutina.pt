@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "holderId": 9698,
+  "name": "Isabel Maria Azevedo Ferreira Cruz",
+  "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-9698/declaracoes",
+  "offices": [
+    {
+      "role": "Vereador",
+      "entity": "Câmara Municipal da Trofa",
+      "board": "Câmara Municipal",
+      "startDate": "2025-10-21T16:08:00.000Z",
+      "endDate": "2029-10-21T16:08:00.000Z",
+      "natureTypeLabel": "Inicial",
+      "year": 2025
+    }
+  ],
+  "declarationCount": 1,
+  "mostRecentDeclarationId": 9486,
+  "parliamentary": null,
+  "companies": [
+    {
+      "nif": "515808628",
+      "displayName": "Particula - Variavel LDA",
+      "canonicalName": "Partícula Variável, lda",
+      "links": [
+        {
+          "kind": "shareholding",
+          "declarationId": 9486,
+          "ongoing": true,
+          "declaredSharePercent": 0.003,
+          "declaredSocialValueEUR": 100000
+        }
+      ],
+      "tier": "A",
+      "exposure": {
+        "contractCount": 6,
+        "totalValueEUR": 108000,
+        "ajusteDiretoCount": 3,
+        "ajusteDiretoValueEUR": 72000,
+        "distinctBuyers": 1,
+        "firstYear": 2021,
+        "lastYear": 2026
+      }
+    },
+    {
+      "nif": "504296434",
+      "displayName": "Municipio da Trofa",
+      "canonicalName": "Município da Trofa",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 9486,
+          "ongoing": false,
+          "declaredRole": "Presidente da Assembleia Municipal",
+          "declaredStartDate": "2013-10-21T16:02:00Z",
+          "declaredEndDate": "2025-12-21T00:00:00Z"
+        }
+      ],
+      "tier": "B",
+      "exposure": null
+    }
+  ],
+  "selfContracting": null,
+  "totals": {
+    "linkedCompanies": 2,
+    "companiesWithContracts": 1,
+    "totalExposureEUR": 108000
+  }
+}

@@ -1,0 +1,126 @@
+{
+  "schemaVersion": 1,
+  "nif": "502289198",
+  "canonicalName": "Centro Social e Cultural da Paróquia de São Mamede",
+  "declaredNames": [
+    "Centro Social e Cultural da paroquia de São Mamede"
+  ],
+  "country": {
+    "name": "Portugal",
+    "code": "PT"
+  },
+  "lifetime": {
+    "totalContracts": 1,
+    "supplierCount": 0,
+    "supplierTotalEUR": 0,
+    "buyerCount": 1,
+    "buyerTotalEUR": 29956.27
+  },
+  "politicians": [
+    {
+      "holderId": 11816,
+      "name": "Nuno Augusto Silva Almeida",
+      "tier": "C",
+      "kinds": [
+        "activity"
+      ],
+      "roles": [
+        "Membro Direção"
+      ],
+      "ongoing": true,
+      "exposure": null
+    }
+  ],
+  "activity": {
+    "perYear": [
+      {
+        "year": 2022,
+        "supplier": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "buyer": {
+          "count": 1,
+          "valueEUR": 29956.27
+        },
+        "competitorCount": 0
+      },
+      {
+        "year": 2024,
+        "supplier": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 2
+      }
+    ],
+    "byProcedureType": {},
+    "supplierTop": [],
+    "buyerTop": [
+      {
+        "id": 9449453,
+        "date": "2022-09-09",
+        "procedureType": "Consulta Prévia",
+        "valueEUR": 29956.27,
+        "otherPartyNif": "501456040",
+        "otherPartyName": "PSAR - PORTUGAL",
+        "object": "Aquisição de viatura 100% elétrica ao abrigo do Aviso N.º 01/C03-i01/2021 RE-C03-i01.m04 Mobilidade Verde Social"
+      }
+    ],
+    "competitorTop": [
+      {
+        "id": 10885289,
+        "date": "2024-08-21",
+        "procedureType": "Concurso público",
+        "valueEUR": 368899.32,
+        "valueAmendedEUR": 381573.04,
+        "discountPct": 0.508,
+        "otherPartyNif": "501290206",
+        "otherPartyName": "Município da Batalha",
+        "object": "Confeção e Fornecimento de Refeições Escolares para o Ano Letivo de 2024/2025"
+      },
+      {
+        "id": 10885243,
+        "date": "2024-08-22",
+        "procedureType": "Concurso público",
+        "valueEUR": 210280,
+        "valueAmendedEUR": 233280,
+        "discountPct": 0.7195,
+        "otherPartyNif": "501290206",
+        "otherPartyName": "Município da Batalha",
+        "object": "Confeção e Fornecimento de Refeições Escolares para o Ano Letivo de 2024/2025"
+      }
+    ],
+    "supplierNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "buyerNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "amendments": {
+      "amendedContractCount": 0,
+      "amendmentDeltaEUR": 0
+    },
+    "discounts": {
+      "withAnuncioCount": 0,
+      "meanDiscountPct": null
+    },
+    "distinctBuyers": 0,
+    "distinctSuppliers": 1,
+    "topBuyers": [],
+    "topSuppliers": [
+      {
+        "nif": "501456040",
+        "name": "PSAR - PORTUGAL",
+        "count": 1,
+        "valueEUR": 29956.27
+      }
+    ]
+  }
+}

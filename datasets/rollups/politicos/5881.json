@@ -1,0 +1,106 @@
+{
+  "schemaVersion": 1,
+  "holderId": 5881,
+  "name": "Rui Alexandre Nunes Fernandes",
+  "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-5881/declaracoes",
+  "offices": [
+    {
+      "role": "Deputado",
+      "entity": "Assembleia da República - XVII Legislatura",
+      "board": "Assembleia da República",
+      "startDate": "2025-09-21T23:00:00.000Z",
+      "endDate": null,
+      "natureTypeLabel": "Inicial",
+      "year": 2026
+    }
+  ],
+  "declarationCount": 1,
+  "mostRecentDeclarationId": 12928,
+  "parliamentary": {
+    "matched": true,
+    "ambiguous": false,
+    "parties": [
+      "CH"
+    ],
+    "legislatures": [
+      "XIV",
+      "XV",
+      "XVI",
+      "XVII"
+    ],
+    "initiativeCount": 169,
+    "interventionCount": 6,
+    "committeeCount": 1
+  },
+  "companies": [
+    {
+      "nif": "505181266",
+      "displayName": "C.M. Leiria",
+      "canonicalName": "Município de Leiria",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 12928,
+          "ongoing": true,
+          "declaredRole": "Deputado Municipal",
+          "declaredStartDate": "2025-10-27T15:47:00Z"
+        }
+      ],
+      "tier": "C",
+      "exposure": {
+        "contractCount": 11,
+        "totalValueEUR": 436993.8,
+        "ajusteDiretoCount": 10,
+        "ajusteDiretoValueEUR": 335912.1,
+        "distinctBuyers": 4,
+        "firstYear": 2012,
+        "lastYear": 2023
+      }
+    },
+    {
+      "nif": "514708557",
+      "displayName": "Ventilcool Lda",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 12928,
+          "ongoing": false,
+          "declaredRole": "Sócio Gerente",
+          "declaredStartDate": "2018-01-04T00:00:00Z",
+          "declaredEndDate": "2025-09-23T23:00:00Z"
+        },
+        {
+          "kind": "shareholding",
+          "declarationId": 12928,
+          "ongoing": true,
+          "declaredSharePercent": 0.8,
+          "declaredSocialValueEUR": 1000000
+        }
+      ],
+      "tier": "A",
+      "exposure": null
+    },
+    {
+      "nif": "600054128",
+      "displayName": "Assembleia Da Republica",
+      "canonicalName": "Assembleia da República",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 12928,
+          "ongoing": true,
+          "declaredRole": "Deputado",
+          "declaredStartDate": "2025-09-22T15:22:00Z"
+        }
+      ],
+      "tier": "C",
+      "exposure": null
+    }
+  ],
+  "selfContracting": null,
+  "totals": {
+    "linkedCompanies": 3,
+    "companiesWithContracts": 1,
+    "totalExposureEUR": 436993.8
+  }
+}

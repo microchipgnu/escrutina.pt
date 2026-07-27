@@ -1,0 +1,107 @@
+{
+  "schemaVersion": 1,
+  "nif": "515691542",
+  "canonicalName": "SINTDEI-Soc. Internacional de Desenvolvimento, Ensino e Investigação, Lda.",
+  "declaredNames": [
+    "Isave - Instituto Superior de Saúde (Sintdei, Lda)",
+    "Isave - Instituto Superior do Ave (Sintdei, lda)"
+  ],
+  "country": {
+    "name": "Portugal",
+    "code": "PT"
+  },
+  "lifetime": {
+    "totalContracts": 1,
+    "supplierCount": 1,
+    "supplierTotalEUR": 4200000,
+    "buyerCount": 0,
+    "buyerTotalEUR": 0
+  },
+  "politicians": [
+    {
+      "holderId": 2710,
+      "name": "Ponciano Manuel Castanheira de Oliveira",
+      "tier": "C",
+      "kinds": [
+        "activity",
+        "other_activity"
+      ],
+      "roles": [
+        "Atividade letiva",
+        "Membro Conselho Consultivo"
+      ],
+      "ongoing": false,
+      "exposure": {
+        "contractCount": 1,
+        "totalValueEUR": 4200000,
+        "ajusteDiretoCount": 1,
+        "ajusteDiretoValueEUR": 4200000,
+        "distinctBuyers": 1,
+        "firstYear": 2023,
+        "lastYear": 2023
+      }
+    }
+  ],
+  "activity": {
+    "perYear": [
+      {
+        "year": 2023,
+        "supplier": {
+          "count": 1,
+          "valueEUR": 4200000
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
+      }
+    ],
+    "byProcedureType": {
+      "Ajuste Direto Regime Geral": {
+        "count": 1,
+        "valueEUR": 4200000
+      }
+    },
+    "supplierTop": [
+      {
+        "id": 10354774,
+        "date": "2023-11-20",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 4200000,
+        "otherPartyNif": "506797627",
+        "otherPartyName": "Município de Amares",
+        "object": "2023/12 Concessão da Exploração do Complexo Termal de Caldelas"
+      }
+    ],
+    "buyerTop": [],
+    "competitorTop": [],
+    "supplierNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "buyerNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "amendments": {
+      "amendedContractCount": 0,
+      "amendmentDeltaEUR": 0
+    },
+    "discounts": {
+      "withAnuncioCount": 0,
+      "meanDiscountPct": null
+    },
+    "distinctBuyers": 1,
+    "distinctSuppliers": 0,
+    "topBuyers": [
+      {
+        "nif": "506797627",
+        "name": "Município de Amares",
+        "count": 1,
+        "valueEUR": 4200000
+      }
+    ],
+    "topSuppliers": []
+  }
+}

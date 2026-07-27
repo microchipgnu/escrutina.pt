@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "holderId": 6781,
+  "name": "Ricardo Manuel Soares Batista",
+  "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-6781/declaracoes",
+  "offices": [
+    {
+      "role": "Vogal Executivo",
+      "entity": "Atlânticoline, S.A.",
+      "board": "Conselho de Administração",
+      "startDate": "2024-07-12T00:00:00.000Z",
+      "endDate": "2026-12-31T11:07:00.000Z",
+      "natureTypeLabel": "Substituição",
+      "year": 2025
+    },
+    {
+      "role": "Vogal",
+      "entity": "Atlânticoline, S.A.",
+      "board": "Conselho de Administração",
+      "startDate": "2024-07-12T00:00:00.000Z",
+      "endDate": "2026-12-31T11:07:00.000Z",
+      "natureTypeLabel": "Inicial",
+      "year": 2024
+    }
+  ],
+  "declarationCount": 2,
+  "mostRecentDeclarationId": 4230,
+  "parliamentary": null,
+  "companies": [
+    {
+      "nif": "515851264",
+      "displayName": "INVENTEMOÇÕES, LDA.",
+      "canonicalName": "Inventemoções, Lda",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 4230,
+          "ongoing": false,
+          "declaredRole": "Sócio-gerente",
+          "declaredStartDate": "2020-02-01T12:08:00Z",
+          "declaredEndDate": "2024-07-09T11:08:00Z"
+        },
+        {
+          "kind": "shareholding",
+          "declarationId": 4230,
+          "ongoing": true,
+          "declaredSharePercent": 0.3,
+          "declaredSocialValueEUR": 150000
+        },
+        {
+          "kind": "activity",
+          "declarationId": 2418,
+          "ongoing": false,
+          "declaredRole": "Sócio-gerente",
+          "declaredStartDate": "2020-02-01T12:08:00Z",
+          "declaredEndDate": "2024-07-09T11:08:00Z"
+        }
+      ],
+      "tier": "A",
+      "exposure": {
+        "contractCount": 1,
+        "totalValueEUR": 9480,
+        "ajusteDiretoCount": 0,
+        "ajusteDiretoValueEUR": 0,
+        "distinctBuyers": 1,
+        "firstYear": 2026,
+        "lastYear": 2026
+      }
+    },
+    {
+      "nif": "509595189",
+      "displayName": "Avivamed, Lda",
+      "links": [
+        {
+          "kind": "shareholding",
+          "declarationId": 4230,
+          "ongoing": true,
+          "declaredSharePercent": 0.3,
+          "declaredSocialValueEUR": 150000
+        },
+        {
+          "kind": "shareholding",
+          "declarationId": 4230,
+          "ongoing": true,
+          "declaredSharePercent": 0.7,
+          "declaredSocialValueEUR": 350000
+        }
+      ],
+      "tier": "A",
+      "exposure": null
+    }
+  ],
+  "selfContracting": null,
+  "totals": {
+    "linkedCompanies": 2,
+    "companiesWithContracts": 1,
+    "totalExposureEUR": 9480
+  }
+}

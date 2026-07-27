@@ -1,0 +1,486 @@
+---
+import Base from "../../layouts/Base.astro";
+import Badge from "../../components/Badge.astro";
+import HashPill from "../../components/HashPill.astro";
+import StatPanel from "../../components/StatPanel.astro";
+import Tabs from "../../components/Tabs.astro";
+import TableSort from "../../components/TableSort.astro";
+import {
+  getSearchIndex,
+  getEmpresaRollup,
+  getFindingsForCompany,
+  formatEUR,
+  formatDate,
+} from "../../lib/data";
+import {
+  badgeForProcedure,
+  shortProcedure,
+  tierVariant,
+  linkKindLabel,
+  formatCompactEUR,
+  formatCount,
+  formatPct,
+  baseContractUrl,
+  baseEntitySearchUrl,
+} from "../../lib/ui";
+
+export async function getStaticPaths() {
+  const idx = getSearchIndex();
+  if (!idx) return [];
+  return idx.e.map(([nif]) => ({ params: { nif: String(nif) } }));
+}
+
+const nif = String(Astro.params.nif);
+const e = getEmpresaRollup(nif);
+if (!e) throw new Error(`rollup em falta para a empresa ${nif}`);
+
+const findings = getFindingsForCompany(nif);
+const activity = e.activity ?? {};
+const perYear = (activity.perYear ?? []) as any[];
+const supplierTop = (activity.supplierTop ?? []) as any[];
+const buyerTop = (activity.buyerTop ?? []) as any[];
+const competitorTop = (activity.competitorTop ?? []) as any[];
+const politicians = (e.politicians ?? []) as any[];
+
+const supplierCount =
+  perYear.reduce((a, y) => a + (y.supplier?.count ?? 0), 0);
+const supplierEUR =
+  perYear.reduce((a, y) => a + (y.supplier?.valueEUR ?? 0), 0);
+const buyerCount = perYear.reduce((a, y) => a + (y.buyer?.count ?? 0), 0);
+const buyerEUR = perYear.reduce((a, y) => a + (y.buyer?.valueEUR ?? 0), 0);
+const years = perYear.map((y) => y.year).filter((y) => y != null);
+const yearRange = years.length
+  ? [Math.min(...years), Math.max(...years)]
+  : null;
+
+const byProc = Object.entries(activity.byProcedureType ?? {}) as [string, any][];
+const ajusteDireto = byProc
+  .filter(([k]) => k.toLowerCase().includes("ajuste direto"))
+  .reduce(
+    (a, [, v]) => ({ count: a.count + v.count, valueEUR: a.valueEUR + v.valueEUR }),
+    { count: 0, valueEUR: 0 },
+  );
+
+const name = e.canonicalName ?? e.declaredNames?.[0] ?? nif;
+
+const tabs = [
+  ...(supplierTop.length || supplierCount
+    ? [{ id: "fornecedor", label: "Contratos (fornecedor)", count: supplierCount }]
+    : []),
+  ...(buyerTop.length || buyerCount
+    ? [{ id: "adjudicante", label: "Como adjudicante", count: buyerCount }]
+    : []),
+  ...(competitorTop.length
+    ? [{ id: "concorrente", label: "Concorrente", count: competitorTop.length }]
+    : []),
+  ...(perYear.length ? [{ id: "por-ano", label: "Por ano" }] : []),
+  { id: "politicos", label: "Políticos ligados", count: politicians.length },
+  { id: "procedimentos", label: "Procedimentos & modificações" },
+  ...(findings.length ? [{ id: "casos", label: "Casos", count: findings.length }] : []),
+];
+
+const description =
+  `${name} (NIF ${nif}): ${formatCount(supplierCount)} contratos públicos como fornecedor, ` +
+  `${formatEUR(supplierEUR)}, ligada a ${politicians.length} titular${politicians.length === 1 ? "" : "es"} de cargos políticos.`;
+---
+
+<Base title={name} description={description} wide={true}>
+  <a href="/empresas" class="backlink">empresas / {nif}</a>
+
+  <div style="display:flex; align-items:center; gap:0.75rem; flex-wrap:wrap; margin-bottom:0.5rem;">
+    <Badge variant="purple" label="empresa" />
+    {e.country?.code && e.country.code !== "PT" && (
+      <Badge variant="neutral" label={e.country.name ?? e.country.code} />
+    )}
+  </div>
+  <h1 style="margin-bottom:0.35rem;">{name}</h1>
+  {e.declaredNames?.length > 1 && (
+    <p class="muted tiny" style="margin-bottom:0.75rem;">
+      também declarada como: {e.declaredNames.slice(1).join(" · ")}
+    </p>
+  )}
+  <div style="display:flex; gap:0.5rem; flex-wrap:wrap; margin-bottom:0.5rem;">
+    <HashPill value={nif} label={`NIF ${nif}`} />
+    <HashPill
+      value={nif}
+      label="Portal BASE"
+      href={baseEntitySearchUrl(nif)}
+      external
+      copy={false}
+    />
+  </div>
+
+  <StatPanel
+    items={[
+      {
+        label: "Fornecedor do Estado",
+        value: formatEUR(supplierEUR),
+        note: `${formatCount(supplierCount)} contratos${yearRange ? ` · ${yearRange[0]}–${yearRange[1]}` : ""}${
+          e.lifetime
+            ? ` · registo BASE completo: ${formatCount(e.lifetime.supplierCount)} / ${formatCompactEUR(e.lifetime.supplierTotalEUR)}`
+            : ""
+        }`,
+      },
+      {
+        label: "Ajuste direto",
+        value: formatCompactEUR(ajusteDireto.valueEUR),
+        note: `${formatCount(ajusteDireto.count)} contratos · ${
+          supplierEUR > 0 ? formatPct(ajusteDireto.valueEUR / supplierEUR) : "—"
+        } do valor como fornecedor`,
+      },
+      {
+        label: "Adjudicantes distintos",
+        value: formatCount(activity.distinctBuyers ?? 0),
+        note:
+          buyerCount > 0
+            ? `também adjudicante: ${formatCount(buyerCount)} contratos / ${formatCompactEUR(buyerEUR)}`
+            : undefined,
+      },
+    ]}
+  />
+
+  <Tabs tabs={tabs}>
+    {(supplierTop.length || supplierCount) ? (
+      <section role="tabpanel" id="fornecedor" aria-labelledby="tab-fornecedor">
+        <h3 class="tabs-title">Contratos como fornecedor</h3>
+        <div class="table-wrap">
+          <table class="data" data-sortable data-page-size="25">
+            <thead>
+              <tr>
+                <th data-sort-key="data">
+                  <button type="button" class="sort-btn">Data</button>
+                </th>
+                <th>Contrato</th>
+                <th>Procedimento</th>
+                <th>Adjudicante</th>
+                <th>Objeto</th>
+                <th class="num" data-sort-key="valor" data-sort-num>
+                  <button type="button" class="sort-btn">Valor</button>
+                </th>
+                <th class="num">Desconto</th>
+              </tr>
+            </thead>
+            <tbody>
+              {supplierTop.map((c) => (
+                <tr data-data={c.date ?? ""} data-valor={c.valueEUR ?? 0}>
+                  <td class="mono tiny">{formatDate(c.date)}</td>
+                  <td>
+                    <HashPill
+                      value={c.id}
+                      href={baseContractUrl(c.id)}
+                      external
+                      copy={false}
+                    />
+                  </td>
+                  <td>
+                    <Badge
+                      variant={badgeForProcedure(c.procedureType)}
+                      label={shortProcedure(c.procedureType)}
+                      title={c.procedureType}
+                    />
+                  </td>
+                  <td>
+                    <span class="cell-main">{c.otherPartyName ?? "—"}</span>
+                    {c.otherPartyNif && <span class="cell-sub mono">{c.otherPartyNif}</span>}
+                  </td>
+                  <td><span class="cell-sub" style="max-width:36ch;">{c.object ?? ""}</span></td>
+                  <td class="num">
+                    {formatEUR(c.valueEUR)}
+                    {c.valueAmendedEUR != null && c.valueAmendedEUR !== c.valueEUR && (
+                      <span class="cell-sub" title="valor após modificações contratuais">
+                        → {formatEUR(c.valueAmendedEUR)}
+                      </span>
+                    )}
+                  </td>
+                  <td class="num mono tiny">
+                    {c.discountPct != null ? formatPct(c.discountPct) : "—"}
+                  </td>
+                </tr>
+              ))}
+              {activity.supplierNotShown?.count > 0 && (
+                <tr class="row-rest">
+                  <td colspan="5">
+                    + {formatCount(activity.supplierNotShown.count)} contratos de
+                    menor valor não listados
+                  </td>
+                  <td class="num">{formatCompactEUR(activity.supplierNotShown.valueEUR)}</td>
+                  <td></td>
+                </tr>
+              )}
+            </tbody>
+          </table>
+        </div>
+        <p class="tiny muted" style="margin-top:0.75rem;">
+          Listados os {formatCount(supplierTop.length)} contratos de maior
+          valor; os agregados (totais, por ano, por procedimento) cobrem a
+          totalidade. Cada contrato liga à ficha oficial no Portal BASE.
+        </p>
+      </section>
+    ) : null}
+
+    {(buyerTop.length || buyerCount) ? (
+      <section role="tabpanel" id="adjudicante" aria-labelledby="tab-adjudicante">
+        <h3 class="tabs-title">Como adjudicante</h3>
+        <div class="table-wrap">
+          <table class="data" data-sortable data-page-size="25">
+            <thead>
+              <tr>
+                <th data-sort-key="data">
+                  <button type="button" class="sort-btn">Data</button>
+                </th>
+                <th>Contrato</th>
+                <th>Procedimento</th>
+                <th>Fornecedor</th>
+                <th>Objeto</th>
+                <th class="num" data-sort-key="valor" data-sort-num>
+                  <button type="button" class="sort-btn">Valor</button>
+                </th>
+              </tr>
+            </thead>
+            <tbody>
+              {buyerTop.map((c) => (
+                <tr data-data={c.date ?? ""} data-valor={c.valueEUR ?? 0}>
+                  <td class="mono tiny">{formatDate(c.date)}</td>
+                  <td>
+                    <HashPill value={c.id} href={baseContractUrl(c.id)} external copy={false} />
+                  </td>
+                  <td>
+                    <Badge
+                      variant={badgeForProcedure(c.procedureType)}
+                      label={shortProcedure(c.procedureType)}
+                      title={c.procedureType}
+                    />
+                  </td>
+                  <td>
+                    <span class="cell-main">{c.otherPartyName ?? "—"}</span>
+                    {c.otherPartyNif && <span class="cell-sub mono">{c.otherPartyNif}</span>}
+                  </td>
+                  <td><span class="cell-sub" style="max-width:36ch;">{c.object ?? ""}</span></td>
+                  <td class="num">{formatEUR(c.valueEUR)}</td>
+                </tr>
+              ))}
+              {activity.buyerNotShown?.count > 0 && (
+                <tr class="row-rest">
+                  <td colspan="5">
+                    + {formatCount(activity.buyerNotShown.count)} contratos não listados
+                  </td>
+                  <td class="num">{formatCompactEUR(activity.buyerNotShown.valueEUR)}</td>
+                </tr>
+              )}
+            </tbody>
+          </table>
+        </div>
+      </section>
+    ) : null}
+
+    {competitorTop.length > 0 && (
+      <section role="tabpanel" id="concorrente" aria-labelledby="tab-concorrente">
+        <h3 class="tabs-title">Como concorrente (propostas não vencedoras)</h3>
+        <div class="table-wrap">
+          <table class="data" data-sortable data-page-size="25">
+            <thead>
+              <tr>
+                <th data-sort-key="data">
+                  <button type="button" class="sort-btn">Data</button>
+                </th>
+                <th>Contrato</th>
+                <th>Procedimento</th>
+                <th>Adjudicante</th>
+                <th>Objeto</th>
+                <th class="num" data-sort-key="valor" data-sort-num>
+                  <button type="button" class="sort-btn">Valor adjudicado</button>
+                </th>
+              </tr>
+            </thead>
+            <tbody>
+              {competitorTop.map((c) => (
+                <tr data-data={c.date ?? ""} data-valor={c.valueEUR ?? 0}>
+                  <td class="mono tiny">{formatDate(c.date)}</td>
+                  <td>
+                    <HashPill value={c.id} href={baseContractUrl(c.id)} external copy={false} />
+                  </td>
+                  <td>
+                    <Badge
+                      variant={badgeForProcedure(c.procedureType)}
+                      label={shortProcedure(c.procedureType)}
+                      title={c.procedureType}
+                    />
+                  </td>
+                  <td>
+                    <span class="cell-main">{c.otherPartyName ?? "—"}</span>
+                  </td>
+                  <td><span class="cell-sub" style="max-width:36ch;">{c.object ?? ""}</span></td>
+                  <td class="num">{formatEUR(c.valueEUR)}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+      </section>
+    )}
+
+    {perYear.length > 0 && (
+      <section role="tabpanel" id="por-ano" aria-labelledby="tab-por-ano">
+        <h3 class="tabs-title">Atividade por ano</h3>
+        <div class="table-wrap">
+          <table class="data">
+            <thead>
+              <tr>
+                <th>Ano</th>
+                <th class="num">Contratos (fornecedor)</th>
+                <th class="num">Valor (fornecedor)</th>
+                <th class="num">Contratos (adjudicante)</th>
+                <th class="num">Valor (adjudicante)</th>
+                <th class="num">Concorrente</th>
+              </tr>
+            </thead>
+            <tbody>
+              {perYear.map((y) => (
+                <tr>
+                  <td class="mono">{y.year}</td>
+                  <td class="num">{formatCount(y.supplier?.count ?? 0)}</td>
+                  <td class="num">{y.supplier?.valueEUR ? formatEUR(y.supplier.valueEUR) : "—"}</td>
+                  <td class="num">{formatCount(y.buyer?.count ?? 0)}</td>
+                  <td class="num">{y.buyer?.valueEUR ? formatEUR(y.buyer.valueEUR) : "—"}</td>
+                  <td class="num">{formatCount(y.competitorCount ?? 0)}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+      </section>
+    )}
+
+    <section role="tabpanel" id="politicos" aria-labelledby="tab-politicos">
+      <h3 class="tabs-title">Políticos ligados</h3>
+      {politicians.length === 0 ? (
+        <p class="muted">Sem titulares com vínculos declarados a esta entidade.</p>
+      ) : (
+        <div class="table-wrap">
+          <table class="data">
+            <thead>
+              <tr>
+                <th>Titular</th>
+                <th>Tier</th>
+                <th>Vínculo declarado</th>
+                <th>Cargo na empresa</th>
+                <th class="num">Contratos no período</th>
+              </tr>
+            </thead>
+            <tbody>
+              {politicians.map((pol) => (
+                <tr>
+                  <td>
+                    <a class="cell-main" href={`/politicos/${pol.holderId}`}>{pol.name}</a>
+                  </td>
+                  <td>
+                    {pol.tier && <Badge variant={tierVariant(pol.tier)} label={`tier ${pol.tier}`} />}
+                  </td>
+                  <td class="mono tiny">
+                    {(pol.kinds ?? []).map(linkKindLabel).join(" · ")}
+                    {pol.ongoing ? " · em curso" : ""}
+                  </td>
+                  <td>
+                    <span class="cell-sub">{(pol.roles ?? []).join(" · ") || "—"}</span>
+                  </td>
+                  <td class="num">
+                    {pol.exposure
+                      ? `${formatCount(pol.exposure.contractCount)} · ${formatCompactEUR(pol.exposure.totalValueEUR)}`
+                      : "—"}
+                  </td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+      )}
+      <p class="tiny muted" style="margin-top:0.75rem;">
+        Vínculos extraídos das declarações EpT. A coexistência de um vínculo
+        declarado com contratos públicos não constitui, por si, uma acusação
+        de ilegalidade.
+      </p>
+    </section>
+
+    <section role="tabpanel" id="procedimentos" aria-labelledby="tab-procedimentos">
+      <h3 class="tabs-title">Procedimentos & modificações</h3>
+      {byProc.length > 0 && (
+        <div class="table-wrap">
+          <table class="data">
+            <thead>
+              <tr>
+                <th>Tipo de procedimento</th>
+                <th class="num">Contratos</th>
+                <th class="num">Valor</th>
+                <th class="num">% do valor</th>
+              </tr>
+            </thead>
+            <tbody>
+              {byProc
+                .sort((a, b) => (b[1].valueEUR ?? 0) - (a[1].valueEUR ?? 0))
+                .map(([proc, v]) => (
+                  <tr>
+                    <td>
+                      <Badge
+                        variant={badgeForProcedure(proc)}
+                        label={shortProcedure(proc)}
+                        title={proc}
+                      />
+                    </td>
+                    <td class="num">{formatCount(v.count)}</td>
+                    <td class="num">{formatEUR(v.valueEUR)}</td>
+                    <td class="num mono tiny">
+                      {supplierEUR > 0 ? formatPct(v.valueEUR / supplierEUR) : "—"}
+                    </td>
+                  </tr>
+                ))}
+            </tbody>
+          </table>
+        </div>
+      )}
+      <StatPanel
+        columns={2}
+        items={[
+          {
+            label: "Modificações contratuais",
+            value: formatCount(activity.amendments?.amendedContractCount ?? 0),
+            note:
+              activity.amendments?.amendmentDeltaEUR
+                ? `desvio acumulado: ${formatEUR(activity.amendments.amendmentDeltaEUR)}`
+                : "sem desvios registados",
+          },
+          {
+            label: "Desconto médio vs. preço-base",
+            value:
+              activity.discounts?.meanDiscountPct != null
+                ? formatPct(activity.discounts.meanDiscountPct)
+                : "—",
+            note: `${formatCount(activity.discounts?.withAnuncioCount ?? 0)} contratos com anúncio prévio publicado`,
+          },
+        ]}
+      />
+    </section>
+
+    {findings.length > 0 && (
+      <section role="tabpanel" id="casos" aria-labelledby="tab-casos">
+        <h3 class="tabs-title">Casos</h3>
+        <div class="feed">
+          {findings.map((f) => (
+            <a class="feed-row" href={`/findings/${f.findingId}`}>
+              <span class="feed-icon" aria-hidden="true">C</span>
+              <span class="feed-main">
+                <span class="feed-title">{f.headline ?? f.title}</span>
+                <span class="feed-meta">
+                  {f.politicoName} ·{" "}
+                  {f.yearRange ? `${f.yearRange[0]}–${f.yearRange[1]}` : "—"}
+                </span>
+              </span>
+              <span class="feed-value">{formatCompactEUR(f.supplierValueEUR)}</span>
+            </a>
+          ))}
+        </div>
+      </section>
+    )}
+  </Tabs>
+
+  <TableSort />
+</Base>

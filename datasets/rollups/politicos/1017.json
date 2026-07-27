@@ -1,0 +1,94 @@
+{
+  "schemaVersion": 1,
+  "holderId": 1017,
+  "name": "Paula Maria Reis Costa",
+  "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-1017/declaracoes",
+  "offices": [
+    {
+      "role": "Diretor Municipal",
+      "entity": "Câmara Municipal de Lisboa",
+      "board": "Direção Municipal",
+      "startDate": "2015-12-10T15:44:00.000Z",
+      "endDate": "2022-12-31T15:44:00.000Z",
+      "natureTypeLabel": "Final",
+      "year": 2026
+    },
+    {
+      "role": "Diretor-Geral",
+      "entity": "Direção-Geral das Autarquias Locais",
+      "board": "Direção",
+      "startDate": "2023-03-06T15:17:00.000Z",
+      "endDate": "2024-11-30T15:17:00.000Z",
+      "natureTypeLabel": "Cessação",
+      "year": 2025
+    }
+  ],
+  "declarationCount": 2,
+  "mostRecentDeclarationId": 13171,
+  "parliamentary": null,
+  "companies": [
+    {
+      "nif": "500051070",
+      "displayName": "Câmara Municipal de Lisboa",
+      "canonicalName": "Município de Lisboa",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 13171,
+          "ongoing": false,
+          "declaredRole": "Técnico superior",
+          "declaredStartDate": "2023-01-01T15:23:00Z",
+          "declaredEndDate": "2023-03-05T15:23:00Z"
+        }
+      ],
+      "tier": "C",
+      "exposure": {
+        "contractCount": 76,
+        "totalValueEUR": 3360896.41,
+        "ajusteDiretoCount": 39,
+        "ajusteDiretoValueEUR": 770521.32,
+        "distinctBuyers": 37,
+        "firstYear": 2012,
+        "lastYear": 2026
+      }
+    },
+    {
+      "nif": "500071070",
+      "displayName": "Câmara Municipal de Lisboa",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 13171,
+          "ongoing": true,
+          "declaredRole": "técnico superior",
+          "declaredStartDate": "2024-12-01T15:25:00Z"
+        }
+      ],
+      "tier": "C",
+      "exposure": null
+    },
+    {
+      "nif": "600035972",
+      "displayName": "DGAL",
+      "canonicalName": "Direção-Geral das Autarquias Locais",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 13171,
+          "ongoing": false,
+          "declaredRole": "Diretor geral",
+          "declaredStartDate": "2023-03-06T15:25:00Z",
+          "declaredEndDate": "2024-11-30T15:42:00Z"
+        }
+      ],
+      "tier": "B",
+      "exposure": null
+    }
+  ],
+  "selfContracting": null,
+  "totals": {
+    "linkedCompanies": 3,
+    "companiesWithContracts": 1,
+    "totalExposureEUR": 3360896.41
+  }
+}

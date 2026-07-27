@@ -1,0 +1,180 @@
+{
+  "schemaVersion": 1,
+  "nif": "510111319",
+  "canonicalName": "REDLIGHT SOFTWARE LDA",
+  "declaredNames": [
+    "REDLIGHT SOFTWARE, LDA",
+    "RedLight Software Lda"
+  ],
+  "country": {
+    "name": "Portugal",
+    "code": "PT"
+  },
+  "lifetime": {
+    "totalContracts": 4,
+    "supplierCount": 4,
+    "supplierTotalEUR": 52731.7,
+    "buyerCount": 0,
+    "buyerTotalEUR": 0
+  },
+  "politicians": [
+    {
+      "holderId": 9117,
+      "name": "Pedro Miguel Felizardo Antunes",
+      "tier": "A",
+      "kinds": [
+        "activity",
+        "shareholding"
+      ],
+      "roles": [
+        "Gerente"
+      ],
+      "ongoing": true,
+      "exposure": {
+        "contractCount": 4,
+        "totalValueEUR": 52731.7,
+        "ajusteDiretoCount": 1,
+        "ajusteDiretoValueEUR": 17000,
+        "distinctBuyers": 1,
+        "firstYear": 2016,
+        "lastYear": 2025
+      }
+    }
+  ],
+  "activity": {
+    "perYear": [
+      {
+        "year": 2016,
+        "supplier": {
+          "count": 1,
+          "valueEUR": 17000
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
+      },
+      {
+        "year": 2024,
+        "supplier": {
+          "count": 2,
+          "valueEUR": 30447.15
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
+      },
+      {
+        "year": 2025,
+        "supplier": {
+          "count": 1,
+          "valueEUR": 5284.55
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 2
+      }
+    ],
+    "byProcedureType": {
+      "Contratação excluída II": {
+        "count": 3,
+        "valueEUR": 35731.7
+      },
+      "Ajuste Direto Regime Geral": {
+        "count": 1,
+        "valueEUR": 17000
+      }
+    },
+    "supplierTop": [
+      {
+        "id": 2122486,
+        "date": "2016-03-01",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 17000,
+        "otherPartyNif": "501617582",
+        "otherPartyName": "Universidade de Coimbra",
+        "object": "Serviços de design e desenvolvimento de plataforma online para a prevenção da depressão pos-parto"
+      },
+      {
+        "id": 14100970,
+        "date": "2024-12-13",
+        "procedureType": "Contratação excluída II",
+        "valueEUR": 15447.15,
+        "otherPartyNif": "501617582",
+        "otherPartyName": "Universidade de Coimbra",
+        "object": "24N06429 - Aquisição de serviços de desenvolvimento de website"
+      },
+      {
+        "id": 14036328,
+        "date": "2024-03-29",
+        "procedureType": "Contratação excluída II",
+        "valueEUR": 15000,
+        "otherPartyNif": "501617582",
+        "otherPartyName": "Universidade de Coimbra",
+        "object": "24N01252 - Aquisição de serviços de informática"
+      },
+      {
+        "id": 15023308,
+        "date": "2025-04-07",
+        "procedureType": "Contratação excluída II",
+        "valueEUR": 5284.55,
+        "otherPartyNif": "501617582",
+        "otherPartyName": "Universidade de Coimbra",
+        "object": "25N01531 - Aquisição de serviços de informática"
+      }
+    ],
+    "buyerTop": [],
+    "competitorTop": [
+      {
+        "id": 11178545,
+        "date": "2025-01-17",
+        "procedureType": "Consulta Prévia",
+        "valueEUR": 28800,
+        "otherPartyNif": "503311332",
+        "otherPartyName": "EMEL - EMPRESA MUNICIPAL DE MOBILIDADE E ESTACIONAMENTO DE LISBOA, E.M., S.A",
+        "object": "Prestação de serviços de consultoria técnica na área de Tecnologias de Informação (TI), sob a forma de “bolsa” de horas, corresponde ao Lote"
+      },
+      {
+        "id": 11178408,
+        "date": "2025-01-17",
+        "procedureType": "Consulta Prévia",
+        "valueEUR": 18000,
+        "otherPartyNif": "503311332",
+        "otherPartyName": "EMEL - EMPRESA MUNICIPAL DE MOBILIDADE E ESTACIONAMENTO DE LISBOA, E.M., S.A",
+        "object": "Prestação de serviços de consultoria técnica na área de Tecnologias de Informação (TI), sob a forma de “bolsa” de horas, corresponde ao Lote"
+      }
+    ],
+    "supplierNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "buyerNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "amendments": {
+      "amendedContractCount": 0,
+      "amendmentDeltaEUR": 0
+    },
+    "discounts": {
+      "withAnuncioCount": 0,
+      "meanDiscountPct": null
+    },
+    "distinctBuyers": 1,
+    "distinctSuppliers": 0,
+    "topBuyers": [
+      {
+        "nif": "501617582",
+        "name": "Universidade de Coimbra",
+        "count": 4,
+        "valueEUR": 52731.7
+      }
+    ],
+    "topSuppliers": []
+  }
+}

@@ -1,0 +1,135 @@
+{
+  "schemaVersion": 1,
+  "nif": "510853340",
+  "canonicalName": "Ferrialc, Lda",
+  "declaredNames": [
+    "Ferrialc, Lda"
+  ],
+  "country": {
+    "name": "Portugal",
+    "code": "PT"
+  },
+  "lifetime": {
+    "totalContracts": 2,
+    "supplierCount": 2,
+    "supplierTotalEUR": 269.84,
+    "buyerCount": 0,
+    "buyerTotalEUR": 0
+  },
+  "politicians": [
+    {
+      "holderId": 9459,
+      "name": "Manuel Joaquim Vieira",
+      "tier": "A",
+      "kinds": [
+        "activity",
+        "shareholding"
+      ],
+      "roles": [
+        "Sócio-Gerente"
+      ],
+      "ongoing": true,
+      "exposure": {
+        "contractCount": 2,
+        "totalValueEUR": 269.84,
+        "ajusteDiretoCount": 1,
+        "ajusteDiretoValueEUR": 107.09,
+        "distinctBuyers": 2,
+        "firstYear": 2017,
+        "lastYear": 2017
+      }
+    }
+  ],
+  "activity": {
+    "perYear": [
+      {
+        "year": 2017,
+        "supplier": {
+          "count": 1,
+          "valueEUR": 107.09
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
+      },
+      {
+        "year": 2020,
+        "supplier": {
+          "count": 1,
+          "valueEUR": 162.75
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
+      }
+    ],
+    "byProcedureType": {
+      "Ajuste direto simplificado": {
+        "count": 1,
+        "valueEUR": 162.75
+      },
+      "Ajuste Direto Regime Geral": {
+        "count": 1,
+        "valueEUR": 107.09
+      }
+    },
+    "supplierTop": [
+      {
+        "id": 9406476,
+        "procedureType": "Ajuste direto simplificado",
+        "valueEUR": 162.75,
+        "otherPartyNif": "505941350",
+        "otherPartyName": "Município de Santarém",
+        "object": "105 máscaras de proteção FFP2"
+      },
+      {
+        "id": 3553672,
+        "date": "2017-06-23",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 107.09,
+        "otherPartyNif": "501390642",
+        "otherPartyName": "Casa Pia de Lisboa, I. P.",
+        "object": "5001/17/0000479 -  Material de manutenção de desgaste rápido"
+      }
+    ],
+    "buyerTop": [],
+    "competitorTop": [],
+    "supplierNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "buyerNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "amendments": {
+      "amendedContractCount": 0,
+      "amendmentDeltaEUR": 0
+    },
+    "discounts": {
+      "withAnuncioCount": 0,
+      "meanDiscountPct": null
+    },
+    "distinctBuyers": 2,
+    "distinctSuppliers": 0,
+    "topBuyers": [
+      {
+        "nif": "505941350",
+        "name": "Município de Santarém",
+        "count": 1,
+        "valueEUR": 162.75
+      },
+      {
+        "nif": "501390642",
+        "name": "Casa Pia de Lisboa, I. P.",
+        "count": 1,
+        "valueEUR": 107.09
+      }
+    ],
+    "topSuppliers": []
+  }
+}

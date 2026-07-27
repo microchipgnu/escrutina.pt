@@ -1,0 +1,105 @@
+{
+  "schemaVersion": 1,
+  "nif": "503133744",
+  "canonicalName": "GEOSIL",
+  "declaredNames": [
+    "Geosil - Empreendimentos Agrosilvicolas"
+  ],
+  "country": {
+    "name": "Portugal",
+    "code": "PT"
+  },
+  "lifetime": {
+    "totalContracts": 1,
+    "supplierCount": 1,
+    "supplierTotalEUR": 73494.54,
+    "buyerCount": 0,
+    "buyerTotalEUR": 0
+  },
+  "politicians": [
+    {
+      "holderId": 5887,
+      "name": "Hugo Alexandre Lopes Soares",
+      "tier": "B",
+      "kinds": [
+        "activity"
+      ],
+      "roles": [
+        "Administrador"
+      ],
+      "ongoing": false,
+      "exposure": {
+        "contractCount": 1,
+        "totalValueEUR": 73494.54,
+        "ajusteDiretoCount": 0,
+        "ajusteDiretoValueEUR": 0,
+        "distinctBuyers": 1,
+        "firstYear": 2020,
+        "lastYear": 2020
+      }
+    }
+  ],
+  "activity": {
+    "perYear": [
+      {
+        "year": 2020,
+        "supplier": {
+          "count": 1,
+          "valueEUR": 73494.54
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
+      }
+    ],
+    "byProcedureType": {
+      "Consulta Prévia": {
+        "count": 1,
+        "valueEUR": 73494.54
+      }
+    },
+    "supplierTop": [
+      {
+        "id": 7328104,
+        "date": "2020-11-06",
+        "procedureType": "Consulta Prévia",
+        "valueEUR": 73494.54,
+        "valueAmendedEUR": 70398.55,
+        "otherPartyNif": "902003224",
+        "otherPartyName": "Conselho Diretivo dos Baldios de Aboadela",
+        "object": "Aproveitamento de regeneração natural de folhosas e resinosas nos Baldios de Aboadela"
+      }
+    ],
+    "buyerTop": [],
+    "competitorTop": [],
+    "supplierNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "buyerNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "amendments": {
+      "amendedContractCount": 1,
+      "amendmentDeltaEUR": -3095.99
+    },
+    "discounts": {
+      "withAnuncioCount": 0,
+      "meanDiscountPct": null
+    },
+    "distinctBuyers": 1,
+    "distinctSuppliers": 0,
+    "topBuyers": [
+      {
+        "nif": "902003224",
+        "name": "Conselho Diretivo dos Baldios de Aboadela",
+        "count": 1,
+        "valueEUR": 73494.54
+      }
+    ],
+    "topSuppliers": []
+  }
+}

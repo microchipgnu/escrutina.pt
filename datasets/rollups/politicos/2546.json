@@ -1,0 +1,132 @@
+{
+  "schemaVersion": 1,
+  "holderId": 2546,
+  "name": "Armando Silva Mourisco",
+  "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-2546/declaracoes",
+  "offices": [
+    {
+      "role": "Deputado",
+      "entity": "Assembleia da República - XVII Legislatura",
+      "board": "Assembleia da República",
+      "startDate": "2025-06-03T15:38:00.000Z",
+      "endDate": null,
+      "natureTypeLabel": "Inicial",
+      "year": 2025
+    },
+    {
+      "role": "Presidente da Câmara Municipal",
+      "entity": "Câmara Municipal de Cinfães",
+      "board": "Câmara Municipal",
+      "startDate": "2013-10-24T23:00:00.000Z",
+      "endDate": "2025-06-02T16:30:00.000Z",
+      "natureTypeLabel": "Cessação",
+      "year": 2025
+    }
+  ],
+  "declarationCount": 2,
+  "mostRecentDeclarationId": 6557,
+  "parliamentary": {
+    "matched": true,
+    "ambiguous": false,
+    "parties": [
+      "PS"
+    ],
+    "legislatures": [
+      "XIV",
+      "XV",
+      "XVI",
+      "XVII"
+    ],
+    "initiativeCount": 17,
+    "interventionCount": 6,
+    "committeeCount": 4
+  },
+  "companies": [
+    {
+      "nif": "502973544",
+      "displayName": "Dolmen- Desenvolvimento Local e Regional, CRL",
+      "canonicalName": "DOLMEN-Cooperativa de Formação, Educação e Desenv. Baixo Tâmega",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 6557,
+          "ongoing": false,
+          "declaredRole": "Vice-Presidente do conselho de administração",
+          "declaredStartDate": "2022-08-29T23:00:00Z",
+          "declaredEndDate": "2025-06-02T13:37:00Z"
+        },
+        {
+          "kind": "activity",
+          "declarationId": 6551,
+          "ongoing": false,
+          "declaredRole": "Vice-Presidente do conselho de administração",
+          "declaredStartDate": "2022-08-29T23:00:00Z",
+          "declaredEndDate": "2025-06-02T13:37:00Z"
+        }
+      ],
+      "tier": "B",
+      "exposure": {
+        "contractCount": 15,
+        "totalValueEUR": 506435.52,
+        "ajusteDiretoCount": 5,
+        "ajusteDiretoValueEUR": 88294.51,
+        "distinctBuyers": 7,
+        "firstYear": 2014,
+        "lastYear": 2023
+      }
+    },
+    {
+      "nif": "504249550",
+      "displayName": "Clinica Cinfanense, Lda",
+      "links": [
+        {
+          "kind": "shareholding",
+          "declarationId": 6557,
+          "ongoing": true,
+          "declaredSharePercent": 0.25,
+          "declaredSocialValueEUR": 625000
+        },
+        {
+          "kind": "shareholding",
+          "declarationId": 6551,
+          "ongoing": true,
+          "declaredSharePercent": 0.25,
+          "declaredSocialValueEUR": 625000
+        }
+      ],
+      "tier": "A",
+      "exposure": null
+    },
+    {
+      "nif": "506693651",
+      "displayName": "Câmara Municipal de Cinfães",
+      "canonicalName": "Município de Cinfães",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 6557,
+          "ongoing": false,
+          "declaredRole": "Presidente",
+          "declaredStartDate": "2013-10-24T23:00:00Z",
+          "declaredEndDate": "2025-06-02T13:27:00Z"
+        },
+        {
+          "kind": "activity",
+          "declarationId": 6551,
+          "ongoing": false,
+          "declaredRole": "Presidente",
+          "declaredStartDate": "2013-10-24T23:00:00Z",
+          "declaredEndDate": "2025-06-02T13:27:00Z"
+        }
+      ],
+      "tier": "B",
+      "exposure": null
+    }
+  ],
+  "selfContracting": null,
+  "totals": {
+    "linkedCompanies": 3,
+    "companiesWithContracts": 1,
+    "totalExposureEUR": 506435.52
+  }
+}

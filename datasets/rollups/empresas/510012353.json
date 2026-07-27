@@ -1,0 +1,127 @@
+{
+  "schemaVersion": 1,
+  "nif": "510012353",
+  "canonicalName": "Travessia Virtual Lda",
+  "declaredNames": [
+    "Travessia Virtual Lda"
+  ],
+  "country": {
+    "name": "Portugal",
+    "code": "PT"
+  },
+  "lifetime": {
+    "totalContracts": 2,
+    "supplierCount": 2,
+    "supplierTotalEUR": 84000,
+    "buyerCount": 0,
+    "buyerTotalEUR": 0
+  },
+  "politicians": [
+    {
+      "holderId": 8513,
+      "name": "Ricardo José Jorge Sobral",
+      "tier": "A",
+      "kinds": [
+        "shareholding"
+      ],
+      "roles": [],
+      "ongoing": true,
+      "exposure": {
+        "contractCount": 2,
+        "totalValueEUR": 84000,
+        "ajusteDiretoCount": 1,
+        "ajusteDiretoValueEUR": 14000,
+        "distinctBuyers": 1,
+        "firstYear": 2024,
+        "lastYear": 2025
+      }
+    }
+  ],
+  "activity": {
+    "perYear": [
+      {
+        "year": 2024,
+        "supplier": {
+          "count": 1,
+          "valueEUR": 14000
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
+      },
+      {
+        "year": 2025,
+        "supplier": {
+          "count": 1,
+          "valueEUR": 70000
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
+      }
+    ],
+    "byProcedureType": {
+      "Consulta Prévia": {
+        "count": 1,
+        "valueEUR": 70000
+      },
+      "Ajuste Direto Regime Geral": {
+        "count": 1,
+        "valueEUR": 14000
+      }
+    },
+    "supplierTop": [
+      {
+        "id": 11486257,
+        "date": "2025-06-05",
+        "procedureType": "Consulta Prévia",
+        "valueEUR": 70000,
+        "otherPartyNif": "505309939",
+        "otherPartyName": "Município de Portimão",
+        "object": "AQUISIÇÃO DE SERVIÇOS DE ALOJAMENTO E VIAGENS"
+      },
+      {
+        "id": 10782883,
+        "date": "2024-06-20",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 14000,
+        "otherPartyNif": "505309939",
+        "otherPartyName": "Município de Portimão",
+        "object": "Deslocações ao Serviço do Município ao Comité das Regiões da União Europeia, e na Área da Cooperação Internacional"
+      }
+    ],
+    "buyerTop": [],
+    "competitorTop": [],
+    "supplierNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "buyerNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "amendments": {
+      "amendedContractCount": 0,
+      "amendmentDeltaEUR": 0
+    },
+    "discounts": {
+      "withAnuncioCount": 0,
+      "meanDiscountPct": null
+    },
+    "distinctBuyers": 1,
+    "distinctSuppliers": 0,
+    "topBuyers": [
+      {
+        "nif": "505309939",
+        "name": "Município de Portimão",
+        "count": 2,
+        "valueEUR": 84000
+      }
+    ],
+    "topSuppliers": []
+  }
+}

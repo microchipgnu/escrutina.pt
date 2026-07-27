@@ -1,0 +1,143 @@
+{
+  "schemaVersion": 1,
+  "nif": "506498980",
+  "canonicalName": "aldi portugal,lda",
+  "declaredNames": [
+    "Real Estate Manaldi SA"
+  ],
+  "country": {
+    "name": "Portugal",
+    "code": "PT"
+  },
+  "lifetime": {
+    "totalContracts": 3,
+    "supplierCount": 3,
+    "supplierTotalEUR": 30.59,
+    "buyerCount": 0,
+    "buyerTotalEUR": 0
+  },
+  "politicians": [
+    {
+      "holderId": 9694,
+      "name": "Paulo César da Costa Lourenço",
+      "tier": "C",
+      "kinds": [
+        "activity"
+      ],
+      "roles": [
+        "Construction manager"
+      ],
+      "ongoing": false,
+      "exposure": {
+        "contractCount": 3,
+        "totalValueEUR": 30.59,
+        "ajusteDiretoCount": 2,
+        "ajusteDiretoValueEUR": 9.8,
+        "distinctBuyers": 2,
+        "firstYear": 2014,
+        "lastYear": 2014
+      }
+    }
+  ],
+  "activity": {
+    "perYear": [
+      {
+        "year": 2014,
+        "supplier": {
+          "count": 2,
+          "valueEUR": 9.8
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
+      },
+      {
+        "year": 2020,
+        "supplier": {
+          "count": 1,
+          "valueEUR": 20.79
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
+      }
+    ],
+    "byProcedureType": {
+      "Ajuste direto simplificado": {
+        "count": 1,
+        "valueEUR": 20.79
+      },
+      "Ajuste Direto Regime Geral": {
+        "count": 2,
+        "valueEUR": 9.8
+      }
+    },
+    "supplierTop": [
+      {
+        "id": 8570658,
+        "procedureType": "Ajuste direto simplificado",
+        "valueEUR": 20.79,
+        "otherPartyNif": "502610760",
+        "otherPartyName": "Associação de Apoio aos Doentes Depressivos e Bipolares, ADEB",
+        "object": "produtos de desinfeção"
+      },
+      {
+        "id": 1773741,
+        "date": "2014-06-11",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 4.9,
+        "otherPartyNif": "510412009",
+        "otherPartyName": "Centro Hospitalar do Oeste",
+        "object": "AQUISIÇÃO MATERIAL CONSUMO CLINICO"
+      },
+      {
+        "id": 1811240,
+        "date": "2014-08-25",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 4.9,
+        "otherPartyNif": "510412009",
+        "otherPartyName": "Centro Hospitalar do Oeste",
+        "object": "MATERIAL CONSUMO CLINICO"
+      }
+    ],
+    "buyerTop": [],
+    "competitorTop": [],
+    "supplierNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "buyerNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "amendments": {
+      "amendedContractCount": 0,
+      "amendmentDeltaEUR": 0
+    },
+    "discounts": {
+      "withAnuncioCount": 0,
+      "meanDiscountPct": null
+    },
+    "distinctBuyers": 2,
+    "distinctSuppliers": 0,
+    "topBuyers": [
+      {
+        "nif": "502610760",
+        "name": "Associação de Apoio aos Doentes Depressivos e Bipolares, ADEB",
+        "count": 1,
+        "valueEUR": 20.79
+      },
+      {
+        "nif": "510412009",
+        "name": "Centro Hospitalar do Oeste",
+        "count": 2,
+        "valueEUR": 9.8
+      }
+    ],
+    "topSuppliers": []
+  }
+}

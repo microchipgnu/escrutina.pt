@@ -1,0 +1,145 @@
+{
+  "schemaVersion": 1,
+  "nif": "504463969",
+  "canonicalName": "WEST HORSE POWERTRAIN PORTUGAL, S.A.|",
+  "declaredNames": [
+    "Horse"
+  ],
+  "country": {
+    "name": "Portugal",
+    "code": "PT"
+  },
+  "lifetime": {
+    "totalContracts": 4,
+    "supplierCount": 4,
+    "supplierTotalEUR": 854370,
+    "buyerCount": 0,
+    "buyerTotalEUR": 0
+  },
+  "politicians": [
+    {
+      "holderId": 5325,
+      "name": "Hugo Daniel Matos de Oliveira",
+      "tier": "A",
+      "kinds": [
+        "shareholding"
+      ],
+      "roles": [],
+      "ongoing": true,
+      "exposure": {
+        "contractCount": 3,
+        "totalValueEUR": 774000,
+        "ajusteDiretoCount": 2,
+        "ajusteDiretoValueEUR": 553900,
+        "distinctBuyers": 1,
+        "firstYear": 2024,
+        "lastYear": 2024
+      }
+    }
+  ],
+  "activity": {
+    "perYear": [
+      {
+        "year": 2022,
+        "supplier": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 1
+      },
+      {
+        "year": 2024,
+        "supplier": {
+          "count": 3,
+          "valueEUR": 774000
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
+      }
+    ],
+    "byProcedureType": {
+      "Ajuste Direto Regime Geral": {
+        "count": 2,
+        "valueEUR": 553900
+      },
+      "Contratação excluída II": {
+        "count": 1,
+        "valueEUR": 220100
+      }
+    },
+    "supplierTop": [
+      {
+        "id": 10896642,
+        "date": "2024-08-05",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 534000,
+        "valueAmendedEUR": 444305,
+        "otherPartyNif": "504689878",
+        "otherPartyName": "CEIIA - Centro para Excelência e Inovação para a Indústria Automóvel",
+        "object": "DESENVOLVIMENTO DETALHADO E CONSTRUÇÃO DE PROTÓTIPOS FUNCIONAIS DE CAIXA DE VELOCIDADES DE MOTORIZAÇÃO DUPLA PARA INTEGRAÇÃO NA PLATAFORMA V"
+      },
+      {
+        "id": 10752221,
+        "date": "2024-05-27",
+        "procedureType": "Contratação excluída II",
+        "valueEUR": 220100,
+        "otherPartyNif": "504689878",
+        "otherPartyName": "CEIIA - Centro para Excelência e Inovação para a Indústria Automóvel",
+        "object": "Aquisição de Serviços de desenvolvimento preliminar de caixa de velocidades modular de motorização dupla"
+      },
+      {
+        "id": 10642384,
+        "date": "2024-03-28",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 19900,
+        "otherPartyNif": "504689878",
+        "otherPartyName": "CEIIA - Centro para Excelência e Inovação para a Indústria Automóvel",
+        "object": "Estudo preliminar de motorização para veículo L6/L7"
+      }
+    ],
+    "buyerTop": [],
+    "competitorTop": [
+      {
+        "id": 10719458,
+        "date": "2022-01-17",
+        "procedureType": "Consulta Prévia",
+        "valueEUR": 28713.44,
+        "object": "Aquisição de viatura elétrica para o serviço de apoio domiciliário"
+      }
+    ],
+    "supplierNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "buyerNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "amendments": {
+      "amendedContractCount": 1,
+      "amendmentDeltaEUR": -89695
+    },
+    "discounts": {
+      "withAnuncioCount": 0,
+      "meanDiscountPct": null
+    },
+    "distinctBuyers": 1,
+    "distinctSuppliers": 0,
+    "topBuyers": [
+      {
+        "nif": "504689878",
+        "name": "CEIIA - Centro para Excelência e Inovação para a Indústria Automóvel",
+        "count": 3,
+        "valueEUR": 774000
+      }
+    ],
+    "topSuppliers": []
+  }
+}

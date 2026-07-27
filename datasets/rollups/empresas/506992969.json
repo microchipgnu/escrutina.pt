@@ -1,0 +1,91 @@
+{
+  "schemaVersion": 1,
+  "nif": "506992969",
+  "canonicalName": "Freguesia de São João da Madeira",
+  "declaredNames": [
+    "junta de freguesia de são joão da madeira"
+  ],
+  "country": {
+    "name": "Portugal",
+    "code": "PT"
+  },
+  "lifetime": {
+    "totalContracts": 1,
+    "supplierCount": 0,
+    "supplierTotalEUR": 0,
+    "buyerCount": 1,
+    "buyerTotalEUR": 30
+  },
+  "politicians": [
+    {
+      "holderId": 8321,
+      "name": "Artur Ventura Ribeiro Nunes",
+      "tier": "C",
+      "kinds": [
+        "activity"
+      ],
+      "roles": [
+        "secretário"
+      ],
+      "ongoing": true,
+      "exposure": null
+    }
+  ],
+  "activity": {
+    "perYear": [
+      {
+        "year": 2026,
+        "supplier": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "buyer": {
+          "count": 1,
+          "valueEUR": 30
+        },
+        "competitorCount": 0
+      }
+    ],
+    "byProcedureType": {},
+    "supplierTop": [],
+    "buyerTop": [
+      {
+        "id": 14950943,
+        "date": "2026-04-29",
+        "procedureType": "Consulta Prévia",
+        "valueEUR": 30,
+        "otherPartyNif": "501564624",
+        "otherPartyName": "Quinta dos Compadres",
+        "object": "fornecimento de almoços"
+      }
+    ],
+    "competitorTop": [],
+    "supplierNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "buyerNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "amendments": {
+      "amendedContractCount": 0,
+      "amendmentDeltaEUR": 0
+    },
+    "discounts": {
+      "withAnuncioCount": 0,
+      "meanDiscountPct": null
+    },
+    "distinctBuyers": 0,
+    "distinctSuppliers": 1,
+    "topBuyers": [],
+    "topSuppliers": [
+      {
+        "nif": "501564624",
+        "name": "Quinta dos Compadres",
+        "count": 1,
+        "valueEUR": 30
+      }
+    ]
+  }
+}

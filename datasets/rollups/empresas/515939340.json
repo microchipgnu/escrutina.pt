@@ -1,0 +1,125 @@
+{
+  "schemaVersion": 1,
+  "nif": "515939340",
+  "canonicalName": "CRIAP Business, Lda",
+  "declaredNames": [
+    "CRIAP BUSINESS LDA"
+  ],
+  "country": {
+    "name": "Portugal",
+    "code": "PT"
+  },
+  "lifetime": {
+    "totalContracts": 2,
+    "supplierCount": 2,
+    "supplierTotalEUR": 15045,
+    "buyerCount": 0,
+    "buyerTotalEUR": 0
+  },
+  "politicians": [
+    {
+      "holderId": 7504,
+      "name": "Filipe António Osório de Almeida Pontes",
+      "tier": "C",
+      "kinds": [
+        "activity"
+      ],
+      "roles": [
+        "Formador"
+      ],
+      "ongoing": true,
+      "exposure": {
+        "contractCount": 2,
+        "totalValueEUR": 15045,
+        "ajusteDiretoCount": 2,
+        "ajusteDiretoValueEUR": 15045,
+        "distinctBuyers": 1,
+        "firstYear": 2020,
+        "lastYear": 2021
+      }
+    }
+  ],
+  "activity": {
+    "perYear": [
+      {
+        "year": 2020,
+        "supplier": {
+          "count": 1,
+          "valueEUR": 6045
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
+      },
+      {
+        "year": 2021,
+        "supplier": {
+          "count": 1,
+          "valueEUR": 9000
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
+      }
+    ],
+    "byProcedureType": {
+      "Ajuste Direto Regime Geral": {
+        "count": 2,
+        "valueEUR": 15045
+      }
+    },
+    "supplierTop": [
+      {
+        "id": 7596749,
+        "date": "2021-04-01",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 9000,
+        "otherPartyNif": "600086755",
+        "otherPartyName": "Comissão Nacional de Promoção dos Direitos e Proteção das Crianças e Jovens",
+        "object": "Aquisição de serviços de cedência de sala de virtual para a realização de 15 eventos, no total de 40 horas, no âmbito do Projeto Formação co"
+      },
+      {
+        "id": 7234199,
+        "date": "2020-10-27",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 6045,
+        "otherPartyNif": "600086755",
+        "otherPartyName": "Comissão Nacional de Promoção dos Direitos e Proteção das Crianças e Jovens",
+        "object": "Procedimento nº 25/CNPDPCJ/2020 - NPD 4395000376 - Aquisição de serviços de cedência de sala virtual para realização de três Encontros Regio"
+      }
+    ],
+    "buyerTop": [],
+    "competitorTop": [],
+    "supplierNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "buyerNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "amendments": {
+      "amendedContractCount": 0,
+      "amendmentDeltaEUR": 0
+    },
+    "discounts": {
+      "withAnuncioCount": 0,
+      "meanDiscountPct": null
+    },
+    "distinctBuyers": 1,
+    "distinctSuppliers": 0,
+    "topBuyers": [
+      {
+        "nif": "600086755",
+        "name": "Comissão Nacional de Promoção dos Direitos e Proteção das Crianças e Jovens",
+        "count": 2,
+        "valueEUR": 15045
+      }
+    ],
+    "topSuppliers": []
+  }
+}

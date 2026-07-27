@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 1,
+  "holderId": 2211,
+  "name": "Damião Martins de Castro",
+  "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-2211/declaracoes",
+  "offices": [
+    {
+      "role": "Vogal",
+      "entity": "Junta de Freguesia de Arroios (Lisboa)",
+      "board": "Junta de Freguesia",
+      "startDate": "2021-10-19T19:08:00.000Z",
+      "endDate": "2025-11-06T15:39:00.000Z",
+      "natureTypeLabel": "Cessação",
+      "year": 2025
+    },
+    {
+      "role": "Vogal",
+      "entity": "Junta de Freguesia de Arroios (Lisboa)",
+      "board": "Junta de Freguesia",
+      "startDate": "2021-10-19T19:08:00.000Z",
+      "endDate": null,
+      "natureTypeLabel": "Substituição",
+      "year": 2025
+    }
+  ],
+  "declarationCount": 2,
+  "mostRecentDeclarationId": 9134,
+  "parliamentary": null,
+  "companies": [
+    {
+      "nif": "507543998",
+      "displayName": "4Kastro Consultadoria Financeira, S.A.",
+      "links": [
+        {
+          "kind": "shareholding",
+          "declarationId": 9134,
+          "ongoing": true,
+          "declaredSharePercent": 0.6262,
+          "declaredSocialValueEUR": 151550000
+        },
+        {
+          "kind": "shareholding",
+          "declarationId": 8462,
+          "ongoing": true,
+          "declaredSharePercent": 0.6262,
+          "declaredSocialValueEUR": 151550000
+        }
+      ],
+      "tier": "A",
+      "exposure": null
+    },
+    {
+      "nif": "510832890",
+      "displayName": "Junta de Freguesia de Arroios",
+      "canonicalName": "Freguesia de Arroios (Lisboa)",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 9134,
+          "ongoing": false,
+          "declaredRole": "Vogal",
+          "declaredStartDate": "2021-10-18T14:54:00Z",
+          "declaredEndDate": "2025-11-06T15:55:00Z"
+        }
+      ],
+      "tier": "B",
+      "exposure": null
+    }
+  ],
+  "selfContracting": null,
+  "totals": {
+    "linkedCompanies": 2,
+    "companiesWithContracts": 0,
+    "totalExposureEUR": 0
+  }
+}

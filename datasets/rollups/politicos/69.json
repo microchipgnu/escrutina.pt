@@ -1,0 +1,67 @@
+{
+  "schemaVersion": 1,
+  "holderId": 69,
+  "name": "Silvino Francisco Preto da Silva",
+  "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-69/declaracoes",
+  "offices": [
+    {
+      "role": "Presidente",
+      "entity": "Junta de Freguesia de Silva e Águas Vivas",
+      "board": "Junta de Freguesia",
+      "startDate": "2025-10-28T00:00:00.000Z",
+      "endDate": null,
+      "natureTypeLabel": "ReElection",
+      "year": 2025
+    }
+  ],
+  "declarationCount": 1,
+  "mostRecentDeclarationId": 9955,
+  "parliamentary": null,
+  "companies": [
+    {
+      "nif": "503662615",
+      "displayName": "Mobimiranda Lda",
+      "canonicalName": "Mobimiranda - Comércio de Mobiliário e Equipamentos Lda",
+      "links": [
+        {
+          "kind": "shareholding",
+          "declarationId": 9955,
+          "ongoing": true,
+          "declaredSharePercent": 1,
+          "declaredSocialValueEUR": 997547
+        }
+      ],
+      "tier": "A",
+      "exposure": {
+        "contractCount": 17,
+        "totalValueEUR": 259162.26,
+        "ajusteDiretoCount": 10,
+        "ajusteDiretoValueEUR": 110374.15,
+        "distinctBuyers": 9,
+        "firstYear": 2014,
+        "lastYear": 2026
+      }
+    },
+    {
+      "nif": "510840191",
+      "displayName": "Freguesia Silva e Águas Vivas",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 9955,
+          "ongoing": true,
+          "declaredRole": "Presidente",
+          "declaredStartDate": "2025-10-28T00:00:00Z"
+        }
+      ],
+      "tier": "B",
+      "exposure": null
+    }
+  ],
+  "selfContracting": null,
+  "totals": {
+    "linkedCompanies": 2,
+    "companiesWithContracts": 1,
+    "totalExposureEUR": 259162.26
+  }
+}

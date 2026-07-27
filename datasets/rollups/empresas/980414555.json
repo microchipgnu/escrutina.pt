@@ -1,0 +1,156 @@
+{
+  "schemaVersion": 1,
+  "nif": "980414555",
+  "canonicalName": "MGEN - Seguros de Saúde Mutualistas",
+  "declaredNames": [
+    "MGEN - Mutuelle Générale de l'Éducation Nationale"
+  ],
+  "country": {
+    "name": "Portugal",
+    "code": "PT"
+  },
+  "lifetime": {
+    "totalContracts": 2,
+    "supplierCount": 2,
+    "supplierTotalEUR": 17487.96,
+    "buyerCount": 0,
+    "buyerTotalEUR": 0
+  },
+  "politicians": [
+    {
+      "holderId": 2175,
+      "name": "Ricardo Filipe dos Santos Gaspar",
+      "tier": "C",
+      "kinds": [
+        "activity"
+      ],
+      "roles": [
+        "Agente de seguros"
+      ],
+      "ongoing": true,
+      "exposure": {
+        "contractCount": 2,
+        "totalValueEUR": 17487.96,
+        "ajusteDiretoCount": 2,
+        "ajusteDiretoValueEUR": 17487.96,
+        "distinctBuyers": 1,
+        "firstYear": 2019,
+        "lastYear": 2020
+      }
+    }
+  ],
+  "activity": {
+    "perYear": [
+      {
+        "year": 2019,
+        "supplier": {
+          "count": 1,
+          "valueEUR": 8507.37
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
+      },
+      {
+        "year": 2020,
+        "supplier": {
+          "count": 1,
+          "valueEUR": 8980.59
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
+      },
+      {
+        "year": 2022,
+        "supplier": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 2
+      }
+    ],
+    "byProcedureType": {
+      "Ajuste Direto Regime Geral": {
+        "count": 2,
+        "valueEUR": 17487.96
+      }
+    },
+    "supplierTop": [
+      {
+        "id": 7254782,
+        "date": "2020-10-27",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 8980.59,
+        "otherPartyNif": "501957910",
+        "otherPartyName": "Centro de Formação Profissional da Indústria de Fundição",
+        "object": "Aquisição de Serviços de Seguro de Saúde"
+      },
+      {
+        "id": 6335104,
+        "date": "2019-10-30",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 8507.37,
+        "otherPartyNif": "501957910",
+        "otherPartyName": "Centro de Formação Profissional da Indústria de Fundição",
+        "object": "Aquisição de Serviços de Seguro de Saúde"
+      }
+    ],
+    "buyerTop": [],
+    "competitorTop": [
+      {
+        "id": 9737037,
+        "date": "2022-12-31",
+        "procedureType": "Consulta Prévia",
+        "valueEUR": 31553.18,
+        "otherPartyNif": "502227842",
+        "otherPartyName": "Empreendimentos Hidroeléctricos do Alto Tâmega e Barroso, EIM,SA",
+        "object": "Aquisição de seguros de Saúde para os trabalhadores da empresa “EHATB, EIM, SA"
+      },
+      {
+        "id": 8810917,
+        "date": "2022-01-12",
+        "procedureType": "Consulta Prévia",
+        "valueEUR": 29390.2,
+        "otherPartyNif": "502227842",
+        "otherPartyName": "Empreendimentos Hidroeléctricos do Alto Tâmega e Barroso, EIM, SA",
+        "object": "Aquisição de seguros de Saúde para os trabalhadores da empresa EHATB, EIM, SA"
+      }
+    ],
+    "supplierNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "buyerNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "amendments": {
+      "amendedContractCount": 0,
+      "amendmentDeltaEUR": 0
+    },
+    "discounts": {
+      "withAnuncioCount": 0,
+      "meanDiscountPct": null
+    },
+    "distinctBuyers": 1,
+    "distinctSuppliers": 0,
+    "topBuyers": [
+      {
+        "nif": "501957910",
+        "name": "Centro de Formação Profissional da Indústria de Fundição",
+        "count": 2,
+        "valueEUR": 17487.96
+      }
+    ],
+    "topSuppliers": []
+  }
+}

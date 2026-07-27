@@ -1,0 +1,91 @@
+{
+  "schemaVersion": 1,
+  "nif": "519054466",
+  "canonicalName": "Freguesia de Gandra (Esposende)",
+  "declaredNames": [
+    "Junta de Freguesia de Gandra"
+  ],
+  "country": {
+    "name": "Portugal",
+    "code": "PT"
+  },
+  "lifetime": {
+    "totalContracts": 1,
+    "supplierCount": 0,
+    "supplierTotalEUR": 0,
+    "buyerCount": 1,
+    "buyerTotalEUR": 74800
+  },
+  "politicians": [
+    {
+      "holderId": 11691,
+      "name": "Carlos Manuel Gonçalves Vilas Boas",
+      "tier": "B",
+      "kinds": [
+        "activity"
+      ],
+      "roles": [
+        "Presidente"
+      ],
+      "ongoing": true,
+      "exposure": null
+    }
+  ],
+  "activity": {
+    "perYear": [
+      {
+        "year": 2026,
+        "supplier": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "buyer": {
+          "count": 1,
+          "valueEUR": 74800
+        },
+        "competitorCount": 0
+      }
+    ],
+    "byProcedureType": {},
+    "supplierTop": [],
+    "buyerTop": [
+      {
+        "id": 15073482,
+        "date": "2026-06-02",
+        "procedureType": "Consulta Prévia",
+        "valueEUR": 74800,
+        "otherPartyNif": "501445927",
+        "otherPartyName": "IVECO PORTUGAL- COMERCIO DE VEICULOS INDUSTRIAIS,SA",
+        "object": "Aquisição de um miniautocarro"
+      }
+    ],
+    "competitorTop": [],
+    "supplierNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "buyerNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "amendments": {
+      "amendedContractCount": 0,
+      "amendmentDeltaEUR": 0
+    },
+    "discounts": {
+      "withAnuncioCount": 0,
+      "meanDiscountPct": null
+    },
+    "distinctBuyers": 0,
+    "distinctSuppliers": 1,
+    "topBuyers": [],
+    "topSuppliers": [
+      {
+        "nif": "501445927",
+        "name": "IVECO PORTUGAL- COMERCIO DE VEICULOS INDUSTRIAIS,SA",
+        "count": 1,
+        "valueEUR": 74800
+      }
+    ]
+  }
+}

@@ -1,0 +1,125 @@
+{
+  "schemaVersion": 1,
+  "nif": "507702336",
+  "canonicalName": "FREGUESIA DE RESENDE",
+  "declaredNames": [
+    "FREGUESIA DE RESEBDE"
+  ],
+  "country": {
+    "name": "Portugal",
+    "code": "PT"
+  },
+  "lifetime": {
+    "totalContracts": 2,
+    "supplierCount": 2,
+    "supplierTotalEUR": 11000,
+    "buyerCount": 0,
+    "buyerTotalEUR": 0
+  },
+  "politicians": [
+    {
+      "holderId": 4804,
+      "name": "Albano José Dias Moreira Pereira",
+      "tier": "C",
+      "kinds": [
+        "activity"
+      ],
+      "roles": [
+        "MEMBRO DA ASSEMBLEIA DE FREGUESIA"
+      ],
+      "ongoing": false,
+      "exposure": {
+        "contractCount": 2,
+        "totalValueEUR": 11000,
+        "ajusteDiretoCount": 2,
+        "ajusteDiretoValueEUR": 11000,
+        "distinctBuyers": 1,
+        "firstYear": 2023,
+        "lastYear": 2024
+      }
+    }
+  ],
+  "activity": {
+    "perYear": [
+      {
+        "year": 2023,
+        "supplier": {
+          "count": 1,
+          "valueEUR": 5500
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
+      },
+      {
+        "year": 2024,
+        "supplier": {
+          "count": 1,
+          "valueEUR": 5500
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
+      }
+    ],
+    "byProcedureType": {
+      "Ajuste Direto Regime Geral": {
+        "count": 2,
+        "valueEUR": 11000
+      }
+    },
+    "supplierTop": [
+      {
+        "id": 10717665,
+        "date": "2023-12-11",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 5500,
+        "otherPartyNif": "501442600",
+        "otherPartyName": "Centro de Emprego e Formação Profissional do Porto",
+        "object": "PR2023326/1032 – CEDÊNCIA DE INSTALAÇÕES PARA FORMAÇÃO NA MODALIDAE DE VIDA ATIVA ADULTOS"
+      },
+      {
+        "id": 11323830,
+        "date": "2024-12-06",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 5500,
+        "otherPartyNif": "501442600",
+        "otherPartyName": "Instituto do Emprego e da Formação Profissional, I. P.",
+        "object": "PR2024326/1211 - CEDÊNCIA DE INSTALAÇÕES PARA FORMAÇÃO EM VIDA ATIVA - EMPREGO QUALIFICADO"
+      }
+    ],
+    "buyerTop": [],
+    "competitorTop": [],
+    "supplierNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "buyerNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "amendments": {
+      "amendedContractCount": 0,
+      "amendmentDeltaEUR": 0
+    },
+    "discounts": {
+      "withAnuncioCount": 0,
+      "meanDiscountPct": null
+    },
+    "distinctBuyers": 1,
+    "distinctSuppliers": 0,
+    "topBuyers": [
+      {
+        "nif": "501442600",
+        "name": "Centro de Emprego e Formação Profissional do Porto",
+        "count": 2,
+        "valueEUR": 11000
+      }
+    ],
+    "topSuppliers": []
+  }
+}

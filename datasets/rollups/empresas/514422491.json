@@ -1,0 +1,127 @@
+{
+  "schemaVersion": 1,
+  "nif": "514422491",
+  "canonicalName": "Bruno Gomes Marques Lda",
+  "declaredNames": [
+    "Bruno Gomes Marques Lda"
+  ],
+  "country": {
+    "name": "Portugal",
+    "code": "PT"
+  },
+  "lifetime": {
+    "totalContracts": 1,
+    "supplierCount": 1,
+    "supplierTotalEUR": 56849,
+    "buyerCount": 0,
+    "buyerTotalEUR": 0
+  },
+  "politicians": [
+    {
+      "holderId": 12124,
+      "name": "Bruno Armando Gomes Marques",
+      "tier": "B",
+      "kinds": [
+        "activity"
+      ],
+      "roles": [
+        "Gerente"
+      ],
+      "ongoing": true,
+      "exposure": {
+        "contractCount": 1,
+        "totalValueEUR": 56849,
+        "ajusteDiretoCount": 0,
+        "ajusteDiretoValueEUR": 0,
+        "distinctBuyers": 1,
+        "firstYear": 2024,
+        "lastYear": 2024
+      }
+    }
+  ],
+  "activity": {
+    "perYear": [
+      {
+        "year": 2023,
+        "supplier": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 1
+      },
+      {
+        "year": 2024,
+        "supplier": {
+          "count": 1,
+          "valueEUR": 56849
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
+      }
+    ],
+    "byProcedureType": {
+      "Consulta Prévia": {
+        "count": 1,
+        "valueEUR": 56849
+      }
+    },
+    "supplierTop": [
+      {
+        "id": 10769357,
+        "date": "2024-06-11",
+        "procedureType": "Consulta Prévia",
+        "valueEUR": 56849,
+        "otherPartyNif": "502704977",
+        "otherPartyName": "Município de Sever do Vouga",
+        "object": "50.2.15/2024 - Construção /Reabilitação de Habitação (Estratégia Local de Habitação) - Elaboração dos Projetos  antiga escola do Borralhal "
+      }
+    ],
+    "buyerTop": [],
+    "competitorTop": [
+      {
+        "id": 10248559,
+        "date": "2023-09-19",
+        "procedureType": "Concurso público",
+        "valueEUR": 39000,
+        "discountPct": 0.5593,
+        "otherPartyNif": "502704977",
+        "otherPartyName": "Município de Sever do Vouga",
+        "object": "50.2.51 - Elaboração dos Projetos para reabilitação de edifícios destinados à Habitação Social, no âmbito da Estratégia Local de Habitação"
+      }
+    ],
+    "supplierNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "buyerNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "amendments": {
+      "amendedContractCount": 0,
+      "amendmentDeltaEUR": 0
+    },
+    "discounts": {
+      "withAnuncioCount": 0,
+      "meanDiscountPct": null
+    },
+    "distinctBuyers": 1,
+    "distinctSuppliers": 0,
+    "topBuyers": [
+      {
+        "nif": "502704977",
+        "name": "Município de Sever do Vouga",
+        "count": 1,
+        "valueEUR": 56849
+      }
+    ],
+    "topSuppliers": []
+  }
+}

@@ -25,20 +25,9 @@ import {
   type ParlamentoDeputyActivity as ParlamentoT,
 } from "@/core/types";
 import {
-  COMPANY_NIF_TEMPLATES,
-  LIST_TEMPLATES,
-} from "@/sources/ept/list-templates";
-
-interface DeclaredLink {
-  kind: "activity" | "shareholding" | "support" | "other_activity";
-  declarationId: number;
-  declaredEntityName: string | null;
-  declaredRole: string | null;
-  declaredStartDate: string | null;
-  declaredEndDate: string | null;
-  declaredSocialValueEUR: number | null;
-  declaredSharePercent: number | null;
-}
+  collectDeclaredLinks,
+  type DeclaredLink,
+} from "@/analysis/lib/declared-links";
 
 interface ContractModification {
   /** Date the modification was signed / agreed (ISO). */
@@ -245,55 +234,6 @@ const DISCLAIMER =
 
 function baseContractUrl(contractId: number): string {
   return `https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=${contractId}`;
-}
-
-function parseNumeric(v: unknown): number | null {
-  if (v === null || v === undefined || v === "") return null;
-  const n = typeof v === "number" ? v : parseFloat(String(v));
-  return Number.isFinite(n) ? n : null;
-}
-
-function collectDeclaredLinks(politico: PoliticoT, companyNif: string): DeclaredLink[] {
-  const out: DeclaredLink[] = [];
-  for (const decl of politico.content) {
-    for (const row of decl.lists) {
-      const tpl = LIST_TEMPLATES[row.templateUuid];
-      if (!tpl?.nifCol) continue;
-      if (!COMPANY_NIF_TEMPLATES.includes(row.templateUuid as never)) continue;
-      const nif = String(row.cells[tpl.nifCol] ?? "").trim();
-      if (nif !== companyNif) continue;
-
-      const nameVal = tpl.entityNameCol ? row.cells[tpl.entityNameCol] : null;
-      const roleVal = tpl.roleCol ? row.cells[tpl.roleCol] : null;
-      const startVal = tpl.startDateCol ? row.cells[tpl.startDateCol] : null;
-      const endVal = tpl.endDateCol ? row.cells[tpl.endDateCol] : null;
-      const valueVal = tpl.valueCol ? row.cells[tpl.valueCol] : null;
-      // Shareholding list: col5 is share percent.
-      const sharePct =
-        tpl.kind === "shareholdings" ? parseNumeric(row.cells["col5"]) : null;
-
-      const kindMap: Record<string, DeclaredLink["kind"]> = {
-        activities: "activity",
-        shareholdings: "shareholding",
-        supports_benefits: "support",
-        other_activities: "other_activity",
-      };
-      const kind = kindMap[tpl.kind];
-      if (!kind) continue;
-
-      out.push({
-        kind,
-        declarationId: decl.declarationId,
-        declaredEntityName: nameVal ? String(nameVal).trim() : null,
-        declaredRole: roleVal ? String(roleVal).trim() : null,
-        declaredStartDate: startVal ? String(startVal).trim() : null,
-        declaredEndDate: endVal ? String(endVal).trim() : null,
-        declaredSocialValueEUR: parseNumeric(valueVal),
-        declaredSharePercent: sharePct,
-      });
-    }
-  }
-  return out;
 }
 
 /**

@@ -1,0 +1,110 @@
+{
+  "schemaVersion": 1,
+  "nif": "512093164",
+  "canonicalName": "Freguesia de Algarvia",
+  "declaredNames": [
+    "Junta de Freguesia de Algarvia"
+  ],
+  "country": {
+    "name": "Portugal",
+    "code": "PT"
+  },
+  "lifetime": {
+    "totalContracts": 2,
+    "supplierCount": 0,
+    "supplierTotalEUR": 0,
+    "buyerCount": 2,
+    "buyerTotalEUR": 38694.08
+  },
+  "politicians": [
+    {
+      "holderId": 2235,
+      "name": "António José Pacheco Dutra",
+      "tier": "B",
+      "kinds": [
+        "activity"
+      ],
+      "roles": [
+        "Presidente"
+      ],
+      "ongoing": true,
+      "exposure": null
+    }
+  ],
+  "activity": {
+    "perYear": [
+      {
+        "year": 2014,
+        "supplier": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "buyer": {
+          "count": 1,
+          "valueEUR": 16890.79
+        },
+        "competitorCount": 0
+      },
+      {
+        "year": 2018,
+        "supplier": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "buyer": {
+          "count": 1,
+          "valueEUR": 21803.29
+        },
+        "competitorCount": 0
+      }
+    ],
+    "byProcedureType": {},
+    "supplierTop": [],
+    "buyerTop": [
+      {
+        "id": 4844506,
+        "date": "2018-07-25",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 21803.29,
+        "otherPartyNif": "512093180",
+        "otherPartyName": "Rui Alberto Medeiros e Câmara, SU, Lda",
+        "object": "Aquisição de viatura de nove lugares para transporte de crianças"
+      },
+      {
+        "id": 1285676,
+        "date": "2014-07-25",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 16890.79,
+        "object": "Aquisição de Relva Artificial para o Polidesportivo da Junta de Freguesia da Algarvia"
+      }
+    ],
+    "competitorTop": [],
+    "supplierNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "buyerNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "amendments": {
+      "amendedContractCount": 0,
+      "amendmentDeltaEUR": 0
+    },
+    "discounts": {
+      "withAnuncioCount": 0,
+      "meanDiscountPct": null
+    },
+    "distinctBuyers": 0,
+    "distinctSuppliers": 1,
+    "topBuyers": [],
+    "topSuppliers": [
+      {
+        "nif": "512093180",
+        "name": "Rui Alberto Medeiros e Câmara, SU, Lda",
+        "count": 1,
+        "valueEUR": 21803.29
+      }
+    ]
+  }
+}

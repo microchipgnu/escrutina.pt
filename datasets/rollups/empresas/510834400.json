@@ -1,0 +1,82 @@
+{
+  "schemaVersion": 1,
+  "nif": "510834400",
+  "canonicalName": null,
+  "declaredNames": [
+    "Junta de Ancede e Ribadouro"
+  ],
+  "lifetime": null,
+  "politicians": [
+    {
+      "holderId": 9454,
+      "name": "Sérgio Manuel Barbosa Monteiro",
+      "tier": "C",
+      "kinds": [
+        "activity"
+      ],
+      "roles": [
+        "Secretário"
+      ],
+      "ongoing": false,
+      "exposure": null
+    }
+  ],
+  "activity": {
+    "perYear": [
+      {
+        "year": 2026,
+        "supplier": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "buyer": {
+          "count": 1,
+          "valueEUR": 203087.95
+        },
+        "competitorCount": 0
+      }
+    ],
+    "byProcedureType": {},
+    "supplierTop": [],
+    "buyerTop": [
+      {
+        "id": 15203192,
+        "date": "2026-05-13",
+        "procedureType": "Concurso público",
+        "valueEUR": 203087.95,
+        "discountPct": 0.0025,
+        "otherPartyNif": "503514780",
+        "otherPartyName": "CIVILFRO - CONSTRUÇÕES E SERVIÇOS, LDA",
+        "object": "REABILITAÇÃO DE TRÊS FOGOS EM BAIRRO DA ESTAÇÃO"
+      }
+    ],
+    "competitorTop": [],
+    "supplierNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "buyerNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "amendments": {
+      "amendedContractCount": 0,
+      "amendmentDeltaEUR": 0
+    },
+    "discounts": {
+      "withAnuncioCount": 0,
+      "meanDiscountPct": null
+    },
+    "distinctBuyers": 0,
+    "distinctSuppliers": 1,
+    "topBuyers": [],
+    "topSuppliers": [
+      {
+        "nif": "503514780",
+        "name": "CIVILFRO - CONSTRUÇÕES E SERVIÇOS, LDA",
+        "count": 1,
+        "valueEUR": 203087.95
+      }
+    ]
+  }
+}

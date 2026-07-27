@@ -1,0 +1,166 @@
+{
+  "schemaVersion": 1,
+  "nif": "514043873",
+  "canonicalName": "Quinta da Srª. do Ar",
+  "declaredNames": [
+    "QUINTA DA SENHORA DO AR LDA",
+    "Quinta da Senhora do Ar, Lda"
+  ],
+  "country": {
+    "name": "Portugal",
+    "code": "PT"
+  },
+  "lifetime": {
+    "totalContracts": 4,
+    "supplierCount": 4,
+    "supplierTotalEUR": 92549.25,
+    "buyerCount": 0,
+    "buyerTotalEUR": 0
+  },
+  "politicians": [
+    {
+      "holderId": 6533,
+      "name": "Miguel Filipe da Silva Santos",
+      "tier": "A",
+      "kinds": [
+        "activity",
+        "shareholding"
+      ],
+      "roles": [
+        "Gerente não remunerado"
+      ],
+      "ongoing": true,
+      "exposure": {
+        "contractCount": 4,
+        "totalValueEUR": 92549.25,
+        "ajusteDiretoCount": 2,
+        "ajusteDiretoValueEUR": 45504.12,
+        "distinctBuyers": 1,
+        "firstYear": 2022,
+        "lastYear": 2024
+      }
+    }
+  ],
+  "activity": {
+    "perYear": [
+      {
+        "year": 2022,
+        "supplier": {
+          "count": 1,
+          "valueEUR": 25868.95
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
+      },
+      {
+        "year": 2023,
+        "supplier": {
+          "count": 1,
+          "valueEUR": 26147.36
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
+      },
+      {
+        "year": 2024,
+        "supplier": {
+          "count": 2,
+          "valueEUR": 40532.94
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
+      }
+    ],
+    "byProcedureType": {
+      "Ajuste Direto Regime Geral": {
+        "count": 2,
+        "valueEUR": 45504.12
+      },
+      "Consulta Prévia": {
+        "count": 1,
+        "valueEUR": 25868.95
+      },
+      "Concurso público": {
+        "count": 1,
+        "valueEUR": 21176.18
+      }
+    },
+    "supplierTop": [
+      {
+        "id": 9989548,
+        "date": "2023-03-29",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 26147.36,
+        "otherPartyNif": "500900469",
+        "otherPartyName": "Serviço de Utilização Comum dos Hospitais",
+        "object": "Pastelaria Doce e Salgada Saudável Ultracongelada 2023 (posições desertas) Lote 3"
+      },
+      {
+        "id": 9933640,
+        "date": "2022-06-28",
+        "procedureType": "Consulta Prévia",
+        "valueEUR": 25868.95,
+        "otherPartyNif": "500900469",
+        "otherPartyName": "Serviço de Utilização Comum dos Hospitais",
+        "object": "Fornecimento de Pão e  Pastelaria Saudável Ultracongelada"
+      },
+      {
+        "id": 10798681,
+        "date": "2024-04-10",
+        "procedureType": "Concurso público",
+        "valueEUR": 21176.18,
+        "discountPct": 0.8725,
+        "otherPartyNif": "500900469",
+        "otherPartyName": "Serviço de Utilização Comum dos Hospitais",
+        "object": "PA2300521 - CP.23-518. Pão e Pastelaria Congelados Saudável"
+      },
+      {
+        "id": 10797936,
+        "date": "2024-06-26",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 19356.76,
+        "otherPartyNif": "500900469",
+        "otherPartyName": "Serviço de Utilização Comum dos Hospitais",
+        "object": "PR2024/11971 - Aquisição de Pão e Pastelaria Saudavel Ultracong"
+      }
+    ],
+    "buyerTop": [],
+    "competitorTop": [],
+    "supplierNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "buyerNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "amendments": {
+      "amendedContractCount": 0,
+      "amendmentDeltaEUR": 0
+    },
+    "discounts": {
+      "withAnuncioCount": 1,
+      "meanDiscountPct": 0.8725
+    },
+    "distinctBuyers": 1,
+    "distinctSuppliers": 0,
+    "topBuyers": [
+      {
+        "nif": "500900469",
+        "name": "Serviço de Utilização Comum dos Hospitais",
+        "count": 4,
+        "valueEUR": 92549.25
+      }
+    ],
+    "topSuppliers": []
+  }
+}

@@ -1,0 +1,190 @@
+{
+  "schemaVersion": 1,
+  "nif": "501189920",
+  "canonicalName": "ASSOCIACAO HUMANITARIA BOMBEIROS VOLUNTARIOS DE Pombal",
+  "declaredNames": [
+    "Associação Humanitária dos Bombeiros Voluntários de Pombal",
+    "Bombeiros Voluntários de Pombal"
+  ],
+  "country": {
+    "name": "Portugal",
+    "code": "PT"
+  },
+  "lifetime": {
+    "totalContracts": 4,
+    "supplierCount": 3,
+    "supplierTotalEUR": 17384,
+    "buyerCount": 1,
+    "buyerTotalEUR": 183770
+  },
+  "politicians": [
+    {
+      "holderId": 5312,
+      "name": "Gabriel Sérgio Mithá Ribeiro",
+      "tier": "C",
+      "kinds": [
+        "support"
+      ],
+      "roles": [
+        "Apoio",
+        "Donativo"
+      ],
+      "ongoing": true,
+      "exposure": {
+        "contractCount": 3,
+        "totalValueEUR": 17384,
+        "ajusteDiretoCount": 3,
+        "ajusteDiretoValueEUR": 17384,
+        "distinctBuyers": 1,
+        "firstYear": 2016,
+        "lastYear": 2019
+      }
+    },
+    {
+      "holderId": 5907,
+      "name": "João Paulo Antunes dos Santos",
+      "tier": "B",
+      "kinds": [
+        "activity"
+      ],
+      "roles": [
+        "Vice-Presidente da Direção"
+      ],
+      "ongoing": true,
+      "exposure": {
+        "contractCount": 3,
+        "totalValueEUR": 17384,
+        "ajusteDiretoCount": 3,
+        "ajusteDiretoValueEUR": 17384,
+        "distinctBuyers": 1,
+        "firstYear": 2016,
+        "lastYear": 2019
+      }
+    }
+  ],
+  "activity": {
+    "perYear": [
+      {
+        "year": 2016,
+        "supplier": {
+          "count": 1,
+          "valueEUR": 7700
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
+      },
+      {
+        "year": 2017,
+        "supplier": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "buyer": {
+          "count": 1,
+          "valueEUR": 183770
+        },
+        "competitorCount": 0
+      },
+      {
+        "year": 2018,
+        "supplier": {
+          "count": 1,
+          "valueEUR": 7160
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
+      },
+      {
+        "year": 2019,
+        "supplier": {
+          "count": 1,
+          "valueEUR": 2524
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
+      }
+    ],
+    "byProcedureType": {
+      "Ajuste Direto Regime Geral": {
+        "count": 3,
+        "valueEUR": 17384
+      }
+    },
+    "supplierTop": [
+      {
+        "id": 6021284,
+        "date": "2016-11-29",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 7700,
+        "otherPartyNif": "501442600",
+        "otherPartyName": "Instituto do Emprego e da Formação Profissional, I. P.",
+        "object": "20164260527 - Aquisição de serviços de cedência de espaços equipados, destinados à realização da ação de formação de Sapador Florestal - EFA"
+      },
+      {
+        "id": 4513479,
+        "date": "2018-05-03",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 7160,
+        "otherPartyNif": "501442600",
+        "otherPartyName": "Instituto do Emprego e da Formação Profissional, I. P.",
+        "object": "20184260175 - Aq. de Serviços de Cedência de Espaços Equipados e Fornecimento de Serviços Associados para Realização de Acção de Formação - "
+      },
+      {
+        "id": 5875730,
+        "date": "2019-07-31",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 2524,
+        "otherPartyNif": "501442600",
+        "otherPartyName": "Instituto do Emprego e da Formação Profissional, I. P.",
+        "object": "Cedência de espaços equipados e fornecimento de serviços associados, destinados ao desenvolvimento de 631 horas de formação do curso de Sapa"
+      }
+    ],
+    "buyerTop": [
+      {
+        "id": 3696920,
+        "date": "2017-07-06",
+        "procedureType": "Concurso público",
+        "valueEUR": 183770,
+        "discountPct": 0.0328,
+        "object": "Fornecimento de um Veículo Florestal de Combate a Incêndios"
+      }
+    ],
+    "competitorTop": [],
+    "supplierNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "buyerNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "amendments": {
+      "amendedContractCount": 0,
+      "amendmentDeltaEUR": 0
+    },
+    "discounts": {
+      "withAnuncioCount": 0,
+      "meanDiscountPct": null
+    },
+    "distinctBuyers": 1,
+    "distinctSuppliers": 0,
+    "topBuyers": [
+      {
+        "nif": "501442600",
+        "name": "Instituto do Emprego e da Formação Profissional, I. P.",
+        "count": 3,
+        "valueEUR": 17384
+      }
+    ],
+    "topSuppliers": []
+  }
+}

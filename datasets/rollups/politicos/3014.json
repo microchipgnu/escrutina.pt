@@ -1,0 +1,70 @@
+{
+  "schemaVersion": 1,
+  "holderId": 3014,
+  "name": "Nelson da Silva Pereira",
+  "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-3014/declaracoes",
+  "offices": [
+    {
+      "role": "Presidente",
+      "entity": "Junta de Freguesia de Pelariga",
+      "board": "Junta de Freguesia",
+      "startDate": "2021-10-11T13:49:00.000Z",
+      "endDate": "2025-11-01T14:54:00.000Z",
+      "natureTypeLabel": "Cessação",
+      "year": 2025
+    }
+  ],
+  "declarationCount": 1,
+  "mostRecentDeclarationId": 9853,
+  "parliamentary": null,
+  "companies": [
+    {
+      "nif": "506334562",
+      "displayName": "Município de Pombal",
+      "canonicalName": "Município de Pombal",
+      "links": [
+        {
+          "kind": "support",
+          "declarationId": 9853,
+          "ongoing": false,
+          "declaredRole": "senhas de presença",
+          "declaredStartDate": "2021-10-10T23:00:00Z",
+          "declaredEndDate": "2025-11-01T00:00:00Z"
+        }
+      ],
+      "tier": "C",
+      "exposure": {
+        "contractCount": 1,
+        "totalValueEUR": 7800,
+        "ajusteDiretoCount": 1,
+        "ajusteDiretoValueEUR": 7800,
+        "distinctBuyers": 1,
+        "firstYear": 2024,
+        "lastYear": 2024
+      }
+    },
+    {
+      "nif": "507150163",
+      "displayName": "Junta Freguesia de Pelariga",
+      "canonicalName": "Freguesia de Pelariga",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 9853,
+          "ongoing": false,
+          "declaredRole": "Pesidente",
+          "declaredStartDate": "2021-10-10T23:00:00Z",
+          "declaredEndDate": "2025-11-01T00:00:00Z"
+        }
+      ],
+      "tier": "C",
+      "exposure": null
+    }
+  ],
+  "selfContracting": null,
+  "totals": {
+    "linkedCompanies": 2,
+    "companiesWithContracts": 1,
+    "totalExposureEUR": 7800
+  }
+}

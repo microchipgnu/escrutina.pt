@@ -1,0 +1,125 @@
+{
+  "schemaVersion": 1,
+  "nif": "507183495",
+  "canonicalName": "Freguesia de Amêndoa",
+  "declaredNames": [
+    "Junta de freguesia"
+  ],
+  "country": {
+    "name": "Portugal",
+    "code": "PT"
+  },
+  "lifetime": {
+    "totalContracts": 3,
+    "supplierCount": 0,
+    "supplierTotalEUR": 0,
+    "buyerCount": 3,
+    "buyerTotalEUR": 47864.8
+  },
+  "politicians": [
+    {
+      "holderId": 1545,
+      "name": "Luís Filipe Aparício Lopes",
+      "tier": "B",
+      "kinds": [
+        "activity"
+      ],
+      "roles": [
+        "presidente"
+      ],
+      "ongoing": false,
+      "exposure": null
+    }
+  ],
+  "activity": {
+    "perYear": [
+      {
+        "year": 2023,
+        "supplier": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "buyer": {
+          "count": 2,
+          "valueEUR": 47114.8
+        },
+        "competitorCount": 0
+      },
+      {
+        "year": 2024,
+        "supplier": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "buyer": {
+          "count": 1,
+          "valueEUR": 750
+        },
+        "competitorCount": 0
+      }
+    ],
+    "byProcedureType": {},
+    "supplierTop": [],
+    "buyerTop": [
+      {
+        "id": 10215525,
+        "date": "2023-08-24",
+        "procedureType": "Consulta Prévia",
+        "valueEUR": 46364.8,
+        "otherPartyNif": "504561073",
+        "otherPartyName": "CodesLar - Construções, Unipessoal, Lda",
+        "object": "EMPREITADA de Requalificação da zona ribeirinha do poço Mourão, cuja execução de trabalhos inicia com a limpeza da Ribeira da Galega, na zon"
+      },
+      {
+        "id": 11591681,
+        "procedureType": "Ajuste direto simplificado ao abrigo da Lei n.º 30/2021, de 21.05",
+        "valueEUR": 750,
+        "otherPartyNif": "507980948",
+        "otherPartyName": "Serras Contanova Consulting, S.A",
+        "object": "PDR2020-10.2.1.6-079935"
+      },
+      {
+        "id": 11592269,
+        "procedureType": "Ajuste direto simplificado ao abrigo da Lei n.º 30/2021, de 21.05",
+        "valueEUR": 750,
+        "otherPartyNif": "507980948",
+        "otherPartyName": "Serras Contanova Consulting, S.A",
+        "object": "PDR2020-10.2.1.6-079935"
+      }
+    ],
+    "competitorTop": [],
+    "supplierNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "buyerNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "amendments": {
+      "amendedContractCount": 0,
+      "amendmentDeltaEUR": 0
+    },
+    "discounts": {
+      "withAnuncioCount": 0,
+      "meanDiscountPct": null
+    },
+    "distinctBuyers": 0,
+    "distinctSuppliers": 2,
+    "topBuyers": [],
+    "topSuppliers": [
+      {
+        "nif": "504561073",
+        "name": "CodesLar - Construções, Unipessoal, Lda",
+        "count": 1,
+        "valueEUR": 46364.8
+      },
+      {
+        "nif": "507980948",
+        "name": "Serras Contanova Consulting, S.A",
+        "count": 2,
+        "valueEUR": 1500
+      }
+    ]
+  }
+}

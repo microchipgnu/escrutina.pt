@@ -1,0 +1,105 @@
+{
+  "schemaVersion": 1,
+  "nif": "515466816",
+  "canonicalName": "Plurichem, Lda",
+  "declaredNames": [
+    "Plurichem"
+  ],
+  "country": {
+    "name": "Portugal",
+    "code": "PT"
+  },
+  "lifetime": {
+    "totalContracts": 1,
+    "supplierCount": 1,
+    "supplierTotalEUR": 6756,
+    "buyerCount": 0,
+    "buyerTotalEUR": 0
+  },
+  "politicians": [
+    {
+      "holderId": 5661,
+      "name": "Rui Armindo da Costa Freitas",
+      "tier": "A",
+      "kinds": [
+        "activity",
+        "shareholding"
+      ],
+      "roles": [
+        "Gerente"
+      ],
+      "ongoing": true,
+      "exposure": {
+        "contractCount": 1,
+        "totalValueEUR": 6756,
+        "ajusteDiretoCount": 0,
+        "ajusteDiretoValueEUR": 0,
+        "distinctBuyers": 1,
+        "firstYear": 2020,
+        "lastYear": 2020
+      }
+    }
+  ],
+  "activity": {
+    "perYear": [
+      {
+        "year": 2020,
+        "supplier": {
+          "count": 1,
+          "valueEUR": 6756
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
+      }
+    ],
+    "byProcedureType": {
+      "Consulta Prévia": {
+        "count": 1,
+        "valueEUR": 6756
+      }
+    },
+    "supplierTop": [
+      {
+        "id": 6775505,
+        "date": "2020-07-16",
+        "procedureType": "Consulta Prévia",
+        "valueEUR": 6756,
+        "otherPartyNif": "505948605",
+        "otherPartyName": "Município de Guimarães",
+        "object": "Aquisição de bens - Gel desinfetante de mãos e doseadores"
+      }
+    ],
+    "buyerTop": [],
+    "competitorTop": [],
+    "supplierNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "buyerNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "amendments": {
+      "amendedContractCount": 0,
+      "amendmentDeltaEUR": 0
+    },
+    "discounts": {
+      "withAnuncioCount": 0,
+      "meanDiscountPct": null
+    },
+    "distinctBuyers": 1,
+    "distinctSuppliers": 0,
+    "topBuyers": [
+      {
+        "nif": "505948605",
+        "name": "Município de Guimarães",
+        "count": 1,
+        "valueEUR": 6756
+      }
+    ],
+    "topSuppliers": []
+  }
+}

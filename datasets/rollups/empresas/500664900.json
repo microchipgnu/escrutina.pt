@@ -1,0 +1,104 @@
+{
+  "schemaVersion": 1,
+  "nif": "500664900",
+  "canonicalName": "Cooperativa Agricola 29 de Julho, CRL",
+  "declaredNames": [
+    "Cooperativa Agrícola 29 Julho, CRL"
+  ],
+  "country": {
+    "name": "Portugal",
+    "code": "PT"
+  },
+  "lifetime": {
+    "totalContracts": 2,
+    "supplierCount": 2,
+    "supplierTotalEUR": 8949.5,
+    "buyerCount": 0,
+    "buyerTotalEUR": 0
+  },
+  "politicians": [
+    {
+      "holderId": 10959,
+      "name": "Ambrósio António Morgado Silvano",
+      "tier": "C",
+      "kinds": [
+        "activity"
+      ],
+      "roles": [
+        "Secretario"
+      ],
+      "ongoing": false,
+      "exposure": {
+        "contractCount": 1,
+        "totalValueEUR": 6048.5,
+        "ajusteDiretoCount": 1,
+        "ajusteDiretoValueEUR": 6048.5,
+        "distinctBuyers": 1,
+        "firstYear": 2014,
+        "lastYear": 2014
+      }
+    }
+  ],
+  "activity": {
+    "perYear": [
+      {
+        "year": 2014,
+        "supplier": {
+          "count": 1,
+          "valueEUR": 6048.5
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
+      }
+    ],
+    "byProcedureType": {
+      "Ajuste Direto Regime Geral": {
+        "count": 1,
+        "valueEUR": 6048.5
+      }
+    },
+    "supplierTop": [
+      {
+        "id": 970361,
+        "date": "2014-02-04",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 6048.5,
+        "otherPartyNif": "502789824",
+        "otherPartyName": "Município de Avis",
+        "object": "Aquisição de produtos de limpeza"
+      }
+    ],
+    "buyerTop": [],
+    "competitorTop": [],
+    "supplierNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "buyerNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "amendments": {
+      "amendedContractCount": 0,
+      "amendmentDeltaEUR": 0
+    },
+    "discounts": {
+      "withAnuncioCount": 0,
+      "meanDiscountPct": null
+    },
+    "distinctBuyers": 1,
+    "distinctSuppliers": 0,
+    "topBuyers": [
+      {
+        "nif": "502789824",
+        "name": "Município de Avis",
+        "count": 1,
+        "valueEUR": 6048.5
+      }
+    ],
+    "topSuppliers": []
+  }
+}

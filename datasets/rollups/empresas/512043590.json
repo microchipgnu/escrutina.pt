@@ -1,0 +1,104 @@
+{
+  "schemaVersion": 1,
+  "nif": "512043590",
+  "canonicalName": "Freguesia de Santana",
+  "declaredNames": [
+    "JUNTA DE FREGUESIA DE SANTANA"
+  ],
+  "country": {
+    "name": "Portugal",
+    "code": "PT"
+  },
+  "lifetime": {
+    "totalContracts": 1,
+    "supplierCount": 0,
+    "supplierTotalEUR": 0,
+    "buyerCount": 1,
+    "buyerTotalEUR": 47672.1
+  },
+  "politicians": [
+    {
+      "holderId": 10107,
+      "name": "Arnaldo Medeiros Aguiar",
+      "tier": "C",
+      "kinds": [
+        "activity"
+      ],
+      "roles": [
+        "SECRETÁRIO"
+      ],
+      "ongoing": false,
+      "exposure": null
+    },
+    {
+      "holderId": 10108,
+      "name": "Franco José Furtado Andrade",
+      "tier": "C",
+      "kinds": [
+        "activity"
+      ],
+      "roles": [
+        "TESOUREIRO"
+      ],
+      "ongoing": false,
+      "exposure": null
+    }
+  ],
+  "activity": {
+    "perYear": [
+      {
+        "year": 2017,
+        "supplier": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "buyer": {
+          "count": 1,
+          "valueEUR": 47672.1
+        },
+        "competitorCount": 0
+      }
+    ],
+    "byProcedureType": {},
+    "supplierTop": [],
+    "buyerTop": [
+      {
+        "id": 4366205,
+        "date": "2017-09-27",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 47672.1,
+        "otherPartyNif": "512029911",
+        "otherPartyName": "Construções Achadense, Lda",
+        "object": "Beneficiação do Complexo Desportivo de Santana, colocação de relva sintética."
+      }
+    ],
+    "competitorTop": [],
+    "supplierNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "buyerNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "amendments": {
+      "amendedContractCount": 0,
+      "amendmentDeltaEUR": 0
+    },
+    "discounts": {
+      "withAnuncioCount": 0,
+      "meanDiscountPct": null
+    },
+    "distinctBuyers": 0,
+    "distinctSuppliers": 1,
+    "topBuyers": [],
+    "topSuppliers": [
+      {
+        "nif": "512029911",
+        "name": "Construções Achadense, Lda",
+        "count": 1,
+        "valueEUR": 47672.1
+      }
+    ]
+  }
+}

@@ -1,0 +1,104 @@
+{
+  "schemaVersion": 1,
+  "nif": "507195469",
+  "canonicalName": "JUNTA DE FREGUESIA DE BAÇAL",
+  "declaredNames": [
+    "Junta de Freguesia de Baçal"
+  ],
+  "country": {
+    "name": "Portugal",
+    "code": "PT"
+  },
+  "lifetime": {
+    "totalContracts": 1,
+    "supplierCount": 1,
+    "supplierTotalEUR": 675,
+    "buyerCount": 0,
+    "buyerTotalEUR": 0
+  },
+  "politicians": [
+    {
+      "holderId": 3982,
+      "name": "Luís Filipe Pires Carvalho",
+      "tier": "B",
+      "kinds": [
+        "activity"
+      ],
+      "roles": [
+        "Presidente"
+      ],
+      "ongoing": false,
+      "exposure": {
+        "contractCount": 1,
+        "totalValueEUR": 675,
+        "ajusteDiretoCount": 1,
+        "ajusteDiretoValueEUR": 675,
+        "distinctBuyers": 1,
+        "firstYear": 2015,
+        "lastYear": 2015
+      }
+    }
+  ],
+  "activity": {
+    "perYear": [
+      {
+        "year": 2015,
+        "supplier": {
+          "count": 1,
+          "valueEUR": 675
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
+      }
+    ],
+    "byProcedureType": {
+      "Ajuste Direto Regime Geral": {
+        "count": 1,
+        "valueEUR": 675
+      }
+    },
+    "supplierTop": [
+      {
+        "id": 1511688,
+        "date": "2015-07-06",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 675,
+        "otherPartyNif": "501442600",
+        "otherPartyName": "Instituto do Emprego e da Formação Profissional, I. P.",
+        "object": "N-EFBR - 20153220424 Aquisição de serviços de espaço para formação profissional"
+      }
+    ],
+    "buyerTop": [],
+    "competitorTop": [],
+    "supplierNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "buyerNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "amendments": {
+      "amendedContractCount": 0,
+      "amendmentDeltaEUR": 0
+    },
+    "discounts": {
+      "withAnuncioCount": 0,
+      "meanDiscountPct": null
+    },
+    "distinctBuyers": 1,
+    "distinctSuppliers": 0,
+    "topBuyers": [
+      {
+        "nif": "501442600",
+        "name": "Instituto do Emprego e da Formação Profissional, I. P.",
+        "count": 1,
+        "valueEUR": 675
+      }
+    ],
+    "topSuppliers": []
+  }
+}

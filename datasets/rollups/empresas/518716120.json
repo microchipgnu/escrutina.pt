@@ -1,0 +1,104 @@
+{
+  "schemaVersion": 1,
+  "nif": "518716120",
+  "canonicalName": "Associação REC",
+  "declaredNames": [
+    "Associação REC - Rede de Economias Criativas"
+  ],
+  "country": {
+    "name": "Portugal",
+    "code": "PT"
+  },
+  "lifetime": {
+    "totalContracts": 1,
+    "supplierCount": 1,
+    "supplierTotalEUR": 49000,
+    "buyerCount": 0,
+    "buyerTotalEUR": 0
+  },
+  "politicians": [
+    {
+      "holderId": 8108,
+      "name": "João Miguel Castro de Oliveira",
+      "tier": "C",
+      "kinds": [
+        "activity"
+      ],
+      "roles": [
+        "representante Municipio na Direcção"
+      ],
+      "ongoing": true,
+      "exposure": {
+        "contractCount": 1,
+        "totalValueEUR": 49000,
+        "ajusteDiretoCount": 1,
+        "ajusteDiretoValueEUR": 49000,
+        "distinctBuyers": 1,
+        "firstYear": 2025,
+        "lastYear": 2025
+      }
+    }
+  ],
+  "activity": {
+    "perYear": [
+      {
+        "year": 2025,
+        "supplier": {
+          "count": 1,
+          "valueEUR": 49000
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
+      }
+    ],
+    "byProcedureType": {
+      "Ajuste Direto Regime Geral": {
+        "count": 1,
+        "valueEUR": 49000
+      }
+    },
+    "supplierTop": [
+      {
+        "id": 12003629,
+        "date": "2025-11-24",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 49000,
+        "otherPartyNif": "600080684",
+        "otherPartyName": "Secretaria-Geral do Ministério da Saúde",
+        "object": "NPD: 2897007531 _ Aquisição de Serviços de Entidade para o Desenvolvimento de Programa de promoção de Recovery e de Suporte de Pares"
+      }
+    ],
+    "buyerTop": [],
+    "competitorTop": [],
+    "supplierNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "buyerNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "amendments": {
+      "amendedContractCount": 0,
+      "amendmentDeltaEUR": 0
+    },
+    "discounts": {
+      "withAnuncioCount": 0,
+      "meanDiscountPct": null
+    },
+    "distinctBuyers": 1,
+    "distinctSuppliers": 0,
+    "topBuyers": [
+      {
+        "nif": "600080684",
+        "name": "Secretaria-Geral do Ministério da Saúde",
+        "count": 1,
+        "valueEUR": 49000
+      }
+    ],
+    "topSuppliers": []
+  }
+}

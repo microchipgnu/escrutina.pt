@@ -1,0 +1,117 @@
+{
+  "schemaVersion": 1,
+  "nif": "501302751",
+  "canonicalName": "Pedrosa & Rodrigues, S.A.",
+  "declaredNames": [
+    "PEDROSA & RODRIGUES, S.A."
+  ],
+  "country": {
+    "name": "Portugal",
+    "code": "PT"
+  },
+  "lifetime": {
+    "totalContracts": 2,
+    "supplierCount": 2,
+    "supplierTotalEUR": 3300.65,
+    "buyerCount": 0,
+    "buyerTotalEUR": 0
+  },
+  "politicians": [
+    {
+      "holderId": 908,
+      "name": "João Maurício Campos Barros",
+      "tier": "B",
+      "kinds": [
+        "activity"
+      ],
+      "roles": [
+        "ADMINISTRATIVO"
+      ],
+      "ongoing": true,
+      "exposure": {
+        "contractCount": 2,
+        "totalValueEUR": 3300.65,
+        "ajusteDiretoCount": 0,
+        "ajusteDiretoValueEUR": 0,
+        "distinctBuyers": 2,
+        "firstYear": null,
+        "lastYear": null
+      }
+    }
+  ],
+  "activity": {
+    "perYear": [
+      {
+        "year": 2020,
+        "supplier": {
+          "count": 2,
+          "valueEUR": 3300.65
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
+      }
+    ],
+    "byProcedureType": {
+      "Ajuste direto simplificado": {
+        "count": 2,
+        "valueEUR": 3300.65
+      }
+    },
+    "supplierTop": [
+      {
+        "id": 6747893,
+        "procedureType": "Ajuste direto simplificado",
+        "valueEUR": 2040.65,
+        "otherPartyNif": "600086780",
+        "otherPartyName": "Gabinete da Secretária de Estado da Justiça",
+        "object": "Aquisição de máscaras cirúrgicas"
+      },
+      {
+        "id": 7372912,
+        "procedureType": "Ajuste direto simplificado",
+        "valueEUR": 1260,
+        "otherPartyNif": "506843190",
+        "otherPartyName": "Município de Armamar",
+        "object": "Aquisição de 500 máscaras reutilizáveis"
+      }
+    ],
+    "buyerTop": [],
+    "competitorTop": [],
+    "supplierNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "buyerNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "amendments": {
+      "amendedContractCount": 0,
+      "amendmentDeltaEUR": 0
+    },
+    "discounts": {
+      "withAnuncioCount": 0,
+      "meanDiscountPct": null
+    },
+    "distinctBuyers": 2,
+    "distinctSuppliers": 0,
+    "topBuyers": [
+      {
+        "nif": "600086780",
+        "name": "Gabinete da Secretária de Estado da Justiça",
+        "count": 1,
+        "valueEUR": 2040.65
+      },
+      {
+        "nif": "506843190",
+        "name": "Município de Armamar",
+        "count": 1,
+        "valueEUR": 1260
+      }
+    ],
+    "topSuppliers": []
+  }
+}

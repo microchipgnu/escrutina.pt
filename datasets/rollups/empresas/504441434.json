@@ -1,0 +1,173 @@
+{
+  "schemaVersion": 1,
+  "nif": "504441434",
+  "canonicalName": "Fundo de Contragarantia Mútuo (FCGM)",
+  "declaredNames": [
+    "Fundo de Contragarantia Mútuo"
+  ],
+  "country": {
+    "name": "Portugal",
+    "code": "PT"
+  },
+  "lifetime": {
+    "totalContracts": 2,
+    "supplierCount": 2,
+    "supplierTotalEUR": 2636904.53,
+    "buyerCount": 0,
+    "buyerTotalEUR": 0
+  },
+  "politicians": [
+    {
+      "holderId": 6949,
+      "name": "Maria João Dias Pessoa de Araújo",
+      "tier": "B",
+      "kinds": [
+        "activity"
+      ],
+      "roles": [
+        "Presidente do Conselho Geral por inerência"
+      ],
+      "ongoing": false,
+      "exposure": {
+        "contractCount": 2,
+        "totalValueEUR": 2636904.53,
+        "ajusteDiretoCount": 0,
+        "ajusteDiretoValueEUR": 0,
+        "distinctBuyers": 2,
+        "firstYear": 2017,
+        "lastYear": 2019
+      }
+    }
+  ],
+  "activity": {
+    "perYear": [
+      {
+        "year": 2017,
+        "supplier": {
+          "count": 1,
+          "valueEUR": 1167373.28
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 4
+      },
+      {
+        "year": 2019,
+        "supplier": {
+          "count": 1,
+          "valueEUR": 1469531.25
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
+      }
+    ],
+    "byProcedureType": {
+      "Concurso público": {
+        "count": 1,
+        "valueEUR": 1469531.25
+      },
+      "Concurso limitado por prévia qualificação": {
+        "count": 1,
+        "valueEUR": 1167373.28
+      }
+    },
+    "supplierTop": [
+      {
+        "id": 5633441,
+        "date": "2019-06-12",
+        "procedureType": "Concurso público",
+        "valueEUR": 1469531.25,
+        "discountPct": 0.0203,
+        "otherPartyNif": "511152302",
+        "otherPartyName": "Instituto de Desenvolvimento Empresarial",
+        "object": "Seleção de um Fundo de Contragarantia (FCG), para a garantia de crédito às PME"
+      },
+      {
+        "id": 3539419,
+        "date": "2017-07-20",
+        "procedureType": "Concurso limitado por prévia qualificação",
+        "valueEUR": 1167373.28,
+        "otherPartyNif": "600086739",
+        "otherPartyName": "Estrutura de Gestão do IFRRU 2020",
+        "object": "Mobilizar recursos com o objetivo de implementar instrumentos financeiros de garantia ou contragarantia com vista à otimização e maximização"
+      }
+    ],
+    "buyerTop": [],
+    "competitorTop": [
+      {
+        "id": 3513372,
+        "date": "2017-07-12",
+        "procedureType": "Concurso limitado por prévia qualificação",
+        "valueEUR": 2126422.33,
+        "otherPartyNif": "600086739",
+        "otherPartyName": "Estrutura de Gestão do IFRRU 2020",
+        "object": "Mobilizar recursos para investir nos beneficiários finais com vista à otimização e maximização dos diversos recursos financeiros destinados "
+      },
+      {
+        "id": 3587171,
+        "date": "2017-08-09",
+        "procedureType": "Concurso limitado por prévia qualificação",
+        "valueEUR": 1551713.59,
+        "otherPartyNif": "600086739",
+        "otherPartyName": "Estrutura de Gestão do IFRRU 2020",
+        "object": "Mobilizar recursos para investir nos beneficiários finais com vista à otimização e maximização dos diversos recursos financeiros destinados "
+      },
+      {
+        "id": 3637526,
+        "date": "2017-08-28",
+        "procedureType": "Concurso limitado por prévia qualificação",
+        "valueEUR": 977004.85,
+        "otherPartyNif": "600086739",
+        "otherPartyName": "Estrutura de Gestão do IFRRU 2020",
+        "object": "Mobilizar recursos para investir nos beneficiários finais com vista à otimização e maximização dos\ndiversos recursos financeiros destinados "
+      },
+      {
+        "id": 3651287,
+        "date": "2017-09-04",
+        "procedureType": "Concurso limitado por prévia qualificação",
+        "valueEUR": 689650.49,
+        "otherPartyNif": "600086739",
+        "otherPartyName": "Estrutura de Gestão do IFRRU 2020",
+        "object": "Mobilizar recursos para investir nos beneficiários finais com vista à otimização e maximização dos\ndiversos recursos financeiros destinados "
+      }
+    ],
+    "supplierNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "buyerNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "amendments": {
+      "amendedContractCount": 0,
+      "amendmentDeltaEUR": 0
+    },
+    "discounts": {
+      "withAnuncioCount": 1,
+      "meanDiscountPct": 0.0203
+    },
+    "distinctBuyers": 2,
+    "distinctSuppliers": 0,
+    "topBuyers": [
+      {
+        "nif": "511152302",
+        "name": "Instituto de Desenvolvimento Empresarial",
+        "count": 1,
+        "valueEUR": 1469531.25
+      },
+      {
+        "nif": "600086739",
+        "name": "Estrutura de Gestão do IFRRU 2020",
+        "count": 1,
+        "valueEUR": 1167373.28
+      }
+    ],
+    "topSuppliers": []
+  }
+}

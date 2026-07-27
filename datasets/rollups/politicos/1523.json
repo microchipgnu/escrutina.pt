@@ -1,0 +1,108 @@
+{
+  "schemaVersion": 1,
+  "holderId": 1523,
+  "name": "Manuel Januário dos Santos Velho",
+  "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-1523/declaracoes",
+  "offices": [
+    {
+      "role": "Presidente",
+      "entity": "Junta de Freguesia de Fontão",
+      "board": "Junta de Freguesia",
+      "startDate": "2021-10-14T23:00:00.000Z",
+      "endDate": "2025-10-23T23:00:00.000Z",
+      "natureTypeLabel": "Cessação",
+      "year": 2026
+    }
+  ],
+  "declarationCount": 1,
+  "mostRecentDeclarationId": 12825,
+  "parliamentary": null,
+  "companies": [
+    {
+      "nif": "508977398",
+      "displayName": "Fertil.com",
+      "canonicalName": "Fertil.Com, Gestão e Valorização de Resíduos",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 12825,
+          "ongoing": true,
+          "declaredRole": "Trabalhador agricola",
+          "declaredStartDate": "2019-02-15T00:00:00Z"
+        }
+      ],
+      "tier": "C",
+      "exposure": {
+        "contractCount": 2,
+        "totalValueEUR": 155711,
+        "ajusteDiretoCount": 2,
+        "ajusteDiretoValueEUR": 155711,
+        "distinctBuyers": 2,
+        "firstYear": 2012,
+        "lastYear": 2019
+      }
+    },
+    {
+      "nif": "505723280",
+      "displayName": "Manuel Velho Comercio de areaias e britas",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 12825,
+          "ongoing": true,
+          "declaredRole": "socio gerente",
+          "declaredStartDate": "2001-11-23T00:00:00Z"
+        },
+        {
+          "kind": "shareholding",
+          "declarationId": 12825,
+          "ongoing": true,
+          "declaredSharePercent": 0.5,
+          "declaredSocialValueEUR": 6250000
+        }
+      ],
+      "tier": "A",
+      "exposure": null
+    },
+    {
+      "nif": "506811913",
+      "displayName": "Municipio Ponte de Lima",
+      "canonicalName": "Município de Ponte de Lima",
+      "links": [
+        {
+          "kind": "support",
+          "declarationId": 12825,
+          "ongoing": false,
+          "declaredRole": "senhas e presenças",
+          "declaredStartDate": "2021-10-11T23:00:00Z",
+          "declaredEndDate": "2025-10-24T23:00:00Z"
+        }
+      ],
+      "tier": "C",
+      "exposure": null
+    },
+    {
+      "nif": "507414829",
+      "displayName": "Junta de Freguesia de Fontão",
+      "canonicalName": "Freguesia de Fontão",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 12825,
+          "ongoing": false,
+          "declaredRole": "Presidente",
+          "declaredStartDate": "2021-09-28T23:00:00Z",
+          "declaredEndDate": "2025-10-24T10:20:00Z"
+        }
+      ],
+      "tier": "B",
+      "exposure": null
+    }
+  ],
+  "selfContracting": null,
+  "totals": {
+    "linkedCompanies": 4,
+    "companiesWithContracts": 1,
+    "totalExposureEUR": 155711
+  }
+}

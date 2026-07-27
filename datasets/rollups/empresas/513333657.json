@@ -1,0 +1,154 @@
+{
+  "schemaVersion": 1,
+  "nif": "513333657",
+  "canonicalName": "WellPartners",
+  "declaredNames": [
+    "Wellpartners Unipessoal, Lda"
+  ],
+  "country": {
+    "name": "Portugal",
+    "code": "PT"
+  },
+  "lifetime": {
+    "totalContracts": 2,
+    "supplierCount": 2,
+    "supplierTotalEUR": 83134,
+    "buyerCount": 0,
+    "buyerTotalEUR": 0
+  },
+  "politicians": [
+    {
+      "holderId": 6894,
+      "name": "Francisco Goiana Godinho da Silva",
+      "tier": "C",
+      "kinds": [
+        "activity"
+      ],
+      "roles": [
+        "Chief Strategy Officer"
+      ],
+      "ongoing": false,
+      "exposure": {
+        "contractCount": 2,
+        "totalValueEUR": 83134,
+        "ajusteDiretoCount": 2,
+        "ajusteDiretoValueEUR": 83134,
+        "distinctBuyers": 2,
+        "firstYear": 2016,
+        "lastYear": 2017
+      }
+    }
+  ],
+  "activity": {
+    "perYear": [
+      {
+        "year": 2016,
+        "supplier": {
+          "count": 1,
+          "valueEUR": 50760
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
+      },
+      {
+        "year": 2017,
+        "supplier": {
+          "count": 1,
+          "valueEUR": 32374
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
+      },
+      {
+        "year": 2025,
+        "supplier": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 1
+      }
+    ],
+    "byProcedureType": {
+      "Ajuste Direto Regime Geral": {
+        "count": 2,
+        "valueEUR": 83134
+      }
+    },
+    "supplierTop": [
+      {
+        "id": 2192467,
+        "date": "2016-05-16",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 50760,
+        "otherPartyNif": "502661038",
+        "otherPartyName": "Município de Abrantes",
+        "object": "Aquisição de serviços de assessoria técnica na área do Planeamento Estratégico"
+      },
+      {
+        "id": 3176682,
+        "date": "2017-03-27",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 32374,
+        "otherPartyNif": "501272968",
+        "otherPartyName": "Município de Elvas",
+        "object": "2.ª Fase do Plano de Reabilitação do Comércio Local no Centro Histórico de Elvas"
+      }
+    ],
+    "buyerTop": [],
+    "competitorTop": [
+      {
+        "id": 15054393,
+        "date": "2025-11-10",
+        "procedureType": "Concurso público",
+        "valueEUR": 70560,
+        "discountPct": 0.667,
+        "otherPartyNif": "516726862",
+        "otherPartyName": "Unidade Local de Saúde de Loures-Odivelas, EPE",
+        "object": "LICENCIAMENTO DE PLATAFORMA DE APOIO À DECISÃO CLÍNICA, EM MODALIDADE SOFTWARE-AS-A-SERVICE"
+      }
+    ],
+    "supplierNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "buyerNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "amendments": {
+      "amendedContractCount": 0,
+      "amendmentDeltaEUR": 0
+    },
+    "discounts": {
+      "withAnuncioCount": 0,
+      "meanDiscountPct": null
+    },
+    "distinctBuyers": 2,
+    "distinctSuppliers": 0,
+    "topBuyers": [
+      {
+        "nif": "502661038",
+        "name": "Município de Abrantes",
+        "count": 1,
+        "valueEUR": 50760
+      },
+      {
+        "nif": "501272968",
+        "name": "Município de Elvas",
+        "count": 1,
+        "valueEUR": 32374
+      }
+    ],
+    "topSuppliers": []
+  }
+}

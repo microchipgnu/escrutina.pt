@@ -1,0 +1,101 @@
+{
+  "schemaVersion": 1,
+  "holderId": 4343,
+  "name": "Francisco Manuel Sousa Botelho",
+  "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-4343/declaracoes",
+  "offices": [
+    {
+      "role": "Administrador Executivo",
+      "entity": "EDA - Electricidade dos Açores, S.A.",
+      "board": "Conselho de Administração",
+      "startDate": "2026-04-28T00:00:00.000Z",
+      "endDate": "2026-04-28T13:46:00.000Z",
+      "natureTypeLabel": "ReElection",
+      "year": 2026
+    },
+    {
+      "role": "Gerente",
+      "entity": "SEGMA - Serviços de Engenharia, Gestão e Manutenção, Lda.",
+      "board": "Gerência",
+      "startDate": "2025-12-18T01:00:00.000Z",
+      "endDate": null,
+      "natureTypeLabel": "ReElection",
+      "year": 2026
+    },
+    {
+      "role": "Administrador Executivo",
+      "entity": "EDA Renováveis, S.A.",
+      "board": "Conselho de Administração",
+      "startDate": "2025-03-21T01:00:00.000Z",
+      "endDate": null,
+      "natureTypeLabel": "ReElection",
+      "year": 2025
+    }
+  ],
+  "declarationCount": 3,
+  "mostRecentDeclarationId": 13758,
+  "parliamentary": null,
+  "companies": [
+    {
+      "nif": "512047707",
+      "displayName": "SEGMA - Serviços de Engenharia, Gestão e Manutenção, Lda.",
+      "canonicalName": "SEGMA – SERVIÇOS DE ENGENHARIA, GESTÃO E MANUTENÇÃO, LDA",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 13758,
+          "ongoing": true,
+          "declaredRole": "Gerente",
+          "declaredStartDate": "2025-12-18T01:00:00Z"
+        }
+      ],
+      "tier": "B",
+      "exposure": {
+        "contractCount": 216,
+        "totalValueEUR": 15701105.68,
+        "ajusteDiretoCount": 175,
+        "ajusteDiretoValueEUR": 4249377.04,
+        "distinctBuyers": 52,
+        "firstYear": 2012,
+        "lastYear": 2026
+      }
+    },
+    {
+      "nif": "512026840",
+      "displayName": "EDA Renováveis, S.A.",
+      "canonicalName": "EDA Renováveis, SA",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 13758,
+          "ongoing": true,
+          "declaredRole": "Administrador",
+          "declaredStartDate": "2021-02-08T01:00:00Z"
+        },
+        {
+          "kind": "activity",
+          "declarationId": 11990,
+          "ongoing": true,
+          "declaredRole": "Administrador",
+          "declaredStartDate": "2021-02-08T01:00:00Z"
+        }
+      ],
+      "tier": "B",
+      "exposure": {
+        "contractCount": 5,
+        "totalValueEUR": 303795,
+        "ajusteDiretoCount": 4,
+        "ajusteDiretoValueEUR": 244905,
+        "distinctBuyers": 5,
+        "firstYear": 2012,
+        "lastYear": 2019
+      }
+    }
+  ],
+  "selfContracting": null,
+  "totals": {
+    "linkedCompanies": 2,
+    "companiesWithContracts": 2,
+    "totalExposureEUR": 16004900.68
+  }
+}

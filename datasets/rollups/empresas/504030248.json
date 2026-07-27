@@ -1,0 +1,106 @@
+{
+  "schemaVersion": 1,
+  "nif": "504030248",
+  "canonicalName": "Jose Dotti - Com. Equip. Indust. Agrícola, Ldª",
+  "declaredNames": [
+    "Jose Dotti Com Eq Ag Ind Unipessoal Lda",
+    "José Dotti Comércio Equipamentos Agrícolas e Industrias Unip"
+  ],
+  "country": {
+    "name": "Portugal",
+    "code": "PT"
+  },
+  "lifetime": {
+    "totalContracts": 2,
+    "supplierCount": 2,
+    "supplierTotalEUR": 13674.4,
+    "buyerCount": 0,
+    "buyerTotalEUR": 0
+  },
+  "politicians": [
+    {
+      "holderId": 8066,
+      "name": "José Frederico Abecassis Dotti",
+      "tier": "A",
+      "kinds": [
+        "activity",
+        "shareholding"
+      ],
+      "roles": [
+        "Gestor"
+      ],
+      "ongoing": true,
+      "exposure": {
+        "contractCount": 1,
+        "totalValueEUR": 5322.76,
+        "ajusteDiretoCount": 1,
+        "ajusteDiretoValueEUR": 5322.76,
+        "distinctBuyers": 1,
+        "firstYear": 2022,
+        "lastYear": 2022
+      }
+    }
+  ],
+  "activity": {
+    "perYear": [
+      {
+        "year": 2022,
+        "supplier": {
+          "count": 1,
+          "valueEUR": 5322.76
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
+      }
+    ],
+    "byProcedureType": {
+      "Ajuste Direto Regime Geral": {
+        "count": 1,
+        "valueEUR": 5322.76
+      }
+    },
+    "supplierTop": [
+      {
+        "id": 10451736,
+        "date": "2022-12-26",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 5322.76,
+        "otherPartyNif": "507237900",
+        "otherPartyName": "Freguesia da Barrosa",
+        "object": "Aquisição de Bens Corta Relva e Roçadora para a Freguesia de Barrosa - 06/2022"
+      }
+    ],
+    "buyerTop": [],
+    "competitorTop": [],
+    "supplierNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "buyerNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "amendments": {
+      "amendedContractCount": 0,
+      "amendmentDeltaEUR": 0
+    },
+    "discounts": {
+      "withAnuncioCount": 0,
+      "meanDiscountPct": null
+    },
+    "distinctBuyers": 1,
+    "distinctSuppliers": 0,
+    "topBuyers": [
+      {
+        "nif": "507237900",
+        "name": "Freguesia da Barrosa",
+        "count": 1,
+        "valueEUR": 5322.76
+      }
+    ],
+    "topSuppliers": []
+  }
+}

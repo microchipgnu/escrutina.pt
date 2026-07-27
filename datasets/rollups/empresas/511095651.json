@@ -1,0 +1,109 @@
+{
+  "schemaVersion": 1,
+  "nif": "511095651",
+  "canonicalName": "Casa do Povo da Quinta Grande",
+  "declaredNames": [
+    "Casa do Povo da Quinta Grande"
+  ],
+  "country": {
+    "name": "Portugal",
+    "code": "PT"
+  },
+  "lifetime": {
+    "totalContracts": 2,
+    "supplierCount": 0,
+    "supplierTotalEUR": 0,
+    "buyerCount": 2,
+    "buyerTotalEUR": 46311
+  },
+  "politicians": [
+    {
+      "holderId": 8768,
+      "name": "Sónia Maria de Faria Pereira",
+      "tier": "B",
+      "kinds": [
+        "activity"
+      ],
+      "roles": [
+        "Presidente Assembleia Geral"
+      ],
+      "ongoing": true,
+      "exposure": null
+    }
+  ],
+  "activity": {
+    "perYear": [
+      {
+        "year": 2020,
+        "supplier": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "buyer": {
+          "count": 1,
+          "valueEUR": 43611
+        },
+        "competitorCount": 0
+      },
+      {
+        "year": 2025,
+        "supplier": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "buyer": {
+          "count": 1,
+          "valueEUR": 2700
+        },
+        "competitorCount": 0
+      }
+    ],
+    "byProcedureType": {},
+    "supplierTop": [],
+    "buyerTop": [
+      {
+        "id": 7147960,
+        "date": "2020-08-01",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 43611,
+        "otherPartyNif": "511022220",
+        "otherPartyName": "Nunes & Freitas, LDA",
+        "object": "Aquisição e fornecimento de géneros alimentares e bens de primeira necessidade."
+      },
+      {
+        "id": 11447350,
+        "procedureType": "Ajuste direto simplificado ao abrigo da Lei n.º 30/2021, de 21.05",
+        "valueEUR": 2700,
+        "object": "Aquisição de serviços de animação do evento \"Mostra Regional do Chícharo 2023\""
+      }
+    ],
+    "competitorTop": [],
+    "supplierNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "buyerNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "amendments": {
+      "amendedContractCount": 0,
+      "amendmentDeltaEUR": 0
+    },
+    "discounts": {
+      "withAnuncioCount": 0,
+      "meanDiscountPct": null
+    },
+    "distinctBuyers": 0,
+    "distinctSuppliers": 1,
+    "topBuyers": [],
+    "topSuppliers": [
+      {
+        "nif": "511022220",
+        "name": "Nunes & Freitas, LDA",
+        "count": 1,
+        "valueEUR": 43611
+      }
+    ]
+  }
+}

@@ -1,0 +1,95 @@
+{
+  "schemaVersion": 1,
+  "holderId": 4955,
+  "name": "Tiago Barreto Caldeira Antunes",
+  "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-4955/declaracoes",
+  "offices": [
+    {
+      "role": "Secretário de Estado Adjunto do Primeiro-Ministro",
+      "entity": "Governo",
+      "board": "Governo da República",
+      "startDate": "2019-10-25T23:00:00.000Z",
+      "endDate": "2022-03-30T14:19:00.000Z",
+      "natureTypeLabel": "Final",
+      "year": 2025
+    },
+    {
+      "role": "Secretário de Estado dos Assuntos Europeus",
+      "entity": "Governo",
+      "board": "Governo da República",
+      "startDate": "2022-03-29T23:00:00.000Z",
+      "endDate": "2024-04-01T23:00:00.000Z",
+      "natureTypeLabel": "Cessação",
+      "year": 2024
+    }
+  ],
+  "declarationCount": 2,
+  "mostRecentDeclarationId": 4914,
+  "parliamentary": null,
+  "companies": [
+    {
+      "nif": "502736208",
+      "displayName": "Faculdade de Direito da Universidade de Lisboa",
+      "canonicalName": "Faculdade de Direito da Universidade de Lisboa",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 4914,
+          "ongoing": true,
+          "declaredRole": "Professor",
+          "declaredStartDate": "2024-04-03T14:39:00Z"
+        }
+      ],
+      "tier": "C",
+      "exposure": {
+        "contractCount": 7,
+        "totalValueEUR": 51664,
+        "ajusteDiretoCount": 5,
+        "ajusteDiretoValueEUR": 29539,
+        "distinctBuyers": 7,
+        "firstYear": 2015,
+        "lastYear": 2025
+      }
+    },
+    {
+      "nif": "600056112",
+      "displayName": "Governo da República",
+      "canonicalName": "Gabinete da Secretária de Estado Adjunta do Primeiro Ministro",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 793,
+          "ongoing": false,
+          "declaredRole": "Secretário de Estado Adjunto do Primeiro Ministro",
+          "declaredStartDate": "2019-10-25T23:00:00Z",
+          "declaredEndDate": "2022-03-29T23:00:00Z"
+        }
+      ],
+      "tier": "C",
+      "exposure": null
+    },
+    {
+      "nif": "600061280",
+      "displayName": "Governo da República",
+      "canonicalName": "Gabinete do Ministro dos Negócios Estrangeiros",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 4914,
+          "ongoing": false,
+          "declaredRole": "Secretário de Estado dos Assuntos Europeus",
+          "declaredStartDate": "2022-03-29T23:00:00Z",
+          "declaredEndDate": "2024-04-02T14:38:00Z"
+        }
+      ],
+      "tier": "C",
+      "exposure": null
+    }
+  ],
+  "selfContracting": null,
+  "totals": {
+    "linkedCompanies": 3,
+    "companiesWithContracts": 1,
+    "totalExposureEUR": 51664
+  }
+}

@@ -1,0 +1,108 @@
+{
+  "schemaVersion": 1,
+  "holderId": 1760,
+  "name": "Filipe Martiniano Martins de Sousa",
+  "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-1760/declaracoes",
+  "offices": [
+    {
+      "role": "Deputado",
+      "entity": "Assembleia da República - XVII Legislatura",
+      "board": "Assembleia da República",
+      "startDate": "2025-06-03T19:14:00.000Z",
+      "endDate": null,
+      "natureTypeLabel": "Inicial",
+      "year": 2025
+    },
+    {
+      "role": "Presidente da Câmara Municipal",
+      "entity": "Câmara Municipal de Santa Cruz (Madeira)",
+      "board": "Câmara Municipal",
+      "startDate": "2021-10-13T23:00:00.000Z",
+      "endDate": "2025-06-02T15:21:00.000Z",
+      "natureTypeLabel": "Cessação",
+      "year": 2025
+    }
+  ],
+  "declarationCount": 2,
+  "mostRecentDeclarationId": 6796,
+  "parliamentary": {
+    "matched": true,
+    "ambiguous": false,
+    "parties": [
+      "JPP"
+    ],
+    "legislatures": [
+      "XIV",
+      "XV",
+      "XVI",
+      "XVII"
+    ],
+    "initiativeCount": 31,
+    "interventionCount": 147,
+    "committeeCount": 5
+  },
+  "companies": [
+    {
+      "nif": "511244681",
+      "displayName": "Câmara Municipal de Santa Cruz",
+      "canonicalName": "Município de Santa Cruz",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 6796,
+          "ongoing": true,
+          "declaredRole": "Presidente",
+          "declaredStartDate": "2013-10-13T23:00:00Z"
+        },
+        {
+          "kind": "activity",
+          "declarationId": 6718,
+          "ongoing": false,
+          "declaredRole": "Presidente",
+          "declaredStartDate": "2021-10-16T10:42:00Z",
+          "declaredEndDate": "2025-06-02T10:42:00Z"
+        }
+      ],
+      "tier": "B",
+      "exposure": {
+        "contractCount": 1,
+        "totalValueEUR": 129933.47,
+        "ajusteDiretoCount": 0,
+        "ajusteDiretoValueEUR": 0,
+        "distinctBuyers": 1,
+        "firstYear": 2025,
+        "lastYear": 2025
+      }
+    },
+    {
+      "nif": "513418571",
+      "displayName": "Partido JPP - Juntos Pelo Povo",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 6796,
+          "ongoing": false,
+          "declaredRole": "Presidente",
+          "declaredStartDate": "2019-01-02T11:48:00Z",
+          "declaredEndDate": "2023-07-12T10:51:00Z"
+        },
+        {
+          "kind": "activity",
+          "declarationId": 6718,
+          "ongoing": false,
+          "declaredRole": "Presidente",
+          "declaredStartDate": "2019-01-02T11:48:00Z",
+          "declaredEndDate": "2023-07-12T10:51:00Z"
+        }
+      ],
+      "tier": "B",
+      "exposure": null
+    }
+  ],
+  "selfContracting": null,
+  "totals": {
+    "linkedCompanies": 2,
+    "companiesWithContracts": 1,
+    "totalExposureEUR": 129933.47
+  }
+}

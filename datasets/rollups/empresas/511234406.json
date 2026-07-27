@@ -1,0 +1,91 @@
+{
+  "schemaVersion": 1,
+  "nif": "511234406",
+  "canonicalName": "Freguesia de Campanário",
+  "declaredNames": [
+    "Junta de Freguesia de Campanário"
+  ],
+  "country": {
+    "name": "Portugal",
+    "code": "PT"
+  },
+  "lifetime": {
+    "totalContracts": 1,
+    "supplierCount": 0,
+    "supplierTotalEUR": 0,
+    "buyerCount": 1,
+    "buyerTotalEUR": 32710.73
+  },
+  "politicians": [
+    {
+      "holderId": 3770,
+      "name": "João David Jardim de Sousa",
+      "tier": "B",
+      "kinds": [
+        "activity"
+      ],
+      "roles": [
+        "Presidente de Junta de Freguesia"
+      ],
+      "ongoing": false,
+      "exposure": null
+    }
+  ],
+  "activity": {
+    "perYear": [
+      {
+        "year": 2023,
+        "supplier": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "buyer": {
+          "count": 1,
+          "valueEUR": 32710.73
+        },
+        "competitorCount": 0
+      }
+    ],
+    "byProcedureType": {},
+    "supplierTop": [],
+    "buyerTop": [
+      {
+        "id": 10701248,
+        "date": "2023-12-22",
+        "procedureType": "Consulta Prévia",
+        "valueEUR": 32710.73,
+        "otherPartyNif": "511005083",
+        "otherPartyName": "Mendes Gomes & C Lda",
+        "object": "“AQUISIÇÃO DE VEÍCULO LIGEIRO DE MERCADORIAS DE CAIXA ABERTA"
+      }
+    ],
+    "competitorTop": [],
+    "supplierNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "buyerNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "amendments": {
+      "amendedContractCount": 0,
+      "amendmentDeltaEUR": 0
+    },
+    "discounts": {
+      "withAnuncioCount": 0,
+      "meanDiscountPct": null
+    },
+    "distinctBuyers": 0,
+    "distinctSuppliers": 1,
+    "topBuyers": [],
+    "topSuppliers": [
+      {
+        "nif": "511005083",
+        "name": "Mendes Gomes & C Lda",
+        "count": 1,
+        "valueEUR": 32710.73
+      }
+    ]
+  }
+}

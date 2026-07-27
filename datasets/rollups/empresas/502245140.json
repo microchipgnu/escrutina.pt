@@ -1,0 +1,170 @@
+{
+  "schemaVersion": 1,
+  "nif": "502245140",
+  "canonicalName": "Real Vida Seguros, SA",
+  "declaredNames": [
+    "Real Vida Seguros, S.A.",
+    "Real vida seguros, S.A"
+  ],
+  "country": {
+    "name": "Portugal",
+    "code": "PT"
+  },
+  "lifetime": {
+    "totalContracts": 2,
+    "supplierCount": 2,
+    "supplierTotalEUR": 87637.81,
+    "buyerCount": 0,
+    "buyerTotalEUR": 0
+  },
+  "politicians": [
+    {
+      "holderId": 2175,
+      "name": "Ricardo Filipe dos Santos Gaspar",
+      "tier": "C",
+      "kinds": [
+        "activity"
+      ],
+      "roles": [
+        "Agente de seguros"
+      ],
+      "ongoing": true,
+      "exposure": {
+        "contractCount": 2,
+        "totalValueEUR": 87637.81,
+        "ajusteDiretoCount": 0,
+        "ajusteDiretoValueEUR": 0,
+        "distinctBuyers": 1,
+        "firstYear": 2022,
+        "lastYear": 2025
+      }
+    },
+    {
+      "holderId": 3873,
+      "name": "Pedro Miguel dos Santos",
+      "tier": "C",
+      "kinds": [
+        "activity"
+      ],
+      "roles": [
+        "Agente de seguros"
+      ],
+      "ongoing": true,
+      "exposure": {
+        "contractCount": 2,
+        "totalValueEUR": 87637.81,
+        "ajusteDiretoCount": 0,
+        "ajusteDiretoValueEUR": 0,
+        "distinctBuyers": 1,
+        "firstYear": 2022,
+        "lastYear": 2025
+      }
+    }
+  ],
+  "activity": {
+    "perYear": [
+      {
+        "year": 2020,
+        "supplier": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 1
+      },
+      {
+        "year": 2022,
+        "supplier": {
+          "count": 1,
+          "valueEUR": 39240
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
+      },
+      {
+        "year": 2025,
+        "supplier": {
+          "count": 1,
+          "valueEUR": 48397.81
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
+      }
+    ],
+    "byProcedureType": {
+      "Consulta Prévia": {
+        "count": 2,
+        "valueEUR": 87637.81
+      }
+    },
+    "supplierTop": [
+      {
+        "id": 11641719,
+        "date": "2025-07-15",
+        "procedureType": "Consulta Prévia",
+        "valueEUR": 48397.81,
+        "otherPartyNif": "504688880",
+        "otherPartyName": "AEVA - Associação para a Educação e Valorização da Região de Aveiro",
+        "object": "Seguros de vida para os seus Vice-presidentes"
+      },
+      {
+        "id": 9346527,
+        "date": "2022-07-01",
+        "procedureType": "Consulta Prévia",
+        "valueEUR": 39240,
+        "otherPartyNif": "504688880",
+        "otherPartyName": "AEVA - Associação para a Educação e Valorização da Região de Aveiro",
+        "object": "Consulta Prévia para Aquisição de Seguros de Vida para os Vice-Presidentes."
+      }
+    ],
+    "buyerTop": [],
+    "competitorTop": [
+      {
+        "id": 6882089,
+        "date": "2020-08-19",
+        "procedureType": "Concurso público",
+        "valueEUR": 154000,
+        "discountPct": 0.0494,
+        "otherPartyNif": "502549254",
+        "otherPartyName": "COMISSÃO DO MERCADO DE VALORES MOBILIARIOS",
+        "object": "CP 2020_06 Serviços Gestão Fundo de Pensões da CMVM"
+      }
+    ],
+    "supplierNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "buyerNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "amendments": {
+      "amendedContractCount": 0,
+      "amendmentDeltaEUR": 0
+    },
+    "discounts": {
+      "withAnuncioCount": 0,
+      "meanDiscountPct": null
+    },
+    "distinctBuyers": 1,
+    "distinctSuppliers": 0,
+    "topBuyers": [
+      {
+        "nif": "504688880",
+        "name": "AEVA - Associação para a Educação e Valorização da Região de Aveiro",
+        "count": 2,
+        "valueEUR": 87637.81
+      }
+    ],
+    "topSuppliers": []
+  }
+}

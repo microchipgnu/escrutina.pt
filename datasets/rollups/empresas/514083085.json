@@ -1,0 +1,146 @@
+{
+  "schemaVersion": 1,
+  "nif": "514083085",
+  "canonicalName": "Covifinance, Consultores de Gestão Unipessoal Lda",
+  "declaredNames": [
+    "COVIFINANCE CONSULTORES DE GESTÃO UNIPESSOAL LDA"
+  ],
+  "country": {
+    "name": "Portugal",
+    "code": "PT"
+  },
+  "lifetime": {
+    "totalContracts": 3,
+    "supplierCount": 3,
+    "supplierTotalEUR": 28685,
+    "buyerCount": 0,
+    "buyerTotalEUR": 0
+  },
+  "politicians": [
+    {
+      "holderId": 11290,
+      "name": "Hugo Gabriel Correia Gil Carvalheiro",
+      "tier": "C",
+      "kinds": [
+        "other_activity"
+      ],
+      "roles": [
+        "Consultoria"
+      ],
+      "ongoing": true,
+      "exposure": {
+        "contractCount": 3,
+        "totalValueEUR": 28685,
+        "ajusteDiretoCount": 3,
+        "ajusteDiretoValueEUR": 28685,
+        "distinctBuyers": 1,
+        "firstYear": 2018,
+        "lastYear": 2022
+      }
+    }
+  ],
+  "activity": {
+    "perYear": [
+      {
+        "year": 2018,
+        "supplier": {
+          "count": 1,
+          "valueEUR": 8000
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
+      },
+      {
+        "year": 2019,
+        "supplier": {
+          "count": 1,
+          "valueEUR": 8535
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
+      },
+      {
+        "year": 2022,
+        "supplier": {
+          "count": 1,
+          "valueEUR": 12150
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
+      }
+    ],
+    "byProcedureType": {
+      "Ajuste Direto Regime Geral": {
+        "count": 3,
+        "valueEUR": 28685
+      }
+    },
+    "supplierTop": [
+      {
+        "id": 9529218,
+        "date": "2022-10-25",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 12150,
+        "otherPartyNif": "502083514",
+        "otherPartyName": "Universidade da Beira Interior",
+        "object": "AD nº 27/2022 - Aquisição de serviços de Plano de Negócios e Comunicação no âmbito do projeto UI-CAN - Universidades como Interface para o E"
+      },
+      {
+        "id": 5834273,
+        "date": "2019-08-09",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 8535,
+        "otherPartyNif": "502083514",
+        "otherPartyName": "Universidade da Beira Interior",
+        "object": "Ajuste Direto n.º 9/2019 - Prestação de Serviços prevista na execução do projeto TakeOff - Building Global Technology Entrepreneurs for Adva"
+      },
+      {
+        "id": 4829655,
+        "date": "2018-09-17",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 8000,
+        "otherPartyNif": "502083514",
+        "otherPartyName": "Universidade da Beira Interior",
+        "object": "AD nº 14/2018 - Aquisição de Serviços de Apoio Técnico e Logístico à realização dos Workshops das ferramentas computacionais"
+      }
+    ],
+    "buyerTop": [],
+    "competitorTop": [],
+    "supplierNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "buyerNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "amendments": {
+      "amendedContractCount": 0,
+      "amendmentDeltaEUR": 0
+    },
+    "discounts": {
+      "withAnuncioCount": 0,
+      "meanDiscountPct": null
+    },
+    "distinctBuyers": 1,
+    "distinctSuppliers": 0,
+    "topBuyers": [
+      {
+        "nif": "502083514",
+        "name": "Universidade da Beira Interior",
+        "count": 3,
+        "valueEUR": 28685
+      }
+    ],
+    "topSuppliers": []
+  }
+}

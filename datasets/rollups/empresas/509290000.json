@@ -1,0 +1,113 @@
+{
+  "schemaVersion": 1,
+  "nif": "509290000",
+  "canonicalName": "Freguesia de São Cipriano",
+  "declaredNames": [
+    "JUNTA FREGUESIA SÃO CIPRIANO"
+  ],
+  "country": {
+    "name": "Portugal",
+    "code": "PT"
+  },
+  "lifetime": {
+    "totalContracts": 2,
+    "supplierCount": 0,
+    "supplierTotalEUR": 0,
+    "buyerCount": 2,
+    "buyerTotalEUR": 59243.09
+  },
+  "politicians": [
+    {
+      "holderId": 11525,
+      "name": "Aníbal Filipe Monteiro Cardoso",
+      "tier": "B",
+      "kinds": [
+        "activity"
+      ],
+      "roles": [
+        "PRESIDENTE",
+        "VOGAL ASSEMBLEIA GERAL"
+      ],
+      "ongoing": true,
+      "exposure": null
+    }
+  ],
+  "activity": {
+    "perYear": [
+      {
+        "year": 2020,
+        "supplier": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "buyer": {
+          "count": 1,
+          "valueEUR": 45138.86
+        },
+        "competitorCount": 0
+      },
+      {
+        "year": 2022,
+        "supplier": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "buyer": {
+          "count": 1,
+          "valueEUR": 14104.23
+        },
+        "competitorCount": 0
+      }
+    ],
+    "byProcedureType": {},
+    "supplierTop": [],
+    "buyerTop": [
+      {
+        "id": 6491871,
+        "date": "2020-01-14",
+        "procedureType": "Consulta Prévia",
+        "valueEUR": 45138.86,
+        "otherPartyNif": "510977235",
+        "otherPartyName": "Qterris Unipessoal Lda",
+        "object": "Realização de intervenções silvícolas nas faixas de rede primária e rede secundária definidas no plano municipal de defesa da floresta contr"
+      },
+      {
+        "id": 9517810,
+        "date": "2022-09-17",
+        "procedureType": "Consulta Prévia",
+        "valueEUR": 14104.23,
+        "otherPartyNif": "510977235",
+        "otherPartyName": "Qterris Unipessoal Lda",
+        "object": "Serviços de Silvicultura para manutenção das Galerias Ripícolas"
+      }
+    ],
+    "competitorTop": [],
+    "supplierNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "buyerNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "amendments": {
+      "amendedContractCount": 0,
+      "amendmentDeltaEUR": 0
+    },
+    "discounts": {
+      "withAnuncioCount": 0,
+      "meanDiscountPct": null
+    },
+    "distinctBuyers": 0,
+    "distinctSuppliers": 1,
+    "topBuyers": [],
+    "topSuppliers": [
+      {
+        "nif": "510977235",
+        "name": "Qterris Unipessoal Lda",
+        "count": 2,
+        "valueEUR": 59243.09
+      }
+    ]
+  }
+}

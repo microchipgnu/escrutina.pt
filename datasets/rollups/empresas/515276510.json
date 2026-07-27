@@ -1,0 +1,105 @@
+{
+  "schemaVersion": 1,
+  "nif": "515276510",
+  "canonicalName": "JORGE MANUEL SAMPAIO LDA",
+  "declaredNames": [
+    "JORGE MANUEL SAMPAIO LDA"
+  ],
+  "country": {
+    "name": "Portugal",
+    "code": "PT"
+  },
+  "lifetime": {
+    "totalContracts": 1,
+    "supplierCount": 1,
+    "supplierTotalEUR": 66000,
+    "buyerCount": 0,
+    "buyerTotalEUR": 0
+  },
+  "politicians": [
+    {
+      "holderId": 8960,
+      "name": "Flávio Jorge Augusto Sampaio",
+      "tier": "C",
+      "kinds": [
+        "activity"
+      ],
+      "roles": [
+        "ENGENHEIRO CIVIL"
+      ],
+      "ongoing": true,
+      "exposure": {
+        "contractCount": 1,
+        "totalValueEUR": 66000,
+        "ajusteDiretoCount": 0,
+        "ajusteDiretoValueEUR": 0,
+        "distinctBuyers": 1,
+        "firstYear": 2024,
+        "lastYear": 2024
+      }
+    }
+  ],
+  "activity": {
+    "perYear": [
+      {
+        "year": 2024,
+        "supplier": {
+          "count": 1,
+          "valueEUR": 66000
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
+      }
+    ],
+    "byProcedureType": {
+      "Consulta Prévia": {
+        "count": 1,
+        "valueEUR": 66000
+      }
+    },
+    "supplierTop": [
+      {
+        "id": 10742652,
+        "date": "2024-02-27",
+        "procedureType": "Consulta Prévia",
+        "valueEUR": 66000,
+        "valueAmendedEUR": 70000,
+        "otherPartyNif": "502466731",
+        "otherPartyName": "Associação «Os Amigos da Nossa Terra»",
+        "object": "O objetivo deste procedimento é executar as obras necessárias de alteração para o aumento de capacidade do Lar São João Baptista de Fernão J"
+      }
+    ],
+    "buyerTop": [],
+    "competitorTop": [],
+    "supplierNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "buyerNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "amendments": {
+      "amendedContractCount": 1,
+      "amendmentDeltaEUR": 4000
+    },
+    "discounts": {
+      "withAnuncioCount": 0,
+      "meanDiscountPct": null
+    },
+    "distinctBuyers": 1,
+    "distinctSuppliers": 0,
+    "topBuyers": [
+      {
+        "nif": "502466731",
+        "name": "Associação «Os Amigos da Nossa Terra»",
+        "count": 1,
+        "valueEUR": 66000
+      }
+    ],
+    "topSuppliers": []
+  }
+}

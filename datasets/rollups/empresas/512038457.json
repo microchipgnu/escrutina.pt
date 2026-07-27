@@ -1,0 +1,91 @@
+{
+  "schemaVersion": 1,
+  "nif": "512038457",
+  "canonicalName": "Freguesia de Sete Cidades",
+  "declaredNames": [
+    "Freguesia de Sete Cidades"
+  ],
+  "country": {
+    "name": "Portugal",
+    "code": "PT"
+  },
+  "lifetime": {
+    "totalContracts": 1,
+    "supplierCount": 0,
+    "supplierTotalEUR": 0,
+    "buyerCount": 1,
+    "buyerTotalEUR": 34331.72
+  },
+  "politicians": [
+    {
+      "holderId": 11429,
+      "name": "José Ricardo Martins de Medeiros",
+      "tier": "C",
+      "kinds": [
+        "activity"
+      ],
+      "roles": [
+        "Tesoureiro"
+      ],
+      "ongoing": false,
+      "exposure": null
+    }
+  ],
+  "activity": {
+    "perYear": [
+      {
+        "year": 2024,
+        "supplier": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "buyer": {
+          "count": 1,
+          "valueEUR": 34331.72
+        },
+        "competitorCount": 0
+      }
+    ],
+    "byProcedureType": {},
+    "supplierTop": [],
+    "buyerTop": [
+      {
+        "id": 11556883,
+        "date": "2024-11-24",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 34331.72,
+        "otherPartyNif": "512006237",
+        "otherPartyName": "MONT´ALVERNE & CA, SA",
+        "object": "Viatura Ligeira de 9 Passageiros"
+      }
+    ],
+    "competitorTop": [],
+    "supplierNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "buyerNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "amendments": {
+      "amendedContractCount": 0,
+      "amendmentDeltaEUR": 0
+    },
+    "discounts": {
+      "withAnuncioCount": 0,
+      "meanDiscountPct": null
+    },
+    "distinctBuyers": 0,
+    "distinctSuppliers": 1,
+    "topBuyers": [],
+    "topSuppliers": [
+      {
+        "nif": "512006237",
+        "name": "MONT´ALVERNE & CA, SA",
+        "count": 1,
+        "valueEUR": 34331.72
+      }
+    ]
+  }
+}

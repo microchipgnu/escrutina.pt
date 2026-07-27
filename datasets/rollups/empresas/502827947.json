@@ -1,0 +1,162 @@
+{
+  "schemaVersion": 1,
+  "nif": "502827947",
+  "canonicalName": "Somirav, Soc. de reparação, montagem e aluguer de máquinas, SA",
+  "declaredNames": [
+    "SOMIRAV SA"
+  ],
+  "country": {
+    "name": "Portugal",
+    "code": "PT"
+  },
+  "lifetime": {
+    "totalContracts": 3,
+    "supplierCount": 3,
+    "supplierTotalEUR": 69961.85,
+    "buyerCount": 0,
+    "buyerTotalEUR": 0
+  },
+  "politicians": [
+    {
+      "holderId": 1206,
+      "name": "Vítor Manuel da Silva Pais",
+      "tier": "C",
+      "kinds": [
+        "activity"
+      ],
+      "roles": [
+        "Director Geral"
+      ],
+      "ongoing": false,
+      "exposure": {
+        "contractCount": 3,
+        "totalValueEUR": 69961.85,
+        "ajusteDiretoCount": 2,
+        "ajusteDiretoValueEUR": 39961.85,
+        "distinctBuyers": 3,
+        "firstYear": 2014,
+        "lastYear": 2026
+      }
+    }
+  ],
+  "activity": {
+    "perYear": [
+      {
+        "year": 2014,
+        "supplier": {
+          "count": 1,
+          "valueEUR": 23841.85
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
+      },
+      {
+        "year": 2022,
+        "supplier": {
+          "count": 1,
+          "valueEUR": 30000
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
+      },
+      {
+        "year": 2026,
+        "supplier": {
+          "count": 1,
+          "valueEUR": 16120
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
+      }
+    ],
+    "byProcedureType": {
+      "Ajuste Direto Regime Geral": {
+        "count": 2,
+        "valueEUR": 39961.85
+      },
+      "Consulta Prévia": {
+        "count": 1,
+        "valueEUR": 30000
+      }
+    },
+    "supplierTop": [
+      {
+        "id": 9326909,
+        "date": "2022-06-23",
+        "procedureType": "Consulta Prévia",
+        "valueEUR": 30000,
+        "otherPartyNif": "509584888",
+        "otherPartyName": "Vitrus Ambiente, E. M., S. A.",
+        "object": "Prestação de serviços contínuos de camião grua e autogrua com manobrador"
+      },
+      {
+        "id": 963826,
+        "date": "2014-01-17",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 23841.85,
+        "otherPartyNif": "512074836",
+        "otherPartyName": "Município de Lajes das Flores",
+        "object": "aquisição de óleos"
+      },
+      {
+        "id": 14331493,
+        "date": "2026-03-24",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 16120,
+        "otherPartyNif": "505181266",
+        "otherPartyName": "Município de Leiria",
+        "object": "AD 63/2026/DICP - Tempestade Kristin - Locação geradores, inclui transporte de entrega e recolha e abastecimento"
+      }
+    ],
+    "buyerTop": [],
+    "competitorTop": [],
+    "supplierNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "buyerNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "amendments": {
+      "amendedContractCount": 0,
+      "amendmentDeltaEUR": 0
+    },
+    "discounts": {
+      "withAnuncioCount": 0,
+      "meanDiscountPct": null
+    },
+    "distinctBuyers": 3,
+    "distinctSuppliers": 0,
+    "topBuyers": [
+      {
+        "nif": "509584888",
+        "name": "Vitrus Ambiente, E. M., S. A.",
+        "count": 1,
+        "valueEUR": 30000
+      },
+      {
+        "nif": "512074836",
+        "name": "Município de Lajes das Flores",
+        "count": 1,
+        "valueEUR": 23841.85
+      },
+      {
+        "nif": "505181266",
+        "name": "Município de Leiria",
+        "count": 1,
+        "valueEUR": 16120
+      }
+    ],
+    "topSuppliers": []
+  }
+}

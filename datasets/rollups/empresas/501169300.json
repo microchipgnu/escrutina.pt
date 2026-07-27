@@ -1,0 +1,112 @@
+{
+  "schemaVersion": 1,
+  "nif": "501169300",
+  "canonicalName": "Freguesia de Sesimbra (Santiago)",
+  "declaredNames": [
+    "Junta de Freguesia de Santiago"
+  ],
+  "country": {
+    "name": "Portugal",
+    "code": "PT"
+  },
+  "lifetime": {
+    "totalContracts": 2,
+    "supplierCount": 0,
+    "supplierTotalEUR": 0,
+    "buyerCount": 2,
+    "buyerTotalEUR": 30615.19
+  },
+  "politicians": [
+    {
+      "holderId": 4649,
+      "name": "Laura Maria Pinto Correia",
+      "tier": "B",
+      "kinds": [
+        "activity",
+        "support"
+      ],
+      "roles": [
+        "3.540,24 €",
+        "Presidente"
+      ],
+      "ongoing": true,
+      "exposure": null
+    }
+  ],
+  "activity": {
+    "perYear": [
+      {
+        "year": 2020,
+        "supplier": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "buyer": {
+          "count": 1,
+          "valueEUR": 12000
+        },
+        "competitorCount": 0
+      },
+      {
+        "year": 2022,
+        "supplier": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "buyer": {
+          "count": 1,
+          "valueEUR": 18615.19
+        },
+        "competitorCount": 0
+      }
+    ],
+    "byProcedureType": {},
+    "supplierTop": [],
+    "buyerTop": [
+      {
+        "id": 10012016,
+        "date": "2022-11-08",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 18615.19,
+        "otherPartyNif": "500035121",
+        "otherPartyName": "CAETANO FORMULA, S.A",
+        "object": "Aquisição de 1 viatura ligeira de passageiros de 5 lugares"
+      },
+      {
+        "id": 7326152,
+        "date": "2020-10-13",
+        "procedureType": "Consulta Prévia",
+        "valueEUR": 12000,
+        "object": "Aquisição de serviços como professor de instrumentos musicais de cordas, formação musical e músico."
+      }
+    ],
+    "competitorTop": [],
+    "supplierNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "buyerNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "amendments": {
+      "amendedContractCount": 0,
+      "amendmentDeltaEUR": 0
+    },
+    "discounts": {
+      "withAnuncioCount": 0,
+      "meanDiscountPct": null
+    },
+    "distinctBuyers": 0,
+    "distinctSuppliers": 1,
+    "topBuyers": [],
+    "topSuppliers": [
+      {
+        "nif": "500035121",
+        "name": "CAETANO FORMULA, S.A",
+        "count": 1,
+        "valueEUR": 18615.19
+      }
+    ]
+  }
+}

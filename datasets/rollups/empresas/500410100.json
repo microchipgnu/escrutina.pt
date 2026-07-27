@@ -1,0 +1,103 @@
+{
+  "schemaVersion": 1,
+  "nif": "500410100",
+  "canonicalName": "Silva & Fernandes Lda",
+  "declaredNames": [
+    "SILVA & FERNANDES, LDA"
+  ],
+  "country": {
+    "name": "Portugal",
+    "code": "PT"
+  },
+  "lifetime": {
+    "totalContracts": 1,
+    "supplierCount": 1,
+    "supplierTotalEUR": 64.32,
+    "buyerCount": 0,
+    "buyerTotalEUR": 0
+  },
+  "politicians": [
+    {
+      "holderId": 2784,
+      "name": "Fernando Adelino Pina Fernandes",
+      "tier": "C",
+      "kinds": [
+        "activity"
+      ],
+      "roles": [
+        "CHEFE DE SERVIÇOS"
+      ],
+      "ongoing": false,
+      "exposure": {
+        "contractCount": 1,
+        "totalValueEUR": 64.32,
+        "ajusteDiretoCount": 0,
+        "ajusteDiretoValueEUR": 0,
+        "distinctBuyers": 1,
+        "firstYear": null,
+        "lastYear": null
+      }
+    }
+  ],
+  "activity": {
+    "perYear": [
+      {
+        "year": 2020,
+        "supplier": {
+          "count": 1,
+          "valueEUR": 64.32
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
+      }
+    ],
+    "byProcedureType": {
+      "Ajuste direto simplificado": {
+        "count": 1,
+        "valueEUR": 64.32
+      }
+    },
+    "supplierTop": [
+      {
+        "id": 6864115,
+        "procedureType": "Ajuste direto simplificado",
+        "valueEUR": 64.32,
+        "otherPartyNif": "501294163",
+        "otherPartyName": "Município de Anadia",
+        "object": "Aquisição de ferro a vapor"
+      }
+    ],
+    "buyerTop": [],
+    "competitorTop": [],
+    "supplierNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "buyerNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "amendments": {
+      "amendedContractCount": 0,
+      "amendmentDeltaEUR": 0
+    },
+    "discounts": {
+      "withAnuncioCount": 0,
+      "meanDiscountPct": null
+    },
+    "distinctBuyers": 1,
+    "distinctSuppliers": 0,
+    "topBuyers": [
+      {
+        "nif": "501294163",
+        "name": "Município de Anadia",
+        "count": 1,
+        "valueEUR": 64.32
+      }
+    ],
+    "topSuppliers": []
+  }
+}

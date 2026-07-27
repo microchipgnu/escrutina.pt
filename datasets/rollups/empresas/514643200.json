@@ -1,0 +1,131 @@
+{
+  "schemaVersion": 1,
+  "nif": "514643200",
+  "canonicalName": "ViaPorto, Operação e Manutenção de Transportes, Unipessoal, Lda.",
+  "declaredNames": [
+    "Viaporto"
+  ],
+  "country": {
+    "name": "Portugal",
+    "code": "PT"
+  },
+  "lifetime": {
+    "totalContracts": 2,
+    "supplierCount": 2,
+    "supplierTotalEUR": 223214285.62,
+    "buyerCount": 0,
+    "buyerTotalEUR": 0
+  },
+  "politicians": [
+    {
+      "holderId": 5990,
+      "name": "Raul Gabriel Palha de Bessa Melo",
+      "tier": "C",
+      "kinds": [
+        "activity"
+      ],
+      "roles": [
+        "Responsável Operacional"
+      ],
+      "ongoing": false,
+      "exposure": {
+        "contractCount": 2,
+        "totalValueEUR": 223214285.62,
+        "ajusteDiretoCount": 1,
+        "ajusteDiretoValueEUR": 18874410.63,
+        "distinctBuyers": 1,
+        "firstYear": 2018,
+        "lastYear": 2025
+      }
+    }
+  ],
+  "activity": {
+    "perYear": [
+      {
+        "year": 2018,
+        "supplier": {
+          "count": 1,
+          "valueEUR": 204339874.99
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
+      },
+      {
+        "year": 2025,
+        "supplier": {
+          "count": 1,
+          "valueEUR": 18874410.63
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
+      }
+    ],
+    "byProcedureType": {
+      "Concurso público": {
+        "count": 1,
+        "valueEUR": 204339874.99
+      },
+      "Ajuste Direto Regime Geral": {
+        "count": 1,
+        "valueEUR": 18874410.63
+      }
+    },
+    "supplierTop": [
+      {
+        "id": 11293048,
+        "date": "2018-01-11",
+        "procedureType": "Concurso público",
+        "valueEUR": 204339874.99,
+        "valueAmendedEUR": 355838199.06,
+        "discountPct": 0.0763,
+        "otherPartyNif": "503278602",
+        "otherPartyName": "Metro do Porto, S. A.",
+        "object": "Subconcessão do Sistema de Metro Ligeiro da Área Metropolitana do Porto"
+      },
+      {
+        "id": 11560178,
+        "date": "2025-06-30",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 18874410.63,
+        "otherPartyNif": "503278602",
+        "otherPartyName": "Metro do Porto, S. A.",
+        "object": "CONTINUIDADE DA PRESTAÇÃO DO SERVIÇO DE OPERAÇÃO E MANUTENÇÃO DO SISTEMA DE METRO LIGEIRO DA ÁREA METROPOLITANA DO PORTO"
+      }
+    ],
+    "buyerTop": [],
+    "competitorTop": [],
+    "supplierNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "buyerNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "amendments": {
+      "amendedContractCount": 1,
+      "amendmentDeltaEUR": 151498324.07
+    },
+    "discounts": {
+      "withAnuncioCount": 1,
+      "meanDiscountPct": 0.0763
+    },
+    "distinctBuyers": 1,
+    "distinctSuppliers": 0,
+    "topBuyers": [
+      {
+        "nif": "503278602",
+        "name": "Metro do Porto, S. A.",
+        "count": 2,
+        "valueEUR": 223214285.62
+      }
+    ],
+    "topSuppliers": []
+  }
+}

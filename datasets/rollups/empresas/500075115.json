@@ -1,0 +1,186 @@
+{
+  "schemaVersion": 1,
+  "nif": "500075115",
+  "canonicalName": "Cooperativa Agrícola de Bebedouro, CRL",
+  "declaredNames": [
+    "cooperativa agrícola do Bebedouro"
+  ],
+  "country": {
+    "name": "Portugal",
+    "code": "PT"
+  },
+  "lifetime": {
+    "totalContracts": 5,
+    "supplierCount": 5,
+    "supplierTotalEUR": 106424.45,
+    "buyerCount": 0,
+    "buyerTotalEUR": 0
+  },
+  "politicians": [
+    {
+      "holderId": 9203,
+      "name": "José Jacírio Teixeira Veríssimo",
+      "tier": "B",
+      "kinds": [
+        "activity"
+      ],
+      "roles": [
+        "Vice-Presidente"
+      ],
+      "ongoing": false,
+      "exposure": {
+        "contractCount": 5,
+        "totalValueEUR": 106424.45,
+        "ajusteDiretoCount": 2,
+        "ajusteDiretoValueEUR": 39980,
+        "distinctBuyers": 2,
+        "firstYear": 2019,
+        "lastYear": 2025
+      }
+    }
+  ],
+  "activity": {
+    "perYear": [
+      {
+        "year": 2019,
+        "supplier": {
+          "count": 2,
+          "valueEUR": 39980
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
+      },
+      {
+        "year": 2022,
+        "supplier": {
+          "count": 1,
+          "valueEUR": 12494.08
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
+      },
+      {
+        "year": 2024,
+        "supplier": {
+          "count": 1,
+          "valueEUR": 27664
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
+      },
+      {
+        "year": 2025,
+        "supplier": {
+          "count": 1,
+          "valueEUR": 26286.37
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
+      }
+    ],
+    "byProcedureType": {
+      "Consulta Prévia": {
+        "count": 3,
+        "valueEUR": 66444.45
+      },
+      "Ajuste Direto Regime Geral": {
+        "count": 2,
+        "valueEUR": 39980
+      }
+    },
+    "supplierTop": [
+      {
+        "id": 10831186,
+        "date": "2024-01-26",
+        "procedureType": "Consulta Prévia",
+        "valueEUR": 27664,
+        "otherPartyNif": "501272976",
+        "otherPartyName": "Município de Montemor-o-Velho",
+        "object": "Fornecimento contínuo de 16.000 litros de gasolina sem chumbo 95 octanas"
+      },
+      {
+        "id": 11311259,
+        "date": "2025-03-11",
+        "procedureType": "Consulta Prévia",
+        "valueEUR": 26286.37,
+        "otherPartyNif": "501272976",
+        "otherPartyName": "Município de Montemor-o-Velho",
+        "object": "Fornecimento contínuo de 15.000 litros de gasolina sem chumbo 95 octanas"
+      },
+      {
+        "id": 5459720,
+        "date": "2019-03-15",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 19990,
+        "otherPartyNif": "501652299",
+        "otherPartyName": "CONFAGRI - Confederação Nacional das Cooperativas Agrícolas e do Crédito Agrícola de Portugal, C. C. R. L.",
+        "object": "1.8-2019 Aquisição de serviços de apoio à formação para o ano de 2019"
+      },
+      {
+        "id": 6229767,
+        "date": "2019-12-30",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 19990,
+        "otherPartyNif": "501652299",
+        "otherPartyName": "CONFAGRI - Confederação Nacional das Cooperativas Agrícolas e do Crédito Agrícola de Portugal, C. C. R. L.",
+        "object": "1.4-2020 Aquisição de serviços de apoio à formação para o ano de 2020"
+      },
+      {
+        "id": 9607955,
+        "date": "2022-10-25",
+        "procedureType": "Consulta Prévia",
+        "valueEUR": 12494.08,
+        "otherPartyNif": "501272976",
+        "otherPartyName": "Município de Montemor-o-Velho",
+        "object": "Aquisição de combustíveis rodoviários (gasolina sem chumbo 95) a granel"
+      }
+    ],
+    "buyerTop": [],
+    "competitorTop": [],
+    "supplierNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "buyerNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "amendments": {
+      "amendedContractCount": 0,
+      "amendmentDeltaEUR": 0
+    },
+    "discounts": {
+      "withAnuncioCount": 0,
+      "meanDiscountPct": null
+    },
+    "distinctBuyers": 2,
+    "distinctSuppliers": 0,
+    "topBuyers": [
+      {
+        "nif": "501272976",
+        "name": "Município de Montemor-o-Velho",
+        "count": 3,
+        "valueEUR": 66444.45
+      },
+      {
+        "nif": "501652299",
+        "name": "CONFAGRI - Confederação Nacional das Cooperativas Agrícolas e do Crédito Agrícola de Portugal, C. C. R. L.",
+        "count": 2,
+        "valueEUR": 39980
+      }
+    ],
+    "topSuppliers": []
+  }
+}

@@ -1,0 +1,83 @@
+{
+  "schemaVersion": 1,
+  "holderId": 3720,
+  "name": "António Manuel Correia de Paiva",
+  "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-3720/declaracoes",
+  "offices": [
+    {
+      "role": "Vereador",
+      "entity": "Câmara Municipal de São Pedro do Sul",
+      "board": "Câmara Municipal",
+      "startDate": "2021-10-14T16:52:00.000Z",
+      "endDate": "2025-10-30T17:52:00.000Z",
+      "natureTypeLabel": "Cessação",
+      "year": 2025
+    }
+  ],
+  "declarationCount": 1,
+  "mostRecentDeclarationId": 10866,
+  "parliamentary": null,
+  "companies": [
+    {
+      "nif": "506785815",
+      "displayName": "Câmara Municipal de s. Pedro do Sul",
+      "canonicalName": "Município de São Pedro do Sul",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 10866,
+          "ongoing": false,
+          "declaredRole": "vereador",
+          "declaredStartDate": "2021-10-14T16:51:00Z",
+          "declaredEndDate": "2025-10-30T00:00:00Z"
+        }
+      ],
+      "tier": "C",
+      "exposure": {
+        "contractCount": 1,
+        "totalValueEUR": 5985,
+        "ajusteDiretoCount": 1,
+        "ajusteDiretoValueEUR": 5985,
+        "distinctBuyers": 1,
+        "firstYear": 2016,
+        "lastYear": 2016
+      }
+    },
+    {
+      "nif": "501433406",
+      "displayName": "Servempresas - Org. e Contabilidade, Lda",
+      "links": [
+        {
+          "kind": "shareholding",
+          "declarationId": 10866,
+          "ongoing": true,
+          "declaredSharePercent": 0.5,
+          "declaredSocialValueEUR": 374098
+        }
+      ],
+      "tier": "A",
+      "exposure": null
+    },
+    {
+      "nif": "514475080",
+      "displayName": "Berçodecimal - Contab. e Fiscalidade, Lda",
+      "links": [
+        {
+          "kind": "shareholding",
+          "declarationId": 10866,
+          "ongoing": true,
+          "declaredSharePercent": 0.7,
+          "declaredSocialValueEUR": 140000
+        }
+      ],
+      "tier": "A",
+      "exposure": null
+    }
+  ],
+  "selfContracting": null,
+  "totals": {
+    "linkedCompanies": 3,
+    "companiesWithContracts": 1,
+    "totalExposureEUR": 5985
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "schemaVersion": 1,
+  "nif": "514106930",
+  "canonicalName": null,
+  "declaredNames": [
+    "Moldmak"
+  ],
+  "lifetime": null,
+  "politicians": [
+    {
+      "holderId": 10828,
+      "name": "João Mairos Castro Quintas",
+      "tier": "C",
+      "kinds": [
+        "activity"
+      ],
+      "roles": [
+        "Engenheiro"
+      ],
+      "ongoing": true,
+      "exposure": null
+    }
+  ],
+  "activity": {
+    "perYear": [
+      {
+        "year": 2023,
+        "supplier": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 2
+      }
+    ],
+    "byProcedureType": {},
+    "supplierTop": [],
+    "buyerTop": [],
+    "competitorTop": [
+      {
+        "id": 10233871,
+        "date": "2023-09-06",
+        "procedureType": "Concurso público",
+        "valueEUR": 145000,
+        "valueAmendedEUR": 145000,
+        "discountPct": 0.2995,
+        "otherPartyNif": "900220538",
+        "otherPartyName": "Centro Formação Profissional Indústria de Cortiça",
+        "object": "CPBL2301 - Sistema de Maquinagem CNC e Laser para Cortiça"
+      },
+      {
+        "id": 10233862,
+        "date": "2023-09-06",
+        "procedureType": "Concurso público",
+        "valueEUR": 40000,
+        "discountPct": 0.8068,
+        "otherPartyNif": "900220538",
+        "otherPartyName": "Centro Formação Profissional Indústria de Cortiça",
+        "object": "CPBL2301 - Sistema de Maquinagem CNC e Laser para Cortiça"
+      }
+    ],
+    "supplierNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "buyerNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "amendments": {
+      "amendedContractCount": 0,
+      "amendmentDeltaEUR": 0
+    },
+    "discounts": {
+      "withAnuncioCount": 0,
+      "meanDiscountPct": null
+    },
+    "distinctBuyers": 0,
+    "distinctSuppliers": 0,
+    "topBuyers": [],
+    "topSuppliers": []
+  }
+}

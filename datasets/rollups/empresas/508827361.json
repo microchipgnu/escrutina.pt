@@ -1,0 +1,160 @@
+{
+  "schemaVersion": 1,
+  "nif": "508827361",
+  "canonicalName": "Rui Branco - Mediação de Seguros e Contabilidade, Lda.",
+  "declaredNames": [
+    "Rui Branco Lda"
+  ],
+  "country": {
+    "name": "Portugal",
+    "code": "PT"
+  },
+  "lifetime": {
+    "totalContracts": 4,
+    "supplierCount": 4,
+    "supplierTotalEUR": 16131.88,
+    "buyerCount": 0,
+    "buyerTotalEUR": 0
+  },
+  "politicians": [
+    {
+      "holderId": 40,
+      "name": "Rui Manuel Branco Rodrigues",
+      "tier": "A",
+      "kinds": [
+        "activity",
+        "shareholding"
+      ],
+      "roles": [
+        "Sócio Gerente"
+      ],
+      "ongoing": true,
+      "exposure": {
+        "contractCount": 4,
+        "totalValueEUR": 16131.88,
+        "ajusteDiretoCount": 2,
+        "ajusteDiretoValueEUR": 9440,
+        "distinctBuyers": 3,
+        "firstYear": 2020,
+        "lastYear": 2021
+      }
+    }
+  ],
+  "activity": {
+    "perYear": [
+      {
+        "year": 2020,
+        "supplier": {
+          "count": 3,
+          "valueEUR": 14346.88
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
+      },
+      {
+        "year": 2021,
+        "supplier": {
+          "count": 1,
+          "valueEUR": 1785
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
+      }
+    ],
+    "byProcedureType": {
+      "Ajuste Direto Regime Geral": {
+        "count": 2,
+        "valueEUR": 9440
+      },
+      "Consulta Prévia": {
+        "count": 2,
+        "valueEUR": 6691.88
+      }
+    },
+    "supplierTop": [
+      {
+        "id": 6302529,
+        "date": "2020-02-03",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 9440,
+        "otherPartyNif": "510949665",
+        "otherPartyName": "Gestvelvet - Consultoria e Formação Profissional, L.da",
+        "object": "AD 01/2020-  Aquisição de serviços de seguros"
+      },
+      {
+        "id": 6271697,
+        "date": "2020-01-30",
+        "procedureType": "Consulta Prévia",
+        "valueEUR": 4906.88,
+        "otherPartyNif": "503978914",
+        "otherPartyName": "Associação Reviver - Pelo Prazer de Viver, Promover a Saúde, a Cultura e a Vida",
+        "object": "CPV 01/2020 - Prestação de Serviços de Seguros"
+      },
+      {
+        "id": 7756740,
+        "date": "2021-06-01",
+        "procedureType": "Consulta Prévia",
+        "valueEUR": 1785,
+        "otherPartyNif": "503978914",
+        "otherPartyName": "Associação Reviver - Pelo Prazer de Viver, Promover a Saúde, a Cultura e a Vida",
+        "object": "Aquisição de apólices de seguros"
+      },
+      {
+        "id": 6298077,
+        "date": "2020-02-05",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 0,
+        "otherPartyNif": "509771980",
+        "otherPartyName": "Estação do Saber, L.da",
+        "object": "Prestação de Serviços de Mediação de Seguros"
+      }
+    ],
+    "buyerTop": [],
+    "competitorTop": [],
+    "supplierNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "buyerNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "amendments": {
+      "amendedContractCount": 0,
+      "amendmentDeltaEUR": 0
+    },
+    "discounts": {
+      "withAnuncioCount": 0,
+      "meanDiscountPct": null
+    },
+    "distinctBuyers": 3,
+    "distinctSuppliers": 0,
+    "topBuyers": [
+      {
+        "nif": "510949665",
+        "name": "Gestvelvet - Consultoria e Formação Profissional, L.da",
+        "count": 1,
+        "valueEUR": 9440
+      },
+      {
+        "nif": "503978914",
+        "name": "Associação Reviver - Pelo Prazer de Viver, Promover a Saúde, a Cultura e a Vida",
+        "count": 2,
+        "valueEUR": 6691.88
+      },
+      {
+        "nif": "509771980",
+        "name": "Estação do Saber, L.da",
+        "count": 1,
+        "valueEUR": 0
+      }
+    ],
+    "topSuppliers": []
+  }
+}

@@ -1,0 +1,91 @@
+{
+  "schemaVersion": 1,
+  "nif": "502061154",
+  "canonicalName": "CENTRO DE DIA DE PONTÉVEL",
+  "declaredNames": [
+    "Centro Dia de POntével"
+  ],
+  "country": {
+    "name": "Portugal",
+    "code": "PT"
+  },
+  "lifetime": {
+    "totalContracts": 1,
+    "supplierCount": 0,
+    "supplierTotalEUR": 0,
+    "buyerCount": 1,
+    "buyerTotalEUR": 31300.47
+  },
+  "politicians": [
+    {
+      "holderId": 9590,
+      "name": "Pedro Miguel Ferreira Reis",
+      "tier": "B",
+      "kinds": [
+        "activity"
+      ],
+      "roles": [
+        "Presidente Direção"
+      ],
+      "ongoing": true,
+      "exposure": null
+    }
+  ],
+  "activity": {
+    "perYear": [
+      {
+        "year": 2022,
+        "supplier": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "buyer": {
+          "count": 1,
+          "valueEUR": 31300.47
+        },
+        "competitorCount": 0
+      }
+    ],
+    "byProcedureType": {},
+    "supplierTop": [],
+    "buyerTop": [
+      {
+        "id": 9759553,
+        "date": "2022-11-23",
+        "procedureType": "Consulta Prévia",
+        "valueEUR": 31300.47,
+        "otherPartyNif": "504226843",
+        "otherPartyName": "LPM",
+        "object": "Aquisição de viatura elétrica adaptada ao Serviço de Apoio Domiciliário"
+      }
+    ],
+    "competitorTop": [],
+    "supplierNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "buyerNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "amendments": {
+      "amendedContractCount": 0,
+      "amendmentDeltaEUR": 0
+    },
+    "discounts": {
+      "withAnuncioCount": 0,
+      "meanDiscountPct": null
+    },
+    "distinctBuyers": 0,
+    "distinctSuppliers": 1,
+    "topBuyers": [],
+    "topSuppliers": [
+      {
+        "nif": "504226843",
+        "name": "LPM",
+        "count": 1,
+        "valueEUR": 31300.47
+      }
+    ]
+  }
+}

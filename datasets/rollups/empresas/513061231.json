@@ -1,0 +1,170 @@
+{
+  "schemaVersion": 1,
+  "nif": "513061231",
+  "canonicalName": "DNA CASCAIS - CASCAIS UM CONCELHO EMPREENDEDOR",
+  "declaredNames": [
+    "Agência DNA Cascais",
+    "DNA Cascais"
+  ],
+  "country": {
+    "name": "Portugal",
+    "code": "PT"
+  },
+  "lifetime": {
+    "totalContracts": 3,
+    "supplierCount": 1,
+    "supplierTotalEUR": 8130.08,
+    "buyerCount": 2,
+    "buyerTotalEUR": 92690
+  },
+  "politicians": [
+    {
+      "holderId": 5884,
+      "name": "Gonçalo Oliveira Lage",
+      "tier": "C",
+      "kinds": [
+        "activity"
+      ],
+      "roles": [
+        "Gestor"
+      ],
+      "ongoing": true,
+      "exposure": {
+        "contractCount": 1,
+        "totalValueEUR": 8130.08,
+        "ajusteDiretoCount": 1,
+        "ajusteDiretoValueEUR": 8130.08,
+        "distinctBuyers": 1,
+        "firstYear": 2015,
+        "lastYear": 2015
+      }
+    },
+    {
+      "holderId": 6239,
+      "name": "Frederico Almeida Aguiar Nunes",
+      "tier": "B",
+      "kinds": [
+        "activity"
+      ],
+      "roles": [
+        "Presidente do Conselho de Administração"
+      ],
+      "ongoing": false,
+      "exposure": {
+        "contractCount": 1,
+        "totalValueEUR": 8130.08,
+        "ajusteDiretoCount": 1,
+        "ajusteDiretoValueEUR": 8130.08,
+        "distinctBuyers": 1,
+        "firstYear": 2015,
+        "lastYear": 2015
+      }
+    }
+  ],
+  "activity": {
+    "perYear": [
+      {
+        "year": 2015,
+        "supplier": {
+          "count": 1,
+          "valueEUR": 8130.08
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
+      },
+      {
+        "year": 2025,
+        "supplier": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "buyer": {
+          "count": 2,
+          "valueEUR": 92690
+        },
+        "competitorCount": 0
+      }
+    ],
+    "byProcedureType": {
+      "Ajuste Direto Regime Geral": {
+        "count": 1,
+        "valueEUR": 8130.08
+      }
+    },
+    "supplierTop": [
+      {
+        "id": 1520538,
+        "date": "2015-04-13",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 8130.08,
+        "otherPartyNif": "509072763",
+        "otherPartyName": "Oceano XXI - Associação para o Conhecimento e Economia do Mar",
+        "object": "Aquisição de serviços especializados para o desenvolvimento de atividades decorrentes do Projeto AtlanticBlue Tech com vista à preparação e "
+      }
+    ],
+    "buyerTop": [
+      {
+        "id": 11606156,
+        "date": "2025-07-25",
+        "procedureType": "Consulta Prévia",
+        "valueEUR": 72890,
+        "otherPartyNif": "509721478",
+        "otherPartyName": "Tomi Portugal, Lda",
+        "object": "Aquisição, instalação e operacionalização do Marketplace; Website e uma aplicação (App) para dispositivos móveis integrada no Marketplace do"
+      },
+      {
+        "id": 11483094,
+        "date": "2025-05-30",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 19800,
+        "otherPartyNif": "502523760",
+        "otherPartyName": "ADNOVAIMS - Associação para o Desenvolvimento da Nova Information Management School (NOVA IMS)",
+        "object": "Elaboração de Requisitos Técnicos do Marketplace, Website, aplicação móvel e mapa interativo no âmbito do bairro comercial Digital de Cascai"
+      }
+    ],
+    "competitorTop": [],
+    "supplierNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "buyerNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "amendments": {
+      "amendedContractCount": 0,
+      "amendmentDeltaEUR": 0
+    },
+    "discounts": {
+      "withAnuncioCount": 0,
+      "meanDiscountPct": null
+    },
+    "distinctBuyers": 1,
+    "distinctSuppliers": 2,
+    "topBuyers": [
+      {
+        "nif": "509072763",
+        "name": "Oceano XXI - Associação para o Conhecimento e Economia do Mar",
+        "count": 1,
+        "valueEUR": 8130.08
+      }
+    ],
+    "topSuppliers": [
+      {
+        "nif": "509721478",
+        "name": "Tomi Portugal, Lda",
+        "count": 1,
+        "valueEUR": 72890
+      },
+      {
+        "nif": "502523760",
+        "name": "ADNOVAIMS - Associação para o Desenvolvimento da Nova Information Management School (NOVA IMS)",
+        "count": 1,
+        "valueEUR": 19800
+      }
+    ]
+  }
+}

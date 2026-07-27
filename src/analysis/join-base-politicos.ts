@@ -19,37 +19,8 @@
 import { createReadStream } from "node:fs";
 import { readdir, readFile, mkdir } from "node:fs/promises";
 import { createInterface } from "node:readline";
-import { Politico, type Politico as PoliticoT, type Contrato } from "@/core/types";
-import {
-  COMPANY_NIF_TEMPLATES,
-  LIST_TEMPLATES,
-  type TemplateKind,
-} from "@/sources/ept/list-templates";
-
-interface NifEntry {
-  politico: PoliticoT;
-  source: "top_level_nif" | "declared_activity" | "declared_shareholding" | "declared_support" | "declared_other_activity";
-  declaredContext?: {
-    kind: TemplateKind;
-    templateLabel: string;
-    declaredEntityName: string | null;
-    declaredRole: string | null;
-    declaredStartDate: string | null;
-    declaredEndDate: string | null;
-    declaredValue: string | null;
-    declarationId: number;
-  };
-}
-
-const SOURCE_BY_KIND: Record<TemplateKind, NifEntry["source"]> = {
-  activities: "declared_activity",
-  shareholdings: "declared_shareholding",
-  supports_benefits: "declared_support",
-  other_activities: "declared_other_activity",
-  real_estate: "top_level_nif",
-  joint_property_co_owners: "top_level_nif",
-  other_situations: "top_level_nif",
-};
+import { Politico, type Contrato, type Politico as PoliticoT } from "@/core/types";
+import { collectNifEntries, type NifEntry } from "@/analysis/lib/declared-links";
 
 interface Lead {
   leadId: string;
@@ -77,75 +48,131 @@ interface Lead {
 const HIGH_VALUE_THRESHOLD = 30_000;
 const AJUSTE_DIRETO_RE = /ajuste\s+direto|negocia[cç][aã]o|consulta\s+pr[ée]via/i;
 
-function nineDigit(v: unknown): string | null {
-  if (v === null || v === undefined) return null;
-  const s = String(v).trim();
-  return /^\d{9}$/.test(s) ? s : null;
+function normalizeName(name: string): string {
+  return name
+    .normalize("NFD")
+    .replace(/\p{Diacritic}/gu, "")
+    .toLowerCase()
+    .replace(/\s+/g, " ")
+    .trim();
 }
 
-function collectNifEntries(politico: PoliticoT): Array<{ nif: string; entry: NifEntry }> {
-  const out: Array<{ nif: string; entry: NifEntry }> = [];
+/**
+ * Identity of the human behind a holder record.
+ *
+ * EpT issues a holderId per *titularidade*, not per person, so someone holding
+ * two offices has two holder files carrying overlapping declaration IDs. Left
+ * alone they emit duplicate leads and rank as two identical (politico ×
+ * company) pairs, so we collapse them and keep the union of their declarations.
+ *
+ * NIF alone is not safe to collapse on: the register contains a NIF shared by
+ * two unmistakably different people (a source-side error), and merging those
+ * would attribute one politician's declared interests to another. Requiring the
+ * name to match too costs nothing — every genuine duplicate carries an
+ * identical name — and refuses the bad merge.
+ */
+function personKeyOf(p: PoliticoT): string {
+  return p.nif ? `nif:${p.nif}::${normalizeName(p.name)}` : `holder:${p.holderId}`;
+}
 
-  if (politico.nif) {
-    out.push({ nif: politico.nif, entry: { politico, source: "top_level_nif" } });
-  }
-
-  for (const decl of politico.content) {
-    for (const row of decl.lists) {
-      const template = LIST_TEMPLATES[row.templateUuid];
-      if (!template?.nifCol) continue;
-      if (!COMPANY_NIF_TEMPLATES.includes(row.templateUuid as never)) continue;
-
-      const nif = nineDigit(row.cells[template.nifCol]);
-      if (!nif) continue;
-
-      const nameVal = template.entityNameCol ? row.cells[template.entityNameCol] : null;
-      const roleVal = template.roleCol ? row.cells[template.roleCol] : null;
-      const startVal = template.startDateCol ? row.cells[template.startDateCol] : null;
-      const endVal = template.endDateCol ? row.cells[template.endDateCol] : null;
-      const valueVal = template.valueCol ? row.cells[template.valueCol] : null;
-
-      out.push({
-        nif,
-        entry: {
-          politico,
-          source: SOURCE_BY_KIND[template.kind],
-          declaredContext: {
-            kind: template.kind,
-            templateLabel: template.label,
-            declaredEntityName: nameVal !== null && nameVal !== undefined ? String(nameVal).trim() : null,
-            declaredRole: roleVal !== null && roleVal !== undefined ? String(roleVal).trim() : null,
-            declaredStartDate: startVal !== null && startVal !== undefined ? String(startVal).trim() : null,
-            declaredEndDate: endVal !== null && endVal !== undefined ? String(endVal).trim() : null,
-            declaredValue: valueVal !== null && valueVal !== undefined ? String(valueVal).trim() : null,
-            declarationId: decl.declarationId,
-          },
-        },
-      });
+/** Of several records for one person, prefer the fullest; tie-break for stability. */
+function canonicalRecord(records: PoliticoT[]): PoliticoT {
+  return records.reduce((best, r) => {
+    if (r.declarations.length !== best.declarations.length) {
+      return r.declarations.length > best.declarations.length ? r : best;
     }
-  }
-  return out;
+    return r.holderId < best.holderId ? r : best;
+  });
 }
 
 async function loadPoliticosIndex(dir: string): Promise<{
   index: Map<string, NifEntry[]>;
-  stats: { politicos: number; bySource: Record<string, number> };
+  stats: {
+    politicos: number;
+    holderFiles: number;
+    mergedDuplicates: number;
+    nifCollisions: number;
+    bySource: Record<string, number>;
+  };
 }> {
   const index = new Map<string, NifEntry[]>();
-  const files = (await readdir(dir)).filter((f) => f.endsWith(".json"));
-  const stats = { politicos: 0, bySource: {} as Record<string, number> };
+  // Sorted so the canonical pick is deterministic across runs.
+  const files = (await readdir(dir)).filter((f) => f.endsWith(".json")).sort();
+  const stats = {
+    politicos: 0,
+    holderFiles: 0,
+    mergedDuplicates: 0,
+    nifCollisions: 0,
+    bySource: {} as Record<string, number>,
+  };
 
+  const byPerson = new Map<string, PoliticoT[]>();
+  const namesByNif = new Map<string, Map<string, number[]>>();
   for (const file of files) {
     const raw = JSON.parse(await readFile(`${dir}/${file}`, "utf8")) as unknown;
     const parsed = Politico.safeParse(raw);
     if (!parsed.success) continue;
-    stats.politicos++;
+    stats.holderFiles++;
+    const key = personKeyOf(parsed.data);
+    const arr = byPerson.get(key) ?? [];
+    arr.push(parsed.data);
+    byPerson.set(key, arr);
 
-    for (const { nif, entry } of collectNifEntries(parsed.data)) {
-      stats.bySource[entry.source] = (stats.bySource[entry.source] ?? 0) + 1;
-      const arr = index.get(nif) ?? [];
-      arr.push(entry);
-      index.set(nif, arr);
+    if (parsed.data.nif) {
+      const seenNames = namesByNif.get(parsed.data.nif) ?? new Map<string, number[]>();
+      const holders = seenNames.get(parsed.data.name) ?? [];
+      holders.push(parsed.data.holderId);
+      seenNames.set(parsed.data.name, holders);
+      namesByNif.set(parsed.data.nif, seenNames);
+    }
+  }
+
+  // One NIF held by two different names means the source register is wrong
+  // about one of them. We keep them separate rather than guess, but it should
+  // not pass silently — the declared interests underneath are unattributable.
+  for (const [nif, names] of namesByNif) {
+    if (names.size < 2) continue;
+    stats.nifCollisions++;
+    console.warn(`  ⚠ NIF ${nif} claimed by ${names.size} different names — not merged:`);
+    for (const [name, holders] of names) {
+      console.warn(`      holder ${holders.join(", ")}: ${name}`);
+    }
+  }
+
+  for (const records of byPerson.values()) {
+    stats.politicos++;
+    stats.mergedDuplicates += records.length - 1;
+    const canonical = canonicalRecord(records);
+
+    // Union across the person's holder files. Shared declarations appear in
+    // more than one, so drop links we have already seen. The key spans the
+    // whole declared row, not just the declaration: one declaration can list
+    // the same company twice for genuinely different roles or periods, and
+    // those are distinct links that must both survive.
+    const seen = new Set<string>();
+    for (const rec of records) {
+      for (const { nif, entry } of collectNifEntries(rec)) {
+        const c = entry.declaredContext;
+        const dedupKey = [
+          nif,
+          entry.source,
+          c?.declarationId ?? "",
+          c?.declaredEntityName ?? "",
+          c?.declaredRole ?? "",
+          c?.declaredStartDate ?? "",
+          c?.declaredEndDate ?? "",
+          c?.declaredValue ?? "",
+        ].join("::");
+        if (seen.has(dedupKey)) continue;
+        seen.add(dedupKey);
+
+        stats.bySource[entry.source] = (stats.bySource[entry.source] ?? 0) + 1;
+        const arr = index.get(nif) ?? [];
+        // Attach the canonical record so every lead for this person carries
+        // one holderId — otherwise ranking splits them apart again.
+        arr.push({ ...entry, politico: canonical });
+        index.set(nif, arr);
+      }
     }
   }
 
@@ -168,7 +195,12 @@ async function main() {
 
   console.log("→ indexing politicos (template-aware)…");
   const { index, stats } = await loadPoliticosIndex("datasets/politicos/entries");
-  console.log(`  ${stats.politicos} politicos loaded`);
+  console.log(
+    `  ${stats.politicos} politicos loaded` +
+      (stats.mergedDuplicates
+        ? ` (${stats.holderFiles} holder files; ${stats.mergedDuplicates} duplicate-titularidade records merged)`
+        : ""),
+  );
   console.log(`  ${index.size} distinct NIFs indexed`);
   for (const [source, n] of Object.entries(stats.bySource).sort((a, b) => b[1] - a[1])) {
     console.log(`    ${source.padEnd(28)} ${n}`);

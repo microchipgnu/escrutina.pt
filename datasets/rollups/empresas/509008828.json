@@ -1,0 +1,135 @@
+{
+  "schemaVersion": 1,
+  "nif": "509008828",
+  "canonicalName": "Freguesia de Vila Nova",
+  "declaredNames": [
+    "Junta de Freguesia de Vila Nova - Miranda do Corvo"
+  ],
+  "country": {
+    "name": "Portugal",
+    "code": "PT"
+  },
+  "lifetime": {
+    "totalContracts": 3,
+    "supplierCount": 0,
+    "supplierTotalEUR": 0,
+    "buyerCount": 3,
+    "buyerTotalEUR": 174528.85
+  },
+  "politicians": [
+    {
+      "holderId": 8950,
+      "name": "Hugo Gabriel de Andrade Carrilho",
+      "tier": "B",
+      "kinds": [
+        "activity"
+      ],
+      "roles": [
+        "Presidente de Junta"
+      ],
+      "ongoing": true,
+      "exposure": null
+    }
+  ],
+  "activity": {
+    "perYear": [
+      {
+        "year": 2018,
+        "supplier": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "buyer": {
+          "count": 1,
+          "valueEUR": 89920
+        },
+        "competitorCount": 0
+      },
+      {
+        "year": 2025,
+        "supplier": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "buyer": {
+          "count": 2,
+          "valueEUR": 84608.85
+        },
+        "competitorCount": 0
+      }
+    ],
+    "byProcedureType": {},
+    "supplierTop": [],
+    "buyerTop": [
+      {
+        "id": 4886040,
+        "date": "2018-08-27",
+        "procedureType": "Consulta Prévia",
+        "valueEUR": 89920,
+        "otherPartyNif": "502564580",
+        "otherPartyName": "Construções Luciano & Filhos, Lda.",
+        "object": "Reconstrução e ampliação de edifício para apoio às colectividades"
+      },
+      {
+        "id": 11531126,
+        "date": "2025-05-22",
+        "procedureType": "Consulta Prévia",
+        "valueEUR": 57829.27,
+        "valueAmendedEUR": 73246.36,
+        "otherPartyNif": "501502580",
+        "otherPartyName": "Sociedade de Construções Elimur, Lda",
+        "object": "Reabilitação de Muro na Avenida Joaquim Simões Pereira - Vila Nova"
+      },
+      {
+        "id": 11549931,
+        "date": "2025-06-25",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 26779.58,
+        "valueAmendedEUR": 21565.06,
+        "otherPartyNif": "500142459",
+        "otherPartyName": "WINDPARK, LDA.",
+        "object": "Revitalização do Sistema de Drenagem Urbana em Casalinho - Vila Nova"
+      }
+    ],
+    "competitorTop": [],
+    "supplierNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "buyerNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "amendments": {
+      "amendedContractCount": 0,
+      "amendmentDeltaEUR": 0
+    },
+    "discounts": {
+      "withAnuncioCount": 0,
+      "meanDiscountPct": null
+    },
+    "distinctBuyers": 0,
+    "distinctSuppliers": 3,
+    "topBuyers": [],
+    "topSuppliers": [
+      {
+        "nif": "502564580",
+        "name": "Construções Luciano & Filhos, Lda.",
+        "count": 1,
+        "valueEUR": 89920
+      },
+      {
+        "nif": "501502580",
+        "name": "Sociedade de Construções Elimur, Lda",
+        "count": 1,
+        "valueEUR": 57829.27
+      },
+      {
+        "nif": "500142459",
+        "name": "WINDPARK, LDA.",
+        "count": 1,
+        "valueEUR": 26779.58
+      }
+    ]
+  }
+}

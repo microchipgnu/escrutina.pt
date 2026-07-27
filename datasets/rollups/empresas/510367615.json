@@ -1,0 +1,127 @@
+{
+  "schemaVersion": 1,
+  "nif": "510367615",
+  "canonicalName": "UNLIMITEDCARE - SERVIÇOS DE SAÚDE E ASSISTÊNCIA, S.A.",
+  "declaredNames": [
+    "Unlimitedcare - Serviços de Saúde e Assistência, S.A."
+  ],
+  "country": {
+    "name": "Portugal",
+    "code": "PT"
+  },
+  "lifetime": {
+    "totalContracts": 1,
+    "supplierCount": 1,
+    "supplierTotalEUR": 11358,
+    "buyerCount": 0,
+    "buyerTotalEUR": 0
+  },
+  "politicians": [
+    {
+      "holderId": 2175,
+      "name": "Ricardo Filipe dos Santos Gaspar",
+      "tier": "C",
+      "kinds": [
+        "activity"
+      ],
+      "roles": [
+        "Agente de seguros"
+      ],
+      "ongoing": true,
+      "exposure": {
+        "contractCount": 1,
+        "totalValueEUR": 11358,
+        "ajusteDiretoCount": 1,
+        "ajusteDiretoValueEUR": 11358,
+        "distinctBuyers": 1,
+        "firstYear": 2015,
+        "lastYear": 2015
+      }
+    }
+  ],
+  "activity": {
+    "perYear": [
+      {
+        "year": 2015,
+        "supplier": {
+          "count": 1,
+          "valueEUR": 11358
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
+      },
+      {
+        "year": 2018,
+        "supplier": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 1
+      }
+    ],
+    "byProcedureType": {
+      "Ajuste Direto Regime Geral": {
+        "count": 1,
+        "valueEUR": 11358
+      }
+    },
+    "supplierTop": [
+      {
+        "id": 1449699,
+        "date": "2015-03-27",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 11358,
+        "otherPartyNif": "510838642",
+        "otherPartyName": "União das Freguesias de Pedroso e Seixezelo",
+        "object": "Aquisição pela JUNTA DE FREGUESIA de 631 PLANOS MÉDICO EM CASA."
+      }
+    ],
+    "buyerTop": [],
+    "competitorTop": [
+      {
+        "id": 5072343,
+        "date": "2018-12-21",
+        "procedureType": "Concurso público",
+        "valueEUR": 114710.38,
+        "discountPct": 0.1176,
+        "otherPartyNif": "501460888",
+        "otherPartyName": "Instituto da Habitação e da Reabilitação Urbana, I. P.",
+        "object": "PC.106.2018.0001673 - Aquisição de seguro de saúde."
+      }
+    ],
+    "supplierNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "buyerNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "amendments": {
+      "amendedContractCount": 0,
+      "amendmentDeltaEUR": 0
+    },
+    "discounts": {
+      "withAnuncioCount": 0,
+      "meanDiscountPct": null
+    },
+    "distinctBuyers": 1,
+    "distinctSuppliers": 0,
+    "topBuyers": [
+      {
+        "nif": "510838642",
+        "name": "União das Freguesias de Pedroso e Seixezelo",
+        "count": 1,
+        "valueEUR": 11358
+      }
+    ],
+    "topSuppliers": []
+  }
+}

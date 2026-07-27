@@ -1,0 +1,81 @@
+{
+  "schemaVersion": 1,
+  "nif": "500999686",
+  "canonicalName": null,
+  "declaredNames": [
+    "Junta Freguesia de Amonde"
+  ],
+  "lifetime": null,
+  "politicians": [
+    {
+      "holderId": 1551,
+      "name": "Mário Brito de Sá",
+      "tier": "B",
+      "kinds": [
+        "activity"
+      ],
+      "roles": [
+        "Presidente"
+      ],
+      "ongoing": true,
+      "exposure": null
+    }
+  ],
+  "activity": {
+    "perYear": [
+      {
+        "year": 2025,
+        "supplier": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "buyer": {
+          "count": 1,
+          "valueEUR": 137818.65
+        },
+        "competitorCount": 0
+      }
+    ],
+    "byProcedureType": {},
+    "supplierTop": [],
+    "buyerTop": [
+      {
+        "id": 15320067,
+        "date": "2025-09-16",
+        "procedureType": "Consulta Prévia",
+        "valueEUR": 137818.65,
+        "otherPartyNif": "502543094",
+        "otherPartyName": "Sociedade Albino Matos Fernandes – Engenharia & Construção, Lda",
+        "object": "Empreitada de Obra de Remodelação do Centro Cívico de Amonde"
+      }
+    ],
+    "competitorTop": [],
+    "supplierNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "buyerNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "amendments": {
+      "amendedContractCount": 0,
+      "amendmentDeltaEUR": 0
+    },
+    "discounts": {
+      "withAnuncioCount": 0,
+      "meanDiscountPct": null
+    },
+    "distinctBuyers": 0,
+    "distinctSuppliers": 1,
+    "topBuyers": [],
+    "topSuppliers": [
+      {
+        "nif": "502543094",
+        "name": "Sociedade Albino Matos Fernandes – Engenharia & Construção, Lda",
+        "count": 1,
+        "valueEUR": 137818.65
+      }
+    ]
+  }
+}

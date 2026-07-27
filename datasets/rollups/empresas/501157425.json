@@ -1,0 +1,136 @@
+{
+  "schemaVersion": 1,
+  "nif": "501157425",
+  "canonicalName": "Daily Day Studios, LDA",
+  "declaredNames": [
+    "Daily Day Lda"
+  ],
+  "country": {
+    "name": "Portugal",
+    "code": "PT"
+  },
+  "lifetime": {
+    "totalContracts": 3,
+    "supplierCount": 3,
+    "supplierTotalEUR": 57450,
+    "buyerCount": 0,
+    "buyerTotalEUR": 0
+  },
+  "politicians": [
+    {
+      "holderId": 10811,
+      "name": "Carla Maria Rodrigues Costa",
+      "tier": "C",
+      "kinds": [
+        "other_activity"
+      ],
+      "roles": [
+        "Contabilista Certificado"
+      ],
+      "ongoing": false,
+      "exposure": {
+        "contractCount": 3,
+        "totalValueEUR": 57450,
+        "ajusteDiretoCount": 1,
+        "ajusteDiretoValueEUR": 32600,
+        "distinctBuyers": 3,
+        "firstYear": 2020,
+        "lastYear": 2020
+      }
+    }
+  ],
+  "activity": {
+    "perYear": [
+      {
+        "year": 2020,
+        "supplier": {
+          "count": 3,
+          "valueEUR": 57450
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
+      }
+    ],
+    "byProcedureType": {
+      "Ajuste Direto Regime Geral": {
+        "count": 1,
+        "valueEUR": 32600
+      },
+      "Ajuste direto simplificado": {
+        "count": 2,
+        "valueEUR": 24850
+      }
+    },
+    "supplierTop": [
+      {
+        "id": 6546599,
+        "date": "2020-04-29",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 32600,
+        "otherPartyNif": "508666236",
+        "otherPartyName": "Instituto do Turismo de Portugal, I. P.",
+        "object": "Aquisição de máscaras têxteis sociais reutilizáveis - Contingência COVID-2019 ."
+      },
+      {
+        "id": 6839316,
+        "procedureType": "Ajuste direto simplificado",
+        "valueEUR": 19950,
+        "otherPartyNif": "501121030",
+        "otherPartyName": "Município de Idanha-a-Nova",
+        "object": "Aquisição de mascaras, no âmbito do Covid-19"
+      },
+      {
+        "id": 7001234,
+        "procedureType": "Ajuste direto simplificado",
+        "valueEUR": 4900,
+        "otherPartyNif": "501540709",
+        "otherPartyName": "Instituto Superior de Engenharia do Porto",
+        "object": "Aquisição de máscaras reutilizáveis"
+      }
+    ],
+    "buyerTop": [],
+    "competitorTop": [],
+    "supplierNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "buyerNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "amendments": {
+      "amendedContractCount": 0,
+      "amendmentDeltaEUR": 0
+    },
+    "discounts": {
+      "withAnuncioCount": 0,
+      "meanDiscountPct": null
+    },
+    "distinctBuyers": 3,
+    "distinctSuppliers": 0,
+    "topBuyers": [
+      {
+        "nif": "508666236",
+        "name": "Instituto do Turismo de Portugal, I. P.",
+        "count": 1,
+        "valueEUR": 32600
+      },
+      {
+        "nif": "501121030",
+        "name": "Município de Idanha-a-Nova",
+        "count": 1,
+        "valueEUR": 19950
+      },
+      {
+        "nif": "501540709",
+        "name": "Instituto Superior de Engenharia do Porto",
+        "count": 1,
+        "valueEUR": 4900
+      }
+    ],
+    "topSuppliers": []
+  }
+}

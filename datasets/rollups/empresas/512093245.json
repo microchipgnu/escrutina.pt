@@ -1,0 +1,118 @@
+{
+  "schemaVersion": 1,
+  "nif": "512093245",
+  "canonicalName": "Freguesia de Santa Clara",
+  "declaredNames": [
+    "Junta de Freguesia de Santa Clara"
+  ],
+  "country": {
+    "name": "Portugal",
+    "code": "PT"
+  },
+  "lifetime": {
+    "totalContracts": 2,
+    "supplierCount": 0,
+    "supplierTotalEUR": 0,
+    "buyerCount": 2,
+    "buyerTotalEUR": 49551.17
+  },
+  "politicians": [
+    {
+      "holderId": 11465,
+      "name": "Rita Sofia Vieira da Mota",
+      "tier": "C",
+      "kinds": [
+        "activity"
+      ],
+      "roles": [
+        "Secretária"
+      ],
+      "ongoing": false,
+      "exposure": null
+    }
+  ],
+  "activity": {
+    "perYear": [
+      {
+        "year": 2018,
+        "supplier": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "buyer": {
+          "count": 1,
+          "valueEUR": 19551.17
+        },
+        "competitorCount": 0
+      },
+      {
+        "year": 2025,
+        "supplier": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "buyer": {
+          "count": 1,
+          "valueEUR": 30000
+        },
+        "competitorCount": 0
+      }
+    ],
+    "byProcedureType": {},
+    "supplierTop": [],
+    "buyerTop": [
+      {
+        "id": 11275588,
+        "date": "2025-02-11",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 30000,
+        "otherPartyNif": "515366544",
+        "otherPartyName": "Paulo Miguel Andrade Rego, Unipessoal Lda.",
+        "object": "Prestação de serviços de manutenção e conservação de jardins, espaços verdes públicos, limpeza de vias e passeios na Freguesia de Santa Clar"
+      },
+      {
+        "id": 4966021,
+        "date": "2018-09-12",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 19551.17,
+        "otherPartyNif": "512006237",
+        "otherPartyName": "Mont'Alverne & ca, SA",
+        "object": "Aquisição de Viatura de 9 Lugares"
+      }
+    ],
+    "competitorTop": [],
+    "supplierNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "buyerNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "amendments": {
+      "amendedContractCount": 0,
+      "amendmentDeltaEUR": 0
+    },
+    "discounts": {
+      "withAnuncioCount": 0,
+      "meanDiscountPct": null
+    },
+    "distinctBuyers": 0,
+    "distinctSuppliers": 2,
+    "topBuyers": [],
+    "topSuppliers": [
+      {
+        "nif": "515366544",
+        "name": "Paulo Miguel Andrade Rego, Unipessoal Lda.",
+        "count": 1,
+        "valueEUR": 30000
+      },
+      {
+        "nif": "512006237",
+        "name": "Mont'Alverne & ca, SA",
+        "count": 1,
+        "valueEUR": 19551.17
+      }
+    ]
+  }
+}

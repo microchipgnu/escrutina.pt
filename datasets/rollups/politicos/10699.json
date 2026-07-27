@@ -1,0 +1,84 @@
+{
+  "schemaVersion": 1,
+  "holderId": 10699,
+  "name": "Mónica Cristina Lopes Piedade",
+  "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-10699/declaracoes",
+  "offices": [
+    {
+      "role": "Presidente",
+      "entity": "Junta de Freguesia de Odivelas (Ferreira do Alentejo)",
+      "board": "Junta de Freguesia",
+      "startDate": "2025-10-25T14:23:00.000Z",
+      "endDate": null,
+      "natureTypeLabel": "Inicial",
+      "year": 2025
+    }
+  ],
+  "declarationCount": 1,
+  "mostRecentDeclarationId": 10182,
+  "parliamentary": null,
+  "companies": [
+    {
+      "nif": "501214534",
+      "displayName": "Banco BPI",
+      "canonicalName": "BPI, SA",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 10182,
+          "ongoing": true,
+          "declaredRole": "Gestor cliente",
+          "declaredStartDate": "2006-04-25T23:00:00Z"
+        }
+      ],
+      "tier": "C",
+      "exposure": {
+        "contractCount": 125,
+        "totalValueEUR": 26631755.67,
+        "ajusteDiretoCount": 76,
+        "ajusteDiretoValueEUR": 4467364.98,
+        "distinctBuyers": 62,
+        "firstYear": 2012,
+        "lastYear": 2025
+      }
+    },
+    {
+      "nif": "501450941",
+      "displayName": "Centro social e paroquial de Odivelas",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 10182,
+          "ongoing": true,
+          "declaredRole": "Vogal",
+          "declaredStartDate": "2012-09-01T23:00:00Z"
+        }
+      ],
+      "tier": "B",
+      "exposure": null
+    },
+    {
+      "nif": "507370317",
+      "displayName": "Junta de freguesia de Odivelas",
+      "canonicalName": "Freguesia de Odivelas",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 10182,
+          "ongoing": false,
+          "declaredRole": "Secretaria",
+          "declaredStartDate": "2021-10-11T23:00:00Z",
+          "declaredEndDate": "2025-10-24T23:00:00Z"
+        }
+      ],
+      "tier": "C",
+      "exposure": null
+    }
+  ],
+  "selfContracting": null,
+  "totals": {
+    "linkedCompanies": 3,
+    "companiesWithContracts": 1,
+    "totalExposureEUR": 26631755.67
+  }
+}

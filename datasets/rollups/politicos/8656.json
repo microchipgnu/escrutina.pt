@@ -1,0 +1,84 @@
+{
+  "schemaVersion": 1,
+  "holderId": 8656,
+  "name": "Marco Paulo dos Santos Teixeira",
+  "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-8656/declaracoes",
+  "offices": [
+    {
+      "role": "Secretário",
+      "entity": "Junta de Freguesia de Baguim do Monte (Rio Tinto)",
+      "board": "Junta de Freguesia",
+      "startDate": "2025-10-29T21:09:00.000Z",
+      "endDate": "2029-10-18T23:00:00.000Z",
+      "natureTypeLabel": "ReElection",
+      "year": 2025
+    }
+  ],
+  "declarationCount": 1,
+  "mostRecentDeclarationId": 11201,
+  "parliamentary": null,
+  "companies": [
+    {
+      "nif": "502629282",
+      "displayName": "Restaurante O Cardeal",
+      "canonicalName": "Restaurante O Cardeal, Lda",
+      "links": [
+        {
+          "kind": "shareholding",
+          "declarationId": 11201,
+          "ongoing": true,
+          "declaredSharePercent": 0.275,
+          "declaredSocialValueEUR": 275000
+        }
+      ],
+      "tier": "A",
+      "exposure": {
+        "contractCount": 2,
+        "totalValueEUR": 2500,
+        "ajusteDiretoCount": 2,
+        "ajusteDiretoValueEUR": 2500,
+        "distinctBuyers": 1,
+        "firstYear": 2022,
+        "lastYear": 2023
+      }
+    },
+    {
+      "nif": "506939472",
+      "displayName": "Junta de Freguesia de Baguim do Monte",
+      "canonicalName": "Freguesia de Baguim do Monte (Rio Tinto)",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 11201,
+          "ongoing": false,
+          "declaredRole": "secretário",
+          "declaredStartDate": "2021-10-11T23:00:00Z",
+          "declaredEndDate": "2025-10-11T23:00:00Z"
+        }
+      ],
+      "tier": "C",
+      "exposure": null
+    },
+    {
+      "nif": "519022742",
+      "displayName": "Brisa Profana",
+      "links": [
+        {
+          "kind": "shareholding",
+          "declarationId": 11201,
+          "ongoing": true,
+          "declaredSharePercent": 1,
+          "declaredSocialValueEUR": 10000
+        }
+      ],
+      "tier": "A",
+      "exposure": null
+    }
+  ],
+  "selfContracting": null,
+  "totals": {
+    "linkedCompanies": 3,
+    "companiesWithContracts": 1,
+    "totalExposureEUR": 2500
+  }
+}

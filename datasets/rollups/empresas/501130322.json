@@ -1,0 +1,126 @@
+{
+  "schemaVersion": 1,
+  "nif": "501130322",
+  "canonicalName": "Caixa de Crédito Agrícola Mútuo de Torres Vedras, C. R. L",
+  "declaredNames": [
+    "CCAMTV",
+    "Caixa de Crédito Agrícola Mútuo de Torres Vedras"
+  ],
+  "country": {
+    "name": "Portugal",
+    "code": "PT"
+  },
+  "lifetime": {
+    "totalContracts": 1,
+    "supplierCount": 1,
+    "supplierTotalEUR": 14950,
+    "buyerCount": 0,
+    "buyerTotalEUR": 0
+  },
+  "politicians": [
+    {
+      "holderId": 8672,
+      "name": "Rui Manuel Estrela da Silva",
+      "tier": "C",
+      "kinds": [
+        "activity"
+      ],
+      "roles": [
+        "Comercial"
+      ],
+      "ongoing": false,
+      "exposure": {
+        "contractCount": 1,
+        "totalValueEUR": 14950,
+        "ajusteDiretoCount": 1,
+        "ajusteDiretoValueEUR": 14950,
+        "distinctBuyers": 1,
+        "firstYear": 2023,
+        "lastYear": 2023
+      }
+    },
+    {
+      "holderId": 12156,
+      "name": "José Miguel Grazina Machado",
+      "tier": "C",
+      "kinds": [
+        "activity"
+      ],
+      "roles": [
+        "Responsável de Compliance"
+      ],
+      "ongoing": true,
+      "exposure": {
+        "contractCount": 1,
+        "totalValueEUR": 14950,
+        "ajusteDiretoCount": 1,
+        "ajusteDiretoValueEUR": 14950,
+        "distinctBuyers": 1,
+        "firstYear": 2023,
+        "lastYear": 2023
+      }
+    }
+  ],
+  "activity": {
+    "perYear": [
+      {
+        "year": 2023,
+        "supplier": {
+          "count": 1,
+          "valueEUR": 14950
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
+      }
+    ],
+    "byProcedureType": {
+      "Ajuste Direto Regime Geral": {
+        "count": 1,
+        "valueEUR": 14950
+      }
+    },
+    "supplierTop": [
+      {
+        "id": 10273094,
+        "date": "2023-07-11",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 14950,
+        "otherPartyNif": "503941565",
+        "otherPartyName": "Promotorres, E. M.",
+        "object": "Financiamento bancário para aquisição de uma viatura comercial usada"
+      }
+    ],
+    "buyerTop": [],
+    "competitorTop": [],
+    "supplierNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "buyerNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "amendments": {
+      "amendedContractCount": 0,
+      "amendmentDeltaEUR": 0
+    },
+    "discounts": {
+      "withAnuncioCount": 0,
+      "meanDiscountPct": null
+    },
+    "distinctBuyers": 1,
+    "distinctSuppliers": 0,
+    "topBuyers": [
+      {
+        "nif": "503941565",
+        "name": "Promotorres, E. M.",
+        "count": 1,
+        "valueEUR": 14950
+      }
+    ],
+    "topSuppliers": []
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "schemaVersion": 1,
+  "holderId": 9728,
+  "name": "António João Viegas de Sousa",
+  "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-9728/declaracoes",
+  "offices": [
+    {
+      "role": "Presidente da Câmara Municipal",
+      "entity": "Câmara Municipal da Calheta (Açores)",
+      "board": "Câmara Municipal",
+      "startDate": "2025-11-03T23:31:00.000Z",
+      "endDate": null,
+      "natureTypeLabel": "Inicial",
+      "year": 2025
+    }
+  ],
+  "declarationCount": 1,
+  "mostRecentDeclarationId": 9410,
+  "parliamentary": null,
+  "companies": [
+    {
+      "nif": "500940231",
+      "displayName": "Generalli Seguros",
+      "canonicalName": "GENERALI, Seguros, S.A.",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 9410,
+          "ongoing": false,
+          "declaredRole": "Agente Seguros/Seguros",
+          "declaredStartDate": "2008-12-30T01:00:00Z",
+          "declaredEndDate": "2022-12-31T01:00:00Z"
+        }
+      ],
+      "tier": "C",
+      "exposure": {
+        "contractCount": 2207,
+        "totalValueEUR": 282981848.85,
+        "ajusteDiretoCount": 652,
+        "ajusteDiretoValueEUR": 29249209.89,
+        "distinctBuyers": 620,
+        "firstYear": 2012,
+        "lastYear": 2026
+      }
+    },
+    {
+      "nif": "512004803",
+      "displayName": "Caixa Económica Misericórdia Angra Heroísmo",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 9410,
+          "ongoing": true,
+          "declaredRole": "Gerente Bancario/Banca",
+          "declaredStartDate": "2002-05-02T00:00:00Z"
+        }
+      ],
+      "tier": "B",
+      "exposure": null
+    }
+  ],
+  "selfContracting": null,
+  "totals": {
+    "linkedCompanies": 2,
+    "companiesWithContracts": 1,
+    "totalExposureEUR": 282981848.85
+  }
+}

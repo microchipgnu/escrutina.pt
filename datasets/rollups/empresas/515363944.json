@@ -1,0 +1,106 @@
+{
+  "schemaVersion": 1,
+  "nif": "515363944",
+  "canonicalName": "Geolegal,Lda",
+  "declaredNames": [
+    "Geolegal Lda"
+  ],
+  "country": {
+    "name": "Portugal",
+    "code": "PT"
+  },
+  "lifetime": {
+    "totalContracts": 1,
+    "supplierCount": 1,
+    "supplierTotalEUR": 18650,
+    "buyerCount": 0,
+    "buyerTotalEUR": 0
+  },
+  "politicians": [
+    {
+      "holderId": 11498,
+      "name": "Carlos Manuel da Silva Páscoa",
+      "tier": "A",
+      "kinds": [
+        "activity",
+        "shareholding"
+      ],
+      "roles": [
+        "Sócio - Gerente"
+      ],
+      "ongoing": true,
+      "exposure": {
+        "contractCount": 1,
+        "totalValueEUR": 18650,
+        "ajusteDiretoCount": 0,
+        "ajusteDiretoValueEUR": 0,
+        "distinctBuyers": 1,
+        "firstYear": 2023,
+        "lastYear": 2023
+      }
+    }
+  ],
+  "activity": {
+    "perYear": [
+      {
+        "year": 2023,
+        "supplier": {
+          "count": 1,
+          "valueEUR": 18650
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
+      }
+    ],
+    "byProcedureType": {
+      "Consulta Prévia": {
+        "count": 1,
+        "valueEUR": 18650
+      }
+    },
+    "supplierTop": [
+      {
+        "id": 9933755,
+        "date": "2023-03-09",
+        "procedureType": "Consulta Prévia",
+        "valueEUR": 18650,
+        "valueAmendedEUR": 18650,
+        "otherPartyNif": "507103742",
+        "otherPartyName": "Município de Soure",
+        "object": "Aquisição de Serviços para Levantamento do Cadastro de Terreno no âmbito da AIGP"
+      }
+    ],
+    "buyerTop": [],
+    "competitorTop": [],
+    "supplierNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "buyerNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "amendments": {
+      "amendedContractCount": 1,
+      "amendmentDeltaEUR": 0
+    },
+    "discounts": {
+      "withAnuncioCount": 0,
+      "meanDiscountPct": null
+    },
+    "distinctBuyers": 1,
+    "distinctSuppliers": 0,
+    "topBuyers": [
+      {
+        "nif": "507103742",
+        "name": "Município de Soure",
+        "count": 1,
+        "valueEUR": 18650
+      }
+    ],
+    "topSuppliers": []
+  }
+}

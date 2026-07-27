@@ -15,6 +15,7 @@ const POLITICOS_DIR = join(REPO_ROOT, "datasets", "politicos", "entries");
 const FINDINGS_DIR = join(REPO_ROOT, "findings");
 const PARLAMENTO_DIR = join(REPO_ROOT, "datasets", "parlamento");
 const BASE_INDEX = join(REPO_ROOT, "datasets", "contratos", "index.json");
+const ROLLUPS_DIR = join(REPO_ROOT, "datasets", "rollups");
 
 /* ──────────── Politicos ──────────── */
 
@@ -183,6 +184,59 @@ export function getFindingsForPolitico(holderId: number): FindingSummary[] {
   return listFindings().filter((f) => f.politicoHolderId === holderId);
 }
 
+export function getFindingsForCompany(nif: string): FindingSummary[] {
+  return listFindings().filter((f) => f.companyNif === nif);
+}
+
+/* ──────────── Rollups (datasets/rollups/, built by `bun run rollups`) ── */
+
+export interface SearchIndex {
+  v: number;
+  generatedAt: string;
+  /** [holderId, name, latest office role, total exposure EUR, linked companies] */
+  p: [number, string, string | null, number, number][];
+  /** [nif, name, corpus supplier EUR, linked politicians] */
+  e: [string, string, number, number][];
+}
+
+let _searchIndex: SearchIndex | null | undefined;
+
+/** Doubles as the build manifest: getStaticPaths reads only this. */
+export function getSearchIndex(): SearchIndex | null {
+  if (_searchIndex !== undefined) return _searchIndex;
+  const path = join(ROLLUPS_DIR, "search-index.json");
+  _searchIndex = existsSync(path)
+    ? (JSON.parse(readFileSync(path, "utf8")) as SearchIndex)
+    : null;
+  return _searchIndex;
+}
+
+let _siteStats: any | null | undefined;
+
+export function getSiteStats(): any | null {
+  if (_siteStats !== undefined) return _siteStats;
+  const path = join(ROLLUPS_DIR, "stats.json");
+  _siteStats = existsSync(path)
+    ? JSON.parse(readFileSync(path, "utf8"))
+    : null;
+  return _siteStats;
+}
+
+// Rollup reads are deliberately not memoized: each detail page reads exactly
+// one small file, and caching ~12k of them would hold the whole dataset
+// in memory for the entire build.
+export function getPoliticoRollup(holderId: number | string): any | null {
+  const path = join(ROLLUPS_DIR, "politicos", `${holderId}.json`);
+  if (!existsSync(path)) return null;
+  return JSON.parse(readFileSync(path, "utf8"));
+}
+
+export function getEmpresaRollup(nif: string): any | null {
+  const path = join(ROLLUPS_DIR, "empresas", `${nif}.json`);
+  if (!existsSync(path)) return null;
+  return JSON.parse(readFileSync(path, "utf8"));
+}
+
 /* ──────────── Parlamento ──────────── */
 
 export interface LegislatureIndex {
@@ -220,6 +274,8 @@ export interface CorpusStats {
   contractRowCount: number;
   parlamentoLegislatures: number;
   parlamentoDeputyRecords: number;
+  /** Most recent contract signing date in the corpus (YYYY-MM-DD), if known. */
+  asOf: string | null;
 }
 
 export function getCorpusStats(): CorpusStats {
@@ -228,6 +284,7 @@ export function getCorpusStats(): CorpusStats {
   const legs = listParlamentoLegislatures();
 
   let contractRowCount = 0;
+  let asOf: string | null = null;
   const contractYears: number[] = [];
   if (existsSync(BASE_INDEX)) {
     try {
@@ -235,12 +292,15 @@ export function getCorpusStats(): CorpusStats {
       for (const [year, info] of Object.entries(idx.years ?? {})) {
         contractYears.push(parseInt(year, 10));
         contractRowCount += (info as any).rowCount ?? 0;
+        const max = (info as any).maxSigningDate;
+        if (max && (!asOf || max > asOf)) asOf = max;
       }
       contractYears.sort((a, b) => a - b);
     } catch {
       // ignore
     }
   }
+  if (asOf) asOf = asOf.slice(0, 10);
 
   return {
     politicos: politicos.length,
@@ -252,6 +312,7 @@ export function getCorpusStats(): CorpusStats {
     contractRowCount,
     parlamentoLegislatures: legs.length,
     parlamentoDeputyRecords: legs.reduce((a, l) => a + l.deputyCount, 0),
+    asOf,
   };
 }
 

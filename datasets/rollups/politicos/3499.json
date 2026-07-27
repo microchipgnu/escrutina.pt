@@ -1,0 +1,83 @@
+{
+  "schemaVersion": 1,
+  "holderId": 3499,
+  "name": "José António de Oliveira Carreira",
+  "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-3499/declaracoes",
+  "offices": [
+    {
+      "role": "Presidente",
+      "entity": "Junta de Freguesia de Santa Cruz-Trindade e Sanjurge",
+      "board": "Junta de Freguesia",
+      "startDate": "2025-10-24T15:28:00.000Z",
+      "endDate": null,
+      "natureTypeLabel": "ReElection",
+      "year": 2025
+    }
+  ],
+  "declarationCount": 1,
+  "mostRecentDeclarationId": 10443,
+  "parliamentary": null,
+  "companies": [
+    {
+      "nif": "600021610",
+      "displayName": "Exercito Português",
+      "canonicalName": "Estado-Maior do Exército",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 10443,
+          "ongoing": true,
+          "declaredRole": "Reforma",
+          "declaredStartDate": "2010-03-15T00:00:00Z"
+        }
+      ],
+      "tier": "C",
+      "exposure": {
+        "contractCount": 91,
+        "totalValueEUR": 824961.81,
+        "ajusteDiretoCount": 67,
+        "ajusteDiretoValueEUR": 694258.87,
+        "distinctBuyers": 46,
+        "firstYear": 2012,
+        "lastYear": 2026
+      }
+    },
+    {
+      "nif": "501205551",
+      "displayName": "Camara Municipal de Chaves",
+      "canonicalName": "Município de Chaves",
+      "links": [
+        {
+          "kind": "support",
+          "declarationId": 10443,
+          "ongoing": true,
+          "declaredRole": "Senhas de Presença",
+          "declaredStartDate": "2021-12-15T00:00:00Z"
+        }
+      ],
+      "tier": "C",
+      "exposure": null
+    },
+    {
+      "nif": "510839517",
+      "displayName": "União de Freguesias de Santa Cruz/Trindade e Sanjurge",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 10443,
+          "ongoing": true,
+          "declaredRole": "Presidente da Junta de Freguesia",
+          "declaredStartDate": "2017-10-19T23:00:00Z"
+        }
+      ],
+      "tier": "B",
+      "exposure": null
+    }
+  ],
+  "selfContracting": null,
+  "totals": {
+    "linkedCompanies": 3,
+    "companiesWithContracts": 1,
+    "totalExposureEUR": 824961.81
+  }
+}
