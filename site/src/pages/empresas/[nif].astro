@@ -375,6 +375,13 @@ const description =
                   </td>
                   <td>
                     {pol.tier && <Badge variant={tierVariant(pol.tier)} label={`tier ${pol.tier}`} />}
+                    {pol.viaSpouse && (
+                      <Badge
+                        variant="neutral"
+                        label="cônjuge"
+                        title="vínculo declarado como do cônjuge / unido de facto, não do titular"
+                      />
+                    )}
                   </td>
                   <td class="mono tiny">
                     {(pol.kinds ?? []).map(linkKindLabel).join(" · ")}
@@ -387,6 +394,16 @@ const description =
                     {pol.exposure
                       ? `${formatCount(pol.exposure.contractCount)} · ${formatCompactEUR(pol.exposure.totalValueEUR)}`
                       : "—"}
+                    {pol.exposure &&
+                      pol.exposure.duringLinkCount != null &&
+                      pol.exposure.duringLinkCount < pol.exposure.contractCount && (
+                        <span
+                          class="cell-sub"
+                          title="parte do valor assinada dentro do período declarado do vínculo"
+                        >
+                          {formatCompactEUR(pol.exposure.duringLinkValueEUR)} no vínculo
+                        </span>
+                      )}
                   </td>
                 </tr>
               ))}
@@ -395,9 +412,11 @@ const description =
         </div>
       )}
       <p class="tiny muted" style="margin-top:0.75rem;">
-        Vínculos extraídos das declarações EpT. A coexistência de um vínculo
-        declarado com contratos públicos não constitui, por si, uma acusação
-        de ilegalidade.
+        Vínculos extraídos das declarações EpT. Os contratos contam todo o
+        período 2012–2026; quando parte foi assinada fora do período declarado
+        do vínculo, o valor «no vínculo» aparece em separado. A coexistência
+        de um vínculo declarado com contratos públicos não constitui, por si,
+        uma acusação de ilegalidade.
       </p>
     </section>
 

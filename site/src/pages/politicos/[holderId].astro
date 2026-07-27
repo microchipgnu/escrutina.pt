@@ -22,9 +22,21 @@ import {
 export async function getStaticPaths() {
   const idx = getSearchIndex();
   if (!idx) return [];
-  return idx.p.map(([holderId]) => ({
-    params: { holderId: String(holderId) },
-  }));
+  return [
+    ...idx.p.map(([holderId]) => ({
+      params: { holderId: String(holderId) },
+    })),
+    // Duplicate-titularidade holderIds keep their URL as a redirect.
+    ...(idx.a ?? []).map(([dup, canonical]) => ({
+      params: { holderId: String(dup) },
+      props: { redirectTo: canonical },
+    })),
+  ];
+}
+
+const { redirectTo } = Astro.props as { redirectTo?: number };
+if (redirectTo) {
+  return Astro.redirect(`/politicos/${redirectTo}`, 301);
 }
 
 const holderId = Number(Astro.params.holderId);
@@ -153,6 +165,13 @@ const description =
                   <td><HashPill value={c.nif} href={`/empresas/${c.nif}`} /></td>
                   <td>
                     {c.tier && <Badge variant={tierVariant(c.tier)} label={`tier ${c.tier}`} />}
+                    {c.viaSpouse && (
+                      <Badge
+                        variant="neutral"
+                        label="cônjuge"
+                        title="vínculo declarado como do cônjuge / unido de facto, não do titular"
+                      />
+                    )}
                   </td>
                   <td class="mono tiny">
                     {(c.links ?? [])
@@ -166,7 +185,19 @@ const description =
                       .join(" · ")}
                   </td>
                   <td class="num">{c.exposure ? formatCount(c.exposure.contractCount) : "—"}</td>
-                  <td class="num">{c.exposure ? formatCompactEUR(c.exposure.totalValueEUR) : "—"}</td>
+                  <td class="num">
+                    {c.exposure ? formatCompactEUR(c.exposure.totalValueEUR) : "—"}
+                    {c.exposure &&
+                      c.exposure.duringLinkCount != null &&
+                      c.exposure.duringLinkCount < c.exposure.contractCount && (
+                        <span
+                          class="cell-sub"
+                          title="parte do valor assinada dentro do período declarado do vínculo"
+                        >
+                          {formatCompactEUR(c.exposure.duringLinkValueEUR)} no vínculo
+                        </span>
+                      )}
+                  </td>
                   <td class="num mono tiny">
                     {c.exposure?.firstYear
                       ? c.exposure.firstYear === c.exposure.lastYear
@@ -182,8 +213,10 @@ const description =
       )}
       <p class="tiny muted" style="margin-top:0.75rem;">
         Vínculos extraídos das declarações EpT do titular. A exposição soma os
-        contratos públicos (lado fornecedor) das empresas declaradas — não
-        implica, por si, qualquer ilegalidade.
+        contratos públicos (lado fornecedor) das empresas declaradas em todo o
+        período 2012–2026 — quando parte desses contratos foi assinada fora do
+        período declarado do vínculo, o valor «no vínculo» aparece em separado.
+        Nada nesta página implica, por si, qualquer ilegalidade.
       </p>
     </section>
 

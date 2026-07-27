@@ -66,13 +66,15 @@ const {
           (raw.p || []).forEach(function (t) {
             entries.push({
               type: "p", name: t[1], norm: norm(t[1]), meta: t[2] || "titular",
-              nif: null, value: t[3] || 0, url: "/politicos/" + t[0],
+              nif: null, value: t[3] || 0, tier: t[5] || null,
+              url: "/politicos/" + t[0],
             });
           });
           (raw.e || []).forEach(function (t) {
             entries.push({
               type: "e", name: t[1], norm: norm(t[1]), meta: "NIF " + t[0],
-              nif: String(t[0]), value: t[2] || 0, url: "/empresas/" + t[0],
+              nif: String(t[0]), value: t[2] || 0, tier: t[4] || null,
+              url: "/empresas/" + t[0],
             });
           });
           return { entries: entries, norm: norm };
@@ -161,7 +163,17 @@ const {
             '<span class="result-meta"></span></span>' +
             '<span class="result-stat"></span>';
           a.querySelector(".result-name").textContent = r.name;
-          a.querySelector(".result-meta").textContent = r.meta || "";
+          var meta = a.querySelector(".result-meta");
+          meta.textContent = r.meta || "";
+          if (r.tier) {
+            // Signal strength must accompany magnitude everywhere.
+            var pill = document.createElement("span");
+            pill.className =
+              "pill " + (r.tier === "A" ? "danger" : r.tier === "B" ? "warn" : "neutral");
+            pill.style.marginRight = "6px";
+            pill.textContent = r.tier;
+            meta.insertBefore(pill, meta.firstChild);
+          }
           a.querySelector(".result-stat").textContent =
             r.value != null && r.value > 0 ? eur.format(r.value) : "";
           panel.appendChild(a);

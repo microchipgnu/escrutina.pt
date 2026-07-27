@@ -1,5 +1,6 @@
 ---
 import Base from "../layouts/Base.astro";
+import Badge from "../components/Badge.astro";
 import Omnibox from "../components/Omnibox.astro";
 import StatPanel from "../components/StatPanel.astro";
 import {
@@ -13,6 +14,7 @@ import {
   shortProcedure,
   formatCompactEUR,
   formatCount,
+  tierVariant,
 } from "../lib/ui";
 
 const stats = getCorpusStats();
@@ -131,7 +133,7 @@ const maxValue = allFindings.reduce(
         {topPairs.length > 0 && (
           <div class="feed">
             <div class="feed-head">
-              <h3>Maiores exposições</h3>
+              <h3>Maiores exposições · participações declaradas</h3>
               <a href="/politicos" class="subtle-link">ver políticos →</a>
             </div>
             {topPairs.map((p: any) => (
@@ -140,6 +142,7 @@ const maxValue = allFindings.reduce(
                 <span class="feed-main">
                   <span class="feed-title">{p.politicoName}</span>
                   <span class="feed-meta">
+                    <Badge variant={tierVariant(p.tier)} label={`tier ${p.tier}`} />{" "}
                     {p.companyName} · {formatCount(p.contractCount)} contratos
                   </span>
                 </span>
@@ -160,6 +163,7 @@ const maxValue = allFindings.reduce(
                 <span class="feed-main">
                   <span class="feed-title">{p.politicoName}</span>
                   <span class="feed-meta">
+                    <Badge variant={tierVariant(p.tier)} label={`tier ${p.tier}`} />{" "}
                     {p.companyName} · {formatCount(p.contractCount)} contratos
                   </span>
                 </span>

@@ -1,11 +1,12 @@
 ---
 /** List-page table over search-index company tuples. */
+import Badge from "./Badge.astro";
 import HashPill from "./HashPill.astro";
-import { formatCompactEUR, formatCount } from "../lib/ui";
+import { formatCompactEUR, formatCount, tierVariant } from "../lib/ui";
 
 interface Props {
-  /** [nif, name, corpus supplier EUR, linked politicians] */
-  rows: [string, string, number, number][];
+  /** [nif, name, corpus supplier EUR, linked politicians, best tier] */
+  rows: [string, string, number, number, string | null][];
   startRank: number;
 }
 
@@ -19,19 +20,27 @@ const { rows, startRank } = Astro.props;
         <th class="num">#</th>
         <th>Empresa</th>
         <th>NIF</th>
+        <th>Vínculo mais forte</th>
         <th class="num">Políticos ligados</th>
         <th class="num">Valor (fornecedor)</th>
       </tr>
     </thead>
     <tbody>
       {
-        rows.map(([nif, name, valueEUR, politicianCount], i) => (
+        rows.map(([nif, name, valueEUR, politicianCount, tier], i) => (
           <tr>
             <td class="num mono tiny">{startRank + i}</td>
             <td>
               <a class="cell-main" href={`/empresas/${nif}`}>{name}</a>
             </td>
             <td><HashPill value={nif} href={`/empresas/${nif}`} copy={false} /></td>
+            <td>
+              {tier ? (
+                <Badge variant={tierVariant(tier)} label={`tier ${tier}`} />
+              ) : (
+                <span class="muted tiny">—</span>
+              )}
+            </td>
             <td class="num">{formatCount(politicianCount)}</td>
             <td class="num">{valueEUR > 0 ? formatCompactEUR(valueEUR) : "—"}</td>
           </tr>

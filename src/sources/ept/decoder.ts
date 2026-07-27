@@ -17,7 +17,7 @@
  *                    opposition rights or legal exclusions.
  */
 
-import schemaJson from "./form-schema.json" assert { type: "json" };
+import schemaJson from "./form-schema.json" with { type: "json" };
 
 interface FieldDef {
   uuid: string;

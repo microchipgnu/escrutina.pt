@@ -2,11 +2,18 @@
 import Base from "../../../layouts/Base.astro";
 import PoliticosTable from "../../../components/PoliticosTable.astro";
 import { getSearchIndex } from "../../../lib/data";
+import { tierRank } from "../../../lib/ui";
 
 export async function getStaticPaths({ paginate }: { paginate: any }) {
+  // Same ordering as /politicos: strongest declared link first, then EUR.
   const all = (getSearchIndex()?.p ?? [])
     .slice()
-    .sort((a, b) => (b[3] || 0) - (a[3] || 0) || a[1].localeCompare(b[1], "pt"));
+    .sort(
+      (a, b) =>
+        tierRank(a[5]) - tierRank(b[5]) ||
+        (b[3] || 0) - (a[3] || 0) ||
+        a[1].localeCompare(b[1], "pt"),
+    );
   // Page 1 lives at /politicos.
   return paginate(all, { pageSize: 100 }).slice(1);
 }

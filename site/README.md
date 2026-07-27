@@ -1,26 +1,40 @@
 # site/
 
-Astro static site for corrupto.pt. Renders the committed datasets and
-findings into a browsable public surface.
+Astro static site for escrutina.pt — a blockchain-explorer-style surface
+over the committed datasets and findings. Live at https://escrutina.pt
+(Vercel deploys `main` automatically).
 
 ## Architecture
 
 - **Astro 6**, static output (SSG), Bun runtime.
-- **Zero database.** All pages are pre-rendered at build time from
-  `../datasets/` and `../findings/`.
-- **Client-side search** only on `/politicos` (~6.9k entries) — name-token
-  filter in an inline script. No Fuse/Lunr dependency.
-- **No CSS framework.** Single `src/styles/globals.css`, ~200 lines.
-- **Typography**: system stack; one accent color for the disclaimer line.
+- **Zero database.** All pages pre-render at build time from
+  `../datasets/rollups/` (built by `bun run rollups` at the repo root),
+  `../datasets/`, and `../findings/`.
+- **Omnibox search**: `/` focuses it anywhere; lazily fetches
+  `/search-index.json` (~13k entities) and matches by name (accent-
+  insensitive) or NIF prefix. Unindexed NIFs / contract ids fall back to
+  base.gov.pt deep links.
+- **No CSS framework.** Single `src/styles/globals.css` — dark-first
+  explorer design system (Geist Mono data voice; Instrument Serif survives
+  only in finding narratives). Light theme via `data-theme`.
+- **Signal-first ranking**: lists and feeds order by declared-link tier
+  (A = participação social, B = cargo dirigente, C = emprego/apoio) before
+  EUR, so magnitude never appears without signal strength.
 
 ## Data contract
 
 `src/lib/data.ts` reads JSON at build time:
 
-- `../datasets/politicos/entries/*.json` — one Politico record per file
-- `../findings/*.json` — one Finding record per file
-- `../datasets/parlamento/index.json` — legislature counts
-- `../datasets/contratos/index.json` — per-year contract counts
+- `../datasets/rollups/search-index.json` — build manifest + omnibox index
+  (`p`/`e` tuples with best tier, `a` = duplicate-holder aliases)
+- `../datasets/rollups/politicos/<holderId>.json` — per-person rollup
+  (one per *person*; duplicate EpT titularidades merged, old ids redirect)
+- `../datasets/rollups/empresas/<nif>.json` — company activity profile
+- `../datasets/rollups/stats.json` — corpus stats + homepage feeds
+- `../findings/*.json` — one Finding per file (only `status: "published"`
+  render; `SHOW_DRAFTS=1` to preview drafts)
+- `../datasets/politicos/entries/*.json`, `../datasets/parlamento/index.json`,
+  `../datasets/contratos/index.json` — legacy loaders + corpus stats
 
 Paths resolve via `resolve(process.cwd(), "..")`. Astro must be launched
 from this directory. (Don't use `import.meta.url` — Vite bundles `data.ts`
@@ -29,33 +43,37 @@ into `dist/.prerender/chunks/` at build time, breaking relative paths.)
 ## Routes
 
 ```
-/                              home — corpus stats + latest findings
-/findings                      list of all findings
-/findings/<findingId>          one finding: declarations + contracts + parlamento
-/politicos                     searchable directory of ~6,900 titulares
-/politicos/<holderId>          per-titular: declarations + linked findings
-/about                         methodology + legal posture
+/                              explorer home — omnibox, corpus stats, feeds
+/findings                      filterable table of published cases
+/findings/<findingId>          one case: editorial narrative + contracts
+/politicos                     ranked directory (+ /politicos/pagina/<n>)
+/politicos/<holderId>          person: declared companies, exposure, tabs
+/empresas                      ranked directory (+ /empresas/pagina/<n>)
+/empresas/<nif>                company: contracts, per-year, linked politicians
+/search-index.json             omnibox index
+/og/<findingId>.png            per-finding social cards (entities use default)
 ```
 
 ## Run
 
 ```bash
 bun run dev     # http://localhost:4321/
-bun run build   # → dist/  (~4s, ~6,900 static pages, ~76 MB)
+bun run build   # → dist/  (~15s, ~13.4k static pages, ~540 MB)
 bun run preview # serve dist/
 ```
 
+If entity pages are missing, regenerate the rollups first:
+`cd .. && bun run rollups` (needs the contracts NDJSON from the data
+release for full numbers; rollups are committed, so a plain clone builds).
+
 ## Deploy
 
-Fully static — any host works: Cloudflare Pages, Vercel, Netlify, GitHub
-Pages, S3+CloudFront. The `dist/` directory is self-contained.
-
-Set the `site` option in `astro.config.mjs` if the final URL differs from
-`https://corrupto.pt`.
+Fully static; production is Vercel via the GitHub integration — pushing
+`main` deploys https://escrutina.pt. Mind file-count limits (~13.4k output
+files today) if the corpus grows.
 
 ## Adding a finding to the site
 
 Nothing to do inside `site/` — new findings committed to
-`../findings/<slug>.json` appear automatically on the next build. They
-show up on `/findings` and are linked from the relevant
-`/politicos/<holderId>` page.
+`../findings/<slug>.json` with `status: "published"` appear automatically
+on the next build, linked from the relevant politician and company pages.

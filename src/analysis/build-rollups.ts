@@ -26,17 +26,19 @@
  */
 
 import { createReadStream } from "node:fs";
-import { mkdir, readFile, readdir } from "node:fs/promises";
+import { mkdir, readFile, readdir, unlink } from "node:fs/promises";
 import { createInterface } from "node:readline";
 import {
   Politico,
   ParlamentoDeputyActivity,
   type Contrato,
+  type Politico as PoliticoT,
 } from "@/core/types";
 import {
   collectDeclaredLinksByNif,
   type DeclaredLink,
 } from "@/analysis/lib/declared-links";
+import { canonicalRecord, personKeyOf } from "@/analysis/lib/person-identity";
 import { classifyTier, type Tier } from "@/analysis/lib/tiers";
 
 const ROLLUPS_DIR = "datasets/rollups";
@@ -78,7 +80,12 @@ interface LinkOut {
   ongoing: boolean;
   declaredSharePercent?: number;
   declaredSocialValueEUR?: number;
+  /** Declared as the spouse's / partner's holding, not the titular's own. */
+  viaSpouse?: true;
 }
+
+/** "Território XXI, Lda. (participação social do cônjuge)" and variants. */
+const SPOUSE_RE = /c[ôo]njuge|unid[oa]\s+de\s+facto/i;
 
 interface OfficeOut {
   role: string;
@@ -96,6 +103,13 @@ interface CompanyLinkAgg {
   roles: Set<string>;
   kinds: Set<string>;
   ongoing: boolean;
+  /** Any link declared as the spouse's/partner's rather than the titular's. */
+  viaSpouse: boolean;
+  /**
+   * Declared validity windows [startMs, endMs] of each link; missing bounds
+   * are open (-Inf / +Inf). Used to split exposure into "during link".
+   */
+  periods: Array<[number, number]>;
   displayName: string | null;
   /** Every declared entity-name variant this politico used for the NIF. */
   names: Set<string>;
@@ -128,45 +142,76 @@ function linkOut(l: DeclaredLink): LinkOut {
   if (l.declaredEndDate) out.declaredEndDate = l.declaredEndDate;
   if (l.declaredSharePercent !== null) out.declaredSharePercent = l.declaredSharePercent;
   if (l.declaredSocialValueEUR !== null) out.declaredSocialValueEUR = l.declaredSocialValueEUR;
+  if (SPOUSE_RE.test(l.declaredEntityName ?? "") || SPOUSE_RE.test(l.declaredRole ?? "")) {
+    out.viaSpouse = true;
+  }
   return out;
+}
+
+function linkPeriod(l: DeclaredLink): [number, number] {
+  const start = l.declaredStartDate ? Date.parse(l.declaredStartDate) : -Infinity;
+  const end = l.declaredEndDate ? Date.parse(l.declaredEndDate) : Infinity;
+  return [Number.isNaN(start) ? -Infinity : start, Number.isNaN(end) ? Infinity : end];
 }
 
 async function loadPoliticos(dir: string): Promise<{
   politicos: Map<number, PoliticoSummary>;
   companyHolders: Map<string, number[]>;
   personalHolders: Map<string, number[]>;
+  /** duplicate-titularidade holderId → canonical holderId */
+  aliases: Map<number, number>;
 }> {
   const politicos = new Map<number, PoliticoSummary>();
   const companyHolders = new Map<string, number[]>();
   const personalHolders = new Map<string, number[]>();
+  const aliases = new Map<number, number>();
 
   const files = (await readdir(dir))
     .filter((f) => f.endsWith(".json"))
     .sort((a, b) => parseInt(a, 10) - parseInt(b, 10));
 
+  // EpT issues a holderId per titularidade, so one person can hold several
+  // records with overlapping declarations. Group by person (same rule as
+  // join-base-politicos) and emit one rollup per person, aliasing the rest.
+  const byPerson = new Map<string, PoliticoT[]>();
   for (const file of files) {
     const raw = JSON.parse(await readFile(`${dir}/${file}`, "utf8")) as unknown;
     const parsed = Politico.safeParse(raw);
     if (!parsed.success) continue;
-    const p = parsed.data;
+    const key = personKeyOf(parsed.data);
+    const arr = byPerson.get(key) ?? [];
+    arr.push(parsed.data);
+    byPerson.set(key, arr);
+  }
 
-    // Office history, deduped across declarations.
-    const seen = new Set<string>();
+  for (const records of byPerson.values()) {
+    records.sort((a, b) => a.holderId - b.holderId);
+    const canonical = canonicalRecord(records);
+    for (const r of records) {
+      if (r.holderId !== canonical.holderId) aliases.set(r.holderId, canonical.holderId);
+    }
+
+    // Office history and declaration count, deduped across the person's records.
+    const seenOffice = new Set<string>();
+    const seenDeclaration = new Set<number>();
     const offices: OfficeOut[] = [];
-    for (const d of p.declarations) {
-      const o: OfficeOut = {
-        role: d.role,
-        entity: d.entity,
-        board: d.board,
-        startDate: d.startDate,
-        endDate: d.endDate,
-        natureTypeLabel: d.natureTypeLabel,
-        year: d.year,
-      };
-      const key = JSON.stringify([o.role, o.entity, o.board, o.startDate, o.endDate, o.natureTypeLabel, o.year]);
-      if (seen.has(key)) continue;
-      seen.add(key);
-      offices.push(o);
+    for (const rec of records) {
+      for (const d of rec.declarations) {
+        seenDeclaration.add(d.declarationId);
+        const o: OfficeOut = {
+          role: d.role,
+          entity: d.entity,
+          board: d.board,
+          startDate: d.startDate,
+          endDate: d.endDate,
+          natureTypeLabel: d.natureTypeLabel,
+          year: d.year,
+        };
+        const key = JSON.stringify([o.role, o.entity, o.board, o.startDate, o.endDate, o.natureTypeLabel, o.year]);
+        if (seenOffice.has(key)) continue;
+        seenOffice.add(key);
+        offices.push(o);
+      }
     }
     offices.sort((a, b) => {
       if (a.year !== b.year) return b.year - a.year;
@@ -176,61 +221,93 @@ async function loadPoliticos(dir: string): Promise<{
     });
 
     const latestDecl =
-      p.declarations.find((d) => d.declarationId === p.mostRecentDeclarationId) ??
-      p.declarations[0];
+      canonical.declarations.find(
+        (d) => d.declarationId === canonical.mostRecentDeclarationId,
+      ) ?? canonical.declarations[0];
 
+    // Declared links, unioned across records. Shared declarations appear in
+    // more than one record, so drop rows we have already seen — the key spans
+    // the whole declared row, because one declaration can list the same
+    // company twice for genuinely different roles or periods.
     const companies = new Map<string, CompanyLinkAgg>();
-    for (const [nif, links] of collectDeclaredLinksByNif(p)) {
-      if (!/^\d{9}$/.test(nif)) continue; // company NIFs must be 9-digit
-      const agg: CompanyLinkAgg = {
-        links: [],
-        sources: new Set(),
-        roles: new Set(),
-        kinds: new Set(),
-        ongoing: false,
-        displayName: null,
-        names: new Set(),
-      };
-      for (const l of links) {
-        agg.links.push(linkOut(l));
-        agg.sources.add(KIND_TO_SOURCE[l.kind]);
-        agg.kinds.add(l.kind);
-        if (l.declaredRole) agg.roles.add(l.declaredRole);
-        if (!l.declaredEndDate) agg.ongoing = true;
-        if (l.declaredEntityName) {
-          agg.names.add(l.declaredEntityName);
-          if (agg.displayName === null) agg.displayName = l.declaredEntityName;
+    const seenLink = new Set<string>();
+    for (const rec of records) {
+      for (const [nif, links] of collectDeclaredLinksByNif(rec)) {
+        if (!/^\d{9}$/.test(nif)) continue; // company NIFs must be 9-digit
+        let agg = companies.get(nif);
+        if (!agg) {
+          agg = {
+            links: [],
+            sources: new Set(),
+            roles: new Set(),
+            kinds: new Set(),
+            ongoing: false,
+            viaSpouse: false,
+            periods: [],
+            displayName: null,
+            names: new Set(),
+          };
+          companies.set(nif, agg);
+        }
+        for (const l of links) {
+          const dedupKey = [
+            nif,
+            l.kind,
+            l.declarationId,
+            l.declaredEntityName ?? "",
+            l.declaredRole ?? "",
+            l.declaredStartDate ?? "",
+            l.declaredEndDate ?? "",
+            l.declaredSharePercent ?? "",
+            l.declaredSocialValueEUR ?? "",
+          ].join("::");
+          if (seenLink.has(dedupKey)) continue;
+          seenLink.add(dedupKey);
+
+          const out = linkOut(l);
+          agg.links.push(out);
+          agg.sources.add(KIND_TO_SOURCE[l.kind]);
+          agg.kinds.add(l.kind);
+          agg.periods.push(linkPeriod(l));
+          if (out.viaSpouse) agg.viaSpouse = true;
+          if (l.declaredRole) agg.roles.add(l.declaredRole);
+          if (!l.declaredEndDate) agg.ongoing = true;
+          if (l.declaredEntityName) {
+            agg.names.add(l.declaredEntityName);
+            if (agg.displayName === null) agg.displayName = l.declaredEntityName;
+          }
         }
       }
-      companies.set(nif, agg);
+    }
+    for (const nif of companies.keys()) {
       const holders = companyHolders.get(nif) ?? [];
-      holders.push(p.holderId);
+      holders.push(canonical.holderId);
       companyHolders.set(nif, holders);
     }
 
     // Personal top-level NIF — tracked for selfContracting only, never emitted.
-    if (p.nif) {
-      const nif = String(p.nif).trim();
+    if (canonical.nif) {
+      const nif = String(canonical.nif).trim();
       if (nif) {
         const holders = personalHolders.get(nif) ?? [];
-        holders.push(p.holderId);
+        holders.push(canonical.holderId);
         personalHolders.set(nif, holders);
       }
     }
 
-    politicos.set(p.holderId, {
-      holderId: p.holderId,
-      name: p.name,
+    politicos.set(canonical.holderId, {
+      holderId: canonical.holderId,
+      name: canonical.name,
       offices,
-      declarationCount: p.declarations.length,
-      mostRecentDeclarationId: p.mostRecentDeclarationId,
+      declarationCount: seenDeclaration.size,
+      mostRecentDeclarationId: canonical.mostRecentDeclarationId,
       latestOfficeRole: latestDecl?.role ?? null,
       companies,
       selfContracting: null,
     });
   }
 
-  return { politicos, companyHolders, personalHolders };
+  return { politicos, companyHolders, personalHolders, aliases };
 }
 
 // ── modificações ─────────────────────────────────────────────
@@ -688,14 +765,18 @@ async function main() {
   const generatedAt = new Date().toISOString();
 
   console.log("→ indexing politicos (template-aware)…");
-  const { politicos, companyHolders, personalHolders } = await loadPoliticos(
+  const { politicos, companyHolders, personalHolders, aliases } = await loadPoliticos(
     "datasets/politicos/entries",
   );
   for (const holders of companyHolders.values()) holders.sort((a, b) => a - b);
   const politicosWithLinks = Array.from(politicos.values()).filter(
     (p) => p.companies.size > 0,
   ).length;
-  console.log(`  ${politicos.size} politicos loaded (${politicosWithLinks} with declared company links)`);
+  console.log(
+    `  ${politicos.size} politicos loaded (${politicosWithLinks} with declared company links` +
+      (aliases.size ? `; ${aliases.size} duplicate-titularidade records merged` : "") +
+      `)`,
+  );
   console.log(`  ${companyHolders.size} distinct company NIFs tracked`);
   console.log(`  ${personalHolders.size} personal NIFs tracked (selfContracting only)`);
 
@@ -747,6 +828,16 @@ async function main() {
     number,
     { contractCount: number; totalValueEUR: number; firstYear: number; lastYear: number }
   >();
+
+  // Pair-scoped "during the declared link" exposure. Company exposure is
+  // shared by every linked politician, but link periods are per pair.
+  const pairPeriods = new Map<string, Array<[number, number]>>();
+  for (const p of politicos.values()) {
+    for (const [nif, agg] of p.companies) {
+      pairPeriods.set(`${p.holderId}::${nif}`, agg.periods);
+    }
+  }
+  const pairDuring = new Map<string, { ids: Set<number>; value: number }>();
 
   for (const file of yearFiles) {
     console.log(`  → ${file}`);
@@ -892,6 +983,26 @@ async function main() {
               recentFeed.sort(recentFeedCmp);
               recentFeed.length = RECENT_FEED_CAP;
             }
+
+            // During-link exposure per (politician × company) pair. Undated
+            // contracts can't be placed in a period and are left out.
+            const t = Date.parse(c.signingDate);
+            if (!Number.isNaN(t)) {
+              for (const holderId of companyHolders.get(nif) ?? []) {
+                const periods = pairPeriods.get(`${holderId}::${nif}`);
+                if (!periods || !periods.some(([s, e]) => t >= s && t <= e)) continue;
+                const key = `${holderId}::${nif}`;
+                let d = pairDuring.get(key);
+                if (!d) {
+                  d = { ids: new Set(), value: 0 };
+                  pairDuring.set(key, d);
+                }
+                if (!d.ids.has(c.contractId)) {
+                  d.ids.add(c.contractId);
+                  d.value += cv ?? 0;
+                }
+              }
+            }
           }
         }
 
@@ -978,6 +1089,7 @@ async function main() {
     politicoName: string;
     companyNif: string;
     companyName: string;
+    tier: Tier;
     contractCount: number;
     totalValueEUR: number;
   }
@@ -1015,11 +1127,15 @@ async function main() {
     for (const holderId of holders) {
       const p = politicos.get(holderId);
       if (!p) continue;
+      const agg = p.companies.get(nif);
+      if (!agg) continue;
+      const tier = classifyTier(agg.sources, agg.roles);
       pairsAllTime.push({
         holderId,
         politicoName: p.name,
         companyNif: nif,
         companyName: name,
+        tier,
         contractCount: acc.expIds.size,
         totalValueEUR: r2(acc.expValue),
       });
@@ -1029,6 +1145,7 @@ async function main() {
           politicoName: p.name,
           companyNif: nif,
           companyName: name,
+          tier,
           contractCount: windowCount,
           totalValueEUR: r2(windowValue),
         });
@@ -1081,7 +1198,8 @@ async function main() {
   await mkdir(`${ROLLUPS_DIR}/politicos`, { recursive: true });
   await mkdir(`${ROLLUPS_DIR}/empresas`, { recursive: true });
 
-  const politicoTuples: Array<[number, string, string | null, number, number]> = [];
+  const politicoTuples: Array<[number, string, string | null, number, number, string | null]> = [];
+  const TIER_RANK: Record<Tier, number> = { A: 0, B: 1, C: 2 };
 
   for (const p of politicos.values()) {
     const parliamentary = deputyAggs ? matchParliamentary(p.name, deputyAggs) : null;
@@ -1098,8 +1216,18 @@ async function main() {
       if (canonical) out.canonicalName = canonical;
       out.links = agg.links;
       out.tier = tier;
-      out.exposure = exposure;
-      return { out, sortValue: exposure?.totalValueEUR ?? -1, nif };
+      if (agg.viaSpouse) out.viaSpouse = true;
+      if (exposure) {
+        const d = pairDuring.get(`${p.holderId}::${nif}`);
+        out.exposure = {
+          ...exposure,
+          duringLinkCount: d?.ids.size ?? 0,
+          duringLinkValueEUR: r2(d?.value ?? 0),
+        };
+      } else {
+        out.exposure = null;
+      }
+      return { out, sortValue: exposure?.totalValueEUR ?? -1, nif, tier };
     });
     companiesOut.sort((a, b) => {
       if (a.sortValue !== b.sortValue) return b.sortValue - a.sortValue;
@@ -1108,10 +1236,16 @@ async function main() {
 
     let totalExposure = 0;
     let withContracts = 0;
+    // Strongest link among companies that actually have contracts — the
+    // list-ranking signal. A tier-A link with zero contracts stays null.
+    let bestTier: Tier | null = null;
     for (const c of companiesOut) {
       if (c.sortValue > -1) {
         withContracts++;
         totalExposure += c.sortValue;
+        if (bestTier === null || TIER_RANK[c.tier] < TIER_RANK[bestTier]) {
+          bestTier = c.tier;
+        }
       }
     }
 
@@ -1143,12 +1277,13 @@ async function main() {
       p.latestOfficeRole,
       r2(totalExposure),
       p.companies.size,
+      bestTier,
     ]);
   }
   console.log(`  politicos: ${politicos.size} files`);
 
   // ── emit: empresas/<nif>.json ──────────────────────────────
-  const empresaTuples: Array<[string, string, number, number]> = [];
+  const empresaTuples: Array<[string, string, number, number, string | null]> = [];
 
   const partyTop = (m: Map<string, PartyAcc>, n: number) =>
     Array.from(m.values())
@@ -1170,17 +1305,35 @@ async function main() {
         const p = politicos.get(holderId)!;
         const agg = p.companies.get(nif)!;
         for (const n of agg.names) declaredNames.add(n);
-        return {
+        let pairExposure: Record<string, unknown> | null = null;
+        if (exposure) {
+          const d = pairDuring.get(`${holderId}::${nif}`);
+          pairExposure = {
+            ...exposure,
+            duringLinkCount: d?.ids.size ?? 0,
+            duringLinkValueEUR: r2(d?.value ?? 0),
+          };
+        }
+        const out: Record<string, unknown> = {
           holderId,
           name: p.name,
           tier: classifyTier(agg.sources, agg.roles),
           kinds: Array.from(agg.kinds).sort(),
           roles: Array.from(agg.roles).sort(),
           ongoing: agg.ongoing,
-          exposure,
         };
+        if (agg.viaSpouse) out.viaSpouse = true;
+        out.exposure = pairExposure;
+        return out as { holderId: number; tier: Tier } & Record<string, unknown>;
       })
       .sort((a, b) => a.holderId - b.holderId);
+
+    let bestTier: Tier | null = null;
+    for (const pol of politiciansOut) {
+      if (bestTier === null || TIER_RANK[pol.tier] < TIER_RANK[bestTier]) {
+        bestTier = pol.tier;
+      }
+    }
 
     const supplierTop = acc.supplierRows.finish();
     const buyerTop = acc.buyerRows.finish();
@@ -1273,6 +1426,7 @@ async function main() {
       ent?.canonicalName ?? companyName(nif),
       r2(supplierValue),
       holders.length,
+      bestTier,
     ]);
   }
   console.log(`  empresas: ${companyHolders.size} files`);
@@ -1287,16 +1441,42 @@ async function main() {
     return a[0].localeCompare(b[0]);
   });
 
+  // Alias tuples let the site keep old /politicos/<dupId> URLs alive as
+  // redirects to the canonical person page.
+  const aliasTuples = Array.from(aliases.entries()).sort((a, b) => a[0] - b[0]);
+
   const searchIndex = {
     v: 1,
     generatedAt,
     p: politicoTuples,
     e: empresaTuples,
+    a: aliasTuples,
   };
   await writeIfChanged(
     `${ROLLUPS_DIR}/search-index.json`,
     JSON.stringify(searchIndex) + "\n",
   );
+
+  // Prune rollups whose entity no longer exists (merged duplicates, NIFs
+  // that dropped out of the declared set). Both dirs are fully derived.
+  let pruned = 0;
+  for (const f of await readdir(`${ROLLUPS_DIR}/politicos`)) {
+    if (!f.endsWith(".json")) continue;
+    const id = parseInt(f, 10);
+    if (!politicos.has(id)) {
+      await unlink(`${ROLLUPS_DIR}/politicos/${f}`);
+      pruned++;
+    }
+  }
+  for (const f of await readdir(`${ROLLUPS_DIR}/empresas`)) {
+    if (!f.endsWith(".json")) continue;
+    const nif = f.slice(0, -5);
+    if (!companyHolders.has(nif)) {
+      await unlink(`${ROLLUPS_DIR}/empresas/${f}`);
+      pruned++;
+    }
+  }
+  if (pruned) console.log(`  pruned ${pruned} stale rollup files`);
 
   let totalTrackedSupplierEUR = 0;
   for (const a of companiesWithContracts) totalTrackedSupplierEUR += a.expValue;
@@ -1317,8 +1497,10 @@ async function main() {
     },
     feeds: {
       recentTrackedContracts,
-      topPairsAllTime: pairsAllTime.slice(0, 10),
-      topPairs365d: pairs365d.slice(0, 10),
+      // Headline feeds carry only meaningful links: magnitude alone puts a
+      // doctor's conference-sponsor pharma on top, which misreads as guilt.
+      topPairsAllTime: pairsAllTime.filter((t) => t.tier === "A").slice(0, 10),
+      topPairs365d: pairs365d.filter((t) => t.tier !== "C").slice(0, 10),
       topCompaniesByValue: topCompanies,
     },
   };

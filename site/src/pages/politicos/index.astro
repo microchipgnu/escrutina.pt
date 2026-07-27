@@ -2,11 +2,19 @@
 import Base from "../../layouts/Base.astro";
 import PoliticosTable from "../../components/PoliticosTable.astro";
 import { getSearchIndex } from "../../lib/data";
+import { tierRank } from "../../lib/ui";
 
 const PAGE_SIZE = 100;
+// Strongest declared link first, then magnitude — EUR alone puts weak
+// employment links to giant suppliers on top, which misreads as guilt.
 const all = (getSearchIndex()?.p ?? [])
   .slice()
-  .sort((a, b) => (b[3] || 0) - (a[3] || 0) || a[1].localeCompare(b[1], "pt"));
+  .sort(
+    (a, b) =>
+      tierRank(a[5]) - tierRank(b[5]) ||
+      (b[3] || 0) - (a[3] || 0) ||
+      a[1].localeCompare(b[1], "pt"),
+  );
 const rows = all.slice(0, PAGE_SIZE);
 const totalPages = Math.max(1, Math.ceil(all.length / PAGE_SIZE));
 ---
@@ -20,9 +28,10 @@ const totalPages = Math.max(1, Math.ceil(all.length / PAGE_SIZE));
   <h1>Políticos</h1>
   <p class="deck">
     {all.length.toLocaleString("pt-PT")} titulares com declarações na
-    Entidade para a Transparência, ordenados pela exposição em contratos
-    públicos das empresas que declararam. Use a pesquisa para encontrar um
-    titular por nome.
+    Entidade para a Transparência, ordenados pela força do vínculo declarado
+    (tier A = participação social, B = cargo dirigente, C = emprego ou apoio)
+    e depois pela exposição em contratos públicos. Use a pesquisa para
+    encontrar um titular por nome.
   </p>
 
   <PoliticosTable rows={rows} startRank={1} />

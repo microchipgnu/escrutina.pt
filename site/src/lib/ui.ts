@@ -33,6 +33,14 @@ export function tierVariant(tier: string | null | undefined): BadgeVariant {
   return "neutral";
 }
 
+/** Sort key: strongest declared link first; entities without contracts last. */
+export function tierRank(tier: string | null | undefined): number {
+  if (tier === "A") return 0;
+  if (tier === "B") return 1;
+  if (tier === "C") return 2;
+  return 3;
+}
+
 const LINK_KIND_LABELS: Record<string, string> = {
   shareholding: "participação social",
   activity: "atividade/cargo",

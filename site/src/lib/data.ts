@@ -180,8 +180,25 @@ export function getFinding(findingId: string): any | null {
   return f;
 }
 
+let _aliasMap: Map<number, number> | null = null;
+
+/**
+ * EpT issues one holder record per titularidade; rollups merge them per
+ * person. Resolves a duplicate holderId to the canonical one (identity
+ * for ids that are already canonical).
+ */
+export function canonicalHolderId(holderId: number): number {
+  if (!_aliasMap) {
+    _aliasMap = new Map(getSearchIndex()?.a ?? []);
+  }
+  return _aliasMap.get(holderId) ?? holderId;
+}
+
 export function getFindingsForPolitico(holderId: number): FindingSummary[] {
-  return listFindings().filter((f) => f.politicoHolderId === holderId);
+  const canonical = canonicalHolderId(holderId);
+  return listFindings().filter(
+    (f) => canonicalHolderId(f.politicoHolderId) === canonical,
+  );
 }
 
 export function getFindingsForCompany(nif: string): FindingSummary[] {
@@ -193,10 +210,12 @@ export function getFindingsForCompany(nif: string): FindingSummary[] {
 export interface SearchIndex {
   v: number;
   generatedAt: string;
-  /** [holderId, name, latest office role, total exposure EUR, linked companies] */
-  p: [number, string, string | null, number, number][];
-  /** [nif, name, corpus supplier EUR, linked politicians] */
-  e: [string, string, number, number][];
+  /** [holderId, name, latest office role, total exposure EUR, linked companies, best tier] */
+  p: [number, string, string | null, number, number, string | null][];
+  /** [nif, name, corpus supplier EUR, linked politicians, best tier] */
+  e: [string, string, number, number, string | null][];
+  /** [duplicate-titularidade holderId, canonical holderId] */
+  a?: [number, number][];
 }
 
 let _searchIndex: SearchIndex | null | undefined;

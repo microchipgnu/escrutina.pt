@@ -80,6 +80,10 @@ export const ParlamentoIntervention = z.object({
   typeDescription: z.string().nullable(),
 });
 
+export type ParlamentoPartySpan = z.infer<typeof ParlamentoPartySpan>;
+export type ParlamentoInitiative = z.infer<typeof ParlamentoInitiative>;
+export type ParlamentoIntervention = z.infer<typeof ParlamentoIntervention>;
+
 export const ParlamentoDeputyActivity = z.object({
   schemaVersion: z.literal(1),
   legislature: z.string(),

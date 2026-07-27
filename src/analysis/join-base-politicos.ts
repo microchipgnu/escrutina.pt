@@ -21,6 +21,7 @@ import { readdir, readFile, mkdir } from "node:fs/promises";
 import { createInterface } from "node:readline";
 import { Politico, type Contrato, type Politico as PoliticoT } from "@/core/types";
 import { collectNifEntries, type NifEntry } from "@/analysis/lib/declared-links";
+import { canonicalRecord, personKeyOf } from "@/analysis/lib/person-identity";
 
 interface Lead {
   leadId: string;
@@ -47,43 +48,6 @@ interface Lead {
 
 const HIGH_VALUE_THRESHOLD = 30_000;
 const AJUSTE_DIRETO_RE = /ajuste\s+direto|negocia[cç][aã]o|consulta\s+pr[ée]via/i;
-
-function normalizeName(name: string): string {
-  return name
-    .normalize("NFD")
-    .replace(/\p{Diacritic}/gu, "")
-    .toLowerCase()
-    .replace(/\s+/g, " ")
-    .trim();
-}
-
-/**
- * Identity of the human behind a holder record.
- *
- * EpT issues a holderId per *titularidade*, not per person, so someone holding
- * two offices has two holder files carrying overlapping declaration IDs. Left
- * alone they emit duplicate leads and rank as two identical (politico ×
- * company) pairs, so we collapse them and keep the union of their declarations.
- *
- * NIF alone is not safe to collapse on: the register contains a NIF shared by
- * two unmistakably different people (a source-side error), and merging those
- * would attribute one politician's declared interests to another. Requiring the
- * name to match too costs nothing — every genuine duplicate carries an
- * identical name — and refuses the bad merge.
- */
-function personKeyOf(p: PoliticoT): string {
-  return p.nif ? `nif:${p.nif}::${normalizeName(p.name)}` : `holder:${p.holderId}`;
-}
-
-/** Of several records for one person, prefer the fullest; tie-break for stability. */
-function canonicalRecord(records: PoliticoT[]): PoliticoT {
-  return records.reduce((best, r) => {
-    if (r.declarations.length !== best.declarations.length) {
-      return r.declarations.length > best.declarations.length ? r : best;
-    }
-    return r.holderId < best.holderId ? r : best;
-  });
-}
 
 async function loadPoliticosIndex(dir: string): Promise<{
   index: Map<string, NifEntry[]>;
