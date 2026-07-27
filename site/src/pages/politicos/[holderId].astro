@@ -47,6 +47,71 @@ const findings = getFindingsForPolitico(holderId);
 const companies = (p.companies ?? []) as any[];
 const currentOffice =
   (p.offices ?? []).find((o: any) => !o.endDate) ?? (p.offices ?? [])[0] ?? null;
+const parties = (p.parliamentary?.parties ?? []) as string[];
+
+// Percurso timeline: office spans + declared-company events, newest first.
+// Offices repeat across declarations with the same span — dedupe on the span;
+// re-declared identical links collapse to their earliest declaration year.
+interface PercursoEvent {
+  year: number;
+  sortKey: string;
+  kind: "role" | "declaration";
+  title?: string;
+  companyNif?: string;
+  companyName?: string;
+  detail?: string;
+  viaSpouse?: boolean;
+  meta: string;
+}
+const events: PercursoEvent[] = [];
+const seenOffice = new Set<string>();
+for (const o of p.offices ?? []) {
+  const key = [o.role, o.entity, o.startDate, o.endDate].join("|");
+  if (seenOffice.has(key)) continue;
+  seenOffice.add(key);
+  const year = o.startDate ? parseInt(o.startDate.slice(0, 4), 10) : o.year;
+  events.push({
+    year,
+    sortKey: o.startDate ?? `${year}`,
+    kind: "role",
+    title: `${o.role}${o.entity ? ` — ${o.entity}` : ""}`,
+    meta: o.startDate
+      ? `${formatDate(o.startDate)} — ${o.endDate ? formatDate(o.endDate) : "em funções"}`
+      : `declaração de ${o.year}`,
+  });
+}
+const seenLinkEvent = new Map<string, PercursoEvent>();
+for (const c of companies) {
+  for (const l of c.links ?? []) {
+    const share =
+      l.declaredSharePercent != null
+        ? ` (${(l.declaredSharePercent * 100).toLocaleString("pt-PT", { maximumFractionDigits: 2 })}%)`
+        : "";
+    const key = [c.nif, l.kind, l.declaredRole ?? "", share].join("|");
+    const year = l.declaredStartDate
+      ? parseInt(l.declaredStartDate.slice(0, 4), 10)
+      : (l.declarationYear ?? 0);
+    if (!year) continue;
+    const prev = seenLinkEvent.get(key);
+    if (prev && prev.year <= year) continue;
+    seenLinkEvent.set(key, {
+      year,
+      sortKey: l.declaredStartDate ?? `${year}`,
+      kind: "declaration",
+      companyNif: c.nif,
+      companyName: c.displayName ?? c.canonicalName ?? c.nif,
+      detail: `${linkKindLabel(l.kind)}${l.declaredRole ? `: ${l.declaredRole}` : ""}${share}`,
+      viaSpouse: !!l.viaSpouse,
+      meta: l.declaredStartDate
+        ? `${formatDate(l.declaredStartDate)} — ${l.declaredEndDate ? formatDate(l.declaredEndDate) : "em curso"}`
+        : `declaração de ${year}`,
+    });
+  }
+}
+events.push(...seenLinkEvent.values());
+events.sort(
+  (a, b) => b.year - a.year || b.sortKey.localeCompare(a.sortKey) || (a.kind === "role" ? -1 : 1),
+);
 
 const tabs = [
   { id: "empresas", label: "Empresas declaradas", count: companies.length },
@@ -57,7 +122,7 @@ const tabs = [
     ? [{ id: "parlamento", label: "Parlamento" }]
     : []),
   ...(findings.length ? [{ id: "casos", label: "Casos", count: findings.length }] : []),
-  { id: "declaracoes", label: "Declarações", count: p.declarationCount },
+  { id: "declaracoes", label: "Percurso", count: p.declarationCount },
 ];
 
 const description =
@@ -68,20 +133,27 @@ const description =
 <Base title={p.name} description={description} wide={true}>
   <a href="/politicos" class="backlink">políticos / {holderId}</a>
 
-  <div style="display:flex; align-items:center; gap:0.75rem; flex-wrap:wrap; margin-bottom:0.5rem;">
+  <div style="display:flex; align-items:center; gap:0.5rem; flex-wrap:wrap; margin-bottom:0.5rem;">
     <Badge variant="info" label="político" />
+    {parties.length > 0 && <Badge variant="info" label={parties.join(" / ")} />}
     {p.parliamentary?.matched && (
       <Badge
         variant="neutral"
-        label={`deputado · ${(p.parliamentary.parties ?? []).join("/")}`}
+        label={`deputado · leg. ${(p.parliamentary.legislatures ?? []).join(", ")}`}
       />
+    )}
+    {currentOffice && !currentOffice.endDate && (
+      <Badge variant="ok" label="em funções" />
     )}
   </div>
   <h1 style="margin-bottom:0.35rem;">{p.name}</h1>
   {currentOffice && (
-    <p class="muted" style="margin-bottom:0.75rem;">
+    <p class="entity-subtitle">
       {currentOffice.role}
       {currentOffice.entity ? ` · ${currentOffice.entity}` : ""}
+      {currentOffice.endDate && (
+        <span class="sub-note"> — cessou em {formatDate(currentOffice.endDate)}</span>
+      )}
     </p>
   )}
   {p.eptUrl && (
@@ -293,41 +365,57 @@ const description =
     )}
 
     <section role="tabpanel" id="declaracoes" aria-labelledby="tab-declaracoes">
-      <h3 class="tabs-title">Declarações</h3>
-      {(p.offices ?? []).length === 0 ? (
-        <p class="muted">Sem cargos registados.</p>
+      <h3 class="tabs-title">Percurso</h3>
+      {events.length === 0 ? (
+        <p class="muted">Sem cargos nem vínculos registados.</p>
       ) : (
-        <div class="table-wrap">
-          <table class="data">
-            <thead>
-              <tr>
-                <th>Cargo</th>
-                <th>Entidade</th>
-                <th>Início</th>
-                <th>Fim</th>
-                <th>Natureza</th>
-              </tr>
-            </thead>
-            <tbody>
-              {(p.offices ?? []).map((o: any) => (
-                <tr>
-                  <td><span class="cell-main">{o.role ?? "—"}</span></td>
-                  <td>
-                    <span class="cell-main">{o.entity ?? "—"}</span>
-                    {o.board && <span class="cell-sub">{o.board}</span>}
-                  </td>
-                  <td class="mono tiny">{formatDate(o.startDate)}</td>
-                  <td class="mono tiny">{o.endDate ? formatDate(o.endDate) : "em funções"}</td>
-                  <td class="mono tiny">{o.natureTypeLabel ?? "—"}</td>
-                </tr>
-              ))}
-            </tbody>
-          </table>
-        </div>
+        <ol class="timeline">
+          {(() => {
+            let lastYear = 0;
+            return events.map((ev) => {
+              const showYear = ev.year !== lastYear;
+              lastYear = ev.year;
+              return (
+                <>
+                  {showYear && (
+                    <li class="timeline-year" aria-hidden="true">
+                      <span>{ev.year}</span>
+                    </li>
+                  )}
+                  <li class={`timeline-item kind-${ev.kind}`}>
+                    <span class="timeline-dot" aria-hidden="true"></span>
+                    <div class="timeline-meta">
+                      <span class="mono tiny">{ev.meta}</span>
+                      <span class={`pill kind-${ev.kind}`}>
+                        {ev.kind === "role" ? "cargo" : "declaração"}
+                      </span>
+                      {ev.viaSpouse && (
+                        <span class="pill neutral" title="vínculo declarado como do cônjuge / unido de facto">
+                          cônjuge
+                        </span>
+                      )}
+                    </div>
+                    <div class="timeline-event">
+                      {ev.kind === "role" ? (
+                        ev.title
+                      ) : (
+                        <>
+                          Declarou {ev.detail} —{" "}
+                          <a href={`/empresas/${ev.companyNif}`}>{ev.companyName}</a>
+                        </>
+                      )}
+                    </div>
+                  </li>
+                </>
+              );
+            });
+          })()}
+        </ol>
       )}
       {p.eptUrl && (
         <p class="tiny muted" style="margin-top:0.75rem;">
-          Fonte: <a href={p.eptUrl} rel="external">registo do titular na Entidade para a Transparência ↗</a>
+          Cargos e vínculos extraídos das declarações do titular. Fonte:{" "}
+          <a href={p.eptUrl} rel="external">registo na Entidade para a Transparência ↗</a>
         </p>
       )}
     </section>

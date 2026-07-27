@@ -352,6 +352,16 @@ td.num, th.num {
   margin: 0 0 2rem;
 }
 
+/* Entity-page subtitle: current office / role under the H1. */
+.entity-subtitle {
+  font-size: 1.05rem;
+  line-height: 1.5;
+  color: var(--fg-body);
+  margin: 0 0 0.85rem;
+  max-width: 68ch;
+}
+.entity-subtitle .sub-note { color: var(--fg-muted); font-size: 0.9rem; }
+
 .muted  { color: var(--fg-muted); }
 .small  { font-size: 0.875rem; }
 .tiny   { font-size: 0.75rem; }

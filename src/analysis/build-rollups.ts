@@ -80,6 +80,8 @@ interface LinkOut {
   ongoing: boolean;
   declaredSharePercent?: number;
   declaredSocialValueEUR?: number;
+  /** Year of the declaration the link came from — anchors undated links. */
+  declarationYear?: number;
   /** Declared as the spouse's / partner's holding, not the titular's own. */
   viaSpouse?: true;
 }
@@ -194,10 +196,12 @@ async function loadPoliticos(dir: string): Promise<{
     // Office history and declaration count, deduped across the person's records.
     const seenOffice = new Set<string>();
     const seenDeclaration = new Set<number>();
+    const declarationYear = new Map<number, number>();
     const offices: OfficeOut[] = [];
     for (const rec of records) {
       for (const d of rec.declarations) {
         seenDeclaration.add(d.declarationId);
+        declarationYear.set(d.declarationId, d.year);
         const o: OfficeOut = {
           role: d.role,
           entity: d.entity,
@@ -265,6 +269,8 @@ async function loadPoliticos(dir: string): Promise<{
           seenLink.add(dedupKey);
 
           const out = linkOut(l);
+          const dy = declarationYear.get(l.declarationId);
+          if (dy) out.declarationYear = dy;
           agg.links.push(out);
           agg.sources.add(KIND_TO_SOURCE[l.kind]);
           agg.kinds.add(l.kind);
