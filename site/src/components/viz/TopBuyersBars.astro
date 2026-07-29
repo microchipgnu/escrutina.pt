@@ -3,6 +3,7 @@
  * Buyer-concentration bars: how dependent is a supplier on each public
  * buyer? Magnitude job → one hue; identity lives in the row labels.
  */
+import { adjudicantesWithPages } from "../../lib/data";
 import { formatCompactEUR } from "../../lib/ui";
 
 interface Props {
@@ -12,6 +13,7 @@ interface Props {
 }
 
 const { buyers, totalValueEUR, max = 6 } = Astro.props;
+const linkable = adjudicantesWithPages();
 const rows = (buyers ?? []).slice(0, max);
 const fmtPct = (v: number) =>
   new Intl.NumberFormat("pt-PT", { style: "percent", maximumFractionDigits: 0 }).format(v);
@@ -25,7 +27,13 @@ const fmtPct = (v: number) =>
       const share = totalValueEUR > 0 ? b.valueEUR / totalValueEUR : 0;
       return (
         <div class="buyer-row" data-tip={`${b.name} · ${b.count} contratos · ${formatCompactEUR(b.valueEUR)}`}>
-          <span class="buyer-name">{b.name}</span>
+          <span class="buyer-name">
+            {b.nif && linkable.has(b.nif) ? (
+              <a href={`/adjudicantes/${b.nif}`} class="subtle-link">{b.name}</a>
+            ) : (
+              b.name
+            )}
+          </span>
           <span class="buyer-track" aria-hidden="true">
             <span class="buyer-fill" style={`width:${Math.max(2, share * 100)}%;`}></span>
           </span>

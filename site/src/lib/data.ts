@@ -216,6 +216,8 @@ export interface SearchIndex {
   e: [string, string, number, number, string | null][];
   /** [duplicate-titularidade holderId, canonical holderId] */
   a?: [number, number][];
+  /** Adjudicantes with pages: [nif, name, tracked EUR, tracked companies] */
+  b?: [string, string, number, number][];
 }
 
 let _searchIndex: SearchIndex | null | undefined;
@@ -254,6 +256,22 @@ export function getEmpresaRollup(nif: string): any | null {
   const path = join(ROLLUPS_DIR, "empresas", `${nif}.json`);
   if (!existsSync(path)) return null;
   return JSON.parse(readFileSync(path, "utf8"));
+}
+
+export function getAdjudicanteRollup(nif: string): any | null {
+  const path = join(ROLLUPS_DIR, "adjudicantes", `${nif}.json`);
+  if (!existsSync(path)) return null;
+  return JSON.parse(readFileSync(path, "utf8"));
+}
+
+let _adjudicanteSet: Set<string> | null = null;
+
+/** NIFs of public buyers that have an /adjudicantes page. */
+export function adjudicantesWithPages(): Set<string> {
+  if (!_adjudicanteSet) {
+    _adjudicanteSet = new Set((getSearchIndex()?.b ?? []).map((t) => t[0]));
+  }
+  return _adjudicanteSet;
 }
 
 /* ──────────── Parlamento ──────────── */

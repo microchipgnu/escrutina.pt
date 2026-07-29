@@ -868,6 +868,17 @@ async function main() {
   const corpusDiscountBuckets = new Array(DISCOUNT_BUCKETS.length + 1).fill(0);
   const monthlyTracked = new Map<string, { count: number; value: number }>();
 
+  // Buyer-side view over the same tracked contracts: which public bodies
+  // award to politically-linked companies. Gets its own rollup pages.
+  interface BuyerAcc {
+    name: string | null;
+    count: number;
+    value: number;
+    perCompany: Map<string, { count: number; value: number }>;
+    perYear: Map<number, { count: number; value: number }>;
+  }
+  const buyerAcc = new Map<string, BuyerAcc>();
+
   for (const file of yearFiles) {
     console.log(`  → ${file}`);
     const stream = createReadStream(`${contratosDir}/${file}`, { encoding: "utf8" });
@@ -986,6 +997,28 @@ async function main() {
             m.count++;
             m.value += cv ?? 0;
             monthlyTracked.set(month, m);
+          }
+
+          if (buyerNif) {
+            let b = buyerAcc.get(buyerNif);
+            if (!b) {
+              b = { name: null, count: 0, value: 0, perCompany: new Map(), perYear: new Map() };
+              buyerAcc.set(buyerNif, b);
+            }
+            if (!b.name && c.buyer?.name) b.name = c.buyer.name;
+            b.count++;
+            b.value += cv ?? 0;
+            const pc = b.perCompany.get(nif) ?? { count: 0, value: 0 };
+            pc.count++;
+            pc.value += cv ?? 0;
+            b.perCompany.set(nif, pc);
+            const yr = yearOf(c.signingDate);
+            if (yr !== null) {
+              const py = b.perYear.get(yr) ?? { count: 0, value: 0 };
+              py.count++;
+              py.value += cv ?? 0;
+              b.perYear.set(yr, py);
+            }
           }
 
           // Exposure — deduped by contractId (rank-leads semantics).
@@ -1331,6 +1364,7 @@ async function main() {
 
   // ── emit: empresas/<nif>.json ──────────────────────────────
   const empresaTuples: Array<[string, string, number, number, string | null]> = [];
+  const companyBestTier = new Map<string, string | null>();
 
   const partyTop = (m: Map<string, PartyAcc>, n: number) =>
     Array.from(m.values())
@@ -1381,6 +1415,7 @@ async function main() {
         bestTier = pol.tier;
       }
     }
+    companyBestTier.set(nif, bestTier);
 
     const supplierTop = acc.supplierRows.finish();
     const buyerTop = acc.buyerRows.finish();
@@ -1479,6 +1514,70 @@ async function main() {
   }
   console.log(`  empresas: ${companyHolders.size} files`);
 
+  // ── emit: adjudicantes/<nif>.json ──────────────────────────
+  // One page per public body with a meaningful award history to tracked
+  // companies — makes the "who awarded to whom" direction explorable
+  // (e.g. a metropolitan area → its politically-linked suppliers).
+  const MIN_TRACKED_AWARDS = 3;
+  await mkdir(`${ROLLUPS_DIR}/adjudicantes`, { recursive: true });
+  const buyerPages = Array.from(buyerAcc.entries()).filter(
+    ([, b]) => b.count >= MIN_TRACKED_AWARDS,
+  );
+  const { byNif: buyerEntidades } = await loadEntidades(
+    "datasets/base-entidades/entidades.ndjson",
+    new Set(buyerPages.map(([nif]) => nif)),
+  );
+  const buyerTuples: Array<[string, string, number, number]> = [];
+  for (const [bnif, b] of buyerPages) {
+    const ent = buyerEntidades.get(bnif) ?? null;
+    const name = ent?.canonicalName ?? b.name ?? `NIF ${bnif}`;
+    const companiesOut = Array.from(b.perCompany.entries())
+      .map(([cnif, pc]) => {
+        const holders = companyHolders.get(cnif) ?? [];
+        return {
+          nif: cnif,
+          name: entidades.get(cnif)?.canonicalName ?? companyName(cnif),
+          tier: companyBestTier.get(cnif) ?? null,
+          politicians: holders.map((h) => ({
+            holderId: h,
+            name: politicos.get(h)?.name ?? String(h),
+          })),
+          contractCount: pc.count,
+          totalValueEUR: r2(pc.value),
+        };
+      })
+      .sort((a, c) => c.totalValueEUR - a.totalValueEUR || a.nif.localeCompare(c.nif));
+
+    const doc = {
+      schemaVersion: 1,
+      nif: bnif,
+      name,
+      lifetime: ent
+        ? { buyerCount: ent.buyerCount, buyerTotalEUR: ent.buyerTotalEUR }
+        : null,
+      tracked: {
+        contractCount: b.count,
+        totalValueEUR: r2(b.value),
+        perYear: Array.from(b.perYear.entries())
+          .sort((x, y) => x[0] - y[0])
+          .map(([year, v]) => [year, v.count, r2(v.value)]),
+        companies: companiesOut,
+      },
+    };
+    await writeIfChanged(
+      `${ROLLUPS_DIR}/adjudicantes/${bnif}.json`,
+      JSON.stringify(doc, null, 2) + "\n",
+    );
+    buyerTuples.push([bnif, name, r2(b.value), b.perCompany.size]);
+  }
+  buyerTuples.sort((a, b) => {
+    if (a[2] !== b[2]) return b[2] - a[2];
+    return a[0].localeCompare(b[0]);
+  });
+  console.log(
+    `  adjudicantes: ${buyerPages.length} files (of ${buyerAcc.size} buyers; min ${MIN_TRACKED_AWARDS} tracked awards)`,
+  );
+
   // ── emit: search-index.json + stats.json ───────────────────
   politicoTuples.sort((a, b) => {
     if (a[3] !== b[3]) return b[3] - a[3];
@@ -1499,6 +1598,8 @@ async function main() {
     p: politicoTuples,
     e: empresaTuples,
     a: aliasTuples,
+    /** Adjudicantes with pages: [nif, name, tracked EUR, tracked companies]. */
+    b: buyerTuples,
   };
   await writeIfChanged(
     `${ROLLUPS_DIR}/search-index.json`,
@@ -1521,6 +1622,14 @@ async function main() {
     const nif = f.slice(0, -5);
     if (!companyHolders.has(nif)) {
       await unlink(`${ROLLUPS_DIR}/empresas/${f}`);
+      pruned++;
+    }
+  }
+  const buyerPageNifs = new Set(buyerTuples.map((t) => t[0]));
+  for (const f of await readdir(`${ROLLUPS_DIR}/adjudicantes`)) {
+    if (!f.endsWith(".json")) continue;
+    if (!buyerPageNifs.has(f.slice(0, -5))) {
+      await unlink(`${ROLLUPS_DIR}/adjudicantes/${f}`);
       pruned++;
     }
   }

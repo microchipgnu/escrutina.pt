@@ -14,6 +14,7 @@ import {
   getEmpresaRollup,
   getFindingsForCompany,
   getSiteStats,
+  adjudicantesWithPages,
   formatEUR,
   formatDate,
 } from "../../lib/data";
@@ -64,6 +65,7 @@ const supplierSeries = perYear
   .map((y) => [y.year, y.supplier.count, y.supplier.valueEUR ?? 0]) as [number, number, number][];
 const vizStats = getSiteStats()?.viz ?? null;
 const discountHistogram = activity.discounts?.histogram ?? null;
+const buyerPages = adjudicantesWithPages();
 const ajusteDireto = byProc
   .filter(([k]) => k.toLowerCase().includes("ajuste direto"))
   .reduce(
@@ -213,7 +215,13 @@ const description =
                     />
                   </td>
                   <td>
-                    <span class="cell-main">{c.otherPartyName ?? "—"}</span>
+                    {c.otherPartyNif && buyerPages.has(c.otherPartyNif) ? (
+                      <a class="cell-main" href={`/adjudicantes/${c.otherPartyNif}`}>
+                        {c.otherPartyName ?? c.otherPartyNif}
+                      </a>
+                    ) : (
+                      <span class="cell-main">{c.otherPartyName ?? "—"}</span>
+                    )}
                     {c.otherPartyNif && <span class="cell-sub mono">{c.otherPartyNif}</span>}
                   </td>
                   <td><span class="cell-sub" style="max-width:36ch;">{c.object ?? ""}</span></td>

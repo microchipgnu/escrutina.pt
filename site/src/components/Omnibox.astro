@@ -77,6 +77,14 @@ const {
               url: "/empresas/" + t[0],
             });
           });
+          (raw.b || []).forEach(function (t) {
+            entries.push({
+              type: "a", name: t[1], norm: norm(t[1]),
+              meta: "adjudicante · NIF " + t[0],
+              nif: String(t[0]), value: t[2] || 0, tier: null,
+              url: "/adjudicantes/" + t[0],
+            });
+          });
           return { entries: entries, norm: norm };
         });
         indexPromise.catch(function () { indexPromise = null; });
@@ -155,8 +163,11 @@ const {
           a.id = input.id + "-opt-" + i;
           a.setAttribute("role", "option");
           a.href = r.url;
-          if (r.external) a.rel = "external";
-          var glyph = r.type === "p" ? "P" : r.type === "e" ? "E" : "↗";
+          if (r.external) {
+            a.rel = "external noopener";
+            a.target = "_blank";
+          }
+          var glyph = r.type === "p" ? "P" : r.type === "e" ? "E" : r.type === "a" ? "A" : "↗";
           a.innerHTML =
             '<span class="result-type type-' + r.type + '">' + glyph + "</span>" +
             '<span class="result-main"><span class="result-name"></span>' +

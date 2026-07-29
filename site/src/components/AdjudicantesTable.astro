@@ -1,0 +1,42 @@
+---
+/** List-page table over search-index adjudicante tuples. */
+import HashPill from "./HashPill.astro";
+import { formatCompactEUR, formatCount } from "../lib/ui";
+
+interface Props {
+  /** [nif, name, tracked EUR, tracked companies] */
+  rows: [string, string, number, number][];
+  startRank: number;
+}
+
+const { rows, startRank } = Astro.props;
+---
+
+<div class="table-wrap">
+  <table class="data">
+    <thead>
+      <tr>
+        <th class="num">#</th>
+        <th>Adjudicante</th>
+        <th>NIF</th>
+        <th class="num">Empresas seguidas</th>
+        <th class="num">Valor adjudicado (seguidas)</th>
+      </tr>
+    </thead>
+    <tbody>
+      {
+        rows.map(([nif, name, valueEUR, companyCount], i) => (
+          <tr>
+            <td class="num mono tiny">{startRank + i}</td>
+            <td>
+              <a class="cell-main" href={`/adjudicantes/${nif}`}>{name}</a>
+            </td>
+            <td><HashPill value={nif} href={`/adjudicantes/${nif}`} copy={false} /></td>
+            <td class="num">{formatCount(companyCount)}</td>
+            <td class="num">{valueEUR > 0 ? formatCompactEUR(valueEUR) : "—"}</td>
+          </tr>
+        ))
+      }
+    </tbody>
+  </table>
+</div>

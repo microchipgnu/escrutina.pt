@@ -1,0 +1,134 @@
+---
+import Base from "../../layouts/Base.astro";
+import Badge from "../../components/Badge.astro";
+import HashPill from "../../components/HashPill.astro";
+import StatPanel from "../../components/StatPanel.astro";
+import Sparkline from "../../components/viz/Sparkline.astro";
+import { getSearchIndex, getAdjudicanteRollup, formatEUR } from "../../lib/data";
+import {
+  tierVariant,
+  formatCompactEUR,
+  formatCount,
+  baseEntitySearchUrl,
+} from "../../lib/ui";
+
+export async function getStaticPaths() {
+  const idx = getSearchIndex();
+  if (!idx?.b) return [];
+  return idx.b.map(([nif]) => ({ params: { nif: String(nif) } }));
+}
+
+const nif = String(Astro.params.nif);
+const a = getAdjudicanteRollup(nif);
+if (!a) throw new Error(`rollup em falta para o adjudicante ${nif}`);
+
+const companies = (a.tracked?.companies ?? []) as any[];
+const perYear = (a.tracked?.perYear ?? []) as [number, number, number][];
+const politicianCount = new Set(
+  companies.flatMap((c) => (c.politicians ?? []).map((p: any) => p.holderId)),
+).size;
+
+const description =
+  `${a.name}: ${formatEUR(a.tracked?.totalValueEUR ?? 0)} adjudicados a ` +
+  `${companies.length} empresas declaradas por titulares de cargos políticos.`;
+---
+
+<Base title={a.name} description={description} wide={true}>
+  <a href="/adjudicantes" class="backlink">adjudicantes / {nif}</a>
+
+  <div style="display:flex; align-items:center; gap:0.5rem; flex-wrap:wrap; margin-bottom:0.5rem;">
+    <Badge variant="ok" label="adjudicante" />
+  </div>
+  <h1 style="margin-bottom:0.5rem;">{a.name}</h1>
+  <div style="display:flex; gap:0.5rem; flex-wrap:wrap; margin-bottom:0.5rem;">
+    <HashPill value={nif} label={`NIF ${nif}`} />
+    <HashPill
+      value={nif}
+      label="Portal BASE"
+      href={baseEntitySearchUrl(nif)}
+      external
+      copy={false}
+    />
+  </div>
+
+  <StatPanel
+    items={[
+      {
+        label: "Adjudicado a empresas seguidas",
+        value: formatEUR(a.tracked?.totalValueEUR ?? 0),
+        note: `${formatCount(a.tracked?.contractCount ?? 0)} contratos · 2012–2026${
+          a.lifetime
+            ? ` · registo BASE completo como adjudicante: ${formatCount(a.lifetime.buyerCount)} / ${formatCompactEUR(a.lifetime.buyerTotalEUR)}`
+            : ""
+        }`,
+      },
+      {
+        label: "Empresas seguidas",
+        value: formatCount(companies.length),
+        note: "com vínculo declarado por titular de cargo político",
+      },
+      {
+        label: "Titulares por trás",
+        value: formatCount(politicianCount),
+        note: "políticos com vínculo declarado a estas empresas",
+      },
+    ]}
+  />
+
+  {perYear.length > 0 && (
+    <div class="viz-card" style="margin-bottom:2rem; max-width:480px;">
+      <p class="viz-title">Adjudicações a empresas seguidas · por ano</p>
+      <Sparkline series={perYear} width={420} height={64} />
+    </div>
+  )}
+
+  <h2>Empresas seguidas adjudicatárias</h2>
+  <p class="small muted" style="max-width:68ch;">
+    Empresas com vínculo declarado por um titular (tier A = participação
+    social, B = cargo dirigente, C = emprego/apoio) a quem esta entidade
+    adjudicou contratos. A coexistência não constitui, por si, uma acusação
+    de ilegalidade.
+  </p>
+  <div class="table-wrap">
+    <table class="data">
+      <thead>
+        <tr>
+          <th>Empresa</th>
+          <th>Vínculo mais forte</th>
+          <th>Titulares</th>
+          <th class="num">Contratos</th>
+          <th class="num">Valor</th>
+        </tr>
+      </thead>
+      <tbody>
+        {companies.map((c) => (
+          <tr>
+            <td>
+              <a class="cell-main" href={`/empresas/${c.nif}`}>{c.name}</a>
+              <span class="cell-sub mono">{c.nif}</span>
+            </td>
+            <td>
+              {c.tier ? (
+                <Badge variant={tierVariant(c.tier)} label={`tier ${c.tier}`} />
+              ) : (
+                <span class="muted tiny">—</span>
+              )}
+            </td>
+            <td>
+              <span class="cell-sub" style="max-width:32ch; white-space:normal;">
+                {(c.politicians ?? []).map((p: any, i: number) => (
+                  <>
+                    {i > 0 && " · "}
+                    <a href={`/politicos/${p.holderId}`}>{p.name}</a>
+                  </>
+                ))}
+              </span>
+            </td>
+            <td class="num">{formatCount(c.contractCount)}</td>
+            <td class="num">{formatCompactEUR(c.totalValueEUR)}</td>
+          </tr>
+        ))}
+      </tbody>
+    </table>
+  </div>
+</Base>

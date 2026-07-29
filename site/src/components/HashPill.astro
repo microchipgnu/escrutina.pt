@@ -27,7 +27,11 @@ const display = label ?? String(value);
 <span class:list={["hash-pill", { trunc }]}>
   {
     href ? (
-      <a href={href} rel={external ? "external" : undefined}>
+      <a
+        href={href}
+        rel={external ? "external noopener" : undefined}
+        target={external ? "_blank" : undefined}
+      >
         {display}{external && " ↗"}
       </a>
     ) : (
