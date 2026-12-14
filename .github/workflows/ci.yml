@@ -1,0 +1,30 @@
+name: CI
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: oven-sh/setup-bun@v2
+        with:
+          bun-version: 1.4.4
+      # The Astro bin runs under node and requires Node >= 22.12.0.
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      # --ignore-scripts: postinstall would download Release data (scripts/fetch-data.sh).
+      - run: bun install --frozen-lockfile --ignore-scripts
+      - run: bun install --frozen-lockfile --ignore-scripts
+        working-directory: site
+      - run: bun run typecheck
+      - run: bun test
+      - run: bun run build
+        working-directory: site
