@@ -7,6 +7,11 @@
 #    bash scripts/publish-data.sh                    # tag = data-YYYY-MM-DD
 #    bash scripts/publish-data.sh data-2026-04-23    # custom tag
 #
+#  Env:
+#    RELEASE_TARGET=<full sha>  tag that commit instead of the default branch
+#    RELEASE_DRAFT=1            create a draft (the scheduled refresh does this;
+#                               merging its PR publishes the draft)
+#
 #  Requires: gh CLI authenticated, and a remote repo set up
 #  (git remote add origin ... + at least one push).
 # ─────────────────────────────────────────────────────────────
@@ -36,6 +41,8 @@ fi
 echo "→ creating release $TAG"
 set -x
 gh release create "$TAG" \
+  ${RELEASE_TARGET:+--target "$RELEASE_TARGET"} \
+  ${RELEASE_DRAFT:+--draft} \
   --title "$TITLE" \
   --notes "Data snapshot generated $(date -u +%Y-%m-%dT%H:%M:%SZ). Restore locally with \`bash scripts/fetch-data.sh $TAG\`." \
   datasets/contratos/contratos-*.ndjson \

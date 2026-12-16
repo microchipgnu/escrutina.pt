@@ -98,7 +98,7 @@ what the sources have *today*:
 ```bash
 bun run data:check     # what's behind upstream? (no downloads)
 bun run refresh        # BASE contracts/anúncios/amendments/entities + rebuild joins
-bun run refresh --all  # also new EpT holders and parlamento activity
+bun run refresh --all  # also EpT declarations and parlamento activity
 ```
 
 IMPIC republishes every BASE year in place roughly monthly — including
@@ -107,10 +107,16 @@ file's upstream `last_modified` against a sidecar written at download
 time and only re-downloads what actually moved. Re-running it when
 nothing changed costs a few API calls.
 
-EpT is the slower axis: `--all` picks up newly-listed officeholders, but
-re-checking every existing holder's declarations is a separate
-`bun run ingest:ept-all --refresh` pass (~2 API calls per unchanged
-holder, hours for the full register).
+EpT is the slower axis: `--all` re-checks every holder in the register
+(`ingest:ept-all --refresh`, ~2 API calls per unchanged holder, ~30 min)
+and ingests newly-listed officeholders and changed declarations.
+
+**Scheduled refresh.** `.github/workflows/refresh.yml` runs `refresh --all`
+on the 10th of every month (or on demand from the Actions tab). It checks
+the result with `src/analysis/refresh-guard.ts`, runs the tests and the site
+build, and then opens a `data/refresh-<date>` PR with a draft data snapshot
+attached. Merging the PR publishes the snapshot, and closing it deletes the
+draft. A failed guard stops the run before anything is committed.
 
 ### Pipelines, in rough order of dependency
 

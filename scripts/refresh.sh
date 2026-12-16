@@ -7,7 +7,7 @@
 #
 #  Usage:
 #    bash scripts/refresh.sh                # BASE sources + rebuild joins
-#    bash scripts/refresh.sh --with-ept     # also ingest newly-listed EpT holders
+#    bash scripts/refresh.sh --with-ept     # also re-check every EpT holder (~30 min)
 #    bash scripts/refresh.sh --with-parlamento
 #    bash scripts/refresh.sh --all          # everything
 #    bash scripts/refresh.sh --force        # re-download even if it looks current
@@ -49,12 +49,12 @@ step "BASE entidades"
 bun run src/scrapers/base-entidades.ts $FORCE
 
 if [ "$WITH_EPT" = "1" ]; then
-  # Without --force this only fetches holders we have no file for, which is
-  # what picks up newly-appointed officeholders. Refreshing every existing
-  # holder's declarations is a ~12h serial crawl — run ept-batch-all --force
-  # deliberately, not as part of a routine refresh.
-  step "EpT — newly listed holders"
-  bun run src/scrapers/ept-batch-all.ts
+  # --refresh ingests newly-listed holders and re-ingests only those whose
+  # declaration set changed: ~2 API calls per unchanged holder, ~30 min for
+  # the full register (measured 2026-12). --force (a full ~12h re-crawl) stays
+  # a deliberate, manual step.
+  step "EpT — new holders + changed declarations"
+  bun run src/scrapers/ept-batch-all.ts --refresh
 fi
 
 if [ "$WITH_PARLAMENTO" = "1" ]; then

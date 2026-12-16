@@ -1,0 +1,34 @@
+name: Publish data snapshot
+
+# The scheduled refresh opens a data/refresh-<date> PR with a draft release.
+# Merging the PR publishes that snapshot; closing it unmerged discards it.
+on:
+  pull_request:
+    types: [closed]
+    branches: [main]
+
+permissions:
+  contents: write
+
+jobs:
+  snapshot:
+    if: >-
+      startsWith(github.event.pull_request.head.ref, 'data/refresh-') &&
+      github.event.pull_request.head.repo.full_name == github.repository
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+      BRANCH: ${{ github.event.pull_request.head.ref }}
+      MERGED: ${{ github.event.pull_request.merged }}
+    steps:
+      - name: Publish or discard the draft snapshot
+        shell: bash
+        run: |
+          tag="data-${BRANCH#data/refresh-}"
+          if [ "$MERGED" = "true" ]; then
+            gh release edit "$tag" --draft=false --latest
+          else
+            # A draft has no git tag yet, so there is nothing else to clean up.
+            gh release delete "$tag" --yes
+          fi
