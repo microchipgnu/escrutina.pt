@@ -80,8 +80,17 @@ jobs:
           RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
         run: |
           date="$(date -u +%Y-%m-%d)"
-          branch="data/refresh-$date"
-          tag="data-$date"
+          # Today's name may be taken (a snapshot published by hand, a re-run).
+          # publish-snapshot.yml maps the branch back to the tag, so keep both
+          # unique. No `grep -q`: under pipefail its early exit fails the pipe.
+          taken() {
+            gh api "repos/$GH_REPO/releases" --paginate --jq '.[].tag_name' | grep -x "data-$1" >/dev/null ||
+              git ls-remote --exit-code --heads origin "data/refresh-$1" >/dev/null
+          }
+          name="$date"
+          if taken "$name"; then name="$date-run$GITHUB_RUN_NUMBER"; fi
+          branch="data/refresh-$name"
+          tag="data-$name"
 
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
@@ -109,4 +118,4 @@ jobs:
             cat "$RUNNER_TEMP/guard.txt"
             echo '```'
           } > "$RUNNER_TEMP/body.md"
-          gh pr create --base main --head "$branch" --title "data: refresh to $date" --body-file "$RUNNER_TEMP/body.md"
+          gh pr create --base main --head "$branch" --title "data: refresh to $name" --body-file "$RUNNER_TEMP/body.md"
