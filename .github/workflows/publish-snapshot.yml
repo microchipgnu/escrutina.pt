@@ -26,9 +26,20 @@ jobs:
         shell: bash
         run: |
           tag="data-${BRANCH#data/refresh-}"
+          # Act only on the draft, by release ID. A lookup by tag name returns
+          # the *published* release when one shares the name, and deleting that
+          # would remove a live snapshot.
+          id="$(gh api "repos/$GH_REPO/releases" --paginate |
+            jq -rs --arg t "$tag" 'add | map(select(.draft and .tag_name == $t)) | .[0].id // empty')"
+          if [ -z "$id" ]; then
+            echo "No draft release named $tag; nothing to do."
+            exit 0
+          fi
           if [ "$MERGED" = "true" ]; then
-            gh release edit "$tag" --draft=false --latest
+            gh api -X PATCH "repos/$GH_REPO/releases/$id" -F draft=false -f make_latest=true >/dev/null
+            echo "Published $tag (release $id)"
           else
-            # A draft has no git tag yet, so there is nothing else to clean up.
-            gh release delete "$tag" --yes
+            # A draft has no git tag yet, so deleting the release is enough.
+            gh api -X DELETE "repos/$GH_REPO/releases/$id"
+            echo "Deleted draft $tag (release $id)"
           fi
