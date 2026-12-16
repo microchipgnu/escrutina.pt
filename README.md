@@ -1,11 +1,11 @@
-# corrupto.pt
+# escrutina.pt
 
 An independent, source-first dataset that cross-references Portuguese
 officeholders' public declarations of interest with the public contracts
 awarded by the Portuguese state, so that patterns of potential conflict of
 interest can be triaged transparently.
 
-**Status:** draft pipeline. No public site yet.
+**Status:** draft pipeline. Site live at [escrutina.pt](https://escrutina.pt).
 
 ## What this is
 
@@ -70,27 +70,25 @@ Requirements: Bun 1.3+ (Node 22 also works for most scripts), the
 snapshot.
 
 ```bash
-# Fresh clone — installs deps AND pulls the latest data snapshot
+# Deps only — enough to work on the code and build the site
+bun install
+
+# Deps AND the latest data snapshot (~5 GB) — needed to run the pipelines
 bun run setup
 
-# Or, if you just want deps (data downloads automatically via postinstall):
-bun install
 bunx playwright install chromium   # only needed for the parlamento scraper
 ```
 
 The data snapshot (~5 GB compressed: contracts NDJSON + raw scraper
 caches + leads output) lives as a **GitHub Release asset**, not in the
-git tree. After cloning, either `bun run setup` or a plain `bun install`
-will call `scripts/fetch-data.sh --skip-if-present` to download it.
+git tree. It is opt-in: `bun install` never downloads it. The site
+builds from the committed `findings/` + `datasets/` alone.
 
-Controls:
+Controls (need the GitHub CLI and `gh auth login`):
 
-- `bun run data:fetch` — force a re-fetch of the latest release
+- `bun run data:fetch` — download the latest release
 - `bun run data:fetch -- data-2026-04-23` — pin to a specific snapshot tag
 - `bun run data:publish` — (maintainer only) package local data into a new Release
-
-If you haven't run `gh auth login`, `postinstall` warns and skips cleanly
-— the site still builds from `findings/` + `datasets/politicos/` alone.
 
 ### Updating to the latest upstream data
 
@@ -230,5 +228,5 @@ counterproductive.
 
 ## License
 
-Code: MIT. Dataset content: derived from public sources; citations included
+Code: [MIT](LICENSE). Dataset content: derived from public sources; citations included
 on every claim.
