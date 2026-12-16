@@ -218,6 +218,9 @@ async function ingestOne(legNumber: number, force: boolean) {
   const outDir = "datasets/parlamento";
   const outPath = `${outDir}/atividade-${legNumber}.ndjson`;
   await mkdir(dirname(outPath), { recursive: true });
+  // Bun's FileSink writes over an existing file without truncating it, so a
+  // shorter re-ingest would keep the old file's tail as corrupt extra lines.
+  await writeFile(outPath, "");
   const out = Bun.file(outPath).writer();
 
   let kept = 0;
