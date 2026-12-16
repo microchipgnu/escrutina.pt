@@ -1065,7 +1065,7 @@ async function main() {
     parliamentary,
     sources: [
       eptTitularUrl,
-      "https://dados.gov.pt/pt/datasets/contratos-publicos-portal-base-impic-contratos-de-2012-a-2026/",
+      "https://dados.gov.pt/pt/datasets/66d72d488ca4b7cb2de28712/",
       "https://www.base.gov.pt/Base4",
       ...(parliamentary
         ? [

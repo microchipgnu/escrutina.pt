@@ -2,7 +2,7 @@
 import Base from "../../layouts/Base.astro";
 import Badge from "../../components/Badge.astro";
 import StatPanel from "../../components/StatPanel.astro";
-import { listFindings, formatEUR } from "../../lib/data";
+import { listFindings, formatEUR, contractPeriod } from "../../lib/data";
 import { formatCompactEUR, formatCount } from "../../lib/ui";
 
 const findings = listFindings();
@@ -43,7 +43,7 @@ const totalContracts = findings.reduce((a, f) => a + f.supplierCount, 0);
         {
           label: "Contratos",
           value: formatCount(totalContracts),
-          note: "lado fornecedor, 2012–2026",
+          note: `lado fornecedor, ${contractPeriod()}`,
         },
         {
           label: "Com atividade parlamentar",

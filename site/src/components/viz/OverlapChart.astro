@@ -7,6 +7,7 @@
  * Undated links anchor at their declaration year with a dashed edge.
  */
 import { formatCompactEUR } from "../../lib/ui";
+import { lastContractYear } from "../../lib/data";
 
 interface Office {
   role: string;
@@ -34,7 +35,7 @@ interface Props {
 
 const { offices, links, byYear, companyName } = Astro.props;
 
-const NOW_YEAR = 2026;
+const NOW_YEAR = lastContractYear();
 const dataYears = byYear.map((s) => s[0]);
 const officeYears = offices.flatMap((o) => [
   o.startDate ? +o.startDate.slice(0, 4) : o.year,

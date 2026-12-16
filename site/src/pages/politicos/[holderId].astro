@@ -12,6 +12,7 @@ import {
   getFindingsForPolitico,
   formatEUR,
   formatDate,
+  contractPeriod,
 } from "../../lib/data";
 import {
   tierVariant,
@@ -194,7 +195,7 @@ const description =
       {
         label: "Exposição total",
         value: formatEUR(p.totals?.totalExposureEUR ?? 0),
-        note: "contratos de empresas declaradas, lado fornecedor, 2012–2026",
+        note: `contratos de empresas declaradas, lado fornecedor, ${contractPeriod()}`,
       },
       {
         label: "Declarações",
@@ -304,7 +305,7 @@ const description =
       <p class="tiny muted" style="margin-top:0.75rem;">
         Vínculos extraídos das declarações EpT do titular. A exposição soma os
         contratos públicos (lado fornecedor) das empresas declaradas em todo o
-        período 2012–2026 — quando parte desses contratos foi assinada fora do
+        período {contractPeriod()} — quando parte desses contratos foi assinada fora do
         período declarado do vínculo, o valor «no vínculo» aparece em separado.
         Nada nesta página implica, por si, qualquer ilegalidade.
       </p>

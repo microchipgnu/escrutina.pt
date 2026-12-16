@@ -32,18 +32,23 @@ export interface DatasetResource {
 
 const resourceCache = new Map<string, DatasetResource[]>();
 
-export async function listResources(slug: string): Promise<DatasetResource[]> {
-  const cached = resourceCache.get(slug);
+/**
+ * `dataset` is a dados.gov.pt dataset ID or slug. Pass the ID: IMPIC renames
+ * the yearly datasets every January ("…-de-2012-a-2026" → "…-2027"), the ID
+ * stays put.
+ */
+export async function listResources(dataset: string): Promise<DatasetResource[]> {
+  const cached = resourceCache.get(dataset);
   if (cached) return cached;
-  const res = await fetch(`https://dados.gov.pt/api/1/datasets/${slug}/`, {
+  const res = await fetch(`https://dados.gov.pt/api/1/datasets/${dataset}/`, {
     headers: { "User-Agent": UA },
   });
   if (!res.ok) throw new Error(`dados.gov.pt API -> ${res.status}`);
   const json = (await res.json()) as { resources?: DatasetResource[] };
   if (!Array.isArray(json.resources)) {
-    throw new Error(`dados.gov.pt API returned no resources for ${slug}`);
+    throw new Error(`dados.gov.pt API returned no resources for ${dataset}`);
   }
-  resourceCache.set(slug, json.resources);
+  resourceCache.set(dataset, json.resources);
   return json.resources;
 }
 
@@ -61,12 +66,12 @@ export interface ResolvedResource {
  * down — at the cost of not knowing whether the file changed.
  */
 export async function resolveResource(
-  slug: string,
+  dataset: string,
   title: string,
   fallbackResourceId: string | undefined,
 ): Promise<ResolvedResource> {
   try {
-    const resources = await listResources(slug);
+    const resources = await listResources(dataset);
     const hit = resources.find(
       (r) => r.format?.toLowerCase() === "xlsx" && r.title === title,
     );
@@ -189,20 +194,20 @@ export interface DownloadResult {
 }
 
 /**
- * Download `title` from `slug` into `path`, skipping the transfer when the
+ * Download `title` from `dataset` into `path`, skipping the transfer when the
  * cached copy already matches what upstream last published.
  */
 export async function downloadResource(opts: {
-  slug: string;
+  dataset: string;
   title: string;
   fallbackResourceId?: string;
   path: string;
   force?: boolean;
 }): Promise<DownloadResult> {
-  const { slug, title, fallbackResourceId, path, force = false } = opts;
+  const { dataset, title, fallbackResourceId, path, force = false } = opts;
   await mkdir(dirname(path), { recursive: true });
 
-  const resource = await resolveResource(slug, title, fallbackResourceId);
+  const resource = await resolveResource(dataset, title, fallbackResourceId);
   const verdict = await checkStaleness(path, resource);
 
   if (!force && !verdict.stale) {

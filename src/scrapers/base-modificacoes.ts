@@ -28,8 +28,8 @@ import { toIsoDate, toNumber, toString as toStr } from "@/sources/base/normalize
 
 const INGESTOR_VERSION = "base-modificacoes@0.1.0";
 
-const DATASET_SLUG =
-  "contratos-publicos-portal-base-impic-modificacoes-contratuais-de-2012-a-2026";
+// dados.gov.pt dataset ID (contratos-publicos-portal-base-impic-modificacoes-contratuais-de-2012-a-2026). Stable across IMPIC's yearly renames.
+const DATASET_ID = "668d65dbcb1b953e80198435";
 
 /** Verified resource IDs (2026-04). The XLSX filename is `modcontra{year}.xlsx`. */
 const KNOWN_RESOURCE_IDS: Record<number, string> = {
@@ -100,7 +100,7 @@ async function ingestYear(year: number, opts: { force: boolean }) {
 
   const outPath = `datasets/contratos-modificacoes/modificacoes-${year}.ndjson`;
   const dl = await downloadResource({
-    slug: DATASET_SLUG,
+    dataset: DATASET_ID,
     title: `modcontra${year}.xlsx`,
     fallbackResourceId: KNOWN_RESOURCE_IDS[year],
     path: `raw/base/modcontra${year}.xlsx`,

@@ -20,7 +20,8 @@ import { toNumber, toString as toStr } from "@/sources/base/normalize";
 
 const INGESTOR_VERSION = "base-entidades@0.1.0";
 
-const DATASET_SLUG = "contratos-publicos-portal-base-impic-entidades";
+// dados.gov.pt dataset ID (contratos-publicos-portal-base-impic-entidades). Stable across IMPIC's yearly renames.
+const DATASET_ID = "67d80b2c4750b888116940fb";
 const KNOWN_RESOURCE_ID = "fff99122-a6f7-40b1-8787-21a1b4e324eb";
 
 async function fileExists(path: string): Promise<boolean> {
@@ -75,7 +76,7 @@ async function main() {
 
   const outPath = "datasets/base-entidades/entidades.ndjson";
   const dl = await downloadResource({
-    slug: DATASET_SLUG,
+    dataset: DATASET_ID,
     title: "entidades.xlsx",
     fallbackResourceId: KNOWN_RESOURCE_ID,
     path: "raw/base/entidades.xlsx",
@@ -136,8 +137,9 @@ async function main() {
     parsed++;
     if (validated.data.nif !== "-" && /^\d{9}$/.test(validated.data.nif))
       withNif++;
-    if (validated.data.countryCode && validated.data.countryCode !== "PT")
-      foreign++;
+    // AliasPais went from ISO-2 ("PT") to ISO-3 ("PRT") in Dec 2026.
+    const cc = validated.data.countryCode;
+    if (cc && cc !== "PT" && cc !== "PRT") foreign++;
     if (parsed % 50_000 === 0) console.log(`    … ${parsed} rows written`);
   }
   await new Promise<void>((resolve) => outStream.end(resolve));

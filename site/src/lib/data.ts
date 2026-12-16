@@ -301,6 +301,36 @@ export function listParlamentoLegislatures(): LegislatureIndex[] {
 
 /* ──────────── Corpus stats ──────────── */
 
+let _contractYears: number[] | null = null;
+
+/** Years present in the BASE contracts index, ascending. */
+function contractYearsInIndex(): number[] {
+  if (_contractYears) return _contractYears;
+  _contractYears = [];
+  if (existsSync(BASE_INDEX)) {
+    try {
+      const idx = JSON.parse(readFileSync(BASE_INDEX, "utf8"));
+      _contractYears = Object.keys(idx.years ?? {})
+        .map((y) => parseInt(y, 10))
+        .filter(Number.isFinite)
+        .sort((a, b) => a - b);
+    } catch {
+      // ignore
+    }
+  }
+  return _contractYears;
+}
+
+/** Last contract year in the corpus; tracks the data, not the calendar. */
+export function lastContractYear(): number {
+  return contractYearsInIndex().at(-1) ?? new Date().getFullYear();
+}
+
+/** Contract period covered by the corpus, e.g. "2012–2026". */
+export function contractPeriod(): string {
+  return `${contractYearsInIndex()[0] ?? 2012}–${lastContractYear()}`;
+}
+
 export interface CorpusStats {
   politicos: number;
   politicosWithNif: number;
