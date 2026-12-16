@@ -1,8 +1,10 @@
 /**
  * Ingest one or more legislatures of deputy activity from parlamento.pt.
  *
- * Usage: bun run src/scrapers/parlamento-atividade.ts <leg> [<leg> ...]
+ * Usage: bun run src/scrapers/parlamento-atividade.ts <leg> [<leg> ...] [--force]
  *   leg = number 1..17 OR a range like 14-17
+ *   --force re-downloads even when a raw dump is cached (the current
+ *   legislature's dump grows; a cached copy never would)
  *
  * Writes:
  *   raw/parlamento/atividade-deputado-<leg>.json     — cached source dump
@@ -34,11 +36,14 @@ async function fileExists(path: string): Promise<boolean> {
   }
 }
 
-async function downloadRaw(legNumber: number): Promise<{ path: string; url: string }> {
+async function downloadRaw(
+  legNumber: number,
+  force: boolean,
+): Promise<{ path: string; url: string }> {
   await mkdir("raw/parlamento", { recursive: true });
   const path = `raw/parlamento/atividade-deputado-${legNumber}.json`;
   const url = docUrl("atividadeDeputado", legNumber);
-  if (await fileExists(path)) {
+  if (!force && (await fileExists(path))) {
     console.log(`  raw cached: ${path}`);
     return { path, url };
   }
@@ -200,12 +205,12 @@ function normalizeOne(
   };
 }
 
-async function ingestOne(legNumber: number) {
+async function ingestOne(legNumber: number, force: boolean) {
   const fetchedAt = new Date().toISOString();
   const legislature = legislatureRoman(legNumber);
   console.log(`→ Atividade dos Deputados — ${legislature} (${legNumber})`);
 
-  const { path, url } = await downloadRaw(legNumber);
+  const { path, url } = await downloadRaw(legNumber, force);
   const raw = await Bun.file(path).json();
   if (!Array.isArray(raw)) throw new Error("expected top-level array");
   console.log(`  ${raw.length} entries to normalize`);
@@ -289,9 +294,11 @@ function expandLegs(args: string[]): number[] {
 }
 
 async function main() {
-  const args = process.argv.slice(2);
+  const argv = process.argv.slice(2);
+  const force = argv.includes("--force");
+  const args = argv.filter((a) => a !== "--force");
   if (args.length === 0) {
-    console.error("Usage: bun run src/scrapers/parlamento-atividade.ts <leg | range>");
+    console.error("Usage: bun run src/scrapers/parlamento-atividade.ts <leg | range> [--force]");
     console.error("  e.g.: 17");
     console.error("        14-17");
     process.exit(2);
@@ -300,7 +307,7 @@ async function main() {
   console.log(`→ ingesting legislatures: ${legs.join(", ")}\n`);
   for (const n of legs) {
     try {
-      await ingestOne(n);
+      await ingestOne(n, force);
     } catch (e) {
       console.error(`✗ leg ${n} failed: ${(e as Error).message}`);
     }
