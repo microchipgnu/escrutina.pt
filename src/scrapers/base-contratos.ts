@@ -28,8 +28,8 @@ import {
 
 const INGESTOR_VERSION = "base-contratos@0.1.0";
 
-const DATASET_SLUG =
-  "contratos-publicos-portal-base-impic-contratos-de-2012-a-2026";
+// dados.gov.pt dataset ID (contratos-publicos-portal-base-impic-contratos-de-2012-a-2026). Stable across IMPIC's yearly renames.
+const DATASET_ID = "66d72d488ca4b7cb2de28712";
 
 /**
  * Fallback resource IDs, used only when the dados.gov.pt API is unreachable.
@@ -128,7 +128,7 @@ async function ingestYear(year: number, opts: { force: boolean }) {
 
   const outPath = `datasets/contratos/contratos-${year}.ndjson`;
   const dl = await downloadResource({
-    slug: DATASET_SLUG,
+    dataset: DATASET_ID,
     title: `contratos${year}.xlsx`,
     fallbackResourceId: KNOWN_RESOURCE_IDS[year],
     path: `raw/base/contratos${year}.xlsx`,

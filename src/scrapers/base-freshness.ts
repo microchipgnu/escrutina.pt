@@ -19,11 +19,15 @@ import {
   writeMetaForExisting,
 } from "@/sources/base/download";
 
-const YEARS = Array.from({ length: 15 }, (_, i) => 2012 + i);
+const FIRST_YEAR = 2012;
+const YEARS = Array.from(
+  { length: new Date().getFullYear() - FIRST_YEAR + 1 },
+  (_, i) => FIRST_YEAR + i,
+);
 
 interface Target {
   label: string;
-  slug: string;
+  dataset: string;
   title: string;
   path: string;
 }
@@ -31,26 +35,25 @@ interface Target {
 const TARGETS: Target[] = [
   ...YEARS.map((y) => ({
     label: `contratos ${y}`,
-    slug: "contratos-publicos-portal-base-impic-contratos-de-2012-a-2026",
+    dataset: "66d72d488ca4b7cb2de28712", // contratos-publicos-portal-base-impic-contratos-de-2012-a-2026
     title: `contratos${y}.xlsx`,
     path: `raw/base/contratos${y}.xlsx`,
   })),
   ...YEARS.map((y) => ({
     label: `anuncios ${y}`,
-    slug: "contratos-publicos-portal-base-impic-anuncios-de-2012-a-2026",
+    dataset: "66d72fbc58cd7a63dae28712", // contratos-publicos-portal-base-impic-anuncios-de-2012-a-2026
     title: `anuncios${y}.xlsx`,
     path: `raw/base/anuncios${y}.xlsx`,
   })),
   ...YEARS.map((y) => ({
     label: `modcontra ${y}`,
-    slug:
-      "contratos-publicos-portal-base-impic-modificacoes-contratuais-de-2012-a-2026",
+    dataset: "668d65dbcb1b953e80198435", // contratos-publicos-portal-base-impic-modificacoes-contratuais-de-2012-a-2026
     title: `modcontra${y}.xlsx`,
     path: `raw/base/modcontra${y}.xlsx`,
   })),
   {
     label: "entidades",
-    slug: "contratos-publicos-portal-base-impic-entidades",
+    dataset: "67d80b2c4750b888116940fb", // contratos-publicos-portal-base-impic-entidades
     title: "entidades.xlsx",
     path: "raw/base/entidades.xlsx",
   },
@@ -77,7 +80,7 @@ async function main() {
   for (const t of TARGETS) {
     let resource;
     try {
-      resource = await resolveResource(t.slug, t.title, undefined);
+      resource = await resolveResource(t.dataset, t.title, undefined);
     } catch (e) {
       console.log(`${t.label.padEnd(18)} ${(e as Error).message}`);
       continue;

@@ -15,7 +15,7 @@
 # ─────────────────────────────────────────────────────────────
 set -euo pipefail
 
-YEARS="2012-2026"
+YEARS="2012-$(date +%Y)"
 FORCE=""
 WITH_EPT=0
 WITH_PARLAMENTO=0

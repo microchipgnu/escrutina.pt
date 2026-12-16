@@ -17,6 +17,7 @@ import {
   adjudicantesWithPages,
   formatEUR,
   formatDate,
+  contractPeriod,
 } from "../../lib/data";
 import {
   badgeForProcedure,
@@ -454,7 +455,7 @@ const description =
       )}
       <p class="tiny muted" style="margin-top:0.75rem;">
         Vínculos extraídos das declarações EpT. Os contratos contam todo o
-        período 2012–2026; quando parte foi assinada fora do período declarado
+        período {contractPeriod()}; quando parte foi assinada fora do período declarado
         do vínculo, o valor «no vínculo» aparece em separado. A coexistência
         de um vínculo declarado com contratos públicos não constitui, por si,
         uma acusação de ilegalidade.

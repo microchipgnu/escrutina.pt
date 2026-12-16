@@ -20,8 +20,8 @@ import { toIsoDate, toNumber, toString as toStr } from "@/sources/base/normalize
 
 const INGESTOR_VERSION = "base-anuncios@0.1.0";
 
-const DATASET_SLUG =
-  "contratos-publicos-portal-base-impic-anuncios-de-2012-a-2026";
+// dados.gov.pt dataset ID (contratos-publicos-portal-base-impic-anuncios-de-2012-a-2026). Stable across IMPIC's yearly renames.
+const DATASET_ID = "66d72fbc58cd7a63dae28712";
 
 /** Verified resource IDs (2026-04). */
 const KNOWN_RESOURCE_IDS: Record<number, string> = {
@@ -102,7 +102,7 @@ async function ingestYear(year: number, opts: { force: boolean }) {
 
   const outPath = `datasets/anuncios/anuncios-${year}.ndjson`;
   const dl = await downloadResource({
-    slug: DATASET_SLUG,
+    dataset: DATASET_ID,
     title: `anuncios${year}.xlsx`,
     fallbackResourceId: KNOWN_RESOURCE_IDS[year],
     path: `raw/base/anuncios${year}.xlsx`,
