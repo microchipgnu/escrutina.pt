@@ -4,6 +4,8 @@
   "private": true,
   "type": "module",
   "scripts": {
+    "test": "bun test",
+    "typecheck": "tsc --noEmit",
     "setup": "bun install && bash scripts/fetch-data.sh",
     "data:fetch": "bash scripts/fetch-data.sh",
     "data:publish": "bash scripts/publish-data.sh",

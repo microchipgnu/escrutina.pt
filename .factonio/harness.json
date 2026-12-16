@@ -1,0 +1,224 @@
+{
+  "schema_version": 4,
+  "repo": "microchipgnu/escrutina.pt",
+  "generated_at": "2026-12-14T14:31:56Z",
+  "base_commit": "25922f0a45cefd9eb32aa9cd7bb28594f36e963e",
+  "stack": [
+    "node"
+  ],
+  "runtime": {
+    "runner": "host"
+  },
+  "cache_env": {
+    "NPM_CONFIG_CACHE": "{cache_dir}/npm",
+    "YARN_CACHE_FOLDER": "{cache_dir}/yarn",
+    "PNPM_STORE_DIR": "{cache_dir}/pnpm-store",
+    "BUN_INSTALL_CACHE_DIR": "{cache_dir}/bun",
+    "TURBO_CACHE_DIR": "{cache_dir}/turbo",
+    "NX_CACHE_DIRECTORY": "{cache_dir}/nx",
+    "COREPACK_HOME": "{cache_dir}/corepack"
+  },
+  "regenerable_dirs": [
+    ".next",
+    ".nuxt",
+    ".parcel-cache",
+    ".svelte-kit",
+    ".turbo",
+    "build/factonio",
+    "coverage",
+    "dist",
+    "node_modules",
+    "site/.astro",
+    "site/dist"
+  ],
+  "phases": {
+    "launch": [
+      "bun install --frozen-lockfile --ignore-scripts",
+      "cd site && bun install --frozen-lockfile --ignore-scripts",
+      "cd site && bun run build"
+    ],
+    "doctor": [
+      "git --version",
+      "node --version",
+      "bun --version"
+    ],
+    "drive": [],
+    "evidence": [
+      "Record every command with its exit code and the last lines of stdout/stderr.",
+      "Capture HTTP status + response bodies for each probed route and screenshots for UI surfaces."
+    ],
+    "cleanup": [
+      "Stop any background servers or processes started during Launch/Drive.",
+      "Remove temporary directories, ports, and test data created during verification."
+    ]
+  },
+  "feature_map": [
+    {
+      "id": "scripts",
+      "surface": "Module",
+      "paths": [
+        "scripts/**"
+      ],
+      "commands": [],
+      "scenarios": []
+    },
+    {
+      "id": "site",
+      "surface": "Module",
+      "paths": [
+        "site/**"
+      ],
+      "commands": [],
+      "scenarios": []
+    },
+    {
+      "id": "src",
+      "surface": "Module",
+      "paths": [
+        "src/**"
+      ],
+      "commands": [],
+      "scenarios": []
+    }
+  ],
+  "hooks": [
+    {
+      "name": "site-build",
+      "kind": "custom",
+      "command": "cd site && bun run build",
+      "optional": false,
+      "timeout": 1800,
+      "exclusive": true,
+      "description": "Astro site build (the repo's own `site` build script); reads committed datasets/ JSON."
+    },
+    {
+      "name": "typecheck",
+      "kind": "static_check",
+      "command": "bun run typecheck",
+      "optional": false,
+      "timeout": 600,
+      "description": "TypeScript type check of src/** against the root strict tsconfig.json."
+    },
+    {
+      "name": "tests-js",
+      "kind": "custom",
+      "command": "mkdir -p build/factonio && rm -f build/factonio/coverage-js.info && bun test --coverage --coverage-reporter=lcov --coverage-dir=build/factonio/coverage --reporter=junit --reporter-outfile=build/factonio/junit.xml && cp build/factonio/coverage/lcov.info build/factonio/coverage-js.info",
+      "optional": false,
+      "description": "Tests with lcov coverage and a JUnit report (feeds code-health-js).",
+      "exclusive": true,
+      "report": {
+        "parser": "lcov",
+        "path": "build/factonio/coverage/lcov.info",
+        "thresholds": {
+          "min_changed_line_coverage": null,
+          "min_line_coverage": null
+        }
+      }
+    },
+    {
+      "name": "code-health-js",
+      "kind": "code_health",
+      "command": "mkdir -p build/factonio && npx --no-install oxlint -c .factonio/oxlint-complexity.json -f sarif > build/factonio/complexity-js.sarif && test -f build/factonio/coverage-js.info && python3 .factonio/crap_check.py --complexity build/factonio/complexity-js.sarif --lcov build/factonio/coverage-js.info --out build/factonio/code-health-js.json",
+      "optional": true,
+      "description": "Changed-function CRAP from oxlint complexity and tests-js lcov coverage.",
+      "max_crap": 10,
+      "changed_only": true,
+      "report": {
+        "parser": "code_health",
+        "path": "build/factonio/code-health-js.json",
+        "thresholds": {
+          "max_dry_failed": null,
+          "max_error_count": 0.0,
+          "max_violation_count": 0.0,
+          "max_worst_crap": null
+        }
+      }
+    },
+    {
+      "name": "architecture-js",
+      "kind": "architecture",
+      "command": "mkdir -p build/factonio && npx --no-install depcruise --config .factonio/dependency-cruiser.cjs --ignore-known .factonio/dependency-cruiser-known-violations.json --output-type json src > build/factonio/depcruise.json && python3 .factonio/depcruise_to_sarif.py build/factonio/depcruise.json build/factonio/architecture-js.sarif && python3 .factonio/baseline_ratchet.py .factonio/dependency-cruiser-known-violations.json",
+      "optional": true,
+      "description": "dependency-cruiser rules (ratcheted by the known-violations baseline).",
+      "report": {
+        "parser": "sarif",
+        "path": "build/factonio/architecture-js.sarif",
+        "thresholds": {
+          "max_error_count": 0.0,
+          "max_note_count": null,
+          "max_total_count": null,
+          "max_warning_count": null
+        }
+      }
+    },
+    {
+      "name": "property-tests-js",
+      "kind": "property_test",
+      "command": "npm test",
+      "optional": true,
+      "description": "fast-check properties run by the package test script."
+    },
+    {
+      "name": "mutation",
+      "kind": "mutation",
+      "command": "npx --no-install stryker run",
+      "optional": true,
+      "description": "Differential mutation testing of changed code (kill-rate floor vs FACTONIO_BASE_REF).",
+      "min_kill_rate": 80,
+      "max_mutants": 50,
+      "changed_only": true
+    }
+  ],
+  "toolkit": {
+    "js_ts": {
+      "adopted": [
+        "tsc"
+      ],
+      "recommended": [
+        "bun-test",
+        "dependency-cruiser",
+        "fast-check",
+        "oxlint",
+        "stryker",
+        "tsrs",
+        "vitest"
+      ]
+    }
+  },
+  "discovered_surfaces": {
+    "routes": [],
+    "cli_commands": [],
+    "entrypoints": [
+      "package.json"
+    ]
+  },
+  "setup_steps": [
+    {
+      "cwd": ".",
+      "argv": [
+        "bun",
+        "install",
+        "--frozen-lockfile",
+        "--ignore-scripts"
+      ]
+    },
+    {
+      "cwd": "site",
+      "argv": [
+        "bun",
+        "install",
+        "--frozen-lockfile",
+        "--ignore-scripts"
+      ]
+    }
+  ],
+  "watched_files": [
+    "package.json",
+    "bun.lock",
+    "tsconfig.json",
+    "site/package.json",
+    "site/bun.lock",
+    "site/tsconfig.json",
+    "site/astro.config.mjs"
+  ]
+}
