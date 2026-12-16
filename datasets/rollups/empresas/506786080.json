@@ -7,14 +7,14 @@
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 12,
+    "totalContracts": 13,
     "supplierCount": 0,
     "supplierTotalEUR": 0,
-    "buyerCount": 12,
-    "buyerTotalEUR": 529236.49
+    "buyerCount": 13,
+    "buyerTotalEUR": 545415.35
   },
   "politicians": [
     {
@@ -104,6 +104,18 @@
           "valueEUR": 94440.99
         },
         "competitorCount": 0
+      },
+      {
+        "year": 2026,
+        "supplier": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "buyer": {
+          "count": 1,
+          "valueEUR": 16178.86
+        },
+        "competitorCount": 0
       }
     ],
     "byProcedureType": {},
@@ -175,6 +187,15 @@
         "object": "Aquisição de 1 carrinha de 9 lugares"
       },
       {
+        "id": 15902653,
+        "date": "2026-10-30",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 16178.86,
+        "otherPartyNif": "513846620",
+        "otherPartyName": "Isabel Maria Barbosa, Unipessoal, Lda",
+        "object": "Aquisição viatura"
+      },
+      {
         "id": 11061332,
         "date": "2024-08-22",
         "procedureType": "Ajuste Direto Regime Geral",
@@ -211,12 +232,12 @@
       "meanDiscountPct": null
     },
     "distinctBuyers": 0,
-    "distinctSuppliers": 6,
+    "distinctSuppliers": 7,
     "topBuyers": [],
     "topSuppliers": [
       {
         "nif": "502749873",
-        "name": "CONSTRUÇÕES JOSÉ VIEIRA, LDª",
+        "name": "Construções José Vieira,Lda.",
         "count": 3,
         "valueEUR": 195109.9
       },
@@ -249,6 +270,12 @@
         "name": "Lizdrive, S.A.",
         "count": 1,
         "valueEUR": 19797.44
+      },
+      {
+        "nif": "513846620",
+        "name": "Isabel Maria Barbosa, Unipessoal, Lda",
+        "count": 1,
+        "valueEUR": 16178.86
       }
     ]
   }

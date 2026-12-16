@@ -7,12 +7,12 @@
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 19,
-    "supplierCount": 18,
-    "supplierTotalEUR": 218987.94,
+    "totalContracts": 20,
+    "supplierCount": 19,
+    "supplierTotalEUR": 231326.16,
     "buyerCount": 1,
     "buyerTotalEUR": 26589.02
   },
@@ -29,15 +29,15 @@
       ],
       "ongoing": false,
       "exposure": {
-        "contractCount": 15,
-        "totalValueEUR": 159407.04,
-        "ajusteDiretoCount": 9,
-        "ajusteDiretoValueEUR": 86663.6,
+        "contractCount": 16,
+        "totalValueEUR": 171745.26,
+        "ajusteDiretoCount": 10,
+        "ajusteDiretoValueEUR": 99001.82,
         "distinctBuyers": 1,
         "firstYear": 2012,
-        "lastYear": 2025,
-        "duringLinkCount": 15,
-        "duringLinkValueEUR": 159407.04
+        "lastYear": 2026,
+        "duringLinkCount": 16,
+        "duringLinkValueEUR": 171745.26
       }
     }
   ],
@@ -210,12 +210,24 @@
           "valueEUR": 26589.02
         },
         "competitorCount": 0
+      },
+      {
+        "year": 2026,
+        "supplier": {
+          "count": 1,
+          "valueEUR": 12338.22
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
       }
     ],
     "byProcedureType": {
       "Ajuste Direto Regime Geral": {
-        "count": 9,
-        "valueEUR": 86663.6
+        "count": 10,
+        "valueEUR": 99001.82
       },
       "Consulta Prévia": {
         "count": 6,
@@ -267,6 +279,15 @@
         "otherPartyNif": "506963837",
         "otherPartyName": "Município da Sertã",
         "object": "Consulta Prévia para fornecimento de refeições escolares para os alunos do Jardim de Infância e Escola Básica de Pedrogão Pequeno, para o an"
+      },
+      {
+        "id": 15504486,
+        "date": "2026-08-05",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 12338.22,
+        "otherPartyNif": "506963837",
+        "otherPartyName": "Município da Sertã",
+        "object": "Ajuste Direto para o fornecimento de refeições escolares para os alunos do Jardim de Infância e Escola Básica de Pedrógão Pequeno para o ano"
       },
       {
         "id": 7841410,
@@ -393,8 +414,8 @@
       {
         "nif": "506963837",
         "name": "Município da Sertã",
-        "count": 15,
-        "valueEUR": 159407.04
+        "count": 16,
+        "valueEUR": 171745.26
       }
     ],
     "topSuppliers": [

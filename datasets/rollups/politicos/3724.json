@@ -19,9 +19,89 @@
   "parliamentary": null,
   "companies": [
     {
+      "nif": "510103448",
+      "displayName": "ULS Coimbra",
+      "canonicalName": "CENTRO HOSPITALAR E UNIVERSITÁRIO DE COIMBRA, EPE",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 13713,
+          "ongoing": false,
+          "declaredRole": "Administrador Hospitalar",
+          "declaredStartDate": "2025-01-01T22:14:00Z",
+          "declaredEndDate": "2026-03-01T22:14:00Z",
+          "declarationYear": 2026
+        }
+      ],
+      "tier": "B",
+      "exposure": {
+        "contractCount": 59,
+        "totalValueEUR": 2474837.68,
+        "ajusteDiretoCount": 29,
+        "ajusteDiretoValueEUR": 199936.54,
+        "distinctBuyers": 14,
+        "firstYear": 2012,
+        "lastYear": 2026,
+        "duringLinkCount": 25,
+        "duringLinkValueEUR": 1944461.3,
+        "byYear": [
+          [
+            2012,
+            2,
+            7020.81
+          ],
+          [
+            2013,
+            1,
+            719.8
+          ],
+          [
+            2015,
+            1,
+            112.07
+          ],
+          [
+            2018,
+            2,
+            29631.24
+          ],
+          [
+            2021,
+            10,
+            105960.51
+          ],
+          [
+            2022,
+            2,
+            10193.35
+          ],
+          [
+            2023,
+            5,
+            26934.9
+          ],
+          [
+            2024,
+            3,
+            20390.52
+          ],
+          [
+            2025,
+            20,
+            1652449.7
+          ],
+          [
+            2026,
+            13,
+            621424.78
+          ]
+        ]
+      }
+    },
+    {
       "nif": "506971244",
       "displayName": "Instituto Politécnico de Leiria",
-      "canonicalName": "Instituto Politécnico de Leiria",
+      "canonicalName": "Universidade de Leiria e Oeste",
       "links": [
         {
           "kind": "activity",
@@ -35,15 +115,15 @@
       ],
       "tier": "C",
       "exposure": {
-        "contractCount": 87,
-        "totalValueEUR": 2204450.25,
-        "ajusteDiretoCount": 66,
-        "ajusteDiretoValueEUR": 1080105.16,
-        "distinctBuyers": 43,
+        "contractCount": 90,
+        "totalValueEUR": 2234869.35,
+        "ajusteDiretoCount": 69,
+        "ajusteDiretoValueEUR": 1110524.26,
+        "distinctBuyers": 44,
         "firstYear": 2012,
         "lastYear": 2026,
-        "duringLinkCount": 8,
-        "duringLinkValueEUR": 124680,
+        "duringLinkCount": 11,
+        "duringLinkValueEUR": 155099.1,
         "byYear": [
           [
             2012,
@@ -117,88 +197,8 @@
           ],
           [
             2026,
-            3,
-            49000
-          ]
-        ]
-      }
-    },
-    {
-      "nif": "510103448",
-      "displayName": "ULS Coimbra",
-      "canonicalName": "Unidade Local de Saúde de Coimbra, EPE",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 13713,
-          "ongoing": false,
-          "declaredRole": "Administrador Hospitalar",
-          "declaredStartDate": "2025-01-01T22:14:00Z",
-          "declaredEndDate": "2026-03-01T22:14:00Z",
-          "declarationYear": 2026
-        }
-      ],
-      "tier": "B",
-      "exposure": {
-        "contractCount": 53,
-        "totalValueEUR": 2184172.7,
-        "ajusteDiretoCount": 29,
-        "ajusteDiretoValueEUR": 199936.54,
-        "distinctBuyers": 14,
-        "firstYear": 2012,
-        "lastYear": 2026,
-        "duringLinkCount": 25,
-        "duringLinkValueEUR": 1944461.3,
-        "byYear": [
-          [
-            2012,
-            2,
-            7020.81
-          ],
-          [
-            2013,
-            1,
-            719.8
-          ],
-          [
-            2015,
-            1,
-            112.07
-          ],
-          [
-            2018,
-            2,
-            29631.24
-          ],
-          [
-            2021,
-            10,
-            105960.51
-          ],
-          [
-            2022,
-            2,
-            10193.35
-          ],
-          [
-            2023,
-            5,
-            26934.9
-          ],
-          [
-            2024,
-            3,
-            20390.52
-          ],
-          [
-            2025,
-            20,
-            1652449.7
-          ],
-          [
-            2026,
-            7,
-            330759.8
+            6,
+            79419.1
           ]
         ]
       }
@@ -235,6 +235,6 @@
   "totals": {
     "linkedCompanies": 3,
     "companiesWithContracts": 2,
-    "totalExposureEUR": 4388622.95
+    "totalExposureEUR": 4709707.03
   }
 }

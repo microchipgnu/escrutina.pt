@@ -19,46 +19,6 @@
   "parliamentary": null,
   "companies": [
     {
-      "nif": "503600270",
-      "displayName": "ALGAR",
-      "canonicalName": "Algar - Valorização e Tratamentos de Resíduos Sólidos, SA",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 9095,
-          "ongoing": false,
-          "declaredRole": "Vogal da Commisão de Vencimentos",
-          "declaredStartDate": "2013-11-05T00:00:00Z",
-          "declaredEndDate": "2025-11-04T11:11:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "B",
-      "exposure": {
-        "contractCount": 3,
-        "totalValueEUR": 923275.5,
-        "ajusteDiretoCount": 1,
-        "ajusteDiretoValueEUR": 7772.29,
-        "distinctBuyers": 3,
-        "firstYear": 2016,
-        "lastYear": 2025,
-        "duringLinkCount": 3,
-        "duringLinkValueEUR": 923275.5,
-        "byYear": [
-          [
-            2016,
-            1,
-            7772.29
-          ],
-          [
-            2025,
-            2,
-            915503.21
-          ]
-        ]
-      }
-    },
-    {
       "nif": "505176300",
       "displayName": "Águas do Algarve",
       "canonicalName": "Águas do Algarve, SA",
@@ -75,15 +35,15 @@
       ],
       "tier": "B",
       "exposure": {
-        "contractCount": 15,
-        "totalValueEUR": 560988.71,
+        "contractCount": 17,
+        "totalValueEUR": 4078144.49,
         "ajusteDiretoCount": 12,
         "ajusteDiretoValueEUR": 134989.26,
-        "distinctBuyers": 2,
+        "distinctBuyers": 3,
         "firstYear": 2016,
         "lastYear": 2025,
-        "duringLinkCount": 2,
-        "duringLinkValueEUR": 200149.45,
+        "duringLinkCount": 4,
+        "duringLinkValueEUR": 3717305.23,
         "byYear": [
           [
             2016,
@@ -112,8 +72,48 @@
           ],
           [
             2025,
+            3,
+            3743005.78
+          ]
+        ]
+      }
+    },
+    {
+      "nif": "503600270",
+      "displayName": "ALGAR",
+      "canonicalName": "Algar - Valorização e Tratamentos de Resíduos Sólidos, SA",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 9095,
+          "ongoing": false,
+          "declaredRole": "Vogal da Commisão de Vencimentos",
+          "declaredStartDate": "2013-11-05T00:00:00Z",
+          "declaredEndDate": "2025-11-04T11:11:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "B",
+      "exposure": {
+        "contractCount": 4,
+        "totalValueEUR": 3924685.4,
+        "ajusteDiretoCount": 1,
+        "ajusteDiretoValueEUR": 7772.29,
+        "distinctBuyers": 3,
+        "firstYear": 2016,
+        "lastYear": 2025,
+        "duringLinkCount": 4,
+        "duringLinkValueEUR": 3924685.4,
+        "byYear": [
+          [
+            2016,
             1,
-            225850
+            7772.29
+          ],
+          [
+            2025,
+            3,
+            3916913.11
           ]
         ]
       }
@@ -121,7 +121,7 @@
     {
       "nif": "502971096",
       "displayName": "AMAL",
-      "canonicalName": "CI-AMAL - Comunidade Intermunicipal do Algarve",
+      "canonicalName": "CI-AMAL-Comunidade Intermunicipal do Algarve",
       "links": [
         {
           "kind": "activity",
@@ -144,13 +144,13 @@
       ],
       "tier": "B",
       "exposure": {
-        "contractCount": 1,
-        "totalValueEUR": 61308,
+        "contractCount": 2,
+        "totalValueEUR": 78137.28,
         "ajusteDiretoCount": 0,
         "ajusteDiretoValueEUR": 0,
         "distinctBuyers": 1,
         "firstYear": 2025,
-        "lastYear": 2025,
+        "lastYear": 2026,
         "duringLinkCount": 1,
         "duringLinkValueEUR": 61308,
         "byYear": [
@@ -158,6 +158,11 @@
             2025,
             1,
             61308
+          ],
+          [
+            2026,
+            1,
+            16829.28
           ]
         ]
       }
@@ -203,6 +208,6 @@
   "totals": {
     "linkedCompanies": 5,
     "companiesWithContracts": 3,
-    "totalExposureEUR": 1545572.21
+    "totalExposureEUR": 8080967.17
   }
 }

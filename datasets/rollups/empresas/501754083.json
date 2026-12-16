@@ -3,16 +3,17 @@
   "nif": "501754083",
   "canonicalName": "ASSOCIAÇAO HUMANITARIA BOMBEIROS VOLUNTARIOS TERRAS DE BOURO",
   "declaredNames": [
-    "A.H.B.V. Terras de Bouro"
+    "A.H.B.V. Terras de Bouro",
+    "AH Bombeiros V. Terras de Bouro"
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 5,
-    "supplierCount": 2,
-    "supplierTotalEUR": 28290,
+    "totalContracts": 7,
+    "supplierCount": 4,
+    "supplierTotalEUR": 37432.69,
     "buyerCount": 3,
     "buyerTotalEUR": 691664.54
   },
@@ -29,15 +30,38 @@
       ],
       "ongoing": false,
       "exposure": {
-        "contractCount": 2,
-        "totalValueEUR": 28290,
-        "ajusteDiretoCount": 1,
-        "ajusteDiretoValueEUR": 8400,
-        "distinctBuyers": 2,
+        "contractCount": 4,
+        "totalValueEUR": 37432.69,
+        "ajusteDiretoCount": 2,
+        "ajusteDiretoValueEUR": 17400,
+        "distinctBuyers": 3,
         "firstYear": 2022,
-        "lastYear": 2025,
+        "lastYear": 2026,
         "duringLinkCount": 2,
         "duringLinkValueEUR": 28290
+      }
+    },
+    {
+      "holderId": 8423,
+      "name": "Adelino da Silva Cunha",
+      "tier": "B",
+      "kinds": [
+        "activity"
+      ],
+      "roles": [
+        "Vice-presidente Direção"
+      ],
+      "ongoing": true,
+      "exposure": {
+        "contractCount": 4,
+        "totalValueEUR": 37432.69,
+        "ajusteDiretoCount": 2,
+        "ajusteDiretoValueEUR": 17400,
+        "distinctBuyers": 3,
+        "firstYear": 2022,
+        "lastYear": 2026,
+        "duringLinkCount": 3,
+        "duringLinkValueEUR": 17542.69
       }
     }
   ],
@@ -78,6 +102,18 @@
           "valueEUR": 0
         },
         "competitorCount": 0
+      },
+      {
+        "year": 2026,
+        "supplier": {
+          "count": 2,
+          "valueEUR": 9142.69
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
       }
     ],
     "byProcedureType": {
@@ -86,8 +122,12 @@
         "valueEUR": 19890
       },
       "Ajuste Direto Regime Geral": {
+        "count": 2,
+        "valueEUR": 17400
+      },
+      "Contratação excluída II": {
         "count": 1,
-        "valueEUR": 8400
+        "valueEUR": 142.69
       }
     },
     "supplierTop": [
@@ -98,8 +138,17 @@
         "valueEUR": 19890,
         "discountPct": 0.9905,
         "otherPartyNif": "515545180",
-        "otherPartyName": "Hospital de Braga, E. P. E.",
+        "otherPartyName": "Unidade Local Saúde de Braga, E.P.E.",
         "object": "Aquisição de Serviços de Transporte Programado de Doentes, em Ambulância, para o Hospital de Braga, E.P.E."
+      },
+      {
+        "id": 15702929,
+        "date": "2026-09-28",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 9000,
+        "otherPartyNif": "506907619",
+        "otherPartyName": "Município de Terras de Bouro",
+        "object": "SERVIÇO DE TRANSPORTE"
       },
       {
         "id": 11673184,
@@ -109,6 +158,15 @@
         "otherPartyNif": "506907619",
         "otherPartyName": "Município de Terras de Bouro",
         "object": "SERVIÇOS DE TRANSPORTE"
+      },
+      {
+        "id": 15427050,
+        "date": "2026-07-28",
+        "procedureType": "Contratação excluída II",
+        "valueEUR": 142.69,
+        "otherPartyNif": "508142156",
+        "otherPartyName": "Unidade Local de Saúde de Gaia\\/Espinho, EPE",
+        "object": "Pedido de autorização para a regularização de despesa realizada com Corporações de Bombeiros"
       }
     ],
     "buyerTop": [
@@ -130,7 +188,7 @@
         "valueEUR": 227617.01,
         "discountPct": 0.8915,
         "otherPartyNif": "515545180",
-        "otherPartyName": "Hospital de Braga, E. P. E.",
+        "otherPartyName": "Unidade Local Saúde de Braga, E.P.E.",
         "object": "Aquisição de Serviços de Transporte Programado de Doentes, em Ambulância, para o Hospital de Braga, E.P.E."
       },
       {
@@ -140,7 +198,7 @@
         "valueEUR": 111058.37,
         "discountPct": 0.9471,
         "otherPartyNif": "515545180",
-        "otherPartyName": "Hospital de Braga, E. P. E.",
+        "otherPartyName": "Unidade Local Saúde de Braga, E.P.E.",
         "object": "Aquisição de Serviços de Transporte Programado de Doentes, em Ambulância, para o Hospital de Braga, E.P.E."
       },
       {
@@ -150,7 +208,7 @@
         "valueEUR": 83316,
         "discountPct": 0.9603,
         "otherPartyNif": "515545180",
-        "otherPartyName": "Hospital de Braga, E. P. E.",
+        "otherPartyName": "Unidade Local Saúde de Braga, E.P.E.",
         "object": "Aquisição de Serviços de Transporte Programado de Doentes, em Ambulância, para o Hospital de Braga, E.P.E."
       },
       {
@@ -160,7 +218,7 @@
         "valueEUR": 76843.74,
         "discountPct": 0.9634,
         "otherPartyNif": "515545180",
-        "otherPartyName": "Hospital de Braga, E. P. E.",
+        "otherPartyName": "Unidade Local Saúde de Braga, E.P.E.",
         "object": "Aquisição de Serviços de Transporte Programado de Doentes, em Ambulância, para o Hospital de Braga, E.P.E."
       },
       {
@@ -170,7 +228,7 @@
         "valueEUR": 76045.59,
         "discountPct": 0.9638,
         "otherPartyNif": "515545180",
-        "otherPartyName": "Hospital de Braga, E. P. E.",
+        "otherPartyName": "Unidade Local Saúde de Braga, E.P.E.",
         "object": "Aquisição de Serviços de Transporte Programado de Doentes, em Ambulância, para o Hospital de Braga, E.P.E."
       }
     ],
@@ -199,20 +257,26 @@
         1
       ]
     },
-    "distinctBuyers": 2,
+    "distinctBuyers": 3,
     "distinctSuppliers": 1,
     "topBuyers": [
       {
         "nif": "515545180",
-        "name": "Hospital de Braga, E. P. E.",
+        "name": "Unidade Local Saúde de Braga, E.P.E.",
         "count": 1,
         "valueEUR": 19890
       },
       {
         "nif": "506907619",
         "name": "Município de Terras de Bouro",
+        "count": 2,
+        "valueEUR": 17400
+      },
+      {
+        "nif": "508142156",
+        "name": "Unidade Local de Saúde de Gaia\\/Espinho, EPE",
         "count": 1,
-        "valueEUR": 8400
+        "valueEUR": 142.69
       }
     ],
     "topSuppliers": [

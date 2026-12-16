@@ -10,6 +10,15 @@
       "board": "Conselho de Administração",
       "startDate": "2025-11-11T00:00:00.000Z",
       "endDate": null,
+      "natureTypeLabel": "ReElection",
+      "year": 2026
+    },
+    {
+      "role": "Presidente Executivo",
+      "entity": "Águas de Gaia, EM, S.A.",
+      "board": "Conselho de Administração",
+      "startDate": "2025-11-11T00:00:00.000Z",
+      "endDate": null,
       "natureTypeLabel": "Inicial",
       "year": 2026
     },
@@ -23,8 +32,8 @@
       "year": 2026
     }
   ],
-  "declarationCount": 2,
-  "mostRecentDeclarationId": 13206,
+  "declarationCount": 3,
+  "mostRecentDeclarationId": 14648,
   "parliamentary": {
     "matched": true,
     "ambiguous": false,
@@ -47,6 +56,14 @@
       "displayName": "AGUAS DE GAIA EM",
       "canonicalName": "Águas de Gaia, EM, SA",
       "links": [
+        {
+          "kind": "activity",
+          "declarationId": 14648,
+          "ongoing": true,
+          "declaredRole": "PRESIDENTE ADMNISTRAÇÃO",
+          "declaredStartDate": "2025-11-10T14:58:00Z",
+          "declarationYear": 2026
+        },
         {
           "kind": "activity",
           "declarationId": 13206,
@@ -118,12 +135,61 @@
           ]
         ]
       }
+    },
+    {
+      "nif": "507809661",
+      "displayName": "INOVAGAIA",
+      "canonicalName": "INOVA GAIA - Associação para o Centro de Incubação de Base Tecnológica de Vila Nova de Gaia",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 14648,
+          "ongoing": true,
+          "declaredRole": "PRESIDENTE",
+          "declaredStartDate": "2026-05-25T23:00:00Z",
+          "declarationYear": 2026
+        }
+      ],
+      "tier": "B",
+      "exposure": {
+        "contractCount": 5,
+        "totalValueEUR": 516500,
+        "ajusteDiretoCount": 4,
+        "ajusteDiretoValueEUR": 226500,
+        "distinctBuyers": 2,
+        "firstYear": 2015,
+        "lastYear": 2018,
+        "duringLinkCount": 0,
+        "duringLinkValueEUR": 0,
+        "byYear": [
+          [
+            2015,
+            2,
+            145000
+          ],
+          [
+            2016,
+            1,
+            72500
+          ],
+          [
+            2017,
+            1,
+            290000
+          ],
+          [
+            2018,
+            1,
+            9000
+          ]
+        ]
+      }
     }
   ],
   "selfContracting": null,
   "totals": {
-    "linkedCompanies": 1,
-    "companiesWithContracts": 1,
-    "totalExposureEUR": 2933048.52
+    "linkedCompanies": 2,
+    "companiesWithContracts": 2,
+    "totalExposureEUR": 3449548.52
   }
 }

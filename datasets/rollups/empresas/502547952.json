@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "nif": "502547952",
-  "canonicalName": "APAV - Associação Portuguesa de Apoio à Vítima",
+  "canonicalName": "Associação Portuguesa de Apoio à Vítima",
   "declaredNames": [
     "APAV",
     "Associação Portuguesa de Apoio à Vítima",
@@ -9,14 +9,14 @@
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 71,
-    "supplierCount": 8,
-    "supplierTotalEUR": 67089,
-    "buyerCount": 63,
-    "buyerTotalEUR": 1102669.45
+    "totalContracts": 73,
+    "supplierCount": 9,
+    "supplierTotalEUR": 252049,
+    "buyerCount": 64,
+    "buyerTotalEUR": 1107799.45
   },
   "politicians": [
     {
@@ -31,15 +31,15 @@
       ],
       "ongoing": true,
       "exposure": {
-        "contractCount": 8,
-        "totalValueEUR": 67089,
+        "contractCount": 9,
+        "totalValueEUR": 252049,
         "ajusteDiretoCount": 6,
         "ajusteDiretoValueEUR": 65389,
-        "distinctBuyers": 6,
+        "distinctBuyers": 7,
         "firstYear": 2013,
         "lastYear": 2026,
-        "duringLinkCount": 6,
-        "duringLinkValueEUR": 47229
+        "duringLinkCount": 7,
+        "duringLinkValueEUR": 232189
       }
     },
     {
@@ -54,11 +54,11 @@
       ],
       "ongoing": false,
       "exposure": {
-        "contractCount": 8,
-        "totalValueEUR": 67089,
+        "contractCount": 9,
+        "totalValueEUR": 252049,
         "ajusteDiretoCount": 6,
         "ajusteDiretoValueEUR": 65389,
-        "distinctBuyers": 6,
+        "distinctBuyers": 7,
         "firstYear": 2013,
         "lastYear": 2026,
         "duringLinkCount": 0,
@@ -77,15 +77,15 @@
       ],
       "ongoing": true,
       "exposure": {
-        "contractCount": 8,
-        "totalValueEUR": 67089,
+        "contractCount": 9,
+        "totalValueEUR": 252049,
         "ajusteDiretoCount": 6,
         "ajusteDiretoValueEUR": 65389,
-        "distinctBuyers": 6,
+        "distinctBuyers": 7,
         "firstYear": 2013,
         "lastYear": 2026,
-        "duringLinkCount": 8,
-        "duringLinkValueEUR": 67089
+        "duringLinkCount": 9,
+        "duringLinkValueEUR": 252049
       }
     },
     {
@@ -100,15 +100,15 @@
       ],
       "ongoing": true,
       "exposure": {
-        "contractCount": 8,
-        "totalValueEUR": 67089,
+        "contractCount": 9,
+        "totalValueEUR": 252049,
         "ajusteDiretoCount": 6,
         "ajusteDiretoValueEUR": 65389,
-        "distinctBuyers": 6,
+        "distinctBuyers": 7,
         "firstYear": 2013,
         "lastYear": 2026,
-        "duringLinkCount": 6,
-        "duringLinkValueEUR": 47229
+        "duringLinkCount": 7,
+        "duringLinkValueEUR": 232189
       }
     }
   ],
@@ -229,16 +229,16 @@
           "valueEUR": 0
         },
         "buyer": {
-          "count": 5,
-          "valueEUR": 140812.6
+          "count": 6,
+          "valueEUR": 145942.6
         },
         "competitorCount": 0
       },
       {
         "year": 2026,
         "supplier": {
-          "count": 1,
-          "valueEUR": 550
+          "count": 2,
+          "valueEUR": 185510
         },
         "buyer": {
           "count": 0,
@@ -248,6 +248,10 @@
       }
     ],
     "byProcedureType": {
+      "Concurso público": {
+        "count": 1,
+        "valueEUR": 184960
+      },
       "Ajuste Direto Regime Geral": {
         "count": 6,
         "valueEUR": 65389
@@ -263,12 +267,22 @@
     },
     "supplierTop": [
       {
+        "id": 15880294,
+        "date": "2026-09-30",
+        "procedureType": "Concurso público",
+        "valueEUR": 184960,
+        "discountPct": 0,
+        "otherPartyNif": "506187543",
+        "otherPartyName": "MUNICÍPIO DE PALMELA",
+        "object": "Aquisição de serviços para implementação da Estrutura de Atendimento às Vítimas de Violência Doméstica de Palmela"
+      },
+      {
         "id": 9696072,
         "date": "2022-12-12",
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 19999,
         "otherPartyNif": "508184258",
-        "otherPartyName": "Instituto dos Registos e do Notariado, I. P.",
+        "otherPartyName": "iRN - Instituto dos Registos e Notariado",
         "object": "Aquisição de serviços de formação sobre matérias de apoio à vítima - Justiça + Próxima nas áreas relacionadas com o âmbito de atuação da APA"
       },
       {
@@ -277,7 +291,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 18860,
         "otherPartyNif": "510180485",
-        "otherPartyName": "Promoment, Unipessoal, L.da",
+        "otherPartyName": "PROMOMENT, UNIPESSOAL LDA.",
         "object": "CONVITE À APRESENTAÇÃO DE PROPOSTA NO ÂMBITO DE AJUSTE DIRECTO N.º2-2013 PARA A CELEBRAÇÃO DE CONTRATO DE AQUISIÇÃO DE SERVIÇOS DE FORMAÇÃO,"
       },
       {
@@ -286,7 +300,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 10880,
         "otherPartyNif": "510089224",
-        "otherPartyName": "Instituto Português do Desporto e Juventude, I. P.",
+        "otherPartyName": "Instituto Português do Desporto e Juventude, I.P.",
         "object": "DAP 2022.0122 – “Aquisição de serviços para implementação de procedimentos de resposta a situações de violência”"
       },
       {
@@ -295,7 +309,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 7500,
         "otherPartyNif": "510089224",
-        "otherPartyName": "Instituto Português do Desporto e Juventude, I. P.",
+        "otherPartyName": "Instituto Português do Desporto e Juventude, I.P.",
         "object": "DAP 2024.0059 – Aquisição de serviços para a realização de ações de formação sobre proteção de crianças e jovens no desporto"
       },
       {
@@ -304,7 +318,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 7150,
         "otherPartyNif": "510089224",
-        "otherPartyName": "Instituto Português do Desporto e Juventude, I. P.",
+        "otherPartyName": "Instituto Português do Desporto e Juventude, I.P.",
         "object": "DAP 2023.0093 – “Aquisição de serviços para a realização de ações de formação sobre proteção de crianças e jovens no desporto”"
       },
       {
@@ -331,7 +345,7 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 550,
         "otherPartyNif": "600054110",
-        "otherPartyName": "Serviços de Ação Social do Instituto Politécnico do Porto",
+        "otherPartyName": "Serviços de Ação Social da Universidade Técnica do Porto",
         "object": "Serviço de Formação sobre Violência Doméstica para colaboradores SAS do P.PORTO"
       }
     ],
@@ -737,35 +751,50 @@
       "valueEUR": 0
     },
     "buyerNotShown": {
-      "count": 13,
-      "valueEUR": 80276.99
+      "count": 14,
+      "valueEUR": 85406.99
     },
     "amendments": {
       "amendedContractCount": 0,
       "amendmentDeltaEUR": 0
     },
     "discounts": {
-      "withAnuncioCount": 0,
-      "meanDiscountPct": null
+      "withAnuncioCount": 1,
+      "meanDiscountPct": 0,
+      "histogram": [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
     },
-    "distinctBuyers": 6,
+    "distinctBuyers": 7,
     "distinctSuppliers": 17,
     "topBuyers": [
       {
+        "nif": "506187543",
+        "name": "MUNICÍPIO DE PALMELA",
+        "count": 1,
+        "valueEUR": 184960
+      },
+      {
         "nif": "510089224",
-        "name": "Instituto Português do Desporto e Juventude, I. P.",
+        "name": "Instituto Português do Desporto e Juventude, I.P.",
         "count": 3,
         "valueEUR": 25530
       },
       {
         "nif": "508184258",
-        "name": "Instituto dos Registos e do Notariado, I. P.",
+        "name": "iRN - Instituto dos Registos e Notariado",
         "count": 1,
         "valueEUR": 19999
       },
       {
         "nif": "510180485",
-        "name": "Promoment, Unipessoal, L.da",
+        "name": "PROMOMENT, UNIPESSOAL LDA.",
         "count": 1,
         "valueEUR": 18860
       },
@@ -783,7 +812,7 @@
       },
       {
         "nif": "600054110",
-        "name": "Serviços de Ação Social do Instituto Politécnico do Porto",
+        "name": "Serviços de Ação Social da Universidade Técnica do Porto",
         "count": 1,
         "valueEUR": 550
       }
@@ -796,16 +825,16 @@
         "valueEUR": 103161.13
       },
       {
+        "nif": "507596528",
+        "name": "Logframe - Consultoria e Formação, Lda",
+        "count": 3,
+        "valueEUR": 78304.99
+      },
+      {
         "nif": "501922296",
         "name": "Publirep - Publicidade e Representações, Lda",
         "count": 3,
         "valueEUR": 77558.88
-      },
-      {
-        "nif": "507596528",
-        "name": "Logframe - Consultoria e Formação, Lda",
-        "count": 2,
-        "valueEUR": 73174.99
       },
       {
         "nif": "513096507",

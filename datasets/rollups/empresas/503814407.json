@@ -7,12 +7,12 @@
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 9,
-    "supplierCount": 9,
-    "supplierTotalEUR": 235625.8,
+    "totalContracts": 11,
+    "supplierCount": 11,
+    "supplierTotalEUR": 263647.26,
     "buyerCount": 0,
     "buyerTotalEUR": 0
   },
@@ -31,15 +31,15 @@
       ],
       "ongoing": true,
       "exposure": {
-        "contractCount": 8,
-        "totalValueEUR": 191475.8,
-        "ajusteDiretoCount": 4,
-        "ajusteDiretoValueEUR": 59525,
+        "contractCount": 10,
+        "totalValueEUR": 219497.26,
+        "ajusteDiretoCount": 6,
+        "ajusteDiretoValueEUR": 87546.46,
         "distinctBuyers": 3,
         "firstYear": 2015,
-        "lastYear": 2024,
-        "duringLinkCount": 6,
-        "duringLinkValueEUR": 161925.8
+        "lastYear": 2026,
+        "duringLinkCount": 8,
+        "duringLinkValueEUR": 189947.26
       }
     }
   ],
@@ -140,6 +140,18 @@
           "valueEUR": 0
         },
         "competitorCount": 0
+      },
+      {
+        "year": 2026,
+        "supplier": {
+          "count": 2,
+          "valueEUR": 28021.46
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
       }
     ],
     "byProcedureType": {
@@ -148,8 +160,8 @@
         "valueEUR": 131950.8
       },
       "Ajuste Direto Regime Geral": {
-        "count": 4,
-        "valueEUR": 59525
+        "count": 6,
+        "valueEUR": 87546.46
       }
     },
     "supplierTop": [
@@ -200,6 +212,15 @@
         "object": "O objeto deste contrato consiste na aquisição de serviços para defesa da floresta contra incêndios"
       },
       {
+        "id": 15425884,
+        "date": "2026-07-17",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 15069.7,
+        "otherPartyNif": "506641376",
+        "otherPartyName": "Município de Vila Verde",
+        "object": "SERVIÇOS DE OPERACIONALIZAÇÃO DE MÁQUINA DE RASTOS NAS ÁREAS FLORESTAIS DO MUNICÍPIO DE VILA VERDE"
+      },
+      {
         "id": 1429970,
         "date": "2015-04-07",
         "procedureType": "Ajuste Direto Regime Geral",
@@ -225,6 +246,15 @@
         "otherPartyNif": "505584760",
         "otherPartyName": "Município de Barcelos",
         "object": "Aquisição de serviços de combate à vespa velutina ou asiática no concelho de Barcelos para 2016."
+      },
+      {
+        "id": 16003234,
+        "date": "2026-11-26",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 12951.76,
+        "otherPartyNif": "506901173",
+        "otherPartyName": "Município de Braga",
+        "object": "Aquisição de serviços de operacionalização de máquina Komatsu (bulldozer), destinados à execução de trabalhos de abertura, beneficiação e ma"
       }
     ],
     "buyerTop": [],
@@ -270,8 +300,8 @@
       {
         "nif": "506901173",
         "name": "Município de Braga",
-        "count": 3,
-        "valueEUR": 116770
+        "count": 4,
+        "valueEUR": 129721.76
       },
       {
         "nif": "505584760",
@@ -282,8 +312,8 @@
       {
         "nif": "506641376",
         "name": "Município de Vila Verde",
-        "count": 1,
-        "valueEUR": 15100
+        "count": 2,
+        "valueEUR": 30169.7
       }
     ],
     "topSuppliers": []

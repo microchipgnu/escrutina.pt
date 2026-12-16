@@ -1,0 +1,91 @@
+{
+  "schemaVersion": 1,
+  "nif": "506860256",
+  "canonicalName": "Freguesia de Pero Pinheiro",
+  "declaredNames": [
+    "Assembleia de Freguesia de Pêro Pinheiro"
+  ],
+  "country": {
+    "name": "Portugal",
+    "code": "PRT"
+  },
+  "lifetime": {
+    "totalContracts": 1,
+    "supplierCount": 0,
+    "supplierTotalEUR": 0,
+    "buyerCount": 1,
+    "buyerTotalEUR": 14400
+  },
+  "politicians": [
+    {
+      "holderId": 2054,
+      "name": "Helder Manuel Sebastião Rosalino",
+      "tier": "B",
+      "kinds": [
+        "activity"
+      ],
+      "roles": [
+        "Presidente da Assembleia de Freguesia de Pêro Pinheiro"
+      ],
+      "ongoing": false,
+      "exposure": null
+    }
+  ],
+  "activity": {
+    "perYear": [
+      {
+        "year": 2012,
+        "supplier": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "buyer": {
+          "count": 1,
+          "valueEUR": 14400
+        },
+        "competitorCount": 0
+      }
+    ],
+    "byProcedureType": {},
+    "supplierTop": [],
+    "buyerTop": [
+      {
+        "id": 451555,
+        "date": "2012-01-02",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 14400,
+        "otherPartyNif": "503586110",
+        "otherPartyName": "Sintraflora-Espaços Verdes, Unipessoal, Lda",
+        "object": "Manutenção dos Espaços Verdes da Freguesia"
+      }
+    ],
+    "competitorTop": [],
+    "supplierNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "buyerNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "amendments": {
+      "amendedContractCount": 0,
+      "amendmentDeltaEUR": 0
+    },
+    "discounts": {
+      "withAnuncioCount": 0,
+      "meanDiscountPct": null
+    },
+    "distinctBuyers": 0,
+    "distinctSuppliers": 1,
+    "topBuyers": [],
+    "topSuppliers": [
+      {
+        "nif": "503586110",
+        "name": "Sintraflora-Espaços Verdes, Unipessoal, Lda",
+        "count": 1,
+        "valueEUR": 14400
+      }
+    ]
+  }
+}

@@ -8,14 +8,14 @@
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 939,
+    "totalContracts": 1000,
     "supplierCount": 5,
     "supplierTotalEUR": 16776.6,
-    "buyerCount": 934,
-    "buyerTotalEUR": 43298547.62
+    "buyerCount": 995,
+    "buyerTotalEUR": 46126791.36
   },
   "politicians": [
     {
@@ -73,6 +73,29 @@
       ],
       "roles": [
         "Membro da Assembleia Municipal"
+      ],
+      "ongoing": false,
+      "exposure": {
+        "contractCount": 5,
+        "totalValueEUR": 16776.6,
+        "ajusteDiretoCount": 5,
+        "ajusteDiretoValueEUR": 16776.6,
+        "distinctBuyers": 1,
+        "firstYear": 2013,
+        "lastYear": 2016,
+        "duringLinkCount": 0,
+        "duringLinkValueEUR": 0
+      }
+    },
+    {
+      "holderId": 6102,
+      "name": "João Pedro Marquis Garcia Rodrigues",
+      "tier": "C",
+      "kinds": [
+        "activity"
+      ],
+      "roles": [
+        "Vereador (sem pelouro)"
       ],
       "ongoing": false,
       "exposure": {
@@ -228,8 +251,8 @@
           "valueEUR": 0
         },
         "buyer": {
-          "count": 67,
-          "valueEUR": 3288295.61
+          "count": 66,
+          "valueEUR": 3238945.61
         },
         "competitorCount": 0
       },
@@ -288,8 +311,8 @@
           "valueEUR": 0
         },
         "buyer": {
-          "count": 66,
-          "valueEUR": 6442499.34
+          "count": 113,
+          "valueEUR": 7573984.89
         },
         "competitorCount": 0
       }
@@ -334,7 +357,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 2195.04,
         "otherPartyNif": "503148776",
-        "otherPartyName": "Administração Regional de Saúde de Lisboa e Vale do Tejo, I.P.",
+        "otherPartyName": "Administração Regional de Saúde de Lisboa e Vale do Tejo, I. P.",
         "object": "Fornecimento de Águas para o ano de 2013 - ACES Oeste Sul"
       },
       {
@@ -561,6 +584,7 @@
         "date": "2024-08-05",
         "procedureType": "Concurso público",
         "valueEUR": 320531,
+        "valueAmendedEUR": 434213.28,
         "discountPct": 0.1628,
         "otherPartyNif": "501325174",
         "otherPartyName": "CONSTRADAS - ESTRADAS E CONSTRUÇÃO CIVIL S.A",
@@ -726,6 +750,7 @@
         "date": "2025-04-10",
         "procedureType": "Concurso público",
         "valueEUR": 202478.4,
+        "valueAmendedEUR": 219200.8,
         "discountPct": 0.0918,
         "otherPartyNif": "514137410",
         "otherPartyName": "Arestas Diretas, Lda",
@@ -842,8 +867,8 @@
       "valueEUR": 0
     },
     "buyerNotShown": {
-      "count": 821,
-      "valueEUR": 21021158.54
+      "count": 867,
+      "valueEUR": 22103294.09
     },
     "amendments": {
       "amendedContractCount": 0,
@@ -854,11 +879,11 @@
       "meanDiscountPct": null
     },
     "distinctBuyers": 1,
-    "distinctSuppliers": 319,
+    "distinctSuppliers": 328,
     "topBuyers": [
       {
         "nif": "503148776",
-        "name": "Administração Regional de Saúde de Lisboa e Vale do Tejo, I.P.",
+        "name": "Administração Regional de Saúde de Lisboa e Vale do Tejo, I. P.",
         "count": 5,
         "valueEUR": 16776.6
       }
@@ -889,22 +914,22 @@
         "valueEUR": 1498602.6
       },
       {
-        "nif": "505563746",
-        "name": "CORDIVIAS - ENGENHARIA, LDA",
-        "count": 4,
-        "valueEUR": 1267298.32
+        "nif": "502496878",
+        "name": "Construções Pragosa, S.A.",
+        "count": 12,
+        "valueEUR": 1294729.1
       },
       {
         "nif": "501379754",
         "name": "Manuel Gomes de Almeida & Filho, Construção Civil e Obras Públicas, Lda",
-        "count": 5,
-        "valueEUR": 1234354.15
+        "count": 6,
+        "valueEUR": 1288612.54
       },
       {
-        "nif": "502496878",
-        "name": "Construções Pragosa, S.A.",
-        "count": 11,
-        "valueEUR": 1223021.56
+        "nif": "505563746",
+        "name": "CORDIVIAS - ENGENHARIA, LDA",
+        "count": 4,
+        "valueEUR": 1267298.32
       },
       {
         "nif": "500018936",

@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
   "nif": "515166081",
-  "canonicalName": "WY - Lisbon Digital School, Lda",
+  "canonicalName": "WY - LISBON DIGITAL SCHOOL, LDA.",
   "declaredNames": [
     "Lisbon Digital School"
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 3,
-    "supplierCount": 3,
-    "supplierTotalEUR": 23500,
+    "totalContracts": 4,
+    "supplierCount": 4,
+    "supplierTotalEUR": 34100,
     "buyerCount": 0,
     "buyerTotalEUR": 0
   },
@@ -29,13 +29,13 @@
       ],
       "ongoing": false,
       "exposure": {
-        "contractCount": 3,
-        "totalValueEUR": 23500,
-        "ajusteDiretoCount": 3,
-        "ajusteDiretoValueEUR": 23500,
-        "distinctBuyers": 3,
+        "contractCount": 4,
+        "totalValueEUR": 34100,
+        "ajusteDiretoCount": 4,
+        "ajusteDiretoValueEUR": 34100,
+        "distinctBuyers": 4,
         "firstYear": 2020,
-        "lastYear": 2025,
+        "lastYear": 2026,
         "duringLinkCount": 2,
         "duringLinkValueEUR": 13900
       }
@@ -66,22 +66,43 @@
           "valueEUR": 0
         },
         "competitorCount": 0
+      },
+      {
+        "year": 2026,
+        "supplier": {
+          "count": 1,
+          "valueEUR": 10600
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
       }
     ],
     "byProcedureType": {
       "Ajuste Direto Regime Geral": {
-        "count": 3,
-        "valueEUR": 23500
+        "count": 4,
+        "valueEUR": 34100
       }
     },
     "supplierTop": [
+      {
+        "id": 15848896,
+        "date": "2026-10-22",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 10600,
+        "otherPartyNif": "508808324",
+        "otherPartyName": "Entidade Regional de Turismo do Centro de Portugal",
+        "object": "Aquisição do Programa de Formação à Medida em Inteligência Artificial"
+      },
       {
         "id": 11644420,
         "date": "2025-08-12",
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 9600,
         "otherPartyNif": "503720364",
-        "otherPartyName": "Instituto Politécnico de Setúbal",
+        "otherPartyName": "Universidade Politécnica de Setúbal",
         "object": "Ajuste  Direto nº 33 - SC/IPS/2025 - Aquisição de Serviços de Desenvolvimento de Conteúdos de Curso Online Aberto e Massivo na área digital "
       },
       {
@@ -121,12 +142,18 @@
       "withAnuncioCount": 0,
       "meanDiscountPct": null
     },
-    "distinctBuyers": 3,
+    "distinctBuyers": 4,
     "distinctSuppliers": 0,
     "topBuyers": [
       {
+        "nif": "508808324",
+        "name": "Entidade Regional de Turismo do Centro de Portugal",
+        "count": 1,
+        "valueEUR": 10600
+      },
+      {
         "nif": "503720364",
-        "name": "Instituto Politécnico de Setúbal",
+        "name": "Universidade Politécnica de Setúbal",
         "count": 1,
         "valueEUR": 9600
       },

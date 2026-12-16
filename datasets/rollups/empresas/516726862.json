@@ -7,14 +7,14 @@
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 6302,
+    "totalContracts": 8019,
     "supplierCount": 1,
     "supplierTotalEUR": 127200,
-    "buyerCount": 6301,
-    "buyerTotalEUR": 328653215.46
+    "buyerCount": 8018,
+    "buyerTotalEUR": 400517279.68
   },
   "politicians": [
     {
@@ -62,8 +62,8 @@
           "valueEUR": 0
         },
         "buyer": {
-          "count": 1254,
-          "valueEUR": 72113395.82
+          "count": 1250,
+          "valueEUR": 72010480.43
         },
         "competitorCount": 0
       },
@@ -74,8 +74,8 @@
           "valueEUR": 0
         },
         "buyer": {
-          "count": 2112,
-          "valueEUR": 86291513.6
+          "count": 2144,
+          "valueEUR": 87724476.58
         },
         "competitorCount": 0
       },
@@ -86,8 +86,8 @@
           "valueEUR": 0
         },
         "buyer": {
-          "count": 1922,
-          "valueEUR": 119021156.89
+          "count": 2226,
+          "valueEUR": 125352294.61
         },
         "competitorCount": 0
       },
@@ -98,8 +98,8 @@
           "valueEUR": 127200
         },
         "buyer": {
-          "count": 540,
-          "valueEUR": 37505524.1
+          "count": 1785,
+          "valueEUR": 84101107.29
         },
         "competitorCount": 0
       }
@@ -117,7 +117,7 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 127200,
         "otherPartyNif": "508481287",
-        "otherPartyName": "Unidade Local de Saúde de Santa Maria, EPE",
+        "otherPartyName": "Unidade Local de Saúde de Santa Maria, E. P. E.",
         "object": "Prestação de Serviços de MCDT´s referentes a Tratamentos com 117 – Lutécio – PSMA relativos a termos de responsabilidade emitidos pelo Gabin"
       }
     ],
@@ -292,6 +292,7 @@
         "date": "2026-05-15",
         "procedureType": "Concurso público",
         "valueEUR": 1999000,
+        "valueAmendedEUR": 1999000,
         "discountPct": 0.0005,
         "otherPartyNif": "514423846",
         "otherPartyName": "Excelencia Robótica",
@@ -363,6 +364,13 @@
         "otherPartyNif": "503593427",
         "otherPartyName": "AMBIMED - GESTÃO AMBIENTAL, LDA.",
         "object": "Aquisição de Serviços de Gestão Integrada dos Resíduos Hospitalares produzidos no Hospital de Loures, E.P.E."
+      },
+      {
+        "id": 15886901,
+        "date": "2026-05-04",
+        "procedureType": "Contratação excluída II",
+        "valueEUR": 1685310,
+        "object": "14000010842026- aquisição de serviços prestados por pessoal de enfermagem para o Serviço de Urgência Geral"
       },
       {
         "id": 11144080,
@@ -562,6 +570,7 @@
         "date": "2026-05-26",
         "procedureType": "Concurso público",
         "valueEUR": 928454.1,
+        "valueAmendedEUR": 942467.53,
         "otherPartyNif": "513246290",
         "otherPartyName": "CRAYON SOFTWARE LICENSING, UNIPESSOAL LDA",
         "object": "Concurso Público com publicação de anúncio no Jornal Oficial da União Europeia | JOUE para aquisição de Licenciamento de Software Microsoft "
@@ -575,15 +584,6 @@
         "otherPartyNif": "500357129",
         "otherPartyName": "GENERAL ELECTRIC HEALTHCARE PORTUGAL,S.UNIPESSOAL, LDA",
         "object": "AQUISIÇÃO E INSTALAÇÃO DE UMA CÂMARA GAMA PARA O SERVIÇO DE MEDICINA NUCLEAR"
-      },
-      {
-        "id": 10992506,
-        "date": "2024-09-12",
-        "procedureType": "Ao abrigo de acordo-quadro (art.º 259.º)",
-        "valueEUR": 866960.12,
-        "otherPartyNif": "502942240",
-        "otherPartyName": "Astra - Zeneca - Produtos Farmacêuticos, Lda.",
-        "object": "Convite ao abrigo do(s) acordo(s)-quadro 40/2022 , 304/2023, 491/2023 e 782/2024 para aquisição de Medicamentos."
       }
     ],
     "competitorTop": [],
@@ -592,8 +592,8 @@
       "valueEUR": 0
     },
     "buyerNotShown": {
-      "count": 6397,
-      "valueEUR": 237061165.94
+      "count": 7974,
+      "valueEUR": 290499584.56
     },
     "amendments": {
       "amendedContractCount": 0,
@@ -604,11 +604,11 @@
       "meanDiscountPct": null
     },
     "distinctBuyers": 1,
-    "distinctSuppliers": 666,
+    "distinctSuppliers": 812,
     "topBuyers": [
       {
         "nif": "508481287",
-        "name": "Unidade Local de Saúde de Santa Maria, EPE",
+        "name": "Unidade Local de Saúde de Santa Maria, E. P. E.",
         "count": 1,
         "valueEUR": 127200
       }
@@ -616,33 +616,39 @@
     "topSuppliers": [
       {
         "nif": "508080142",
-        "name": "Unidade Local de Saúde de São José, E. P. E.",
+        "name": "Unidade Local de Saúde de São José, EPE",
         "count": 3,
         "valueEUR": 22613144.58
       },
       {
         "nif": "500233810",
-        "name": "ROCHE FARMACEUTICA QUIMICA, LDA",
-        "count": 67,
-        "valueEUR": 15533376.21
+        "name": "ROCHE FARMACÊUTICA QUÍMICA, LDA",
+        "count": 71,
+        "valueEUR": 16177206.95
       },
       {
         "nif": "500191360",
         "name": "MERCK SHARP & DOHME, LDA",
-        "count": 44,
-        "valueEUR": 12687701.39
-      },
-      {
-        "nif": "503604704",
-        "name": "GILEAD SCIENCES, LDA",
-        "count": 40,
-        "valueEUR": 11853238.7
+        "count": 47,
+        "valueEUR": 13834024.16
       },
       {
         "nif": "500189412",
         "name": "JANSSEN CILAG FARMACEUTICA, LDA",
-        "count": 38,
-        "valueEUR": 11739963.11
+        "count": 46,
+        "valueEUR": 12761754.05
+      },
+      {
+        "nif": "503604704",
+        "name": "GILEAD SCIENCES, LDA",
+        "count": 43,
+        "valueEUR": 12472036.75
+      },
+      {
+        "nif": "500063524",
+        "name": "NOVARTIS FARMACEUTICA",
+        "count": 101,
+        "valueEUR": 11503175.42
       },
       {
         "nif": "509117961",
@@ -651,28 +657,22 @@
         "valueEUR": 10401826.64
       },
       {
-        "nif": "500063524",
-        "name": "NOVARTIS FARMACEUTICA",
-        "count": 88,
-        "valueEUR": 9386715.19
+        "nif": "501721037",
+        "name": "IMI-IMAGENS MEDICAS INTEGRADAS, SA",
+        "count": 12,
+        "valueEUR": 9319306.63
       },
       {
         "nif": "502942240",
         "name": "ASTRAZENECA PRODUTOS FARMACEUTICOS, LDA",
-        "count": 45,
-        "valueEUR": 8828741.61
-      },
-      {
-        "nif": "501721037",
-        "name": "IMI-IMAGENS MEDICAS INTEGRADAS, SA",
-        "count": 9,
-        "valueEUR": 8472132.93
+        "count": 50,
+        "valueEUR": 9194104.5
       },
       {
         "nif": "500142858",
         "name": "ITAU - Instituto Técnico de Alimentação Humana, S.A.,",
-        "count": 14,
-        "valueEUR": 7709831.79
+        "count": 15,
+        "valueEUR": 8117897.57
       }
     ]
   }

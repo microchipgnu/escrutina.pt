@@ -19,45 +19,6 @@
   "parliamentary": null,
   "companies": [
     {
-      "nif": "503600270",
-      "displayName": "Algar SA",
-      "canonicalName": "Algar - Valorização e Tratamentos de Resíduos Sólidos, SA",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 11415,
-          "ongoing": true,
-          "declaredRole": "Presidente da Mesa da Assembleia Geral",
-          "declaredStartDate": "2021-03-24T00:00:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "B",
-      "exposure": {
-        "contractCount": 3,
-        "totalValueEUR": 923275.5,
-        "ajusteDiretoCount": 1,
-        "ajusteDiretoValueEUR": 7772.29,
-        "distinctBuyers": 3,
-        "firstYear": 2016,
-        "lastYear": 2025,
-        "duringLinkCount": 2,
-        "duringLinkValueEUR": 915503.21,
-        "byYear": [
-          [
-            2016,
-            1,
-            7772.29
-          ],
-          [
-            2025,
-            2,
-            915503.21
-          ]
-        ]
-      }
-    },
-    {
       "nif": "505176300",
       "displayName": "Aguas do Algarve SA",
       "canonicalName": "Águas do Algarve, SA",
@@ -73,15 +34,15 @@
       ],
       "tier": "B",
       "exposure": {
-        "contractCount": 15,
-        "totalValueEUR": 560988.71,
+        "contractCount": 17,
+        "totalValueEUR": 4078144.49,
         "ajusteDiretoCount": 12,
         "ajusteDiretoValueEUR": 134989.26,
-        "distinctBuyers": 2,
+        "distinctBuyers": 3,
         "firstYear": 2016,
         "lastYear": 2025,
-        "duringLinkCount": 2,
-        "duringLinkValueEUR": 416049.45,
+        "duringLinkCount": 4,
+        "duringLinkValueEUR": 3933205.23,
         "byYear": [
           [
             2016,
@@ -110,8 +71,47 @@
           ],
           [
             2025,
+            3,
+            3743005.78
+          ]
+        ]
+      }
+    },
+    {
+      "nif": "503600270",
+      "displayName": "Algar SA",
+      "canonicalName": "Algar - Valorização e Tratamentos de Resíduos Sólidos, SA",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 11415,
+          "ongoing": true,
+          "declaredRole": "Presidente da Mesa da Assembleia Geral",
+          "declaredStartDate": "2021-03-24T00:00:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "B",
+      "exposure": {
+        "contractCount": 4,
+        "totalValueEUR": 3924685.4,
+        "ajusteDiretoCount": 1,
+        "ajusteDiretoValueEUR": 7772.29,
+        "distinctBuyers": 3,
+        "firstYear": 2016,
+        "lastYear": 2025,
+        "duringLinkCount": 3,
+        "duringLinkValueEUR": 3916913.11,
+        "byYear": [
+          [
+            2016,
             1,
-            225850
+            7772.29
+          ],
+          [
+            2025,
+            3,
+            3916913.11
           ]
         ]
       }
@@ -138,6 +138,6 @@
   "totals": {
     "linkedCompanies": 3,
     "companiesWithContracts": 2,
-    "totalExposureEUR": 1484264.21
+    "totalExposureEUR": 8002829.89
   }
 }

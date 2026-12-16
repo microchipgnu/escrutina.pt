@@ -7,14 +7,14 @@
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 21,
+    "totalContracts": 23,
     "supplierCount": 3,
     "supplierTotalEUR": 141188.33,
-    "buyerCount": 18,
-    "buyerTotalEUR": 852221.5
+    "buyerCount": 20,
+    "buyerTotalEUR": 908148.04
   },
   "politicians": [
     {
@@ -150,6 +150,18 @@
           "valueEUR": 349198.49
         },
         "competitorCount": 0
+      },
+      {
+        "year": 2026,
+        "supplier": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "buyer": {
+          "count": 2,
+          "valueEUR": 55926.54
+        },
+        "competitorCount": 0
       }
     ],
     "byProcedureType": {
@@ -170,7 +182,7 @@
         "valueEUR": 140400,
         "valueAmendedEUR": 64260,
         "otherPartyNif": "514993871",
-        "otherPartyName": "Unidade Local de Saúde do Oeste, E. P. E.",
+        "otherPartyName": "Unidade Local de Saúde do Oeste, EPE",
         "object": "68000013902024 Batas Brancas Santa Casa da Misericórdia Caldas da Rainha"
       },
       {
@@ -179,7 +191,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 438.33,
         "otherPartyNif": "501442600",
-        "otherPartyName": "Instituto do Emprego e da Formação Profissional, I. P.",
+        "otherPartyName": "Centro de Formação e Reabilitação Profissional de Alcoitão",
         "object": "553-ADS-0305/16-ESPAÇO P/ FORMAÇÃO-NOÇOES ADMINISTRATIVAS E DE GESTÃO-15+NOÇÕES DE CONTABILIDADE-87-VAJ"
       },
       {
@@ -188,7 +200,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 350,
         "otherPartyNif": "501442600",
-        "otherPartyName": "Instituto do Emprego e da Formação Profissional, I. P.",
+        "otherPartyName": "Centro de Formação e Reabilitação Profissional de Alcoitão",
         "object": "553-553/2016-ESPAÇO P/ FORMAÇÃO-CONTABILIDADE E GESTÃO-"
       }
     ],
@@ -253,6 +265,24 @@
         "otherPartyNif": "508478260",
         "otherPartyName": "Semibarra Consultoria e Engenharia Lda",
         "object": "Sistema de Caldeiras para Aquecimento Central"
+      },
+      {
+        "id": 15415585,
+        "date": "2026-03-27",
+        "procedureType": "Consulta Prévia",
+        "valueEUR": 29462.67,
+        "otherPartyNif": "504226843",
+        "otherPartyName": "LPM Comércio Automóvel, S.A.",
+        "object": "Aquisição de Veículo ligeiro de Passageiros com transformação, através da candidatura à mobilidade verde social - Aquisição de Veículos elét"
+      },
+      {
+        "id": 15418322,
+        "date": "2026-03-27",
+        "procedureType": "Consulta Prévia",
+        "valueEUR": 26463.87,
+        "otherPartyNif": "504226843",
+        "otherPartyName": "LPM Comércio Automóvel, S.A.",
+        "object": "Aquisição de Veículo Elétrico, Ligeiro de Mercadorias, com transformação para Serviço de Apoio ao Domicílio"
       },
       {
         "id": 11630640,
@@ -354,17 +384,17 @@
       "meanDiscountPct": null
     },
     "distinctBuyers": 2,
-    "distinctSuppliers": 9,
+    "distinctSuppliers": 10,
     "topBuyers": [
       {
         "nif": "514993871",
-        "name": "Unidade Local de Saúde do Oeste, E. P. E.",
+        "name": "Unidade Local de Saúde do Oeste, EPE",
         "count": 1,
         "valueEUR": 140400
       },
       {
         "nif": "501442600",
-        "name": "Instituto do Emprego e da Formação Profissional, I. P.",
+        "name": "Centro de Formação e Reabilitação Profissional de Alcoitão",
         "count": 2,
         "valueEUR": 788.33
       }
@@ -393,6 +423,12 @@
         "name": "Amaro da Silva, Lda",
         "count": 2,
         "valueEUR": 56047
+      },
+      {
+        "nif": "504226843",
+        "name": "LPM Comércio Automóvel, S.A.",
+        "count": 2,
+        "valueEUR": 55926.54
       },
       {
         "nif": "509859895",

@@ -7,12 +7,12 @@
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 47,
-    "supplierCount": 47,
-    "supplierTotalEUR": 8144620.36,
+    "totalContracts": 63,
+    "supplierCount": 63,
+    "supplierTotalEUR": 8332700.86,
     "buyerCount": 0,
     "buyerTotalEUR": 0
   },
@@ -29,15 +29,15 @@
       ],
       "ongoing": true,
       "exposure": {
-        "contractCount": 51,
-        "totalValueEUR": 8146042.8,
-        "ajusteDiretoCount": 27,
-        "ajusteDiretoValueEUR": 566415.68,
-        "distinctBuyers": 7,
+        "contractCount": 63,
+        "totalValueEUR": 8332700.86,
+        "ajusteDiretoCount": 38,
+        "ajusteDiretoValueEUR": 653073.74,
+        "distinctBuyers": 8,
         "firstYear": 2013,
         "lastYear": 2026,
-        "duringLinkCount": 20,
-        "duringLinkValueEUR": 3754411.34
+        "duringLinkCount": 32,
+        "duringLinkValueEUR": 3941069.4
       }
     }
   ],
@@ -130,8 +130,8 @@
       {
         "year": 2026,
         "supplier": {
-          "count": 13,
-          "valueEUR": 26393.23
+          "count": 25,
+          "valueEUR": 213051.29
         },
         "buyer": {
           "count": 0,
@@ -142,12 +142,12 @@
     ],
     "byProcedureType": {
       "Concurso público": {
-        "count": 3,
-        "valueEUR": 7579500
+        "count": 4,
+        "valueEUR": 7679500
       },
       "Ajuste Direto Regime Geral": {
-        "count": 27,
-        "valueEUR": 566415.68
+        "count": 38,
+        "valueEUR": 653073.74
       },
       "Ajuste direto simplificado": {
         "count": 21,
@@ -162,7 +162,7 @@
         "valueEUR": 3720000,
         "discountPct": 0,
         "otherPartyNif": "600087581",
-        "otherPartyName": "LM - Laboratório Nacional do Medicamento",
+        "otherPartyName": "LABORATÓRIO NACIONAL DO MEDICAMENTO",
         "object": "4952100863 - LM - 020/2023 - Aquisição de medicamentos sujeitos a receita médica, medicamentos não sujeitos a receita médica, suplementos al"
       },
       {
@@ -172,7 +172,7 @@
         "valueEUR": 3720000,
         "discountPct": 0,
         "otherPartyNif": "600087581",
-        "otherPartyName": "LM - Laboratório Nacional do Medicamento",
+        "otherPartyName": "LABORATÓRIO NACIONAL DO MEDICAMENTO",
         "object": "4524701836 |  LM 071/2024 | Aquisição de medicamentos sujeitos a receita médica, medicamentos não sujeitos a receita médica, suplementos ali"
       },
       {
@@ -182,7 +182,7 @@
         "valueEUR": 450000,
         "valueAmendedEUR": 450000,
         "otherPartyNif": "600087581",
-        "otherPartyName": "LM - Laboratório Nacional do Medicamento",
+        "otherPartyName": "LABORATÓRIO NACIONAL DO MEDICAMENTO",
         "object": "4952100682 - LM - 025/2022 - ADCM - Aquisição de medicamentos sujeitos a receita médica, medicamentos não sujeitos a receita médica, supleme"
       },
       {
@@ -192,8 +192,26 @@
         "valueEUR": 139500,
         "discountPct": 0,
         "otherPartyNif": "600087581",
-        "otherPartyName": "LM - Laboratório Nacional do Medicamento",
+        "otherPartyName": "LABORATÓRIO NACIONAL DO MEDICAMENTO",
         "object": "Aquisição de medicamentos sujeitos a receita médica, medicamentos não sujeitos a receita médica, suplementos alimentares, produtos de higien"
+      },
+      {
+        "id": 15476411,
+        "date": "2026-08-04",
+        "procedureType": "Concurso público",
+        "valueEUR": 100000,
+        "otherPartyNif": "600012662",
+        "otherPartyName": "Superintendência do Material - Direção de Infraestruturas",
+        "object": "Aquisição de medicamentos sujeitos a receita médica, medicamentos não sujeitos a receita médica, suplementos alimentares e produtos de higie"
+      },
+      {
+        "id": 15993030,
+        "date": "2026-11-25",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 74000,
+        "otherPartyNif": "600087581",
+        "otherPartyName": "LABORATÓRIO NACIONAL DO MEDICAMENTO",
+        "object": "4526701199 - LM 251/2026 - Aquisição de medicamentos, produtos de apoio, suplementos alimentares, produtos de higiene e cosmética, para vend"
       },
       {
         "id": 1192292,
@@ -201,7 +219,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 60000,
         "otherPartyNif": "510103448",
-        "otherPartyName": "Centro Hospitalar e Universitário de Coimbra, E. P. E.",
+        "otherPartyName": "CENTRO HOSPITALAR E UNIVERSITÁRIO DE COIMBRA, EPE",
         "object": "5410663/2013 - MEDICAMENTOS DIVERSOS URGENTES"
       },
       {
@@ -210,7 +228,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 13351.5,
         "otherPartyNif": "508080142",
-        "otherPartyName": "Centro Hospitalar Universitário Lisboa Central, E. P. E.",
+        "otherPartyName": "Unidade Local de Saúde de São José, EPE",
         "object": "Prestação de serviços de transição de medicamentos hospitalares para as farmácias comunitárias, no âmbito do COVID-19"
       },
       {
@@ -223,12 +241,21 @@
         "object": "MEDICAMENTOS PLURAL"
       },
       {
+        "id": 15594935,
+        "date": "2026-05-28",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 6292.76,
+        "otherPartyNif": "510103448",
+        "otherPartyName": "CENTRO HOSPITALAR E UNIVERSITÁRIO DE COIMBRA, EPE",
+        "object": "040106492026   MEDICAMENTOS URGENTES - PLURAL"
+      },
+      {
         "id": 7397677,
         "date": "2020-12-17",
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 4882.5,
         "otherPartyNif": "508080142",
-        "otherPartyName": "Centro Hospitalar Universitário Lisboa Central, E. P. E.",
+        "otherPartyName": "Unidade Local de Saúde de São José, EPE",
         "object": "Prestação de serviços de transição de medicamentos hospitalares para as farmácias comunitárias, no âmbito do COVID-19"
       },
       {
@@ -255,7 +282,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 3382.5,
         "otherPartyNif": "506361438",
-        "otherPartyName": "Instituto Português de Oncologia de Coimbra Francisco Gentil, E. P. E.",
+        "otherPartyName": "Instit. Port. Oncologia Coimbra Francisco Gentil",
         "object": "Material descartável de proteção individual (COVID-19)"
       },
       {
@@ -322,10 +349,37 @@
         "object": "MEDICAMENTOS DIVERSOS"
       },
       {
+        "id": 15496288,
+        "date": "2026-06-30",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 1357.14,
+        "otherPartyNif": "506361470",
+        "otherPartyName": "Unidade Local de Saúde de Almada-Seixal, EPE",
+        "object": "MEDICAMENTOS PLURAL"
+      },
+      {
+        "id": 15480123,
+        "date": "2026-06-15",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 1335.87,
+        "otherPartyNif": "506361470",
+        "otherPartyName": "Unidade Local de Saúde de Almada-Seixal, EPE",
+        "object": "MEDICAMENTOS PLURAL"
+      },
+      {
         "id": 14388705,
         "date": "2026-01-06",
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 1090.73,
+        "otherPartyNif": "506361470",
+        "otherPartyName": "Unidade Local de Saúde de Almada-Seixal, EPE",
+        "object": "MEDICAMENTOS PLURAL"
+      },
+      {
+        "id": 16024015,
+        "date": "2026-08-17",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 831.39,
         "otherPartyNif": "506361470",
         "otherPartyName": "Unidade Local de Saúde de Almada-Seixal, EPE",
         "object": "MEDICAMENTOS PLURAL"
@@ -336,7 +390,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 756.34,
         "otherPartyNif": "510103448",
-        "otherPartyName": "Unidade Local de Saúde de Coimbra, EPE",
+        "otherPartyName": "CENTRO HOSPITALAR E UNIVERSITÁRIO DE COIMBRA, EPE",
         "object": "040126962025  MEDICAMENTOS URGENTES PLURAL - REGULARIZAÇÃO"
       },
       {
@@ -349,10 +403,46 @@
         "object": "MEDICAMENTOS DIVERSOS"
       },
       {
+        "id": 15522644,
+        "date": "2026-06-30",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 656.18,
+        "otherPartyNif": "506361470",
+        "otherPartyName": "Unidade Local de Saúde de Almada-Seixal, EPE",
+        "object": "MEDICAMENTOS PLURAL"
+      },
+      {
+        "id": 15496305,
+        "date": "2026-07-13",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 553.35,
+        "otherPartyNif": "506361470",
+        "otherPartyName": "Unidade Local de Saúde de Almada-Seixal, EPE",
+        "object": "MEDICAMENTOS PLURAL"
+      },
+      {
+        "id": 15844003,
+        "date": "2026-08-31",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 539.44,
+        "otherPartyNif": "506361470",
+        "otherPartyName": "Unidade Local de Saúde de Almada-Seixal, EPE",
+        "object": "MEDICAMENTOS PLURAL"
+      },
+      {
         "id": 15275517,
         "date": "2026-05-21",
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 510.4,
+        "otherPartyNif": "506361470",
+        "otherPartyName": "Unidade Local de Saúde de Almada-Seixal, EPE",
+        "object": "MEDICAMENTOS PLURAL"
+      },
+      {
+        "id": 15849635,
+        "date": "2026-09-11",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 449.45,
         "otherPartyNif": "506361470",
         "otherPartyName": "Unidade Local de Saúde de Almada-Seixal, EPE",
         "object": "MEDICAMENTOS PLURAL"
@@ -376,6 +466,24 @@
         "object": "MEDICAMENTOS PLURAL"
       },
       {
+        "id": 15610428,
+        "date": "2026-08-10",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 323.19,
+        "otherPartyNif": "506361470",
+        "otherPartyName": "Unidade Local de Saúde de Almada-Seixal, EPE",
+        "object": "MEDICAMENTOS PLURAL"
+      },
+      {
+        "id": 15496276,
+        "date": "2026-07-22",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 319.29,
+        "otherPartyNif": "506361470",
+        "otherPartyName": "Unidade Local de Saúde de Almada-Seixal, EPE",
+        "object": "MEDICAMENTOS PLURAL"
+      },
+      {
         "id": 15085339,
         "date": "2026-05-05",
         "procedureType": "Ajuste Direto Regime Geral",
@@ -390,7 +498,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 262.63,
         "otherPartyNif": "508080142",
-        "otherPartyName": "Centro Hospitalar Universitário Lisboa Central, E. P. E.",
+        "otherPartyName": "Unidade Local de Saúde de São José, EPE",
         "object": "Prestação de serviços de transição de medicamentos hospitalares para as farmácias comunitárias, no âmbito do COVID-19"
       },
       {
@@ -408,7 +516,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 120,
         "otherPartyNif": "506361438",
-        "otherPartyName": "Instituto Português de Oncologia de Coimbra Francisco Gentil, E. P. E.",
+        "otherPartyName": "Instit. Port. Oncologia Coimbra Francisco Gentil",
         "object": "ZARAGATOAS PLASTICO E TUBOS - COVID 19"
       },
       {
@@ -425,7 +533,7 @@
         "procedureType": "Ajuste direto simplificado",
         "valueEUR": 21.26,
         "otherPartyNif": "509309844",
-        "otherPartyName": "Unidade Local de Saúde de Castelo Branco, E. P. E.",
+        "otherPartyName": "Unidade Local de Saúde de Castelo Branco, EPE",
         "object": "cLARITROMicina 500 mg Comp, para suprir necessidades no âmbito do contexto epidemiológico da doença respiratória aguda por coronavírus (2019"
       },
       {
@@ -433,7 +541,7 @@
         "procedureType": "Ajuste direto simplificado",
         "valueEUR": 10.16,
         "otherPartyNif": "506361659",
-        "otherPartyName": "Centro Hospitalar Cova da Beira, EPE",
+        "otherPartyName": "Unidade Local de Saúde da Cova da Beira, EPE",
         "object": "Valproato semisodico 250 mg Comp GR"
       },
       {
@@ -441,7 +549,7 @@
         "procedureType": "Ajuste direto simplificado",
         "valueEUR": 10.1,
         "otherPartyNif": "506361659",
-        "otherPartyName": "Centro Hospitalar Cova da Beira, EPE",
+        "otherPartyName": "Unidade Local de Saúde da Cova da Beira, EPE",
         "object": "Paracetamol 1000 mg Sup"
       },
       {
@@ -449,7 +557,7 @@
         "procedureType": "Ajuste direto simplificado",
         "valueEUR": 9.65,
         "otherPartyNif": "506361659",
-        "otherPartyName": "Centro Hospitalar Cova da Beira, EPE",
+        "otherPartyName": "Unidade Local de Saúde da Cova da Beira, EPE",
         "object": "Aquisição de Ibuprofeno 150 mg Sup e Ibuprofeno 75 mg Sup"
       },
       {
@@ -457,7 +565,7 @@
         "procedureType": "Ajuste direto simplificado",
         "valueEUR": 8.64,
         "otherPartyNif": "506361659",
-        "otherPartyName": "Centro Hospitalar Cova da Beira, EPE",
+        "otherPartyName": "Unidade Local de Saúde da Cova da Beira, EPE",
         "object": "metFORMINA 700 mg Comp"
       },
       {
@@ -465,7 +573,7 @@
         "procedureType": "Ajuste direto simplificado",
         "valueEUR": 8.64,
         "otherPartyNif": "506361659",
-        "otherPartyName": "Centro Hospitalar Cova da Beira, EPE",
+        "otherPartyName": "Unidade Local de Saúde da Cova da Beira, EPE",
         "object": "Paracetamol 1000 mg Sup"
       },
       {
@@ -474,7 +582,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 5.21,
         "otherPartyNif": "506361659",
-        "otherPartyName": "Centro Hospitalar Cova da Beira, E. P. E.",
+        "otherPartyName": "Unidade Local de Saúde da Cova da Beira, EPE",
         "object": "Acido valproico 300 mg Comp LP"
       },
       {
@@ -482,7 +590,7 @@
         "procedureType": "Ajuste direto simplificado",
         "valueEUR": 5.21,
         "otherPartyNif": "506361659",
-        "otherPartyName": "Centro Hospitalar Cova da Beira, EPE",
+        "otherPartyName": "Unidade Local de Saúde da Cova da Beira, EPE",
         "object": "Acido valproico 300 mg Comp LP"
       },
       {
@@ -490,7 +598,7 @@
         "procedureType": "Ajuste direto simplificado",
         "valueEUR": 5.17,
         "otherPartyNif": "506361659",
-        "otherPartyName": "Centro Hospitalar Cova da Beira, EPE",
+        "otherPartyName": "Unidade Local de Saúde da Cova da Beira, EPE",
         "object": "Cianocobalamina + Piridoxina + Tiamina Sol inj Fr 3 ml IM"
       },
       {
@@ -498,7 +606,7 @@
         "procedureType": "Ajuste direto simplificado",
         "valueEUR": 4.53,
         "otherPartyNif": "506361659",
-        "otherPartyName": "Centro Hospitalar Cova da Beira, EPE",
+        "otherPartyName": "Unidade Local de Saúde da Cova da Beira, EPE",
         "object": "fluCLOXACILina 250 mg/5 ml Po susp oral Fr 100 ml"
       },
       {
@@ -506,7 +614,7 @@
         "procedureType": "Ajuste direto simplificado",
         "valueEUR": 4.35,
         "otherPartyNif": "506361659",
-        "otherPartyName": "Centro Hospitalar Cova da Beira, EPE",
+        "otherPartyName": "Unidade Local de Saúde da Cova da Beira, EPE",
         "object": "Acido acetilsalicilico 500 mg Comp"
       },
       {
@@ -514,7 +622,7 @@
         "procedureType": "Ajuste direto simplificado",
         "valueEUR": 4.35,
         "otherPartyNif": "506361659",
-        "otherPartyName": "Centro Hospitalar Cova da Beira, EPE",
+        "otherPartyName": "Unidade Local de Saúde da Cova da Beira, EPE",
         "object": "Acido acetilsalicilico 500 mg Comp"
       },
       {
@@ -522,7 +630,7 @@
         "procedureType": "Ajuste direto simplificado",
         "valueEUR": 4.35,
         "otherPartyNif": "506361659",
-        "otherPartyName": "Centro Hospitalar Cova da Beira, EPE",
+        "otherPartyName": "Unidade Local de Saúde da Cova da Beira, EPE",
         "object": "Acido acetilsalicilico 500 mg Comp"
       },
       {
@@ -530,7 +638,7 @@
         "procedureType": "Ajuste direto simplificado",
         "valueEUR": 4.34,
         "otherPartyNif": "506361659",
-        "otherPartyName": "Centro Hospitalar Cova da Beira, EPE",
+        "otherPartyName": "Unidade Local de Saúde da Cova da Beira, EPE",
         "object": "Paracetamol 1000 mg Sup"
       },
       {
@@ -538,7 +646,7 @@
         "procedureType": "Ajuste direto simplificado",
         "valueEUR": 3.82,
         "otherPartyNif": "506361659",
-        "otherPartyName": "Centro Hospitalar Cova da Beira, EPE",
+        "otherPartyName": "Unidade Local de Saúde da Cova da Beira, EPE",
         "object": "Paracetamol 500 mg Sup"
       },
       {
@@ -546,7 +654,7 @@
         "procedureType": "Ajuste direto simplificado",
         "valueEUR": 3.82,
         "otherPartyNif": "506361659",
-        "otherPartyName": "Centro Hospitalar Cova da Beira, EPE",
+        "otherPartyName": "Unidade Local de Saúde da Cova da Beira, EPE",
         "object": "Paracetamol 500 mg Sup"
       },
       {
@@ -554,7 +662,7 @@
         "procedureType": "Ajuste direto simplificado",
         "valueEUR": 3.65,
         "otherPartyNif": "506361659",
-        "otherPartyName": "Centro Hospitalar Cova da Beira, EPE",
+        "otherPartyName": "Unidade Local de Saúde da Cova da Beira, EPE",
         "object": "Iodopovidona 100 mg/ml Sol garg Fr 125 ml"
       },
       {
@@ -562,7 +670,7 @@
         "procedureType": "Ajuste direto simplificado",
         "valueEUR": 3.63,
         "otherPartyNif": "506361659",
-        "otherPartyName": "Centro Hospitalar Cova da Beira, EPE",
+        "otherPartyName": "Unidade Local de Saúde da Cova da Beira, EPE",
         "object": "Fluticasona 50 µg/dose Susp pulv nas Fr 120 dose(s)"
       },
       {
@@ -570,7 +678,7 @@
         "procedureType": "Ajuste direto simplificado",
         "valueEUR": 3.54,
         "otherPartyNif": "506361659",
-        "otherPartyName": "Centro Hospitalar Cova da Beira, EPE",
+        "otherPartyName": "Unidade Local de Saúde da Cova da Beira, EPE",
         "object": "Paracetamol 75 mg Sup"
       },
       {
@@ -578,7 +686,7 @@
         "procedureType": "Ajuste direto simplificado",
         "valueEUR": 3.54,
         "otherPartyNif": "506361659",
-        "otherPartyName": "Centro Hospitalar Cova da Beira, EPE",
+        "otherPartyName": "Unidade Local de Saúde da Cova da Beira, EPE",
         "object": "Paracetamol 75 mg Sup"
       },
       {
@@ -586,7 +694,7 @@
         "procedureType": "Ajuste direto simplificado",
         "valueEUR": 2.73,
         "otherPartyNif": "506361659",
-        "otherPartyName": "Centro Hospitalar Cova da Beira, EPE",
+        "otherPartyName": "Unidade Local de Saúde da Cova da Beira, EPE",
         "object": "Clindamicina 150 mg Caps"
       },
       {
@@ -594,7 +702,7 @@
         "procedureType": "Ajuste direto simplificado",
         "valueEUR": 1.64,
         "otherPartyNif": "506361659",
-        "otherPartyName": "Centro Hospitalar Cova da Beira, EPE",
+        "otherPartyName": "Unidade Local de Saúde da Cova da Beira, EPE",
         "object": "metFORMINA 850 mg Comp"
       }
     ],
@@ -607,7 +715,7 @@
         "valueEUR": 680000,
         "discountPct": 0,
         "otherPartyNif": "600087581",
-        "otherPartyName": "LM - Laboratório Nacional do Medicamento",
+        "otherPartyName": "LABORATÓRIO NACIONAL DO MEDICAMENTO",
         "object": "4952100792 - LM - 047/2022 - Aquisição de medicamentos sujeitos a receita médica, medicamentos não sujeitos a receita médica, suplementos al"
       },
       {
@@ -617,7 +725,7 @@
         "valueEUR": 0,
         "discountPct": 1,
         "otherPartyNif": "500900469",
-        "otherPartyName": "Serviço de Utilização Comum dos Hospitais",
+        "otherPartyName": "Serviço de Utilização Comum dos Hospitais - SUCH",
         "object": "CLPQ APOIO OPERACIONAL NO ÂMBITO DOS SERVIÇOS LOGÍSTICOS E DE DISTRIBUIÇÃO DA VACINA PARA A COVID 19 ENQUANTO PRESTAÇÃO COMPLEMENTAR À ATIVI"
       },
       {
@@ -627,7 +735,7 @@
         "valueEUR": 0,
         "discountPct": 1,
         "otherPartyNif": "500900469",
-        "otherPartyName": "Serviço de Utilização Comum dos Hospitais",
+        "otherPartyName": "Serviço de Utilização Comum dos Hospitais - SUCH",
         "object": "CLPQ APOIO OPERACIONAL NO ÂMBITO DOS SERVIÇOS LOGÍSTICOS E DE DISTRIBUIÇÃO DA VACINA PARA A COVID 19 ENQUANTO PRESTAÇÃO COMPLEMENTAR À ATIVI"
       },
       {
@@ -637,7 +745,7 @@
         "valueEUR": 0,
         "discountPct": 1,
         "otherPartyNif": "500900469",
-        "otherPartyName": "Serviço de Utilização Comum dos Hospitais",
+        "otherPartyName": "Serviço de Utilização Comum dos Hospitais - SUCH",
         "object": "CLPQ APOIO OPERACIONAL NO ÂMBITO DOS SERVIÇOS LOGÍSTICOS E DE DISTRIBUIÇÃO DA VACINA PARA A COVID 19 ENQUANTO PRESTAÇÃO COMPLEMENTAR À ATIVI"
       },
       {
@@ -647,7 +755,7 @@
         "valueEUR": 0,
         "discountPct": 1,
         "otherPartyNif": "500900469",
-        "otherPartyName": "Serviço de Utilização Comum dos Hospitais",
+        "otherPartyName": "Serviço de Utilização Comum dos Hospitais - SUCH",
         "object": "CLPQ APOIO OPERACIONAL NO ÂMBITO DOS SERVIÇOS LOGÍSTICOS E DE DISTRIBUIÇÃO DA VACINA PARA A COVID 19 ENQUANTO PRESTAÇÃO COMPLEMENTAR À ATIVI"
       }
     ],
@@ -676,48 +784,54 @@
         0
       ]
     },
-    "distinctBuyers": 7,
+    "distinctBuyers": 8,
     "distinctSuppliers": 0,
     "topBuyers": [
       {
         "nif": "600087581",
-        "name": "LM - Laboratório Nacional do Medicamento",
-        "count": 4,
-        "valueEUR": 8029500
+        "name": "LABORATÓRIO NACIONAL DO MEDICAMENTO",
+        "count": 5,
+        "valueEUR": 8103500
+      },
+      {
+        "nif": "600012662",
+        "name": "Superintendência do Material - Direção de Infraestruturas",
+        "count": 1,
+        "valueEUR": 100000
       },
       {
         "nif": "510103448",
-        "name": "Centro Hospitalar e Universitário de Coimbra, E. P. E.",
-        "count": 2,
-        "valueEUR": 60756.34
+        "name": "CENTRO HOSPITALAR E UNIVERSITÁRIO DE COIMBRA, EPE",
+        "count": 3,
+        "valueEUR": 67049.1
       },
       {
         "nif": "506361470",
         "name": "Unidade Local de Saúde de Almada-Seixal, EPE",
-        "count": 18,
-        "valueEUR": 33655
+        "count": 27,
+        "valueEUR": 40020.3
       },
       {
         "nif": "508080142",
-        "name": "Centro Hospitalar Universitário Lisboa Central, E. P. E.",
+        "name": "Unidade Local de Saúde de São José, EPE",
         "count": 3,
         "valueEUR": 18496.63
       },
       {
         "nif": "506361438",
-        "name": "Instituto Português de Oncologia de Coimbra Francisco Gentil, E. P. E.",
+        "name": "Instit. Port. Oncologia Coimbra Francisco Gentil",
         "count": 2,
         "valueEUR": 3502.5
       },
       {
         "nif": "506361659",
-        "name": "Centro Hospitalar Cova da Beira, EPE",
+        "name": "Unidade Local de Saúde da Cova da Beira, EPE",
         "count": 21,
         "valueEUR": 111.07
       },
       {
         "nif": "509309844",
-        "name": "Unidade Local de Saúde de Castelo Branco, E. P. E.",
+        "name": "Unidade Local de Saúde de Castelo Branco, EPE",
         "count": 1,
         "valueEUR": 21.26
       }

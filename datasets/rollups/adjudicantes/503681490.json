@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
   "nif": "503681490",
-  "name": "Entidade Reguladora dos Serviços Energético (ERSE)",
+  "name": "Entidade Reguladora dos Serviços Energéticos",
   "lifetime": {
-    "buyerCount": 597,
-    "buyerTotalEUR": 18394496.61
+    "buyerCount": 617,
+    "buyerTotalEUR": 19386430.58
   },
   "tracked": {
-    "contractCount": 47,
-    "totalValueEUR": 1718757.56,
+    "contractCount": 51,
+    "totalValueEUR": 2321450.71,
     "perYear": [
       [
         2012,
@@ -17,8 +17,8 @@
       ],
       [
         2013,
-        5,
-        265823.37
+        6,
+        337823.37
       ],
       [
         2014,
@@ -62,8 +62,8 @@
       ],
       [
         2022,
-        2,
-        98000
+        3,
+        425000
       ],
       [
         2023,
@@ -79,67 +79,17 @@
         2025,
         3,
         119850
+      ],
+      [
+        2026,
+        2,
+        203693.15
       ]
     ],
     "companies": [
       {
-        "nif": "503454109",
-        "name": "Ageas Portugal, Companhia de Seguros, SA",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 488,
-            "name": "Rui Sérgio dos Santos Fernandes"
-          },
-          {
-            "holderId": 2175,
-            "name": "Ricardo Filipe dos Santos Gaspar"
-          },
-          {
-            "holderId": 7504,
-            "name": "Filipe António Osório de Almeida Pontes"
-          }
-        ],
-        "contractCount": 4,
-        "totalValueEUR": 267755.43
-      },
-      {
-        "nif": "500940231",
-        "name": "GENERALI, Seguros, S.A.",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 2175,
-            "name": "Ricardo Filipe dos Santos Gaspar"
-          },
-          {
-            "holderId": 5960,
-            "name": "Gonçalo Nuno Marques Nunes Camacho"
-          },
-          {
-            "holderId": 9728,
-            "name": "António João Viegas de Sousa"
-          }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 218361.78
-      },
-      {
-        "nif": "504615947",
-        "name": "MEO - Serviços de Comunicações e Multimédia, S.A.",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 5296,
-            "name": "Carlos Manuel Guimarães Oliveira Pinto"
-          }
-        ],
-        "contractCount": 5,
-        "totalValueEUR": 211901.06
-      },
-      {
         "nif": "500918880",
-        "name": "Fidelidade Companhia de Seguros, S.A.",
+        "name": "Companhia de Seguros Fidelidade SA",
         "tier": "B",
         "politicians": [
           {
@@ -175,8 +125,63 @@
             "name": "Sérgio Barbas Afonso"
           }
         ],
-        "contractCount": 1,
-        "totalValueEUR": 210350.29
+        "contractCount": 2,
+        "totalValueEUR": 537350.29
+      },
+      {
+        "nif": "500940231",
+        "name": "GENERALI SEGUROS, SA",
+        "tier": "C",
+        "politicians": [
+          {
+            "holderId": 2175,
+            "name": "Ricardo Filipe dos Santos Gaspar"
+          },
+          {
+            "holderId": 5960,
+            "name": "Gonçalo Nuno Marques Nunes Camacho"
+          },
+          {
+            "holderId": 9728,
+            "name": "António João Viegas de Sousa"
+          }
+        ],
+        "contractCount": 3,
+        "totalValueEUR": 404654.93
+      },
+      {
+        "nif": "503454109",
+        "name": "AGEAS PORTUGAL - COMPANHIA DE SEGUROS, S.A.",
+        "tier": "C",
+        "politicians": [
+          {
+            "holderId": 488,
+            "name": "Rui Sérgio dos Santos Fernandes"
+          },
+          {
+            "holderId": 2175,
+            "name": "Ricardo Filipe dos Santos Gaspar"
+          },
+          {
+            "holderId": 7504,
+            "name": "Filipe António Osório de Almeida Pontes"
+          }
+        ],
+        "contractCount": 4,
+        "totalValueEUR": 267755.43
+      },
+      {
+        "nif": "504615947",
+        "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
+        "tier": "C",
+        "politicians": [
+          {
+            "holderId": 5296,
+            "name": "Carlos Manuel Guimarães Oliveira Pinto"
+          }
+        ],
+        "contractCount": 5,
+        "totalValueEUR": 211901.06
       },
       {
         "nif": "502586745",
@@ -190,6 +195,19 @@
         ],
         "contractCount": 4,
         "totalValueEUR": 203656
+      },
+      {
+        "nif": "506694615",
+        "name": "Devscope, S.A.",
+        "tier": "B",
+        "politicians": [
+          {
+            "holderId": 9886,
+            "name": "Carlos Nuno Alves de Oliveira"
+          }
+        ],
+        "contractCount": 6,
+        "totalValueEUR": 134135
       },
       {
         "nif": "500225680",
@@ -207,6 +225,10 @@
           {
             "holderId": 5950,
             "name": "Marisa Isabel dos Santos Matias"
+          },
+          {
+            "holderId": 6714,
+            "name": "Isabel Maria Estrada Carvalhais"
           },
           {
             "holderId": 7292,
@@ -229,21 +251,21 @@
         "totalValueEUR": 124704.07
       },
       {
-        "nif": "506694615",
-        "name": "Devscope, S.A.",
-        "tier": "B",
+        "nif": "502829257",
+        "name": "Capgemini  Portugal - Serviços de Consultoria e Informático, S.A.",
+        "tier": "C",
         "politicians": [
           {
-            "holderId": 9886,
-            "name": "Carlos Nuno Alves de Oliveira"
+            "holderId": 12568,
+            "name": "José Miguel Guedes Ribeiro"
           }
         ],
-        "contractCount": 5,
-        "totalValueEUR": 116735
+        "contractCount": 1,
+        "totalValueEUR": 72000
       },
       {
         "nif": "504193279",
-        "name": "PricewaterhouseCoopers/ AG - Assessoria de Gestão, Lda",
+        "name": "PricewaterhouseCoopers - Assessoria de Gestão, Lda.",
         "tier": "A",
         "politicians": [
           {
@@ -281,7 +303,7 @@
       },
       {
         "nif": "501559094",
-        "name": "UNL - Faculdade de Ciências e Tecnologia",
+        "name": "Universidade Nova de Lisboa - Reitoria",
         "tier": "B",
         "politicians": [
           {
@@ -293,8 +315,20 @@
             "name": "Maria Lúcia da Conceição Abrantes Amaral"
           },
           {
+            "holderId": 2089,
+            "name": "António Carlos Bárbara Grilo"
+          },
+          {
             "holderId": 2706,
             "name": "Sónia Manuela de Castro Félix Regula"
+          },
+          {
+            "holderId": 3202,
+            "name": "Ana Paula Pereira Cosme Franco Barata Salgueiro"
+          },
+          {
+            "holderId": 3203,
+            "name": "Maria de Fátima Pereira Ruivo Duarte Coelho"
           },
           {
             "holderId": 4829,
@@ -572,6 +606,18 @@
           {
             "holderId": 11913,
             "name": "Blandina Maria da Silva Soares"
+          },
+          {
+            "holderId": 12090,
+            "name": "Margarida Isabel Mano Tavares Simões Lopes"
+          },
+          {
+            "holderId": 12375,
+            "name": "Maria Paula Bonifácio Ribeiro de Faria"
+          },
+          {
+            "holderId": 12423,
+            "name": "Mariana Sacadura Cabral de Sousa e Alvim"
           }
         ],
         "contractCount": 2,
@@ -592,7 +638,7 @@
       },
       {
         "nif": "502618418",
-        "name": "Faculdade de Ciências da Universidade de Lisboa",
+        "name": "Faculdade de Ciências (FCULisboa)",
         "tier": "C",
         "politicians": [
           {
@@ -605,7 +651,7 @@
       },
       {
         "nif": "503227382",
-        "name": "IDEFE SA",
+        "name": "IDEFE - INSTITUTO PARA O DESENVOLVIMENTO E ESTUDOS ECONÓMICOS, FINANCEIROS E EMPRESARIAIS, S.A.",
         "tier": "C",
         "politicians": [
           {
@@ -627,6 +673,10 @@
           {
             "holderId": 7593,
             "name": "Miguel Pedro Brito St. Aubyn"
+          },
+          {
+            "holderId": 12531,
+            "name": "Mário Fernando Maciel Caldeira"
           }
         ],
         "contractCount": 2,
@@ -634,7 +684,7 @@
       },
       {
         "nif": "501804625",
-        "name": "ADIST",
+        "name": "Associação para o Desenvolvimento do Instituto Superior Técnico",
         "tier": "C",
         "politicians": [
           {
@@ -651,7 +701,7 @@
       },
       {
         "nif": "504992392",
-        "name": "Instituto de Direito do Trabalho - IDT",
+        "name": "Instituto de Direito do Trabalho",
         "tier": "C",
         "politicians": [
           {
@@ -664,7 +714,7 @@
       },
       {
         "nif": "503935107",
-        "name": "Lusa - Agência de Notícias de Portugal, SA",
+        "name": "LUSA - Agência de Notícias de Portugal S.A.",
         "tier": "B",
         "politicians": [
           {
@@ -690,7 +740,7 @@
       },
       {
         "nif": "506512495",
-        "name": "Instituto de Ciências Jurídico-Políticas FDUL",
+        "name": "Instituto de Ciências Juridico-Políticas",
         "tier": "C",
         "politicians": [
           {
@@ -719,7 +769,7 @@
       },
       {
         "nif": "504000837",
-        "name": "Nova Forum - Inst.Form.Exec.Univ.Nova de Lisboa",
+        "name": "Nova Forum - Instituto de Formação de Executivos da Universidade Nova de Lisboa",
         "tier": "C",
         "politicians": [
           {
@@ -765,7 +815,7 @@
       },
       {
         "nif": "500960046",
-        "name": "Caixa Geral de Depositos S.A",
+        "name": "Caixa Geral de Depósitos",
         "tier": "B",
         "politicians": [
           {

@@ -8,12 +8,12 @@
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 2,
-    "supplierCount": 2,
-    "supplierTotalEUR": 34000,
+    "totalContracts": 5,
+    "supplierCount": 5,
+    "supplierTotalEUR": 98500,
     "buyerCount": 0,
     "buyerTotalEUR": 0
   },
@@ -30,15 +30,15 @@
       ],
       "ongoing": true,
       "exposure": {
-        "contractCount": 2,
-        "totalValueEUR": 34000,
-        "ajusteDiretoCount": 2,
-        "ajusteDiretoValueEUR": 34000,
-        "distinctBuyers": 1,
+        "contractCount": 5,
+        "totalValueEUR": 98500,
+        "ajusteDiretoCount": 4,
+        "ajusteDiretoValueEUR": 69000,
+        "distinctBuyers": 3,
         "firstYear": 2022,
-        "lastYear": 2023,
-        "duringLinkCount": 1,
-        "duringLinkValueEUR": 25000
+        "lastYear": 2026,
+        "duringLinkCount": 4,
+        "duringLinkValueEUR": 89500
       }
     },
     {
@@ -53,13 +53,13 @@
       ],
       "ongoing": false,
       "exposure": {
-        "contractCount": 2,
-        "totalValueEUR": 34000,
-        "ajusteDiretoCount": 2,
-        "ajusteDiretoValueEUR": 34000,
-        "distinctBuyers": 1,
+        "contractCount": 5,
+        "totalValueEUR": 98500,
+        "ajusteDiretoCount": 4,
+        "ajusteDiretoValueEUR": 69000,
+        "distinctBuyers": 3,
         "firstYear": 2022,
-        "lastYear": 2023,
+        "lastYear": 2026,
         "duringLinkCount": 2,
         "duringLinkValueEUR": 34000
       }
@@ -90,15 +90,40 @@
           "valueEUR": 0
         },
         "competitorCount": 2
+      },
+      {
+        "year": 2026,
+        "supplier": {
+          "count": 3,
+          "valueEUR": 64500
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 1
       }
     ],
     "byProcedureType": {
       "Ajuste Direto Regime Geral": {
-        "count": 2,
-        "valueEUR": 34000
+        "count": 4,
+        "valueEUR": 69000
+      },
+      "Consulta Prévia": {
+        "count": 1,
+        "valueEUR": 29500
       }
     },
     "supplierTop": [
+      {
+        "id": 15788733,
+        "date": "2026-09-21",
+        "procedureType": "Consulta Prévia",
+        "valueEUR": 29500,
+        "otherPartyNif": "501668454",
+        "otherPartyName": "AIDA Assoc Industrial Distrito de Aveiro",
+        "object": "Prestação de serviços de publicações em jornal regional e nacional para divulgação do projeto ECOSYSTEM QUALIFY 5.0 identificado com o nº 17"
+      },
       {
         "id": 10322870,
         "date": "2023-10-06",
@@ -107,6 +132,24 @@
         "otherPartyNif": "671001310",
         "otherPartyName": "Secretaria Regional das Finanças",
         "object": "Aquisição de Serviços de Publicidade Institucional no Jornal Económico"
+      },
+      {
+        "id": 15950737,
+        "date": "2026-11-17",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 24000,
+        "otherPartyNif": "508840309",
+        "otherPartyName": "CAAD - Centro de Arbitragem Administrativa",
+        "object": "Prestação de serviços de Media e Divulgação no âmbito da realização da Conferência anual do CAAD"
+      },
+      {
+        "id": 15956035,
+        "date": "2026-11-17",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 11000,
+        "otherPartyNif": "508840309",
+        "otherPartyName": "CAAD - Centro de Arbitragem Administrativa",
+        "object": "Prestação de serviços para a organização da Conferência anual do CAAD"
       },
       {
         "id": 9487000,
@@ -129,6 +172,15 @@
         "otherPartyNif": "501668454",
         "otherPartyName": "AIDA Assoc Industrial Distrito de Aveiro",
         "object": "Consulta prévia por lotes para aquisição de serviços de publicidade - Projeto ADE - Aveiro Disgital Export"
+      },
+      {
+        "id": 15788645,
+        "date": "2026-09-21",
+        "procedureType": "Consulta Prévia",
+        "valueEUR": 15000,
+        "otherPartyNif": "501668454",
+        "otherPartyName": "AIDA Assoc Industrial Distrito de Aveiro",
+        "object": "Prestação de serviços de publicações em jornal regional e nacional para divulgação do projeto ECOSYSTEM QUALIFY 5.0 identificado com o nº 17"
       },
       {
         "id": 9894839,
@@ -156,14 +208,26 @@
       "withAnuncioCount": 0,
       "meanDiscountPct": null
     },
-    "distinctBuyers": 1,
+    "distinctBuyers": 3,
     "distinctSuppliers": 0,
     "topBuyers": [
+      {
+        "nif": "508840309",
+        "name": "CAAD - Centro de Arbitragem Administrativa",
+        "count": 2,
+        "valueEUR": 35000
+      },
       {
         "nif": "671001310",
         "name": "Secretaria Regional das Finanças",
         "count": 2,
         "valueEUR": 34000
+      },
+      {
+        "nif": "501668454",
+        "name": "AIDA Assoc Industrial Distrito de Aveiro",
+        "count": 1,
+        "valueEUR": 29500
       }
     ],
     "topSuppliers": []

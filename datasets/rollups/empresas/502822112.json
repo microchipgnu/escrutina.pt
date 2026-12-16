@@ -1,0 +1,160 @@
+{
+  "schemaVersion": 1,
+  "nif": "502822112",
+  "canonicalName": "Cateringpor - Catering de Portugal, S.A.",
+  "declaredNames": [
+    "Cateringpor"
+  ],
+  "country": {
+    "name": "Portugal",
+    "code": "PRT"
+  },
+  "lifetime": {
+    "totalContracts": 4,
+    "supplierCount": 4,
+    "supplierTotalEUR": 293797.75,
+    "buyerCount": 0,
+    "buyerTotalEUR": 0
+  },
+  "politicians": [
+    {
+      "holderId": 1901,
+      "name": "Joana Morgado Gonzalez Dias Vilela da Silva",
+      "tier": "B",
+      "kinds": [
+        "activity"
+      ],
+      "roles": [
+        "Diretora Geral"
+      ],
+      "ongoing": true,
+      "exposure": {
+        "contractCount": 2,
+        "totalValueEUR": 193276.02,
+        "ajusteDiretoCount": 0,
+        "ajusteDiretoValueEUR": 0,
+        "distinctBuyers": 1,
+        "firstYear": 2023,
+        "lastYear": 2025,
+        "duringLinkCount": 0,
+        "duringLinkValueEUR": 0
+      }
+    }
+  ],
+  "activity": {
+    "perYear": [
+      {
+        "year": 2012,
+        "supplier": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 1
+      },
+      {
+        "year": 2023,
+        "supplier": {
+          "count": 1,
+          "valueEUR": 80909
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
+      },
+      {
+        "year": 2025,
+        "supplier": {
+          "count": 1,
+          "valueEUR": 112367.02
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
+      }
+    ],
+    "byProcedureType": {
+      "Concurso público": {
+        "count": 2,
+        "valueEUR": 193276.02
+      }
+    },
+    "supplierTop": [
+      {
+        "id": 12170251,
+        "date": "2025-12-19",
+        "procedureType": "Concurso público",
+        "valueEUR": 112367.02,
+        "discountPct": 0,
+        "otherPartyNif": "600010686",
+        "otherPartyName": "Estado Maior da Força Aérea",
+        "object": "CONCURSO PÚBLICO PARA A AQUISIÇÃO DE REFEIÇÕES CONFECIONADAS (CATERING) PARA UM PERÍODO DE 24 (VINTE E QUATRO) MESES"
+      },
+      {
+        "id": 10470492,
+        "date": "2023-09-11",
+        "procedureType": "Concurso público",
+        "valueEUR": 80909,
+        "discountPct": 0,
+        "otherPartyNif": "600010686",
+        "otherPartyName": "Estado Maior da Força Aérea",
+        "object": "FAP CP DAT/RMI 5023006635 - Fornecimento de refeições confecionadas Catering) para consumo nas Aeronaves da Força Aérea Portuguesa para um p"
+      }
+    ],
+    "buyerTop": [],
+    "competitorTop": [
+      {
+        "id": 635546,
+        "date": "2012-02-09",
+        "procedureType": "Concurso público",
+        "valueEUR": 70000,
+        "otherPartyNif": "600010686",
+        "otherPartyName": "Estado Maior da Força Aérea",
+        "object": "AP CP 5011032373 - Fornecimento de Serviços de Catering de Aviação para o ano de 2012"
+      }
+    ],
+    "supplierNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "buyerNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "amendments": {
+      "amendedContractCount": 0,
+      "amendmentDeltaEUR": 0
+    },
+    "discounts": {
+      "withAnuncioCount": 2,
+      "meanDiscountPct": 0,
+      "histogram": [
+        0,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "distinctBuyers": 1,
+    "distinctSuppliers": 0,
+    "topBuyers": [
+      {
+        "nif": "600010686",
+        "name": "Estado Maior da Força Aérea",
+        "count": 2,
+        "valueEUR": 193276.02
+      }
+    ],
+    "topSuppliers": []
+  }
+}

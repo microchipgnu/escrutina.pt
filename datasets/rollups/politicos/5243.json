@@ -5,6 +5,15 @@
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-5243/declaracoes",
   "offices": [
     {
+      "role": "Secretário Nacional",
+      "entity": "Partido Socialista",
+      "board": "Secretariado Nacional",
+      "startDate": "2026-04-18T23:00:00.000Z",
+      "endDate": null,
+      "natureTypeLabel": "Inicial",
+      "year": 2026
+    },
+    {
       "role": "Deputado",
       "entity": "Assembleia da República",
       "board": "Assembleia da República",
@@ -32,8 +41,8 @@
       "year": 2024
     }
   ],
-  "declarationCount": 3,
-  "mostRecentDeclarationId": 6913,
+  "declarationCount": 4,
+  "mostRecentDeclarationId": 14732,
   "parliamentary": {
     "matched": true,
     "ambiguous": false,
@@ -52,10 +61,35 @@
   },
   "companies": [
     {
+      "nif": "501312188",
+      "displayName": "Partido Socialista",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 14732,
+          "ongoing": true,
+          "declaredRole": "Assessor",
+          "declaredStartDate": "2025-08-31T23:00:00Z",
+          "declarationYear": 2026
+        }
+      ],
+      "tier": "C",
+      "exposure": null
+    },
+    {
       "nif": "600054128",
       "displayName": "Assembleia da Republica",
       "canonicalName": "Assembleia da República",
       "links": [
+        {
+          "kind": "activity",
+          "declarationId": 14732,
+          "ongoing": false,
+          "declaredRole": "Deputado",
+          "declaredStartDate": "2022-03-28T23:00:00Z",
+          "declaredEndDate": "2025-06-02T18:08:00Z",
+          "declarationYear": 2026
+        },
         {
           "kind": "activity",
           "declarationId": 6913,
@@ -91,6 +125,15 @@
       "displayName": "Assembleia Legislativa dos Açores",
       "canonicalName": "Assembleia Legislativa da Região Autónoma dos Açores",
       "links": [
+        {
+          "kind": "activity",
+          "declarationId": 14732,
+          "ongoing": false,
+          "declaredRole": "Deputado",
+          "declaredStartDate": "2020-11-25T00:00:00Z",
+          "declaredEndDate": "2022-03-27T23:00:00Z",
+          "declarationYear": 2026
+        },
         {
           "kind": "activity",
           "declarationId": 6913,
@@ -129,6 +172,23 @@
       "links": [
         {
           "kind": "activity",
+          "declarationId": 14732,
+          "ongoing": false,
+          "declaredRole": "Inspetor",
+          "declaredStartDate": "2025-06-03T18:12:00Z",
+          "declaredEndDate": "2025-08-30T23:00:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "activity",
+          "declarationId": 14732,
+          "ongoing": true,
+          "declaredRole": "Inspetor em situação de pré reforma",
+          "declaredStartDate": "2025-08-31T23:00:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "activity",
           "declarationId": 6913,
           "ongoing": true,
           "declaredRole": "Inspetor",
@@ -142,7 +202,7 @@
   ],
   "selfContracting": null,
   "totals": {
-    "linkedCompanies": 3,
+    "linkedCompanies": 4,
     "companiesWithContracts": 0,
     "totalExposureEUR": 0
   }

@@ -8,14 +8,14 @@
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 114,
-    "supplierCount": 9,
-    "supplierTotalEUR": 1200376.49,
-    "buyerCount": 105,
-    "buyerTotalEUR": 14928567.33
+    "totalContracts": 129,
+    "supplierCount": 10,
+    "supplierTotalEUR": 1223745.49,
+    "buyerCount": 119,
+    "buyerTotalEUR": 15799272.96
   },
   "politicians": [
     {
@@ -30,15 +30,15 @@
       ],
       "ongoing": true,
       "exposure": {
-        "contractCount": 9,
-        "totalValueEUR": 1200376.49,
-        "ajusteDiretoCount": 3,
-        "ajusteDiretoValueEUR": 73047.97,
-        "distinctBuyers": 4,
+        "contractCount": 10,
+        "totalValueEUR": 1223745.49,
+        "ajusteDiretoCount": 4,
+        "ajusteDiretoValueEUR": 96416.97,
+        "distinctBuyers": 5,
         "firstYear": 2015,
-        "lastYear": 2021,
-        "duringLinkCount": 0,
-        "duringLinkValueEUR": 0
+        "lastYear": 2026,
+        "duringLinkCount": 1,
+        "duringLinkValueEUR": 23369
       }
     },
     {
@@ -53,13 +53,13 @@
       ],
       "ongoing": false,
       "exposure": {
-        "contractCount": 9,
-        "totalValueEUR": 1200376.49,
-        "ajusteDiretoCount": 3,
-        "ajusteDiretoValueEUR": 73047.97,
-        "distinctBuyers": 4,
+        "contractCount": 10,
+        "totalValueEUR": 1223745.49,
+        "ajusteDiretoCount": 4,
+        "ajusteDiretoValueEUR": 96416.97,
+        "distinctBuyers": 5,
         "firstYear": 2015,
-        "lastYear": 2021,
+        "lastYear": 2026,
         "duringLinkCount": 0,
         "duringLinkValueEUR": 0
       }
@@ -238,12 +238,12 @@
       {
         "year": 2026,
         "supplier": {
-          "count": 0,
-          "valueEUR": 0
+          "count": 1,
+          "valueEUR": 23369
         },
         "buyer": {
-          "count": 14,
-          "valueEUR": 2675063.93
+          "count": 21,
+          "valueEUR": 2906513.93
         },
         "competitorCount": 0
       }
@@ -254,8 +254,8 @@
         "valueEUR": 1086528.52
       },
       "Ajuste Direto Regime Geral": {
-        "count": 3,
-        "valueEUR": 73047.97
+        "count": 4,
+        "valueEUR": 96416.97
       },
       "Consulta Prévia": {
         "count": 2,
@@ -270,7 +270,7 @@
         "valueEUR": 349943.12,
         "discountPct": 0.09,
         "otherPartyNif": "502657456",
-        "otherPartyName": "Faculdade de Letras da Universidade de Lisboa",
+        "otherPartyName": "FACULDADE DE LETRAS DA UNIVERSIDADE DE LISBOA",
         "object": "Fornecimento de recursos científicos: conjuntos de dados e ferramentas de processamento"
       },
       {
@@ -280,7 +280,7 @@
         "valueEUR": 348780.49,
         "discountPct": 0,
         "otherPartyNif": "502618418",
-        "otherPartyName": "Faculdade Ciências Universidade Lisboa",
+        "otherPartyName": "Faculdade de Ciências (FCULisboa)",
         "object": "Aquisição de recursos científicos"
       },
       {
@@ -322,6 +322,15 @@
         "otherPartyNif": "501201920",
         "otherPartyName": "Universidade de Évora",
         "object": "Aquisição de serviços para o Desenvolvimento do Ecossistema Regional no âmbito do Empreendedorismo, Inovação e Saúde Digital"
+      },
+      {
+        "id": 15466397,
+        "date": "2026-04-23",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 23369,
+        "otherPartyNif": "508085888",
+        "otherPartyName": "Unidade Local de Saúde do Alentejo Central, EPE",
+        "object": "Aquisição de Plano Logístico para o Programa PADIS Alentejo Central 2026"
       },
       {
         "id": 1496442,
@@ -378,8 +387,8 @@
         "procedureType": "Concurso público",
         "valueEUR": 2168797.9,
         "discountPct": 0.0142,
-        "otherPartyNif": "500058806",
-        "otherPartyName": "Cari Construtores, S.A.",
+        "otherPartyNif": "501489126",
+        "otherPartyName": "Domingos da Silva Teixeira SA",
         "object": "Empreitada de Ampliação das Instalações do Parque do Alentejo de Ciência e Tecnologia em Évora - Edifício Infante Dom Henrique (Zona Beta)"
       },
       {
@@ -387,6 +396,7 @@
         "date": "2026-03-24",
         "procedureType": "Concurso público",
         "valueEUR": 1793710.3,
+        "valueAmendedEUR": 1793710.3,
         "discountPct": 0.0559,
         "otherPartyNif": "501369295",
         "otherPartyName": "c.m.e. - Construção e Manutenção Electromecânica, S.A.",
@@ -397,6 +407,7 @@
         "date": "2026-06-23",
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 498942.63,
+        "valueAmendedEUR": 498942.63,
         "otherPartyNif": "513619518",
         "otherPartyName": "Structime – Engenharia, Lda",
         "object": "«Empreitada de Requalificação dos Espaços para Implantação do “Gaming Hub Évora”, no âmbito do Projeto “eGames Lab” financiado pelo PRR»"
@@ -493,6 +504,7 @@
         "date": "2026-03-09",
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 74884,
+        "valueAmendedEUR": 74884,
         "object": "Solução tecnológica integrada de valências de robótica humanoide, infraestrutura tecnológica de suporte e processamento de operações de simu"
       },
       {
@@ -509,6 +521,7 @@
         "date": "2025-12-05",
         "procedureType": "Consulta prévia ao abrigo do artigo 7º da Lei n.º 30/2021, de 21.05",
         "valueEUR": 74800,
+        "valueAmendedEUR": 74800,
         "otherPartyNif": "517061554",
         "otherPartyName": "AloUniverse, Lda",
         "object": "Desenvolvimento de Plataforma Interativa Multiverso para realização de atividades de apoio à transferência e valorização de conhecimento, at"
@@ -545,9 +558,19 @@
         "date": "2026-02-16",
         "procedureType": "Consulta Prévia",
         "valueEUR": 74300,
+        "valueAmendedEUR": 74300,
         "otherPartyNif": "503314781",
         "otherPartyName": "Romba Morais e Gregório, Publicidade e Serviço, Lda.",
         "object": "Aquisição de equipamentos para o espaço de experiência e apresentação “PacTech”"
+      },
+      {
+        "id": 15634733,
+        "date": "2026-09-14",
+        "procedureType": "Consulta Prévia",
+        "valueEUR": 74300,
+        "otherPartyNif": "513885730",
+        "otherPartyName": "Hora das Palavras",
+        "object": "Aquisição de serviços para estruturação e implementação do Projeto CarbonWise, no âmbito da “Agenda 52 CircularTech\""
       },
       {
         "id": 771801,
@@ -634,6 +657,15 @@
         "object": "Empreitada para fornecimento e execução de pavimento contínuo drenante para uso pedonal/automóvel (a executar no Complexo 3.0)"
       },
       {
+        "id": 15880405,
+        "date": "2026-10-29",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 50150,
+        "otherPartyNif": "514386754",
+        "otherPartyName": "ALÔ COMUNICAÇÃO, LDA",
+        "object": "Fornecimento integral do stand da “Agenda Circulartech” no Smart City Expo World Congress 2026, em Barcelona"
+      },
+      {
         "id": 7784172,
         "date": "2021-05-19",
         "procedureType": "Consulta Prévia",
@@ -695,6 +727,15 @@
         "object": "Aquisição de serviços para ¿Elaboração do Projeto de Ampliação das Instalações do PACT (Zona Beta) ¿ Elaboração do Projeto de Licenciamento "
       },
       {
+        "id": 15984133,
+        "date": "2026-11-18",
+        "procedureType": "Consulta Prévia",
+        "valueEUR": 39500,
+        "otherPartyNif": "504754408",
+        "otherPartyName": "Loja e Livraria do Museu da Marinha",
+        "object": "Aquisição de Serviços para Organização, Produção, Comunicação e Apoio Logístico do Evento “eGAMES HUB BY PACT\""
+      },
+      {
         "id": 9121277,
         "date": "2022-03-09",
         "procedureType": "Consulta Prévia",
@@ -717,6 +758,7 @@
         "date": "2026-06-05",
         "procedureType": "Consulta Prévia",
         "valueEUR": 36500,
+        "valueAmendedEUR": 36500,
         "otherPartyNif": "502642149",
         "otherPartyName": "ÉVORAFIP - ENGENHARIA, COMUNICAÇÃO E CONSULTORIA EMPRESARIAL, LDA",
         "object": "Acompanhamento e Fiscalização dos trabalhos que constituem a “Aquisição e Instalação de Equipamentos para Sistema de Produção de Energia Fot"
@@ -726,7 +768,17 @@
         "date": "2026-07-07",
         "procedureType": "Consulta Prévia",
         "valueEUR": 35946,
+        "valueAmendedEUR": 35946,
         "object": "Aquisição de serviços para o desenvolvimento, instalação e configuração de um Laboratório de formação em Realidade Virtual para a desmontage"
+      },
+      {
+        "id": 15575210,
+        "date": "2026-08-27",
+        "procedureType": "Consulta Prévia",
+        "valueEUR": 34500,
+        "otherPartyNif": "514708387",
+        "otherPartyName": "MIMOLÍMPICO, UNIPESSOAL LDA",
+        "object": "Conceção, desenvolvimento e implementação de plataforma para o desafio “OPEN INNOVATION CALL”, incluindo atribuição de prémios participação,"
       },
       {
         "id": 1921823,
@@ -772,42 +824,6 @@
         "otherPartyNif": "513835733",
         "otherPartyName": "Labirinto Quotidiano, Lda.",
         "object": "Aquisição de serviços para elaboração de plano estratégico incluindo maquetes e normas gráficas"
-      },
-      {
-        "id": 778630,
-        "date": "2012-05-23",
-        "procedureType": "Ajuste Direto Regime Geral",
-        "valueEUR": 30000,
-        "otherPartyNif": "501908366",
-        "otherPartyName": "Risa Consulting, Lda",
-        "object": "Apoio na concepção, elaboração e acompanhamento da candidatura do PCTA ao SRTT"
-      },
-      {
-        "id": 11548228,
-        "date": "2025-06-06",
-        "procedureType": "Consulta Prévia",
-        "valueEUR": 29600,
-        "object": "“Apoio à implementação do projeto"
-      },
-      {
-        "id": 4534596,
-        "date": "2017-10-16",
-        "procedureType": "Ajuste Direto Regime Geral",
-        "valueEUR": 29500,
-        "otherPartyNif": "509519490",
-        "otherPartyName": "GT.XL - Gestão, Estratégia, Inovação e Formação, Lda",
-        "object": "ESTUDO SOBRE O ESTADO DA ARTE DA REDE DE CIÊNCIA E TECNOLOGIA, ESTRATÉGIA DE INTEGRAÇÃO E MOBILIZAÇÃO ALINHADA COM A RIS3, INFRAESTRUTURAS E"
-      },
-      {
-        "id": 11874274,
-        "date": "2025-10-08",
-        "procedureType": "Concurso público",
-        "valueEUR": 26972,
-        "valueAmendedEUR": 26972,
-        "discountPct": 0.7498,
-        "otherPartyNif": "513154990",
-        "otherPartyName": "ConfigBit – Soluções Tecnológicas, Unipessoal Lda",
-        "object": "Aquisição de Equipamentos Informáticos para o “Future Lab”"
       }
     ],
     "competitorTop": [],
@@ -816,8 +832,8 @@
       "valueEUR": 0
     },
     "buyerNotShown": {
-      "count": 62,
-      "valueEUR": 841287.31
+      "count": 69,
+      "valueEUR": 990359.31
     },
     "amendments": {
       "amendedContractCount": 2,
@@ -836,8 +852,8 @@
         0
       ]
     },
-    "distinctBuyers": 4,
-    "distinctSuppliers": 53,
+    "distinctBuyers": 5,
+    "distinctSuppliers": 55,
     "topBuyers": [
       {
         "nif": "501201920",
@@ -847,15 +863,21 @@
       },
       {
         "nif": "502657456",
-        "name": "Faculdade de Letras da Universidade de Lisboa",
+        "name": "FACULDADE DE LETRAS DA UNIVERSIDADE DE LISBOA",
         "count": 1,
         "valueEUR": 349943.12
       },
       {
         "nif": "502618418",
-        "name": "Faculdade Ciências Universidade Lisboa",
+        "name": "Faculdade de Ciências (FCULisboa)",
         "count": 1,
         "valueEUR": 348780.49
+      },
+      {
+        "nif": "508085888",
+        "name": "Unidade Local de Saúde do Alentejo Central, EPE",
+        "count": 1,
+        "valueEUR": 23369
       },
       {
         "nif": "502280298",
@@ -902,6 +924,18 @@
         "valueEUR": 400384.19
       },
       {
+        "nif": "513885730",
+        "name": "Hora das Palavras – Consultores de Comunicação, Lda",
+        "count": 9,
+        "valueEUR": 180700
+      },
+      {
+        "nif": "514386754",
+        "name": "Alô Comunicação, Lda.",
+        "count": 4,
+        "valueEUR": 157790
+      },
+      {
         "nif": "513593713",
         "name": "Forte & Morais - Soluções Integradas Para A Gestão, Lda",
         "count": 5,
@@ -912,18 +946,6 @@
         "name": "LPM Comunicação, SA.",
         "count": 1,
         "valueEUR": 135450
-      },
-      {
-        "nif": "502889497",
-        "name": "Carrilho da Graça, Arquitetos, Lda.",
-        "count": 2,
-        "valueEUR": 124500
-      },
-      {
-        "nif": "505044897",
-        "name": "HIDMA-Hidráulica e Automação, SA.",
-        "count": 1,
-        "valueEUR": 120646.38
       }
     ]
   }

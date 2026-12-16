@@ -7,14 +7,14 @@
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 28,
+    "totalContracts": 31,
     "supplierCount": 8,
     "supplierTotalEUR": 144722.5,
-    "buyerCount": 20,
-    "buyerTotalEUR": 7244975.79
+    "buyerCount": 23,
+    "buyerTotalEUR": 7358986.65
   },
   "politicians": [
     {
@@ -170,8 +170,20 @@
           "valueEUR": 0
         },
         "buyer": {
-          "count": 2,
-          "valueEUR": 2208022.6
+          "count": 4,
+          "valueEUR": 2295449.26
+        },
+        "competitorCount": 0
+      },
+      {
+        "year": 2026,
+        "supplier": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "buyer": {
+          "count": 1,
+          "valueEUR": 26584.2
         },
         "competitorCount": 0
       }
@@ -202,7 +214,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 11010,
         "otherPartyNif": "501442600",
-        "otherPartyName": "Instituto do Emprego e da Formação Profissional, I. P.",
+        "otherPartyName": "Centro de Formação e Reabilitação Profissional de Alcoitão",
         "object": "Cedência de Espaços e Serviços Conexos p/ Formação: Té. Cozinha/Pastelaria EFA NSA 21/2018"
       },
       {
@@ -211,7 +223,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 9200,
         "otherPartyNif": "501442600",
-        "otherPartyName": "Instituto do Emprego e da Formação Profissional, I. P.",
+        "otherPartyName": "Centro de Formação e Reabilitação Profissional de Alcoitão",
         "object": "Cedência de Espaços e Serviços Conexos p/ Formação: Agente de Geriatria EFA B3 8/2018"
       },
       {
@@ -220,7 +232,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 6325,
         "otherPartyNif": "501442600",
-        "otherPartyName": "Instituto do Emprego e da Formação Profissional, I. P.",
+        "otherPartyName": "Centro de Formação e Reabilitação Profissional de Alcoitão",
         "object": "Cedência de Espaços e Serviços Conexos p/ Formação: Téc. Cozinha/Pastelaria EFA NS PRO 1/2017"
       },
       {
@@ -229,7 +241,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 5692.5,
         "otherPartyNif": "501442600",
-        "otherPartyName": "Instituto do Emprego e da Formação Profissional, I. P.",
+        "otherPartyName": "Centro de Formação e Reabilitação Profissional de Alcoitão",
         "object": "Cedência de Espaços e Serviços Conexos p/ Formação: Téc. Cozinha/Pastelaria EFA 1 NS PRO"
       }
     ],
@@ -323,6 +335,24 @@
         "object": "Celebração de contrato de prestação de serviços técnicos especializados em coordenação, realização de supervisão, apoio administrativo, técn"
       },
       {
+        "id": 15464882,
+        "date": "2025-10-10",
+        "procedureType": "Consulta Prévia",
+        "valueEUR": 45948.78,
+        "otherPartyNif": "502897139",
+        "otherPartyName": "Sociedade Comercial Automoveis Reno S.A.",
+        "object": "Aquisição de uma viatura elétrica ligeira de 9 lugares com transformação."
+      },
+      {
+        "id": 15423886,
+        "date": "2025-10-07",
+        "procedureType": "Consulta Prévia",
+        "valueEUR": 41477.88,
+        "otherPartyNif": "507235320",
+        "otherPartyName": "LÉRCIO PINTO & FILHOS LDA",
+        "object": "Aquisição de 1 viatura elétrica ligeira de 9 lugares com transformação."
+      },
+      {
         "id": 14397809,
         "date": "2024-09-25",
         "procedureType": "Consulta Prévia",
@@ -376,6 +406,15 @@
         "object": "Aquisição de um veículo elétrico ligeiro de mercadorias com transformação."
       },
       {
+        "id": 15427160,
+        "date": "2026-04-15",
+        "procedureType": "Consulta Prévia",
+        "valueEUR": 26584.2,
+        "otherPartyNif": "500115966",
+        "otherPartyName": "Filinto Mota Sucessores, S.A.",
+        "object": "1 viatura elétrica ligeira de 5 lugares."
+      },
+      {
         "id": 10072750,
         "date": "2023-02-27",
         "procedureType": "Consulta Prévia",
@@ -420,7 +459,7 @@
       "meanDiscountPct": null
     },
     "distinctBuyers": 2,
-    "distinctSuppliers": 18,
+    "distinctSuppliers": 21,
     "topBuyers": [
       {
         "nif": "501157280",
@@ -430,7 +469,7 @@
       },
       {
         "nif": "501442600",
-        "name": "Instituto do Emprego e da Formação Profissional, I. P.",
+        "name": "Centro de Formação e Reabilitação Profissional de Alcoitão",
         "count": 4,
         "valueEUR": 32227.5
       }
@@ -491,10 +530,10 @@
         "valueEUR": 47500
       },
       {
-        "nif": "500990441",
-        "name": "Sorisa - Estética e Fisioterapia, S. A.",
+        "nif": "502897139",
+        "name": "Sociedade Comercial Automoveis Reno S.A.",
         "count": 1,
-        "valueEUR": 36199.7
+        "valueEUR": 45948.78
       }
     ]
   }

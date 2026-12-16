@@ -7,14 +7,14 @@
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 727,
-    "supplierCount": 0,
-    "supplierTotalEUR": 0,
-    "buyerCount": 727,
-    "buyerTotalEUR": 28653871.59
+    "totalContracts": 756,
+    "supplierCount": 1,
+    "supplierTotalEUR": 10406.5,
+    "buyerCount": 755,
+    "buyerTotalEUR": 30055957.59
   },
   "politicians": [
     {
@@ -28,7 +28,17 @@
         "Presidente"
       ],
       "ongoing": false,
-      "exposure": null
+      "exposure": {
+        "contractCount": 1,
+        "totalValueEUR": 10406.5,
+        "ajusteDiretoCount": 0,
+        "ajusteDiretoValueEUR": 0,
+        "distinctBuyers": 1,
+        "firstYear": 2026,
+        "lastYear": 2026,
+        "duringLinkCount": 0,
+        "duringLinkValueEUR": 0
+      }
     }
   ],
   "activity": {
@@ -204,18 +214,33 @@
       {
         "year": 2026,
         "supplier": {
-          "count": 0,
-          "valueEUR": 0
+          "count": 1,
+          "valueEUR": 10406.5
         },
         "buyer": {
-          "count": 27,
-          "valueEUR": 2182939.27
+          "count": 46,
+          "valueEUR": 3217243.67
         },
         "competitorCount": 0
       }
     ],
-    "byProcedureType": {},
-    "supplierTop": [],
+    "byProcedureType": {
+      "Contratação excluída II": {
+        "count": 1,
+        "valueEUR": 10406.5
+      }
+    },
+    "supplierTop": [
+      {
+        "id": 15898724,
+        "date": "2026-11-01",
+        "procedureType": "Contratação excluída II",
+        "valueEUR": 10406.5,
+        "otherPartyNif": "680015019",
+        "otherPartyName": "Serviços Intermunicipalizados de Água e Saneamento dos Municípios de Oeiras e Amadora",
+        "object": "Aquisição de serviços de produção e impressão personalizada de dísticos para os Serviços Intermunicipalizados."
+      }
+    ],
     "buyerTop": [
       {
         "id": 6188214,
@@ -251,8 +276,8 @@
         "procedureType": "Concurso público",
         "valueEUR": 481100,
         "discountPct": 0,
-        "otherPartyNif": "509776965",
-        "otherPartyName": "SIBS - Pagamentos, SA",
+        "otherPartyNif": "506065448",
+        "otherPartyName": "SIBS Processos - Serviços Interbancários de Processamento, SA",
         "object": "Plataforma de gestão de mobilidade integrada e contraordenações"
       },
       {
@@ -324,6 +349,15 @@
         "object": "Aquisição de Serviços de Locação Financeira (Leasing) para Aquisição de Equipamentos"
       },
       {
+        "id": 15506686,
+        "date": "2026-08-13",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 301100,
+        "otherPartyNif": "509776965",
+        "otherPartyName": "SIBS - Pagamentos, SA",
+        "object": "Plataforma de gestão de mobilidade integrada e contraordenações"
+      },
+      {
         "id": 12425582,
         "date": "2025-12-23",
         "procedureType": "Concurso público",
@@ -338,8 +372,8 @@
         "date": "2025-12-31",
         "procedureType": "Ao abrigo de acordo-quadro (art.º 259.º)",
         "valueEUR": 260018.18,
-        "otherPartyNif": "507011724",
-        "otherPartyName": "Ronsegur - Rondas e Segurança, S.A.",
+        "otherPartyNif": "510652581",
+        "otherPartyName": "Powershield - Segurança Privada, Lda.",
         "object": "Prestação de Serviços de Segurança e de Vigilância Humana"
       },
       {
@@ -406,7 +440,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 192213.36,
         "otherPartyNif": "500231206",
-        "otherPartyName": "Resopre, S.a.",
+        "otherPartyName": "Resopre SA",
         "object": "Gestão remota de Parquímetros"
       },
       {
@@ -493,8 +527,8 @@
         "procedureType": "Concurso público",
         "valueEUR": 156900,
         "discountPct": 0,
-        "otherPartyNif": "503909637",
-        "otherPartyName": "ANO SOFTWARE - SISTEMAS DE INFORMAÇÃO, LDA",
+        "otherPartyNif": "510450024",
+        "otherPartyName": "IfthenPay, Lda.",
         "object": "Prestação de Serviços de Tratamento Integral, Cobranças e Tramitação de Contraordenações"
       },
       {
@@ -512,6 +546,7 @@
         "date": "2025-09-26",
         "procedureType": "Concurso público",
         "valueEUR": 151757.13,
+        "valueAmendedEUR": 162829.45,
         "discountPct": 0.047,
         "otherPartyNif": "502117281",
         "otherPartyName": "IBERLIM - Higiene e Sustentabilidade Ambiental S.A.",
@@ -579,6 +614,15 @@
         "otherPartyNif": "514017139",
         "otherPartyName": "JUSTAG - ENGENHARIA E CONSTRUÇÕES UNIPESSOAL LDA.",
         "object": "Empreitada de requalificação dos escritórios da Parques Tejo."
+      },
+      {
+        "id": 15884559,
+        "date": "2026-10-28",
+        "procedureType": "Consulta Prévia",
+        "valueEUR": 148939,
+        "otherPartyNif": "500280908",
+        "otherPartyName": "Tecnovia Sociedade de Empreitadas S.A.",
+        "object": "Empreitada de instalação de equipamentos de gestão do parque de estacionamento Fórum Oeiras"
       },
       {
         "id": 11454309,
@@ -670,24 +714,6 @@
         "otherPartyNif": "510795765",
         "otherPartyName": "WALL UP SOLUÇÕES DE CONSTRUÇÃO LDA",
         "object": "Empreitada de construção de estacionamento, passeios e infraestruturas"
-      },
-      {
-        "id": 10931516,
-        "date": "2024-09-20",
-        "procedureType": "Consulta Prévia",
-        "valueEUR": 146705,
-        "otherPartyNif": "501771603",
-        "otherPartyName": "G5 - Projetos e Instalações Elétricos, Lda.",
-        "object": "Empreitada para execução de ramais de eletricidade para estacionamentos."
-      },
-      {
-        "id": 13456028,
-        "date": "2026-02-16",
-        "procedureType": "Consulta Prévia",
-        "valueEUR": 145105,
-        "otherPartyNif": "500072760",
-        "otherPartyName": "SCHRÉDER ILUMINAÇÃO, SA",
-        "object": "Empreitada de Instalação de Sensorização de Estacionamento  Bairros Digitais"
       }
     ],
     "competitorTop": [],
@@ -696,8 +722,8 @@
       "valueEUR": 0
     },
     "buyerNotShown": {
-      "count": 626,
-      "valueEUR": 15487824.31
+      "count": 645,
+      "valueEUR": 16363899.71
     },
     "amendments": {
       "amendedContractCount": 0,
@@ -707,9 +733,16 @@
       "withAnuncioCount": 0,
       "meanDiscountPct": null
     },
-    "distinctBuyers": 0,
-    "distinctSuppliers": 224,
-    "topBuyers": [],
+    "distinctBuyers": 1,
+    "distinctSuppliers": 237,
+    "topBuyers": [
+      {
+        "nif": "680015019",
+        "name": "Serviços Intermunicipalizados de Água e Saneamento dos Municípios de Oeiras e Amadora",
+        "count": 1,
+        "valueEUR": 10406.5
+      }
+    ],
     "topSuppliers": [
       {
         "nif": "500231206",
@@ -742,6 +775,18 @@
         "valueEUR": 999136.46
       },
       {
+        "nif": "506065448",
+        "name": "SIBS Processos - Serviços Interbancários de Processamento, SA",
+        "count": 3,
+        "valueEUR": 957100
+      },
+      {
+        "nif": "509776965",
+        "name": "SIBS - Pagamentos, SA",
+        "count": 4,
+        "valueEUR": 873086.99
+      },
+      {
         "nif": "502186810",
         "name": "TECNO ESTRUTURA-CONSTRUÇÕES CIVIS INDUSTRIAIS E OBRAS PUBLICAS LDA",
         "count": 5,
@@ -752,18 +797,6 @@
         "name": "VIESA, Engenharia, Lda",
         "count": 10,
         "valueEUR": 736930.72
-      },
-      {
-        "nif": "506065448",
-        "name": "SIBS Processos - Serviços Interbancários de Processamento, SA",
-        "count": 2,
-        "valueEUR": 656000
-      },
-      {
-        "nif": "509776965",
-        "name": "SIBS - Pagamentos, SA",
-        "count": 3,
-        "valueEUR": 571986.99
       },
       {
         "nif": "507243927",

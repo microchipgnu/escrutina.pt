@@ -9,20 +9,38 @@
       "entity": "Unidade Local de Saúde do Baixo Alentejo, E.P.E.",
       "board": "Conselho de Administração",
       "startDate": "2023-04-05T23:00:00.000Z",
+      "endDate": "2026-07-13T15:17:00.000Z",
+      "natureTypeLabel": "Substituição",
+      "year": 2026
+    },
+    {
+      "role": "Vogal",
+      "entity": "Unidade Local de Saúde do Baixo Alentejo, E.P.E.",
+      "board": "Conselho de Administração",
+      "startDate": "2023-04-05T23:00:00.000Z",
       "endDate": null,
       "natureTypeLabel": "Inicial",
       "year": 2025
     }
   ],
-  "declarationCount": 1,
-  "mostRecentDeclarationId": 4933,
+  "declarationCount": 2,
+  "mostRecentDeclarationId": 14721,
   "parliamentary": null,
   "companies": [
     {
       "nif": "504797956",
       "displayName": "Inovinter",
-      "canonicalName": "INOVINTER - Centro de Formação e de Inovação Tecnológica",
+      "canonicalName": "INNOVINTER  Centro de Formação e de Inovação Tecnológica",
       "links": [
+        {
+          "kind": "activity",
+          "declarationId": 14721,
+          "ongoing": false,
+          "declaredRole": "Formador",
+          "declaredStartDate": "2022-06-21T12:31:00Z",
+          "declaredEndDate": "2022-11-30T13:32:00Z",
+          "declarationYear": 2026
+        },
         {
           "kind": "activity",
           "declarationId": 4933,
@@ -34,13 +52,30 @@
         }
       ],
       "tier": "C",
-      "exposure": null
+      "exposure": {
+        "contractCount": 1,
+        "totalValueEUR": 20125,
+        "ajusteDiretoCount": 1,
+        "ajusteDiretoValueEUR": 20125,
+        "distinctBuyers": 1,
+        "firstYear": 2026,
+        "lastYear": 2026,
+        "duringLinkCount": 0,
+        "duringLinkValueEUR": 0,
+        "byYear": [
+          [
+            2026,
+            1,
+            20125
+          ]
+        ]
+      }
     }
   ],
   "selfContracting": null,
   "totals": {
     "linkedCompanies": 1,
-    "companiesWithContracts": 0,
-    "totalExposureEUR": 0
+    "companiesWithContracts": 1,
+    "totalExposureEUR": 20125
   }
 }

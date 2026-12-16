@@ -7,14 +7,14 @@
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 28,
-    "supplierCount": 4,
-    "supplierTotalEUR": 51901.47,
-    "buyerCount": 24,
-    "buyerTotalEUR": 1111430.77
+    "totalContracts": 32,
+    "supplierCount": 5,
+    "supplierTotalEUR": 71259.27,
+    "buyerCount": 27,
+    "buyerTotalEUR": 1220417.77
   },
   "politicians": [
     {
@@ -29,15 +29,15 @@
       ],
       "ongoing": false,
       "exposure": {
-        "contractCount": 4,
-        "totalValueEUR": 51901.47,
+        "contractCount": 5,
+        "totalValueEUR": 71259.27,
         "ajusteDiretoCount": 2,
         "ajusteDiretoValueEUR": 19901.47,
         "distinctBuyers": 3,
         "firstYear": 2016,
         "lastYear": 2026,
-        "duringLinkCount": 3,
-        "duringLinkValueEUR": 51362.97
+        "duringLinkCount": 4,
+        "duringLinkValueEUR": 70720.77
       }
     }
   ],
@@ -142,8 +142,8 @@
       {
         "year": 2026,
         "supplier": {
-          "count": 1,
-          "valueEUR": 17000
+          "count": 2,
+          "valueEUR": 36357.8
         },
         "buyer": {
           "count": 6,
@@ -160,6 +160,10 @@
       "Ajuste Direto Regime Geral": {
         "count": 2,
         "valueEUR": 19901.47
+      },
+      "Consulta Prévia": {
+        "count": 1,
+        "valueEUR": 19357.8
       }
     },
     "supplierTop": [
@@ -171,6 +175,15 @@
         "otherPartyNif": "501121536",
         "otherPartyName": "Município de Torre de Moncorvo",
         "object": "Contratação de Prestador de Serviços no âmbito da Operação NORTE2030-FSE+-02272700 – Moncorvo + Perto de Si"
+      },
+      {
+        "id": 15655626,
+        "date": "2026-09-22",
+        "procedureType": "Consulta Prévia",
+        "valueEUR": 19357.8,
+        "otherPartyNif": "501121536",
+        "otherPartyName": "Município de Torre de Moncorvo",
+        "object": "Contratação de Serviços no âmbito da operação NORTE2030-FSE+-02272700 – Moncorvo mais perto de si"
       },
       {
         "id": 14122550,
@@ -188,7 +201,7 @@
         "valueEUR": 15000,
         "valueAmendedEUR": 16190,
         "otherPartyNif": "509932584",
-        "otherPartyName": "Unidade Local de Saúde do Nordeste, E. P. E.",
+        "otherPartyName": "Unidade Local de Saúde do Nordeste, EPE",
         "object": "72250042 - Aquisição de Serviços de Fisioterapia"
       },
       {
@@ -197,7 +210,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 538.5,
         "otherPartyNif": "501442600",
-        "otherPartyName": "Instituto do Emprego e da Formação Profissional, I. P.",
+        "otherPartyName": "Centro de Formação e Reabilitação Profissional de Alcoitão",
         "object": "SERVIÇO DE CEDÊNCIA DE FORMAÇÃO PROFISSIONAL DE VILA REAL"
       }
     ],
@@ -445,20 +458,20 @@
     "distinctSuppliers": 16,
     "topBuyers": [
       {
+        "nif": "501121536",
+        "name": "Município de Torre de Moncorvo",
+        "count": 2,
+        "valueEUR": 38720.77
+      },
+      {
         "nif": "509932584",
-        "name": "Unidade Local de Saúde do Nordeste, E. P. E.",
+        "name": "Unidade Local de Saúde do Nordeste, EPE",
         "count": 2,
         "valueEUR": 32000
       },
       {
-        "nif": "501121536",
-        "name": "Município de Torre de Moncorvo",
-        "count": 1,
-        "valueEUR": 19362.97
-      },
-      {
         "nif": "501442600",
-        "name": "Instituto do Emprego e da Formação Profissional, I. P.",
+        "name": "Centro de Formação e Reabilitação Profissional de Alcoitão",
         "count": 1,
         "valueEUR": 538.5
       }

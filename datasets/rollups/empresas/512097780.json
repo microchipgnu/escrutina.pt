@@ -7,12 +7,12 @@
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 207,
-    "supplierCount": 6,
-    "supplierTotalEUR": 125755.45,
+    "totalContracts": 208,
+    "supplierCount": 7,
+    "supplierTotalEUR": 267355.45,
     "buyerCount": 201,
     "buyerTotalEUR": 11349264.93
   },
@@ -29,13 +29,13 @@
       ],
       "ongoing": false,
       "exposure": {
-        "contractCount": 5,
-        "totalValueEUR": 95649.91,
+        "contractCount": 6,
+        "totalValueEUR": 237249.91,
         "ajusteDiretoCount": 4,
         "ajusteDiretoValueEUR": 71049.91,
         "distinctBuyers": 1,
         "firstYear": 2016,
-        "lastYear": 2025,
+        "lastYear": 2026,
         "duringLinkCount": 2,
         "duringLinkValueEUR": 49100
       }
@@ -214,8 +214,8 @@
       {
         "year": 2026,
         "supplier": {
-          "count": 0,
-          "valueEUR": 0
+          "count": 1,
+          "valueEUR": 141600
         },
         "buyer": {
           "count": 12,
@@ -225,16 +225,25 @@
       }
     ],
     "byProcedureType": {
+      "Contratação excluída II": {
+        "count": 2,
+        "valueEUR": 166200
+      },
       "Ajuste Direto Regime Geral": {
         "count": 4,
         "valueEUR": 71049.91
-      },
-      "Contratação excluída II": {
-        "count": 1,
-        "valueEUR": 24600
       }
     },
     "supplierTop": [
+      {
+        "id": 15947380,
+        "date": "2026-11-05",
+        "procedureType": "Contratação excluída II",
+        "valueEUR": 141600,
+        "otherPartyNif": "600010686",
+        "otherPartyName": "Estado Maior da Força Aérea",
+        "object": "SERVIÇO DE RECOLHA DE RESÍDUOS SÓLIDOS URBANOS 2026-2028"
+      },
       {
         "id": 13411485,
         "date": "2025-04-03",
@@ -288,8 +297,8 @@
         "procedureType": "Concurso público",
         "valueEUR": 1894000,
         "discountPct": 0.0449,
-        "otherPartyNif": "512047235",
-        "otherPartyName": "TECNOVIA AÇORES - SOCIEDADE DE EMPREITADAS, S.A",
+        "otherPartyNif": "512005761",
+        "otherPartyName": "MARQUES S.A.",
         "object": "Concurso público da Empreitada da Execução da Adução e Abastecimento de Água a Santa Rita/Juncal no Concelho da Praia da Vitória"
       },
       {
@@ -297,7 +306,7 @@
         "date": "2022-10-11",
         "procedureType": "Concurso público",
         "valueEUR": 996033.79,
-        "valueAmendedEUR": 970634.27,
+        "valueAmendedEUR": 954229.02,
         "discountPct": 0.1146,
         "otherPartyNif": "512100403",
         "otherPartyName": "TRANSJET - Construções e Transportes, Lda",
@@ -349,7 +358,7 @@
         "valueEUR": 157993.8,
         "discountPct": 0.2021,
         "otherPartyNif": "512000956",
-        "otherPartyName": "J. H. Ornelas &amp",
+        "otherPartyName": "J. H. Ornelas & Cª. Sucessor, Lda.",
         "object": "BS/21/2026 - Aquisição de combustíveis para fornecimento contínuo por 12 meses."
       },
       {
@@ -496,8 +505,9 @@
         "date": "2026-02-03",
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 74750,
+        "valueAmendedEUR": 89700,
         "otherPartyNif": "512002851",
-        "otherPartyName": "Leite &amp",
+        "otherPartyName": "Leite & Madureira, Lda.",
         "object": "BS/20/2026 - Aquisição de serviços de pavimentação de valas (com betão Betuminoso incluído) para fornecimento contínuo durante 2026."
       },
       {
@@ -780,8 +790,8 @@
       {
         "nif": "600010686",
         "name": "Estado Maior da Força Aérea",
-        "count": 5,
-        "valueEUR": 95649.91
+        "count": 6,
+        "valueEUR": 237249.91
       }
     ],
     "topSuppliers": [

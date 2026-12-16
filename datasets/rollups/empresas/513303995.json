@@ -7,12 +7,12 @@
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 4,
-    "supplierCount": 4,
-    "supplierTotalEUR": 116614,
+    "totalContracts": 5,
+    "supplierCount": 5,
+    "supplierTotalEUR": 142534,
     "buyerCount": 0,
     "buyerTotalEUR": 0
   },
@@ -27,15 +27,15 @@
       "roles": [],
       "ongoing": true,
       "exposure": {
-        "contractCount": 4,
-        "totalValueEUR": 116614,
+        "contractCount": 5,
+        "totalValueEUR": 142534,
         "ajusteDiretoCount": 4,
         "ajusteDiretoValueEUR": 116614,
         "distinctBuyers": 2,
         "firstYear": 2016,
-        "lastYear": 2018,
-        "duringLinkCount": 4,
-        "duringLinkValueEUR": 116614
+        "lastYear": 2026,
+        "duringLinkCount": 5,
+        "duringLinkValueEUR": 142534
       }
     }
   ],
@@ -76,12 +76,28 @@
           "valueEUR": 0
         },
         "competitorCount": 0
+      },
+      {
+        "year": 2026,
+        "supplier": {
+          "count": 1,
+          "valueEUR": 25920
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
       }
     ],
     "byProcedureType": {
       "Ajuste Direto Regime Geral": {
         "count": 4,
         "valueEUR": 116614
+      },
+      "Contratação excluída II": {
+        "count": 1,
+        "valueEUR": 25920
       }
     },
     "supplierTop": [
@@ -91,7 +107,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 49920,
         "otherPartyNif": "507606787",
-        "otherPartyName": "Centro Hospitalar de Setúbal, E. P. E.",
+        "otherPartyName": "Unidade Local de Saúde da Arrábida, EPE",
         "object": "Serviços Médicos Medicina Interna"
       },
       {
@@ -100,8 +116,17 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 36454,
         "otherPartyNif": "509186998",
-        "otherPartyName": "Centro Hospitalar Barreiro Montijo, E. P. E.",
+        "otherPartyName": "Unidade Local de Saúde do Arco Ribeirinho, EPE",
         "object": "4S0034/2018 SERV MED VMER P ANO 2018"
+      },
+      {
+        "id": 15522516,
+        "date": "2026-02-03",
+        "procedureType": "Contratação excluída II",
+        "valueEUR": 25920,
+        "otherPartyNif": "507606787",
+        "otherPartyName": "Unidade Local de Saúde da Arrábida, EPE",
+        "object": "Serviços Médicos Medicina Interna"
       },
       {
         "id": 4373902,
@@ -109,7 +134,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 17280,
         "otherPartyNif": "509186998",
-        "otherPartyName": "Centro Hospitalar Barreiro Montijo, E. P. E.",
+        "otherPartyName": "Unidade Local de Saúde do Arco Ribeirinho, EPE",
         "object": "4S0038/2017 SERV MED NO AMBITO DA VMER P/ ANO 2017"
       },
       {
@@ -118,7 +143,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 12960,
         "otherPartyNif": "509186998",
-        "otherPartyName": "Centro Hospitalar Barreiro Montijo, E. P. E.",
+        "otherPartyName": "Unidade Local de Saúde do Arco Ribeirinho, EPE",
         "object": "4S0043/2016 SERVIÇOS MÉDICOS NO AMBITO DA VMER - DR. SERGIO JANEIRO / DRA. ANA MARGARIDA FERNANDES"
       }
     ],
@@ -144,16 +169,16 @@
     "distinctSuppliers": 0,
     "topBuyers": [
       {
-        "nif": "509186998",
-        "name": "Centro Hospitalar Barreiro Montijo, E. P. E.",
-        "count": 3,
-        "valueEUR": 66694
+        "nif": "507606787",
+        "name": "Unidade Local de Saúde da Arrábida, EPE",
+        "count": 2,
+        "valueEUR": 75840
       },
       {
-        "nif": "507606787",
-        "name": "Centro Hospitalar de Setúbal, E. P. E.",
-        "count": 1,
-        "valueEUR": 49920
+        "nif": "509186998",
+        "name": "Unidade Local de Saúde do Arco Ribeirinho, EPE",
+        "count": 3,
+        "valueEUR": 66694
       }
     ],
     "topSuppliers": []

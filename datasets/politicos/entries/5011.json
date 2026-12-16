@@ -2,9 +2,21 @@
   "schemaVersion": 1,
   "holderId": 5011,
   "name": "Marina Sola Gonçalves",
-  "nif": "230855822",
+  "nif": null,
   "oppositionKeys": [],
   "declarations": [
+    {
+      "declarationId": 15135,
+      "natureType": 2,
+      "natureTypeLabel": "Substituição",
+      "year": 2026,
+      "startDate": "2025-06-02T23:00:00.000Z",
+      "endDate": null,
+      "entity": "Assembleia da República",
+      "board": "Assembleia da República",
+      "role": "Deputado",
+      "deliveryDate": "2026-11-12T15:15:20.787Z"
+    },
     {
       "declarationId": 14088,
       "natureType": 2,
@@ -114,8 +126,132 @@
       "deliveryDate": "2024-05-23T18:02:35.713Z"
     }
   ],
-  "mostRecentDeclarationId": 14088,
+  "mostRecentDeclarationId": 15135,
   "content": [
+    {
+      "declarationId": 15135,
+      "fields": [
+        {
+          "uuid": "b8de313d-cc0d-445d-b211-368794d7a2df",
+          "label": "Exercício de funções em regime de exclusividade",
+          "type": "RadioBtn",
+          "value": "1"
+        },
+        {
+          "uuid": "54854c64-5845-40bb-a536-8c03da55420a",
+          "label": "Sexo",
+          "type": "RadioBtn",
+          "value": "F"
+        },
+        {
+          "uuid": "a5bf96eb-8af0-4c05-bb76-a15f57f8490d",
+          "label": "Naturalidade",
+          "type": "Text",
+          "value": "Caminha"
+        },
+        {
+          "uuid": "25fa81a1-70d2-4fca-8292-4717ba2e8cdb",
+          "label": "Data nascimento",
+          "type": "DatePicker",
+          "value": "1988-04-23T00:00:00"
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826211",
+          "label": "Estado Civil",
+          "type": "Multiselect",
+          "value": 0
+        },
+        {
+          "uuid": "2b75bfd8-392e-49d7-866f-1353a5e765c3",
+          "label": "Concelho",
+          "type": "Text",
+          "value": "CAMINHA"
+        }
+      ],
+      "lists": [
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 0,
+          "cells": {
+            "col1": "Secretária de Estado da Habitação",
+            "col2": "Gabinete da Secretária de Estado da Habitação",
+            "col3": "Entidade Pública -  Governo",
+            "col4": "Lisboa",
+            "col5": "1",
+            "col6": "2020-09-17T23:00:00Z",
+            "col7": "2022-03-29T23:00:00Z",
+            "col8": "false",
+            "col9": "600087042"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 1,
+          "cells": {
+            "col1": "Secretária de Estado da Habitação",
+            "col2": "Gabinete da Secretária de Estado da Habitação",
+            "col3": "Entidade Pública - Governo",
+            "col4": "Lisboa",
+            "col5": "1",
+            "col6": "2022-03-30T23:00:00Z",
+            "col7": "2023-01-04T00:00:00Z",
+            "col8": "false",
+            "col9": "600087042"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 2,
+          "cells": {
+            "col1": "Ministra da Habitação",
+            "col2": "Gabinete da Ministra da Habitação",
+            "col3": "Entidade Pública - Governo",
+            "col4": "Lisboa",
+            "col5": "1",
+            "col6": "2023-01-04T00:00:00Z",
+            "col7": "2024-04-01T23:00:00Z",
+            "col8": "false",
+            "col9": "600087883"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 3,
+          "cells": {
+            "col1": "Deputada Municipal do Partido Socialista",
+            "col2": "Assembleia Municipal",
+            "col3": "Administração Local",
+            "col4": "Caminha",
+            "col5": "1",
+            "col6": "2017-10-20T23:00:00Z",
+            "col7": "2021-10-15T23:00:00Z",
+            "col8": "false",
+            "col9": "500843139"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 4,
+          "cells": {
+            "col1": "Deputada",
+            "col2": "Assembleia da República",
+            "col3": "Entidade Pública - Órgão de Soberania",
+            "col4": "Lisboa",
+            "col5": "1",
+            "col6": "2024-04-01T23:00:00Z",
+            "col7": "2025-06-02T23:00:00Z",
+            "col8": null,
+            "col9": "600054128"
+          }
+        }
+      ],
+      "hiddenByReason": {
+        "0": 217,
+        "1": 119,
+        "4": 11,
+        "5": 1
+      }
+    },
     {
       "declarationId": 14088,
       "fields": [
@@ -1212,7 +1348,7 @@
   "provenance": {
     "sourceId": "entidade_transparencia",
     "sourceUrl": "https://entidadetransparencia.pt/titularidades/holder-5011/declaracoes",
-    "fetchedAt": "2026-07-27T06:29:37.933Z",
+    "fetchedAt": "2026-12-16T16:06:03.217Z",
     "extractorVersion": "ept-declarations@0.2.0"
   }
 }

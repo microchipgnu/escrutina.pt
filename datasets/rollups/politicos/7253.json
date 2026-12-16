@@ -10,18 +10,123 @@
       "board": "Diretor-Geral",
       "startDate": "2024-12-01T10:29:00.000Z",
       "endDate": "2029-11-30T10:31:00.000Z",
+      "natureTypeLabel": "Substituição",
+      "year": 2026
+    },
+    {
+      "role": "Diretor-Geral",
+      "entity": "Direção-Geral das Autarquias Locais",
+      "board": "Diretor-Geral",
+      "startDate": "2024-12-01T10:29:00.000Z",
+      "endDate": "2029-11-30T10:31:00.000Z",
       "natureTypeLabel": "Inicial",
       "year": 2025
     }
   ],
-  "declarationCount": 1,
-  "mostRecentDeclarationId": 4415,
+  "declarationCount": 2,
+  "mostRecentDeclarationId": 14412,
   "parliamentary": null,
-  "companies": [],
+  "companies": [
+    {
+      "nif": "600019152",
+      "displayName": "ISCSP UNL",
+      "canonicalName": "Instituto Superior de Ciências Sociais e Políticas",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 14412,
+          "ongoing": false,
+          "declaredRole": "Professor Auxiliar Convidado",
+          "declaredStartDate": "2026-03-01T15:51:00Z",
+          "declaredEndDate": "2026-08-31T14:51:00Z",
+          "declarationYear": 2026
+        }
+      ],
+      "tier": "C",
+      "exposure": {
+        "contractCount": 48,
+        "totalValueEUR": 1550805.45,
+        "ajusteDiretoCount": 30,
+        "ajusteDiretoValueEUR": 613331.88,
+        "distinctBuyers": 30,
+        "firstYear": 2013,
+        "lastYear": 2026,
+        "duringLinkCount": 1,
+        "duringLinkValueEUR": 12000,
+        "byYear": [
+          [
+            2013,
+            2,
+            81164.23
+          ],
+          [
+            2014,
+            4,
+            209460
+          ],
+          [
+            2015,
+            7,
+            174468.75
+          ],
+          [
+            2016,
+            1,
+            10080
+          ],
+          [
+            2017,
+            3,
+            50800
+          ],
+          [
+            2019,
+            2,
+            84500
+          ],
+          [
+            2020,
+            6,
+            161820.3
+          ],
+          [
+            2021,
+            3,
+            128698
+          ],
+          [
+            2022,
+            5,
+            171579.84
+          ],
+          [
+            2023,
+            1,
+            40000
+          ],
+          [
+            2024,
+            4,
+            48692.02
+          ],
+          [
+            2025,
+            8,
+            370557.26
+          ],
+          [
+            2026,
+            2,
+            18985.05
+          ]
+        ]
+      }
+    }
+  ],
   "selfContracting": null,
   "totals": {
-    "linkedCompanies": 0,
-    "companiesWithContracts": 0,
-    "totalExposureEUR": 0
+    "linkedCompanies": 1,
+    "companiesWithContracts": 1,
+    "totalExposureEUR": 1550805.45
   }
 }

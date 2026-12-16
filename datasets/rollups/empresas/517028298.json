@@ -7,14 +7,14 @@
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 3,
+    "totalContracts": 5,
     "supplierCount": 0,
     "supplierTotalEUR": 0,
-    "buyerCount": 3,
-    "buyerTotalEUR": 3048779.3
+    "buyerCount": 5,
+    "buyerTotalEUR": 3142679.3
   },
   "politicians": [
     {
@@ -42,6 +42,18 @@
         "buyer": {
           "count": 3,
           "valueEUR": 3048779.3
+        },
+        "competitorCount": 0
+      },
+      {
+        "year": 2026,
+        "supplier": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "buyer": {
+          "count": 2,
+          "valueEUR": 93900
         },
         "competitorCount": 0
       }
@@ -78,6 +90,24 @@
         "otherPartyNif": "513203532",
         "otherPartyName": "Fórmula Transversal - Consultores, Lda",
         "object": "Aquisição de serviços de consultoria e assessoria, apoio administrativo, assessoria técnica e financeira e, ainda, gestão do projeto de inve"
+      },
+      {
+        "id": 15367984,
+        "date": "2026-07-26",
+        "procedureType": "Consulta Prévia Simplificada",
+        "valueEUR": 78500,
+        "otherPartyNif": "513203532",
+        "otherPartyName": "Fórmula Transversal - Consultores, Lda",
+        "object": "Aquisição de serviços de consultoria e assessoria, apoio administrativo, assessoria técnica e financeira e, ainda, gestão do projeto de inve"
+      },
+      {
+        "id": 15772329,
+        "date": "2026-10-13",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 15400,
+        "otherPartyNif": "501938168",
+        "otherPartyName": "Associação dos Agricultores dos Conselhos de Abrantes, Constância, Sardoal e Mação",
+        "object": "Aquisição de Serviços Técnicos Especializados de Acompanhamento e Verificação Operacional da Execução do Projeto 000203"
       }
     ],
     "competitorTop": [],
@@ -98,7 +128,7 @@
       "meanDiscountPct": null
     },
     "distinctBuyers": 0,
-    "distinctSuppliers": 3,
+    "distinctSuppliers": 4,
     "topBuyers": [],
     "topSuppliers": [
       {
@@ -116,8 +146,14 @@
       {
         "nif": "513203532",
         "name": "Fórmula Transversal - Consultores, Lda",
+        "count": 2,
+        "valueEUR": 202400
+      },
+      {
+        "nif": "501938168",
+        "name": "Associação dos Agricultores dos Conselhos de Abrantes, Constância, Sardoal e Mação",
         "count": 1,
-        "valueEUR": 123900
+        "valueEUR": 15400
       }
     ]
   }

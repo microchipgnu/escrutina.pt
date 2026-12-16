@@ -1,21 +1,21 @@
 {
   "schemaVersion": 1,
   "nif": "501158596",
-  "canonicalName": "Freguesia de S. Pedro Fins",
+  "canonicalName": "Freguesia de São Pedro Fins",
   "declaredNames": [
     "Junta de Freguesia de S. Pedro Fins",
     "Junta de Freguesia de São Pedro Fins"
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 5,
+    "totalContracts": 6,
     "supplierCount": 0,
     "supplierTotalEUR": 0,
-    "buyerCount": 5,
-    "buyerTotalEUR": 319276.92
+    "buyerCount": 6,
+    "buyerTotalEUR": 328626.92
   },
   "politicians": [
     {
@@ -82,6 +82,18 @@
           "valueEUR": 52645.46
         },
         "competitorCount": 0
+      },
+      {
+        "year": 2026,
+        "supplier": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "buyer": {
+          "count": 1,
+          "valueEUR": 9350
+        },
+        "competitorCount": 0
       }
     ],
     "byProcedureType": {},
@@ -122,6 +134,15 @@
         "otherPartyNif": "505955342",
         "otherPartyName": "Caetano Auto, S.A.",
         "object": "Procedimento Consursal de Consulta Previa para \"AQUISIÇÃO DE VIATURA PARA SERVIÇO DE LIMPEZA ESPAÇOS VERDES\""
+      },
+      {
+        "id": 16057883,
+        "date": "2026-12-04",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 9350,
+        "otherPartyNif": "510802630",
+        "otherPartyName": "Festivalando – Unipessoal, Lda",
+        "object": "Aquisição de Serviços de Instalação, Manutenção e Desmontagem de Iluminação Decorativa de Natal na Freguesia de São Pedro Fins – 2026"
       }
     ],
     "competitorTop": [],
@@ -142,7 +163,7 @@
       "meanDiscountPct": null
     },
     "distinctBuyers": 0,
-    "distinctSuppliers": 3,
+    "distinctSuppliers": 4,
     "topBuyers": [],
     "topSuppliers": [
       {
@@ -162,6 +183,12 @@
         "name": "Caetano Auto, S.A.",
         "count": 1,
         "valueEUR": 22764.23
+      },
+      {
+        "nif": "510802630",
+        "name": "Festivalando – Unipessoal, Lda",
+        "count": 1,
+        "valueEUR": 9350
       }
     ]
   }

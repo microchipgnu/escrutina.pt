@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
   "nif": "507246152",
-  "canonicalName": "Closer Consultoria",
+  "canonicalName": "CLOSER - Consultoria, Unipessoal Lda",
   "declaredNames": [
     "CLOSER CONSULTORIA LDA"
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 67,
-    "supplierCount": 67,
-    "supplierTotalEUR": 7931466.42,
+    "totalContracts": 76,
+    "supplierCount": 76,
+    "supplierTotalEUR": 10888368.44,
     "buyerCount": 0,
     "buyerTotalEUR": 0
   },
@@ -29,15 +29,15 @@
       ],
       "ongoing": true,
       "exposure": {
-        "contractCount": 68,
-        "totalValueEUR": 7937716.82,
-        "ajusteDiretoCount": 32,
-        "ajusteDiretoValueEUR": 704030.88,
-        "distinctBuyers": 38,
+        "contractCount": 76,
+        "totalValueEUR": 10888368.44,
+        "ajusteDiretoCount": 35,
+        "ajusteDiretoValueEUR": 753885.68,
+        "distinctBuyers": 44,
         "firstYear": 2012,
         "lastYear": 2026,
-        "duringLinkCount": 33,
-        "duringLinkValueEUR": 7103580.14
+        "duringLinkCount": 41,
+        "duringLinkValueEUR": 10054231.76
       }
     }
   ],
@@ -214,14 +214,14 @@
       {
         "year": 2026,
         "supplier": {
-          "count": 7,
-          "valueEUR": 1898004
+          "count": 15,
+          "valueEUR": 4848655.62
         },
         "buyer": {
           "count": 0,
           "valueEUR": 0
         },
-        "competitorCount": 6
+        "competitorCount": 5
       }
     ],
     "byProcedureType": {
@@ -229,36 +229,47 @@
         "count": 20,
         "valueEUR": 6620773.56
       },
+      "Concurso limitado por prévia qualificação": {
+        "count": 3,
+        "valueEUR": 2495603.88
+      },
       "Ajuste Direto Regime Geral": {
-        "count": 32,
-        "valueEUR": 704030.88
+        "count": 35,
+        "valueEUR": 753885.68
       },
       "Consulta Prévia": {
-        "count": 12,
-        "valueEUR": 571037.42
+        "count": 14,
+        "valueEUR": 684606.36
       },
       "Setores especiais – isenção parte II": {
-        "count": 1,
-        "valueEUR": 34206.96
+        "count": 3,
+        "valueEUR": 325830.96
       },
       "Ajuste direto simplificado ao abrigo da Lei n.º 30/2021, de 21.05": {
         "count": 1,
         "valueEUR": 7668
-      },
-      "Concurso limitado por prévia qualificação": {
-        "count": 2,
-        "valueEUR": 0
       }
     },
     "supplierTop": [
+      {
+        "id": 16006080,
+        "date": "2026-11-17",
+        "procedureType": "Concurso limitado por prévia qualificação",
+        "valueEUR": 2495603.88,
+        "discountPct": 0.2262,
+        "otherPartyNif": "501328599",
+        "otherPartyName": "Autoridade de Supervisão de Seguros e Fundos de Pensões",
+        "object": "Aquisição e Implementação de Ferramentas Digitais no âmbito da Estratégia de Transformação Digital da ASF"
+      },
       {
         "id": 13739486,
         "date": "2026-02-24",
         "procedureType": "Concurso público",
         "valueEUR": 1419833,
+        "valueAmendedEUR": 1419833,
         "discountPct": 0.3277,
         "otherPartyNif": "504322915",
-        "otherPartyName": "Instituto de Informática, IP",
+        "otherPartyName": "Instituto de Informática, I.P.",
         "object": "2324000121 - TD-AP-C17-i03 Transição Digital da Segurança Social - Aquisição de serviços de implementação, adaptação e desenvolvimento de "
       },
       {
@@ -266,9 +277,10 @@
         "date": "2025-06-24",
         "procedureType": "Concurso público",
         "valueEUR": 1021653.76,
+        "valueAmendedEUR": 1021653.76,
         "discountPct": 0,
         "otherPartyNif": "509540716",
-        "otherPartyName": "SPMS - Serviços Partilhados do Ministério da Saúde, E. P. E.",
+        "otherPartyName": "Serviços Partilhados do Ministério da Saúde, EPE",
         "object": "Aquisição de solução para o Registo Nacional de Utentes (RNU 2.0) (PRR)"
       },
       {
@@ -279,7 +291,7 @@
         "valueAmendedEUR": 878888.56,
         "discountPct": 0,
         "otherPartyNif": "509540716",
-        "otherPartyName": "SPMS - Serviços Partilhados do Ministério da Saúde, E. P. E.",
+        "otherPartyName": "Serviços Partilhados do Ministério da Saúde, EPE",
         "object": "Aquisição de solução para o Registo Nacional de Não Dadores (RENNDA Next Gen) (PRR)"
       },
       {
@@ -287,9 +299,10 @@
         "date": "2025-05-18",
         "procedureType": "Concurso público",
         "valueEUR": 875428.96,
+        "valueAmendedEUR": 875428.96,
         "discountPct": 0,
         "otherPartyNif": "509540716",
-        "otherPartyName": "SPMS - Serviços Partilhados do Ministério da Saúde, E. P. E.",
+        "otherPartyName": "Serviços Partilhados do Ministério da Saúde, EPE",
         "object": "Aquisição de solução para a evolução tecnológica e funcional do Registo Nacional de Profissionais (RNP 2.0) (PRR)"
       },
       {
@@ -300,7 +313,7 @@
         "valueAmendedEUR": 693969,
         "discountPct": 0,
         "otherPartyNif": "509540716",
-        "otherPartyName": "SPMS - Serviços Partilhados do Ministério da Saúde, E. P. E.",
+        "otherPartyName": "Serviços Partilhados do Ministério da Saúde, EPE",
         "object": "Aquisição de solução para o desenvolvimento e implementação do Portal ECO@SAÚDE (PRR)"
       },
       {
@@ -310,7 +323,7 @@
         "valueEUR": 475000,
         "discountPct": 0.3658,
         "otherPartyNif": "516150359",
-        "otherPartyName": "TML - Transportes Metropolitanos de Lisboa, E. M. T., S. A.",
+        "otherPartyName": "TML - Transportes Metropolitanos de Lisboa, EMT, SA",
         "object": "Aquisição de serviços especializados de desenvolvimento de software"
       },
       {
@@ -321,8 +334,17 @@
         "valueAmendedEUR": 279345.6,
         "discountPct": 0.3278,
         "otherPartyNif": "509540716",
-        "otherPartyName": "SPMS - Serviços Partilhados do Ministério da Saúde, EPE",
+        "otherPartyName": "Serviços Partilhados do Ministério da Saúde, EPE",
         "object": "Serviços de plataforma de gestão de serviços omnicanal para o Pilar 2 - Reforma dos SI disponibilizados ao cidadão (PRR)"
+      },
+      {
+        "id": 16069373,
+        "date": "2026-12-04",
+        "procedureType": "Setores especiais – isenção parte II",
+        "valueEUR": 213000,
+        "otherPartyNif": "516150359",
+        "otherPartyName": "TML - Transportes Metropolitanos de Lisboa, EMT, SA",
+        "object": "SET31/2026 Aquisição de Serviços de Outsourcing para a Internalização de Lojas e Sistemas de Operador da Área 3 da Carris Metropolitana"
       },
       {
         "id": 9912492,
@@ -342,7 +364,7 @@
         "valueEUR": 203000,
         "discountPct": 0.0098,
         "otherPartyNif": "501559094",
-        "otherPartyName": "Universidade Nova de Lisboa",
+        "otherPartyName": "Universidade Nova de Lisboa - Reitoria",
         "object": "Aquisição de serviços e/ou peças de investigação científica qualificada em  valorização de empréstimos em abordagens de mecânica topológica,"
       },
       {
@@ -352,7 +374,7 @@
         "valueEUR": 194000,
         "discountPct": 0.0051,
         "otherPartyNif": "501559094",
-        "otherPartyName": "Universidade Nova de Lisboa",
+        "otherPartyName": "Universidade Nova de Lisboa - Reitoria",
         "object": "Aquisição de serviços e/ou peças de investigação científica qualificada em underwriting de créditos colateralizados por activos digitais alt"
       },
       {
@@ -361,7 +383,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 165000,
         "otherPartyNif": "600084779",
-        "otherPartyName": "Autoridade Tributária e Aduaneira",
+        "otherPartyName": "AUTORIDADE TRIBUTARIA ADUANEIRA",
         "object": "32/ADCM/AT/2025 - Aquisição de serviços de desenvolvimento aplicacional para tratamento de denúncias na plataforma +transparente"
       },
       {
@@ -371,7 +393,7 @@
         "valueEUR": 103668.75,
         "discountPct": 0.7575,
         "otherPartyNif": "501208950",
-        "otherPartyName": "APS - Administração dos Portos de Sines e do Algarve, S. A.",
+        "otherPartyName": "APS - Administração dos Portos de Sines e do Algarve, SA",
         "object": "Prestação de serviços especializados para desenvolvimento da NEXUS Open Data Platform – Programadores de Backend, Frontend e ETL, por lotes"
       },
       {
@@ -383,6 +405,15 @@
         "otherPartyNif": "500745943",
         "otherPartyName": "Município de Oeiras",
         "object": "Aquisição de serviços de fornecimento de acesso às plataformas Google de Inteligência Artificial Generativa"
+      },
+      {
+        "id": 15615381,
+        "date": "2026-01-01",
+        "procedureType": "Setores especiais – isenção parte II",
+        "valueEUR": 78624,
+        "otherPartyNif": "501208950",
+        "otherPartyName": "APS - Administração dos Portos de Sines e do Algarve, SA",
+        "object": "ISI.PR.25.018 - NEXUS WP1 - Serviço Especializado de Programador ETL da Open Data Platform"
       },
       {
         "id": 11684907,
@@ -400,7 +431,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 74000,
         "otherPartyNif": "508666236",
-        "otherPartyName": "Turismo de Portugal, I.P.",
+        "otherPartyName": "Instituto do Turismo de Portugal, IP",
         "object": "Consultoria técnica destinados à análise, validação e correção dos dados históricos recolhidos\npelo sistema de monitorização do jogo online."
       },
       {
@@ -409,7 +440,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 72735,
         "otherPartyNif": "517091178",
-        "otherPartyName": "MENAC - Mecanismo Nacional Anticorrupção",
+        "otherPartyName": "Mecanismo Nacional Anticorrupção",
         "object": "Aquisição de serviços - Plataforma Inteligente para gestão de tarefas, fluxos, gestão documental, monitorização e reporting"
       },
       {
@@ -428,8 +459,17 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 70974.38,
         "otherPartyNif": "600084779",
-        "otherPartyName": "Autoridade Tributária e Aduaneira",
+        "otherPartyName": "AUTORIDADE TRIBUTARIA ADUANEIRA",
         "object": "Aquisição de licenciamento de plataforma para tratamento de denúncias"
+      },
+      {
+        "id": 15414257,
+        "date": "2026-07-24",
+        "procedureType": "Consulta Prévia",
+        "valueEUR": 66134.94,
+        "otherPartyNif": "600037002",
+        "otherPartyName": "INFARMED - Autoridade Nacional do Medicamento e Produtos de Saúde I.P.",
+        "object": "Serviços para implementação de um piloto com tecnologia Inteligência Artificial (IA) p/a Gestão de Alterações aos Termos da AIM."
       },
       {
         "id": 11492418,
@@ -438,7 +478,7 @@
         "valueEUR": 64613.88,
         "valueAmendedEUR": 64613.88,
         "otherPartyNif": "506320120",
-        "otherPartyName": "Agência para o Investimento e Comércio Externo de Portugal, E. P. E.",
+        "otherPartyName": "Agência para o Investimento e Comércio Externo de Portugal, EPE",
         "object": "Aquisição de serviços de desenvolvimento e evolução da solução de Business Intelligence e apoio tecnológico às respetivas plataformas"
       },
       {
@@ -447,7 +487,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 58332.96,
         "otherPartyNif": "502549254",
-        "otherPartyName": "COMISSÃO DO MERCADO DE VALORES MOBILIARIOS",
+        "otherPartyName": "Comissão do Mercado de Valores Mobiliários",
         "object": "Aquisição de serviços especializados para, ao abrigo de uma bolsa de 1512 horas:\ni.\tAnálise, desenho/adaptação ou criação do modelo de dados"
       },
       {
@@ -458,6 +498,15 @@
         "otherPartyNif": "502549254",
         "otherPartyName": "Comissão do Mercado de Valores Mobiliários",
         "object": "Aquisição de serviços, através de bolsa de horas para Strategy"
+      },
+      {
+        "id": 15463050,
+        "date": "2026-08-04",
+        "procedureType": "Consulta Prévia",
+        "valueEUR": 47434,
+        "otherPartyNif": "513637257",
+        "otherPartyName": "Autoridade da Mobilidade e dos Transportes",
+        "object": "Manutenção Corretiva e Evolutiva da base de dados Observatório"
       },
       {
         "id": 14383352,
@@ -485,7 +534,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 45000,
         "otherPartyNif": "510089224",
-        "otherPartyName": "Instituto Português do Desporto e Juventude, I. P.",
+        "otherPartyName": "Instituto Português do Desporto e Juventude, I.P.",
         "object": "DAP 2022.0135 - Aquisição de serviços de manutenção preventiva, corretiva e evolutiva da aplicação SIEC"
       },
       {
@@ -495,7 +544,7 @@
         "valueEUR": 41362.2,
         "valueAmendedEUR": 41362.2,
         "otherPartyNif": "504322915",
-        "otherPartyName": "Instituto de Informática, I. P.",
+        "otherPartyName": "Instituto de Informática, I.P.",
         "object": "3001/22/0000165 - Subscrição de licenciamento de plataforma de gestão de denúncias"
       },
       {
@@ -513,7 +562,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 38315,
         "otherPartyNif": "600081125",
-        "otherPartyName": "Secretaria-Geral do Ministério da Economia",
+        "otherPartyName": "Secretaria-Geral do Ministério da Economia e Coesão Territorial",
         "object": "Aquisição de Serviços de Consultadoria para Programa de Segurança e Risco para as Tecnologias de Informação do Ministério da Economia"
       },
       {
@@ -522,7 +571,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 37000,
         "otherPartyNif": "500906840",
-        "otherPartyName": "EPAL - Empresa Portuguesa das Águas Livres, S.A.",
+        "otherPartyName": "EPAL, Empresa Portuguesa das Águas Livres S.A.",
         "object": "Aquisição da Aplicação Informática de Mobilidade de Serviços domiciliários. Abrangendo ainda serviços de desenvolvimento do sistema, instala"
       },
       {
@@ -531,7 +580,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 35000,
         "otherPartyNif": "510089224",
-        "otherPartyName": "Instituto Português do Desporto e Juventude, I. P.",
+        "otherPartyName": "Instituto Português do Desporto e Juventude, I.P.",
         "object": "DAP 2023.0056 - Aquisição do serviço de manutenção preventiva, corretiva e evolutiva da aplicação \"Sistema de Informação e Execução de contr"
       },
       {
@@ -540,7 +589,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 35000,
         "otherPartyNif": "510089224",
-        "otherPartyName": "Instituto Português do Desporto e Juventude I.P.",
+        "otherPartyName": "Instituto Português do Desporto e Juventude, I.P.",
         "object": "DAP 2024.0055 - Aquisição do serviço de manutenção preventiva, corretiva e evolutiva da aplicação \"Sistema de Informação e Execução de contr"
       },
       {
@@ -549,7 +598,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 34776,
         "otherPartyNif": "502549254",
-        "otherPartyName": "COMISSÃO DO MERCADO DE VALORES MOBILIARIOS",
+        "otherPartyName": "Comissão do Mercado de Valores Mobiliários",
         "object": "Prestação de Serviços Informáticos."
       },
       {
@@ -558,7 +607,7 @@
         "procedureType": "Setores especiais – isenção parte II",
         "valueEUR": 34206.96,
         "otherPartyNif": "504448064",
-        "otherPartyName": "Navegação Aérea de Portugal - NAV Portugal, E.P.E.",
+        "otherPartyName": "Navegação Aérea de Portugal - Nav Portugal, EPE",
         "object": "Pº 806/23 - PLATAFORMA DE CANAL DE DENÚNCIA PARA PROTEÇÃO DE DENUNCIANTES."
       },
       {
@@ -567,7 +616,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 28009.8,
         "otherPartyNif": "600084779",
-        "otherPartyName": "Autoridade Tributária e Aduaneira",
+        "otherPartyName": "AUTORIDADE TRIBUTARIA ADUANEIRA",
         "object": "28/ADCM/AT/2025 - Renovação de licenciamento de plataforma para tratamento de denúncias – plataforma + Transparente"
       },
       {
@@ -580,12 +629,30 @@
         "object": "Contratação de serviços de Manutenção corretiva e evolutiva da Plataforma RGPC"
       },
       {
+        "id": 15835692,
+        "date": "2026-10-23",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 19990,
+        "otherPartyNif": "503271055",
+        "otherPartyName": "Banco Português de Fomento, SA",
+        "object": "Aquisição de serviços de licenciamento Motor IA Gemini Flash"
+      },
+      {
+        "id": 15732644,
+        "date": "2026-10-03",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 19884,
+        "otherPartyNif": "516480430",
+        "otherPartyName": "INA - INSTITUTO NACIONAL DE ADMINISTRAÇÃO, I.P.",
+        "object": "Aquisição de serviços para a conceção de conteúdos pedagógicos e produção de recursos de aprendizagem para três cursos sobre ambientes e fer"
+      },
+      {
         "id": 9314987,
         "date": "2022-06-09",
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 19847.16,
         "otherPartyNif": "503093742",
-        "otherPartyName": "AdP - Águas de Portugal, SGPS, S. A.",
+        "otherPartyName": "AdP - Águas de Portugal, SGPS, SA",
         "object": "2022_056AD – AQUISIÇÃO DE SERVIÇOS DE SUBSCRIÇÃO DE PORTAL DE DENÚNCIA DE IRREGULARIDADES"
       },
       {
@@ -621,7 +688,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 18606,
         "otherPartyNif": "502549254",
-        "otherPartyName": "COMISSÃO DO MERCADO DE VALORES MOBILIARIOS",
+        "otherPartyName": "Comissão do Mercado de Valores Mobiliários",
         "object": "Ajuste Direto n.º 06/2024"
       },
       {
@@ -640,7 +707,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 15087,
         "otherPartyNif": "501559094",
-        "otherPartyName": "Universidade Nova de Lisboa",
+        "otherPartyName": "Universidade Nova de Lisboa - Reitoria",
         "object": "ADG-60-2021- Implementação de um Data Lake em Cloud para dar suporte ao projeto MEData, no âmbito do Sistema de Apoio à Modernização Adminis"
       },
       {
@@ -649,7 +716,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 14256,
         "otherPartyNif": "503311332",
-        "otherPartyName": "EMEL - Empresa Municipal de Mobilidade e Estacionamento de Lisboa, E. M., S. A.",
+        "otherPartyName": "EMEL - Empresa Municipal de Mobilidade e Estacionamento de Lisboa, EM, SA",
         "object": "AD 29/25 - Subscrição para licenciamento da plataforma de gestão de denúncias"
       },
       {
@@ -658,7 +725,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 14099.4,
         "otherPartyNif": "507023129",
-        "otherPartyName": "Lisboa Ocidental, SRU - Sociedade de Reabilitação Urbana, E.E.M.",
+        "otherPartyName": "Lisboa Ocidental, SRU - Sociedade de Reabilitação Urbana EM, SA",
         "object": "AQUISIÇÃO DE SERVIÇOS PARA IMPLEMENTAÇÃO DE SISTEMA DE GESTÃO DE DENÚNCIAS, SERVIÇO DE SUPORTE E FORMAÇÃO"
       },
       {
@@ -686,7 +753,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 12419.4,
         "otherPartyNif": "503311332",
-        "otherPartyName": "EMEL - EMPRESA MUNICIPAL DE MOBILIDADE E ESTACIONAMENTO DE LISBOA, E.M., S.A.",
+        "otherPartyName": "EMEL - Empresa Municipal de Mobilidade e Estacionamento de Lisboa, EM, SA",
         "object": "AD 31/22 - Aquisição de serviços de licenciamento de plataforma de gestão de denúncias"
       },
       {
@@ -696,8 +763,17 @@
         "valueEUR": 10054.8,
         "valueAmendedEUR": 10054.8,
         "otherPartyNif": "517686260",
-        "otherPartyName": "Agência para a Integração, Migrações e Asilo, I. P.",
+        "otherPartyName": "Agência para a Integração Migrações e Asilo",
         "object": "aquisição de licenças de software para gestão de plataforma de denúncias"
+      },
+      {
+        "id": 15625764,
+        "date": "2026-08-18",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 9980.8,
+        "otherPartyNif": "517622610",
+        "otherPartyName": "Comissão de Coordenação e Desenvolvimento Regional de Lisboa e Vale do Tejo, IP",
+        "object": "Aquisição de licenciamento de software, em regime Software as a Service que permita a atualização do canal de denúncia da CCDR LVT, I.P."
       },
       {
         "id": 10052327,
@@ -706,7 +782,7 @@
         "valueEUR": 8711.2,
         "valueAmendedEUR": 8711.2,
         "otherPartyNif": "600076610",
-        "otherPartyName": "Direção-Geral de Energia e Geologia",
+        "otherPartyName": "Direção Geral de Energia e Geologia",
         "object": "Proc. 320/SCP-DCP/DGEG/2022 - Fornecimento de licença de utilização de sistema whistleblowing para implementação do canal interno de denunci"
       },
       {
@@ -715,7 +791,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 8139.6,
         "otherPartyNif": "500595313",
-        "otherPartyName": "Companhia Carris de Ferro de Lisboa, E. M., S. A.",
+        "otherPartyName": "Companhia Carris de Ferro de Lisboa, EM, SA",
         "object": "Aquisição de Licença para uma Plataforma para o Canal de Denúncia Interno"
       },
       {
@@ -732,7 +808,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 7660.8,
         "otherPartyNif": "508786193",
-        "otherPartyName": "Unidade Local de Saúde do Alto Minho, E. P. E.",
+        "otherPartyName": "Unidade Local de Saúde do Alto Minho, EPE (ULSAM)",
         "object": "Plataforma Canal de Denúncia"
       },
       {
@@ -750,7 +826,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 7080,
         "otherPartyNif": "500906840",
-        "otherPartyName": "EPAL - Empresa Portuguesa das Águas Livres, S.A.",
+        "otherPartyName": "EPAL, Empresa Portuguesa das Águas Livres S.A.",
         "object": "Aquisição de Serviços de Localização através de fornecimento de dados das interrupções e suspensões dos abastecimentos de água sempre a pedi"
       },
       {
@@ -769,7 +845,7 @@
         "valueEUR": 6203.16,
         "valueAmendedEUR": 6203.16,
         "otherPartyNif": "508136644",
-        "otherPartyName": "Instituto de Financiamento da Agricultura e Pescas - IFAP, I. P.",
+        "otherPartyName": "Instituto de Financiamento da Agricultura e Pescas, IP",
         "object": "AQUISIÇÃO DE SERVIÇOS DE UMA SOLUÇÃO DE CANAL DE DENUNCIA ENTRE 2023-2026"
       },
       {
@@ -779,7 +855,7 @@
         "valueEUR": 5731.2,
         "valueAmendedEUR": 5731.2,
         "otherPartyNif": "510322506",
-        "otherPartyName": "Camões - Instituto da Cooperação e da Língua, I. P.",
+        "otherPartyName": "Camões - Instituto da Cooperação e da Língua, IP",
         "object": "Aquisição de Plataforma de Gestão de Denúncias"
       },
       {
@@ -798,7 +874,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 5731.2,
         "otherPartyNif": "501389660",
-        "otherPartyName": "Laboratório Nacional de Engenharia Civil, I. P.",
+        "otherPartyName": "LNEC - Laboratório Nacional de Engenharia Civil,IP",
         "object": "Canal de denúncias LNEC - 2023/2025"
       },
       {
@@ -807,7 +883,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 4276,
         "otherPartyNif": "509540716",
-        "otherPartyName": "Serviços Partilhados do Ministério da Saúde, E. P. E.",
+        "otherPartyName": "Serviços Partilhados do Ministério da Saúde, EPE",
         "object": "Sistema de controlo de impressão"
       },
       {
@@ -817,7 +893,7 @@
         "valueEUR": 4051.2,
         "valueAmendedEUR": 4051.2,
         "otherPartyNif": "510928374",
-        "otherPartyName": "Agência para o Desenvolvimento e Coesão, I.P.",
+        "otherPartyName": "Agência para o Desenvolvimento e Coesão, IP",
         "object": "Aquisição de licenciamento de plataforma que garanta o tratamento de denúncias internas \ne externas para cumprimento da Lei n.º 93/2021, de "
       },
       {
@@ -836,7 +912,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 1188,
         "otherPartyNif": "508188423",
-        "otherPartyName": "Administração Central do Sistema de Saúde, I. P.",
+        "otherPartyName": "Administração Central Sistema de Saúde, IP",
         "object": "Aquisição de uma plataforma de canais para denúncia para a Administração Central do Sistema de Saúde, I.P."
       },
       {
@@ -845,7 +921,7 @@
         "procedureType": "Concurso público",
         "valueEUR": 0,
         "otherPartyNif": "510342191",
-        "otherPartyName": "Entidade de Serviços Partilhados da Administração Pública, I. P.",
+        "otherPartyName": "Entidade de Serviços Partilhados da Administração Pública, IP",
         "object": "Pprestação de serviços de consultadoria, desenvolvimento e manutenção de software"
       },
       {
@@ -854,7 +930,7 @@
         "procedureType": "Concurso público",
         "valueEUR": 0,
         "otherPartyNif": "510342191",
-        "otherPartyName": "Entidade de Serviços Partilhados da Administração Pública, I. P.",
+        "otherPartyName": "Entidade de Serviços Partilhados da Administração Pública, IP",
         "object": "Prestação de serviços de consultadoria, desenvolvimento e manutenção de software"
       },
       {
@@ -863,7 +939,7 @@
         "procedureType": "Concurso público",
         "valueEUR": 0,
         "otherPartyNif": "510342191",
-        "otherPartyName": "Entidade de Serviços Partilhados da Administração Pública, I. P.",
+        "otherPartyName": "Entidade de Serviços Partilhados da Administração Pública, IP",
         "object": "Prestação de serviços de consultadoria, desenvolvimento e manutenção de software"
       },
       {
@@ -872,7 +948,7 @@
         "procedureType": "Concurso público",
         "valueEUR": 0,
         "otherPartyNif": "510342191",
-        "otherPartyName": "Entidade de Serviços Partilhados da Administração Pública, I. P.",
+        "otherPartyName": "Entidade de Serviços Partilhados da Administração Pública, IP",
         "object": "Prestação de serviços de consultadoria, desenvolvimento e manutenção de software"
       },
       {
@@ -881,7 +957,7 @@
         "procedureType": "Concurso limitado por prévia qualificação",
         "valueEUR": 0,
         "otherPartyNif": "500792771",
-        "otherPartyName": "Banco de Portugal",
+        "otherPartyName": "BANCO DE PORTUGAL",
         "object": "OA039223 -  Acordo-Quadro para serviços de desenvolvimento e consultoria de sistemas de informação - Lote 5 - Desenvolvimento Business Intel"
       },
       {
@@ -890,7 +966,7 @@
         "procedureType": "Concurso limitado por prévia qualificação",
         "valueEUR": 0,
         "otherPartyNif": "500792771",
-        "otherPartyName": "Banco de Portugal",
+        "otherPartyName": "BANCO DE PORTUGAL",
         "object": "OA039223 - Acordo-Quadro para serviços de desenvolvimento e consultoria de sistemas de informação - Lote 6 - Desenvolvimento Inteligência Ar"
       }
     ],
@@ -902,7 +978,7 @@
         "procedureType": "Ao abrigo de acordo-quadro (art.º 259.º)",
         "valueEUR": 2000000,
         "otherPartyNif": "500792771",
-        "otherPartyName": "Banco de Portugal",
+        "otherPartyName": "BANCO DE PORTUGAL",
         "object": "Aquisição de serviços de desenvolvimento de sistemas de informação em projetos e atividades que envolvem as plataformas e tecnologias de Bus"
       },
       {
@@ -910,6 +986,7 @@
         "date": "2026-01-27",
         "procedureType": "Concurso público",
         "valueEUR": 1799635.2,
+        "valueAmendedEUR": 1799635.2,
         "discountPct": 0,
         "otherPartyNif": "509540716",
         "otherPartyName": "Serviços Partilhados do Ministério da Saúde, EPE",
@@ -923,7 +1000,7 @@
         "valueAmendedEUR": 1601418.4,
         "discountPct": 0,
         "otherPartyNif": "509540716",
-        "otherPartyName": "SPMS - Serviços Partilhados do Ministério da Saúde, E. P. E.",
+        "otherPartyName": "Serviços Partilhados do Ministério da Saúde, EPE",
         "object": "Aquisição de solução de registo oncológico nacional (RON) para os cuidados de saúde – Pilar 3 – Reforma dos SI Disponibilizados aos Profissi"
       },
       {
@@ -931,6 +1008,7 @@
         "date": "2026-01-12",
         "procedureType": "Concurso público",
         "valueEUR": 1428282.24,
+        "valueAmendedEUR": 1428282.24,
         "discountPct": 0,
         "otherPartyNif": "509540716",
         "otherPartyName": "Serviços Partilhados do Ministério da Saúde, EPE",
@@ -941,16 +1019,7 @@
         "date": "2026-03-30",
         "procedureType": "Concurso público",
         "valueEUR": 1016949.12,
-        "discountPct": 0,
-        "otherPartyNif": "509540716",
-        "otherPartyName": "Serviços Partilhados do Ministério da Saúde, EPE",
-        "object": "Aquisição de solução tecnológica de speech-to-text e NLP que permita preenchimento adequado de diários clínicos e similares, no âmbito hospi"
-      },
-      {
-        "id": 14414931,
-        "date": "2026-03-30",
-        "procedureType": "Concurso público",
-        "valueEUR": 1016949.12,
+        "valueAmendedEUR": 1016949.12,
         "discountPct": 0,
         "otherPartyNif": "509540716",
         "otherPartyName": "Serviços Partilhados do Ministério da Saúde, EPE",
@@ -962,7 +1031,7 @@
         "procedureType": "Ao abrigo de acordo-quadro (art.º 259.º)",
         "valueEUR": 1000000,
         "otherPartyNif": "500792771",
-        "otherPartyName": "Banco de Portugal",
+        "otherPartyName": "BANCO DE PORTUGAL",
         "object": "OA002225 - aquisição de serviços de desenvolvimento em Inteligência Artificial (IA) e Analítica Avançada (ao abrigo do acordo-quadro OA03922"
       },
       {
@@ -972,7 +1041,7 @@
         "valueEUR": 901256,
         "discountPct": 0.0249,
         "otherPartyNif": "501627413",
-        "otherPartyName": "Associação Nacional de Municipios Portugueses",
+        "otherPartyName": "ANMP - Associação Nacional de Municípios Portugueses",
         "object": "Aquisição de serviços externos, no âmbito do projeto Observatório do Poder Local (OPL)"
       },
       {
@@ -1003,7 +1072,7 @@
         "valueEUR": 363547.2,
         "discountPct": 0.2682,
         "otherPartyNif": "509540716",
-        "otherPartyName": "SPMS - Serviços Partilhados do Ministério da Saúde, E. P. E.",
+        "otherPartyName": "Serviços Partilhados do Ministério da Saúde, EPE",
         "object": "Serviços de manutenção para o portal ECO@SAÚDE"
       },
       {
@@ -1033,7 +1102,7 @@
         "valueEUR": 341952.1,
         "discountPct": 0.3105,
         "otherPartyNif": "509540716",
-        "otherPartyName": "SPMS - Serviços Partilhados do Ministério da Saúde, E. P. E.",
+        "otherPartyName": "Serviços Partilhados do Ministério da Saúde, EPE",
         "object": "Serviços de apoio à conferência e de suporte técnico para o CCMSNS"
       },
       {
@@ -1043,7 +1112,7 @@
         "valueEUR": 274000,
         "discountPct": 0.6342,
         "otherPartyNif": "516150359",
-        "otherPartyName": "TML - Transportes Metropolitanos de Lisboa, E. M. T., S. A.",
+        "otherPartyName": "TML - Transportes Metropolitanos de Lisboa, EMT, SA",
         "object": "Aquisição de serviços especializados de desenvolvimento de software"
       },
       {
@@ -1053,7 +1122,7 @@
         "valueEUR": 267112.8,
         "discountPct": 0.5968,
         "otherPartyNif": "509540716",
-        "otherPartyName": "SPMS - Serviços Partilhados do Ministério da Saúde, E. P. E.",
+        "otherPartyName": "Serviços Partilhados do Ministério da Saúde, EPE",
         "object": "Serviços de manutenção para o Sistema de Gestão de Entidades de Saúde (SGES) - Lote 1 - Serviços de Manutenção Aplicacional"
       },
       {
@@ -1063,7 +1132,7 @@
         "valueEUR": 259219.2,
         "discountPct": 0.5917,
         "otherPartyNif": "509540716",
-        "otherPartyName": "SPMS - Serviços Partilhados do Ministério da Saúde, E. P. E.",
+        "otherPartyName": "Serviços Partilhados do Ministério da Saúde, EPE",
         "object": "Serviços de Manutenção para o Registo Nacional de Não Dadores (RENNDA) e Registo Nacional do Testamento Vital (RENTEV) - Lote 2 - Registo Na"
       },
       {
@@ -1073,7 +1142,7 @@
         "valueEUR": 247627.2,
         "discountPct": 0.6262,
         "otherPartyNif": "509540716",
-        "otherPartyName": "SPMS - Serviços Partilhados do Ministério da Saúde, E. P. E.",
+        "otherPartyName": "Serviços Partilhados do Ministério da Saúde, EPE",
         "object": "Serviços de manutenção para o Sistema de Gestão de Entidades de Saúde (SGES) - Lote 2 - Serviços de Testagem (quality Assurance) e suporte T"
       },
       {
@@ -1083,7 +1152,7 @@
         "valueEUR": 237600,
         "discountPct": 0.6672,
         "otherPartyNif": "503933813",
-        "otherPartyName": "Infraestruturas de Portugal, S. A.",
+        "otherPartyName": "Infraestruturas de Portugal",
         "object": "Prestação de serviços Desenvolvimento SAP, Desenvolvimento Outsystems e Desenvolvimento . net"
       },
       {
@@ -1093,7 +1162,7 @@
         "valueEUR": 236697.6,
         "discountPct": 0.6271,
         "otherPartyNif": "509540716",
-        "otherPartyName": "SPMS - Serviços Partilhados do Ministério da Saúde, E. P. E.",
+        "otherPartyName": "Serviços Partilhados do Ministério da Saúde, EPE",
         "object": "Serviços de Manutenção para o Registo Nacional de Não Dadores (RENNDA) e Registo Nacional do Testamento Vital (RENTEV) - Lote 1 - Registo Na"
       },
       {
@@ -1103,7 +1172,7 @@
         "valueEUR": 207562.5,
         "discountPct": 0.7093,
         "otherPartyNif": "503933813",
-        "otherPartyName": "Infraestruturas de Portugal, S. A.",
+        "otherPartyName": "Infraestruturas de Portugal",
         "object": "Prestação de serviços Desenvolvimento SAP, Desenvolvimento Outsystems e Desenvolvimento . net"
       },
       {
@@ -1123,7 +1192,7 @@
         "valueEUR": 154980,
         "discountPct": 0.7829,
         "otherPartyNif": "503933813",
-        "otherPartyName": "Infraestruturas de Portugal, S. A.",
+        "otherPartyName": "Infraestruturas de Portugal",
         "object": "Prestação de serviços Desenvolvimento SAP, Desenvolvimento Outsystems e Desenvolvimento . net"
       },
       {
@@ -1134,7 +1203,7 @@
         "valueAmendedEUR": 166465.95,
         "discountPct": 0.203,
         "otherPartyNif": "503494933",
-        "otherPartyName": "Instituto Politécnico do Cávado e do Ave",
+        "otherPartyName": "Universidade Politécnica do Cávado e do Ave",
         "object": "Aquisição de bolsas de horas de serviços especializados, para conceção e desenvolvimento de projetos de engenharia de software e arquitetura"
       },
       {
@@ -1146,6 +1215,16 @@
         "otherPartyNif": "502011378",
         "otherPartyName": "Universidade do Minho",
         "object": "Levantamento de processos da USCP e aquisição de plataforma digital de gestão de processos de contratação pública"
+      },
+      {
+        "id": 11487638,
+        "date": "2025-06-05",
+        "procedureType": "Concurso público",
+        "valueEUR": 138170,
+        "discountPct": 0.2531,
+        "otherPartyNif": "510928374",
+        "otherPartyName": "Agência para o Desenvolvimento e Coesão, IP",
+        "object": "Aquisição de serviços para a realização do estudo de Avaliação de Fundos Europeus: Qualificação superior de jovens\""
       }
     ],
     "supplierNotShown": {
@@ -1157,70 +1236,76 @@
       "valueEUR": 0
     },
     "amendments": {
-      "amendedContractCount": 15,
+      "amendedContractCount": 18,
       "amendmentDeltaEUR": 0
     },
     "discounts": {
-      "withAnuncioCount": 16,
-      "meanDiscountPct": 0.2607,
+      "withAnuncioCount": 17,
+      "meanDiscountPct": 0.2587,
       "histogram": [
         0,
         8,
         0,
         0,
         0,
-        4,
+        5,
         4
       ]
     },
-    "distinctBuyers": 38,
+    "distinctBuyers": 44,
     "distinctSuppliers": 0,
     "topBuyers": [
       {
         "nif": "509540716",
-        "name": "Serviços Partilhados do Ministério da Saúde, E. P. E.",
+        "name": "Serviços Partilhados do Ministério da Saúde, EPE",
         "count": 6,
         "valueEUR": 3753561.88
       },
       {
+        "nif": "501328599",
+        "name": "Autoridade de Supervisão de Seguros e Fundos de Pensões",
+        "count": 1,
+        "valueEUR": 2495603.88
+      },
+      {
         "nif": "504322915",
-        "name": "Instituto de Informática, I. P.",
+        "name": "Instituto de Informática, I.P.",
         "count": 2,
         "valueEUR": 1461195.2
       },
       {
         "nif": "516150359",
-        "name": "TML - Transportes Metropolitanos de Lisboa, E. M. T., S. A.",
-        "count": 1,
-        "valueEUR": 475000
+        "name": "TML - Transportes Metropolitanos de Lisboa, EMT, SA",
+        "count": 2,
+        "valueEUR": 688000
       },
       {
         "nif": "501559094",
-        "name": "Universidade Nova de Lisboa",
+        "name": "Universidade Nova de Lisboa - Reitoria",
         "count": 3,
         "valueEUR": 412087
       },
       {
         "nif": "502549254",
-        "name": "COMISSÃO DO MERCADO DE VALORES MOBILIARIOS",
+        "name": "Comissão do Mercado de Valores Mobiliários",
         "count": 5,
         "valueEUR": 368428.96
       },
       {
+        "nif": "501208950",
+        "name": "APS - Administração dos Portos de Sines e do Algarve, SA",
+        "count": 4,
+        "valueEUR": 274948.75
+      },
+      {
         "nif": "600084779",
-        "name": "Autoridade Tributária e Aduaneira",
+        "name": "AUTORIDADE TRIBUTARIA ADUANEIRA",
         "count": 3,
         "valueEUR": 263984.18
       },
       {
-        "nif": "501208950",
-        "name": "APS - Administração dos Portos de Sines e do Algarve, S. A.",
-        "count": 3,
-        "valueEUR": 196324.75
-      },
-      {
         "nif": "517091178",
-        "name": "MENAC - Mecanismo Nacional Anticorrupção",
+        "name": "Mecanismo Nacional Anticorrupção",
         "count": 3,
         "valueEUR": 171628.33
       },
@@ -1229,12 +1314,6 @@
         "name": "Município de Oeiras",
         "count": 3,
         "valueEUR": 133781.2
-      },
-      {
-        "nif": "510089224",
-        "name": "Instituto Português do Desporto e Juventude, I. P.",
-        "count": 3,
-        "valueEUR": 115000
       }
     ],
     "topSuppliers": []

@@ -8,6 +8,24 @@
       "role": "Deputado",
       "entity": "Assembleia da República",
       "board": "Assembleia da República",
+      "startDate": "2024-03-26T20:20:00.000Z",
+      "endDate": "2025-06-02T16:08:00.000Z",
+      "natureTypeLabel": "Replace",
+      "year": 2026
+    },
+    {
+      "role": "Deputado",
+      "entity": "Assembleia da República",
+      "board": "Assembleia da República",
+      "startDate": "2024-03-26T20:20:00.000Z",
+      "endDate": null,
+      "natureTypeLabel": "Replace",
+      "year": 2026
+    },
+    {
+      "role": "Deputado",
+      "entity": "Assembleia da República",
+      "board": "Assembleia da República",
       "startDate": "2024-05-26T19:20:00.000Z",
       "endDate": "2025-05-17T23:00:00.000Z",
       "natureTypeLabel": "Cessação",
@@ -32,8 +50,8 @@
       "year": 2024
     }
   ],
-  "declarationCount": 4,
-  "mostRecentDeclarationId": 7077,
+  "declarationCount": 6,
+  "mostRecentDeclarationId": 14327,
   "parliamentary": null,
   "companies": [
     {
@@ -41,6 +59,38 @@
       "displayName": "ISCSP - Universidade de Lisboa",
       "canonicalName": "Instituto Superior de Ciências Sociais e Políticas",
       "links": [
+        {
+          "kind": "activity",
+          "declarationId": 14327,
+          "ongoing": true,
+          "declaredRole": "Professor Auxiliar com Agregação em regime de Tenure",
+          "declaredStartDate": "2005-08-31T23:00:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "activity",
+          "declarationId": 14327,
+          "ongoing": true,
+          "declaredRole": "Investigador e Membro Integrado",
+          "declaredStartDate": "2010-08-31T23:00:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "activity",
+          "declarationId": 14317,
+          "ongoing": true,
+          "declaredRole": "Professor Auxiliar com Agregação em regime de Tenure",
+          "declaredStartDate": "2005-08-31T23:00:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "activity",
+          "declarationId": 14317,
+          "ongoing": true,
+          "declaredRole": "Investigador e Membro Integrado",
+          "declaredStartDate": "2010-08-31T23:00:00Z",
+          "declarationYear": 2026
+        },
         {
           "kind": "activity",
           "declarationId": 7077,
@@ -187,10 +237,50 @@
       }
     },
     {
+      "nif": "181333058",
+      "displayName": "António Pinto Pereira",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 14327,
+          "ongoing": true,
+          "declaredRole": "Advogado",
+          "declaredStartDate": "1992-08-06T16:31:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "activity",
+          "declarationId": 14317,
+          "ongoing": true,
+          "declaredRole": "Advogado",
+          "declaredStartDate": "1992-08-06T16:05:00Z",
+          "declarationYear": 2026
+        }
+      ],
+      "tier": "C",
+      "exposure": null
+    },
+    {
       "nif": "501610723",
       "displayName": "Sociedade Portuguesa de Geriatria e Gerontologia",
       "canonicalName": "Associação Médica de Gerontologia Social",
       "links": [
+        {
+          "kind": "activity",
+          "declarationId": 14327,
+          "ongoing": true,
+          "declaredRole": "Membro do Conselho Científico Multidisciplinar",
+          "declaredStartDate": "2012-04-30T23:00:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "activity",
+          "declarationId": 14317,
+          "ongoing": true,
+          "declaredRole": "Membro do Conselho Científico Multidisciplinar",
+          "declaredStartDate": "2012-04-30T23:00:00Z",
+          "declarationYear": 2026
+        },
         {
           "kind": "activity",
           "declarationId": 7077,
@@ -234,6 +324,23 @@
       "links": [
         {
           "kind": "activity",
+          "declarationId": 14327,
+          "ongoing": false,
+          "declaredRole": "Deputado",
+          "declaredStartDate": "2024-03-26T17:33:00Z",
+          "declaredEndDate": "2025-06-02T16:33:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "activity",
+          "declarationId": 14317,
+          "ongoing": true,
+          "declaredRole": "Deputado",
+          "declaredStartDate": "2024-03-26T15:30:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "activity",
           "declarationId": 4804,
           "ongoing": true,
           "declaredRole": "Deputado",
@@ -255,7 +362,7 @@
   ],
   "selfContracting": null,
   "totals": {
-    "linkedCompanies": 3,
+    "linkedCompanies": 4,
     "companiesWithContracts": 1,
     "totalExposureEUR": 1550805.45
   }

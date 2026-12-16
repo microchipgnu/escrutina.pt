@@ -8,14 +8,14 @@
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 4358,
-    "supplierCount": 0,
-    "supplierTotalEUR": 0,
-    "buyerCount": 4358,
-    "buyerTotalEUR": 171700539.57
+    "totalContracts": 5053,
+    "supplierCount": 1,
+    "supplierTotalEUR": 13740,
+    "buyerCount": 5052,
+    "buyerTotalEUR": 191609243.65
   },
   "politicians": [
     {
@@ -29,7 +29,17 @@
         "Presidente"
       ],
       "ongoing": false,
-      "exposure": null
+      "exposure": {
+        "contractCount": 1,
+        "totalValueEUR": 13740,
+        "ajusteDiretoCount": 0,
+        "ajusteDiretoValueEUR": 0,
+        "distinctBuyers": 1,
+        "firstYear": 2026,
+        "lastYear": 2026,
+        "duringLinkCount": 0,
+        "duringLinkValueEUR": 0
+      }
     },
     {
       "holderId": 5005,
@@ -44,7 +54,17 @@
         "Participação Académica"
       ],
       "ongoing": false,
-      "exposure": null
+      "exposure": {
+        "contractCount": 1,
+        "totalValueEUR": 13740,
+        "ajusteDiretoCount": 0,
+        "ajusteDiretoValueEUR": 0,
+        "distinctBuyers": 1,
+        "firstYear": 2026,
+        "lastYear": 2026,
+        "duringLinkCount": 0,
+        "duringLinkValueEUR": 0
+      }
     }
   ],
   "activity": {
@@ -116,8 +136,8 @@
           "valueEUR": 0
         },
         "buyer": {
-          "count": 429,
-          "valueEUR": 8250939.75
+          "count": 428,
+          "valueEUR": 8235399.75
         },
         "competitorCount": 0
       },
@@ -140,8 +160,8 @@
           "valueEUR": 0
         },
         "buyer": {
-          "count": 470,
-          "valueEUR": 19109386.42
+          "count": 471,
+          "valueEUR": 19179060.39
         },
         "competitorCount": 0
       },
@@ -152,8 +172,8 @@
           "valueEUR": 0
         },
         "buyer": {
-          "count": 770,
-          "valueEUR": 43222753.79
+          "count": 781,
+          "valueEUR": 41538884.37
         },
         "competitorCount": 0
       },
@@ -164,32 +184,48 @@
           "valueEUR": 0
         },
         "buyer": {
-          "count": 818,
-          "valueEUR": 37257711.17
+          "count": 854,
+          "valueEUR": 37964032.61
         },
         "competitorCount": 0
       },
       {
         "year": 2026,
         "supplier": {
-          "count": 0,
-          "valueEUR": 0
+          "count": 1,
+          "valueEUR": 13740
         },
         "buyer": {
-          "count": 316,
-          "valueEUR": 23049979.94
+          "count": 831,
+          "valueEUR": 38560165.49
         },
-        "competitorCount": 0
+        "competitorCount": 3
       }
     ],
-    "byProcedureType": {},
-    "supplierTop": [],
+    "byProcedureType": {
+      "Contratação excluída II": {
+        "count": 1,
+        "valueEUR": 13740
+      }
+    },
+    "supplierTop": [
+      {
+        "id": 15710227,
+        "date": "2026-09-18",
+        "procedureType": "Contratação excluída II",
+        "valueEUR": 13740,
+        "otherPartyNif": "508481287",
+        "otherPartyName": "Unidade Local de Saúde de Santa Maria, E. P. E.",
+        "object": "Prestação de serviços referente ao envio de unidades terapêuticas de sangue para a Unidade Local de Saúde de Santa Maria, E.P.E"
+      }
+    ],
     "buyerTop": [
       {
         "id": 11239111,
         "date": "2025-02-06",
         "procedureType": "Contratação excluída II",
         "valueEUR": 4900270.7,
+        "valueAmendedEUR": 4873795.21,
         "otherPartyNif": "500900469",
         "otherPartyName": "Serviço de Utilização Comum dos Hospitais",
         "object": "Prestação de Serviços de Alimentação à Unidade Local de Saúde do Oeste, EPE"
@@ -249,6 +285,7 @@
         "date": "2026-05-27",
         "procedureType": "Concurso público",
         "valueEUR": 2100000,
+        "valueAmendedEUR": 2100000,
         "discountPct": 0,
         "otherPartyNif": "500357129",
         "otherPartyName": "General Electric Healthcare Portugal, Sociedade Unipessoal, Lda.",
@@ -264,17 +301,6 @@
         "otherPartyNif": "507824652",
         "otherPartyName": "GS24 - HEALTHCARE SOLUTIONS, S.A.",
         "object": "Aquisição de Serviços para a Realização de MCDT na Área da Telerradiologia"
-      },
-      {
-        "id": 10694323,
-        "date": "2024-04-18",
-        "procedureType": "Concurso público",
-        "valueEUR": 1780390,
-        "valueAmendedEUR": 1780390,
-        "discountPct": 0.0029,
-        "otherPartyNif": "501251685",
-        "otherPartyName": "ALCON PORTUGAL-PRODUTOS E EQUIPAMENTOS OFTALMOLOGI",
-        "object": "Aquisição Material Oftalmologia c/ colocação de Equipamento"
       },
       {
         "id": 10694323,
@@ -331,6 +357,15 @@
         "object": "CP 11000223"
       },
       {
+        "id": 15877667,
+        "date": "2026-03-19",
+        "procedureType": "Ao abrigo de acordo-quadro (art.º 259.º)",
+        "valueEUR": 990000,
+        "otherPartyNif": "500191360",
+        "otherPartyName": "MERCK SHARP DOHME",
+        "object": "Aq. Medicamentos foro Oncológico e Imunomoduladores AQ (2023/491)SPMS"
+      },
+      {
         "id": 11294847,
         "date": "2025-02-24",
         "procedureType": "Contratação excluída II",
@@ -353,6 +388,7 @@
         "date": "2026-05-28",
         "procedureType": "Concurso público",
         "valueEUR": 849847.5,
+        "valueAmendedEUR": 849847.5,
         "discountPct": 0.2226,
         "otherPartyNif": "515098710",
         "otherPartyName": "TSH Amadora, S.A.",
@@ -386,6 +422,15 @@
         "otherPartyNif": "502124083",
         "otherPartyName": "Iberdrola Clientes Portugal, Unipessoal, Lda.",
         "object": "Aquisição de Eletricidade"
+      },
+      {
+        "id": 15706673,
+        "date": "2026-08-20",
+        "procedureType": "Contratação excluída II",
+        "valueEUR": 720000,
+        "otherPartyNif": "501866213",
+        "otherPartyName": "Associação de Socorros da Freguesia da Encarnação",
+        "object": "Aquisição da Prestação de Serviços para Transporte de Doentes em Ambulância ou VDTD"
       },
       {
         "id": 13538742,
@@ -440,6 +485,7 @@
         "date": "2025-07-07",
         "procedureType": "Concurso público",
         "valueEUR": 645500,
+        "valueAmendedEUR": 955190,
         "discountPct": 0,
         "otherPartyNif": "980655684",
         "otherPartyName": "CEPHEID IBERIA, S.L.U. (SUCURSAL EM PORTUGAL)",
@@ -552,6 +598,7 @@
         "date": "2025-02-27",
         "procedureType": "Concurso público",
         "valueEUR": 573274.56,
+        "valueAmendedEUR": 680825.66,
         "otherPartyNif": "500697370",
         "otherPartyName": "Petrogal, SA",
         "object": "Aquisição de Gás Natural para as Entidades do Ministério da Saúde e Serviço Nacional de Saúde para os meses de março a dezembro de 2025"
@@ -584,6 +631,16 @@
         "otherPartyNif": "501524177",
         "otherPartyName": "Biomerieux Portugal, SA.",
         "object": "Reagentes identificação e Antibiograma c/ Instalação  de equipamento"
+      },
+      {
+        "id": 15763413,
+        "date": "2026-10-12",
+        "procedureType": "Concurso público",
+        "valueEUR": 556500,
+        "discountPct": 0,
+        "otherPartyNif": "504223933",
+        "otherPartyName": "Medtronic Portugal, Lda.",
+        "object": "Aquisicao de Material de Energia Laparoscopica - 36 MESES"
       },
       {
         "id": 9938880,
@@ -651,34 +708,44 @@
         "otherPartyNif": "506111148",
         "otherPartyName": "KNOWER PROJECTS, S.A.",
         "object": "68028622 - PSM CIRURGIA"
-      },
-      {
-        "id": 8984566,
-        "date": "2021-03-11",
-        "procedureType": "Ajuste Direto Regime Geral",
-        "valueEUR": 532350,
-        "otherPartyNif": "500753636",
-        "otherPartyName": "Dr. Joaquim Chaves - Laboratório Analises Clinicas S.A.",
-        "object": "Testes de despiste COVID19 Proc.68025221"
-      },
-      {
-        "id": 8982189,
-        "date": "2021-04-01",
-        "procedureType": "Ajuste Direto Regime Geral",
-        "valueEUR": 516000,
-        "otherPartyNif": "501866213",
-        "otherPartyName": "Associação de Socorros da Freguesia da Encarnação",
-        "object": "Transporte de Doentes Internados na Urgência do CHO_Periodo de 1 abril a 30 de setembro"
       }
     ],
-    "competitorTop": [],
+    "competitorTop": [
+      {
+        "id": 15710224,
+        "date": "2026-09-18",
+        "procedureType": "Contratação excluída II",
+        "valueEUR": 44422,
+        "otherPartyNif": "508481287",
+        "otherPartyName": "Unidade Local de Saúde de Santa Maria, E. P. E.",
+        "object": "Prestação de serviços referente ao envio de unidades terapêuticas de sangue para a Unidade Local de Saúde de Santa Maria, E.P.E"
+      },
+      {
+        "id": 15711600,
+        "date": "2026-09-18",
+        "procedureType": "Contratação excluída II",
+        "valueEUR": 7999.2,
+        "otherPartyNif": "508481287",
+        "otherPartyName": "Unidade Local de Saúde de Santa Maria, E. P. E.",
+        "object": "Prestação de serviços referente ao envio de unidades terapêuticas de sangue para a Unidade Local de Saúde de Santa Maria, E.P.E"
+      },
+      {
+        "id": 15711593,
+        "date": "2026-09-18",
+        "procedureType": "Contratação excluída II",
+        "valueEUR": 4168,
+        "otherPartyNif": "508481287",
+        "otherPartyName": "Unidade Local de Saúde de Santa Maria, E. P. E.",
+        "object": "Prestação de serviços referente ao envio de unidades terapêuticas de sangue para a Unidade Local de Saúde de Santa Maria, E.P.E"
+      }
+    ],
     "supplierNotShown": {
       "count": 0,
       "valueEUR": 0
     },
     "buyerNotShown": {
-      "count": 4441,
-      "valueEUR": 123024818.09
+      "count": 5003,
+      "valueEUR": 138173829.63
     },
     "amendments": {
       "amendedContractCount": 0,
@@ -688,21 +755,28 @@
       "withAnuncioCount": 0,
       "meanDiscountPct": null
     },
-    "distinctBuyers": 0,
-    "distinctSuppliers": 815,
-    "topBuyers": [],
+    "distinctBuyers": 1,
+    "distinctSuppliers": 866,
+    "topBuyers": [
+      {
+        "nif": "508481287",
+        "name": "Unidade Local de Saúde de Santa Maria, E. P. E.",
+        "count": 1,
+        "valueEUR": 13740
+      }
+    ],
     "topSuppliers": [
       {
         "nif": "500900469",
         "name": "Serviço de Utilização Comum dos Hospitais",
-        "count": 25,
-        "valueEUR": 13485787.47
+        "count": 29,
+        "valueEUR": 14433344.96
       },
       {
         "nif": "501866213",
         "name": "Associação de Socorros da Freguesia da Encarnação - ASFE SAÚDE",
-        "count": 33,
-        "valueEUR": 7358844.07
+        "count": 44,
+        "valueEUR": 8393898.63
       },
       {
         "nif": "506111148",
@@ -718,39 +792,39 @@
       },
       {
         "nif": "500357129",
-        "name": "General Electric Healthcare Portugal Unipessoal, Lda",
+        "name": "General Electric Healthcare Portugal",
         "count": 20,
         "valueEUR": 3702815.49
       },
       {
-        "nif": "501251685",
-        "name": "ALCON PORTUGAL, LDA.",
-        "count": 9,
-        "valueEUR": 3692975
-      },
-      {
-        "nif": "500753636",
-        "name": "Dr. Joaquim Chaves - Laboratório de Análises Clínicas, SA",
-        "count": 56,
-        "valueEUR": 3393443.61
-      },
-      {
         "nif": "513074619",
         "name": "MEDAUTE- PRESTAÇAO DE SERVIÇOS E CUIDADOS DE SAUDE LDA",
-        "count": 24,
-        "valueEUR": 3350644.38
-      },
-      {
-        "nif": "502818093",
-        "name": "ULTRASONO RADIOLOGIA, LDA",
-        "count": 85,
-        "valueEUR": 3268716.65
+        "count": 26,
+        "valueEUR": 3657828.99
       },
       {
         "nif": "502124083",
         "name": "Iberdrola Clientes Portugal, Unipessoal, Lda",
-        "count": 9,
-        "valueEUR": 3179512.17
+        "count": 11,
+        "valueEUR": 3633257.55
+      },
+      {
+        "nif": "500753636",
+        "name": "Dr. Joaquim Chaves - Laboratório de Análises Clínicas, SA",
+        "count": 60,
+        "valueEUR": 3435608.43
+      },
+      {
+        "nif": "502818093",
+        "name": "ULTRASONO RADIOLOGIA, LDA",
+        "count": 95,
+        "valueEUR": 3431382.15
+      },
+      {
+        "nif": "500006148",
+        "name": "ABBOTT LABORATÓRIOS LDA",
+        "count": 58,
+        "valueEUR": 3121155.1
       }
     ]
   }

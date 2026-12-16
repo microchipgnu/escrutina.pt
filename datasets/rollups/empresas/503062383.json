@@ -7,12 +7,12 @@
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 7,
-    "supplierCount": 1,
-    "supplierTotalEUR": 150696,
+    "totalContracts": 8,
+    "supplierCount": 2,
+    "supplierTotalEUR": 214887.48,
     "buyerCount": 6,
     "buyerTotalEUR": 39602.17
   },
@@ -29,11 +29,11 @@
       ],
       "ongoing": false,
       "exposure": {
-        "contractCount": 1,
-        "totalValueEUR": 150696,
+        "contractCount": 2,
+        "totalValueEUR": 214887.48,
         "ajusteDiretoCount": 0,
         "ajusteDiretoValueEUR": 0,
-        "distinctBuyers": 1,
+        "distinctBuyers": 2,
         "firstYear": 2026,
         "lastYear": 2026,
         "duringLinkCount": 0,
@@ -82,8 +82,8 @@
       {
         "year": 2026,
         "supplier": {
-          "count": 1,
-          "valueEUR": 150696
+          "count": 2,
+          "valueEUR": 214887.48
         },
         "buyer": {
           "count": 0,
@@ -94,8 +94,8 @@
     ],
     "byProcedureType": {
       "Contratação excluída II": {
-        "count": 1,
-        "valueEUR": 150696
+        "count": 2,
+        "valueEUR": 214887.48
       }
     },
     "supplierTop": [
@@ -105,8 +105,17 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 150696,
         "otherPartyNif": "517686260",
-        "otherPartyName": "Agência para a Integração, Migrações e Asilo, IP",
+        "otherPartyName": "Agência para a Integração Migrações e Asilo",
         "object": "Serviços de mediação linguística e informativa junto dos cidadãos estrangeiros, no contexto do Projeto Piloto no Aeroporto de Lisboa, de for"
+      },
+      {
+        "id": 16044995,
+        "date": "2026-10-19",
+        "procedureType": "Contratação excluída II",
+        "valueEUR": 64191.48,
+        "otherPartyNif": "600006662",
+        "otherPartyName": "Comando Distrital Psp de Beja",
+        "object": "CE 323/DAC/2026 - Protocolo de Cooperação com ONG's em matéria de mediação cultural em postos de fronteira e locais conexos - AJPAS"
       }
     ],
     "buyerTop": [
@@ -172,14 +181,20 @@
       "withAnuncioCount": 0,
       "meanDiscountPct": null
     },
-    "distinctBuyers": 1,
+    "distinctBuyers": 2,
     "distinctSuppliers": 1,
     "topBuyers": [
       {
         "nif": "517686260",
-        "name": "Agência para a Integração, Migrações e Asilo, IP",
+        "name": "Agência para a Integração Migrações e Asilo",
         "count": 1,
         "valueEUR": 150696
+      },
+      {
+        "nif": "600006662",
+        "name": "Comando Distrital Psp de Beja",
+        "count": 1,
+        "valueEUR": 64191.48
       }
     ],
     "topSuppliers": [

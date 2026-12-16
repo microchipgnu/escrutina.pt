@@ -7,12 +7,12 @@
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 6,
-    "supplierCount": 6,
-    "supplierTotalEUR": 88046.28,
+    "totalContracts": 7,
+    "supplierCount": 7,
+    "supplierTotalEUR": 104246.28,
     "buyerCount": 0,
     "buyerTotalEUR": 0
   },
@@ -27,15 +27,15 @@
       "roles": [],
       "ongoing": true,
       "exposure": {
-        "contractCount": 2,
-        "totalValueEUR": 32400,
-        "ajusteDiretoCount": 2,
-        "ajusteDiretoValueEUR": 32400,
+        "contractCount": 3,
+        "totalValueEUR": 48600,
+        "ajusteDiretoCount": 3,
+        "ajusteDiretoValueEUR": 48600,
         "distinctBuyers": 1,
         "firstYear": 2024,
-        "lastYear": 2025,
-        "duringLinkCount": 2,
-        "duringLinkValueEUR": 32400
+        "lastYear": 2026,
+        "duringLinkCount": 3,
+        "duringLinkValueEUR": 48600
       }
     }
   ],
@@ -64,12 +64,24 @@
           "valueEUR": 0
         },
         "competitorCount": 0
+      },
+      {
+        "year": 2026,
+        "supplier": {
+          "count": 1,
+          "valueEUR": 16200
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
       }
     ],
     "byProcedureType": {
       "Ajuste Direto Regime Geral": {
-        "count": 2,
-        "valueEUR": 32400
+        "count": 3,
+        "valueEUR": 48600
       }
     },
     "supplierTop": [
@@ -90,6 +102,15 @@
         "otherPartyNif": "506932273",
         "otherPartyName": "Município de Vila de Rei",
         "object": "Prestação de Serviços Jurídicos"
+      },
+      {
+        "id": 15883750,
+        "date": "2026-10-30",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 16200,
+        "otherPartyNif": "506932273",
+        "otherPartyName": "Município de Vila de Rei",
+        "object": "Prestação de Serviços Jurídicos"
       }
     ],
     "buyerTop": [],
@@ -101,7 +122,7 @@
         "valueEUR": 57176,
         "discountPct": 0.1832,
         "otherPartyNif": "515515507",
-        "otherPartyName": "APIN EIM, SA",
+        "otherPartyName": "APIN - Empresa Intermunicipal de Ambiente do Pinhal Interior, EIM, SA",
         "object": "Aquisição de Serviços de Cobrança de Dívida Extrajudicial"
       }
     ],
@@ -127,8 +148,8 @@
       {
         "nif": "506932273",
         "name": "Município de Vila de Rei",
-        "count": 2,
-        "valueEUR": 32400
+        "count": 3,
+        "valueEUR": 48600
       }
     ],
     "topSuppliers": []

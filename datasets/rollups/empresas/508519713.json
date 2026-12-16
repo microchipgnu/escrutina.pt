@@ -1,20 +1,21 @@
 {
   "schemaVersion": 1,
   "nif": "508519713",
-  "canonicalName": "Instituto Politécnico de Lisboa",
+  "canonicalName": "Universidade Politécnica de Lisboa",
   "declaredNames": [
+    "ISCAL - Instituto Superior de Contabilidade e Administração",
     "Instituto Politécnico de Lisboa"
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 1419,
-    "supplierCount": 19,
-    "supplierTotalEUR": 658242.64,
-    "buyerCount": 1400,
-    "buyerTotalEUR": 69874579.1
+    "totalContracts": 1469,
+    "supplierCount": 23,
+    "supplierTotalEUR": 875298.64,
+    "buyerCount": 1446,
+    "buyerTotalEUR": 72373012.49
   },
   "politicians": [
     {
@@ -29,15 +30,15 @@
       ],
       "ongoing": true,
       "exposure": {
-        "contractCount": 17,
-        "totalValueEUR": 529411.37,
-        "ajusteDiretoCount": 12,
-        "ajusteDiretoValueEUR": 203776.81,
-        "distinctBuyers": 12,
+        "contractCount": 20,
+        "totalValueEUR": 738153.37,
+        "ajusteDiretoCount": 13,
+        "ajusteDiretoValueEUR": 240226.81,
+        "distinctBuyers": 14,
         "firstYear": 2014,
         "lastYear": 2026,
-        "duringLinkCount": 8,
-        "duringLinkValueEUR": 305230.7
+        "duringLinkCount": 11,
+        "duringLinkValueEUR": 513972.7
       }
     },
     {
@@ -52,15 +53,38 @@
       ],
       "ongoing": false,
       "exposure": {
-        "contractCount": 17,
-        "totalValueEUR": 529411.37,
-        "ajusteDiretoCount": 12,
-        "ajusteDiretoValueEUR": 203776.81,
-        "distinctBuyers": 12,
+        "contractCount": 20,
+        "totalValueEUR": 738153.37,
+        "ajusteDiretoCount": 13,
+        "ajusteDiretoValueEUR": 240226.81,
+        "distinctBuyers": 14,
         "firstYear": 2014,
         "lastYear": 2026,
         "duringLinkCount": 13,
         "duringLinkValueEUR": 485558.37
+      }
+    },
+    {
+      "holderId": 7753,
+      "name": "Pedro Miguel Correia Gonçalves",
+      "tier": "C",
+      "kinds": [
+        "activity"
+      ],
+      "roles": [
+        "Professor"
+      ],
+      "ongoing": true,
+      "exposure": {
+        "contractCount": 20,
+        "totalValueEUR": 738153.37,
+        "ajusteDiretoCount": 13,
+        "ajusteDiretoValueEUR": 240226.81,
+        "distinctBuyers": 14,
+        "firstYear": 2014,
+        "lastYear": 2026,
+        "duringLinkCount": 9,
+        "duringLinkValueEUR": 261070
       }
     }
   ],
@@ -205,8 +229,8 @@
           "valueEUR": 252902.7
         },
         "buyer": {
-          "count": 105,
-          "valueEUR": 7173430.86
+          "count": 104,
+          "valueEUR": 6525430.86
         },
         "competitorCount": 20
       },
@@ -229,20 +253,20 @@
           "valueEUR": 35539
         },
         "buyer": {
-          "count": 114,
-          "valueEUR": 12862445.37
+          "count": 116,
+          "valueEUR": 12900445.37
         },
         "competitorCount": 0
       },
       {
         "year": 2026,
         "supplier": {
-          "count": 1,
-          "valueEUR": 8314
+          "count": 4,
+          "valueEUR": 217056
         },
         "buyer": {
-          "count": 62,
-          "valueEUR": 3054901.08
+          "count": 87,
+          "valueEUR": 4055196.66
         },
         "competitorCount": 0
       }
@@ -253,8 +277,12 @@
         "valueEUR": 325634.56
       },
       "Ajuste Direto Regime Geral": {
-        "count": 12,
-        "valueEUR": 203776.81
+        "count": 13,
+        "valueEUR": 240226.81
+      },
+      "Contratação excluída II": {
+        "count": 2,
+        "valueEUR": 172292
       }
     },
     "supplierTop": [
@@ -264,8 +292,17 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 236350,
         "otherPartyNif": "600056120",
-        "otherPartyName": "Gabinete Nacional de Segurança (GNS)",
+        "otherPartyName": "Gabinete Nacional de Segurança",
         "object": "C-Academy - Aquisição de conteúdos científico-pedagógicos e aquisição de serviços de formação conexos"
+      },
+      {
+        "id": 15572089,
+        "date": "2026-04-08",
+        "procedureType": "Contratação excluída II",
+        "valueEUR": 163542,
+        "otherPartyNif": "502110660",
+        "otherPartyName": "Universidade Aberta",
+        "object": "Contrato interadministrativo para prestação de serviços de supervisão científica e pedagógica a estudantes inscritos nos cursos de profissio"
       },
       {
         "id": 7260923,
@@ -273,7 +310,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 57904,
         "otherPartyNif": "600037100",
-        "otherPartyName": "Direcção-Geral da Saúde (DGS)",
+        "otherPartyName": "Direção-Geral da Saúde",
         "object": "AQUISIÇÃO DE SERVIÇOS DE SEGURANÇA E SAÚDE DO TRABALHO NA MODALIDADE DE SERVIÇO EXTERNO"
       },
       {
@@ -291,8 +328,17 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 37500,
         "otherPartyNif": "600037002",
-        "otherPartyName": "INFARMED - Autoridade Nacional do Medicamento e Produtos de Saúde, I. P.",
+        "otherPartyName": "INFARMED - Autoridade Nacional do Medicamento e Produtos de Saúde I.P.",
         "object": "Contratação de serviços de assessoria técnica especializada na área de “Atuação em Gestão de Assuntos Públicos”"
+      },
+      {
+        "id": 15935988,
+        "date": "2026-11-13",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 36450,
+        "otherPartyNif": "518985024",
+        "otherPartyName": "Agência para a Gestão do Sistema Educativo, IP",
+        "object": "Serviços externos de Saúde no Trabalho (ST)para um total máximo de 350 trabalhadores(número previsto dependente da contratação) da AGSE que "
       },
       {
         "id": 5898288,
@@ -300,7 +346,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 26715.56,
         "otherPartyNif": "501389660",
-        "otherPartyName": "Laboratório Nacional de Engenharia Civil, I. P.",
+        "otherPartyName": "LNEC - Laboratório Nacional de Engenharia Civil,IP",
         "object": "Serviços de Saúde do Trabalho - ano 2019"
       },
       {
@@ -327,7 +373,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 15180.75,
         "otherPartyNif": "501389660",
-        "otherPartyName": "Laboratório Nacional de Engenharia Civil, I. P.",
+        "otherPartyName": "LNEC - Laboratório Nacional de Engenharia Civil,IP",
         "object": "Serviço de medicina do trabalho - Ano 2016"
       },
       {
@@ -345,7 +391,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 13270,
         "otherPartyNif": "510265006",
-        "otherPartyName": "Agência Nacional para a Qualificação e o Ensino Profissional, I. P.",
+        "otherPartyName": "Agência Nacional para a Qualificação e o Ensino Profissional, IP",
         "object": "Aquisição de serviços de segurança e saúde no trabalho para o ano de 2025"
       },
       {
@@ -356,6 +402,15 @@
         "otherPartyNif": "600084906",
         "otherPartyName": "Direção-Geral de Estatísticas da Educação e Ciência",
         "object": "Aquisição de serviços  saúde e segurança no trabalho"
+      },
+      {
+        "id": 15533008,
+        "date": "2026-08-25",
+        "procedureType": "Contratação excluída II",
+        "valueEUR": 8750,
+        "otherPartyNif": "600056120",
+        "otherPartyName": "Gabinete Nacional de Segurança",
+        "object": "Aquisição de serviços de formação C Academy - Roadshow de Implementação da NIS II"
       },
       {
         "id": 10605457,
@@ -372,7 +427,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 8314,
         "otherPartyNif": "600084906",
-        "otherPartyName": "Direção -Geral de Estatisticas da Educação e Ciência",
+        "otherPartyName": "Direção-Geral de Estatísticas da Educação e Ciência",
         "object": "O objeto deste procedimento consiste na aquisição de serviços de saúde e segurança no trabalho para 2026.\n-serviços de saúde ocupacional, qu"
       },
       {
@@ -381,7 +436,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 7000,
         "otherPartyNif": "501559094",
-        "otherPartyName": "Universidade Nova de Lisboa",
+        "otherPartyName": "Universidade Nova de Lisboa - Reitoria",
         "object": "Serviços referentes ao Acordo adicional ao Protocolo de Cooperação entre a ENSP e a ESTeSL - Cooperação com a Agência Portuguesa do Ambiente"
       },
       {
@@ -390,7 +445,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 3110,
         "otherPartyNif": "600023265",
-        "otherPartyName": "Instituto Politécnico da Guarda",
+        "otherPartyName": "Universidade Politécnica da Guarda",
         "object": "Aquisição de serviços de produção de conteúdos para a plataforma de suporte ao processo de empreendedorismo no âmbito do projeto Poli Entrep"
       },
       {
@@ -399,7 +454,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 1555,
         "otherPartyNif": "506971244",
-        "otherPartyName": "Instituto Politécnico de Leiria",
+        "otherPartyName": "Universidade de Leiria e Oeste",
         "object": "Aquisição de serviços de produção de conteúdos para a plataforma de suporte ao processo de empreendedorismo no âmbito do projeto Poli Entrep"
       },
       {
@@ -408,7 +463,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 50,
         "otherPartyNif": "509822932",
-        "otherPartyName": "Unidade Local de Saúde da Região de Leiria, E. P. E.",
+        "otherPartyName": "Unidade Local de Saúde da Região de Leiria, EPE",
         "object": "J0/1520/2024 C-Academy | IPL | Formação para Responsável de (Ciber)segurança"
       }
     ],
@@ -429,7 +484,7 @@
         "date": "2025-05-19",
         "procedureType": "Concurso público simplificado",
         "valueEUR": 2398566.54,
-        "valueAmendedEUR": 2533808.5,
+        "valueAmendedEUR": 3427802.1,
         "discountPct": 0.4967,
         "otherPartyNif": "513373101",
         "otherPartyName": "Redemaior Engenharia, Lda.",
@@ -440,6 +495,7 @@
         "date": "2025-09-01",
         "procedureType": "Concurso público simplificado",
         "valueEUR": 1970912.33,
+        "valueAmendedEUR": 2635993.11,
         "discountPct": 0.1268,
         "otherPartyNif": "513373101",
         "otherPartyName": "Redemaior Engenharia, Lda.",
@@ -568,15 +624,6 @@
         "object": "Fornecimento de eletricidade em regime de mercado livre para Portugal Continental"
       },
       {
-        "id": 10543831,
-        "date": "2023-12-22",
-        "procedureType": "Ao abrigo de acordo-quadro (art.º 259.º)",
-        "valueEUR": 648000,
-        "otherPartyNif": "502124083",
-        "otherPartyName": "Iberdrola Clientes Portugal, Unipessoal, Lda.",
-        "object": "Fornecimento de eletricidade em regime de mercado livre para Portugal Continental"
-      },
-      {
         "id": 11325813,
         "date": "2025-01-31",
         "procedureType": "Ao abrigo de acordo-quadro (art.º 259.º)",
@@ -618,7 +665,7 @@
         "date": "2025-05-19",
         "procedureType": "Concurso público simplificado",
         "valueEUR": 582676.79,
-        "valueAmendedEUR": 619087.98,
+        "valueAmendedEUR": 621056.08,
         "discountPct": 0.8777,
         "otherPartyNif": "513373101",
         "otherPartyName": "Redemaior Engenharia, Lda.",
@@ -835,6 +882,15 @@
         "object": "Manutenção de equipamentos de AVAC"
       },
       {
+        "id": 15627046,
+        "date": "2026-09-06",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 256343.97,
+        "otherPartyNif": "980079659",
+        "otherPartyName": "INETUM ESPAÑA, S.A. - Sucursal em Portugal",
+        "object": "Renovação do Licenciamento Microsoft Office 365 A3 para a Universidade Politécnica de Lisboa"
+      },
+      {
         "id": 10116346,
         "date": "2023-06-27",
         "procedureType": "Ajuste Direto Regime Geral",
@@ -899,7 +955,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 381450,
         "otherPartyNif": "600056120",
-        "otherPartyName": "Gabinete Nacional de Segurança (GNS)",
+        "otherPartyName": "Gabinete Nacional de Segurança",
         "object": "C-Academy - Aquisição de conteúdos científico-pedagógicos e aquisição de serviços de formação conexos"
       },
       {
@@ -908,7 +964,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 225450,
         "otherPartyNif": "600056120",
-        "otherPartyName": "Gabinete Nacional de Segurança (GNS)",
+        "otherPartyName": "Gabinete Nacional de Segurança",
         "object": "C-Academy - Aquisição de conteúdos científico-pedagógicos e aquisição de serviços de formação conexos"
       },
       {
@@ -917,7 +973,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 220100,
         "otherPartyNif": "600056120",
-        "otherPartyName": "Gabinete Nacional de Segurança (GNS)",
+        "otherPartyName": "Gabinete Nacional de Segurança",
         "object": "C-Academy - Aquisição de conteúdos científico-pedagógicos e aquisição de serviços de formação conexos"
       },
       {
@@ -926,7 +982,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 212600,
         "otherPartyNif": "600056120",
-        "otherPartyName": "Gabinete Nacional de Segurança (GNS)",
+        "otherPartyName": "Gabinete Nacional de Segurança",
         "object": "C-Academy - Aquisição de conteúdos científico-pedagógicos e aquisição de serviços de formação conexos"
       },
       {
@@ -935,7 +991,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 209600,
         "otherPartyNif": "600056120",
-        "otherPartyName": "Gabinete Nacional de Segurança (GNS)",
+        "otherPartyName": "Gabinete Nacional de Segurança",
         "object": "C-Academy - Aquisição de conteúdos científico-pedagógicos e aquisição de serviços de formação conexos"
       },
       {
@@ -944,7 +1000,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 202650,
         "otherPartyNif": "600056120",
-        "otherPartyName": "Gabinete Nacional de Segurança (GNS)",
+        "otherPartyName": "Gabinete Nacional de Segurança",
         "object": "C-Academy - Aquisição de conteúdos científico-pedagógicos e aquisição de serviços de formação conexos"
       },
       {
@@ -953,7 +1009,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 194000,
         "otherPartyNif": "600056120",
-        "otherPartyName": "Gabinete Nacional de Segurança (GNS)",
+        "otherPartyName": "Gabinete Nacional de Segurança",
         "object": "C-Academy - Aquisição de conteúdos científico-pedagógicos e aquisição de serviços de formação conexos"
       },
       {
@@ -961,8 +1017,9 @@
         "date": "2023-08-11",
         "procedureType": "Consulta Prévia",
         "valueEUR": 188150,
+        "valueAmendedEUR": 90450,
         "otherPartyNif": "600056120",
-        "otherPartyName": "Gabinete Nacional de Segurança (GNS)",
+        "otherPartyName": "Gabinete Nacional de Segurança",
         "object": "C-Academy - Aquisição de conteúdos científico-pedagógicos e aquisição de serviços de formação conexos"
       },
       {
@@ -970,8 +1027,9 @@
         "date": "2023-08-17",
         "procedureType": "Consulta Prévia",
         "valueEUR": 175650,
+        "valueAmendedEUR": 210950,
         "otherPartyNif": "600056120",
-        "otherPartyName": "Gabinete Nacional de Segurança (GNS)",
+        "otherPartyName": "Gabinete Nacional de Segurança",
         "object": "C-Academy - Aquisição de conteúdos científico-pedagógicos e aquisição de serviços de formação conexos"
       },
       {
@@ -980,7 +1038,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 159400,
         "otherPartyNif": "600056120",
-        "otherPartyName": "Gabinete Nacional de Segurança (GNS)",
+        "otherPartyName": "Gabinete Nacional de Segurança",
         "object": "C-Academy - Aquisição de conteúdos científico-pedagógicos e aquisição de serviços de formação conexos"
       },
       {
@@ -988,8 +1046,9 @@
         "date": "2023-08-16",
         "procedureType": "Consulta Prévia",
         "valueEUR": 154750,
+        "valueAmendedEUR": 135750,
         "otherPartyNif": "600056120",
-        "otherPartyName": "Gabinete Nacional de Segurança (GNS)",
+        "otherPartyName": "Gabinete Nacional de Segurança",
         "object": "C-Academy - Aquisição de conteúdos científico-pedagógicos e aquisição de serviços de formação conexos"
       },
       {
@@ -998,7 +1057,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 154100,
         "otherPartyNif": "600056120",
-        "otherPartyName": "Gabinete Nacional de Segurança (GNS)",
+        "otherPartyName": "Gabinete Nacional de Segurança",
         "object": "C-Academy - Aquisição de conteúdos científico-pedagógicos e aquisição de serviços de formação conexos"
       },
       {
@@ -1007,7 +1066,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 149850,
         "otherPartyNif": "600056120",
-        "otherPartyName": "Gabinete Nacional de Segurança (GNS)",
+        "otherPartyName": "Gabinete Nacional de Segurança",
         "object": "C-Academy - Aquisição de conteúdos científico-pedagógicos e aquisição de serviços de formação conexos"
       },
       {
@@ -1016,7 +1075,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 129250,
         "otherPartyNif": "600056120",
-        "otherPartyName": "Gabinete Nacional de Segurança (GNS)",
+        "otherPartyName": "Gabinete Nacional de Segurança",
         "object": "C-Academy - Aquisição de conteúdos científico-pedagógicos e aquisição de serviços de formação conexos"
       },
       {
@@ -1025,7 +1084,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 103400,
         "otherPartyNif": "600056120",
-        "otherPartyName": "Gabinete Nacional de Segurança (GNS)",
+        "otherPartyName": "Gabinete Nacional de Segurança",
         "object": "C-Academy - Aquisição de conteúdos científico-pedagógicos e aquisição de serviços de formação conexos"
       },
       {
@@ -1034,7 +1093,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 103400,
         "otherPartyNif": "600056120",
-        "otherPartyName": "Gabinete Nacional de Segurança (GNS)",
+        "otherPartyName": "Gabinete Nacional de Segurança",
         "object": "C-Academy - Aquisição de conteúdos científico-pedagógicos e aquisição de serviços de formação conexos"
       },
       {
@@ -1042,8 +1101,9 @@
         "date": "2023-08-09",
         "procedureType": "Consulta Prévia",
         "valueEUR": 103050,
+        "valueAmendedEUR": 15200,
         "otherPartyNif": "600056120",
-        "otherPartyName": "Gabinete Nacional de Segurança (GNS)",
+        "otherPartyName": "Gabinete Nacional de Segurança",
         "object": "C-Academy - Aquisição de conteúdos científico-pedagógicos e aquisição de serviços de formação conexos"
       },
       {
@@ -1052,7 +1112,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 90000,
         "otherPartyNif": "600056120",
-        "otherPartyName": "Gabinete Nacional de Segurança (GNS)",
+        "otherPartyName": "Gabinete Nacional de Segurança",
         "object": "C-Academy - Aquisição de conteúdos científico-pedagógicos e aquisição de serviços de formação conexos"
       },
       {
@@ -1061,7 +1121,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 63000,
         "otherPartyNif": "600056120",
-        "otherPartyName": "Gabinete Nacional de Segurança (GNS)",
+        "otherPartyName": "Gabinete Nacional de Segurança",
         "object": "C-Academy - Aquisição de conteúdos científico-pedagógicos e aquisição de serviços de formação conexos"
       },
       {
@@ -1079,7 +1139,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 30400,
         "otherPartyNif": "600056120",
-        "otherPartyName": "Gabinete Nacional de Segurança (GNS)",
+        "otherPartyName": "Gabinete Nacional de Segurança",
         "object": "C-Academy - Aquisição de conteúdos científico-pedagógicos e aquisição de serviços de formação conexos"
       },
       {
@@ -1088,7 +1148,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 5000,
         "otherPartyNif": "510342647",
-        "otherPartyName": "Instituto da Conservação da Natureza e das Florestas, I. P.",
+        "otherPartyName": "Instituto da Conservação da Natureza e das Florestas, IP",
         "object": "Serviços de apoio aos trabalhos decorrentes da Presidência Portuguesa da União Europeia, na área da biodiversidade marinha no âmbito da Conv"
       },
       {
@@ -1097,7 +1157,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 5000,
         "otherPartyNif": "510342647",
-        "otherPartyName": "Instituto da Conservação da Natureza e das Florestas, I. P.",
+        "otherPartyName": "Instituto da Conservação da Natureza e das Florestas, IP",
         "object": "Serviços de apoio aos trabalhos decorrentes da Presidência Portuguesa da União Europeia, na área da biodiversidade marinha no âmbito da Conv"
       },
       {
@@ -1106,7 +1166,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 5000,
         "otherPartyNif": "510342647",
-        "otherPartyName": "Instituto da Conservação da Natureza e das Florestas, I. P.",
+        "otherPartyName": "Instituto da Conservação da Natureza e das Florestas, IP",
         "object": "Serviços de apoio aos trabalhos decorrentes da Presidência Portuguesa da União Europeia, na área da biodiversidade marinha no âmbito da Conv"
       },
       {
@@ -1115,7 +1175,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 5000,
         "otherPartyNif": "510342647",
-        "otherPartyName": "Instituto da Conservação da Natureza e das Florestas, I. P.",
+        "otherPartyName": "Instituto da Conservação da Natureza e das Florestas, IP",
         "object": "Serviços de apoio aos trabalhos decorrentes da Presidência Portuguesa da União Europeia, na área da biodiversidade marinha no âmbito da Conv"
       }
     ],
@@ -1124,8 +1184,8 @@
       "valueEUR": 0
     },
     "buyerNotShown": {
-      "count": 1247,
-      "valueEUR": 34525804.66
+      "count": 1273,
+      "valueEUR": 35307756.27
     },
     "amendments": {
       "amendedContractCount": 0,
@@ -1135,14 +1195,20 @@
       "withAnuncioCount": 0,
       "meanDiscountPct": null
     },
-    "distinctBuyers": 12,
-    "distinctSuppliers": 495,
+    "distinctBuyers": 14,
+    "distinctSuppliers": 498,
     "topBuyers": [
       {
         "nif": "600056120",
-        "name": "Gabinete Nacional de Segurança (GNS)",
+        "name": "Gabinete Nacional de Segurança",
+        "count": 2,
+        "valueEUR": 245100
+      },
+      {
+        "nif": "502110660",
+        "name": "Universidade Aberta",
         "count": 1,
-        "valueEUR": 236350
+        "valueEUR": 163542
       },
       {
         "nif": "501294996",
@@ -1152,21 +1218,27 @@
       },
       {
         "nif": "600037100",
-        "name": "Direcção-Geral da Saúde (DGS)",
+        "name": "Direção-Geral da Saúde",
         "count": 1,
         "valueEUR": 57904
       },
       {
         "nif": "501389660",
-        "name": "Laboratório Nacional de Engenharia Civil, I. P.",
+        "name": "LNEC - Laboratório Nacional de Engenharia Civil,IP",
         "count": 2,
         "valueEUR": 41896.31
       },
       {
         "nif": "600037002",
-        "name": "INFARMED - Autoridade Nacional do Medicamento e Produtos de Saúde, I. P.",
+        "name": "INFARMED - Autoridade Nacional do Medicamento e Produtos de Saúde I.P.",
         "count": 1,
         "valueEUR": 37500
+      },
+      {
+        "nif": "518985024",
+        "name": "Agência para a Gestão do Sistema Educativo, IP",
+        "count": 1,
+        "valueEUR": 36450
       },
       {
         "nif": "600084906",
@@ -1185,26 +1257,14 @@
         "name": "Instituto de Oftalmologia do Dr. Gama Pinto",
         "count": 1,
         "valueEUR": 17900
-      },
-      {
-        "nif": "501559094",
-        "name": "Universidade Nova de Lisboa",
-        "count": 1,
-        "valueEUR": 7000
-      },
-      {
-        "nif": "600023265",
-        "name": "Instituto Politécnico da Guarda",
-        "count": 1,
-        "valueEUR": 3110
       }
     ],
     "topSuppliers": [
       {
         "nif": "513373101",
         "name": "Redemaior Engenharia, Lda.",
-        "count": 3,
-        "valueEUR": 4952155.66
+        "count": 4,
+        "valueEUR": 4981304.05
       },
       {
         "nif": "502611057",
@@ -1237,12 +1297,6 @@
         "valueEUR": 2199111.15
       },
       {
-        "nif": "502124083",
-        "name": "Iberdrola Clientes Portugal, Unipessoal, Lda.",
-        "count": 6,
-        "valueEUR": 2183816.12
-      },
-      {
         "nif": "507194934",
         "name": "ToInovate Consulting Consultoria em Recursos Informáticos, Lda",
         "count": 13,
@@ -1253,6 +1307,12 @@
         "name": "PETRÓLEOS DE PORTUGAL - PETROGAL, S.A.",
         "count": 5,
         "valueEUR": 1847135.88
+      },
+      {
+        "nif": "502124083",
+        "name": "Iberdrola Clientes Portugal, Unipessoal, Lda.",
+        "count": 5,
+        "valueEUR": 1535816.12
       },
       {
         "nif": "502629428",

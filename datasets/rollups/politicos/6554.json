@@ -23,6 +23,15 @@
       "year": 2026
     },
     {
+      "role": "Vogal Executiva",
+      "entity": "Hospital Professor Doutor Fernando Fonseca, E.P.E.",
+      "board": "Conselho de Administração",
+      "startDate": "2020-03-11T13:49:00.000Z",
+      "endDate": "2023-07-04T07:54:00.000Z",
+      "natureTypeLabel": "Final",
+      "year": 2026
+    },
+    {
       "role": "Vogal",
       "entity": "Instituto Nacional de Emergência Médica, I.P.",
       "board": "Conselho Diretivo",
@@ -50,15 +59,23 @@
       "year": 2024
     }
   ],
-  "declarationCount": 5,
-  "mostRecentDeclarationId": 13757,
+  "declarationCount": 7,
+  "mostRecentDeclarationId": 14265,
   "parliamentary": null,
   "companies": [
     {
       "nif": "503035416",
       "displayName": "Unidade Local de Saúde Amadora Sintra",
-      "canonicalName": "Unidade Local de Saúde de Amadora/Sintra, EPE",
+      "canonicalName": "Unidade Local de Saude Amadora/Sintra, E.P.E.",
       "links": [
+        {
+          "kind": "activity",
+          "declarationId": 14265,
+          "ongoing": true,
+          "declaredRole": "Diretora de Produção",
+          "declaredStartDate": "2025-11-03T09:24:00Z",
+          "declarationYear": 2026
+        },
         {
           "kind": "activity",
           "declarationId": 13756,
@@ -78,15 +95,15 @@
       ],
       "tier": "B",
       "exposure": {
-        "contractCount": 13,
-        "totalValueEUR": 444573.37,
+        "contractCount": 16,
+        "totalValueEUR": 490450.3,
         "ajusteDiretoCount": 2,
         "ajusteDiretoValueEUR": 30188,
         "distinctBuyers": 6,
         "firstYear": 2016,
         "lastYear": 2026,
-        "duringLinkCount": 7,
-        "duringLinkValueEUR": 85668.87,
+        "duringLinkCount": 10,
+        "duringLinkValueEUR": 131545.8,
         "byYear": [
           [
             2016,
@@ -105,8 +122,8 @@
           ],
           [
             2026,
-            5,
-            82934.36
+            8,
+            128811.29
           ]
         ]
       }
@@ -116,6 +133,6 @@
   "totals": {
     "linkedCompanies": 1,
     "companiesWithContracts": 1,
-    "totalExposureEUR": 444573.37
+    "totalExposureEUR": 490450.3
   }
 }

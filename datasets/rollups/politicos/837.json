@@ -19,6 +19,51 @@
   "parliamentary": null,
   "companies": [
     {
+      "nif": "505335018",
+      "displayName": "Assembleia municipal de Gaia",
+      "canonicalName": "Município de Vila Nova de Gaia",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 12421,
+          "ongoing": false,
+          "declaredRole": "Membro assembleia municipal de Gaia - inerente",
+          "declaredStartDate": "2013-10-20T23:00:00Z",
+          "declaredEndDate": "2025-11-20T00:00:00Z",
+          "declarationYear": 2026
+        }
+      ],
+      "tier": "C",
+      "exposure": {
+        "contractCount": 14,
+        "totalValueEUR": 651147.75,
+        "ajusteDiretoCount": 1,
+        "ajusteDiretoValueEUR": 679,
+        "distinctBuyers": 2,
+        "firstYear": 2015,
+        "lastYear": 2026,
+        "duringLinkCount": 7,
+        "duringLinkValueEUR": 2814.65,
+        "byYear": [
+          [
+            2015,
+            1,
+            679
+          ],
+          [
+            2025,
+            9,
+            2560.1
+          ],
+          [
+            2026,
+            4,
+            647908.65
+          ]
+        ]
+      }
+    },
+    {
       "nif": "506693600",
       "displayName": "Junta Freguesia Vilar de Andorinho",
       "canonicalName": "Freguesia de Vilar de Andorinho",
@@ -64,51 +109,6 @@
       }
     },
     {
-      "nif": "505335018",
-      "displayName": "Assembleia municipal de Gaia",
-      "canonicalName": "Município de Vila Nova de Gaia",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 12421,
-          "ongoing": false,
-          "declaredRole": "Membro assembleia municipal de Gaia - inerente",
-          "declaredStartDate": "2013-10-20T23:00:00Z",
-          "declaredEndDate": "2025-11-20T00:00:00Z",
-          "declarationYear": 2026
-        }
-      ],
-      "tier": "C",
-      "exposure": {
-        "contractCount": 13,
-        "totalValueEUR": 4146.4,
-        "ajusteDiretoCount": 1,
-        "ajusteDiretoValueEUR": 679,
-        "distinctBuyers": 1,
-        "firstYear": 2015,
-        "lastYear": 2026,
-        "duringLinkCount": 7,
-        "duringLinkValueEUR": 2814.65,
-        "byYear": [
-          [
-            2015,
-            1,
-            679
-          ],
-          [
-            2025,
-            9,
-            2560.1
-          ],
-          [
-            2026,
-            3,
-            907.3
-          ]
-        ]
-      }
-    },
-    {
       "nif": "506453880",
       "displayName": "Centro de Dia Ana Caetano e Salvador Caetano",
       "canonicalName": "Centro de Dia e Jardim-de-Infância Salvador Caetano e Ana Caetano - IPSS",
@@ -131,6 +131,6 @@
   "totals": {
     "linkedCompanies": 3,
     "companiesWithContracts": 2,
-    "totalExposureEUR": 39301.4
+    "totalExposureEUR": 686302.75
   }
 }

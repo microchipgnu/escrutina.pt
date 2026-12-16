@@ -8,14 +8,14 @@
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 820,
+    "totalContracts": 849,
     "supplierCount": 0,
     "supplierTotalEUR": 0,
-    "buyerCount": 820,
-    "buyerTotalEUR": 16885856.89
+    "buyerCount": 849,
+    "buyerTotalEUR": 17883374.83
   },
   "politicians": [
     {
@@ -210,8 +210,8 @@
           "valueEUR": 0
         },
         "buyer": {
-          "count": 72,
-          "valueEUR": 1450022.38
+          "count": 90,
+          "valueEUR": 2217567.54
         },
         "competitorCount": 0
       }
@@ -286,6 +286,25 @@
         "object": "Pavimentações diversas em Quarteira"
       },
       {
+        "id": 15788248,
+        "date": "2026-09-14",
+        "procedureType": "Concurso público",
+        "valueEUR": 306994.68,
+        "discountPct": 0.3665,
+        "otherPartyNif": "502005505",
+        "otherPartyName": "J. J. BRITO - SOCIEDADE DE CONSTRUÇÕES, LDA.",
+        "object": "Requalificação da Rua Manuel Faria"
+      },
+      {
+        "id": 15442431,
+        "date": "2026-08-04",
+        "procedureType": "Ao abrigo de acordo-quadro (art.º 258.º)",
+        "valueEUR": 264915,
+        "otherPartyNif": "508306000",
+        "otherPartyName": "Lubrifuel - Combustiveis e Lubrificantes, Lda",
+        "object": "Fornecimento de Combustíveis de origem fóssil, através de Cartão Eletrónico"
+      },
+      {
         "id": 7102390,
         "date": "2020-09-01",
         "procedureType": "Concurso público",
@@ -300,6 +319,7 @@
         "date": "2026-02-10",
         "procedureType": "Concurso público",
         "valueEUR": 189876.84,
+        "valueAmendedEUR": 174097.33,
         "discountPct": 0.1589,
         "otherPartyNif": "505820706",
         "otherPartyName": "Construções Pedra Vidraça Algarvia Lda.",
@@ -533,7 +553,7 @@
         "date": "2021-07-09",
         "procedureType": "Consulta Prévia",
         "valueEUR": 74500,
-        "valueAmendedEUR": 74500,
+        "valueAmendedEUR": 107075,
         "otherPartyNif": "507136535",
         "otherPartyName": "MPT - MOBILIDADE E PLANEAMENTO DO TERRITÓRIO, LDA",
         "object": "Elaboração do projeto de Arquitetura Paisagista para reabilitação urbana da avenida Infante Sagres"
@@ -680,24 +700,6 @@
         "otherPartyNif": "513810641",
         "otherPartyName": "Vieru & Rosca – Construção Civil, Lda",
         "object": "Reparação de pavimentos pedonais, incluindo rejuntamento de calçadas"
-      },
-      {
-        "id": 10926627,
-        "date": "2024-09-04",
-        "procedureType": "Consulta Prévia",
-        "valueEUR": 53722.54,
-        "otherPartyNif": "503257567",
-        "otherPartyName": "Strong Sharon, Soluções de Segurança, S.A.",
-        "object": "Fornecimento e instalação de sistema CCTV e alarme"
-      },
-      {
-        "id": 7415804,
-        "date": "2020-12-03",
-        "procedureType": "Consulta Prévia",
-        "valueEUR": 52823.61,
-        "otherPartyNif": "507730160",
-        "otherPartyName": "LPNP, unipessoal, lda.",
-        "object": "Alteração de um estabelecimento de comercio de bebidas a um espaço multiusos."
       }
     ],
     "competitorTop": [],
@@ -706,8 +708,8 @@
       "valueEUR": 0
     },
     "buyerNotShown": {
-      "count": 775,
-      "valueEUR": 9014030.7
+      "count": 793,
+      "valueEUR": 9316212.33
     },
     "amendments": {
       "amendedContractCount": 0,
@@ -718,7 +720,7 @@
       "meanDiscountPct": null
     },
     "distinctBuyers": 0,
-    "distinctSuppliers": 168,
+    "distinctSuppliers": 172,
     "topBuyers": [],
     "topSuppliers": [
       {
@@ -752,8 +754,14 @@
         "valueEUR": 541126.69
       },
       {
+        "nif": "508306000",
+        "name": "LUBRIFUEL ‐ COMBUSTÍVEIS E LUBRIFICANTES LDA",
+        "count": 3,
+        "valueEUR": 492715
+      },
+      {
         "nif": "513810641",
-        "name": "Vieru & Rosca, Lda.",
+        "name": "Vieru & Rosca, Construção Civil, Lda.",
         "count": 12,
         "valueEUR": 426490.77
       },
@@ -774,12 +782,6 @@
         "name": "Relvas, Nunes&Luz, Lda",
         "count": 10,
         "valueEUR": 346248.19
-      },
-      {
-        "nif": "507730160",
-        "name": "LPNP, unipessoal, lda.",
-        "count": 5,
-        "valueEUR": 300633.81
       }
     ]
   }

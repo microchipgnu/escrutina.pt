@@ -8,14 +8,23 @@
       "role": "Presidente",
       "entity": "Conselho Económico e Social",
       "board": "Presidente",
+      "startDate": "2026-05-07T14:14:00.000Z",
+      "endDate": null,
+      "natureTypeLabel": "ReElection",
+      "year": 2026
+    },
+    {
+      "role": "Presidente",
+      "entity": "Conselho Económico e Social",
+      "board": "Presidente",
       "startDate": "2024-07-04T14:14:00.000Z",
       "endDate": "2028-07-03T14:15:00.000Z",
       "natureTypeLabel": "Inicial",
       "year": 2024
     }
   ],
-  "declarationCount": 1,
-  "mostRecentDeclarationId": 2435,
+  "declarationCount": 2,
+  "mostRecentDeclarationId": 14334,
   "parliamentary": null,
   "companies": [
     {
@@ -23,6 +32,15 @@
       "displayName": "Cruz Vermelha Portuguesa",
       "canonicalName": "Cruz Vermelha Portuguesa",
       "links": [
+        {
+          "kind": "activity",
+          "declarationId": 14334,
+          "ongoing": false,
+          "declaredRole": "Vogal Direção Nacional",
+          "declaredStartDate": "2023-07-01T16:11:00Z",
+          "declaredEndDate": "2024-06-30T16:13:00Z",
+          "declarationYear": 2026
+        },
         {
           "kind": "activity",
           "declarationId": 2435,
@@ -35,15 +53,15 @@
       ],
       "tier": "B",
       "exposure": {
-        "contractCount": 645,
-        "totalValueEUR": 42485158.19,
-        "ajusteDiretoCount": 346,
-        "ajusteDiretoValueEUR": 28112491.1,
-        "distinctBuyers": 163,
+        "contractCount": 685,
+        "totalValueEUR": 45197654,
+        "ajusteDiretoCount": 354,
+        "ajusteDiretoValueEUR": 28452065.25,
+        "distinctBuyers": 167,
         "firstYear": 2012,
         "lastYear": 2026,
-        "duringLinkCount": 43,
-        "duringLinkValueEUR": 1903930.13,
+        "duringLinkCount": 45,
+        "duringLinkValueEUR": 1979777.22,
         "byYear": [
           [
             2012,
@@ -107,18 +125,18 @@
           ],
           [
             2024,
-            56,
-            2531456.8
+            58,
+            2607303.89
           ],
           [
             2025,
-            108,
-            8033440.83
+            109,
+            8073440.83
           ],
           [
             2026,
-            49,
-            19982324.88
+            86,
+            22578973.6
           ]
         ]
       }
@@ -128,6 +146,6 @@
   "totals": {
     "linkedCompanies": 1,
     "companiesWithContracts": 1,
-    "totalExposureEUR": 42485158.19
+    "totalExposureEUR": 45197654
   }
 }

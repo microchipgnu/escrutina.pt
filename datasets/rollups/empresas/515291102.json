@@ -1,11 +1,21 @@
 {
   "schemaVersion": 1,
   "nif": "515291102",
-  "canonicalName": null,
+  "canonicalName": "Celoslux, Lda.",
   "declaredNames": [
     "CelosLux Lda"
   ],
-  "lifetime": null,
+  "country": {
+    "name": "Portugal",
+    "code": "PRT"
+  },
+  "lifetime": {
+    "totalContracts": 1,
+    "supplierCount": 1,
+    "supplierTotalEUR": 14736,
+    "buyerCount": 0,
+    "buyerTotalEUR": 0
+  },
   "politicians": [
     {
       "holderId": 7288,
@@ -18,13 +28,51 @@
         "Diretor técnico"
       ],
       "ongoing": true,
-      "exposure": null
+      "exposure": {
+        "contractCount": 1,
+        "totalValueEUR": 14736,
+        "ajusteDiretoCount": 1,
+        "ajusteDiretoValueEUR": 14736,
+        "distinctBuyers": 1,
+        "firstYear": 2026,
+        "lastYear": 2026,
+        "duringLinkCount": 1,
+        "duringLinkValueEUR": 14736
+      }
     }
   ],
   "activity": {
-    "perYear": [],
-    "byProcedureType": {},
-    "supplierTop": [],
+    "perYear": [
+      {
+        "year": 2026,
+        "supplier": {
+          "count": 1,
+          "valueEUR": 14736
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
+      }
+    ],
+    "byProcedureType": {
+      "Ajuste Direto Regime Geral": {
+        "count": 1,
+        "valueEUR": 14736
+      }
+    },
+    "supplierTop": [
+      {
+        "id": 15878853,
+        "date": "2026-10-28",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 14736,
+        "otherPartyNif": "505211696",
+        "otherPartyName": "Município de Arcos de Valdevez",
+        "object": "PO 628/2026 - Execução de Ramal Elétrico, Estrada Senhora da Cabeça, UF de Guilhadeses e Santar, Arcos de Valdevez"
+      }
+    ],
     "buyerTop": [],
     "competitorTop": [],
     "supplierNotShown": {
@@ -43,9 +91,16 @@
       "withAnuncioCount": 0,
       "meanDiscountPct": null
     },
-    "distinctBuyers": 0,
+    "distinctBuyers": 1,
     "distinctSuppliers": 0,
-    "topBuyers": [],
+    "topBuyers": [
+      {
+        "nif": "505211696",
+        "name": "Município de Arcos de Valdevez",
+        "count": 1,
+        "valueEUR": 14736
+      }
+    ],
     "topSuppliers": []
   }
 }

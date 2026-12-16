@@ -1,10 +1,34 @@
 {
   "schemaVersion": 1,
   "holderId": 5930,
-  "name": "Luísa Maria Lobo Da Costa Macedo Areosa Ribeiro",
-  "nif": "130417530",
+  "name": "Luísa Maria Lobo da Costa Macedo Areosa Ribeiro",
+  "nif": null,
   "oppositionKeys": [],
   "declarations": [
+    {
+      "declarationId": 14989,
+      "natureType": 4,
+      "natureTypeLabel": "Cessação",
+      "year": 2026,
+      "startDate": "2024-03-26T00:00:00.000Z",
+      "endDate": "2025-06-01T23:00:00.000Z",
+      "entity": "Assembleia da República",
+      "board": "Assembleia da República",
+      "role": "Deputado",
+      "deliveryDate": "2026-10-16T13:20:45.873Z"
+    },
+    {
+      "declarationId": 14958,
+      "natureType": 1,
+      "natureTypeLabel": "Inicial",
+      "year": 2026,
+      "startDate": "2025-11-03T12:07:00.000Z",
+      "endDate": "2029-11-15T16:29:00.000Z",
+      "entity": "Câmara Municipal do Cartaxo",
+      "board": "Câmara Municipal",
+      "role": "Vereadora",
+      "deliveryDate": "2026-10-12T12:31:14.033Z"
+    },
     {
       "declarationId": 2213,
       "natureType": 16,
@@ -30,8 +54,283 @@
       "deliveryDate": "2024-05-16T13:09:39.670Z"
     }
   ],
-  "mostRecentDeclarationId": 2213,
+  "mostRecentDeclarationId": 14989,
   "content": [
+    {
+      "declarationId": 14989,
+      "fields": [
+        {
+          "uuid": "b8de313d-cc0d-445d-b211-368794d7a2df",
+          "label": "Exercício de funções em regime de exclusividade",
+          "type": "RadioBtn",
+          "value": "1"
+        },
+        {
+          "uuid": "54854c64-5845-40bb-a536-8c03da55420a",
+          "label": "Sexo",
+          "type": "RadioBtn",
+          "value": "F"
+        },
+        {
+          "uuid": "a5bf96eb-8af0-4c05-bb76-a15f57f8490d",
+          "label": "Naturalidade",
+          "type": "Text",
+          "value": "luisa.areosa@ch.parlamento.pt"
+        },
+        {
+          "uuid": "25fa81a1-70d2-4fca-8292-4717ba2e8cdb",
+          "label": "Data nascimento",
+          "type": "DatePicker",
+          "value": "1958-06-30T00:00:00"
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826211",
+          "label": "Estado Civil",
+          "type": "Multiselect",
+          "value": 1
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826212",
+          "label": "Regime de Bens",
+          "type": "Multiselect",
+          "value": 0
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826213",
+          "label": "Nome do cônjuge ou unido/a de facto",
+          "type": "Text",
+          "value": "JOSÉ EDUARDO MARTINS AREOSA RIBEIRO"
+        },
+        {
+          "uuid": "2b75bfd8-392e-49d7-866f-1353a5e765c3",
+          "label": "Concelho",
+          "type": "Text",
+          "value": "Cartaxo"
+        }
+      ],
+      "lists": [
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 0,
+          "cells": {
+            "col1": "Professora",
+            "col2": "Agrupamento de Escolas Marcelino Mesquita",
+            "col3": "Ensino",
+            "col4": "Cartaxo",
+            "col5": "1",
+            "col6": "1986-08-31T23:00:00Z",
+            "col7": null,
+            "col8": null,
+            "col9": "600079791"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 1,
+          "cells": {
+            "col1": "Comercial Bimby",
+            "col2": "Vorwerk",
+            "col3": "Comercial",
+            "col4": "Lisboa",
+            "col5": "1",
+            "col6": "2006-09-04T23:00:00Z",
+            "col7": "2024-03-25T00:00:00Z",
+            "col8": null,
+            "col9": "502633220"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 2,
+          "cells": {
+            "col1": "Membro da Assembleia Municipal",
+            "col2": "Câmara Municipal do Cartaxo",
+            "col3": "Política",
+            "col4": "Cartaxo",
+            "col5": "1",
+            "col6": "2021-10-20T23:00:00Z",
+            "col7": "2025-11-02T00:00:00Z",
+            "col8": null,
+            "col9": "506780902"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 3,
+          "cells": {
+            "col1": "DEPUTADA",
+            "col2": "AR",
+            "col3": "POLÍTICA",
+            "col4": "PALÁCIO DE S BENTO",
+            "col5": "1",
+            "col6": "2024-03-26T00:00:00Z",
+            "col7": "2025-06-01T23:00:00Z",
+            "col8": null,
+            "col9": "600054128"
+          }
+        }
+      ],
+      "hiddenByReason": {
+        "0": 373,
+        "1": 174,
+        "4": 20,
+        "5": 1
+      }
+    },
+    {
+      "declarationId": 14958,
+      "fields": [
+        {
+          "uuid": "22cdd43f-aebd-43c1-8b47-0eafedb644c8",
+          "label": "Outro Órgão",
+          "type": "Text",
+          "value": "Vereadora"
+        },
+        {
+          "uuid": "6a4b3e2d-c82c-49f8-a1c0-5ad86ddb0d67",
+          "label": "Outro Cargo/Função",
+          "type": "Text",
+          "value": "Outro Cargo "
+        },
+        {
+          "uuid": "d34723dc-dc8f-4515-abc3-eb2a16d58ed1",
+          "label": "Outro Titular",
+          "type": "Text",
+          "value": "Luisa Maria Lobo da Costa Macedo Areosa Ribeiro"
+        },
+        {
+          "uuid": "b8de313d-cc0d-445d-b211-368794d7a2df",
+          "label": "Exercício de funções em regime de exclusividade",
+          "type": "RadioBtn",
+          "value": "0"
+        },
+        {
+          "uuid": "54854c64-5845-40bb-a536-8c03da55420a",
+          "label": "Sexo",
+          "type": "RadioBtn",
+          "value": "F"
+        },
+        {
+          "uuid": "a5bf96eb-8af0-4c05-bb76-a15f57f8490d",
+          "label": "Naturalidade",
+          "type": "Text",
+          "value": "Lisboa"
+        },
+        {
+          "uuid": "25fa81a1-70d2-4fca-8292-4717ba2e8cdb",
+          "label": "Data nascimento",
+          "type": "DatePicker",
+          "value": "1958-06-30T00:00:00"
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826211",
+          "label": "Estado Civil",
+          "type": "Multiselect",
+          "value": 1
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826212",
+          "label": "Regime de Bens",
+          "type": "Multiselect",
+          "value": 0
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826213",
+          "label": "Nome do cônjuge ou unido/a de facto",
+          "type": "Text",
+          "value": "José Eduardo Martins Aresosa Ribeiro"
+        },
+        {
+          "uuid": "2b75bfd8-392e-49d7-866f-1353a5e765c3",
+          "label": "Concelho",
+          "type": "Text",
+          "value": "Cartaxo"
+        }
+      ],
+      "lists": [
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 0,
+          "cells": {
+            "col1": "Professora",
+            "col2": "Agrupamento de escolas Marcelino Mesquita",
+            "col3": "Ensino",
+            "col4": "Cartaxo",
+            "col5": "1",
+            "col6": "1986-08-31T23:00:00Z",
+            "col7": "2024-03-25T00:00:00Z",
+            "col8": null,
+            "col9": "600079791"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 1,
+          "cells": {
+            "col1": "Comercial Bimby",
+            "col2": "Vorwerk ",
+            "col3": "Comercial",
+            "col4": "Lisboa",
+            "col5": "1",
+            "col6": "2006-09-04T23:00:00Z",
+            "col7": "2024-03-25T00:00:00Z",
+            "col8": null,
+            "col9": "502633220"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 2,
+          "cells": {
+            "col1": "Membro da Assembleia Municipal",
+            "col2": "Câmara Municipal do cartaxo",
+            "col3": "Política",
+            "col4": "Cartaxo",
+            "col5": "1",
+            "col6": "2021-10-20T23:00:00Z",
+            "col7": "2025-11-02T00:00:00Z",
+            "col8": null,
+            "col9": "506780902"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 3,
+          "cells": {
+            "col1": "Deputada",
+            "col2": "Assembleia da República",
+            "col3": "Política",
+            "col4": "Palácio de S. Bento",
+            "col5": "1",
+            "col6": "2024-03-26T00:00:00Z",
+            "col7": "2025-06-01T23:00:00Z",
+            "col8": null,
+            "col9": "600054128"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 4,
+          "cells": {
+            "col1": "Vereadora ",
+            "col2": "Câmara Municipal do Cartaxo",
+            "col3": "Política",
+            "col4": "Cartaxo",
+            "col5": "1",
+            "col6": "2025-11-03T00:00:00Z",
+            "col7": null,
+            "col8": null,
+            "col9": "506780902"
+          }
+        }
+      ],
+      "hiddenByReason": {
+        "0": 355,
+        "1": 165,
+        "4": 19,
+        "5": 1
+      }
+    },
     {
       "declarationId": 2213,
       "fields": [
@@ -156,7 +455,7 @@
   "provenance": {
     "sourceId": "entidade_transparencia",
     "sourceUrl": "https://entidadetransparencia.pt/titularidades/holder-5930/declaracoes",
-    "fetchedAt": "2026-04-22T16:58:58.530Z",
+    "fetchedAt": "2026-12-16T16:03:05.742Z",
     "extractorVersion": "ept-declarations@0.2.0"
   }
 }

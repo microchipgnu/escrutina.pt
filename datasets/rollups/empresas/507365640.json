@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
   "nif": "507365640",
-  "canonicalName": "Pedrivaloes",
+  "canonicalName": "Pedrivalões, Lda",
   "declaredNames": [
     "Pedrivalões Lda"
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 128,
-    "supplierCount": 128,
-    "supplierTotalEUR": 15104854.1,
+    "totalContracts": 130,
+    "supplierCount": 130,
+    "supplierTotalEUR": 15483654.1,
     "buyerCount": 0,
     "buyerTotalEUR": 0
   },
@@ -29,8 +29,8 @@
       ],
       "ongoing": false,
       "exposure": {
-        "contractCount": 126,
-        "totalValueEUR": 15025778.55,
+        "contractCount": 127,
+        "totalValueEUR": 15110278.55,
         "ajusteDiretoCount": 36,
         "ajusteDiretoValueEUR": 1644923.61,
         "distinctBuyers": 24,
@@ -209,25 +209,25 @@
           "count": 0,
           "valueEUR": 0
         },
-        "competitorCount": 30
+        "competitorCount": 31
       },
       {
         "year": 2026,
         "supplier": {
-          "count": 5,
-          "valueEUR": 748655
+          "count": 6,
+          "valueEUR": 833155
         },
         "buyer": {
           "count": 0,
           "valueEUR": 0
         },
-        "competitorCount": 10
+        "competitorCount": 18
       }
     ],
     "byProcedureType": {
       "Concurso público": {
-        "count": 61,
-        "valueEUR": 11879861.04
+        "count": 62,
+        "valueEUR": 11964361.04
       },
       "Ajuste Direto Regime Geral": {
         "count": 36,
@@ -366,6 +366,7 @@
         "date": "2025-11-13",
         "procedureType": "Concurso público",
         "valueEUR": 278300,
+        "valueAmendedEUR": 326385.81,
         "discountPct": 0.0105,
         "otherPartyNif": "506641376",
         "otherPartyName": "Município de Vila Verde",
@@ -738,12 +739,22 @@
         "object": "Movimentações de Terras para Melhoria do Desenho Urbano da Rua Heróis do Ultramar"
       },
       {
+        "id": 15573496,
+        "date": "2026-08-27",
+        "procedureType": "Concurso público",
+        "valueEUR": 84500,
+        "discountPct": 0.1333,
+        "otherPartyNif": "506641376",
+        "otherPartyName": "Município de Vila Verde",
+        "object": "Fornecimento Contínuo de Tout Venant - ABGE (2026)"
+      },
+      {
         "id": 2814003,
         "date": "2016-12-07",
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 83625.92,
         "otherPartyNif": "501442600",
-        "otherPartyName": "Instituto do Emprego e da Formação Profissional, I. P.",
+        "otherPartyName": "Centro de Formação e Reabilitação Profissional de Alcoitão",
         "object": "O presente contrato tem como objeto a execução de todos os trabalhos que integram a empreitada no Pavimento exterior junto ao lago, nas inst"
       },
       {
@@ -791,7 +802,7 @@
         "valueEUR": 79000,
         "discountPct": 0.1222,
         "otherPartyNif": "513606084",
-        "otherPartyName": "Águas do Norte, S. A.",
+        "otherPartyName": "Águas do Norte, SA",
         "object": "PRC_0103/2017 - EGA-AR0337 - Descarga da ETAR de Barbeita / Ceivães e Muro de Suporte (Monção)"
       },
       {
@@ -1198,19 +1209,20 @@
         "otherPartyNif": "506901173",
         "otherPartyName": "Município de Braga",
         "object": "CTPV.10.21.DMOSM - RECONSTRUÇÃO DE MURO DE SUPORTE NA QUINTA PEDAGÓGICA"
-      },
-      {
-        "id": 9321681,
-        "date": "2022-05-10",
-        "procedureType": "Consulta Prévia",
-        "valueEUR": 26940,
-        "otherPartyNif": "507611446",
-        "otherPartyName": "Freguesia de Dossãos",
-        "object": "Abastecimento de água na Rua de Passos e Rua da Póvoa"
       }
     ],
     "buyerTop": [],
     "competitorTop": [
+      {
+        "id": 15506680,
+        "date": "2026-07-27",
+        "procedureType": "Concurso público",
+        "valueEUR": 1012363.57,
+        "discountPct": 0.7477,
+        "otherPartyNif": "506641376",
+        "otherPartyName": "Município de Vila Verde",
+        "object": "CICLO URBANO DA ÁGUA - REDES DE ABASTECIMENTO DE ÁGUA NA BACIA DO VALE DO HOMEM. 5 LOTES."
+      },
       {
         "id": 11362055,
         "date": "2025-04-16",
@@ -1294,6 +1306,26 @@
         "otherPartyNif": "506797627",
         "otherPartyName": "Município de Amares",
         "object": "Execução das obras de reabilitação do Parque da Feira Semanal e do edifício dos sanitários de apoio."
+      },
+      {
+        "id": 15506682,
+        "date": "2026-07-24",
+        "procedureType": "Concurso público",
+        "valueEUR": 752553.17,
+        "discountPct": 0.8125,
+        "otherPartyNif": "506641376",
+        "otherPartyName": "Município de Vila Verde",
+        "object": "CICLO URBANO DA ÁGUA - REDES DE ABASTECIMENTO DE ÁGUA NA BACIA DO VALE DO HOMEM. 5 LOTES."
+      },
+      {
+        "id": 15506678,
+        "date": "2026-07-24",
+        "procedureType": "Concurso público",
+        "valueEUR": 741639.86,
+        "discountPct": 0.8152,
+        "otherPartyNif": "506641376",
+        "otherPartyName": "Município de Vila Verde",
+        "object": "CICLO URBANO DA ÁGUA - REDES DE ABASTECIMENTO DE ÁGUA NA BACIA DO VALE DO HOMEM. 5 LOTES."
       },
       {
         "id": 11952096,
@@ -1380,6 +1412,16 @@
         "object": "Empreitada de Beneficiação da Rede Viária Municipal nas Freguesias de Vila Chã, São Martinho de Crasto, Bravães, Cuide Vila Verde, Boivães, "
       },
       {
+        "id": 15506684,
+        "date": "2026-07-24",
+        "procedureType": "Concurso público",
+        "valueEUR": 597895.95,
+        "discountPct": 0.851,
+        "otherPartyNif": "506641376",
+        "otherPartyName": "Município de Vila Verde",
+        "object": "CICLO URBANO DA ÁGUA - REDES DE ABASTECIMENTO DE ÁGUA NA BACIA DO VALE DO HOMEM. 5 LOTES."
+      },
+      {
         "id": 11868703,
         "date": "2025-10-28",
         "procedureType": "Concurso público",
@@ -1401,6 +1443,16 @@
         "object": "Requalificação da Área Envolvente à Igreja da Correlhã"
       },
       {
+        "id": 15506677,
+        "date": "2026-07-30",
+        "procedureType": "Concurso público",
+        "valueEUR": 559009.46,
+        "discountPct": 0.8607,
+        "otherPartyNif": "506641376",
+        "otherPartyName": "Município de Vila Verde",
+        "object": "CICLO URBANO DA ÁGUA - REDES DE ABASTECIMENTO DE ÁGUA NA BACIA DO VALE DO HOMEM. 5 LOTES."
+      },
+      {
         "id": 9568692,
         "date": "2022-11-14",
         "procedureType": "Concurso público",
@@ -1419,80 +1471,29 @@
         "otherPartyNif": "506641376",
         "otherPartyName": "Município de Vila Verde",
         "object": "SANEAMENTO DE ÁGUAS RESIDUAIS EM VÁRIAS FREGUESIAS  FECHO DE SISTEMAS V"
-      },
-      {
-        "id": 3976520,
-        "date": "2017-12-07",
-        "procedureType": "Concurso público",
-        "valueEUR": 536369.2,
-        "discountPct": 0.2,
-        "otherPartyNif": "506641376",
-        "otherPartyName": "Município de Vila Verde",
-        "object": "O objeto deste contrato consiste na execução da rede de saneamento da freguesia de Barbudo"
-      },
-      {
-        "id": 5881489,
-        "date": "2019-09-24",
-        "procedureType": "Concurso público",
-        "valueEUR": 526053.79,
-        "valueAmendedEUR": 616414.49,
-        "discountPct": 0.0004,
-        "otherPartyNif": "506907619",
-        "otherPartyName": "Município de Terras de Bouro",
-        "object": "PARQUE VERDE URBANO DE MOIMENTA- PARQUE DA VILA"
-      },
-      {
-        "id": 11869211,
-        "date": "2025-10-28",
-        "procedureType": "Concurso público",
-        "valueEUR": 523289.21,
-        "discountPct": 0.8685,
-        "otherPartyNif": "506641376",
-        "otherPartyName": "Município de Vila Verde",
-        "object": "Saneamento de águas residuais em várias freguesias do Concelho de Vila Verde"
-      },
-      {
-        "id": 11955383,
-        "date": "2025-11-10",
-        "procedureType": "Concurso público",
-        "valueEUR": 505526.61,
-        "discountPct": 0.9443,
-        "otherPartyNif": "506641376",
-        "otherPartyName": "Município de Vila Verde",
-        "object": "CICLO URBANO DA ÁGUA - REDES DE ABASTECIMENTO DE ÁGUA NAS BACIAS DE RIBEIRA DO NEIVA, VADE E VALE DO HOMEM. 13 LOTES."
-      },
-      {
-        "id": 7216486,
-        "date": "2020-06-02",
-        "procedureType": "Concurso público",
-        "valueEUR": 501520.35,
-        "discountPct": 0.0881,
-        "otherPartyNif": "506617599",
-        "otherPartyName": "Município de Esposende",
-        "object": "Este projeto visa recuperar os espaços verdes existentes e expandir a área destes espaços para utilização coletiva, e criar um parque urbano"
       }
     ],
     "supplierNotShown": {
-      "count": 26,
-      "valueEUR": 433527.92
+      "count": 27,
+      "valueEUR": 460467.92
     },
     "buyerNotShown": {
       "count": 0,
       "valueEUR": 0
     },
     "amendments": {
-      "amendedContractCount": 12,
-      "amendmentDeltaEUR": 291723.2
+      "amendedContractCount": 13,
+      "amendmentDeltaEUR": 339809.01
     },
     "discounts": {
-      "withAnuncioCount": 60,
-      "meanDiscountPct": 0.203,
+      "withAnuncioCount": 61,
+      "meanDiscountPct": 0.2019,
       "histogram": [
         0,
         4,
         7,
         10,
-        18,
+        19,
         15,
         6
       ]
@@ -1503,8 +1504,8 @@
       {
         "nif": "506641376",
         "name": "Município de Vila Verde",
-        "count": 48,
-        "valueEUR": 7240155.66
+        "count": 49,
+        "valueEUR": 7324655.66
       },
       {
         "nif": "505676770",
@@ -1556,7 +1557,7 @@
       },
       {
         "nif": "513606084",
-        "name": "Águas do Norte, S. A.",
+        "name": "Águas do Norte, SA",
         "count": 2,
         "valueEUR": 243300
       }

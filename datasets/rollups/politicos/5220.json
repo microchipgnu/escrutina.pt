@@ -5,6 +5,15 @@
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-5220/declaracoes",
   "offices": [
     {
+      "role": "Vogal",
+      "entity": "Águas do Tejo Atlântico, S.A.",
+      "board": "Conselho de Administração",
+      "startDate": "2026-09-01T15:07:00.000Z",
+      "endDate": null,
+      "natureTypeLabel": "Inicial",
+      "year": 2026
+    },
+    {
       "role": "Deputado",
       "entity": "Assembleia da República",
       "board": "Assembleia da República",
@@ -14,13 +23,30 @@
       "year": 2024
     }
   ],
-  "declarationCount": 1,
-  "mostRecentDeclarationId": 366,
+  "declarationCount": 2,
+  "mostRecentDeclarationId": 15103,
   "parliamentary": null,
-  "companies": [],
+  "companies": [
+    {
+      "nif": "518400930",
+      "displayName": "VMBL, VELEZ, MADEIRA & BRAZ - CONSULTING",
+      "links": [
+        {
+          "kind": "shareholding",
+          "declarationId": 15103,
+          "ongoing": true,
+          "declaredSharePercent": 0.15,
+          "declaredSocialValueEUR": 216346,
+          "declarationYear": 2026
+        }
+      ],
+      "tier": "A",
+      "exposure": null
+    }
+  ],
   "selfContracting": null,
   "totals": {
-    "linkedCompanies": 0,
+    "linkedCompanies": 1,
     "companiesWithContracts": 0,
     "totalExposureEUR": 0
   }

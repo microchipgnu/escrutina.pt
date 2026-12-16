@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
   "nif": "500557403",
-  "canonicalName": "Arnaud Logis - Sol. Logísticas Integradas, SA",
+  "canonicalName": "Arnaud -Logis , Soluções Logisticas Integradas",
   "declaredNames": [
     "ARNAUD-LOGIS"
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 2,
-    "supplierCount": 2,
-    "supplierTotalEUR": 14650,
+    "totalContracts": 3,
+    "supplierCount": 3,
+    "supplierTotalEUR": 20190,
     "buyerCount": 0,
     "buyerTotalEUR": 0
   },
@@ -29,15 +29,15 @@
       ],
       "ongoing": true,
       "exposure": {
-        "contractCount": 2,
-        "totalValueEUR": 14650,
-        "ajusteDiretoCount": 2,
-        "ajusteDiretoValueEUR": 14650,
-        "distinctBuyers": 2,
+        "contractCount": 3,
+        "totalValueEUR": 20190,
+        "ajusteDiretoCount": 3,
+        "ajusteDiretoValueEUR": 20190,
+        "distinctBuyers": 3,
         "firstYear": 2023,
         "lastYear": 2026,
-        "duringLinkCount": 2,
-        "duringLinkValueEUR": 14650
+        "duringLinkCount": 3,
+        "duringLinkValueEUR": 20190
       }
     }
   ],
@@ -58,8 +58,8 @@
       {
         "year": 2026,
         "supplier": {
-          "count": 1,
-          "valueEUR": 9170
+          "count": 2,
+          "valueEUR": 14710
         },
         "buyer": {
           "count": 0,
@@ -70,8 +70,8 @@
     ],
     "byProcedureType": {
       "Ajuste Direto Regime Geral": {
-        "count": 2,
-        "valueEUR": 14650
+        "count": 3,
+        "valueEUR": 20190
       }
     },
     "supplierTop": [
@@ -83,6 +83,15 @@
         "otherPartyNif": "506806456",
         "otherPartyName": "Município de Ponte de Sor",
         "object": "Alteração do protocolo de Cooperação e Solidariedade Internacional no âmbito da Geminação entre o Município de Ponte de Sor e o Município de"
+      },
+      {
+        "id": 15884548,
+        "date": "2026-11-02",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 5540,
+        "otherPartyNif": "502661038",
+        "otherPartyName": "Município de Abrantes",
+        "object": "Aquisição de serviços de transporte de 2 viaturas, em estado usado, para a cidade de Ribeira Brava na ilha de S. Nicolau - Cabo Verde, nomea"
       },
       {
         "id": 9976203,
@@ -112,7 +121,7 @@
       "withAnuncioCount": 0,
       "meanDiscountPct": null
     },
-    "distinctBuyers": 2,
+    "distinctBuyers": 3,
     "distinctSuppliers": 0,
     "topBuyers": [
       {
@@ -120,6 +129,12 @@
         "name": "Município de Ponte de Sor",
         "count": 1,
         "valueEUR": 9170
+      },
+      {
+        "nif": "502661038",
+        "name": "Município de Abrantes",
+        "count": 1,
+        "valueEUR": 5540
       },
       {
         "nif": "510739024",

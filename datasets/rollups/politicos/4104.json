@@ -5,6 +5,15 @@
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-4104/declaracoes",
   "offices": [
     {
+      "role": "Embaixador",
+      "entity": "Secretaria-Geral do Ministério dos Negócios Estrangeiros",
+      "board": "Embaixador",
+      "startDate": "2026-04-08T13:03:00.000Z",
+      "endDate": null,
+      "natureTypeLabel": "Inicial",
+      "year": 2026
+    },
+    {
       "role": "Diretor-Geral",
       "entity": "Serviço de Informações Estratégicas de Defesa",
       "board": "Diretor-Geral",
@@ -14,8 +23,8 @@
       "year": 2025
     }
   ],
-  "declarationCount": 1,
-  "mostRecentDeclarationId": 7454,
+  "declarationCount": 2,
+  "mostRecentDeclarationId": 14795,
   "parliamentary": null,
   "companies": [
     {
@@ -23,6 +32,24 @@
       "displayName": "Ministério dos Negócios Estrangeiros",
       "canonicalName": "Secretaria-Geral do Ministério dos Negócios Estrangeiros",
       "links": [
+        {
+          "kind": "activity",
+          "declarationId": 14795,
+          "ongoing": false,
+          "declaredRole": "Conselheiro da Representação Permanente de Portugal junto UE",
+          "declaredStartDate": "2018-08-13T10:04:00Z",
+          "declaredEndDate": "2022-08-25T10:05:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "activity",
+          "declarationId": 14795,
+          "ongoing": false,
+          "declaredRole": "Diretor de Serviços dos Assuntos Institucionais da DGAE",
+          "declaredStartDate": "2022-08-26T10:06:00Z",
+          "declaredEndDate": "2023-09-10T10:06:00Z",
+          "declarationYear": 2026
+        },
         {
           "kind": "activity",
           "declarationId": 7454,
@@ -44,11 +71,28 @@
       ],
       "tier": "B",
       "exposure": null
+    },
+    {
+      "nif": "600053903",
+      "displayName": "Serviço de Informações Estratégicas de Defesa",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 14795,
+          "ongoing": false,
+          "declaredRole": "Diretor-Geral",
+          "declaredStartDate": "2023-09-10T23:00:00Z",
+          "declaredEndDate": "2025-10-16T23:00:00Z",
+          "declarationYear": 2026
+        }
+      ],
+      "tier": "B",
+      "exposure": null
     }
   ],
   "selfContracting": null,
   "totals": {
-    "linkedCompanies": 1,
+    "linkedCompanies": 2,
     "companiesWithContracts": 0,
     "totalExposureEUR": 0
   }

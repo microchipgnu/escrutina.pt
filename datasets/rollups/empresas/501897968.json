@@ -7,14 +7,14 @@
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 109,
-    "supplierCount": 9,
-    "supplierTotalEUR": 121168.29,
-    "buyerCount": 100,
-    "buyerTotalEUR": 909315.65
+    "totalContracts": 132,
+    "supplierCount": 10,
+    "supplierTotalEUR": 131498.29,
+    "buyerCount": 122,
+    "buyerTotalEUR": 1530985.71
   },
   "politicians": [
     {
@@ -29,15 +29,15 @@
       ],
       "ongoing": true,
       "exposure": {
-        "contractCount": 6,
-        "totalValueEUR": 55451.29,
+        "contractCount": 7,
+        "totalValueEUR": 65781.29,
         "ajusteDiretoCount": 6,
         "ajusteDiretoValueEUR": 55451.29,
-        "distinctBuyers": 5,
+        "distinctBuyers": 6,
         "firstYear": 2013,
-        "lastYear": 2025,
-        "duringLinkCount": 3,
-        "duringLinkValueEUR": 20350
+        "lastYear": 2026,
+        "duringLinkCount": 4,
+        "duringLinkValueEUR": 30680
       }
     }
   ],
@@ -154,12 +154,12 @@
       {
         "year": 2026,
         "supplier": {
-          "count": 0,
-          "valueEUR": 0
+          "count": 1,
+          "valueEUR": 10330
         },
         "buyer": {
-          "count": 16,
-          "valueEUR": 484691.67
+          "count": 22,
+          "valueEUR": 621670.06
         },
         "competitorCount": 0
       }
@@ -168,6 +168,10 @@
       "Ajuste Direto Regime Geral": {
         "count": 6,
         "valueEUR": 55451.29
+      },
+      "Contratação excluída II": {
+        "count": 1,
+        "valueEUR": 10330
       }
     },
     "supplierTop": [
@@ -177,8 +181,17 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 19293.33,
         "otherPartyNif": "508198534",
-        "otherPartyName": "Alto Comissariado para a Imigração e Diálogo Intercultural, I. P.",
+        "otherPartyName": "Alto Comissariado para as Migrações, IP",
         "object": "Prestação de serviços de organização de seminários sobre \"media\", imigração e diversidade, cobrindo diferentes regiões do país que têm como "
+      },
+      {
+        "id": 15805626,
+        "date": "2026-05-28",
+        "procedureType": "Contratação excluída II",
+        "valueEUR": 10330,
+        "otherPartyNif": "509079911",
+        "otherPartyName": "Serviço Regional de Proteção Civil, IP-RAM",
+        "object": "Curso de Formação Profissional para Curso de Comunicação e Interação com os Media"
       },
       {
         "id": 10087526,
@@ -213,7 +226,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 6150,
         "otherPartyNif": "600010180",
-        "otherPartyName": "Estado-Maior-General das Forças Armadas (EMGFA)",
+        "otherPartyName": "ESTADO-MAIOR-GENERAL DAS FORÇAS ARMADAS",
         "object": "IUM_2025000102_AQUISIÇÃO DE FORMAÇÃO EM INTERAÇÃO COM OS MEDIA, NO ÂMBITO DOS PLANOS DE CURSO CPOG, CEMC E CICS DO IUM, PARA 2025"
       },
       {
@@ -222,7 +235,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 6100,
         "otherPartyNif": "510322506",
-        "otherPartyName": "Camões - Instituto da Cooperação e da Lingua, I. P.",
+        "otherPartyName": "Camões - Instituto da Cooperação e da Língua, IP",
         "object": "Serviços de formação para jornalistas Timorenses no âmbito da atividade 2.6.3.1 do Projeto PFMO"
       }
     ],
@@ -309,6 +322,13 @@
         "object": "Renovação da Rede WIIFI para permitir maior alcance da rede"
       },
       {
+        "id": 15679774,
+        "date": "2026-08-28",
+        "procedureType": "Consulta Prévia",
+        "valueEUR": 39750,
+        "object": "Renovação do sistema Ar condicionado"
+      },
+      {
         "id": 10323212,
         "date": "2023-10-09",
         "procedureType": "Consulta Prévia",
@@ -316,6 +336,22 @@
         "otherPartyNif": "502710632",
         "otherPartyName": "CJG - Construções, Lda.",
         "object": "Empreitada Obras Públicas para junção e isolamento de salas de formação (001/CPr/2023)"
+      },
+      {
+        "id": 15679763,
+        "date": "2026-08-27",
+        "procedureType": "Consulta Prévia",
+        "valueEUR": 38750,
+        "object": "Renovação cablagem e tomadas salas formação"
+      },
+      {
+        "id": 15679766,
+        "date": "2026-08-26",
+        "procedureType": "Consulta Prévia",
+        "valueEUR": 36688.39,
+        "otherPartyNif": "507082907",
+        "otherPartyName": "PC Diga, Lda",
+        "object": "Renovação equipamentos informático salas formação"
       },
       {
         "id": 15257200,
@@ -375,6 +411,15 @@
         "otherPartyNif": "504673920",
         "otherPartyName": "PERFECT CLEAN, LIMPEZA E MANUTENÇÃO - SOCIEDADE UNIPESSOAL, LDA.",
         "object": "Prestação de Serviços de Limpeza para o ano de 2023 (006/CPr/2022)"
+      },
+      {
+        "id": 15679767,
+        "date": "2026-08-28",
+        "procedureType": "Consulta Prévia",
+        "valueEUR": 20762,
+        "otherPartyNif": "501349073",
+        "otherPartyName": "Barreiros da Silva, Lda",
+        "object": "Renovação equipamentos de fotografia"
       },
       {
         "id": 10902182,
@@ -454,13 +499,6 @@
         "otherPartyNif": "507082907",
         "otherPartyName": "PCDIGA, LDA",
         "object": "Equipamento informático - Fase I"
-      },
-      {
-        "id": 15295401,
-        "date": "2026-07-13",
-        "procedureType": "Consulta Prévia",
-        "valueEUR": 14025,
-        "object": "Obras de adaptação das instalações para instalação de saídas de emergências"
       },
       {
         "id": 15295401,
@@ -594,6 +632,15 @@
         "object": "Aquisição de Carteira de Seguros para Ano 2024 (004/CPr/2023)"
       },
       {
+        "id": 15679768,
+        "date": "2026-08-26",
+        "procedureType": "Consulta Prévia",
+        "valueEUR": 6903,
+        "otherPartyNif": "513997059",
+        "otherPartyName": "Clevermaster, lda",
+        "object": "Renovação Telas projeção e sistema videoconferência"
+      },
+      {
         "id": 9195993,
         "date": "2020-12-18",
         "procedureType": "Ajuste Direto Regime Geral",
@@ -626,42 +673,6 @@
         "otherPartyNif": "510269176",
         "otherPartyName": "LXQB - MEDIAÇÃO DE SEGUROS, Lda.",
         "object": "009AjD2024 - Carteira de Seguros para Ano 2025"
-      },
-      {
-        "id": 9143880,
-        "date": "2021-10-19",
-        "procedureType": "Ajuste Direto Regime Geral",
-        "valueEUR": 5691.54,
-        "otherPartyNif": "500281858",
-        "otherPartyName": "Schneider Electric Portugal, Lda.",
-        "object": "Aquisição UPS (005/AjD/2021)"
-      },
-      {
-        "id": 15268343,
-        "date": "2026-03-16",
-        "procedureType": "Ajuste Direto Regime Geral",
-        "valueEUR": 5618.16,
-        "otherPartyNif": "501968326",
-        "otherPartyName": "inCentea - Tecnologia de Gestão, SA",
-        "object": "007/AjD/2026 - Prestação de Serviços de Apoio Informático - 2026"
-      },
-      {
-        "id": 10465821,
-        "date": "2021-07-13",
-        "procedureType": "Consulta Prévia",
-        "valueEUR": 5368.68,
-        "otherPartyNif": "504615947",
-        "otherPartyName": "Meo-Serviços de Comunicações e Multimédia, S.A.",
-        "object": "Prestação de Serviços de Comunicações e Internet (002/CPr/2021)"
-      },
-      {
-        "id": 9199163,
-        "date": "2021-12-30",
-        "procedureType": "Ajuste Direto Regime Geral",
-        "valueEUR": 5290,
-        "otherPartyNif": "510380980",
-        "otherPartyName": "3XL, Segurança Privada Fernando Marques, Unipessoal, Lda.",
-        "object": "Prestação Serviços de Vigilância e Segurança Jan2022 (011/AjD/2021)"
       }
     ],
     "competitorTop": [],
@@ -670,8 +681,8 @@
       "valueEUR": 0
     },
     "buyerNotShown": {
-      "count": 66,
-      "valueEUR": 192180.42
+      "count": 72,
+      "valueEUR": 222298.8
     },
     "amendments": {
       "amendedContractCount": 0,
@@ -681,12 +692,12 @@
       "withAnuncioCount": 0,
       "meanDiscountPct": null
     },
-    "distinctBuyers": 5,
-    "distinctSuppliers": 32,
+    "distinctBuyers": 6,
+    "distinctSuppliers": 35,
     "topBuyers": [
       {
         "nif": "508198534",
-        "name": "Alto Comissariado para a Imigração e Diálogo Intercultural, I. P.",
+        "name": "Alto Comissariado para as Migrações, IP",
         "count": 1,
         "valueEUR": 19293.33
       },
@@ -697,6 +708,12 @@
         "valueEUR": 15807.96
       },
       {
+        "nif": "509079911",
+        "name": "Serviço Regional de Proteção Civil, IP-RAM",
+        "count": 1,
+        "valueEUR": 10330
+      },
+      {
         "nif": "500051070",
         "name": "Município de Lisboa",
         "count": 1,
@@ -704,13 +721,13 @@
       },
       {
         "nif": "600010180",
-        "name": "Estado-Maior-General das Forças Armadas (EMGFA)",
+        "name": "ESTADO-MAIOR-GENERAL DAS FORÇAS ARMADAS",
         "count": 1,
         "valueEUR": 6150
       },
       {
         "nif": "510322506",
-        "name": "Camões - Instituto da Cooperação e da Lingua, I. P.",
+        "name": "Camões - Instituto da Cooperação e da Língua, IP",
         "count": 1,
         "valueEUR": 6100
       }
@@ -753,6 +770,12 @@
         "valueEUR": 53824.07
       },
       {
+        "nif": "507082907",
+        "name": "PCDIGA, LDA",
+        "count": 2,
+        "valueEUR": 51209.56
+      },
+      {
         "nif": "508453259",
         "name": "Divultec-Serviços de Informática, Lda.",
         "count": 2,
@@ -769,12 +792,6 @@
         "name": "CJG - Construções, Lda.",
         "count": 1,
         "valueEUR": 38972
-      },
-      {
-        "nif": "515705128",
-        "name": "RCVL - VIP SAFETY",
-        "count": 4,
-        "valueEUR": 32050
       }
     ]
   }

@@ -7,12 +7,12 @@
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 4,
-    "supplierCount": 4,
-    "supplierTotalEUR": 16986,
+    "totalContracts": 5,
+    "supplierCount": 5,
+    "supplierTotalEUR": 32970,
     "buyerCount": 0,
     "buyerTotalEUR": 0
   },
@@ -29,13 +29,13 @@
       ],
       "ongoing": false,
       "exposure": {
-        "contractCount": 4,
-        "totalValueEUR": 16986,
-        "ajusteDiretoCount": 4,
-        "ajusteDiretoValueEUR": 16986,
-        "distinctBuyers": 2,
+        "contractCount": 5,
+        "totalValueEUR": 32970,
+        "ajusteDiretoCount": 5,
+        "ajusteDiretoValueEUR": 32970,
+        "distinctBuyers": 3,
         "firstYear": 2020,
-        "lastYear": 2023,
+        "lastYear": 2026,
         "duringLinkCount": 3,
         "duringLinkValueEUR": 14742
       }
@@ -90,15 +90,36 @@
           "valueEUR": 0
         },
         "competitorCount": 0
+      },
+      {
+        "year": 2026,
+        "supplier": {
+          "count": 1,
+          "valueEUR": 15984
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
       }
     ],
     "byProcedureType": {
       "Ajuste Direto Regime Geral": {
-        "count": 4,
-        "valueEUR": 16986
+        "count": 5,
+        "valueEUR": 32970
       }
     },
     "supplierTop": [
+      {
+        "id": 15650658,
+        "date": "2026-09-21",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 15984,
+        "otherPartyNif": "506829197",
+        "otherPartyName": "Município de Vila Nova de Foz Côa",
+        "object": "67/2026-Aquisição de Serviços - Plataforma de Promoção Municipal e Atendimento ao Cidadão | Site Institucional"
+      },
       {
         "id": 9559527,
         "date": "2022-11-14",
@@ -164,9 +185,15 @@
       "withAnuncioCount": 0,
       "meanDiscountPct": null
     },
-    "distinctBuyers": 2,
+    "distinctBuyers": 3,
     "distinctSuppliers": 0,
     "topBuyers": [
+      {
+        "nif": "506829197",
+        "name": "Município de Vila Nova de Foz Côa",
+        "count": 1,
+        "valueEUR": 15984
+      },
       {
         "nif": "506693651",
         "name": "Município de Cinfães",

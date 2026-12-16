@@ -9,14 +9,14 @@
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 2046,
+    "totalContracts": 2178,
     "supplierCount": 0,
     "supplierTotalEUR": 0,
-    "buyerCount": 2046,
-    "buyerTotalEUR": 98621505.87
+    "buyerCount": 2178,
+    "buyerTotalEUR": 106032847.62
   },
   "politicians": [
     {
@@ -238,8 +238,8 @@
           "valueEUR": 0
         },
         "buyer": {
-          "count": 100,
-          "valueEUR": 2752606.75
+          "count": 208,
+          "valueEUR": 9430600.78
         },
         "competitorCount": 0
       }
@@ -247,6 +247,16 @@
     "byProcedureType": {},
     "supplierTop": [],
     "buyerTop": [
+      {
+        "id": 15687858,
+        "date": "2026-06-30",
+        "procedureType": "Concurso público",
+        "valueEUR": 3483400,
+        "discountPct": 0.0585,
+        "otherPartyNif": "500563993",
+        "otherPartyName": "António Saraiva & Filhos, Lda",
+        "object": "Construção de um Edifício Habitacional Multifamiliar a Custos Controlados, em Cercal do Alentejo"
+      },
       {
         "id": 11585160,
         "date": "2025-07-11",
@@ -283,6 +293,7 @@
         "date": "2024-07-04",
         "procedureType": "Concurso público",
         "valueEUR": 1880266.8,
+        "valueAmendedEUR": 1886951.97,
         "discountPct": 0.0828,
         "otherPartyNif": "503171565",
         "otherPartyName": "MOTA-ENGIL ATIV - GESTÃO E MANUTENÇÃO DE ATIVOS, S.A.",
@@ -613,6 +624,7 @@
         "date": "2025-10-02",
         "procedureType": "Concurso público",
         "valueEUR": 329989.23,
+        "valueAmendedEUR": 346589.23,
         "discountPct": 0.0977,
         "otherPartyNif": "515200964",
         "otherPartyName": "SCORPIONSKETCH,LDA",
@@ -711,6 +723,7 @@
         "date": "2025-12-10",
         "procedureType": "Concurso público",
         "valueEUR": 276250,
+        "valueAmendedEUR": 351250,
         "discountPct": 0.0781,
         "otherPartyNif": "506740447",
         "otherPartyName": "VALORSINES, VALORIZAÇÃO, GESTÃO DE RECICLÁVEIS, S.A.",
@@ -735,16 +748,6 @@
         "otherPartyNif": "502197714",
         "otherPartyName": "CONSTRUÇÕES J.J.R.& FILHOS, SA",
         "object": "Aquisição de massas betuminosas"
-      },
-      {
-        "id": 11904374,
-        "date": "2025-03-26",
-        "procedureType": "Concurso público",
-        "valueEUR": 248107.38,
-        "discountPct": 0.6996,
-        "otherPartyNif": "500940231",
-        "otherPartyName": "Generali Seguros, S. A.",
-        "object": "Aquisição de serviços de seguros diversos."
       }
     ],
     "competitorTop": [],
@@ -753,8 +756,8 @@
       "valueEUR": 0
     },
     "buyerNotShown": {
-      "count": 1723,
-      "valueEUR": 45141894.69
+      "count": 1831,
+      "valueEUR": 48584596.1
     },
     "amendments": {
       "amendedContractCount": 0,
@@ -765,9 +768,15 @@
       "meanDiscountPct": null
     },
     "distinctBuyers": 0,
-    "distinctSuppliers": 564,
+    "distinctSuppliers": 590,
     "topBuyers": [],
     "topSuppliers": [
+      {
+        "nif": "500563993",
+        "name": "António Saraiva e Filhos, Lda.",
+        "count": 2,
+        "valueEUR": 6750600
+      },
       {
         "nif": "502197714",
         "name": "Construções J.J.R. & Filhos, S.A.",
@@ -791,12 +800,6 @@
         "name": "Vibeiras - Sociedade Comercial de Plantas S.A.",
         "count": 9,
         "valueEUR": 3405945.62
-      },
-      {
-        "nif": "500563993",
-        "name": "António Saraiva e Filhos, Lda.",
-        "count": 1,
-        "valueEUR": 3267200
       },
       {
         "nif": "500280908",

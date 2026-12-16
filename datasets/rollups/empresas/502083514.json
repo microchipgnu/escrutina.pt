@@ -8,16 +8,39 @@
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 1600,
-    "supplierCount": 84,
-    "supplierTotalEUR": 2117755.39,
-    "buyerCount": 1516,
-    "buyerTotalEUR": 83898258.88
+    "totalContracts": 1706,
+    "supplierCount": 89,
+    "supplierTotalEUR": 2208260.39,
+    "buyerCount": 1617,
+    "buyerTotalEUR": 87713014.89
   },
   "politicians": [
+    {
+      "holderId": 1250,
+      "name": "Pedro Manuel Figueiredo Neto",
+      "tier": "C",
+      "kinds": [
+        "activity"
+      ],
+      "roles": [
+        "Chefe de Gabinete Reitoria"
+      ],
+      "ongoing": true,
+      "exposure": {
+        "contractCount": 87,
+        "totalValueEUR": 2171003.47,
+        "ajusteDiretoCount": 63,
+        "ajusteDiretoValueEUR": 934754.09,
+        "distinctBuyers": 37,
+        "firstYear": 2012,
+        "lastYear": 2026,
+        "duringLinkCount": 2,
+        "duringLinkValueEUR": 39940
+      }
+    },
     {
       "holderId": 5324,
       "name": "Hugo Daniel Alves Martins de Carvalho",
@@ -32,15 +55,15 @@
       ],
       "ongoing": true,
       "exposure": {
-        "contractCount": 84,
-        "totalValueEUR": 2115178.47,
-        "ajusteDiretoCount": 61,
-        "ajusteDiretoValueEUR": 894814.09,
+        "contractCount": 87,
+        "totalValueEUR": 2171003.47,
+        "ajusteDiretoCount": 63,
+        "ajusteDiretoValueEUR": 934754.09,
         "distinctBuyers": 37,
         "firstYear": 2012,
         "lastYear": 2026,
-        "duringLinkCount": 41,
-        "duringLinkValueEUR": 829043.97
+        "duringLinkCount": 44,
+        "duringLinkValueEUR": 884868.97
       }
     },
     {
@@ -55,15 +78,15 @@
       ],
       "ongoing": true,
       "exposure": {
-        "contractCount": 84,
-        "totalValueEUR": 2115178.47,
-        "ajusteDiretoCount": 61,
-        "ajusteDiretoValueEUR": 894814.09,
+        "contractCount": 87,
+        "totalValueEUR": 2171003.47,
+        "ajusteDiretoCount": 63,
+        "ajusteDiretoValueEUR": 934754.09,
         "distinctBuyers": 37,
         "firstYear": 2012,
         "lastYear": 2026,
-        "duringLinkCount": 77,
-        "duringLinkValueEUR": 2019505.05
+        "duringLinkCount": 80,
+        "duringLinkValueEUR": 2075330.05
       }
     },
     {
@@ -78,10 +101,10 @@
       ],
       "ongoing": false,
       "exposure": {
-        "contractCount": 84,
-        "totalValueEUR": 2115178.47,
-        "ajusteDiretoCount": 61,
-        "ajusteDiretoValueEUR": 894814.09,
+        "contractCount": 87,
+        "totalValueEUR": 2171003.47,
+        "ajusteDiretoCount": 63,
+        "ajusteDiretoValueEUR": 934754.09,
         "distinctBuyers": 37,
         "firstYear": 2012,
         "lastYear": 2026,
@@ -102,15 +125,15 @@
       ],
       "ongoing": true,
       "exposure": {
-        "contractCount": 84,
-        "totalValueEUR": 2115178.47,
-        "ajusteDiretoCount": 61,
-        "ajusteDiretoValueEUR": 894814.09,
+        "contractCount": 87,
+        "totalValueEUR": 2171003.47,
+        "ajusteDiretoCount": 63,
+        "ajusteDiretoValueEUR": 934754.09,
         "distinctBuyers": 37,
         "firstYear": 2012,
         "lastYear": 2026,
-        "duringLinkCount": 54,
-        "duringLinkValueEUR": 1537588.45
+        "duringLinkCount": 57,
+        "duringLinkValueEUR": 1593413.45
       }
     }
   ],
@@ -255,8 +278,8 @@
           "valueEUR": 243950
         },
         "buyer": {
-          "count": 124,
-          "valueEUR": 3767751
+          "count": 123,
+          "valueEUR": 3721751
         },
         "competitorCount": 20
       },
@@ -267,8 +290,8 @@
           "valueEUR": 91810
         },
         "buyer": {
-          "count": 116,
-          "valueEUR": 11359866.87
+          "count": 115,
+          "valueEUR": 10991721.39
         },
         "competitorCount": 1
       },
@@ -280,31 +303,31 @@
         },
         "buyer": {
           "count": 102,
-          "valueEUR": 10050096.56
+          "valueEUR": 10050996.56
         },
         "competitorCount": 15
       },
       {
         "year": 2026,
         "supplier": {
-          "count": 5,
-          "valueEUR": 72588.89
+          "count": 8,
+          "valueEUR": 128413.89
         },
         "buyer": {
-          "count": 160,
-          "valueEUR": 9917768.96
+          "count": 206,
+          "valueEUR": 11380252
         },
         "competitorCount": 0
       }
     ],
     "byProcedureType": {
       "Ajuste Direto Regime Geral": {
-        "count": 61,
-        "valueEUR": 894814.09
+        "count": 63,
+        "valueEUR": 934754.09
       },
       "Consulta Prévia": {
-        "count": 18,
-        "valueEUR": 681175.48
+        "count": 19,
+        "valueEUR": 697060.48
       },
       "Concurso público": {
         "count": 1,
@@ -332,7 +355,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 194000,
         "otherPartyNif": "600056120",
-        "otherPartyName": "Gabinete Nacional de Segurança (GNS)",
+        "otherPartyName": "Gabinete Nacional de Segurança",
         "object": "C-Academy - Aquisição de conteúdos científico-pedagógicos e aquisição de serviços de formação conexos"
       },
       {
@@ -341,7 +364,7 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 120000,
         "otherPartyNif": "503904040",
-        "otherPartyName": "Fundação para a Ciência e a Tecnologia, I. P.",
+        "otherPartyName": "Fundação para a Ciência e a Tecnologia I.P.",
         "object": "RI/00378/2024 - Contratação de serviços para a constituição de 4 Centro para a Gestão de Dados de Investigação - UBI"
       },
       {
@@ -413,7 +436,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 50000,
         "otherPartyNif": "600037002",
-        "otherPartyName": "INFARMED - Autoridade Nacional do Medicamento e Produtos de Saúde, I. P.",
+        "otherPartyName": "INFARMED - Autoridade Nacional do Medicamento e Produtos de Saúde I.P.",
         "object": "Contratação de serviços em matéria de farmacovigilância no âmbito do SNF, para cobertura da totalidade das regiões de Saúde existentes em Po"
       },
       {
@@ -450,7 +473,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 30965.11,
         "otherPartyNif": "507010817",
-        "otherPartyName": "Comunidade Intermunicipal das Beiras - COMURBEIRAS",
+        "otherPartyName": "Comunidade Intermunicipal das Beiras - Comurbeiras",
         "object": "Aquisição de serviços de execução de candidatura nº077495/21012/34 da tipologia 3.4 do POPH  - Desenvolvimento, Acompanhamento  e Avaliação"
       },
       {
@@ -468,7 +491,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 28500,
         "otherPartyNif": "506817997",
-        "otherPartyName": "Termalistur - Termas de S. Pedro do Sul, E. M., S. A.",
+        "otherPartyName": "Termalistur - Termas de S. Pedro do Sul, EM, SA",
         "object": "Contratação do Serviço de Assessoria Técnica: Caracterização de Recursos Térmicos, Potencial Geoenergético e efeitos das alterações Climátic"
       },
       {
@@ -477,7 +500,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 27105.12,
         "otherPartyNif": "506811662",
-        "otherPartyName": "Município de Sabugal",
+        "otherPartyName": "Município do Sabugal",
         "object": "Prestação de Serviços de Diretoria Técnica às Termas do Cró"
       },
       {
@@ -504,7 +527,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 19999.99,
         "otherPartyNif": "501413197",
-        "otherPartyName": "Universidade do Porto",
+        "otherPartyName": "Universidade do Porto - Escola Superior de Enfermagem (ESEP)",
         "object": "FCUP_Aquisição de serviços para apoio na Criação do Modelo de Linguagem em Grande Escala da Língua Portuguesa de Portugal"
       },
       {
@@ -524,6 +547,24 @@
         "otherPartyNif": "505330768",
         "otherPartyName": "Município da Covilhã",
         "object": "Aquisição de serviços de avaliação de funcionamento do sistema de mobilidade da Covilhã"
+      },
+      {
+        "id": 15806011,
+        "date": "2026-10-02",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 19990,
+        "otherPartyNif": "501143726",
+        "otherPartyName": "Município de Trancoso",
+        "object": "Aquisição de serviços para elaboração do Projeto para requalificação do Largo Eduardo Cabral em Trancoso"
+      },
+      {
+        "id": 15633206,
+        "date": "2026-09-17",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 19950,
+        "otherPartyNif": "501442600",
+        "otherPartyName": "Centro de Formação e Reabilitação Profissional de Alcoitão",
+        "object": "Aquisição de serviço de Cedência de instalações para formação para várias ações das modalidades de APZ, APZ+, VA, Covilhã 4 Salas teóricas/i"
       },
       {
         "id": 15350808,
@@ -567,7 +608,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 18900,
         "otherPartyNif": "506811662",
-        "otherPartyName": "Município de Sabugal",
+        "otherPartyName": "Município do Sabugal",
         "object": "Prestação de Serviços de Direção Técnica das Termas do Cró"
       },
       {
@@ -603,7 +644,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 18438.84,
         "otherPartyNif": "506811662",
-        "otherPartyName": "Município de Sabugal",
+        "otherPartyName": "Município do Sabugal",
         "object": "Prestação de Serviços de Direção Técnica das Termas do Cró"
       },
       {
@@ -621,7 +662,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 18000,
         "otherPartyNif": "506817997",
-        "otherPartyName": "Termalistur - Termas de São Pedro do Sul, E.M, S.A.",
+        "otherPartyName": "Termalistur - Termas de S. Pedro do Sul, EM, SA",
         "object": "Contratação do Serviço de Assessoria ao Sistema Geotérmico da Concessão do Campo Hidromineral e Geotérmico das Termas de São Pedro do Sul"
       },
       {
@@ -641,6 +682,15 @@
         "otherPartyNif": "504131680",
         "otherPartyName": "Associação para a Formação Tecnológica e Profissional da Beira Interior",
         "object": "Aquisição de Serviços de aluguer de laboratórios e oficinas"
+      },
+      {
+        "id": 15573515,
+        "date": "2026-06-19",
+        "procedureType": "Consulta Prévia",
+        "valueEUR": 15885,
+        "otherPartyNif": "503169030",
+        "otherPartyName": "ANIMAR - Associação Portuguesa para o Desenvolvimento Local",
+        "object": "O presente procedimento tem por objeto a contratação de serviços de avaliação para a realização de avaliação externa da operação de forma in"
       },
       {
         "id": 4384955,
@@ -702,7 +752,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 11860,
         "otherPartyNif": "501442600",
-        "otherPartyName": "Instituto do Emprego e Formação Profissional, IP",
+        "otherPartyName": "Centro de Formação e Reabilitação Profissional de Alcoitão",
         "object": "Aquisição de serviço de Cedência de instalações para ações de TECNICO CONTABILIDADE 09 EFA NS PRO 2026 Covilhã  sala teórica e sala de Infor"
       },
       {
@@ -729,7 +779,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 10840,
         "otherPartyNif": "501442600",
-        "otherPartyName": "Instituto do Emprego e da Formação Profissional, I. P.",
+        "otherPartyName": "Centro de Formação e Reabilitação Profissional de Alcoitão",
         "object": "Aquisição de serviço de Cedência de instalações para as Ações de Técnico/a de Informática de Sistemas 10  EFA PRO - Nível 4 - Covilhã, Técn"
       },
       {
@@ -757,7 +807,7 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 9375,
         "otherPartyNif": "501442600",
-        "otherPartyName": "Instituto do Emprego e da Formação Profissional, I. P.",
+        "otherPartyName": "Centro de Formação e Reabilitação Profissional de Alcoitão",
         "object": "PR2025424/698 - Técnico(a) Especialista em Comércio Internacional CET 04 2025 COV - 341190E0005"
       },
       {
@@ -775,7 +825,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 8840,
         "otherPartyNif": "501442600",
-        "otherPartyName": "Instituto do Emprego e da Formação Profissional, I. P.",
+        "otherPartyName": "Centro de Formação e Reabilitação Profissional de Alcoitão",
         "object": "Aquisição de serviços de Cedência de instalações para ação de Técnico/a Especialista de Animação em Turismo de Saúde e Bem-Estar 01 2024 COV"
       },
       {
@@ -784,7 +834,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 8500,
         "otherPartyNif": "503169030",
-        "otherPartyName": "ANIMAR  Associação Portuguesa para o Desenvolvimento Local",
+        "otherPartyName": "ANIMAR - Associação Portuguesa para o Desenvolvimento Local",
         "object": "Serviços de consultoria em matéria de investigação e desenvolvimento"
       },
       {
@@ -820,7 +870,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 7800,
         "otherPartyNif": "506187543",
-        "otherPartyName": "Município de Palmela",
+        "otherPartyName": "MUNICÍPIO DE PALMELA",
         "object": "Estudo para o Desenvolvimento do Sistema Municipal de Recolha de Biorresíduos no Concelho de Palmela"
       },
       {
@@ -847,7 +897,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 7724,
         "otherPartyNif": "501617582",
-        "otherPartyName": "Universidade de Coimbra",
+        "otherPartyName": "Universidade de Coimbra (OE)",
         "object": "14I00054 - Aquisição de serviços de instalação, parametrização e comissionamento de servomotor"
       },
       {
@@ -856,7 +906,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 7540,
         "otherPartyNif": "501442600",
-        "otherPartyName": "Instituto do Emprego e da Formação Profissional, I. P.",
+        "otherPartyName": "Centro de Formação e Reabilitação Profissional de Alcoitão",
         "object": "Aquisição de serviço de Cedência de instalações para ação de Técnico de Contabilidade EFA NS Tipo A Covilhã"
       },
       {
@@ -901,7 +951,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 6250,
         "otherPartyNif": "501442600",
-        "otherPartyName": "Instituto do Emprego e da Formação Profissional, I. P.",
+        "otherPartyName": "Centro de Formação e Reabilitação Profissional de Alcoitão",
         "object": "Aquisição de serviço de Cedência de instalações para a ação de Técnico/a Especialista em Gestão para a Indústria- Processos e Sistemas Mecat"
       },
       {
@@ -928,7 +978,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 5450,
         "otherPartyNif": "501442600",
-        "otherPartyName": "Instituto do Emprego e da Formação Profissional, I. P.",
+        "otherPartyName": "Centro de Formação e Reabilitação Profissional de Alcoitão",
         "object": "Aluguer de instalações para ação de Técnico/a Comercial EFA NS PRO 14 Covilhã-  Sala teórica"
       },
       {
@@ -937,7 +987,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 5200,
         "otherPartyNif": "501442600",
-        "otherPartyName": "Instituto do Emprego e da Formação Profissional, I. P.",
+        "otherPartyName": "Centro de Formação e Reabilitação Profissional de Alcoitão",
         "object": "Aquisição de serviço de Cedência de instalações para a ação de Comércio Internacional 01 CET Covilhã sala teórica e sala de informática"
       },
       {
@@ -991,7 +1041,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 3250,
         "otherPartyNif": "501442600",
-        "otherPartyName": "Centro de Emprego e Formação Profissional de Évora",
+        "otherPartyName": "Centro de Formação e Reabilitação Profissional de Alcoitão",
         "object": "Aquisição de serviço de Cedência de instalações para as  ações de  Assistente Administrativo 05 e 06 VA 2025 COV e Ação Educativa 06 VA 2025"
       },
       {
@@ -1009,7 +1059,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 2400,
         "otherPartyNif": "508439965",
-        "otherPartyName": "CooLabora, C. R. L.",
+        "otherPartyName": "CooLabora, CRL",
         "object": "Prestação de serviços de avaliação externa."
       },
       {
@@ -1027,7 +1077,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 1500,
         "otherPartyNif": "501442600",
-        "otherPartyName": "Instituto do Emprego e da Formação Profissional, I. P.",
+        "otherPartyName": "Centro de Formação e Reabilitação Profissional de Alcoitão",
         "object": "Aquisição de serviço de Cedência de instalações para ação de Assistente Administrativo 04 VA 2024 Covilhã"
       },
       {
@@ -1036,7 +1086,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 1125,
         "otherPartyNif": "501442600",
-        "otherPartyName": "Instituto do Emprego e da Formação Profissional, I. P.",
+        "otherPartyName": "Centro de Formação e Reabilitação Profissional de Alcoitão",
         "object": "Aquisição de serviços de cedência de espaços para formação profissional para Curso de Ação Educativa 05 VA 2024 COV Vida Ativa Covilhã"
       },
       {
@@ -1054,7 +1104,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 200,
         "otherPartyNif": "502784083",
-        "otherPartyName": "Faculdade de Arquitetura da Universidade de Lisboa",
+        "otherPartyName": "Faculdade de Arquitetura",
         "object": "Taxa de inscrição no \"4º CIHEL – Congresso Internacional da Habitação no Espaço Lusófono\" que se irá realizar entre os dias 07 e 06 de Março"
       },
       {
@@ -1063,7 +1113,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 180,
         "otherPartyNif": "502784083",
-        "otherPartyName": "Faculdade de Arquitetura da Universidade de Lisboa",
+        "otherPartyName": "Faculdade de Arquitetura",
         "object": "Taxa de inscrição no \"4º CIHEL – Congresso Internacional da Habitação no Espaço Lusófono\" para apresentação do paper intitulado \"Habitação C"
       },
       {
@@ -1072,7 +1122,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 180,
         "otherPartyNif": "502784083",
-        "otherPartyName": "Faculdade de Arquitetura da Universidade de Lisboa",
+        "otherPartyName": "Faculdade de Arquitetura",
         "object": "Taxa de inscrição no \"4º CIHEL – Congresso Internacional da Habitação no Espaço Lusófono\" para apresentação do paper intitulado \"Repensar a "
       }
     ],
@@ -1082,7 +1132,7 @@
         "date": "2024-08-14",
         "procedureType": "Concurso público",
         "valueEUR": 2620699.15,
-        "valueAmendedEUR": 2851111.22,
+        "valueAmendedEUR": 2879038.71,
         "discountPct": 0.0869,
         "otherPartyNif": "514455241",
         "otherPartyName": "Conway, Lda",
@@ -1093,6 +1143,7 @@
         "date": "2025-09-17",
         "procedureType": "Concurso público",
         "valueEUR": 2171779.93,
+        "valueAmendedEUR": 2460391.23,
         "discountPct": 0.1093,
         "otherPartyNif": "514288256",
         "otherPartyName": "NOW XXI - ENGENHARIA & CONSTRUÇÕES, LDA",
@@ -1140,7 +1191,7 @@
         "date": "2025-02-10",
         "procedureType": "Concurso público",
         "valueEUR": 1387271.83,
-        "valueAmendedEUR": 1470465.57,
+        "valueAmendedEUR": 1532606.84,
         "discountPct": 0.0498,
         "otherPartyNif": "514288256",
         "otherPartyName": "NOW XXI - ENGENHARIA & CONSTRUÇÕES, LDA",
@@ -1243,8 +1294,8 @@
         "valueEUR": 697965.38,
         "valueAmendedEUR": 717530.33,
         "discountPct": 0.1275,
-        "otherPartyNif": "513872426",
-        "otherPartyName": "O2S - Engenharia e Construção, Lda.",
+        "otherPartyNif": "508307880",
+        "otherPartyName": "Biosfera Construções Unipessoal, Lda.",
         "object": "CP 1/2019 - Empreitada de Reabilitação da Ala Norte do Edifício II do Ernesto Cruz - Laboratório de Geociências - C4G"
       },
       {
@@ -1445,16 +1496,6 @@
         "object": "Concurso Público nº 17/2023 - Aquisição de serviços de cópia, impressão e digitalização para a Universidade da Beira Interior"
       },
       {
-        "id": 10496823,
-        "date": "2024-01-22",
-        "procedureType": "Concurso público",
-        "valueEUR": 368145.48,
-        "discountPct": 0.0077,
-        "otherPartyNif": "502120070",
-        "otherPartyName": "Konica Minolta Bussiness Solutions Portugal, Unipessoal Lda.",
-        "object": "Concurso Público nº 17/2023 - Aquisição de serviços de cópia, impressão e digitalização para a Universidade da Beira Interior"
-      },
-      {
         "id": 3936386,
         "date": "2017-10-02",
         "procedureType": "Concurso público",
@@ -1520,7 +1561,7 @@
         "date": "2025-09-26",
         "procedureType": "Concurso público",
         "valueEUR": 262738.29,
-        "valueAmendedEUR": 282102.97,
+        "valueAmendedEUR": 306072.64,
         "discountPct": 0.2279,
         "otherPartyNif": "501369295",
         "otherPartyName": "CME - Construção e Manutenção Electromecânica, S.A.",
@@ -1575,6 +1616,16 @@
         "otherPartyNif": "505134195",
         "otherPartyName": "Warpcom Services, S.A.",
         "object": "Concurso Público nº 3/2017 - Aquisição de Equipamentos e Serviços para Centro de dados da Universidade da Beira Interior"
+      },
+      {
+        "id": 13203524,
+        "date": "2026-02-06",
+        "procedureType": "Concurso público",
+        "valueEUR": 220000,
+        "discountPct": 0,
+        "otherPartyNif": "509668453",
+        "otherPartyName": "TOP PARTNER - VIAGENS & SOLUÇÕES EMPRESARIAIS, S.A.",
+        "object": "Aquisição de serviços de agência de viagens"
       }
     ],
     "competitorTop": [
@@ -1584,7 +1635,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 381450,
         "otherPartyNif": "600056120",
-        "otherPartyName": "Gabinete Nacional de Segurança (GNS)",
+        "otherPartyName": "Gabinete Nacional de Segurança",
         "object": "C-Academy - Aquisição de conteúdos científico-pedagógicos e aquisição de serviços de formação conexos"
       },
       {
@@ -1593,7 +1644,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 236350,
         "otherPartyNif": "600056120",
-        "otherPartyName": "Gabinete Nacional de Segurança (GNS)",
+        "otherPartyName": "Gabinete Nacional de Segurança",
         "object": "C-Academy - Aquisição de conteúdos científico-pedagógicos e aquisição de serviços de formação conexos"
       },
       {
@@ -1602,7 +1653,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 225450,
         "otherPartyNif": "600056120",
-        "otherPartyName": "Gabinete Nacional de Segurança (GNS)",
+        "otherPartyName": "Gabinete Nacional de Segurança",
         "object": "C-Academy - Aquisição de conteúdos científico-pedagógicos e aquisição de serviços de formação conexos"
       },
       {
@@ -1611,7 +1662,7 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 220500,
         "otherPartyNif": "503904040",
-        "otherPartyName": "Fundação para a Ciência e a Tecnologia, I. P.",
+        "otherPartyName": "Fundação para a Ciência e a Tecnologia I.P.",
         "object": "RI/00139/2024 - Constituição de Centros para a Gestão de Dados de Investigação - LIP"
       },
       {
@@ -1620,7 +1671,7 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 220500,
         "otherPartyNif": "503904040",
-        "otherPartyName": "Fundação para a Ciência e a Tecnologia, I. P.",
+        "otherPartyName": "Fundação para a Ciência e a Tecnologia I.P.",
         "object": "RI/00139/2024 - Constituição de Centros para a Gestão de Dados de Investigação - CCG/ZGDV"
       },
       {
@@ -1629,7 +1680,7 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 220500,
         "otherPartyNif": "503904040",
-        "otherPartyName": "Fundação para a Ciência e a Tecnologia, I. P.",
+        "otherPartyName": "Fundação para a Ciência e a Tecnologia I.P.",
         "object": "RI/00139/2024 - Constituição de Centros para a Gestão de Dados de Investigação - Univ. Lisboa"
       },
       {
@@ -1638,7 +1689,7 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 220500,
         "otherPartyNif": "503904040",
-        "otherPartyName": "Fundação para a Ciência e a Tecnologia, I. P.",
+        "otherPartyName": "Fundação para a Ciência e a Tecnologia I.P.",
         "object": "RI/00139/2024 - Constituição de Centros para a Gestão de Dados de Investigação - Nova.ID"
       },
       {
@@ -1647,7 +1698,7 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 220500,
         "otherPartyNif": "503904040",
-        "otherPartyName": "Fundação para a Ciência e a Tecnologia, I. P.",
+        "otherPartyName": "Fundação para a Ciência e a Tecnologia I.P.",
         "object": "RI/00378/2024 - Contratação de serviços para a constituição de 4 Centro para a Gestão de Dados de Investigação - Univ. Porto"
       },
       {
@@ -1656,7 +1707,7 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 220500,
         "otherPartyNif": "503904040",
-        "otherPartyName": "Fundação para a Ciência e a Tecnologia, I. P.",
+        "otherPartyName": "Fundação para a Ciência e a Tecnologia I.P.",
         "object": "RI/00378/2024 - Contratação de serviços para a constituição de 4 Centro para a Gestão de Dados de Investigação - Aibili"
       },
       {
@@ -1665,7 +1716,7 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 220200,
         "otherPartyNif": "503904040",
-        "otherPartyName": "Fundação para a Ciência e a Tecnologia, I. P.",
+        "otherPartyName": "Fundação para a Ciência e a Tecnologia I.P.",
         "object": "RI/00139/2024 - Constituição de Centros para a Gestão de Dados de Investigação - Bio.Data"
       },
       {
@@ -1674,7 +1725,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 220100,
         "otherPartyNif": "600056120",
-        "otherPartyName": "Gabinete Nacional de Segurança (GNS)",
+        "otherPartyName": "Gabinete Nacional de Segurança",
         "object": "C-Academy - Aquisição de conteúdos científico-pedagógicos e aquisição de serviços de formação conexos"
       },
       {
@@ -1683,7 +1734,7 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 220000,
         "otherPartyNif": "503904040",
-        "otherPartyName": "Fundação para a Ciência e a Tecnologia, I. P.",
+        "otherPartyName": "Fundação para a Ciência e a Tecnologia I.P.",
         "object": "RI/00139/2024 - Constituição de Centros para a Gestão de Dados de Investigação - INESTEC"
       },
       {
@@ -1692,7 +1743,7 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 219442.94,
         "otherPartyNif": "503904040",
-        "otherPartyName": "Fundação para a Ciência e a Tecnologia, I. P.",
+        "otherPartyName": "Fundação para a Ciência e a Tecnologia I.P.",
         "object": "RI/00139/2024 - Constituição de Centros para a Gestão de Dados de Investigação  - Universidade Aveiro"
       },
       {
@@ -1701,7 +1752,7 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 219000,
         "otherPartyNif": "503904040",
-        "otherPartyName": "Fundação para a Ciência e a Tecnologia, I. P.",
+        "otherPartyName": "Fundação para a Ciência e a Tecnologia I.P.",
         "object": "RI/00139/2024 - Constituição de Centros para a Gestão de Dados de Investigação - Univ. Algarve"
       },
       {
@@ -1710,7 +1761,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 212600,
         "otherPartyNif": "600056120",
-        "otherPartyName": "Gabinete Nacional de Segurança (GNS)",
+        "otherPartyName": "Gabinete Nacional de Segurança",
         "object": "C-Academy - Aquisição de conteúdos científico-pedagógicos e aquisição de serviços de formação conexos"
       },
       {
@@ -1719,7 +1770,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 209600,
         "otherPartyNif": "600056120",
-        "otherPartyName": "Gabinete Nacional de Segurança (GNS)",
+        "otherPartyName": "Gabinete Nacional de Segurança",
         "object": "C-Academy - Aquisição de conteúdos científico-pedagógicos e aquisição de serviços de formação conexos"
       },
       {
@@ -1728,7 +1779,7 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 204600,
         "otherPartyNif": "503904040",
-        "otherPartyName": "Fundação para a Ciência e a Tecnologia, I. P.",
+        "otherPartyName": "Fundação para a Ciência e a Tecnologia I.P.",
         "object": "RI/00139/2024 - Constituição de Centros para a Gestão de Dados de Investigação - Associação ISCTE"
       },
       {
@@ -1737,7 +1788,7 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 204125.51,
         "otherPartyNif": "503904040",
-        "otherPartyName": "Fundação para a Ciência e a Tecnologia, I. P.",
+        "otherPartyName": "Fundação para a Ciência e a Tecnologia I.P.",
         "object": "RI/00139/2024 - Constituição de Centros para a Gestão de Dados de Investigação - ISA"
       },
       {
@@ -1746,7 +1797,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 202650,
         "otherPartyNif": "600056120",
-        "otherPartyName": "Gabinete Nacional de Segurança (GNS)",
+        "otherPartyName": "Gabinete Nacional de Segurança",
         "object": "C-Academy - Aquisição de conteúdos científico-pedagógicos e aquisição de serviços de formação conexos"
       },
       {
@@ -1754,8 +1805,9 @@
         "date": "2023-08-11",
         "procedureType": "Consulta Prévia",
         "valueEUR": 188150,
+        "valueAmendedEUR": 90450,
         "otherPartyNif": "600056120",
-        "otherPartyName": "Gabinete Nacional de Segurança (GNS)",
+        "otherPartyName": "Gabinete Nacional de Segurança",
         "object": "C-Academy - Aquisição de conteúdos científico-pedagógicos e aquisição de serviços de formação conexos"
       },
       {
@@ -1763,8 +1815,9 @@
         "date": "2023-08-17",
         "procedureType": "Consulta Prévia",
         "valueEUR": 175650,
+        "valueAmendedEUR": 210950,
         "otherPartyNif": "600056120",
-        "otherPartyName": "Gabinete Nacional de Segurança (GNS)",
+        "otherPartyName": "Gabinete Nacional de Segurança",
         "object": "C-Academy - Aquisição de conteúdos científico-pedagógicos e aquisição de serviços de formação conexos"
       },
       {
@@ -1773,7 +1826,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 159400,
         "otherPartyNif": "600056120",
-        "otherPartyName": "Gabinete Nacional de Segurança (GNS)",
+        "otherPartyName": "Gabinete Nacional de Segurança",
         "object": "C-Academy - Aquisição de conteúdos científico-pedagógicos e aquisição de serviços de formação conexos"
       },
       {
@@ -1781,8 +1834,9 @@
         "date": "2023-08-16",
         "procedureType": "Consulta Prévia",
         "valueEUR": 154750,
+        "valueAmendedEUR": 135750,
         "otherPartyNif": "600056120",
-        "otherPartyName": "Gabinete Nacional de Segurança (GNS)",
+        "otherPartyName": "Gabinete Nacional de Segurança",
         "object": "C-Academy - Aquisição de conteúdos científico-pedagógicos e aquisição de serviços de formação conexos"
       },
       {
@@ -1791,7 +1845,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 154100,
         "otherPartyNif": "600056120",
-        "otherPartyName": "Gabinete Nacional de Segurança (GNS)",
+        "otherPartyName": "Gabinete Nacional de Segurança",
         "object": "C-Academy - Aquisição de conteúdos científico-pedagógicos e aquisição de serviços de formação conexos"
       },
       {
@@ -1800,7 +1854,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 149850,
         "otherPartyNif": "600056120",
-        "otherPartyName": "Gabinete Nacional de Segurança (GNS)",
+        "otherPartyName": "Gabinete Nacional de Segurança",
         "object": "C-Academy - Aquisição de conteúdos científico-pedagógicos e aquisição de serviços de formação conexos"
       }
     ],
@@ -1809,8 +1863,8 @@
       "valueEUR": 0
     },
     "buyerNotShown": {
-      "count": 1200,
-      "valueEUR": 34019760.74
+      "count": 1244,
+      "valueEUR": 35217143.78
     },
     "amendments": {
       "amendedContractCount": 2,
@@ -1830,7 +1884,7 @@
       ]
     },
     "distinctBuyers": 37,
-    "distinctSuppliers": 470,
+    "distinctSuppliers": 485,
     "topBuyers": [
       {
         "nif": "504131680",
@@ -1852,9 +1906,21 @@
       },
       {
         "nif": "503904040",
-        "name": "Fundação para a Ciência e a Tecnologia, I. P.",
+        "name": "Fundação para a Ciência e a Tecnologia I.P.",
         "count": 1,
         "valueEUR": 120000
+      },
+      {
+        "nif": "501143726",
+        "name": "Município de Trancoso",
+        "count": 2,
+        "valueEUR": 92990
+      },
+      {
+        "nif": "501442600",
+        "name": "Centro de Formação e Reabilitação Profissional de Alcoitão",
+        "count": 12,
+        "valueEUR": 91180
       },
       {
         "nif": "506785815",
@@ -1873,18 +1939,6 @@
         "name": "Comunidade Intermunicipal das Beiras e Serra da Estrela",
         "count": 3,
         "valueEUR": 74985
-      },
-      {
-        "nif": "501143726",
-        "name": "Município de Trancoso",
-        "count": 1,
-        "valueEUR": 73000
-      },
-      {
-        "nif": "501442600",
-        "name": "Instituto do Emprego e da Formação Profissional, I. P.",
-        "count": 11,
-        "valueEUR": 71230
       },
       {
         "nif": "506192164",
@@ -1931,10 +1985,10 @@
         "valueEUR": 2142600
       },
       {
-        "nif": "502120070",
-        "name": "Konica Minolta Business Solutions Portugal Lda",
-        "count": 6,
-        "valueEUR": 1850253.72
+        "nif": "513097759",
+        "name": "Efima-Eficiência, Instalações e Manutenção, Lda",
+        "count": 11,
+        "valueEUR": 1707379.59
       },
       {
         "nif": "500697370",
@@ -1949,10 +2003,10 @@
         "valueEUR": 1500674.04
       },
       {
-        "nif": "513097759",
-        "name": "Efima-Eficiência, Instalações e Manutenção, Lda",
-        "count": 9,
-        "valueEUR": 1413371.78
+        "nif": "502120070",
+        "name": "Konica Minolta Business Solutions Portugal Lda",
+        "count": 5,
+        "valueEUR": 1482108.24
       }
     ]
   }

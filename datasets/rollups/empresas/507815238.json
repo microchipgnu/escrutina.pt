@@ -7,14 +7,14 @@
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 5,
+    "totalContracts": 6,
     "supplierCount": 0,
     "supplierTotalEUR": 0,
-    "buyerCount": 5,
-    "buyerTotalEUR": 223755.87
+    "buyerCount": 6,
+    "buyerTotalEUR": 269005.87
   },
   "politicians": [
     {
@@ -56,6 +56,18 @@
           "valueEUR": 131284.96
         },
         "competitorCount": 0
+      },
+      {
+        "year": 2026,
+        "supplier": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "buyer": {
+          "count": 1,
+          "valueEUR": 45250
+        },
+        "competitorCount": 0
       }
     ],
     "byProcedureType": {},
@@ -88,6 +100,15 @@
         "otherPartyNif": "508677017",
         "otherPartyName": "J. Seabra, Unipessoal, Ldª",
         "object": "Construção de Armazém e Muros - Fase 3 - Cobertura"
+      },
+      {
+        "id": 16011796,
+        "date": "2026-11-26",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 45250,
+        "otherPartyNif": "500672083",
+        "otherPartyName": "Afonso de Oliveira Costa & Filhos, Lda",
+        "object": "Aquisição de um trator agrícola com cabina."
       },
       {
         "id": 14945101,
@@ -126,7 +147,7 @@
       "meanDiscountPct": null
     },
     "distinctBuyers": 0,
-    "distinctSuppliers": 5,
+    "distinctSuppliers": 6,
     "topBuyers": [],
     "topSuppliers": [
       {
@@ -146,6 +167,12 @@
         "name": "J. Seabra, Unipessoal, Ldª",
         "count": 1,
         "valueEUR": 53307.14
+      },
+      {
+        "nif": "500672083",
+        "name": "Afonso de Oliveira Costa & Filhos, Lda",
+        "count": 1,
+        "valueEUR": 45250
       },
       {
         "nif": "510131158",

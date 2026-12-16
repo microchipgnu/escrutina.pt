@@ -1,0 +1,133 @@
+{
+  "schemaVersion": 1,
+  "nif": "506472353",
+  "canonicalName": "Fresbeira - Indústria de Carnes, Ldª.",
+  "declaredNames": [
+    "FRESBEIRA"
+  ],
+  "country": {
+    "name": "Portugal",
+    "code": "PRT"
+  },
+  "lifetime": {
+    "totalContracts": 2,
+    "supplierCount": 2,
+    "supplierTotalEUR": 16690.7,
+    "buyerCount": 0,
+    "buyerTotalEUR": 0
+  },
+  "politicians": [
+    {
+      "holderId": 12262,
+      "name": "Ana Isabel Carvalho Sequeira Grade",
+      "tier": "B",
+      "kinds": [
+        "activity"
+      ],
+      "roles": [
+        "Direção Administrativa e Financeira"
+      ],
+      "ongoing": true,
+      "exposure": {
+        "contractCount": 2,
+        "totalValueEUR": 16690.7,
+        "ajusteDiretoCount": 2,
+        "ajusteDiretoValueEUR": 16690.7,
+        "distinctBuyers": 2,
+        "firstYear": 2017,
+        "lastYear": 2025,
+        "duringLinkCount": 2,
+        "duringLinkValueEUR": 16690.7
+      }
+    }
+  ],
+  "activity": {
+    "perYear": [
+      {
+        "year": 2017,
+        "supplier": {
+          "count": 1,
+          "valueEUR": 8690.7
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
+      },
+      {
+        "year": 2025,
+        "supplier": {
+          "count": 1,
+          "valueEUR": 8000
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
+      }
+    ],
+    "byProcedureType": {
+      "Ajuste Direto Regime Geral": {
+        "count": 2,
+        "valueEUR": 16690.7
+      }
+    },
+    "supplierTop": [
+      {
+        "id": 3132039,
+        "date": "2017-03-15",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 8690.7,
+        "otherPartyNif": "600038106",
+        "otherPartyName": "Serviços de Ação Social da Universidade de Coimbra",
+        "object": "Aquisição de carne de suíno fresco, para consumo nas diversas unidades alimentares no oeríodo da 2ª Quinzena de Março de 2017"
+      },
+      {
+        "id": 11258051,
+        "date": "2025-03-03",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 8000,
+        "otherPartyNif": "505371600",
+        "otherPartyName": "Município de Vila Nova de Poiares",
+        "object": "Aquisição de Veículo Trator para Cisterna"
+      }
+    ],
+    "buyerTop": [],
+    "competitorTop": [],
+    "supplierNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "buyerNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "amendments": {
+      "amendedContractCount": 0,
+      "amendmentDeltaEUR": 0
+    },
+    "discounts": {
+      "withAnuncioCount": 0,
+      "meanDiscountPct": null
+    },
+    "distinctBuyers": 2,
+    "distinctSuppliers": 0,
+    "topBuyers": [
+      {
+        "nif": "600038106",
+        "name": "Serviços de Ação Social da Universidade de Coimbra",
+        "count": 1,
+        "valueEUR": 8690.7
+      },
+      {
+        "nif": "505371600",
+        "name": "Município de Vila Nova de Poiares",
+        "count": 1,
+        "valueEUR": 8000
+      }
+    ],
+    "topSuppliers": []
+  }
+}

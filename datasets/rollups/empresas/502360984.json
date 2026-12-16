@@ -7,12 +7,12 @@
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 6,
-    "supplierCount": 4,
-    "supplierTotalEUR": 129261.27,
+    "totalContracts": 7,
+    "supplierCount": 5,
+    "supplierTotalEUR": 144524.49,
     "buyerCount": 2,
     "buyerTotalEUR": 4400
   },
@@ -29,13 +29,13 @@
       ],
       "ongoing": false,
       "exposure": {
-        "contractCount": 3,
-        "totalValueEUR": 75261.27,
+        "contractCount": 4,
+        "totalValueEUR": 90524.49,
         "ajusteDiretoCount": 2,
         "ajusteDiretoValueEUR": 35311.27,
         "distinctBuyers": 3,
         "firstYear": 2014,
-        "lastYear": 2020,
+        "lastYear": 2026,
         "duringLinkCount": 0,
         "duringLinkValueEUR": 0
       }
@@ -90,6 +90,18 @@
           "valueEUR": 0
         },
         "competitorCount": 0
+      },
+      {
+        "year": 2026,
+        "supplier": {
+          "count": 1,
+          "valueEUR": 15263.22
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
       }
     ],
     "byProcedureType": {
@@ -100,6 +112,10 @@
       "Ajuste Direto Regime Geral": {
         "count": 2,
         "valueEUR": 35311.27
+      },
+      "Contratação excluída II": {
+        "count": 1,
+        "valueEUR": 15263.22
       }
     },
     "supplierTop": [
@@ -121,6 +137,15 @@
         "otherPartyNif": "504650564",
         "otherPartyName": "INTELI - Inteligência em Inovação - Centro de Inovação",
         "object": "Aquisição de Serviços para a Identificação e Caracterização dos Produtos Bioenergéticos mais Relevantes em Território Português, Caracteriza"
+      },
+      {
+        "id": 16073983,
+        "date": "2026-12-04",
+        "procedureType": "Contratação excluída II",
+        "valueEUR": 15263.22,
+        "otherPartyNif": "600076610",
+        "otherPartyName": "Direção Geral de Energia e Geologia",
+        "object": "Pagamento da quota do ano de 2026 - Centro da Biomassa para a Energia (CBE)"
       },
       {
         "id": 7382348,
@@ -175,8 +200,8 @@
       {
         "nif": "600076610",
         "name": "Direção Geral de Energia e Geologia",
-        "count": 1,
-        "valueEUR": 39950
+        "count": 2,
+        "valueEUR": 55213.22
       },
       {
         "nif": "504650564",

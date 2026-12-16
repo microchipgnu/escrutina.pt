@@ -1,20 +1,20 @@
 {
   "schemaVersion": 1,
   "nif": "506340473",
-  "canonicalName": "BIOCANT - Associação de Transferência de Tecnologia",
+  "canonicalName": "Biocant - Associação de Transferência de Tecnologia",
   "declaredNames": [
     "Biocant, Associação de Transferência de Tecnologia"
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 247,
-    "supplierCount": 35,
-    "supplierTotalEUR": 398447.41,
-    "buyerCount": 212,
-    "buyerTotalEUR": 8593758.24
+    "totalContracts": 254,
+    "supplierCount": 39,
+    "supplierTotalEUR": 820896.33,
+    "buyerCount": 215,
+    "buyerTotalEUR": 8615538.08
   },
   "politicians": [
     {
@@ -29,15 +29,15 @@
       ],
       "ongoing": true,
       "exposure": {
-        "contractCount": 26,
-        "totalValueEUR": 280872.02,
-        "ajusteDiretoCount": 18,
-        "ajusteDiretoValueEUR": 235515.43,
+        "contractCount": 30,
+        "totalValueEUR": 703320.94,
+        "ajusteDiretoCount": 19,
+        "ajusteDiretoValueEUR": 243514.23,
         "distinctBuyers": 15,
         "firstYear": 2012,
         "lastYear": 2026,
-        "duringLinkCount": 13,
-        "duringLinkValueEUR": 69643.95
+        "duringLinkCount": 17,
+        "duringLinkValueEUR": 492092.87
       }
     }
   ],
@@ -178,8 +178,8 @@
       {
         "year": 2025,
         "supplier": {
-          "count": 2,
-          "valueEUR": 23650
+          "count": 3,
+          "valueEUR": 34550
         },
         "buyer": {
           "count": 5,
@@ -190,24 +190,28 @@
       {
         "year": 2026,
         "supplier": {
-          "count": 4,
-          "valueEUR": 16889.46
+          "count": 7,
+          "valueEUR": 428438.38
         },
         "buyer": {
-          "count": 8,
-          "valueEUR": 84972.24
+          "count": 10,
+          "valueEUR": 92859.24
         },
         "competitorCount": 0
       }
     ],
     "byProcedureType": {
+      "Concurso público": {
+        "count": 1,
+        "valueEUR": 397404
+      },
       "Ajuste Direto Regime Geral": {
-        "count": 18,
-        "valueEUR": 235515.43
+        "count": 19,
+        "valueEUR": 243514.23
       },
       "Contratação excluída II": {
-        "count": 4,
-        "valueEUR": 37786.34
+        "count": 6,
+        "valueEUR": 54832.46
       },
       "Consulta Prévia": {
         "count": 4,
@@ -216,12 +220,22 @@
     },
     "supplierTop": [
       {
+        "id": 16011634,
+        "date": "2026-11-27",
+        "procedureType": "Concurso público",
+        "valueEUR": 397404,
+        "discountPct": 0.0307,
+        "otherPartyNif": "510103448",
+        "otherPartyName": "CENTRO HOSPITALAR E UNIVERSITÁRIO DE COIMBRA, EPE",
+        "object": "Aquisição  de Prestação de Serviços de Elaboração, Implementação e Acompanhamento dos Planos de Segurança de Águas (PSA) e Planos de Prevenç"
+      },
+      {
         "id": 1072249,
         "date": "2014-03-26",
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 70000,
         "otherPartyNif": "501373357",
-        "otherPartyName": "IAPMEI - Instituto de Apoio às Pequenas e Médias Empresas e à Inovação, I. P.",
+        "otherPartyName": "IAPMEI, I.P., Agência para a Competitividade e Inovação, I.P.",
         "object": "Prestação de serviços de assistência técnica  de natureza Técnico- Cientifica aos projectos em desenvolvimento no o âmbito do Passaporte par"
       },
       {
@@ -239,7 +253,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 19577.64,
         "otherPartyNif": "508275784",
-        "otherPartyName": "Instituto Nacional de Recursos Biológicos, I. P.",
+        "otherPartyName": "ENZIFARMA",
         "object": "Aquisição de sequenciações de pinheiro bravo"
       },
       {
@@ -248,7 +262,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 18940,
         "otherPartyNif": "600013758",
-        "otherPartyName": "Instituto Politécnico de Bragança",
+        "otherPartyName": "Universidade Politécnica de Bragança",
         "object": "15/2015 - Aquisição de serviços para concretizar o \"Scale Up da produção de estirpes hipovirulentas de C.parasitica para aplicação no combat"
       },
       {
@@ -257,7 +271,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 16813.52,
         "otherPartyNif": "505387271",
-        "otherPartyName": "UNIVERSIDADE DO ALGARVE",
+        "otherPartyName": "Universidade do Algarve",
         "object": "Prestação de Serviços de Pirosequenciação de Transcriptomas Quercus"
       },
       {
@@ -266,7 +280,7 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 15690,
         "otherPartyNif": "501617582",
-        "otherPartyName": "Universidade de Coimbra",
+        "otherPartyName": "Universidade de Coimbra (OE)",
         "object": "25N00070 - Aquisição de serviços de sequenciação de amostras de plasma por miRNA-seq"
       },
       {
@@ -284,7 +298,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 14342.8,
         "otherPartyNif": "503178306",
-        "otherPartyName": "ICETA - Instituto de Ciências e Tecnologias Agrárias e Agro-Alimentares",
+        "otherPartyName": "ICETA - Instituto de Ciências, Tecnologias e Agroambiente da Universidade do Porto",
         "object": "Aquisição de serviços de preparação e sequanciação de 3 amostras de DNA"
       },
       {
@@ -293,8 +307,17 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 11800,
         "otherPartyNif": "501413197",
-        "otherPartyName": "Universidade do Porto - Faculdade de Ciências",
+        "otherPartyName": "Universidade do Porto - Escola Superior de Enfermagem (ESEP)",
         "object": "FCUP - Aquisição de Serviços de sequenciação"
+      },
+      {
+        "id": 15741056,
+        "date": "2025-12-23",
+        "procedureType": "Contratação excluída II",
+        "valueEUR": 10900,
+        "otherPartyNif": "505869721",
+        "otherPartyName": "Instituto Superior de Agronomia",
+        "object": "Aquisição de serviços para a sequenciação de 150 amostras biológicas para dois marcadores taxonómicos"
       },
       {
         "id": 1485433,
@@ -315,6 +338,15 @@
         "object": "REF.ª EC-CCP-CE-DL60_2026-89 Aquisição de serviços de sequenciação de amostras para um marcador taxonómico"
       },
       {
+        "id": 15737006,
+        "date": "2026-09-22",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 7998.8,
+        "otherPartyNif": "510103448",
+        "otherPartyName": "CENTRO HOSPITALAR E UNIVERSITÁRIO DE COIMBRA, EPE",
+        "object": "Análises da Qualidade da Água Polo HP e Polo DRHRP para ano 2026"
+      },
+      {
         "id": 11486303,
         "date": "2025-06-05",
         "procedureType": "Contratação excluída II",
@@ -324,12 +356,21 @@
         "object": "PROCEDIMENTO PARA FORMAÇÃO DE CONTRATO DE AQUISIÇÃO DE SERVIÇOS NECESSÁRIOS AO DESENVOLVIMENTO DE ATIVIDADES DE I&D – REF.ª \nEC-CCP-CE-DL60_"
       },
       {
+        "id": 15636601,
+        "date": "2026-09-15",
+        "procedureType": "Contratação excluída II",
+        "valueEUR": 6146.12,
+        "otherPartyNif": "501413197",
+        "otherPartyName": "Universidade do Porto - Escola Superior de Enfermagem (ESEP)",
+        "object": "SERVIÇOS PARA A SEQUENCIAÇÃO DE MICROBIOMA"
+      },
+      {
         "id": 8155447,
         "date": "2021-09-20",
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 6090,
         "otherPartyNif": "510345271",
-        "otherPartyName": "Instituto Nacional de Investigação Agrária e Veterinária, I. P.",
+        "otherPartyName": "Instituto Nacional de Investigação Agrária e Veterinária, IP",
         "object": "Aquisição de serviços no âmbito da Ação 1.1. do Projeto CENTRO-04-3928-FEDER-000028 - FILEIRA DO VINHO REGIÃO CENTRO- Análises de sequenciaç"
       },
       {
@@ -338,7 +379,7 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 6017.95,
         "otherPartyNif": "501617582",
-        "otherPartyName": "Universidade de Coimbra",
+        "otherPartyName": "Universidade de Coimbra (OE)",
         "object": "23N05228 - Aquisição de serviço de transcriptómica (sequenciação de RNA)"
       },
       {
@@ -347,7 +388,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 5563.45,
         "otherPartyNif": "510103448",
-        "otherPartyName": "Centro Hospitalar e Universitário de Coimbra, E. P. E.",
+        "otherPartyName": "CENTRO HOSPITALAR E UNIVERSITÁRIO DE COIMBRA, EPE",
         "object": "MONITORIZAÇÃO DA QUALIDADE DA ÁGUA PARA CONSUMO E CONTROLO DA LEGIONELLA NO CHUC"
       },
       {
@@ -356,7 +397,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 5120.14,
         "otherPartyNif": "510103448",
-        "otherPartyName": "Unidade Local de Saúde de Coimbra, E. P. E.",
+        "otherPartyName": "CENTRO HOSPITALAR E UNIVERSITÁRIO DE COIMBRA, EPE",
         "object": "Monitorização da qualidade da água para consumo e controlo de Legionella."
       },
       {
@@ -365,7 +406,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 4200,
         "otherPartyNif": "510345271",
-        "otherPartyName": "Instituto Nacional de Investigação Agrária e Veterinária, I. P.",
+        "otherPartyName": "Instituto Nacional de Investigação Agrária e Veterinária, IP",
         "object": "Aquisição de reagentes"
       },
       {
@@ -374,7 +415,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 2971.53,
         "otherPartyNif": "506361438",
-        "otherPartyName": "Instituto Português de Oncologia de Coimbra Francisco Gentil, E. P. E.",
+        "otherPartyName": "Instit. Port. Oncologia Coimbra Francisco Gentil",
         "object": "Serviços de Prevenção e Controlo Ambiental da Bactéria Legionella"
       },
       {
@@ -383,7 +424,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 2971.53,
         "otherPartyNif": "506361438",
-        "otherPartyName": "Instituto Português de Oncologia de Coimbra Francisco Gentil, EPE",
+        "otherPartyName": "Instit. Port. Oncologia Coimbra Francisco Gentil",
         "object": "SERVIÇO PREVENÇÃO BACTERIA LEGIONELLA"
       },
       {
@@ -410,7 +451,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 679.4,
         "otherPartyNif": "506361438",
-        "otherPartyName": "Instituto Português de Oncologia de Coimbra Francisco Gentil, EPE",
+        "otherPartyName": "Instit. Port. Oncologia Coimbra Francisco Gentil",
         "object": "CONTROLE QUALIDADE ALIMENTAR"
       },
       {
@@ -419,7 +460,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 663.7,
         "otherPartyNif": "506361438",
-        "otherPartyName": "Instituto Português de Oncologia de Coimbra Francisco Gentil, E. P. E.",
+        "otherPartyName": "Instit. Port. Oncologia Coimbra Francisco Gentil",
         "object": "CONTROLE QUALIDADE ALIMENTAR"
       },
       {
@@ -428,7 +469,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 663.7,
         "otherPartyNif": "506361438",
-        "otherPartyName": "Instituto Português de Oncologia de Coimbra Francisco Gentil, E. P. E.",
+        "otherPartyName": "Instit. Port. Oncologia Coimbra Francisco Gentil",
         "object": "CONTROLE QUALIDADE ALIMENTAR"
       },
       {
@@ -437,7 +478,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 231.08,
         "otherPartyNif": "508275784",
-        "otherPartyName": "Instituto Nacional de Recursos Biológicos, I.P.",
+        "otherPartyName": "ENZIFARMA",
         "object": "Aquisição de bibliotecas de metagenómica"
       },
       {
@@ -446,7 +487,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 48.7,
         "otherPartyNif": "506361438",
-        "otherPartyName": "Instituto Português de Oncologia de Coimbra Francisco Gentil, E. P. E.",
+        "otherPartyName": "Instit. Port. Oncologia Coimbra Francisco Gentil",
         "object": "CONTROLE QUALIDADE ALIMENTAR"
       }
     ],
@@ -957,23 +998,38 @@
       "valueEUR": 0
     },
     "buyerNotShown": {
-      "count": 119,
-      "valueEUR": 689835.95
+      "count": 121,
+      "valueEUR": 697722.95
     },
     "amendments": {
       "amendedContractCount": 0,
       "amendmentDeltaEUR": 0
     },
     "discounts": {
-      "withAnuncioCount": 0,
-      "meanDiscountPct": null
+      "withAnuncioCount": 1,
+      "meanDiscountPct": 0.0307,
+      "histogram": [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ]
     },
     "distinctBuyers": 15,
     "distinctSuppliers": 65,
     "topBuyers": [
       {
+        "nif": "510103448",
+        "name": "CENTRO HOSPITALAR E UNIVERSITÁRIO DE COIMBRA, EPE",
+        "count": 4,
+        "valueEUR": 416086.39
+      },
+      {
         "nif": "501373357",
-        "name": "IAPMEI - Instituto de Apoio às Pequenas e Médias Empresas e à Inovação, I. P.",
+        "name": "IAPMEI, I.P., Agência para a Competitividade e Inovação, I.P.",
         "count": 1,
         "valueEUR": 70000
       },
@@ -984,26 +1040,38 @@
         "valueEUR": 35754.15
       },
       {
+        "nif": "505869721",
+        "name": "Instituto Superior de Agronomia",
+        "count": 2,
+        "valueEUR": 25633.74
+      },
+      {
         "nif": "501617582",
-        "name": "Universidade de Coimbra",
+        "name": "Universidade de Coimbra (OE)",
         "count": 2,
         "valueEUR": 21707.95
       },
       {
         "nif": "508275784",
-        "name": "Instituto Nacional de Recursos Biológicos, I.P.",
+        "name": "ENZIFARMA",
         "count": 2,
         "valueEUR": 19808.72
       },
       {
         "nif": "600013758",
-        "name": "Instituto Politécnico de Bragança",
+        "name": "Universidade Politécnica de Bragança",
         "count": 1,
         "valueEUR": 18940
       },
       {
+        "nif": "501413197",
+        "name": "Universidade do Porto - Escola Superior de Enfermagem (ESEP)",
+        "count": 2,
+        "valueEUR": 17946.12
+      },
+      {
         "nif": "505387271",
-        "name": "UNIVERSIDADE DO ALGARVE",
+        "name": "Universidade do Algarve",
         "count": 1,
         "valueEUR": 16813.52
       },
@@ -1012,24 +1080,6 @@
         "name": "Universidade do Minho",
         "count": 2,
         "valueEUR": 16078.39
-      },
-      {
-        "nif": "505869721",
-        "name": "Instituto Superior de Agronomia",
-        "count": 1,
-        "valueEUR": 14733.74
-      },
-      {
-        "nif": "503178306",
-        "name": "ICETA - Instituto de Ciências e Tecnologias Agrárias e Agro-Alimentares",
-        "count": 1,
-        "valueEUR": 14342.8
-      },
-      {
-        "nif": "501413197",
-        "name": "Universidade do Porto - Faculdade de Ciências",
-        "count": 1,
-        "valueEUR": 11800
       }
     ],
     "topSuppliers": [
@@ -1052,16 +1102,16 @@
         "valueEUR": 405113.46
       },
       {
+        "nif": "503842770",
+        "name": "VWR International - Material de Laboratório, Lda.",
+        "count": 25,
+        "valueEUR": 303732.06
+      },
+      {
         "nif": "500948208",
         "name": "ILC-Instrumentos de Laboratório Cientificos, Lda.",
         "count": 6,
         "valueEUR": 302519.5
-      },
-      {
-        "nif": "503842770",
-        "name": "VWR International - Material de Laboratório, Lda.",
-        "count": 24,
-        "valueEUR": 299627.06
       },
       {
         "nif": "506429210",

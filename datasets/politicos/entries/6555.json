@@ -2,9 +2,21 @@
   "schemaVersion": 1,
   "holderId": 6555,
   "name": "Luís Miguel Pais Antunes",
-  "nif": "111912830",
+  "nif": null,
   "oppositionKeys": [],
   "declarations": [
+    {
+      "declarationId": 14334,
+      "natureType": 32,
+      "natureTypeLabel": "ReElection",
+      "year": 2026,
+      "startDate": "2026-05-07T14:14:00.000Z",
+      "endDate": null,
+      "entity": "Conselho Económico e Social",
+      "board": "Presidente",
+      "role": "Presidente",
+      "deliveryDate": "2026-07-16T12:53:10.863Z"
+    },
     {
       "declarationId": 2435,
       "natureType": 1,
@@ -18,8 +30,85 @@
       "deliveryDate": "2024-09-03T17:45:02.643Z"
     }
   ],
-  "mostRecentDeclarationId": 2435,
+  "mostRecentDeclarationId": 14334,
   "content": [
+    {
+      "declarationId": 14334,
+      "fields": [
+        {
+          "uuid": "b8de313d-cc0d-445d-b211-368794d7a2df",
+          "label": "Exercício de funções em regime de exclusividade",
+          "type": "RadioBtn",
+          "value": "0"
+        },
+        {
+          "uuid": "54854c64-5845-40bb-a536-8c03da55420a",
+          "label": "Sexo",
+          "type": "RadioBtn",
+          "value": "M"
+        },
+        {
+          "uuid": "a5bf96eb-8af0-4c05-bb76-a15f57f8490d",
+          "label": "Naturalidade",
+          "type": "Text",
+          "value": "Sé Nova - Coimbra"
+        },
+        {
+          "uuid": "25fa81a1-70d2-4fca-8292-4717ba2e8cdb",
+          "label": "Data nascimento",
+          "type": "DatePicker",
+          "value": "1957-08-20T00:00:00"
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826211",
+          "label": "Estado Civil",
+          "type": "Multiselect",
+          "value": 1
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826212",
+          "label": "Regime de Bens",
+          "type": "Multiselect",
+          "value": 0
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826213",
+          "label": "Nome do cônjuge ou unido/a de facto",
+          "type": "Text",
+          "value": "Sofia Margarida Vala Rocha"
+        },
+        {
+          "uuid": "2b75bfd8-392e-49d7-866f-1353a5e765c3",
+          "label": "Concelho",
+          "type": "Text",
+          "value": "Lisboa"
+        }
+      ],
+      "lists": [
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 0,
+          "cells": {
+            "col1": "Vogal Direção Nacional",
+            "col2": "Cruz Vermelha Portuguesa",
+            "col3": "ONG humanitária de direito privado e utilidade pública",
+            "col4": "Lisboa",
+            "col5": "0",
+            "col6": "2023-07-01T16:11:00Z",
+            "col7": "2024-06-30T16:13:00Z",
+            "col8": "false",
+            "col9": "500745749"
+          }
+        }
+      ],
+      "hiddenByReason": {
+        "0": 239,
+        "1": 142,
+        "3": 9,
+        "4": 11,
+        "5": 1
+      }
+    },
     {
       "declarationId": 2435,
       "fields": [
@@ -101,7 +190,7 @@
   "provenance": {
     "sourceId": "entidade_transparencia",
     "sourceUrl": "https://entidadetransparencia.pt/titularidades/holder-6555/declaracoes",
-    "fetchedAt": "2026-04-22T16:58:38.341Z",
+    "fetchedAt": "2026-12-16T16:02:53.619Z",
     "extractorVersion": "ept-declarations@0.2.0"
   }
 }

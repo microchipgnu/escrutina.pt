@@ -9,14 +9,14 @@
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 62,
+    "totalContracts": 64,
     "supplierCount": 0,
     "supplierTotalEUR": 0,
-    "buyerCount": 62,
-    "buyerTotalEUR": 4846319.75
+    "buyerCount": 64,
+    "buyerTotalEUR": 4963871.38
   },
   "politicians": [
     {
@@ -70,18 +70,6 @@
         "buyer": {
           "count": 1,
           "valueEUR": 2772
-        },
-        "competitorCount": 0
-      },
-      {
-        "year": 2013,
-        "supplier": {
-          "count": 0,
-          "valueEUR": 0
-        },
-        "buyer": {
-          "count": 1,
-          "valueEUR": 408.96
         },
         "competitorCount": 0
       },
@@ -204,6 +192,18 @@
           "valueEUR": 29562.25
         },
         "competitorCount": 0
+      },
+      {
+        "year": 2026,
+        "supplier": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "buyer": {
+          "count": 2,
+          "valueEUR": 117551.63
+        },
+        "competitorCount": 0
       }
     ],
     "byProcedureType": {},
@@ -236,6 +236,16 @@
         "otherPartyNif": "501343237",
         "otherPartyName": "Escalatur Viagens e Turismo, lda",
         "object": "Serviços de Viagens, Transporte Aéreo e Alojamento"
+      },
+      {
+        "id": 15731816,
+        "date": "2026-10-01",
+        "procedureType": "Concurso público",
+        "valueEUR": 103622.15,
+        "discountPct": 0,
+        "otherPartyNif": "514178418",
+        "otherPartyName": "Azores DTM",
+        "object": "Aquisição de serviços de viagens e alojamento"
       },
       {
         "id": 2498840,
@@ -335,6 +345,15 @@
         "otherPartyNif": "501343237",
         "otherPartyName": "Escalatur - Viagens e Turismo, Unipessoal, Lda",
         "object": "Aquisição de serviços de viagens e alojamento"
+      },
+      {
+        "id": 15655911,
+        "date": "2026-09-15",
+        "procedureType": "Contratação excluída II",
+        "valueEUR": 13929.48,
+        "otherPartyNif": "514157607",
+        "otherPartyName": "CRC – Car Rental Company Lda.",
+        "object": "Pagamento de quilómetros extra, no âmbito do contrato n.º 25IN42640025 – 2024"
       },
       {
         "id": 10623815,
@@ -540,17 +559,8 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 421.74,
         "otherPartyNif": "501388010",
-        "otherPartyName": "Iberent - Sociedade de Inv. Auto de Aluguer s/ Condutor, Lda.",
+        "otherPartyName": "Iberent - Sociedade de Inv. Auto de Aluguer s\\/ Condutor, Lda.",
         "object": "Proc.º n.º 108/UMC/2018- Gabinete do Ministro da Economia - Aluguer de viatura para a Senhora Chefe de Gabinete do Ministro da Economia para"
-      },
-      {
-        "id": 762580,
-        "date": "2013-05-16",
-        "procedureType": "Ao abrigo de acordo-quadro (art.º 259.º)",
-        "valueEUR": 408.96,
-        "otherPartyNif": "507052609",
-        "otherPartyName": "Max One - Material de Escritório, Lda.",
-        "object": "Fornecimento de consumiveis de impressão para diversas entidades do Ministério da Economia e do Emprego"
       },
       {
         "id": 7359664,
@@ -607,7 +617,7 @@
       "meanDiscountPct": null
     },
     "distinctBuyers": 0,
-    "distinctSuppliers": 19,
+    "distinctSuppliers": 20,
     "topBuyers": [],
     "topSuppliers": [
       {
@@ -635,6 +645,12 @@
         "valueEUR": 130462.6
       },
       {
+        "nif": "514178418",
+        "name": "Azores DTM",
+        "count": 1,
+        "valueEUR": 103622.15
+      },
+      {
         "nif": "502167610",
         "name": "LEASE PLAN PORTUGAL - COMÉRCIO E ALUGUER DE AUTOMÓVEIS E EQUIPAMENTOS UNIPESSOAL, LDA",
         "count": 4,
@@ -653,22 +669,16 @@
         "valueEUR": 55000
       },
       {
+        "nif": "514157607",
+        "name": "CRC - CAR RENTAL COMPANY, LDA.",
+        "count": 4,
+        "valueEUR": 42529.48
+      },
+      {
         "nif": "502544180",
         "name": "VODAFONE PORTUGAL - COMUNICACOES PESSOAIS, SA",
         "count": 4,
         "valueEUR": 36049.36
-      },
-      {
-        "nif": "514157607",
-        "name": "CRC - CAR RENTAL COMPANY, LDA.",
-        "count": 3,
-        "valueEUR": 28600
-      },
-      {
-        "nif": "514401168",
-        "name": "SCCSTAR - Aluguer de viaturas, Unipessoal Lda.",
-        "count": 1,
-        "valueEUR": 9480
       }
     ]
   }

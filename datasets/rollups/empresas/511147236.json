@@ -1,0 +1,134 @@
+{
+  "schemaVersion": 1,
+  "nif": "511147236",
+  "canonicalName": "SCC – Sociedade Central de Cervejas e Bebidas, S. A.",
+  "declaredNames": [
+    "SCC - Sociedade Central de Cervejas e Bebidas, S.A."
+  ],
+  "country": {
+    "name": "Portugal",
+    "code": "PRT"
+  },
+  "lifetime": {
+    "totalContracts": 3,
+    "supplierCount": 3,
+    "supplierTotalEUR": 181238.76,
+    "buyerCount": 0,
+    "buyerTotalEUR": 0
+  },
+  "politicians": [
+    {
+      "holderId": 12538,
+      "name": "Margarida Isabel Francisco Ferreira",
+      "tier": "C",
+      "kinds": [
+        "activity"
+      ],
+      "roles": [
+        "Trainee"
+      ],
+      "ongoing": false,
+      "exposure": {
+        "contractCount": 2,
+        "totalValueEUR": 180609.76,
+        "ajusteDiretoCount": 2,
+        "ajusteDiretoValueEUR": 180609.76,
+        "distinctBuyers": 2,
+        "firstYear": 2023,
+        "lastYear": 2024,
+        "duringLinkCount": 0,
+        "duringLinkValueEUR": 0
+      }
+    }
+  ],
+  "activity": {
+    "perYear": [
+      {
+        "year": 2023,
+        "supplier": {
+          "count": 1,
+          "valueEUR": 165000
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
+      },
+      {
+        "year": 2024,
+        "supplier": {
+          "count": 1,
+          "valueEUR": 15609.76
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
+      }
+    ],
+    "byProcedureType": {
+      "Ajuste Direto Regime Geral": {
+        "count": 2,
+        "valueEUR": 180609.76
+      }
+    },
+    "supplierTop": [
+      {
+        "id": 10193613,
+        "date": "2023-08-10",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 165000,
+        "valueAmendedEUR": 165000,
+        "otherPartyNif": "504497782",
+        "otherPartyName": "AMBIFARO - GESTÃO DE EQUIPAMENTOS MUNICIPAIS E.M.",
+        "object": "Celebração de um contrato misto de patrocínio, fornecimento de bebidas e instalação de pontos de venda e de equipamentos para as edições do "
+      },
+      {
+        "id": 10807992,
+        "date": "2024-07-03",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 15609.76,
+        "otherPartyNif": "500122237",
+        "otherPartyName": "Fundação INATEL",
+        "object": "Aquisição de pacote de Práticas de Bem-Estar Termal, no âmbito das viagens Inatel SPA"
+      }
+    ],
+    "buyerTop": [],
+    "competitorTop": [],
+    "supplierNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "buyerNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "amendments": {
+      "amendedContractCount": 1,
+      "amendmentDeltaEUR": 0
+    },
+    "discounts": {
+      "withAnuncioCount": 0,
+      "meanDiscountPct": null
+    },
+    "distinctBuyers": 2,
+    "distinctSuppliers": 0,
+    "topBuyers": [
+      {
+        "nif": "504497782",
+        "name": "AMBIFARO - GESTÃO DE EQUIPAMENTOS MUNICIPAIS E.M.",
+        "count": 1,
+        "valueEUR": 165000
+      },
+      {
+        "nif": "500122237",
+        "name": "Fundação INATEL",
+        "count": 1,
+        "valueEUR": 15609.76
+      }
+    ],
+    "topSuppliers": []
+  }
+}

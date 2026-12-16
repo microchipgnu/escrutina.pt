@@ -9,14 +9,14 @@
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 1352,
-    "supplierCount": 0,
-    "supplierTotalEUR": 0,
-    "buyerCount": 1352,
-    "buyerTotalEUR": 78752253.36
+    "totalContracts": 1468,
+    "supplierCount": 1,
+    "supplierTotalEUR": 10,
+    "buyerCount": 1467,
+    "buyerTotalEUR": 83662655.89
   },
   "politicians": [
     {
@@ -30,7 +30,17 @@
         "Senhas de Presença"
       ],
       "ongoing": true,
-      "exposure": null
+      "exposure": {
+        "contractCount": 1,
+        "totalValueEUR": 10,
+        "ajusteDiretoCount": 0,
+        "ajusteDiretoValueEUR": 0,
+        "distinctBuyers": 1,
+        "firstYear": null,
+        "lastYear": null,
+        "duringLinkCount": 0,
+        "duringLinkValueEUR": 0
+      }
     },
     {
       "holderId": 5319,
@@ -43,20 +53,42 @@
         "Senhas de presença"
       ],
       "ongoing": true,
-      "exposure": null
+      "exposure": {
+        "contractCount": 1,
+        "totalValueEUR": 10,
+        "ajusteDiretoCount": 0,
+        "ajusteDiretoValueEUR": 0,
+        "distinctBuyers": 1,
+        "firstYear": null,
+        "lastYear": null,
+        "duringLinkCount": 0,
+        "duringLinkValueEUR": 0
+      }
     },
     {
       "holderId": 5902,
       "name": "João José Rodrigues Tilly",
       "tier": "C",
       "kinds": [
-        "activity"
+        "activity",
+        "support"
       ],
       "roles": [
+        "525,80€",
         "Deputado Municipal"
       ],
       "ongoing": true,
-      "exposure": null
+      "exposure": {
+        "contractCount": 1,
+        "totalValueEUR": 10,
+        "ajusteDiretoCount": 0,
+        "ajusteDiretoValueEUR": 0,
+        "distinctBuyers": 1,
+        "firstYear": null,
+        "lastYear": null,
+        "duringLinkCount": 0,
+        "duringLinkValueEUR": 0
+      }
     },
     {
       "holderId": 7295,
@@ -69,7 +101,17 @@
         "Presidente de Câmara Municipal de Seia"
       ],
       "ongoing": false,
-      "exposure": null
+      "exposure": {
+        "contractCount": 1,
+        "totalValueEUR": 10,
+        "ajusteDiretoCount": 0,
+        "ajusteDiretoValueEUR": 0,
+        "distinctBuyers": 1,
+        "firstYear": null,
+        "lastYear": null,
+        "duringLinkCount": 0,
+        "duringLinkValueEUR": 0
+      }
     }
   ],
   "activity": {
@@ -225,8 +267,8 @@
           "valueEUR": 0
         },
         "buyer": {
-          "count": 170,
-          "valueEUR": 12338978.93
+          "count": 174,
+          "valueEUR": 13839963.23
         },
         "competitorCount": 0
       },
@@ -245,24 +287,39 @@
       {
         "year": 2026,
         "supplier": {
-          "count": 0,
-          "valueEUR": 0
+          "count": 1,
+          "valueEUR": 10
         },
         "buyer": {
-          "count": 85,
-          "valueEUR": 4732784.71
+          "count": 174,
+          "valueEUR": 8702472.44
         },
         "competitorCount": 0
       }
     ],
-    "byProcedureType": {},
-    "supplierTop": [],
+    "byProcedureType": {
+      "Ajuste direto simplificado ao abrigo da Lei n.º 30/2021, de 21.05": {
+        "count": 1,
+        "valueEUR": 10
+      }
+    },
+    "supplierTop": [
+      {
+        "id": 15993477,
+        "procedureType": "Ajuste direto simplificado ao abrigo da Lei n.º 30/2021, de 21.05",
+        "valueEUR": 10,
+        "otherPartyNif": "600084396",
+        "otherPartyName": "Agrupamento de Escolas de Nelas",
+        "object": "Bilhetes Museu do Brinquedo"
+      }
+    ],
     "buyerTop": [
       {
         "id": 10932418,
         "date": "2024-09-04",
         "procedureType": "Concurso público",
         "valueEUR": 6657000,
+        "valueAmendedEUR": 6869793.29,
         "discountPct": 0.0904,
         "otherPartyNif": "507200420",
         "otherPartyName": "Manteivias - Engenharia e Construção, SA",
@@ -309,6 +366,15 @@
         "object": "Requalificação de Posto Territorial da GNR de Seia"
       },
       {
+        "id": 10839949,
+        "date": "2024-07-17",
+        "procedureType": "Concurso público",
+        "valueEUR": 1012940.28,
+        "otherPartyNif": "513172670",
+        "otherPartyName": "Luzboa - Comercialização de Energia Lda",
+        "object": "Aquisição, por Lotes, de energia elétrica em Baixa Tensão Normal, Baixa Tensão Especial, Média Tensão e Iluminação Pública, para os Municípi"
+      },
+      {
         "id": 9539749,
         "date": "2022-10-14",
         "procedureType": "Concurso público",
@@ -340,6 +406,16 @@
         "object": "Transporte, montagem, aluguer e desmontagem de módulos pré-fabricados para criação de instalações provisórias na Escola Secundária de Seia"
       },
       {
+        "id": 15885884,
+        "date": "2026-10-26",
+        "procedureType": "Concurso público",
+        "valueEUR": 657789.4,
+        "discountPct": 0.1562,
+        "otherPartyNif": "980747805",
+        "otherPartyName": "Mediterránea de Catering, S.L. - Representação em Portugal",
+        "object": "Fornecimento de Refeições e Lanches Confecionados e Transportados em Refeitórios Escolares dos Estabelecimentos de Ensino do Município de Se"
+      },
+      {
         "id": 11549215,
         "date": "2025-06-13",
         "procedureType": "Concurso público",
@@ -354,6 +430,7 @@
         "date": "2025-08-12",
         "procedureType": "Concurso público",
         "valueEUR": 650796,
+        "valueAmendedEUR": 943654.2,
         "discountPct": 0.1251,
         "otherPartyNif": "980747805",
         "otherPartyName": "Mediterránea de Catering, S.L. - Representação em Portugal",
@@ -397,7 +474,7 @@
         "date": "2025-03-14",
         "procedureType": "Concurso público",
         "valueEUR": 539699.14,
-        "valueAmendedEUR": 549957.24,
+        "valueAmendedEUR": 587144.8,
         "discountPct": 0.15,
         "otherPartyNif": "501371974",
         "otherPartyName": "Amadeu Gonçalves Cura & Filhos Lda.",
@@ -491,6 +568,16 @@
         "otherPartyNif": "514168358",
         "otherPartyName": "SoluçãoVida - Engenharia e Sustentabilidade, Lda",
         "object": "Requalificação de arruamento em Santa Marinha (troço da EM522-2 entre St.ª Marinha - Pinhanços) - Fase 1"
+      },
+      {
+        "id": 15800688,
+        "date": "2026-10-20",
+        "procedureType": "Concurso público",
+        "valueEUR": 353115.06,
+        "discountPct": 0.0055,
+        "otherPartyNif": "502737948",
+        "otherPartyName": "IRMAOS LOPES & CARDOSO, LDA.",
+        "object": "Reperfilamento da rua do Potrampo e estabilização da Estrada Municipal 514"
       },
       {
         "id": 6261631,
@@ -662,6 +749,16 @@
         "object": "Requalificação da Rua de Santa Luzia - Pinhanços"
       },
       {
+        "id": 10839832,
+        "date": "2024-07-17",
+        "procedureType": "Concurso público",
+        "valueEUR": 252710.82,
+        "valueAmendedEUR": 378710.82,
+        "otherPartyNif": "980245974",
+        "otherPartyName": "ENDESA ENERGIA SA - SUCURSAL PORTUGAL",
+        "object": "Aquisição, por Lotes, de energia elétrica em Baixa Tensão Normal, Baixa Tensão Especial, Média Tensão e Iluminação Pública, para os Municípi"
+      },
+      {
         "id": 13996261,
         "date": "2026-02-09",
         "procedureType": "Concurso público",
@@ -719,45 +816,6 @@
         "otherPartyNif": "501426230",
         "otherPartyName": "ICA - Indústria e Comércio Alimentar, S.A.",
         "object": "Fornecimento de Refeições em Refeitórios Escolares - Refeições de Confeção Local e Refeições Transportadas a Quente"
-      },
-      {
-        "id": 15194835,
-        "date": "2026-06-22",
-        "procedureType": "Concurso público",
-        "valueEUR": 243127.25,
-        "discountPct": 0.0275,
-        "otherPartyNif": "504615947",
-        "otherPartyName": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
-        "object": "Aquisição de Comunicações Unificadas e Colaboração Inteligentes e Contact Centers Inteligentes"
-      },
-      {
-        "id": 9478918,
-        "date": "2022-09-30",
-        "procedureType": "Concurso público",
-        "valueEUR": 228874.8,
-        "discountPct": 0.6509,
-        "otherPartyNif": "501426230",
-        "otherPartyName": "ICA - Indústria e Comércio Alimentar, S.A.",
-        "object": "Fornecimento de Refeições em Refeitórios Escolares - Refeições de Confeção Local e Refeições Transportadas a Quente"
-      },
-      {
-        "id": 5401427,
-        "date": "2019-03-20",
-        "procedureType": "Concurso público",
-        "valueEUR": 227058.34,
-        "discountPct": 0.0874,
-        "otherPartyNif": "508005833",
-        "otherPartyName": "EDIBEIRAS - Edifícios e Obras Públicas das Beiras, Lda.",
-        "object": "Requalificação da Escola Básica de Tourais/Paranhos"
-      },
-      {
-        "id": 11960429,
-        "date": "2025-10-31",
-        "procedureType": "Ajuste Direto Regime Geral",
-        "valueEUR": 220668.37,
-        "otherPartyNif": "513377247",
-        "otherPartyName": "ECOMADEIRAS, UNIPESSOAL, LDA",
-        "object": "Aquisição de Serviços - Medidas de emergência de apoio e mitigação do impacto de incêndios rurais - Regularização Fluvial nas áreas afetadas"
       }
     ],
     "competitorTop": [],
@@ -766,8 +824,8 @@
       "valueEUR": 0
     },
     "buyerNotShown": {
-      "count": 1197,
-      "valueEUR": 37188963.56
+      "count": 1290,
+      "valueEUR": 41302808.79
     },
     "amendments": {
       "amendedContractCount": 0,
@@ -777,9 +835,16 @@
       "withAnuncioCount": 0,
       "meanDiscountPct": null
     },
-    "distinctBuyers": 0,
-    "distinctSuppliers": 441,
-    "topBuyers": [],
+    "distinctBuyers": 1,
+    "distinctSuppliers": 469,
+    "topBuyers": [
+      {
+        "nif": "600084396",
+        "name": "Agrupamento de Escolas de Nelas",
+        "count": 1,
+        "valueEUR": 10
+      }
+    ],
     "topSuppliers": [
       {
         "nif": "507200420",
@@ -802,8 +867,8 @@
       {
         "nif": "503335096",
         "name": "Irmãos Almeida Cabral, Lda.",
-        "count": 15,
-        "valueEUR": 3236501.55
+        "count": 16,
+        "valueEUR": 3286501.55
       },
       {
         "nif": "502124083",
@@ -824,6 +889,12 @@
         "valueEUR": 2269499.28
       },
       {
+        "nif": "980747805",
+        "name": "Mediterránea de Catering, S.L. - Representação em Portugal",
+        "count": 2,
+        "valueEUR": 1308585.4
+      },
+      {
         "nif": "500563993",
         "name": "António Saraiva & Filhos, Ld.ª",
         "count": 3,
@@ -832,14 +903,8 @@
       {
         "nif": "501371974",
         "name": "Amadeu Gonçalves Cura & Filhos, Limitada",
-        "count": 10,
-        "valueEUR": 1160140.63
-      },
-      {
-        "nif": "503504564",
-        "name": "EDP Comercial - Comercialização de Energia, SA",
-        "count": 2,
-        "valueEUR": 994381.11
+        "count": 12,
+        "valueEUR": 1286845.41
       }
     ]
   }

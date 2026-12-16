@@ -3,12 +3,12 @@
   "nif": "600056791",
   "name": "Fundo de Estabilização Tributário",
   "lifetime": {
-    "buyerCount": 9,
-    "buyerTotalEUR": 1586848.57
+    "buyerCount": 10,
+    "buyerTotalEUR": 1696148.57
   },
   "tracked": {
-    "contractCount": 5,
-    "totalValueEUR": 909448.58,
+    "contractCount": 6,
+    "totalValueEUR": 1018748.58,
     "perYear": [
       [
         2021,
@@ -24,12 +24,38 @@
         2024,
         1,
         165502
+      ],
+      [
+        2026,
+        1,
+        109300
       ]
     ],
     "companies": [
       {
+        "nif": "503454109",
+        "name": "AGEAS PORTUGAL - COMPANHIA DE SEGUROS, S.A.",
+        "tier": "C",
+        "politicians": [
+          {
+            "holderId": 488,
+            "name": "Rui Sérgio dos Santos Fernandes"
+          },
+          {
+            "holderId": 2175,
+            "name": "Ricardo Filipe dos Santos Gaspar"
+          },
+          {
+            "holderId": 7504,
+            "name": "Filipe António Osório de Almeida Pontes"
+          }
+        ],
+        "contractCount": 3,
+        "totalValueEUR": 552002
+      },
+      {
         "nif": "500918880",
-        "name": "Fidelidade Companhia de Seguros, S.A.",
+        "name": "Companhia de Seguros Fidelidade SA",
         "tier": "B",
         "politicians": [
           {
@@ -67,27 +93,6 @@
         ],
         "contractCount": 3,
         "totalValueEUR": 466746.58
-      },
-      {
-        "nif": "503454109",
-        "name": "Ageas Portugal, Companhia de Seguros, SA",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 488,
-            "name": "Rui Sérgio dos Santos Fernandes"
-          },
-          {
-            "holderId": 2175,
-            "name": "Ricardo Filipe dos Santos Gaspar"
-          },
-          {
-            "holderId": 7504,
-            "name": "Filipe António Osório de Almeida Pontes"
-          }
-        ],
-        "contractCount": 2,
-        "totalValueEUR": 442702
       }
     ]
   }

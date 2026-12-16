@@ -10,6 +10,15 @@
       "board": "Assembleia da República",
       "startDate": "2025-06-03T22:51:00.000Z",
       "endDate": null,
+      "natureTypeLabel": "Replace",
+      "year": 2026
+    },
+    {
+      "role": "Deputado",
+      "entity": "Assembleia da República - XVII Legislatura",
+      "board": "Assembleia da República",
+      "startDate": "2025-06-03T22:51:00.000Z",
+      "endDate": null,
       "natureTypeLabel": "ReElection",
       "year": 2025
     },
@@ -23,8 +32,8 @@
       "year": 2025
     }
   ],
-  "declarationCount": 2,
-  "mostRecentDeclarationId": 9770,
+  "declarationCount": 3,
+  "mostRecentDeclarationId": 14220,
   "parliamentary": {
     "matched": true,
     "ambiguous": false,
@@ -37,15 +46,39 @@
       "XVI",
       "XVII"
     ],
-    "initiativeCount": 219,
-    "interventionCount": 7,
+    "initiativeCount": 404,
+    "interventionCount": 13,
     "committeeCount": 3
   },
   "companies": [
     {
+      "nif": "194240070",
+      "displayName": "António Ricardo Correia Moreira",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 14220,
+          "ongoing": true,
+          "declaredRole": "Organização Actividades turisticas",
+          "declaredStartDate": "2016-11-17T00:00:00Z",
+          "declarationYear": 2026
+        }
+      ],
+      "tier": "C",
+      "exposure": null
+    },
+    {
       "nif": "500041182",
       "displayName": "CÂMARA MUNICIPAL DE OLHÃO",
       "links": [
+        {
+          "kind": "activity",
+          "declarationId": 14220,
+          "ongoing": true,
+          "declaredRole": "VEREADOR",
+          "declaredStartDate": "2025-10-25T23:00:00Z",
+          "declarationYear": 2026
+        },
         {
           "kind": "activity",
           "declarationId": 9770,
@@ -63,6 +96,23 @@
       "displayName": "ASSEMBLEIA MUNICIPAL OLHÃO",
       "canonicalName": "Município de Olhão",
       "links": [
+        {
+          "kind": "activity",
+          "declarationId": 14220,
+          "ongoing": false,
+          "declaredRole": "DEPUTADO MUNICIPAL",
+          "declaredStartDate": "2021-10-17T23:00:00Z",
+          "declaredEndDate": "2025-10-26T14:32:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "support",
+          "declarationId": 14220,
+          "ongoing": true,
+          "declaredRole": "Senhas de presença",
+          "declaredStartDate": "2025-10-25T23:00:00Z",
+          "declarationYear": 2026
+        },
         {
           "kind": "activity",
           "declarationId": 9770,
@@ -87,7 +137,7 @@
   ],
   "selfContracting": null,
   "totals": {
-    "linkedCompanies": 2,
+    "linkedCompanies": 3,
     "companiesWithContracts": 0,
     "totalExposureEUR": 0
   }

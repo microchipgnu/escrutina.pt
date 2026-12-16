@@ -9,20 +9,47 @@
       "entity": "Direção-Geral de Estudos, Planeamento e Avaliação",
       "board": "Direção",
       "startDate": "2025-10-01T11:13:00.000Z",
+      "endDate": "2026-08-31T15:03:00.000Z",
+      "natureTypeLabel": "Cessação",
+      "year": 2026
+    },
+    {
+      "role": "Diretor-Geral",
+      "entity": "Direção-Geral de Estudos, Planeamento e Avaliação",
+      "board": "Direção",
+      "startDate": "2025-10-01T11:13:00.000Z",
       "endDate": null,
       "natureTypeLabel": "Inicial",
       "year": 2026
     }
   ],
-  "declarationCount": 1,
-  "mostRecentDeclarationId": 12190,
+  "declarationCount": 2,
+  "mostRecentDeclarationId": 14832,
   "parliamentary": null,
   "companies": [
     {
       "nif": "501679529",
       "displayName": "Universidade Lusófona de Lisboa - COFAC",
-      "canonicalName": "COFAC - Cooperativa de Formação e Animação Cultural, CRL",
+      "canonicalName": "COFAC - Cooperativa de Formação e Animação Cultural, Crl.",
       "links": [
+        {
+          "kind": "activity",
+          "declarationId": 14832,
+          "ongoing": false,
+          "declaredRole": "Professora Convidada",
+          "declaredStartDate": "2023-09-01T12:51:00Z",
+          "declaredEndDate": "2024-07-31T12:51:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "other_activity",
+          "declarationId": 14832,
+          "ongoing": false,
+          "declaredRole": "Serviços de docência",
+          "declaredStartDate": "2023-09-01T12:56:00Z",
+          "declaredEndDate": "2024-07-31T12:56:00Z",
+          "declarationYear": 2026
+        },
         {
           "kind": "activity",
           "declarationId": 12190,
@@ -44,11 +71,11 @@
       ],
       "tier": "C",
       "exposure": {
-        "contractCount": 65,
-        "totalValueEUR": 1888133.35,
-        "ajusteDiretoCount": 49,
-        "ajusteDiretoValueEUR": 877303.28,
-        "distinctBuyers": 42,
+        "contractCount": 69,
+        "totalValueEUR": 2137372.49,
+        "ajusteDiretoCount": 51,
+        "ajusteDiretoValueEUR": 894295.14,
+        "distinctBuyers": 45,
         "firstYear": 2012,
         "lastYear": 2026,
         "duringLinkCount": 9,
@@ -126,8 +153,8 @@
           ],
           [
             2026,
-            4,
-            118095
+            8,
+            367334.14
           ]
         ]
       }
@@ -136,6 +163,15 @@
       "nif": "514964409",
       "displayName": "Fundação José Neves",
       "links": [
+        {
+          "kind": "activity",
+          "declarationId": 14832,
+          "ongoing": false,
+          "declaredRole": "Diretora de Investigação",
+          "declaredStartDate": "2020-03-01T13:49:00Z",
+          "declaredEndDate": "2023-08-31T12:49:00Z",
+          "declarationYear": 2026
+        },
         {
           "kind": "activity",
           "declarationId": 12190,
@@ -156,6 +192,15 @@
       "links": [
         {
           "kind": "activity",
+          "declarationId": 14832,
+          "ongoing": false,
+          "declaredRole": "Adjunta",
+          "declaredStartDate": "2024-11-01T13:54:00Z",
+          "declaredEndDate": "2025-09-30T12:54:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "activity",
           "declarationId": 12190,
           "ongoing": false,
           "declaredRole": "Adjunta",
@@ -172,6 +217,15 @@
       "displayName": "Assembleia da República",
       "canonicalName": "Assembleia da República",
       "links": [
+        {
+          "kind": "activity",
+          "declarationId": 14832,
+          "ongoing": false,
+          "declaredRole": "Assessor Parlamentar",
+          "declaredStartDate": "2023-09-01T12:46:00Z",
+          "declaredEndDate": "2024-04-08T12:47:00Z",
+          "declarationYear": 2026
+        },
         {
           "kind": "activity",
           "declarationId": 12190,
@@ -191,6 +245,15 @@
       "links": [
         {
           "kind": "activity",
+          "declarationId": 14832,
+          "ongoing": false,
+          "declaredRole": "Adjunta",
+          "declaredStartDate": "2024-04-09T12:52:00Z",
+          "declaredEndDate": "2024-10-31T13:52:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "activity",
           "declarationId": 12190,
           "ongoing": false,
           "declaredRole": "Adjunta",
@@ -207,6 +270,6 @@
   "totals": {
     "linkedCompanies": 5,
     "companiesWithContracts": 1,
-    "totalExposureEUR": 1888133.35
+    "totalExposureEUR": 2137372.49
   }
 }

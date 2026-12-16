@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
   "nif": "510852270",
-  "canonicalName": "Coopérnico - Cooperativa de Desenvolvimento Sustentável CRL",
+  "canonicalName": "Coopérnico - Cooperativa de Desenvolvimento Sustentável Crl",
   "declaredNames": [
     "Coopérnico"
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 7,
-    "supplierCount": 7,
-    "supplierTotalEUR": 229831.99,
+    "totalContracts": 8,
+    "supplierCount": 8,
+    "supplierTotalEUR": 245231.99,
     "buyerCount": 0,
     "buyerTotalEUR": 0
   },
@@ -29,15 +29,15 @@
       ],
       "ongoing": true,
       "exposure": {
-        "contractCount": 7,
-        "totalValueEUR": 229831.99,
+        "contractCount": 8,
+        "totalValueEUR": 245231.99,
         "ajusteDiretoCount": 4,
         "ajusteDiretoValueEUR": 31000,
-        "distinctBuyers": 7,
+        "distinctBuyers": 8,
         "firstYear": 2022,
-        "lastYear": 2025,
-        "duringLinkCount": 3,
-        "duringLinkValueEUR": 18000
+        "lastYear": 2026,
+        "duringLinkCount": 4,
+        "duringLinkValueEUR": 33400
       }
     }
   ],
@@ -90,6 +90,18 @@
           "valueEUR": 0
         },
         "competitorCount": 0
+      },
+      {
+        "year": 2026,
+        "supplier": {
+          "count": 1,
+          "valueEUR": 15400
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
       }
     ],
     "byProcedureType": {
@@ -98,8 +110,8 @@
         "valueEUR": 140285.99
       },
       "Consulta Prévia": {
-        "count": 2,
-        "valueEUR": 58546
+        "count": 3,
+        "valueEUR": 73946
       },
       "Ajuste Direto Regime Geral": {
         "count": 4,
@@ -123,8 +135,17 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 46546,
         "otherPartyNif": "500638870",
-        "otherPartyName": "Cerciespinho - Cooperativa de Educação e Reabilitação do Cidadão Inadaptado, C. R. L.",
+        "otherPartyName": "Cerciespinho - Cooperativa de Educação e Reabilitação do Cidadão Inadaptado, CRL",
         "object": "Fornecimento de eletricidade BTN e MT"
+      },
+      {
+        "id": 15721754,
+        "date": "2026-03-11",
+        "procedureType": "Consulta Prévia",
+        "valueEUR": 15400,
+        "otherPartyNif": "508100720",
+        "otherPartyName": "S.ENERGIA - Agência Regional de Energia para os concelhos do Barreiro, Moita, Montijo e Alcochete",
+        "object": "O presente procedimento tem por objeto a realização de diversas atividades com o objetivo de capacitar os TEE que dão \napoio no âmbito dos B"
       },
       {
         "id": 8761121,
@@ -180,7 +201,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 220000,
         "otherPartyNif": "508114381",
-        "otherPartyName": "AS - Empresa das Águas de Santarém, E. M, S. A.",
+        "otherPartyName": "AS - Empresa das Águas de Santarém - EM, SA",
         "object": "Fornecimento de energia de Média Tensão (MT) e Baixa Tensão Especial (BTE)"
       },
       {
@@ -227,7 +248,7 @@
         0
       ]
     },
-    "distinctBuyers": 7,
+    "distinctBuyers": 8,
     "distinctSuppliers": 0,
     "topBuyers": [
       {
@@ -238,9 +259,15 @@
       },
       {
         "nif": "500638870",
-        "name": "Cerciespinho - Cooperativa de Educação e Reabilitação do Cidadão Inadaptado, C. R. L.",
+        "name": "Cerciespinho - Cooperativa de Educação e Reabilitação do Cidadão Inadaptado, CRL",
         "count": 1,
         "valueEUR": 46546
+      },
+      {
+        "nif": "508100720",
+        "name": "S.ENERGIA - Agência Regional de Energia para os concelhos do Barreiro, Moita, Montijo e Alcochete",
+        "count": 1,
+        "valueEUR": 15400
       },
       {
         "nif": "508787033",

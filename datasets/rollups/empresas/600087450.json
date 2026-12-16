@@ -1,20 +1,21 @@
 {
   "schemaVersion": 1,
   "nif": "600087450",
-  "canonicalName": "Comissão para a Igualdade no Trabalho e no Emprego (CITE)",
+  "canonicalName": "Comissão para a Igualdade no Trabalho e no Emprego",
   "declaredNames": [
-    "CITE"
+    "CITE",
+    "Comissão para a Igualdade no Trabalho e no Emprego - CITE"
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 69,
+    "totalContracts": 72,
     "supplierCount": 0,
     "supplierTotalEUR": 0,
-    "buyerCount": 69,
-    "buyerTotalEUR": 912222.14
+    "buyerCount": 72,
+    "buyerTotalEUR": 992842.14
   },
   "politicians": [
     {
@@ -26,6 +27,19 @@
       ],
       "roles": [
         "Representante da UGT"
+      ],
+      "ongoing": false,
+      "exposure": null
+    },
+    {
+      "holderId": 12457,
+      "name": "Carla Eliana da Costa Tavares",
+      "tier": "B",
+      "kinds": [
+        "activity"
+      ],
+      "roles": [
+        "Alto Dirigente da Administração Pública"
       ],
       "ongoing": false,
       "exposure": null
@@ -202,6 +216,7 @@
         "date": "2026-07-16",
         "procedureType": "Concurso público",
         "valueEUR": 34200,
+        "valueAmendedEUR": 34200,
         "discountPct": 0.5093,
         "otherPartyNif": "517401584",
         "otherPartyName": "SKILLFULL SYSTEMS, LDA",

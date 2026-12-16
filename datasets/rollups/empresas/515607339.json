@@ -9,12 +9,12 @@
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 19,
-    "supplierCount": 3,
-    "supplierTotalEUR": 29790,
+    "totalContracts": 20,
+    "supplierCount": 4,
+    "supplierTotalEUR": 48790,
     "buyerCount": 16,
     "buyerTotalEUR": 558695.87
   },
@@ -31,15 +31,15 @@
       ],
       "ongoing": false,
       "exposure": {
-        "contractCount": 3,
-        "totalValueEUR": 29790,
-        "ajusteDiretoCount": 3,
-        "ajusteDiretoValueEUR": 29790,
-        "distinctBuyers": 2,
+        "contractCount": 4,
+        "totalValueEUR": 48790,
+        "ajusteDiretoCount": 4,
+        "ajusteDiretoValueEUR": 48790,
+        "distinctBuyers": 3,
         "firstYear": 2021,
-        "lastYear": 2023,
-        "duringLinkCount": 0,
-        "duringLinkValueEUR": 0
+        "lastYear": 2026,
+        "duringLinkCount": 1,
+        "duringLinkValueEUR": 19000
       }
     },
     {
@@ -54,15 +54,15 @@
       ],
       "ongoing": true,
       "exposure": {
-        "contractCount": 3,
-        "totalValueEUR": 29790,
-        "ajusteDiretoCount": 3,
-        "ajusteDiretoValueEUR": 29790,
-        "distinctBuyers": 2,
+        "contractCount": 4,
+        "totalValueEUR": 48790,
+        "ajusteDiretoCount": 4,
+        "ajusteDiretoValueEUR": 48790,
+        "distinctBuyers": 3,
         "firstYear": 2021,
-        "lastYear": 2023,
-        "duringLinkCount": 0,
-        "duringLinkValueEUR": 0
+        "lastYear": 2026,
+        "duringLinkCount": 1,
+        "duringLinkValueEUR": 19000
       }
     },
     {
@@ -77,15 +77,15 @@
       ],
       "ongoing": true,
       "exposure": {
-        "contractCount": 3,
-        "totalValueEUR": 29790,
-        "ajusteDiretoCount": 3,
-        "ajusteDiretoValueEUR": 29790,
-        "distinctBuyers": 2,
+        "contractCount": 4,
+        "totalValueEUR": 48790,
+        "ajusteDiretoCount": 4,
+        "ajusteDiretoValueEUR": 48790,
+        "distinctBuyers": 3,
         "firstYear": 2021,
-        "lastYear": 2023,
-        "duringLinkCount": 0,
-        "duringLinkValueEUR": 0
+        "lastYear": 2026,
+        "duringLinkCount": 1,
+        "duringLinkValueEUR": 19000
       }
     }
   ],
@@ -154,8 +154,8 @@
       {
         "year": 2026,
         "supplier": {
-          "count": 0,
-          "valueEUR": 0
+          "count": 1,
+          "valueEUR": 19000
         },
         "buyer": {
           "count": 4,
@@ -166,18 +166,27 @@
     ],
     "byProcedureType": {
       "Ajuste Direto Regime Geral": {
-        "count": 3,
-        "valueEUR": 29790
+        "count": 4,
+        "valueEUR": 48790
       }
     },
     "supplierTop": [
+      {
+        "id": 15599930,
+        "date": "2026-08-20",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 19000,
+        "otherPartyNif": "503797766",
+        "otherPartyName": "EcoBeirão, Sociedade de Tratamento de Resíduos Sólidos do Planalto Beirão, EIM, SA",
+        "object": "Aquisição de serviços de produção de conteúdos audiovisuais, captação de imagens, realização de imagens, realização de entrevistas e criação"
+      },
       {
         "id": 8443001,
         "date": "2021-11-30",
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 9995,
         "otherPartyNif": "504763202",
-        "otherPartyName": "Águas de Gaia, E. M., S. A.",
+        "otherPartyName": "Águas de Gaia, EM, SA",
         "object": "Prestação de Serviços de Produção e Divulgação de Conteúdos - Hora de Agir"
       },
       {
@@ -195,7 +204,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 9800,
         "otherPartyNif": "504763202",
-        "otherPartyName": "Águas de Gaia, E. M., S. A.",
+        "otherPartyName": "Águas de Gaia, EM, SA",
         "object": "Prestação de Serviços de Produção de Vídeos de Suporte para Redes Sociais e Imagens de Base do Programa Hora de Agir"
       }
     ],
@@ -348,14 +357,20 @@
       "withAnuncioCount": 0,
       "meanDiscountPct": null
     },
-    "distinctBuyers": 2,
+    "distinctBuyers": 3,
     "distinctSuppliers": 8,
     "topBuyers": [
       {
         "nif": "504763202",
-        "name": "Águas de Gaia, E. M., S. A.",
+        "name": "Águas de Gaia, EM, SA",
         "count": 2,
         "valueEUR": 19795
+      },
+      {
+        "nif": "503797766",
+        "name": "EcoBeirão, Sociedade de Tratamento de Resíduos Sólidos do Planalto Beirão, EIM, SA",
+        "count": 1,
+        "valueEUR": 19000
       },
       {
         "nif": "505335018",

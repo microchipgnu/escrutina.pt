@@ -110,7 +110,7 @@
     {
       "nif": "505037700",
       "displayName": "CMP- Domus Social",
-      "canonicalName": "CMPH  Empresa de Habitação e Manutenção do Município do Porto, E.M.",
+      "canonicalName": "CMPH - DomusSocial - Empresa de Habitação e Manutenção do Município do Porto, EM",
       "links": [
         {
           "kind": "support",
@@ -162,13 +162,30 @@
         }
       ],
       "tier": "B",
-      "exposure": null
+      "exposure": {
+        "contractCount": 2,
+        "totalValueEUR": 10500,
+        "ajusteDiretoCount": 0,
+        "ajusteDiretoValueEUR": 0,
+        "distinctBuyers": 1,
+        "firstYear": 2026,
+        "lastYear": 2026,
+        "duringLinkCount": 2,
+        "duringLinkValueEUR": 10500,
+        "byYear": [
+          [
+            2026,
+            2,
+            10500
+          ]
+        ]
+      }
     }
   ],
   "selfContracting": null,
   "totals": {
     "linkedCompanies": 3,
-    "companiesWithContracts": 2,
-    "totalExposureEUR": 1594145.32
+    "companiesWithContracts": 3,
+    "totalExposureEUR": 1604645.32
   }
 }

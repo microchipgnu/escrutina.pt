@@ -12,14 +12,14 @@
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 920,
+    "totalContracts": 981,
     "supplierCount": 1,
     "supplierTotalEUR": 20650.4,
-    "buyerCount": 919,
-    "buyerTotalEUR": 36657119.71
+    "buyerCount": 980,
+    "buyerTotalEUR": 38899243.77
   },
   "politicians": [
     {
@@ -63,6 +63,21 @@
         "activity"
       ],
       "roles": [
+        "Presidente da Assembleia Geral"
+      ],
+      "ongoing": false,
+      "exposure": null
+    },
+    {
+      "holderId": 5822,
+      "name": "Amílcar Rodrigues Alves Castro de Almeida",
+      "tier": "B",
+      "kinds": [
+        "activity"
+      ],
+      "roles": [
+        "Administrador não executivo",
+        "Presidente co conselho de administração",
         "Presidente da Assembleia Geral"
       ],
       "ongoing": false,
@@ -272,8 +287,8 @@
           "valueEUR": 0
         },
         "buyer": {
-          "count": 37,
-          "valueEUR": 2667806.5
+          "count": 88,
+          "valueEUR": 4243617.47
         },
         "competitorCount": 0
       }
@@ -492,6 +507,7 @@
         "date": "2026-03-26",
         "procedureType": "Concurso público",
         "valueEUR": 209000,
+        "valueAmendedEUR": 209000,
         "discountPct": 0.0844,
         "otherPartyNif": "500719616",
         "otherPartyName": "Anteros Empreitadas - Sociedade de Construções e Obras Publicas, S.A.",
@@ -537,6 +553,16 @@
         "otherPartyNif": "515340057",
         "otherPartyName": "SEBASTIÃO PENEDA DE BARROS, UNIPESSOAL, LDA.",
         "object": "Empreitada “Ampliação e Beneficiação do Largo do Cruzeiro em Bobadela” em Boticas"
+      },
+      {
+        "id": 15515104,
+        "date": "2026-08-03",
+        "procedureType": "Concurso público",
+        "valueEUR": 181140,
+        "discountPct": 0.039,
+        "otherPartyNif": "509834507",
+        "otherPartyName": "Construtora FFD, Lda",
+        "object": "Empreitada de “Urbanização no Município: Reabilitação da Rede Viária”, na Freguesia de Alvadia, de Santa Marinha, de Cerva e Limões e de Sal"
       },
       {
         "id": 6701729,
@@ -746,15 +772,6 @@
         "otherPartyNif": "502046376",
         "otherPartyName": "José Moreira Fernandes e Filhos, Lda",
         "object": "Empreitada de \"Beneficiação da Estrada Municipal de Cabril a Paradela\", na freguesia de Cabril"
-      },
-      {
-        "id": 4971318,
-        "date": "2018-11-20",
-        "procedureType": "Consulta Prévia",
-        "valueEUR": 140136.88,
-        "otherPartyNif": "510106323",
-        "otherPartyName": "Maeiro Carvalho, Lda",
-        "object": "Beneficiação da Estrada Municipal da E.N. 311 a Pereira, por Amiar - 1ª Fase, na Freguesia de Salto"
       }
     ],
     "competitorTop": [],
@@ -763,8 +780,8 @@
       "valueEUR": 0
     },
     "buyerNotShown": {
-      "count": 876,
-      "valueEUR": 23823003.06
+      "count": 927,
+      "valueEUR": 25357810.91
     },
     "amendments": {
       "amendedContractCount": 0,
@@ -775,14 +792,14 @@
       "meanDiscountPct": null
     },
     "distinctBuyers": 0,
-    "distinctSuppliers": 301,
+    "distinctSuppliers": 310,
     "topBuyers": [],
     "topSuppliers": [
       {
         "nif": "980369355",
         "name": "ENERCON GMBH - SUCURSAL EM PORTUGAL",
-        "count": 72,
-        "valueEUR": 6161435.95
+        "count": 86,
+        "valueEUR": 6458671.52
       },
       {
         "nif": "500719616",
@@ -793,8 +810,8 @@
       {
         "nif": "505340275",
         "name": "CONSTRUÇÕES - 13 DE AGOSTO, LDA",
-        "count": 22,
-        "valueEUR": 1261805.81
+        "count": 25,
+        "valueEUR": 1370435.81
       },
       {
         "nif": "503496251",
@@ -809,34 +826,34 @@
         "valueEUR": 977050.87
       },
       {
+        "nif": "500918880",
+        "name": "Fidelidade - Companhia de Seguros, SA",
+        "count": 26,
+        "valueEUR": 867186.43
+      },
+      {
         "nif": "516016563",
         "name": "Betufam Lda.",
         "count": 6,
         "valueEUR": 840652.65
       },
       {
-        "nif": "500918880",
-        "name": "Fidelidade - Companhia de Seguros, SA",
-        "count": 22,
-        "valueEUR": 666960.14
+        "nif": "507198468",
+        "name": "MARINHO GUERRA CONSTRUÇÕES, LDA",
+        "count": 7,
+        "valueEUR": 717994.94
+      },
+      {
+        "nif": "508753058",
+        "name": "STEFAMUSICA ESPECTACULOS UNIPESSOAL, LDA",
+        "count": 20,
+        "valueEUR": 682295.56
       },
       {
         "nif": "502046376",
         "name": "José Moreira Fernandes & Filhos, SA",
         "count": 4,
         "valueEUR": 666688.29
-      },
-      {
-        "nif": "508753058",
-        "name": "STEFAMUSICA ESPECTACULOS UNIPESSOAL, LDA",
-        "count": 19,
-        "valueEUR": 619145.56
-      },
-      {
-        "nif": "510106323",
-        "name": "Maeiro Carvalho, Lda",
-        "count": 3,
-        "valueEUR": 618575.88
       }
     ]
   }

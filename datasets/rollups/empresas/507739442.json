@@ -1,11 +1,21 @@
 {
   "schemaVersion": 1,
   "nif": "507739442",
-  "canonicalName": null,
+  "canonicalName": "Freguesia de Figueiró do Campo",
   "declaredNames": [
     "Freguesia de Figueiró do Campo"
   ],
-  "lifetime": null,
+  "country": {
+    "name": "Portugal",
+    "code": "PRT"
+  },
+  "lifetime": {
+    "totalContracts": 2,
+    "supplierCount": 0,
+    "supplierTotalEUR": 0,
+    "buyerCount": 2,
+    "buyerTotalEUR": 88724
+  },
   "politicians": [
     {
       "holderId": 9524,
@@ -30,8 +40,8 @@
           "valueEUR": 0
         },
         "buyer": {
-          "count": 1,
-          "valueEUR": 65524
+          "count": 2,
+          "valueEUR": 88724
         },
         "competitorCount": 0
       }
@@ -47,6 +57,15 @@
         "otherPartyNif": "504555227",
         "otherPartyName": "Auto Mecanica Alvorgense, Lda.",
         "object": "Aquisição de um Trator com pá carregadora e limpa bermas, com retoma dos existentes"
+      },
+      {
+        "id": 15738998,
+        "date": "2026-09-14",
+        "procedureType": "Consulta Prévia",
+        "valueEUR": 23200,
+        "otherPartyNif": "502672854",
+        "otherPartyName": "Centro Social de Figueiró do Campo",
+        "object": "Aquisição de serviços de confeção, transporte e distribuição de refeições escolares no Centro Escolar de Figueiró do\nCampo, durante o ano le"
       }
     ],
     "competitorTop": [],
@@ -67,7 +86,7 @@
       "meanDiscountPct": null
     },
     "distinctBuyers": 0,
-    "distinctSuppliers": 1,
+    "distinctSuppliers": 2,
     "topBuyers": [],
     "topSuppliers": [
       {
@@ -75,6 +94,12 @@
         "name": "Auto Mecanica Alvorgense, Lda.",
         "count": 1,
         "valueEUR": 65524
+      },
+      {
+        "nif": "502672854",
+        "name": "Centro Social de Figueiró do Campo",
+        "count": 1,
+        "valueEUR": 23200
       }
     ]
   }

@@ -1,9 +1,27 @@
 {
   "schemaVersion": 1,
   "holderId": 2165,
-  "name": "Luís David Trindade Moreira Testa",
+  "name": "Luís David Trindade de Moreira Testa",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-2165/declaracoes",
   "offices": [
+    {
+      "role": "Secretário Nacional Adjunto",
+      "entity": "Partido Socialista",
+      "board": "Secretariado Nacional",
+      "startDate": "2026-04-19T17:05:00.000Z",
+      "endDate": null,
+      "natureTypeLabel": "Inicial",
+      "year": 2026
+    },
+    {
+      "role": "Deputado",
+      "entity": "Assembleia da República - XVII Legislatura",
+      "board": "Assembleia da República",
+      "startDate": "2025-06-03T17:05:00.000Z",
+      "endDate": null,
+      "natureTypeLabel": "Substituição",
+      "year": 2026
+    },
     {
       "role": "Deputado",
       "entity": "Assembleia da República - XVII Legislatura",
@@ -14,8 +32,8 @@
       "year": 2025
     }
   ],
-  "declarationCount": 1,
-  "mostRecentDeclarationId": 6847,
+  "declarationCount": 3,
+  "mostRecentDeclarationId": 14650,
   "parliamentary": {
     "matched": true,
     "ambiguous": false,
@@ -28,15 +46,32 @@
       "XVI",
       "XVII"
     ],
-    "initiativeCount": 54,
-    "interventionCount": 34,
-    "committeeCount": 5
+    "initiativeCount": 73,
+    "interventionCount": 49,
+    "committeeCount": 6
   },
   "companies": [
     {
       "nif": "515627550",
       "displayName": "Inovolt, SA",
+      "canonicalName": "INOVOLT, LDA",
       "links": [
+        {
+          "kind": "shareholding",
+          "declarationId": 14650,
+          "ongoing": true,
+          "declaredSharePercent": 0.25,
+          "declaredSocialValueEUR": 1875000,
+          "declarationYear": 2026
+        },
+        {
+          "kind": "shareholding",
+          "declarationId": 14256,
+          "ongoing": true,
+          "declaredSharePercent": 0.25,
+          "declaredSocialValueEUR": 1875000,
+          "declarationYear": 2026
+        },
         {
           "kind": "shareholding",
           "declarationId": 6847,
@@ -48,20 +83,20 @@
       ],
       "tier": "A",
       "exposure": {
-        "contractCount": 2,
-        "totalValueEUR": 155303.91,
+        "contractCount": 3,
+        "totalValueEUR": 297193.19,
         "ajusteDiretoCount": 1,
         "ajusteDiretoValueEUR": 13414.63,
-        "distinctBuyers": 2,
+        "distinctBuyers": 3,
         "firstYear": 2026,
         "lastYear": 2026,
-        "duringLinkCount": 2,
-        "duringLinkValueEUR": 155303.91,
+        "duringLinkCount": 3,
+        "duringLinkValueEUR": 297193.19,
         "byYear": [
           [
             2026,
-            2,
-            155303.91
+            3,
+            297193.19
           ]
         ]
       }
@@ -71,6 +106,23 @@
       "displayName": "Município de Portalegre",
       "canonicalName": "Município de Portalegre",
       "links": [
+        {
+          "kind": "activity",
+          "declarationId": 14650,
+          "ongoing": true,
+          "declaredRole": "Vereador sem regime de permanência",
+          "declaredStartDate": "2021-10-07T23:00:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "activity",
+          "declarationId": 14256,
+          "ongoing": false,
+          "declaredRole": "Vereador sem regime de permanência",
+          "declaredStartDate": "2021-10-07T23:00:00Z",
+          "declaredEndDate": "2025-10-29T14:20:00Z",
+          "declarationYear": 2026
+        },
         {
           "kind": "activity",
           "declarationId": 6847,
@@ -87,6 +139,38 @@
       "nif": "504510436",
       "displayName": "CDP- Futebol SAD",
       "links": [
+        {
+          "kind": "activity",
+          "declarationId": 14650,
+          "ongoing": true,
+          "declaredRole": "Presidente da Assembleia Geral",
+          "declaredStartDate": "2024-07-12T23:00:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "shareholding",
+          "declarationId": 14650,
+          "ongoing": true,
+          "declaredSharePercent": 0.0002,
+          "declaredSocialValueEUR": 84830,
+          "declarationYear": 2026
+        },
+        {
+          "kind": "activity",
+          "declarationId": 14256,
+          "ongoing": true,
+          "declaredRole": "Presidente da Assembleia Geral",
+          "declaredStartDate": "2024-07-12T23:00:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "shareholding",
+          "declarationId": 14256,
+          "ongoing": true,
+          "declaredSharePercent": 0.0002,
+          "declaredSocialValueEUR": 84830,
+          "declarationYear": 2026
+        },
         {
           "kind": "activity",
           "declarationId": 6847,
@@ -113,6 +197,22 @@
       "links": [
         {
           "kind": "activity",
+          "declarationId": 14650,
+          "ongoing": true,
+          "declaredRole": "Presidente do Conselho Fiscal",
+          "declaredStartDate": "2010-03-11T13:17:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "activity",
+          "declarationId": 14256,
+          "ongoing": true,
+          "declaredRole": "Presidente do Conselho Fiscal",
+          "declaredStartDate": "2010-03-11T13:17:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "activity",
           "declarationId": 6847,
           "ongoing": true,
           "declaredRole": "Presidente do Conselho Fiscal",
@@ -127,6 +227,22 @@
       "nif": "517550822",
       "displayName": "Luis Moreira Testa",
       "links": [
+        {
+          "kind": "shareholding",
+          "declarationId": 14650,
+          "ongoing": true,
+          "declaredSharePercent": 1,
+          "declaredSocialValueEUR": 50000,
+          "declarationYear": 2026
+        },
+        {
+          "kind": "shareholding",
+          "declarationId": 14256,
+          "ongoing": true,
+          "declaredSharePercent": 1,
+          "declaredSocialValueEUR": 50000,
+          "declarationYear": 2026
+        },
         {
           "kind": "shareholding",
           "declarationId": 6847,
@@ -144,6 +260,6 @@
   "totals": {
     "linkedCompanies": 5,
     "companiesWithContracts": 1,
-    "totalExposureEUR": 155303.91
+    "totalExposureEUR": 297193.19
   }
 }

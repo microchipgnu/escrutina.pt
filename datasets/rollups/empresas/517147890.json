@@ -1,11 +1,21 @@
 {
   "schemaVersion": 1,
   "nif": "517147890",
-  "canonicalName": null,
+  "canonicalName": "Lopes Andrade, Lda.",
   "declaredNames": [
     "Lopes Andrade"
   ],
-  "lifetime": null,
+  "country": {
+    "name": "Portugal",
+    "code": "PRT"
+  },
+  "lifetime": {
+    "totalContracts": 1,
+    "supplierCount": 1,
+    "supplierTotalEUR": 13860,
+    "buyerCount": 0,
+    "buyerTotalEUR": 0
+  },
   "politicians": [
     {
       "holderId": 11369,
@@ -19,13 +29,51 @@
         "Sócio Gerente"
       ],
       "ongoing": true,
-      "exposure": null
+      "exposure": {
+        "contractCount": 1,
+        "totalValueEUR": 13860,
+        "ajusteDiretoCount": 1,
+        "ajusteDiretoValueEUR": 13860,
+        "distinctBuyers": 1,
+        "firstYear": 2026,
+        "lastYear": 2026,
+        "duringLinkCount": 1,
+        "duringLinkValueEUR": 13860
+      }
     }
   ],
   "activity": {
-    "perYear": [],
-    "byProcedureType": {},
-    "supplierTop": [],
+    "perYear": [
+      {
+        "year": 2026,
+        "supplier": {
+          "count": 1,
+          "valueEUR": 13860
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
+      }
+    ],
+    "byProcedureType": {
+      "Ajuste Direto Regime Geral": {
+        "count": 1,
+        "valueEUR": 13860
+      }
+    },
+    "supplierTop": [
+      {
+        "id": 15454777,
+        "date": "2026-07-30",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 13860,
+        "otherPartyNif": "510840825",
+        "otherPartyName": "União das Freguesias de Vale do Seixo e Vila Garcia",
+        "object": "Veículo ligeiro de mercadorias"
+      }
+    ],
     "buyerTop": [],
     "competitorTop": [],
     "supplierNotShown": {
@@ -44,9 +92,16 @@
       "withAnuncioCount": 0,
       "meanDiscountPct": null
     },
-    "distinctBuyers": 0,
+    "distinctBuyers": 1,
     "distinctSuppliers": 0,
-    "topBuyers": [],
+    "topBuyers": [
+      {
+        "nif": "510840825",
+        "name": "União das Freguesias de Vale do Seixo e Vila Garcia",
+        "count": 1,
+        "valueEUR": 13860
+      }
+    ],
     "topSuppliers": []
   }
 }

@@ -22,11 +22,35 @@
     }
   ],
   "activity": {
-    "perYear": [],
+    "perYear": [
+      {
+        "year": 2026,
+        "supplier": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 1
+      }
+    ],
     "byProcedureType": {},
     "supplierTop": [],
     "buyerTop": [],
-    "competitorTop": [],
+    "competitorTop": [
+      {
+        "id": 15521169,
+        "date": "2026-08-20",
+        "procedureType": "Concurso público",
+        "valueEUR": 115000,
+        "discountPct": 0.1154,
+        "otherPartyNif": "510089224",
+        "otherPartyName": "Instituto Português do Desporto e Juventude, I.P.",
+        "object": "DAP 2026.0114 - Aquisição de serviços de recolha de dados Impacto da Campanha Nacional (PRR/RE-C01-i09: Sistema Universal de Apoio à Vida At"
+      }
+    ],
     "supplierNotShown": {
       "count": 0,
       "valueEUR": 0

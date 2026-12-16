@@ -12,14 +12,14 @@
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 990,
+    "totalContracts": 1018,
     "supplierCount": 5,
     "supplierTotalEUR": 43224.31,
-    "buyerCount": 985,
-    "buyerTotalEUR": 88632444.59
+    "buyerCount": 1013,
+    "buyerTotalEUR": 90147243.09
   },
   "politicians": [
     {
@@ -100,6 +100,29 @@
       ],
       "roles": [
         "Assessor do Conselho de Administração"
+      ],
+      "ongoing": false,
+      "exposure": {
+        "contractCount": 2,
+        "totalValueEUR": 17041.89,
+        "ajusteDiretoCount": 2,
+        "ajusteDiretoValueEUR": 17041.89,
+        "distinctBuyers": 2,
+        "firstYear": 2013,
+        "lastYear": 2015,
+        "duringLinkCount": 0,
+        "duringLinkValueEUR": 0
+      }
+    },
+    {
+      "holderId": 6102,
+      "name": "João Pedro Marquis Garcia Rodrigues",
+      "tier": "C",
+      "kinds": [
+        "activity"
+      ],
+      "roles": [
+        "Advogado"
       ],
       "ongoing": false,
       "exposure": {
@@ -361,8 +384,8 @@
           "valueEUR": 0
         },
         "buyer": {
-          "count": 39,
-          "valueEUR": 1967008.09
+          "count": 60,
+          "valueEUR": 3324719.41
         },
         "competitorCount": 0
       }
@@ -389,7 +412,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 8168.67,
         "otherPartyNif": "501449752",
-        "otherPartyName": "APDL - Administração dos Portos do Douro e Leixões, S.A.",
+        "otherPartyName": "APDL - Administração dos Portos do Douro, Leixões e Viana do Castelo, SA",
         "object": "Feira FILDA 2013"
       }
     ],
@@ -669,6 +692,16 @@
         "object": "Serviços de Seguros para 2021"
       },
       {
+        "id": 15885213,
+        "date": "2026-10-31",
+        "procedureType": "Concurso público",
+        "valueEUR": 597925,
+        "discountPct": 0.0063,
+        "otherPartyNif": "510853803",
+        "otherPartyName": "BLOOM COUNTRIES, REGIONS AND CITIES, LDA.",
+        "object": "Aquisição de serviços de consultoria estratégica para a Marca Portugal"
+      },
+      {
         "id": 2822300,
         "date": "2016-12-19",
         "procedureType": "Concurso público",
@@ -821,7 +854,7 @@
         "valueEUR": 379200,
         "discountPct": 0.0935,
         "otherPartyNif": "500479194",
-        "otherPartyName": "Pricewaterhousecoopers/Mfas-Management, Finance & Accounting Services Lda.",
+        "otherPartyName": "Pricewaterhousecoopers\\/Mfas-Management, Finance & Accounting Services Lda.",
         "object": "AQUISIÇÃO DE SERVIÇOS DE VERIFICAÇÃO DE INCENTIVOS NO ÂMBITO DO PORTUGAL 2020"
       },
       {
@@ -872,16 +905,6 @@
         "otherPartyNif": "506360237",
         "otherPartyName": "Timestamp – Sistemas de Informação, S.A.",
         "object": "Aquisição de serviços de cloud computing na Google Cloud Platform (GCP) da AICEP"
-      },
-      {
-        "id": 11109452,
-        "date": "2024-12-20",
-        "procedureType": "Concurso público",
-        "valueEUR": 247788,
-        "discountPct": 0.4838,
-        "otherPartyNif": "506303810",
-        "otherPartyName": "Ar Telecom, Acessos e Redes Telecomunicações, SA",
-        "object": "Aquisição de serviços de Virtual Data Center"
       }
     ],
     "competitorTop": [],
@@ -890,8 +913,8 @@
       "valueEUR": 0
     },
     "buyerNotShown": {
-      "count": 815,
-      "valueEUR": 26432854.45
+      "count": 836,
+      "valueEUR": 27440428.77
     },
     "amendments": {
       "amendedContractCount": 0,
@@ -902,7 +925,7 @@
       "meanDiscountPct": null
     },
     "distinctBuyers": 2,
-    "distinctSuppliers": 328,
+    "distinctSuppliers": 340,
     "topBuyers": [
       {
         "nif": "600045234",
@@ -912,7 +935,7 @@
       },
       {
         "nif": "501449752",
-        "name": "APDL - Administração dos Portos do Douro e Leixões, S.A.",
+        "name": "APDL - Administração dos Portos do Douro, Leixões e Viana do Castelo, SA",
         "count": 1,
         "valueEUR": 8168.67
       }
@@ -951,8 +974,8 @@
       {
         "nif": "510728189",
         "name": "CLARANET II SOLUTIONS, S.A.",
-        "count": 20,
-        "valueEUR": 2208976.11
+        "count": 21,
+        "valueEUR": 2217600.47
       },
       {
         "nif": "508098092",

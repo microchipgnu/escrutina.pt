@@ -12,14 +12,14 @@
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 9342,
+    "totalContracts": 9816,
     "supplierCount": 7,
     "supplierTotalEUR": 405321.86,
-    "buyerCount": 9335,
-    "buyerTotalEUR": 922094076.31
+    "buyerCount": 9809,
+    "buyerTotalEUR": 979092192.41
   },
   "politicians": [
     {
@@ -145,10 +145,12 @@
       "name": "António Costa Rodrigues",
       "tier": "C",
       "kinds": [
-        "activity"
+        "activity",
+        "support"
       ],
       "roles": [
-        "Membro"
+        "Membro",
+        "apoio"
       ],
       "ongoing": true,
       "exposure": {
@@ -323,6 +325,32 @@
         "duringLinkCount": 3,
         "duringLinkValueEUR": 189626.02
       }
+    },
+    {
+      "holderId": 12223,
+      "name": "Nuno Miguel Novais Grangeon Cárcomo Lobo",
+      "tier": "C",
+      "kinds": [
+        "activity",
+        "support"
+      ],
+      "roles": [
+        "Consultor Jurídico",
+        "Despesas de Representação",
+        "Director Municipal"
+      ],
+      "ongoing": true,
+      "exposure": {
+        "contractCount": 6,
+        "totalValueEUR": 403821.86,
+        "ajusteDiretoCount": 0,
+        "ajusteDiretoValueEUR": 0,
+        "distinctBuyers": 2,
+        "firstYear": 2015,
+        "lastYear": 2025,
+        "duringLinkCount": 0,
+        "duringLinkValueEUR": 0
+      }
     }
   ],
   "activity": {
@@ -478,8 +506,8 @@
           "valueEUR": 0
         },
         "buyer": {
-          "count": 899,
-          "valueEUR": 186037604.19
+          "count": 889,
+          "valueEUR": 163443160.66
         },
         "competitorCount": 0
       },
@@ -502,8 +530,8 @@
           "valueEUR": 0
         },
         "buyer": {
-          "count": 467,
-          "valueEUR": 40047554.69
+          "count": 810,
+          "valueEUR": 85801967.95
         },
         "competitorCount": 0
       }
@@ -526,7 +554,7 @@
         "valueEUR": 126195.84,
         "discountPct": 0.4391,
         "otherPartyNif": "680000054",
-        "otherPartyName": "SMAS SINTRA",
+        "otherPartyName": "Serviços Municipalizados de Sintra (SMAS)",
         "object": "Prestação de Serviços para Recolha, Transporte e Entrega a Destino Final Adequado de Resíduos Produzidos nas ETAR, EEAR e Redes de Drenagem "
       },
       {
@@ -535,7 +563,7 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 90000,
         "otherPartyNif": "680000054",
-        "otherPartyName": "Serviços Municipalizados de Água e Saneamento de Sintra",
+        "otherPartyName": "Serviços Municipalizados de Sintra (SMAS)",
         "object": "Ajuste Direto n.º 595/2022 - Prestação de serviço de regularização de trânsito - Policia Municipal."
       },
       {
@@ -544,7 +572,7 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 90000,
         "otherPartyNif": "680000054",
-        "otherPartyName": "Serviços Municipalizados de Água e Saneamento de Sintra",
+        "otherPartyName": "Serviços Municipalizados de Sintra (SMAS)",
         "object": "Ajuste Direto n.º 551/2023 - Prestação de serviços de regularização de trânsito - Policia Municipal."
       },
       {
@@ -553,7 +581,7 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 80000,
         "otherPartyNif": "680000054",
-        "otherPartyName": "Serviços Municipalizados de Água e Saneamento de Sintra",
+        "otherPartyName": "Serviços Municipalizados de Sintra (SMAS)",
         "object": "Ajuste Direto n.º 13/2022 - Prestação de serviços de regularização de trânsito - Polícia Municipal."
       },
       {
@@ -571,7 +599,7 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 8000,
         "otherPartyNif": "680000054",
-        "otherPartyName": "Serviços Municipalizados de Água e Saneamento de Sintra",
+        "otherPartyName": "Serviços Municipalizados de Sintra (SMAS)",
         "object": "Ajuste Direto n.º 516/2022 - Prestação de serviços de regularização de trânsito - Policia Municipal."
       }
     ],
@@ -593,8 +621,8 @@
         "procedureType": "Concurso público",
         "valueEUR": 35471520,
         "discountPct": 0,
-        "otherPartyNif": "501426230",
-        "otherPartyName": "ICA - Indústria e Comércio Alimentar, S.A..",
+        "otherPartyNif": "502176890",
+        "otherPartyName": "Nordigal - Indústria de Transformação Alimentar, S.A.",
         "object": "Fornecimento e distribuição de refeições escolares em estabelecimentos escolares do pré-escolar e 1.º ciclo da rede pública do Concelho de S"
       },
       {
@@ -677,8 +705,8 @@
         "date": "2015-08-21",
         "procedureType": "Ao abrigo de acordo-quadro (art.º 259.º)",
         "valueEUR": 11390780.4,
-        "otherPartyNif": "502176890",
-        "otherPartyName": "Nordigal - Indústria de Transformação Alimentar, S.A.",
+        "otherPartyNif": "501426230",
+        "otherPartyName": "ICA - Industria e Comércio Alimentar, S.A.",
         "object": "Fornecimento diário de refeições mais lanches em estabelecimentos escolares do 1.º ciclo do ensino básico e pré-escolar da rede pública do C"
       },
       {
@@ -774,6 +802,8 @@
         "procedureType": "Concurso público",
         "valueEUR": 4883105.76,
         "discountPct": 0.0234,
+        "otherPartyNif": "504615947",
+        "otherPartyName": "Meo-Serviços de Comunicações e Multimédia, S.A",
         "object": "Aquisição de serviços de alojamento das aplicações da Câmara Municipal de Sintra, fornecimento de uma rede comunicações core, acesso à inter"
       },
       {
@@ -825,16 +855,6 @@
         "object": "CT-23/01519 - Aquisição de Serviços de Limpeza de Instalações Municipais e fornecimento de consumíveis higiénicos para um período de 24 mese"
       },
       {
-        "id": 10740725,
-        "date": "2024-05-28",
-        "procedureType": "Concurso público",
-        "valueEUR": 3856434,
-        "discountPct": 0.8322,
-        "otherPartyNif": "503210560",
-        "otherPartyName": "SUMA - SERVIÇOS URBANOS E MEIO AMBIENTE S.A",
-        "object": "Aquisição de serviços de limpeza urbana, pelo período de 31 meses: Lote 9 – Queluz e Belas"
-      },
-      {
         "id": 5646808,
         "date": "2019-06-14",
         "procedureType": "Concurso público",
@@ -873,14 +893,14 @@
         "object": "Aquisição de serviços de Limpeza Pública com Varrição na cidade de Agualva Cacém e Monte Abraão, nos termos das condições estabelecidas no c"
       },
       {
-        "id": 10741041,
-        "date": "2024-05-28",
+        "id": 15914799,
+        "date": "2026-11-06",
         "procedureType": "Concurso público",
-        "valueEUR": 3379534,
-        "discountPct": 0.8529,
-        "otherPartyNif": "502877472",
-        "otherPartyName": "ECOAMBIENTE - Serviços e Meio Ambiente S.A.",
-        "object": "Aquisição de serviços de limpeza urbana, pelo período de 31 meses: Lote 4 – Sintra"
+        "valueEUR": 3320829.63,
+        "discountPct": 0.9083,
+        "otherPartyNif": "504338854",
+        "otherPartyName": "PERENE, S.A.",
+        "object": "aquisição de serviços de limpeza urbana, para as 15 freguesias do Município de Sintra, pelo período de 36 meses: Lote 12 – Rio de Mouro"
       },
       {
         "id": 4200876,
@@ -913,14 +933,14 @@
         "object": "Aquisição de serviços de aluguer de viaturas com motorista e acompanhante de forma a concretizar o transporte escolar na modalidade de circu"
       },
       {
-        "id": 10741058,
-        "date": "2024-05-28",
+        "id": 15550609,
+        "date": "2026-08-18",
         "procedureType": "Concurso público",
-        "valueEUR": 2920895,
-        "discountPct": 0.8729,
-        "otherPartyNif": "502877472",
-        "otherPartyName": "ECOAMBIENTE - Serviços e Meio Ambiente S.A.",
-        "object": "Aquisição de serviços de limpeza urbana, pelo período de 31 meses: Lote 5 – Algueirão - Mem Martins"
+        "valueEUR": 2989644.51,
+        "discountPct": 0.0598,
+        "otherPartyNif": "504177567",
+        "otherPartyName": "Openline Portugal, S.A.",
+        "object": "Empreitada de Construção de Edifício de 1Habitação Coletiva a Custos Controlados, designado por ELH – PRJ13 D3 Parcela F, na Rua Nova do Zam"
       },
       {
         "id": 6287343,
@@ -947,8 +967,8 @@
         "procedureType": "Concurso público",
         "valueEUR": 2696244.01,
         "discountPct": 0.1815,
-        "otherPartyNif": "505268205",
-        "otherPartyName": "Rio Plano Arquitectura Paisagista , Lda",
+        "otherPartyNif": "502438878",
+        "otherPartyName": "Decoverdi, S.A.",
         "object": "Conceção/Construção Requalificação do Parque do Vale do Rio do Porto, na Vila de Sintra"
       },
       {
@@ -981,6 +1001,16 @@
         "object": "Empreitada de Construção do Multiusos de Fitares"
       },
       {
+        "id": 15914727,
+        "date": "2026-10-30",
+        "procedureType": "Concurso público",
+        "valueEUR": 2469750,
+        "discountPct": 0.9318,
+        "otherPartyNif": "503210560",
+        "otherPartyName": "SUMA - Serviços Urbanos e Meio Ambiente,S.A.",
+        "object": "aquisição de serviços de limpeza urbana, para as 15 freguesias do Município de Sintra, pelo período de 36 meses: Lote 4 – Belas"
+      },
+      {
         "id": 4115070,
         "date": "2017-12-28",
         "procedureType": "Concurso público",
@@ -1000,14 +1030,14 @@
         "object": "Aquisição de refeições escolares para as escolas EB2,3 e secundárias da rede pública de Sintra para o ano lectivo 2020/2021"
       },
       {
-        "id": 10740696,
-        "date": "2024-05-28",
+        "id": 15914772,
+        "date": "2026-10-30",
         "procedureType": "Concurso público",
-        "valueEUR": 2406945.9,
-        "discountPct": 0.8953,
+        "valueEUR": 2365350,
+        "discountPct": 0.9347,
         "otherPartyNif": "503210560",
-        "otherPartyName": "SUMA - SERVIÇOS URBANOS E MEIO AMBIENTE S.A",
-        "object": "Aquisição de serviços de limpeza urbana, pelo período de 31 meses: Lote 8 – Monte Abraão e Massamá"
+        "otherPartyName": "SUMA - Serviços Urbanos e Meio Ambiente,S.A.",
+        "object": "aquisição de serviços de limpeza urbana, para as 15 freguesias do Município de Sintra, pelo período de 36 meses: Lote 11 – Queluz"
       },
       {
         "id": 7734491,
@@ -1039,16 +1069,6 @@
         "object": "Aquisição de serviços de Vigilância e Segurança das Instalações Municipais, dos SMAS - Serviços Municipalizados de Águas de Sintra e da Fund"
       },
       {
-        "id": 10740253,
-        "date": "2024-05-28",
-        "procedureType": "Concurso público",
-        "valueEUR": 2269110.85,
-        "discountPct": 0.9013,
-        "otherPartyNif": "503210560",
-        "otherPartyName": "SUMA - SERVIÇOS URBANOS E MEIO AMBIENTE S.A",
-        "object": "Aquisição de serviços de limpeza urbana, pelo período de 31 meses: Lote 6 – Rio de Mouro"
-      },
-      {
         "id": 11226778,
         "date": "2025-02-05",
         "procedureType": "Concurso público",
@@ -1057,6 +1077,16 @@
         "otherPartyNif": "510734316",
         "otherPartyName": "HBT MAIS - Unipessoal, Lda.",
         "object": "Empreitada de Reabilitação dos Edifícios Municipais sitos nas Escadinhas do Hospital e Rio do Porto na Vila de Sintra"
+      },
+      {
+        "id": 4862937,
+        "date": "2018-10-02",
+        "procedureType": "Concurso público",
+        "valueEUR": 2161111.25,
+        "discountPct": 0.0276,
+        "otherPartyNif": "504615947",
+        "otherPartyName": "MEO - Serviços de Comunicações e Multimédia, S.A.",
+        "object": "aquisição de serviços de alojamento das aplicações da Câmara Municipal de Sintra, fornecimento de uma rede de comunicações core, acesso à in"
       }
     ],
     "competitorTop": [],
@@ -1065,8 +1095,8 @@
       "valueEUR": 0
     },
     "buyerNotShown": {
-      "count": 8534,
-      "valueEUR": 506793058.9
+      "count": 8867,
+      "valueEUR": 531479262.99
     },
     "amendments": {
       "amendedContractCount": 0,
@@ -1086,11 +1116,11 @@
       ]
     },
     "distinctBuyers": 2,
-    "distinctSuppliers": 1905,
+    "distinctSuppliers": 1970,
     "topBuyers": [
       {
         "nif": "680000054",
-        "name": "SMAS SINTRA",
+        "name": "Serviços Municipalizados de Sintra (SMAS)",
         "count": 5,
         "valueEUR": 394195.84
       },
@@ -1127,12 +1157,6 @@
         "valueEUR": 37213572.04
       },
       {
-        "nif": "502877472",
-        "name": "EcoAmbiente-Serviços e Meio Ambiente, S.A.",
-        "count": 33,
-        "valueEUR": 26933152
-      },
-      {
         "nif": "502286210",
         "name": "EDIVISA - EMPRESA DE CONSTRUÇÕES, S.A.",
         "count": 1,
@@ -1140,9 +1164,9 @@
       },
       {
         "nif": "980245974",
-        "name": "Endesa Energia S.A. - Sucursal Portugal",
-        "count": 5,
-        "valueEUR": 23779132.17
+        "name": "Endesa Energia, S.A. - Sucursal Portugal",
+        "count": 7,
+        "valueEUR": 24767066.36
       },
       {
         "nif": "502124083",
@@ -1151,16 +1175,22 @@
         "valueEUR": 21052138
       },
       {
-        "nif": "503210560",
-        "name": "SUMA - SERVIÇOS URBANOS E MEIO AMBIENTE, S.A.",
-        "count": 24,
-        "valueEUR": 20712830.66
-      },
-      {
         "nif": "507383125",
         "name": "ESTRELA DO NORTE - ENGENHARIA E CONSTRUÇÃO, S.A.",
-        "count": 69,
-        "valueEUR": 18539426.56
+        "count": 71,
+        "valueEUR": 20788171.21
+      },
+      {
+        "nif": "502877472",
+        "name": "EcoAmbiente-Serviços e Meio Ambiente, S.A.",
+        "count": 32,
+        "valueEUR": 20489272.36
+      },
+      {
+        "nif": "513279849",
+        "name": "MBB - Margarida Braz Borges",
+        "count": 144,
+        "valueEUR": 18033366.94
       }
     ]
   }

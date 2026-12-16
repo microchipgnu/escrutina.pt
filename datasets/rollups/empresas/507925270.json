@@ -8,14 +8,14 @@
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 318,
+    "totalContracts": 323,
     "supplierCount": 2,
     "supplierTotalEUR": 10846.88,
-    "buyerCount": 316,
-    "buyerTotalEUR": 6836446.98
+    "buyerCount": 321,
+    "buyerTotalEUR": 7033315.98
   },
   "politicians": [
     {
@@ -29,6 +29,29 @@
         "Vogal da Direção"
       ],
       "ongoing": true,
+      "exposure": {
+        "contractCount": 2,
+        "totalValueEUR": 10846.88,
+        "ajusteDiretoCount": 2,
+        "ajusteDiretoValueEUR": 10846.88,
+        "distinctBuyers": 1,
+        "firstYear": 2016,
+        "lastYear": 2016,
+        "duringLinkCount": 0,
+        "duringLinkValueEUR": 0
+      }
+    },
+    {
+      "holderId": 1779,
+      "name": "José Francisco Tavares Rolo",
+      "tier": "C",
+      "kinds": [
+        "activity"
+      ],
+      "roles": [
+        "membro do Conselho Fiscal"
+      ],
+      "ongoing": false,
       "exposure": {
         "contractCount": 2,
         "totalValueEUR": 10846.88,
@@ -242,8 +265,8 @@
           "valueEUR": 0
         },
         "buyer": {
-          "count": 3,
-          "valueEUR": 43050
+          "count": 7,
+          "valueEUR": 231769
         },
         "competitorCount": 0
       }
@@ -275,6 +298,16 @@
       }
     ],
     "buyerTop": [
+      {
+        "id": 15657183,
+        "date": "2026-09-22",
+        "procedureType": "Concurso público",
+        "valueEUR": 111600,
+        "discountPct": 0.2369,
+        "otherPartyNif": "504041266",
+        "otherPartyName": "INOVA+, INNOVATION SERVICES,S.A.",
+        "object": "Aquisição de serviços especializados de monitorização e avaliação do impacto da Intervenção Integrada de Base Territorial (IIBT) do Pinhal I"
+      },
       {
         "id": 2304741,
         "date": "2016-06-30",
@@ -544,6 +577,15 @@
         "object": "Prestação de serviços técnicos para a ativação e promoção da oferta de ciclismo de lazer nas Aldeias do Xisto, designadamente:\na)\tSubidas Ép"
       },
       {
+        "id": 15771022,
+        "date": "2026-08-31",
+        "procedureType": "Consulta Prévia",
+        "valueEUR": 45219,
+        "otherPartyNif": "510679102",
+        "otherPartyName": "Cerdeira Village Art & Craft, Associação.",
+        "object": "1.1.\tComponente A – Investigação, levantamento, documentação e desenvolvimento de materiais cerâmicos locais;\n1.2.\tComponente B — Conceção, "
+      },
+      {
         "id": 3432701,
         "date": "2017-04-28",
         "procedureType": "Ajuste Direto Regime Geral",
@@ -704,24 +746,6 @@
         "otherPartyNif": "513711430",
         "otherPartyName": "Pedro Pedrosa Unipessoal Lda",
         "object": "a)\tAssessoria técnica para o desenvolvimento do projeto “E-Bike AX: Bicicleta Elétrica das Aldeias do Xisto”:\n•\tApoio à definição de requisi"
-      },
-      {
-        "id": 1036777,
-        "date": "2014-03-31",
-        "procedureType": "Ajuste Direto Regime Geral",
-        "valueEUR": 30495,
-        "otherPartyNif": "502790610",
-        "otherPartyName": "Instituto Pedro Nunes - Associação para a Inovação e Desenvolvimento em Ciência e Tecnologia",
-        "object": "\tPreparação, Realização, Acompanhamento e Avaliação da acção:\no\tCaça Sem Morte (Ferraria de São João, Penela);\n\tOs serviços a que respeita"
-      },
-      {
-        "id": 810672,
-        "date": "2013-02-21",
-        "procedureType": "Ajuste Direto Regime Geral",
-        "valueEUR": 30000,
-        "otherPartyNif": "502011475",
-        "otherPartyName": "Modelo Continente Hipermercados",
-        "object": "1.\tVeicular a campanha “Escapadinhas Aldeias do Xisto” nos seguintes suportes:\no\tPublicações;\n\tImprensa, folhetos e revista Continente Maga"
       }
     ],
     "competitorTop": [],
@@ -730,8 +754,8 @@
       "valueEUR": 0
     },
     "buyerNotShown": {
-      "count": 227,
-      "valueEUR": 3214745.15
+      "count": 231,
+      "valueEUR": 3307140.15
     },
     "amendments": {
       "amendedContractCount": 0,
@@ -742,7 +766,7 @@
       "meanDiscountPct": null
     },
     "distinctBuyers": 1,
-    "distinctSuppliers": 96,
+    "distinctSuppliers": 97,
     "topBuyers": [
       {
         "nif": "501121528",
@@ -771,6 +795,12 @@
         "valueEUR": 299706
       },
       {
+        "nif": "504041266",
+        "name": "Inova +, Innovation Services SA",
+        "count": 4,
+        "valueEUR": 224853
+      },
+      {
         "nif": "507693337",
         "name": "Ytravel, Lda",
         "count": 7,
@@ -797,20 +827,14 @@
       {
         "nif": "506562360",
         "name": "Jazz ao Centro Clube",
-        "count": 7,
-        "valueEUR": 148515
+        "count": 8,
+        "valueEUR": 165515
       },
       {
         "nif": "500251819",
         "name": "GRECA – Artes Gráficas, Lda.",
         "count": 3,
         "valueEUR": 146282.8
-      },
-      {
-        "nif": "510073662",
-        "name": "Clube Desportivo Fullracing – Equipa Profissional de Ciclismo",
-        "count": 6,
-        "valueEUR": 134370
       }
     ]
   }

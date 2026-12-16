@@ -10,6 +10,15 @@
       "board": "Assembleia da República",
       "startDate": "2025-06-03T19:14:00.000Z",
       "endDate": null,
+      "natureTypeLabel": "Substituição",
+      "year": 2026
+    },
+    {
+      "role": "Deputado",
+      "entity": "Assembleia da República - XVII Legislatura",
+      "board": "Assembleia da República",
+      "startDate": "2025-06-03T19:14:00.000Z",
+      "endDate": null,
       "natureTypeLabel": "Inicial",
       "year": 2025
     },
@@ -23,8 +32,8 @@
       "year": 2025
     }
   ],
-  "declarationCount": 2,
-  "mostRecentDeclarationId": 6796,
+  "declarationCount": 3,
+  "mostRecentDeclarationId": 14786,
   "parliamentary": {
     "matched": true,
     "ambiguous": false,
@@ -37,9 +46,9 @@
       "XVI",
       "XVII"
     ],
-    "initiativeCount": 31,
-    "interventionCount": 147,
-    "committeeCount": 5
+    "initiativeCount": 105,
+    "interventionCount": 311,
+    "committeeCount": 7
   },
   "companies": [
     {
@@ -47,6 +56,15 @@
       "displayName": "Câmara Municipal de Santa Cruz",
       "canonicalName": "Município de Santa Cruz",
       "links": [
+        {
+          "kind": "activity",
+          "declarationId": 14786,
+          "ongoing": false,
+          "declaredRole": "Presidente",
+          "declaredStartDate": "2021-10-16T10:42:00Z",
+          "declaredEndDate": "2025-06-02T10:42:00Z",
+          "declarationYear": 2026
+        },
         {
           "kind": "activity",
           "declarationId": 6796,
@@ -67,20 +85,25 @@
       ],
       "tier": "B",
       "exposure": {
-        "contractCount": 1,
-        "totalValueEUR": 129933.47,
+        "contractCount": 3,
+        "totalValueEUR": 316044.24,
         "ajusteDiretoCount": 0,
         "ajusteDiretoValueEUR": 0,
         "distinctBuyers": 1,
         "firstYear": 2025,
-        "lastYear": 2025,
-        "duringLinkCount": 1,
-        "duringLinkValueEUR": 129933.47,
+        "lastYear": 2026,
+        "duringLinkCount": 3,
+        "duringLinkValueEUR": 316044.24,
         "byYear": [
           [
             2025,
             1,
             129933.47
+          ],
+          [
+            2026,
+            2,
+            186110.77
           ]
         ]
       }
@@ -89,6 +112,15 @@
       "nif": "513418571",
       "displayName": "Partido JPP - Juntos Pelo Povo",
       "links": [
+        {
+          "kind": "activity",
+          "declarationId": 14786,
+          "ongoing": false,
+          "declaredRole": "Presidente",
+          "declaredStartDate": "2019-01-02T11:48:00Z",
+          "declaredEndDate": "2023-07-12T10:51:00Z",
+          "declarationYear": 2026
+        },
         {
           "kind": "activity",
           "declarationId": 6796,
@@ -116,6 +148,6 @@
   "totals": {
     "linkedCompanies": 2,
     "companiesWithContracts": 1,
-    "totalExposureEUR": 129933.47
+    "totalExposureEUR": 316044.24
   }
 }

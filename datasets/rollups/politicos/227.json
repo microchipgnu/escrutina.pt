@@ -9,13 +9,22 @@
       "entity": "Unidade Local de Saúde do Baixo Alentejo, E.P.E.",
       "board": "Conselho de Administração",
       "startDate": "2023-03-06T14:04:00.000Z",
+      "endDate": "2026-07-10T13:05:00.000Z",
+      "natureTypeLabel": "Cessação",
+      "year": 2026
+    },
+    {
+      "role": "Presidente",
+      "entity": "Unidade Local de Saúde do Baixo Alentejo, E.P.E.",
+      "board": "Conselho de Administração",
+      "startDate": "2023-03-06T14:04:00.000Z",
       "endDate": "2025-12-31T14:05:00.000Z",
       "natureTypeLabel": "Inicial",
       "year": 2025
     }
   ],
-  "declarationCount": 1,
-  "mostRecentDeclarationId": 4742,
+  "declarationCount": 2,
+  "mostRecentDeclarationId": 14521,
   "parliamentary": null,
   "companies": [
     {
@@ -23,6 +32,15 @@
       "displayName": "UNIVERSIDADE DO ALGARVE",
       "canonicalName": "Universidade do Algarve",
       "links": [
+        {
+          "kind": "other_activity",
+          "declarationId": 14521,
+          "ongoing": false,
+          "declaredRole": "ENSINO/FORMAÇÃO",
+          "declaredStartDate": "2025-03-29T00:00:00Z",
+          "declaredEndDate": "2025-06-17T23:00:00Z",
+          "declarationYear": 2026
+        },
         {
           "kind": "other_activity",
           "declarationId": 4742,
@@ -35,15 +53,15 @@
       ],
       "tier": "C",
       "exposure": {
-        "contractCount": 96,
-        "totalValueEUR": 2814189.44,
-        "ajusteDiretoCount": 71,
-        "ajusteDiretoValueEUR": 1429992.29,
-        "distinctBuyers": 44,
+        "contractCount": 100,
+        "totalValueEUR": 3024159.57,
+        "ajusteDiretoCount": 72,
+        "ajusteDiretoValueEUR": 1436080.79,
+        "distinctBuyers": 48,
         "firstYear": 2012,
         "lastYear": 2026,
-        "duringLinkCount": 1,
-        "duringLinkValueEUR": 10000,
+        "duringLinkCount": 2,
+        "duringLinkValueEUR": 135000,
         "byYear": [
           [
             2012,
@@ -102,8 +120,8 @@
           ],
           [
             2023,
-            9,
-            268000.9
+            10,
+            423329.1
           ],
           [
             2024,
@@ -112,13 +130,13 @@
           ],
           [
             2025,
-            9,
-            635170.85
+            10,
+            641259.35
           ],
           [
             2026,
-            6,
-            108562.4
+            8,
+            157115.83
           ]
         ]
       }
@@ -126,8 +144,17 @@
     {
       "nif": "503227382",
       "displayName": "ISEG/IDEFE,SA",
-      "canonicalName": "IDEFE SA",
+      "canonicalName": "IDEFE - INSTITUTO PARA O DESENVOLVIMENTO E ESTUDOS ECONÓMICOS, FINANCEIROS E EMPRESARIAIS, S.A.",
       "links": [
+        {
+          "kind": "other_activity",
+          "declarationId": 14521,
+          "ongoing": false,
+          "declaredRole": "Ensino",
+          "declaredStartDate": "2025-04-15T23:00:00Z",
+          "declaredEndDate": "2025-04-15T23:00:00Z",
+          "declarationYear": 2026
+        },
         {
           "kind": "other_activity",
           "declarationId": 4742,
@@ -140,8 +167,8 @@
       ],
       "tier": "C",
       "exposure": {
-        "contractCount": 27,
-        "totalValueEUR": 744510.8,
+        "contractCount": 28,
+        "totalValueEUR": 808010.8,
         "ajusteDiretoCount": 20,
         "ajusteDiretoValueEUR": 438513.8,
         "distinctBuyers": 19,
@@ -207,8 +234,8 @@
           ],
           [
             2025,
-            5,
-            247727
+            6,
+            311227
           ],
           [
             2026,
@@ -223,6 +250,6 @@
   "totals": {
     "linkedCompanies": 2,
     "companiesWithContracts": 2,
-    "totalExposureEUR": 3558700.24
+    "totalExposureEUR": 3832170.37
   }
 }

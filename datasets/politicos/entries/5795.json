@@ -2,9 +2,21 @@
   "schemaVersion": 1,
   "holderId": 5795,
   "name": "Bruno Rafael Fernandes Proença",
-  "nif": "205555292",
+  "nif": null,
   "oppositionKeys": [],
   "declarations": [
+    {
+      "declarationId": 14835,
+      "natureType": 1,
+      "natureTypeLabel": "Inicial",
+      "year": 2026,
+      "startDate": "2026-06-14T23:00:00.000Z",
+      "endDate": null,
+      "entity": "Gabinete de Planeamento, Estratégia, Avaliação e Relações Internacionais",
+      "board": "Diretor-Geral",
+      "role": "Diretor-Geral",
+      "deliveryDate": "2026-09-20T18:50:17.507Z"
+    },
     {
       "declarationId": 1078,
       "natureType": 1,
@@ -18,8 +30,85 @@
       "deliveryDate": "2024-07-01T16:51:13.853Z"
     }
   ],
-  "mostRecentDeclarationId": 1078,
+  "mostRecentDeclarationId": 14835,
   "content": [
+    {
+      "declarationId": 14835,
+      "fields": [
+        {
+          "uuid": "b8de313d-cc0d-445d-b211-368794d7a2df",
+          "label": "Exercício de funções em regime de exclusividade",
+          "type": "RadioBtn",
+          "value": "1"
+        },
+        {
+          "uuid": "54854c64-5845-40bb-a536-8c03da55420a",
+          "label": "Sexo",
+          "type": "RadioBtn",
+          "value": "M"
+        },
+        {
+          "uuid": "a5bf96eb-8af0-4c05-bb76-a15f57f8490d",
+          "label": "Naturalidade",
+          "type": "Text",
+          "value": "Portuguesa"
+        },
+        {
+          "uuid": "25fa81a1-70d2-4fca-8292-4717ba2e8cdb",
+          "label": "Data nascimento",
+          "type": "DatePicker",
+          "value": "1978-05-16T22:00:00"
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826211",
+          "label": "Estado Civil",
+          "type": "Multiselect",
+          "value": 1
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826212",
+          "label": "Regime de Bens",
+          "type": "Multiselect",
+          "value": 2
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826213",
+          "label": "Nome do cônjuge ou unido/a de facto",
+          "type": "Text",
+          "value": "Maria Cecília Guimarães Monteiro"
+        },
+        {
+          "uuid": "2b75bfd8-392e-49d7-866f-1353a5e765c3",
+          "label": "Concelho",
+          "type": "Text",
+          "value": "Lisboa"
+        }
+      ],
+      "lists": [
+        {
+          "templateUuid": "70fdd906-58d5-4682-967d-90ae90805436",
+          "rowIndex": 0,
+          "cells": {
+            "col4": 0.25,
+            "col17": null
+          }
+        },
+        {
+          "templateUuid": "70fdd906-58d5-4682-967d-90ae90805436",
+          "rowIndex": 1,
+          "cells": {
+            "col4": 0.55,
+            "col17": null
+          }
+        }
+      ],
+      "hiddenByReason": {
+        "0": 240,
+        "1": 93,
+        "4": 14,
+        "5": 2
+      }
+    },
     {
       "declarationId": 1078,
       "fields": [
@@ -107,7 +196,7 @@
   "provenance": {
     "sourceId": "entidade_transparencia",
     "sourceUrl": "https://entidadetransparencia.pt/titularidades/holder-5795/declaracoes",
-    "fetchedAt": "2026-04-22T16:36:06.365Z",
+    "fetchedAt": "2026-12-16T15:49:51.495Z",
     "extractorVersion": "ept-declarations@0.2.0"
   }
 }

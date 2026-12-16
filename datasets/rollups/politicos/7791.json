@@ -19,9 +19,104 @@
   "parliamentary": null,
   "companies": [
     {
+      "nif": "600028348",
+      "displayName": "Instituto Politécnico de Portalegre",
+      "canonicalName": "Universidade Politécnica de Portalegre",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 4850,
+          "ongoing": false,
+          "declaredRole": "Professora Convidada",
+          "declaredStartDate": "2022-04-01T14:43:00Z",
+          "declaredEndDate": "2022-07-29T14:44:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "C",
+      "exposure": {
+        "contractCount": 31,
+        "totalValueEUR": 710940.97,
+        "ajusteDiretoCount": 22,
+        "ajusteDiretoValueEUR": 295599.05,
+        "distinctBuyers": 14,
+        "firstYear": 2012,
+        "lastYear": 2026,
+        "duringLinkCount": 0,
+        "duringLinkValueEUR": 0,
+        "byYear": [
+          [
+            2012,
+            2,
+            32475
+          ],
+          [
+            2013,
+            3,
+            66460
+          ],
+          [
+            2014,
+            5,
+            66209.14
+          ],
+          [
+            2015,
+            3,
+            9883.75
+          ],
+          [
+            2016,
+            2,
+            17491
+          ],
+          [
+            2018,
+            1,
+            2853.96
+          ],
+          [
+            2019,
+            2,
+            39429.05
+          ],
+          [
+            2020,
+            2,
+            59019.92
+          ],
+          [
+            2021,
+            3,
+            134013.15
+          ],
+          [
+            2022,
+            1,
+            74500
+          ],
+          [
+            2024,
+            2,
+            57500
+          ],
+          [
+            2025,
+            3,
+            71650
+          ],
+          [
+            2026,
+            2,
+            79456
+          ]
+        ]
+      }
+    },
+    {
       "nif": "501641238",
       "displayName": "Universidade Autónoma de Lisboa",
-      "canonicalName": "C.E.U. - Cooperativa de Ensino Universitário, C.R.L",
+      "canonicalName": "CEU-COOPERATIVA DE ENSINO UNIVERSITÁRIO, CRL",
       "links": [
         {
           "kind": "activity",
@@ -108,104 +203,9 @@
       }
     },
     {
-      "nif": "600028348",
-      "displayName": "Instituto Politécnico de Portalegre",
-      "canonicalName": "Instituto Politécnico de Portalegre",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 4850,
-          "ongoing": false,
-          "declaredRole": "Professora Convidada",
-          "declaredStartDate": "2022-04-01T14:43:00Z",
-          "declaredEndDate": "2022-07-29T14:44:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "C",
-      "exposure": {
-        "contractCount": 30,
-        "totalValueEUR": 671484.97,
-        "ajusteDiretoCount": 22,
-        "ajusteDiretoValueEUR": 295599.05,
-        "distinctBuyers": 14,
-        "firstYear": 2012,
-        "lastYear": 2026,
-        "duringLinkCount": 0,
-        "duringLinkValueEUR": 0,
-        "byYear": [
-          [
-            2012,
-            2,
-            32475
-          ],
-          [
-            2013,
-            3,
-            66460
-          ],
-          [
-            2014,
-            5,
-            66209.14
-          ],
-          [
-            2015,
-            3,
-            9883.75
-          ],
-          [
-            2016,
-            2,
-            17491
-          ],
-          [
-            2018,
-            1,
-            2853.96
-          ],
-          [
-            2019,
-            2,
-            39429.05
-          ],
-          [
-            2020,
-            2,
-            59019.92
-          ],
-          [
-            2021,
-            3,
-            134013.15
-          ],
-          [
-            2022,
-            1,
-            74500
-          ],
-          [
-            2024,
-            2,
-            57500
-          ],
-          [
-            2025,
-            3,
-            71650
-          ],
-          [
-            2026,
-            1,
-            40000
-          ]
-        ]
-      }
-    },
-    {
       "nif": "508838061",
       "displayName": "A3ES",
-      "canonicalName": "Agência de Avaliação e Acreditação do Ensino Super",
+      "canonicalName": "AG. DE AVALIAÇÃO E ACREDITAÇÃO DO ENSINO SUPERIOR",
       "links": [
         {
           "kind": "activity",
@@ -219,8 +219,8 @@
       ],
       "tier": "B",
       "exposure": {
-        "contractCount": 7,
-        "totalValueEUR": 233250,
+        "contractCount": 8,
+        "totalValueEUR": 242250,
         "ajusteDiretoCount": 3,
         "ajusteDiretoValueEUR": 52500,
         "distinctBuyers": 5,
@@ -256,8 +256,8 @@
           ],
           [
             2026,
-            1,
-            120000
+            2,
+            129000
           ]
         ]
       }
@@ -285,6 +285,6 @@
   "totals": {
     "linkedCompanies": 4,
     "companiesWithContracts": 3,
-    "totalExposureEUR": 1585647.46
+    "totalExposureEUR": 1634103.46
   }
 }

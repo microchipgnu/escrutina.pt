@@ -3,11 +3,12 @@
   "nif": "500920680",
   "canonicalName": "Liga dos Bombeiros Portugueses",
   "declaredNames": [
+    "Liga Portuguesa de Bombeiros",
     "Liga dos Bombeiros Portugueses"
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
     "totalContracts": 32,
@@ -17,6 +18,29 @@
     "buyerTotalEUR": 740553.97
   },
   "politicians": [
+    {
+      "holderId": 6523,
+      "name": "Álvaro Miguel Peixinho Alambre Bila",
+      "tier": "B",
+      "kinds": [
+        "activity"
+      ],
+      "roles": [
+        "Membro do Conselho de Administração"
+      ],
+      "ongoing": true,
+      "exposure": {
+        "contractCount": 2,
+        "totalValueEUR": 104267.5,
+        "ajusteDiretoCount": 2,
+        "ajusteDiretoValueEUR": 104267.5,
+        "distinctBuyers": 2,
+        "firstYear": 2012,
+        "lastYear": 2018,
+        "duringLinkCount": 1,
+        "duringLinkValueEUR": 103000
+      }
+    },
     {
       "holderId": 8507,
       "name": "Nuno André Monteiro Coelho Chaves",
@@ -137,7 +161,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 1267.5,
         "otherPartyNif": "501121528",
-        "otherPartyName": "Câmara Municipal da Lousã",
+        "otherPartyName": "Município da Lousã",
         "object": "Aquisição de fardamento"
       }
     ],
@@ -253,7 +277,7 @@
       },
       {
         "nif": "501121528",
-        "name": "Câmara Municipal da Lousã",
+        "name": "Município da Lousã",
         "count": 1,
         "valueEUR": 1267.5
       }

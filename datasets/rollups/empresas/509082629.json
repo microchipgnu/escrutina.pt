@@ -7,14 +7,14 @@
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 27,
+    "totalContracts": 30,
     "supplierCount": 0,
     "supplierTotalEUR": 0,
-    "buyerCount": 27,
-    "buyerTotalEUR": 2224538.42
+    "buyerCount": 30,
+    "buyerTotalEUR": 2312558.42
   },
   "politicians": [
     {
@@ -124,8 +124,8 @@
           "valueEUR": 0
         },
         "buyer": {
-          "count": 3,
-          "valueEUR": 1115415.8
+          "count": 5,
+          "valueEUR": 1178235.8
         },
         "competitorCount": 0
       }
@@ -190,6 +190,15 @@
         "object": "Aquisição de Equipamentos e Software para CTE de Informática"
       },
       {
+        "id": 15846781,
+        "date": "2026-09-15",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 53820,
+        "otherPartyNif": "500347506",
+        "otherPartyName": "Eurest (Portugal) - Sociedade Europeia de Restaurantes, Lda",
+        "object": "Aquisição de serviços de confeção, fornecimento e serviço de refeições escolares completas à comunidade da EPALC na EB de Vila Caiz"
+      },
+      {
         "id": 15295433,
         "date": "2026-06-01",
         "procedureType": "Ajuste Direto Regime Geral",
@@ -242,6 +251,15 @@
         "otherPartyNif": "503126730",
         "otherPartyName": "Petrofregim, Lda",
         "object": "Aquisição de combustível para o transporte escolar"
+      },
+      {
+        "id": 15763263,
+        "date": "2026-10-12",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 9000,
+        "otherPartyNif": "502964014",
+        "otherPartyName": "M. J. Vendeiro, S.A.",
+        "object": "Fornecimento de gasóleo simples ou aditivado para as viaturas afetas ao transporte escolar da EPALC, durante o ano letivo de 2026/2027"
       },
       {
         "id": 7358822,
@@ -406,7 +424,7 @@
       "meanDiscountPct": null
     },
     "distinctBuyers": 0,
-    "distinctSuppliers": 19,
+    "distinctSuppliers": 21,
     "topBuyers": [],
     "topSuppliers": [
       {
@@ -426,6 +444,12 @@
         "name": "Lage & Lages, Sociedade de Construção, Lda.",
         "count": 1,
         "valueEUR": 147534.42
+      },
+      {
+        "nif": "500347506",
+        "name": "Eurest (Portugal) - Sociedade Europeia de Restaurantes, Lda",
+        "count": 1,
+        "valueEUR": 53820
       },
       {
         "nif": "501323325",
@@ -452,22 +476,16 @@
         "valueEUR": 20000
       },
       {
+        "nif": "502964014",
+        "name": "M. J. Vendeiro, S.A.",
+        "count": 1,
+        "valueEUR": 9000
+      },
+      {
         "nif": "501061770",
         "name": "MOURÃO & SOARES, LDA.",
         "count": 1,
         "valueEUR": 7500
-      },
-      {
-        "nif": "510831729",
-        "name": "Valter Moura e Silva, Consultores, Lda",
-        "count": 2,
-        "valueEUR": 7000
-      },
-      {
-        "nif": "516014404",
-        "name": "WISEWORRIES UNIPESSOAL LDA",
-        "count": 1,
-        "valueEUR": 6979
       }
     ]
   }

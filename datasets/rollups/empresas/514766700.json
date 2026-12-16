@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
   "nif": "514766700",
-  "canonicalName": "HCRS, Lda.",
+  "canonicalName": "HCRS Lda",
   "declaredNames": [
     "HCRS Lda"
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 17,
-    "supplierCount": 17,
-    "supplierTotalEUR": 54382.4,
+    "totalContracts": 19,
+    "supplierCount": 19,
+    "supplierTotalEUR": 62502.4,
     "buyerCount": 0,
     "buyerTotalEUR": 0
   },
@@ -27,15 +27,15 @@
       "roles": [],
       "ongoing": true,
       "exposure": {
-        "contractCount": 17,
-        "totalValueEUR": 54382.4,
+        "contractCount": 19,
+        "totalValueEUR": 62502.4,
         "ajusteDiretoCount": 1,
         "ajusteDiretoValueEUR": 6200,
         "distinctBuyers": 2,
         "firstYear": 2021,
-        "lastYear": 2025,
-        "duringLinkCount": 17,
-        "duringLinkValueEUR": 54382.4
+        "lastYear": 2026,
+        "duringLinkCount": 19,
+        "duringLinkValueEUR": 62502.4
       }
     }
   ],
@@ -80,20 +80,32 @@
       {
         "year": 2025,
         "supplier": {
-          "count": 9,
-          "valueEUR": 13022.4
+          "count": 10,
+          "valueEUR": 14702.4
         },
         "buyer": {
           "count": 0,
           "valueEUR": 0
         },
-        "competitorCount": 10
+        "competitorCount": 11
+      },
+      {
+        "year": 2026,
+        "supplier": {
+          "count": 1,
+          "valueEUR": 6440
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
       }
     ],
     "byProcedureType": {
       "Consulta Prévia": {
-        "count": 16,
-        "valueEUR": 48182.4
+        "count": 18,
+        "valueEUR": 56302.4
       },
       "Ajuste Direto Regime Geral": {
         "count": 1,
@@ -101,6 +113,15 @@
       }
     },
     "supplierTop": [
+      {
+        "id": 15535086,
+        "date": "2026-08-25",
+        "procedureType": "Consulta Prévia",
+        "valueEUR": 6440,
+        "otherPartyNif": "680020063",
+        "otherPartyName": "Serviços Municipalizados de Água e Saneamento de Viseu",
+        "object": "Coordenação de Segurança para as obras executadas por funcionários dos SMAS para 2026"
+      },
       {
         "id": 7785571,
         "date": "2021-07-13",
@@ -116,7 +137,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 5760,
         "otherPartyNif": "680020063",
-        "otherPartyName": "Serviços Municipalizados de Viseu",
+        "otherPartyName": "Serviços Municipalizados de Água e Saneamento de Viseu",
         "object": "Coordenação de Segurança para as Obras executadas por funcionários dos SMAS - 2024"
       },
       {
@@ -125,7 +146,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 5402.4,
         "otherPartyNif": "680020063",
-        "otherPartyName": "Serviços Municipalizados de Viseu",
+        "otherPartyName": "Serviços Municipalizados de Água e Saneamento de Viseu",
         "object": "Coordenação de Segurança para as Obras executadas por funcionários dos SMAS - 2025"
       },
       {
@@ -134,7 +155,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 5040,
         "otherPartyNif": "680020063",
-        "otherPartyName": "Serviços Municipalizados de Viseu",
+        "otherPartyName": "Serviços Municipalizados de Água e Saneamento de Viseu",
         "object": "Coordenação de Segurança em Obra e Aconpanhamento e Verificação do Cumprimento do Plano de Prevenção e Gestão de Resíduos da Construção e De"
       },
       {
@@ -143,7 +164,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 5040,
         "otherPartyNif": "680020063",
-        "otherPartyName": "Serviços Municipalizados de Viseu",
+        "otherPartyName": "Serviços Municipalizados de Água e Saneamento de Viseu",
         "object": "Coordenação de Segurança em Obra e Aconpanhamento e Verificação do Cumprimento do Plano de Prevenção e Gestão de Resíduos da Construção e De"
       },
       {
@@ -152,7 +173,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 5040,
         "otherPartyNif": "680020063",
-        "otherPartyName": "Serviços Municipalizados de Viseu",
+        "otherPartyName": "Serviços Municipalizados de Água e Saneamento de Viseu",
         "object": "Coordenação de Segurança em Obra e Aconpanhamento e Verificação do Cumprimento do Plano de Prevenção e Gestão de Resíduos da Construção e De"
       },
       {
@@ -161,7 +182,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 5040,
         "otherPartyNif": "680020063",
-        "otherPartyName": "Serviços Municipalizados de Viseu",
+        "otherPartyName": "Serviços Municipalizados de Água e Saneamento de Viseu",
         "object": "Coordenação de Segurança em Obra e Aconpanhamento e Verificação do Cumprimento do Plano de Prevenção e Gestão de Resíduos da Construção e De"
       },
       {
@@ -170,7 +191,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 5040,
         "otherPartyNif": "680020063",
-        "otherPartyName": "Serviços Municipalizados de Viseu",
+        "otherPartyName": "Serviços Municipalizados de Água e Saneamento de Viseu",
         "object": "Coordenação de Segurança em Obra e Aconpanhamento e Verificação do Cumprimento do Plano de Prevenção e Gestão de Resíduos da Construção e De"
       },
       {
@@ -179,8 +200,17 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 4200,
         "otherPartyNif": "680020063",
-        "otherPartyName": "Serviços Municipalizados de Viseu",
+        "otherPartyName": "Serviços Municipalizados de Água e Saneamento de Viseu",
         "object": "Coordenação de Segurança para as obras executadas por funcionários dos SMAS para 2023."
+      },
+      {
+        "id": 15631252,
+        "date": "2025-08-26",
+        "procedureType": "Consulta Prévia",
+        "valueEUR": 1680,
+        "otherPartyNif": "680020063",
+        "otherPartyName": "Serviços Municipalizados de Água e Saneamento de Viseu",
+        "object": "Coordenação de Segurança em Obra e Acompanhamento e verificação do cumprimento do Plano de Prevenção e Gestão de Resíduos da Construção e De"
       },
       {
         "id": 11659545,
@@ -188,7 +218,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 1320,
         "otherPartyNif": "680020063",
-        "otherPartyName": "Serviços Municipalizados de Viseu",
+        "otherPartyName": "Serviços Municipalizados de Água e Saneamento de Viseu",
         "object": "Coordenação de Segurança em Obra e Acompanhamento e verificação do cumprimento do Plano de Prevenção e Gestão de Resíduos da Construção e De"
       },
       {
@@ -197,7 +227,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 1320,
         "otherPartyNif": "680020063",
-        "otherPartyName": "Serviços Municipalizados de Viseu",
+        "otherPartyName": "Serviços Municipalizados de Água e Saneamento de Viseu",
         "object": "Coordenação de Segurança em Obra e Acompanhamento e verificação do cumprimento do Plano de Prevenção e Gestão de Resíduos da Construção e De"
       },
       {
@@ -206,7 +236,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 1200,
         "otherPartyNif": "680020063",
-        "otherPartyName": "Serviços Municipalizados de Viseu",
+        "otherPartyName": "Serviços Municipalizados de Água e Saneamento de Viseu",
         "object": "Coordenação de Segurança em obra e Acompanhamento e verificação do Cumprimento do Plano de Prevenção e Gestão de Resíduos da Construção e De"
       },
       {
@@ -215,7 +245,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 1140,
         "otherPartyNif": "680020063",
-        "otherPartyName": "Serviços Municipalizados de Viseu",
+        "otherPartyName": "Serviços Municipalizados de Água e Saneamento de Viseu",
         "object": "Coordenação de Segurança em Obra e Acompanhamento e verificação do cumprimento do Plano de Prevenção e Gestão de Resíduos da Construção e De"
       },
       {
@@ -224,7 +254,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 920,
         "otherPartyNif": "680020063",
-        "otherPartyName": "Serviços Municipalizados de Viseu",
+        "otherPartyName": "Serviços Municipalizados de Água e Saneamento de Viseu",
         "object": "Coordenação de Segurança em Obra e Acompanhamento e verificação do Cumprimento do Plano de Prevenção e Gestão de Resíduos da Construção e De"
       },
       {
@@ -233,7 +263,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 800,
         "otherPartyNif": "680020063",
-        "otherPartyName": "Serviços Municipalizados de Viseu",
+        "otherPartyName": "Serviços Municipalizados de Água e Saneamento de Viseu",
         "object": "Coordenação de Segurança em obra e Acompanhamento e verificação do Cumprimento do Plano de Prevenção e Gestão de Resíduos da Construção e De"
       },
       {
@@ -242,7 +272,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 460,
         "otherPartyNif": "680020063",
-        "otherPartyName": "Serviços Municipalizados de Viseu",
+        "otherPartyName": "Serviços Municipalizados de Água e Saneamento de Viseu",
         "object": "Coordenação de Segurança em Obra e Acompanhamento e verificação do Cumprimento do Plano de Prevenção e Gestão de Resíduos da Construção e De"
       },
       {
@@ -251,7 +281,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 460,
         "otherPartyNif": "680020063",
-        "otherPartyName": "Serviços Municipalizados de Viseu",
+        "otherPartyName": "Serviços Municipalizados de Água e Saneamento de Viseu",
         "object": "Coordenação de Segurança em Obra e Acompanhamento e verificação do Cumprimento do Plano de Prevenção e Gestão de Resíduos da Construção e De"
       }
     ],
@@ -276,7 +306,7 @@
         "valueAmendedEUR": 52252.5,
         "discountPct": 0.5304,
         "otherPartyNif": "600010180",
-        "otherPartyName": "Estado-Maior-General das Forças Armadas (EMGFA)",
+        "otherPartyName": "ESTADO-MAIOR-GENERAL DAS FORÇAS ARMADAS",
         "object": "Elaboração de Projeto de Arquitetura e Instalações Especiais."
       },
       {
@@ -287,7 +317,7 @@
         "valueAmendedEUR": 51076.54,
         "discountPct": 0.4667,
         "otherPartyNif": "680033548",
-        "otherPartyName": "Instituto Politécnico de Viseu",
+        "otherPartyName": "Universidade Politécnica de Viseu",
         "object": "Concurso Público n.º 04/IPV/2024 - Aquisição de serviços de equipa de fiscalização, coordenação de segurança e gestão ambiental para a empre"
       },
       {
@@ -297,7 +327,7 @@
         "valueEUR": 37340,
         "discountPct": 0.5021,
         "otherPartyNif": "680033548",
-        "otherPartyName": "Instituto Politécnico de Viseu",
+        "otherPartyName": "Universidade Politécnica de Viseu",
         "object": "Concurso Público n.º 03/IPV/2024 - Aquisição de serviços de equipa de fiscalização, coordenação de segurança e gestão ambiental das obras da"
       },
       {
@@ -307,7 +337,7 @@
         "valueEUR": 11490,
         "discountPct": 0.5737,
         "otherPartyNif": "506697320",
-        "otherPartyName": "Município de Viseu",
+        "otherPartyName": "Municipio de Viseu",
         "object": "PAQ.57/2024-EDOC/2023/121092 -ELHV - Aquisição de projeto - Freguesia de Viseu - Rua Campo de Viriato"
       },
       {
@@ -317,7 +347,7 @@
         "valueEUR": 9500,
         "discountPct": 0.6091,
         "otherPartyNif": "506697320",
-        "otherPartyName": "Município de Viseu",
+        "otherPartyName": "Municipio de Viseu",
         "object": "ELHV  Aquisição de projeto  Freguesia de Viseu  Rua do Coval  Viseu"
       },
       {
@@ -327,7 +357,7 @@
         "valueEUR": 8500,
         "discountPct": 0.3704,
         "otherPartyNif": "506697320",
-        "otherPartyName": "Município de Viseu",
+        "otherPartyName": "Municipio de Viseu",
         "object": "PAQ 40/2024 - EDOC/2023/95065 - ELHV - Aquisição de Projeto - Freguesia de Abraveses - Rua da Azenha - Moure de Madalena"
       },
       {
@@ -337,7 +367,7 @@
         "valueEUR": 5400,
         "discountPct": 0.3533,
         "otherPartyNif": "506697320",
-        "otherPartyName": "Município de Viseu",
+        "otherPartyName": "Municipio de Viseu",
         "object": "PAQ.58/2024- ELHV - Aquisição de projeto - U.F. de Boa Aldeia, Farminhão e Torredeita - Rua da Vinha Morta - Outeiro"
       },
       {
@@ -346,7 +376,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 4800,
         "otherPartyNif": "680020063",
-        "otherPartyName": "Serviços Municipalizados de Viseu",
+        "otherPartyName": "Serviços Municipalizados de Água e Saneamento de Viseu",
         "object": "Coordenação de Segurança em Obra e Acompanhamento e Verificação do cumprimento do PPGRCD das empreitadas E1076, E1071, E1072 e E1098 – Adjud"
       },
       {
@@ -355,7 +385,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 4800,
         "otherPartyNif": "680020063",
-        "otherPartyName": "Serviços Municipalizados de Viseu",
+        "otherPartyName": "Serviços Municipalizados de Água e Saneamento de Viseu",
         "object": "Coordenação de Segurança em Obra e Acompanhamento e Verificação do cumprimento do PPGRCD das empreitadas E1076, E1071, E1072 e E1098 – Adjud"
       },
       {
@@ -364,7 +394,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 4728,
         "otherPartyNif": "680020063",
-        "otherPartyName": "Serviços Municipalizados de Viseu",
+        "otherPartyName": "Serviços Municipalizados de Água e Saneamento de Viseu",
         "object": "Coordenação de Segurança em Obra e Aconpanhamento e Verificação do Cumprimento do Plano de Prevenção e Gestão de Resíduos da Construção e De"
       },
       {
@@ -373,8 +403,17 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 4728,
         "otherPartyNif": "680020063",
-        "otherPartyName": "Serviços Municipalizados de Viseu",
+        "otherPartyName": "Serviços Municipalizados de Água e Saneamento de Viseu",
         "object": "Coordenação de Segurança em Obra e Aconpanhamento e Verificação do Cumprimento do Plano de Prevenção e Gestão de Resíduos da Construção e De"
+      },
+      {
+        "id": 15767256,
+        "date": "2025-08-21",
+        "procedureType": "Consulta Prévia",
+        "valueEUR": 3152,
+        "otherPartyNif": "680020063",
+        "otherPartyName": "Serviços Municipalizados de Água e Saneamento de Viseu",
+        "object": "Coordenação de Segurança em Obra e Acompanhamento e verificação do cumprimento do Plano de Prevenção e Gestão de Resíduos da Construção e De"
       },
       {
         "id": 12541890,
@@ -382,7 +421,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 3032,
         "otherPartyNif": "680020063",
-        "otherPartyName": "Serviços Municipalizados de Viseu",
+        "otherPartyName": "Serviços Municipalizados de Água e Saneamento de Viseu",
         "object": "Coordenação de Segurança em obra e Acompanhamento e verificação do Cumprimento do Plano de Prevenção e Gestão de Resíduos da Construção e De"
       },
       {
@@ -391,7 +430,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 2992,
         "otherPartyNif": "680020063",
-        "otherPartyName": "Serviços Municipalizados de Viseu",
+        "otherPartyName": "Serviços Municipalizados de Água e Saneamento de Viseu",
         "object": "Coordenação de Segurança em obra e Acompanhamento e verificação do Cumprimento do Plano de Prevenção e Gestão de Resíduos da Construção e De"
       },
       {
@@ -400,7 +439,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 2400,
         "otherPartyNif": "680020063",
-        "otherPartyName": "Serviços Municipalizados de Viseu",
+        "otherPartyName": "Serviços Municipalizados de Água e Saneamento de Viseu",
         "object": "Coordenação de Segurança em Obra e Acompanhamento e Verificação do cumprimento do PPGRCD das empreitadas E1076, E1071, E1072 e E1098 – Adjud"
       },
       {
@@ -409,7 +448,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 2370,
         "otherPartyNif": "680020063",
-        "otherPartyName": "Serviços Municipalizados de Viseu",
+        "otherPartyName": "Serviços Municipalizados de Água e Saneamento de Viseu",
         "object": "Coordenação de Segurança em Obra e Acompanhamento e verificação do Cumprimento do Plano de Prevenção e Gestão de Resíduos da Construção e De"
       },
       {
@@ -418,7 +457,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 2274,
         "otherPartyNif": "680020063",
-        "otherPartyName": "Serviços Municipalizados de Viseu",
+        "otherPartyName": "Serviços Municipalizados de Água e Saneamento de Viseu",
         "object": "Coordenação de Segurança em obra e Acompanhamento e verificação do Cumprimento do Plano de Prevenção e Gestão de Resíduos da Construção e De"
       },
       {
@@ -427,7 +466,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 1660,
         "otherPartyNif": "680020063",
-        "otherPartyName": "Serviços Municipalizados de Viseu",
+        "otherPartyName": "Serviços Municipalizados de Água e Saneamento de Viseu",
         "object": "Coordenação de Segurança em Obra e Acompanhamento e verificação do Cumprimento do Plano de Prevenção e Gestão de Resíduos da Construção e De"
       },
       {
@@ -436,7 +475,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 1333.33,
         "otherPartyNif": "680020063",
-        "otherPartyName": "Serviços Municipalizados de Viseu",
+        "otherPartyName": "Serviços Municipalizados de Água e Saneamento de Viseu",
         "object": "Coordenação de Segurança em Obra e Acompanhamento e Verificação do cumprimento do PPGRCD das empreitadas E1076, E1071, E1072 e E1098 – Adjud"
       },
       {
@@ -445,7 +484,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 1245,
         "otherPartyNif": "680020063",
-        "otherPartyName": "Serviços Municipalizados de Viseu",
+        "otherPartyName": "Serviços Municipalizados de Água e Saneamento de Viseu",
         "object": "Coordenação de Segurança em Obra e Acompanhamento e verificação do Cumprimento do Plano de Prevenção e Gestão de Resíduos da Construção e De"
       },
       {
@@ -454,7 +493,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 1185,
         "otherPartyNif": "680020063",
-        "otherPartyName": "Serviços Municipalizados de Viseu",
+        "otherPartyName": "Serviços Municipalizados de Água e Saneamento de Viseu",
         "object": "Coordenação de Segurança em obra e Acompanhamento e verificação do Cumprimento do Plano de Prevenção e Gestão de Resíduos da Construção e De"
       },
       {
@@ -463,7 +502,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 890,
         "otherPartyNif": "680020063",
-        "otherPartyName": "Serviços Municipalizados de Viseu",
+        "otherPartyName": "Serviços Municipalizados de Água e Saneamento de Viseu",
         "object": "Coordenação de Segurança em Obra e Acompanhamento e verificação do Cumprimento do Plano de Prevenção e Gestão de Resíduos da Construção e De"
       },
       {
@@ -472,7 +511,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 850,
         "otherPartyNif": "680020063",
-        "otherPartyName": "Serviços Municipalizados de Viseu",
+        "otherPartyName": "Serviços Municipalizados de Água e Saneamento de Viseu",
         "object": "Coordenação de Segurança em Obra e Acompanhamento e verificação do Cumprimento do Plano de Prevenção e Gestão de Resíduos da Construção e De"
       },
       {
@@ -481,7 +520,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 790,
         "otherPartyNif": "680020063",
-        "otherPartyName": "Serviços Municipalizados de Viseu",
+        "otherPartyName": "Serviços Municipalizados de Água e Saneamento de Viseu",
         "object": "Coordenação de Segurança em obra e Acompanhamento e verificação do Cumprimento do Plano de Prevenção e Gestão de Resíduos da Construção e De"
       }
     ],
@@ -506,9 +545,9 @@
     "topBuyers": [
       {
         "nif": "680020063",
-        "name": "Serviços Municipalizados de Viseu",
-        "count": 16,
-        "valueEUR": 48182.4
+        "name": "Serviços Municipalizados de Água e Saneamento de Viseu",
+        "count": 18,
+        "valueEUR": 56302.4
       },
       {
         "nif": "510856861",

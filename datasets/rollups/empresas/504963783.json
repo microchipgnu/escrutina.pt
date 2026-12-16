@@ -7,12 +7,12 @@
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 225,
-    "supplierCount": 225,
-    "supplierTotalEUR": 5943117.1,
+    "totalContracts": 242,
+    "supplierCount": 242,
+    "supplierTotalEUR": 8582421.22,
     "buyerCount": 0,
     "buyerTotalEUR": 0
   },
@@ -29,15 +29,15 @@
       ],
       "ongoing": true,
       "exposure": {
-        "contractCount": 204,
-        "totalValueEUR": 4942899.09,
-        "ajusteDiretoCount": 140,
-        "ajusteDiretoValueEUR": 1692628.88,
-        "distinctBuyers": 49,
+        "contractCount": 218,
+        "totalValueEUR": 7528291.06,
+        "ajusteDiretoCount": 147,
+        "ajusteDiretoValueEUR": 1817230.53,
+        "distinctBuyers": 52,
         "firstYear": 2012,
         "lastYear": 2026,
-        "duringLinkCount": 199,
-        "duringLinkValueEUR": 4920801.78
+        "duringLinkCount": 213,
+        "duringLinkValueEUR": 7506193.75
       }
     }
   ],
@@ -46,8 +46,8 @@
       {
         "year": 2012,
         "supplier": {
-          "count": 5,
-          "valueEUR": 236107.87
+          "count": 6,
+          "valueEUR": 237214.62
         },
         "buyer": {
           "count": 0,
@@ -173,7 +173,7 @@
           "count": 0,
           "valueEUR": 0
         },
-        "competitorCount": 10
+        "competitorCount": 11
       },
       {
         "year": 2023,
@@ -202,8 +202,8 @@
       {
         "year": 2025,
         "supplier": {
-          "count": 24,
-          "valueEUR": 472523.24
+          "count": 25,
+          "valueEUR": 475050.14
         },
         "buyer": {
           "count": 0,
@@ -214,28 +214,28 @@
       {
         "year": 2026,
         "supplier": {
-          "count": 11,
-          "valueEUR": 181898.97
+          "count": 23,
+          "valueEUR": 2763657.29
         },
         "buyer": {
           "count": 0,
           "valueEUR": 0
         },
-        "competitorCount": 0
+        "competitorCount": 13
       }
     ],
     "byProcedureType": {
       "Concurso público": {
-        "count": 26,
-        "valueEUR": 2222416.25
+        "count": 29,
+        "valueEUR": 4590059.65
       },
       "Ajuste Direto Regime Geral": {
-        "count": 140,
-        "valueEUR": 1692628.88
+        "count": 147,
+        "valueEUR": 1817230.53
       },
       "Consulta Prévia": {
-        "count": 32,
-        "valueEUR": 889656.65
+        "count": 36,
+        "valueEUR": 982803.57
       },
       "Concurso limitado por prévia qualificação": {
         "count": 1,
@@ -251,6 +251,16 @@
       }
     },
     "supplierTop": [
+      {
+        "id": 15650868,
+        "date": "2026-09-21",
+        "procedureType": "Concurso público",
+        "valueEUR": 2243059.37,
+        "discountPct": 0.2058,
+        "otherPartyNif": "511228848",
+        "otherPartyName": "Serviço de Saúde da Região Autónoma da Madeira, EPERAM (SESARAM, EPERAM)",
+        "object": "PRESTAÇÃO DE SERVIÇOS DE MANUTENÇÃO E ASSISTÊNCIA TÉCNICA PARA SISTEMAS TÉCNICOS DOS DIVERSOS EDIFÍCIOS DO SESARAM, EPERAM"
+      },
       {
         "id": 4938007,
         "date": "2018-09-20",
@@ -269,7 +279,7 @@
         "valueAmendedEUR": 429305.32,
         "discountPct": 0.2523,
         "otherPartyNif": "510739024",
-        "otherPartyName": "Universidade de Lisboa\n510770533 - Estádio Universitário de Lisboa",
+        "otherPartyName": "Estádio Universitário de Lisboa",
         "object": "Manutenção de sistemas elétricos termodinâmicas, de AVAC, de intrusão e incêndio e de tratamento de águas no EULisboa"
       },
       {
@@ -279,7 +289,7 @@
         "valueEUR": 173154.95,
         "discountPct": 0.0308,
         "otherPartyNif": "510361242",
-        "otherPartyName": "INSTITUTO DE GESTÃO FINANCEIRA E EQUIPAMENTOS DA J",
+        "otherPartyName": "Instituto de Gestão Financeira e Equipamentos da Justiça, IP",
         "object": "FORNECIMENTO E MONTAGEM DE SISTEMA DE CONTROLO AUTOMÁTICO DE ILUMINAÇÃO PARA OS EDIFÍCIOS A E B DO CAMPUS DE JUSTIÇA DE LISBOA"
       },
       {
@@ -297,7 +307,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 162871.59,
         "otherPartyNif": "671000527",
-        "otherPartyName": "Secretaria Regional do Turismo e Cultura",
+        "otherPartyName": "Secretaria Regional de Turismo, Ambiente e Cultura",
         "object": "Implementação de sistema de climatização e desumidificação das salas do arquivo fotográfico do Arquivo Regional e Biblioteca Pública da Made"
       },
       {
@@ -316,7 +326,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 139988.24,
         "otherPartyNif": "508331471",
-        "otherPartyName": "Centro Hospitalar do Porto, E.P.E. (CHP)",
+        "otherPartyName": "Centro Hospitalar Universitário do Porto, EPE",
         "object": "RECONVERSAÇÃO DA ILUMINAÇÃO DOS EDIFICIOS DO CHP PARA TECNOLOGIA LED"
       },
       {
@@ -326,7 +336,7 @@
         "valueEUR": 137979,
         "discountPct": 0.0874,
         "otherPartyNif": "671000527",
-        "otherPartyName": "Secretaria Regional da Cultura, Turismo e Transportes",
+        "otherPartyName": "Secretaria Regional de Turismo, Ambiente e Cultura",
         "object": "Serviços de manutenção preventiva e periódica das instalações especiais e equipamentos da Direção Regional dos Assuntos Culturais"
       },
       {
@@ -336,7 +346,7 @@
         "valueEUR": 135914.2,
         "discountPct": 0.0079,
         "otherPartyNif": "600014665",
-        "otherPartyName": "Secretaria-Geral do MAI",
+        "otherPartyName": "Secretaria-Geral do Ministério da Administração Interna",
         "object": "Empreitada de Remodelação de Gabinetes do Tagus Park"
       },
       {
@@ -346,7 +356,7 @@
         "valueEUR": 120127.56,
         "discountPct": 0.3326,
         "otherPartyNif": "506361616",
-        "otherPartyName": "Instituto Português de Oncologia de Lisboa Francisco Gentil, E. P. E.",
+        "otherPartyName": "Instituto Português de Oncologia de Lisboa FG, E.P.E.",
         "object": "PN/153/2022 - PRESTAÇÃO DE SERVIÇOS DE ASSISTÊNCIA TÉCNICA DE MANUTENÇÃO DA CENTRAL DE PRODUÇÃO DE ÁGUA FRIA E QUENTE"
       },
       {
@@ -355,7 +365,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 117167.87,
         "otherPartyNif": "510361242",
-        "otherPartyName": "Instituto de Gestão Financeira e Equipamentos da Justiça, I. P.",
+        "otherPartyName": "Instituto de Gestão Financeira e Equipamentos da Justiça, IP",
         "object": "EMPREITADA PARA REMODELAÇÃO DE ESPAÇO PARA INSTALAÇÃO DO ESPAÇOHUB@JUSTICA NO EDIFÍCIO G DO CAMPUS\nDE JUSTIÇA EM LISBOA"
       },
       {
@@ -375,7 +385,7 @@
         "valueEUR": 106863,
         "discountPct": 0.1738,
         "otherPartyNif": "508878462",
-        "otherPartyName": "Unidade Local de Saúde de Entre o Douro e Vouga, EPE",
+        "otherPartyName": "Unidade Local de Saúde de Entre O Douro e Vouga, E.P.E",
         "object": "0203535.292025 - Aquisição de Perneiras de Compressão para Prevenção de TEV com Colocação de Equipamentos"
       },
       {
@@ -385,8 +395,17 @@
         "valueEUR": 101960.96,
         "discountPct": 0.23,
         "otherPartyNif": "510361242",
-        "otherPartyName": "Instituto de Gestão Financeira e Equipamentos da Justiça, I. P.",
+        "otherPartyName": "Instituto de Gestão Financeira e Equipamentos da Justiça, IP",
         "object": "Empreitada para instalação de climatização no Edifício Funchal 2000 - Comarca da Madeira"
+      },
+      {
+        "id": 15918007,
+        "date": "2026-11-02",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 100000,
+        "otherPartyNif": "500900469",
+        "otherPartyName": "Serviço de Utilização Comum dos Hospitais - SUCH",
+        "object": "Prestação de serviços de assistência técnica, manutenção e reparação, bem como aquisição de componentes para equipamentos da Marca ARJO, ins"
       },
       {
         "id": 650019,
@@ -395,8 +414,18 @@
         "valueEUR": 88650,
         "discountPct": 0.4627,
         "otherPartyNif": "511048890",
-        "otherPartyName": "ANAM - Aeroportos e Navegação Aérea da Madeira, S.A.",
+        "otherPartyName": "Aeroportos da Madeira - ANAM S.A.",
         "object": "A presente prestação de serviços tem por objeto a prestação de serviços de<br/>manutenção aos sistemas de climatização dos Aeroportos da Mad"
+      },
+      {
+        "id": 15497330,
+        "date": "2026-08-13",
+        "procedureType": "Concurso público",
+        "valueEUR": 86187.74,
+        "discountPct": 0.1617,
+        "otherPartyNif": "508960231",
+        "otherPartyName": "Instituto de Emprego da Madeira, IP-RAM",
+        "object": "Aquisição de serviços de manutenção para as instalações do Instituto de Emprego da Madeira, IP-RAM"
       },
       {
         "id": 435671,
@@ -404,7 +433,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 78943.44,
         "otherPartyNif": "505587815",
-        "otherPartyName": "Instituto de Gestão Financeira e de Infra-Estruturas da Justiça, I.P.",
+        "otherPartyName": "MINISTERIO DA JUSTIÇA - IGFPJ",
         "object": "EMPREITADA DE OBRAS DE REMODELAÇÃO DA ZONA PRISIONAL DO CAMPUS DE JUSTIÇA DE LISBOA"
       },
       {
@@ -413,7 +442,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 74499,
         "otherPartyNif": "503933813",
-        "otherPartyName": "Infraestruturas de Portugal - Rodovia",
+        "otherPartyName": "Infraestruturas de Portugal",
         "object": "5010030856 - ASSISTÊNCIA TÉCNICA À MANUTENÇÃO E OPERAÇÃO DO TÚNEL DO MARÃO (FEV. a ABR. 2017)"
       },
       {
@@ -488,7 +517,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 44736,
         "otherPartyNif": "503035416",
-        "otherPartyName": "Unidade Local de Saude Amadora/Sintra, E.P.E.",
+        "otherPartyName": "Unidade Local de Saude Amadora\\/Sintra, E.P.E.",
         "object": "Ajuste Direto n.º 19E0341826 - Aquisição de Serviços de Manutenção para as Máquinas de Lavar e Desinfetar Arrastadeiras na Unidade Local de "
       },
       {
@@ -506,7 +535,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 41242.61,
         "otherPartyNif": "504448064",
-        "otherPartyName": "Navegação Aérea de Portugal - NAV Portugal, E.P.E.",
+        "otherPartyName": "Navegação Aérea de Portugal - Nav Portugal, EPE",
         "object": "Pº 435/25 AQUISIÇÃO DE SERVIÇOS DE MANUTENÇÃO E ASSISTÊNCIA TÉCNICA AOS SISTEMAS DE AR CONDICIONADO DAS INSTALAÇÕES DA NAV PORTUGAL, E.P.E. "
       },
       {
@@ -515,7 +544,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 40310.06,
         "otherPartyNif": "509822932",
-        "otherPartyName": "Centro Hospitalar de Leiria, E. P. E.",
+        "otherPartyName": "Unidade Local de Saúde da Região de Leiria, EPE",
         "object": "Consumíveis p/ Máquina Desinfeção Tornado SP100"
       },
       {
@@ -524,8 +553,18 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 39237.56,
         "otherPartyNif": "511010435",
-        "otherPartyName": "EEM - Empresa de Electricidade da Madeira, S. A.",
+        "otherPartyName": "EEM - Empresa de Electricidade da Madeira, SA",
         "object": "fornecimento e instalação de equipamentos de ar condicionado AVAC para o Edifício Sede"
+      },
+      {
+        "id": 15940555,
+        "date": "2026-11-11",
+        "procedureType": "Concurso público",
+        "valueEUR": 38396.29,
+        "discountPct": 0,
+        "otherPartyNif": "509822932",
+        "otherPartyName": "Unidade Local de Saúde da Região de Leiria, EPE",
+        "object": "A6/2530/2026 - Material para máquinas de lavar arrastadeiras da marca ARJO, modelo Tornado SP1000"
       },
       {
         "id": 9575394,
@@ -533,7 +572,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 38100,
         "otherPartyNif": "506361390",
-        "otherPartyName": "Unidade Local de Saúde de Matosinhos, E. P. E.",
+        "otherPartyName": "Unidade Local de Saúde de Matosinhos, EPE",
         "object": "Fornecimento de Máquinas de Lavagem e Esterilização de Aparadeiras"
       },
       {
@@ -551,7 +590,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 36168,
         "otherPartyNif": "503035416",
-        "otherPartyName": "Unidade Local de Saude Amadora/Sintra, E.P.E.",
+        "otherPartyName": "Unidade Local de Saude Amadora\\/Sintra, E.P.E.",
         "object": "Ajuste Direto n.º 19E0332825 - Aquisição de Serviços de Manutenção para as Máquinas de Lavar e Desinfetar Arrastadeiras para o ano de 2025"
       },
       {
@@ -564,12 +603,21 @@
         "object": "A presente empreitada tem como objectivo a execução de diversos trabalhos de manutenção correctiva em diversos equipamentos e edifícios, dos"
       },
       {
+        "id": 15926466,
+        "date": "2026-11-11",
+        "procedureType": "Consulta Prévia",
+        "valueEUR": 34523.28,
+        "otherPartyNif": "504448064",
+        "otherPartyName": "Navegação Aérea de Portugal - Nav Portugal, EPE",
+        "object": "Pº 740/26 FORNECIMENTO E INSTALAÇÃO DE EQUIPAMENTOS AVAC EM PORTO SANTO"
+      },
+      {
         "id": 6644287,
         "date": "2020-04-22",
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 33500,
         "otherPartyNif": "508080827",
-        "otherPartyName": "Hospital da Senhora da Oliveira Guimarães, E. P. E.",
+        "otherPartyName": "Unidade Local de Saúde do Alto Ave, EPE",
         "object": "Aquisição de máquinas para lavagem e desinfeção de materiais circulantes"
       },
       {
@@ -579,7 +627,7 @@
         "valueEUR": 31950,
         "discountPct": 0.837,
         "otherPartyNif": "671000527",
-        "otherPartyName": "Secretaria Regional do Turismo e Cultura",
+        "otherPartyName": "Secretaria Regional de Turismo, Ambiente e Cultura",
         "object": "Aquisição, em dois lotes, de serviços de manutenção preventiva das instalações especiais e equipamentos de diversos serviços da Direção Regi"
       },
       {
@@ -588,7 +636,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 29898,
         "otherPartyNif": "506361390",
-        "otherPartyName": "Unidade Local de Saúde de Matosinhos, EPE (ULSM)",
+        "otherPartyName": "Unidade Local de Saúde de Matosinhos, EPE",
         "object": "Fornecimento de maquinas de lavar e desinfectar aparadeiras"
       },
       {
@@ -598,7 +646,7 @@
         "valueEUR": 29680.54,
         "discountPct": 0,
         "otherPartyNif": "509822932",
-        "otherPartyName": "Unidade Local de Saúde da Região de Leiria, E. P. E.",
+        "otherPartyName": "Unidade Local de Saúde da Região de Leiria, EPE",
         "object": "A6/877/2025 – Material para máquinas de lavar arrastadeiras ARJO,\nda Unidade Local de Saúde da Região de Leiria, E.P.E."
       },
       {
@@ -617,7 +665,7 @@
         "valueEUR": 26735,
         "discountPct": 0.0699,
         "otherPartyNif": "514993871",
-        "otherPartyName": "Unidade Local de Saúde do Oeste, E. P. E.",
+        "otherPartyName": "Unidade Local de Saúde do Oeste, EPE",
         "object": "Aquisição de 5 (cinco) Máquinas de Lavar e Desinfetar Arrastadeiras Para Diversos Serviços das Unidades Hospitalares da Unidade Local de Saú"
       },
       {
@@ -636,7 +684,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 25405,
         "otherPartyNif": "503035416",
-        "otherPartyName": "Hospital Professor Doutor Fernando Fonseca, E. P. E.",
+        "otherPartyName": "Unidade Local de Saude Amadora\\/Sintra, E.P.E.",
         "object": "Serviços de manutenção e assistência técnica às máquinas de lavar e desinfectar arrastadeiras"
       },
       {
@@ -686,12 +734,21 @@
         "object": "Aquisição de serviços de gestão, manutenção e assistência técnica de instalações e equipamentos para o Lar de Idosos do Porto da Cruz e Lar "
       },
       {
+        "id": 15743740,
+        "date": "2026-09-29",
+        "procedureType": "Consulta Prévia",
+        "valueEUR": 23166,
+        "otherPartyNif": "506361470",
+        "otherPartyName": "Unidade Local de Saúde de Almada-Seixal, EPE",
+        "object": "Aquisição de 3 (três) Maquinas Lavar Arrastadeiras e Urinóis para os Serviços de Cirurgia I, Medicina II e UCIP III"
+      },
+      {
         "id": 7773696,
         "date": "2021-02-15",
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 23155.33,
         "otherPartyNif": "503035416",
-        "otherPartyName": "Hospital Professor Doutor Fernando Fonseca, E. P. E.",
+        "otherPartyName": "Unidade Local de Saude Amadora\\/Sintra, E.P.E.",
         "object": "Ajuste Direto N.º 28/ADCM/2021 - Aquisição de serviços de manutenção das máquinas de lavar e desinfectar arrastadeiras do HFF, E.P.E., para "
       },
       {
@@ -700,7 +757,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 22777.81,
         "otherPartyNif": "510739024",
-        "otherPartyName": "Universidade de LIsboa",
+        "otherPartyName": "Universidade de Lisboa",
         "object": "Aquisição de material elétrico para o Estádio Universitário de Lisboa (EULisboa)"
       },
       {
@@ -709,7 +766,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 22638.6,
         "otherPartyNif": "503035416",
-        "otherPartyName": "Hospital Professor Doutor Fernando Fonseca, E. P. E.",
+        "otherPartyName": "Unidade Local de Saude Amadora\\/Sintra, E.P.E.",
         "object": "Aquisição de serviços de manutenção das máquinas de lavar e desinfectar arrastadeiras para o ano 2020"
       },
       {
@@ -736,7 +793,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 21180,
         "otherPartyNif": "671000985",
-        "otherPartyName": "Centro de Segurança Social da Madeira",
+        "otherPartyName": "Centro de Segurança Social Madeira",
         "object": "Aquisição de serviços de gestão e manutenção das instalações e equipamentos do Lar Idosos de Santana"
       },
       {
@@ -745,7 +802,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 20880,
         "otherPartyNif": "502017368",
-        "otherPartyName": "Autoridade Nacional de Comunicações (ANACOM)",
+        "otherPartyName": "Autoridade Nacional de Comunicações",
         "object": "Serviços de manutenção no edifico da Delegação do Porto da ANACOM (DEP)"
       },
       {
@@ -764,7 +821,7 @@
         "valueEUR": 19980,
         "valueAmendedEUR": 28890,
         "otherPartyNif": "504448064",
-        "otherPartyName": "Navegação Aérea de Portugal - NAV Portugal, E.P.E.",
+        "otherPartyName": "Navegação Aérea de Portugal - Nav Portugal, EPE",
         "object": "Aquisição de serviços de manutenção e assistência técnica ao sistema de ar condicionado das instalações da NAV Portugal, E.P.E. no Aeroporto"
       },
       {
@@ -773,7 +830,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 19950,
         "otherPartyNif": "504448064",
-        "otherPartyName": "Navegação Aérea de Portugal - NAV Portugal, E.P.E",
+        "otherPartyName": "Navegação Aérea de Portugal - Nav Portugal, EPE",
         "object": "SERVIÇOS DE MANUTENÇÃO E ASSISTENCIA TECNICA AO SISTEMA DE AR CONDICIONADO DAS INSTALAÇÕES DA NAV PORTUGAL NO AEROPORTO DE PORTO SANTO"
       },
       {
@@ -782,8 +839,17 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 19950,
         "otherPartyNif": "504448064",
-        "otherPartyName": "Navegação Aérea de Portugal - NAV Portugal, E.P.E.",
+        "otherPartyName": "Navegação Aérea de Portugal - Nav Portugal, EPE",
         "object": "SERVIÇOS DE MANUTENÇÃO E ASSISTENCIA TECNICA AO SISTEMA DE AR CONDICIONADO DAS INSTALAÇÕES DA NAV PORTUGAL EPE NO AEROPORTO DE PORTO SANTO"
+      },
+      {
+        "id": 15988719,
+        "date": "2026-11-09",
+        "procedureType": "Consulta Prévia",
+        "valueEUR": 19912.39,
+        "otherPartyNif": "511010435",
+        "otherPartyName": "EEM - Empresa de Electricidade da Madeira, SA",
+        "object": "Consulta prévia tendente à adjudicação de fornecimento e instalação de equipamentos AVAC para a Sala Celas da Subestação do Funchal da EEM"
       },
       {
         "id": 9877315,
@@ -791,8 +857,17 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 19900,
         "otherPartyNif": "501617582",
-        "otherPartyName": "Universidade de Coimbra",
+        "otherPartyName": "Universidade de Coimbra (OE)",
         "object": "Aquisição de serviços para Levantamento, Cadastro e Plano de Manutenção - Colégio da Trindade, Faculdade Farmácia e Sub-Unidade3"
+      },
+      {
+        "id": 15519662,
+        "date": "2026-08-20",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 19840,
+        "otherPartyNif": "501087451",
+        "otherPartyName": "Liga dos Amigos da Terceira Idade",
+        "object": "Aquisição de ajudas técnicas de apoio à mobilidade e autonomia"
       },
       {
         "id": 9180312,
@@ -809,7 +884,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 19591.73,
         "otherPartyNif": "502017368",
-        "otherPartyName": "ICP - Autoridade Nacional de Comunicações",
+        "otherPartyName": "Autoridade Nacional de Comunicações",
         "object": "Realização de obras de conservação no edifício do Porto"
       },
       {
@@ -818,7 +893,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 19235.87,
         "otherPartyNif": "510361242",
-        "otherPartyName": "Instituto de Gestão Financeira e Equipamentos da Justiça, I. P.",
+        "otherPartyName": "Instituto de Gestão Financeira e Equipamentos da Justiça, IP",
         "object": "Obras de Adaptação para Instalação de Serviços nos Edif. F e G do Campus de Justiça"
       },
       {
@@ -827,7 +902,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 18976.91,
         "otherPartyNif": "671000527",
-        "otherPartyName": "Secretaria Regional do Turismo e Cultura",
+        "otherPartyName": "Secretaria Regional de Turismo, Ambiente e Cultura",
         "object": "Aj.Direto n.º45/2021/DRC - Fornecimento, entrega, instalação e ativação de uma unidade Close Control para a Casa Museu Frederico Freitas."
       },
       {
@@ -872,7 +947,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 17010,
         "otherPartyNif": "511010435",
-        "otherPartyName": "EEM - Empresa de Electricidade da Madeira, S.A.",
+        "otherPartyName": "EEM - Empresa de Electricidade da Madeira, SA",
         "object": "prestação de serviços para a manutenção e assistência técnica de instalações e sistemas de aquecimento, ventilação e ar condicionado (AVAC) "
       },
       {
@@ -899,7 +974,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 16210,
         "otherPartyNif": "510123210",
-        "otherPartyName": "Centro Hospitalar do Baixo Vouga, E. P. E.",
+        "otherPartyName": "Unidade Local de Saúde da Região de Aveiro, EPE",
         "object": "Fornecimento e Instalação de Cadeiras de Banho Hidráulicas"
       },
       {
@@ -908,7 +983,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 16006.58,
         "otherPartyNif": "501202021",
-        "otherPartyName": "APL - Administração do Porto de Lisboa, S. A.",
+        "otherPartyName": "APL - Administração do Porto de Lisboa, SA",
         "object": "Reparações de alguns elevadores das agências europeias"
       },
       {
@@ -917,8 +992,17 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 15720.23,
         "otherPartyNif": "502017368",
-        "otherPartyName": "ICP-Autoridade Nacional de Comunicações",
+        "otherPartyName": "Autoridade Nacional de Comunicações",
         "object": "Realização de obras de conservação no edifício do Porto"
+      },
+      {
+        "id": 15497309,
+        "date": "2026-02-23",
+        "procedureType": "Consulta Prévia",
+        "valueEUR": 15545.25,
+        "otherPartyNif": "506361608",
+        "otherPartyName": "Unidade Local de Saúde do Médio Tejo, EPE",
+        "object": "Aquisição de Perneiras de Compressão"
       },
       {
         "id": 5005498,
@@ -926,7 +1010,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 15461.5,
         "otherPartyNif": "506361659",
-        "otherPartyName": "Centro Hospitalar Cova da Beira, EPE",
+        "otherPartyName": "Unidade Local de Saúde da Cova da Beira, EPE",
         "object": "Aquisição de sonda para ecógrafo"
       },
       {
@@ -936,7 +1020,7 @@
         "valueEUR": 15252.43,
         "discountPct": 0,
         "otherPartyNif": "509822932",
-        "otherPartyName": "Unidade Local de Saúde da Região de Leiria, E. P. E.",
+        "otherPartyName": "Unidade Local de Saúde da Região de Leiria, EPE",
         "object": "A6/2121/2024 Material para máquinas de lavar arrastadeiras, da\nUnidade Local de Saúde da Região de Leiria, E.P.E."
       },
       {
@@ -945,7 +1029,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 15240,
         "otherPartyNif": "511010435",
-        "otherPartyName": "Empresa de eletricidade da Madeira",
+        "otherPartyName": "EEM - Empresa de Electricidade da Madeira, SA",
         "object": "Prestação de Serviços para a Manutenção e Assistência Técnica de Instalações, Sistemas e Equipamentos de Refrigeração, Ar Condicionado (AVAC"
       },
       {
@@ -963,7 +1047,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 14899.74,
         "otherPartyNif": "510361242",
-        "otherPartyName": "Instituto de Gestão Financeira e Equipamentos da Justiça, I. P.",
+        "otherPartyName": "Instituto de Gestão Financeira e Equipamentos da Justiça, IP",
         "object": "Aquisição de bens e serviços para fornecimento e montagem de sensores de movimento nas instalações sanitárias dos edifícios A,B,C,D,E,G,I, J"
       },
       {
@@ -972,7 +1056,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 14770,
         "otherPartyNif": "506361390",
-        "otherPartyName": "Unidade Local de Saúde de Matosinhos, EPE (ULSM)",
+        "otherPartyName": "Unidade Local de Saúde de Matosinhos, EPE",
         "object": "Fornecimento de Máquinas de Lavagem e Esterilização de Aparadeiras"
       },
       {
@@ -990,7 +1074,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 13960,
         "otherPartyNif": "510103448",
-        "otherPartyName": "Centro Hospitalar e Universitário de Coimbra, E.P.",
+        "otherPartyName": "CENTRO HOSPITALAR E UNIVERSITÁRIO DE COIMBRA, EPE",
         "object": "Aquisição por substituição de transfer de doentes para a Unidade de Queimados"
       },
       {
@@ -1008,7 +1092,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 12621.61,
         "otherPartyNif": "511010435",
-        "otherPartyName": "EEM - Empresa de Electricidade da Madeira, S. A.",
+        "otherPartyName": "EEM - Empresa de Electricidade da Madeira, SA",
         "object": "Fornecimento e substituição da serpentina do condensador \ndo Chiller Trane - AVAC instalado no Edifício Sede da EEM"
       },
       {
@@ -1026,7 +1110,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 11399.84,
         "otherPartyNif": "510361242",
-        "otherPartyName": "Instituto de Gestão Financeira e Equipamentos da Justiça, I. P.",
+        "otherPartyName": "Instituto de Gestão Financeira e Equipamentos da Justiça, IP",
         "object": "15EP00001726 - Empreitada de obras de adaptação instalação gabinete médico no Campus da Justiça"
       },
       {
@@ -1044,7 +1128,7 @@
         "procedureType": "Concurso público",
         "valueEUR": 10580.42,
         "otherPartyNif": "671001426",
-        "otherPartyName": "Gabinete de Gestão da Loja do Cidadão",
+        "otherPartyName": "Gabinete de Gestão da Loja do Cidadão da Madeira",
         "object": "Atualização tecnológica, inovação e evolução funcional do sistema informático de gestão de filas de espera para a Loja do Cidadão da Madeira"
       },
       {
@@ -1053,7 +1137,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 10502.04,
         "otherPartyNif": "671000527",
-        "otherPartyName": "Secretaria Regional da Cultura, Turismo e Transportes",
+        "otherPartyName": "Secretaria Regional de Turismo, Ambiente e Cultura",
         "object": "Aquisição de serviços de manutenção corretiva de instalações/equipamentos da Direção Regional dos Assuntos Culturais (DRAC)."
       },
       {
@@ -1092,87 +1176,6 @@
         "otherPartyNif": "510474314",
         "otherPartyName": "Instituto de Segurança Social da Madeira, IP-RAM",
         "object": "Aquisição de serviços de assistência técnica e manutenção das centrais elevatórias de esgotos residuais do Estabelecimento Bela Vista, do Es"
-      },
-      {
-        "id": 2030958,
-        "date": "2015-09-01",
-        "procedureType": "Ajuste Direto Regime Geral",
-        "valueEUR": 9576,
-        "otherPartyNif": "671001426",
-        "otherPartyName": "Gabinete de Gestão da Loja do Cidadão da Madeira",
-        "object": "manutenção preventiva, corretiva e preditiva e assistência técnica das instalações e equipamentos da Loja do Cidadão da Madeira"
-      },
-      {
-        "id": 10350956,
-        "date": "2022-11-16",
-        "procedureType": "Consulta Prévia",
-        "valueEUR": 9525,
-        "otherPartyNif": "506361390",
-        "otherPartyName": "Unidade Local de Saúde de Matosinhos, E. P. E.",
-        "object": "Fornecimento de Máquina de Lavar Aparadeiras"
-      },
-      {
-        "id": 5161235,
-        "date": "2019-01-02",
-        "procedureType": "Consulta Prévia",
-        "valueEUR": 9108,
-        "otherPartyNif": "508960231",
-        "otherPartyName": "Instituto de Emprego da Madeira, IP-RAM",
-        "object": "Aquisição de serviços de manutenção e assistência técnica para o sistema de ar condicionado instalado no Instituto de Emprego da Madeira, IP"
-      },
-      {
-        "id": 2631446,
-        "date": "2016-10-27",
-        "procedureType": "Ajuste Direto Regime Geral",
-        "valueEUR": 9085.2,
-        "otherPartyNif": "671000527",
-        "otherPartyName": "Secretaria Regional da Economia, Turismo e Cultura",
-        "object": "Manutenção corretiva das instalações/equipamentos do Arquivo Regional e Biblioteca Pública da Madeira (ABM)"
-      },
-      {
-        "id": 5703092,
-        "date": "2019-07-08",
-        "procedureType": "Ajuste Direto Regime Geral",
-        "valueEUR": 8724.7,
-        "otherPartyNif": "509822932",
-        "otherPartyName": "Centro Hospitalar de Leiria, E. P. E.",
-        "object": "E6/978/2019 Consumíveis para máquina desinfecção tornado SP1000"
-      },
-      {
-        "id": 11445640,
-        "date": "2025-05-15",
-        "procedureType": "Ajuste Direto Regime Geral",
-        "valueEUR": 8359,
-        "otherPartyNif": "503035416",
-        "otherPartyName": "Unidade Local de Saude Amadora/Sintra, E.P.E.",
-        "object": "Ajuste Direto nº 15E0487225- Aquisição de 5 (cinco) suportes para arrastadeiras, urinóis e 35 (trinta e cinco) arrastadeiras para o Hospital"
-      },
-      {
-        "id": 9211906,
-        "date": "2021-10-18",
-        "procedureType": "Consulta Prévia",
-        "valueEUR": 8354.72,
-        "otherPartyNif": "511010435",
-        "otherPartyName": "EEM - Empresa de Electricidade da Madeira, SA",
-        "object": "Consulta prévia tendente ao fornecimento e instalação de equipamentos de ar condicionado AVAC para o Edifício das Virtudes - Sala Telecomuni"
-      },
-      {
-        "id": 9394493,
-        "date": "2022-08-02",
-        "procedureType": "Ajuste Direto Regime Geral",
-        "valueEUR": 8300,
-        "otherPartyNif": "600010180",
-        "otherPartyName": "Estado-Maior-General das Forças Armadas (EMGFA)",
-        "object": "2022003112 - CONJUNTO COLCHÃO COMPRESSOR \"NIMBUS PRO\""
-      },
-      {
-        "id": 1298436,
-        "date": "2014-10-29",
-        "procedureType": "Ajuste Direto Regime Geral",
-        "valueEUR": 8206.26,
-        "otherPartyNif": "510361242",
-        "otherPartyName": "Instituto de Gestão Financeira e Equipamentos da Justiça, I. P.",
-        "object": "14AB00001288 - Fornecimento e Instalação de Balcão para o Piso 0 do Edificio H do Campus de Justiça"
       }
     ],
     "buyerTop": [],
@@ -1184,7 +1187,7 @@
         "valueEUR": 568000.12,
         "discountPct": 0.3689,
         "otherPartyNif": "671000497",
-        "otherPartyName": "Secretaria Regional de Educação",
+        "otherPartyName": "Secretaria Regional de Educação, Ciência e Tecnologia",
         "object": "Prestação de serviços de manutenção preventiva e corretiva de instalações eléctricas, equipamentos hoteleiros, sistemas AVAC, AQS e de trata"
       },
       {
@@ -1194,7 +1197,7 @@
         "valueEUR": 551894.74,
         "discountPct": 0.2336,
         "otherPartyNif": "671000497",
-        "otherPartyName": "Secretaria Regional da Educação e Recursos Humanos",
+        "otherPartyName": "Secretaria Regional de Educação, Ciência e Tecnologia",
         "object": "Prestação de serviços de manutenção preventiva e corretiva de instalações elétricas, de sistemas AVAC, AQS e de tratamento de águas das pisc"
       },
       {
@@ -1214,7 +1217,7 @@
         "valueEUR": 522760.72,
         "discountPct": 0.3625,
         "otherPartyNif": "671000497",
-        "otherPartyName": "Secretaria Regional de Educação",
+        "otherPartyName": "Secretaria Regional de Educação, Ciência e Tecnologia",
         "object": "Aquisição dos serviços de manutenção preventiva e corretiva de instalações elétricas, sistemas AVAC, AQS e de tratmento de águas de piscinas"
       },
       {
@@ -1223,7 +1226,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 408519.11,
         "otherPartyNif": "504448064",
-        "otherPartyName": "Navegação Aérea de Portugal - NAV Portugal, E.P.E.",
+        "otherPartyName": "Navegação Aérea de Portugal - Nav Portugal, EPE",
         "object": "Empreitada de Infraestrutura para a Instalação do Novo Sistema de Controlo de Tráfego Aéreo nas Torres de Controlo da Madeira e Porto Santo"
       },
       {
@@ -1233,8 +1236,28 @@
         "valueEUR": 369952.99,
         "discountPct": 0.0514,
         "otherPartyNif": "506361470",
-        "otherPartyName": "Hospital Garcia de Orta, E. P. E.",
+        "otherPartyName": "Unidade Local de Saúde de Almada-Seixal, EPE",
         "object": "AQUISIÇÃO DE 201 CAMAS HOSPITALARES PARA INTERNAMENTO, MESAS DE CABECEIRA-REFEIÇÃO E ACESSÓRIOS - Concurso Público N.º 7102561"
+      },
+      {
+        "id": 15489532,
+        "date": "2026-08-12",
+        "procedureType": "Concurso público",
+        "valueEUR": 298639.84,
+        "discountPct": 0.8187,
+        "otherPartyNif": "500927731",
+        "otherPartyName": "Instituto São João de Deus",
+        "object": "Aquisição de equipamentos e instrumentos médicos, por lotes"
+      },
+      {
+        "id": 15476725,
+        "date": "2026-08-10",
+        "procedureType": "Concurso público",
+        "valueEUR": 298268,
+        "discountPct": 0.8189,
+        "otherPartyNif": "500927731",
+        "otherPartyName": "Instituto São João de Deus",
+        "object": "Aquisição de equipamentos e instrumentos médicos, por lotes"
       },
       {
         "id": 10419956,
@@ -1252,7 +1275,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 290026.5,
         "otherPartyNif": "504448064",
-        "otherPartyName": "Navegação Aérea de Portugal - NAV Portugal, E.P.E.",
+        "otherPartyName": "Navegação Aérea de Portugal - Nav Portugal, EPE",
         "object": "Pº 435/25 AQUISIÇÃO DE SERVIÇOS DE MANUTENÇÃO E ASSISTÊNCIA TÉCNICA AOS SISTEMAS DE AR CONDICIONADO DAS INSTALAÇÕES DA NAV PORTUGAL, E.P.E. "
       },
       {
@@ -1262,7 +1285,7 @@
         "valueEUR": 278900.18,
         "discountPct": 0.6901,
         "otherPartyNif": "671000497",
-        "otherPartyName": "Secretaria Regional de Educação",
+        "otherPartyName": "Secretaria Regional de Educação, Ciência e Tecnologia",
         "object": "Prestação de serviços de manutenção preventiva e corretiva de instalações eléctricas, equipamentos hoteleiros, sistemas AVAC, AQS e de trata"
       },
       {
@@ -1272,7 +1295,7 @@
         "valueEUR": 259590.46,
         "discountPct": 0.6834,
         "otherPartyNif": "671000497",
-        "otherPartyName": "Secretaria Regional de Educação",
+        "otherPartyName": "Secretaria Regional de Educação, Ciência e Tecnologia",
         "object": "Aquisição dos serviços de manutenção preventiva e corretiva dos equipamentos hoteleiros e instalações de gás das cozinhas das infraestrutura"
       },
       {
@@ -1281,7 +1304,7 @@
         "procedureType": "Consulta Prévia Simplificada",
         "valueEUR": 237000,
         "otherPartyNif": "510361242",
-        "otherPartyName": "Instituto de Gestão Financeira e Equipamentos da Justiça, I. P.",
+        "otherPartyName": "Instituto de Gestão Financeira e Equipamentos da Justiça, IP",
         "object": "23EP00006283-Lisboa Campus da Justiça - Edifício G - Ampliação das Instalações do @HUB-JUSTIÇA"
       },
       {
@@ -1291,7 +1314,7 @@
         "valueEUR": 204990,
         "discountPct": 0.0808,
         "otherPartyNif": "510361242",
-        "otherPartyName": "Instituto de Gestão Financeira e Equipamentos da Justiça, I. P.",
+        "otherPartyName": "Instituto de Gestão Financeira e Equipamentos da Justiça, IP",
         "object": "23EP00006154-Empreitada para criação de um espaço multifuncional no edifício H do Campus da Justiça"
       },
       {
@@ -1311,7 +1334,7 @@
         "valueEUR": 196773,
         "discountPct": 0.1145,
         "otherPartyNif": "506362299",
-        "otherPartyName": "Instituto Português de Oncologia do Porto Francisco Gentil, E. P. E.",
+        "otherPartyName": "Instituto Português de Oncologia do Porto Francisco Gentil, EPE",
         "object": "Aquisição de perneiras para sistema compressão intermitente com cedência de equipamentos"
       },
       {
@@ -1331,7 +1354,7 @@
         "valueEUR": 154828,
         "discountPct": 0.0083,
         "otherPartyNif": "501845860",
-        "otherPartyName": "CENFIC",
+        "otherPartyName": "CENFIC - Centro de Formação Profissional da Indústria da Construção Civil e Obras Públicas do Sul",
         "object": "Aquisição de Serviços de Fornecimento de Refeições e Serviços de Cafetaria para o \nCENFIC - Centro de Formação Profissional da Indústria da "
       },
       {
@@ -1341,8 +1364,18 @@
         "valueEUR": 136113.58,
         "discountPct": 0.1993,
         "otherPartyNif": "502937327",
-        "otherPartyName": "EMEF - Empresa de Manutenção de Equipamento Ferroviário, SA",
+        "otherPartyName": "EMEF - Empresa de Manutenção de Equipamento Ferroviário, S. A.",
         "object": "Contrato de Reabilitação / renovação de cobertura de uma nave industrial - UMAV"
+      },
+      {
+        "id": 15454744,
+        "date": "2026-08-03",
+        "procedureType": "Concurso público",
+        "valueEUR": 121935,
+        "discountPct": 0.926,
+        "otherPartyNif": "500927731",
+        "otherPartyName": "Instituto São João de Deus",
+        "object": "Aquisição de equipamentos e instrumentos médicos, por lotes"
       },
       {
         "id": 3929264,
@@ -1351,8 +1384,28 @@
         "valueEUR": 109585.68,
         "discountPct": 0.081,
         "otherPartyNif": "510361242",
-        "otherPartyName": "Instituto de Gestão Financeira e Equipamentos da Justiça, I. P.",
+        "otherPartyName": "Instituto de Gestão Financeira e Equipamentos da Justiça, IP",
         "object": "17AB00002965 - Campus de Justiça de Lisboa - Fornecimento e montagem de sistema de controlo automático de iluminação - Edifícios C, D, E e F"
+      },
+      {
+        "id": 15476728,
+        "date": "2026-08-04",
+        "procedureType": "Concurso público",
+        "valueEUR": 104969,
+        "discountPct": 0.9363,
+        "otherPartyNif": "500927731",
+        "otherPartyName": "Instituto São João de Deus",
+        "object": "Aquisição de equipamentos e instrumentos médicos, por lotes"
+      },
+      {
+        "id": 15476721,
+        "date": "2026-08-07",
+        "procedureType": "Concurso público",
+        "valueEUR": 90118,
+        "discountPct": 0.9453,
+        "otherPartyNif": "500927731",
+        "otherPartyName": "Instituto São João de Deus",
+        "object": "Aquisição de equipamentos e instrumentos médicos, por lotes"
       },
       {
         "id": 9634800,
@@ -1361,7 +1414,7 @@
         "valueEUR": 87468,
         "discountPct": 0.2037,
         "otherPartyNif": "511228848",
-        "otherPartyName": "Serviço de Saúde da Região Autónoma da Madeira, EPE-RAM",
+        "otherPartyName": "Serviço de Saúde da Região Autónoma da Madeira, EPERAM (SESARAM, EPERAM)",
         "object": "PRESTAÇÃO DE SERVIÇOS DE MANUTENÇÃO E ASSISTÊNCIA TÉCNICA PARA CHILLER'S E BOMBAS DE CALOR DE DIVERSOS SERVIÇOS DO SESARAM, EPERAM"
       },
       {
@@ -1371,62 +1424,13 @@
         "valueEUR": 79560,
         "discountPct": 0.376,
         "otherPartyNif": "507618319",
-        "otherPartyName": "Centro Hospitalar de Lisboa Ocidental, E. P. E.",
+        "otherPartyName": "Unidade Local de Saúde de Lisboa Ocidental, E. P. E.",
         "object": "14800100 - Aquisição de 51 uma camas de enfermaria para os serviços Urologia ,Cirurgia Vascular e Infeciologia do HEM do CHLO.E.P.E"
-      },
-      {
-        "id": 9283193,
-        "date": "2022-03-03",
-        "procedureType": "Concurso público",
-        "valueEUR": 76694.6,
-        "discountPct": 0.3331,
-        "otherPartyNif": "506362299",
-        "otherPartyName": "Instituto Português de Oncologia do Porto Francisco Gentil, E. P. E.",
-        "object": "CP 1025/21: Aquisição de camas e mesas-de-cabeceira"
-      },
-      {
-        "id": 11343130,
-        "date": "2025-04-09",
-        "procedureType": "Consulta Prévia",
-        "valueEUR": 70123.4,
-        "otherPartyNif": "504807706",
-        "otherPartyName": "IB - Agência para a Dinamização Económica, E. M.",
-        "object": "C P N.º 14/2025\nConsulta Prévia para aquisição de um grupo gerador de energia elétrica de 400 kVA"
-      },
-      {
-        "id": 10610270,
-        "date": "2024-03-12",
-        "procedureType": "Concurso público",
-        "valueEUR": 68900,
-        "discountPct": 0.9573,
-        "otherPartyNif": "500745471",
-        "otherPartyName": "Santa Casa da Misericórdia de Lisboa",
-        "object": "22DC29CPI022 - Aquisição de diversos produtos de apoio não configurados"
-      },
-      {
-        "id": 9670010,
-        "date": "2022-12-21",
-        "procedureType": "Concurso público",
-        "valueEUR": 68581.8,
-        "discountPct": 0.0448,
-        "otherPartyNif": "510445152",
-        "otherPartyName": "Unidade Local de Saúde do Litoral Alentejano EPE",
-        "object": "Aquisição de Máquinas de Lavar e Desinfetar Arrastadeiras e Máquina de Lavar e Desinfetar Socas para a Unidade Local de Saúde do Litoral Ale"
-      },
-      {
-        "id": 7421346,
-        "date": "2020-12-17",
-        "procedureType": "Concurso público",
-        "valueEUR": 67412.14,
-        "discountPct": 0.4488,
-        "otherPartyNif": "508786193",
-        "otherPartyName": "Unidade Local de Saúde do Alto Minho, E. P. E.",
-        "object": "Aquisição de Mobiliário Hospitalar para a UCIP"
       }
     ],
     "supplierNotShown": {
-      "count": 104,
-      "valueEUR": 259766.45
+      "count": 118,
+      "valueEUR": 343766.98
     },
     "buyerNotShown": {
       "count": 0,
@@ -1437,21 +1441,27 @@
       "amendmentDeltaEUR": 62256.76
     },
     "discounts": {
-      "withAnuncioCount": 23,
-      "meanDiscountPct": 0.3256,
+      "withAnuncioCount": 26,
+      "meanDiscountPct": 0.3021,
       "histogram": [
-        0,
+        1,
         4,
         2,
         2,
-        4,
-        4,
+        5,
+        5,
         7
       ]
     },
-    "distinctBuyers": 49,
+    "distinctBuyers": 52,
     "distinctSuppliers": 0,
     "topBuyers": [
+      {
+        "nif": "511228848",
+        "name": "Serviço de Saúde da Região Autónoma da Madeira, EPERAM (SESARAM, EPERAM)",
+        "count": 1,
+        "valueEUR": 2243059.37
+      },
       {
         "nif": "510739024",
         "name": "Universidade de Lisboa",
@@ -1460,7 +1470,7 @@
       },
       {
         "nif": "510361242",
-        "name": "Instituto de Gestão Financeira e Equipamentos da Justiça, I. P.",
+        "name": "Instituto de Gestão Financeira e Equipamentos da Justiça, IP",
         "count": 7,
         "valueEUR": 446025.49
       },
@@ -1472,19 +1482,19 @@
       },
       {
         "nif": "671000527",
-        "name": "Secretaria Regional da Cultura, Turismo e Transportes",
+        "name": "Secretaria Regional de Turismo, Ambiente e Cultura",
         "count": 7,
         "valueEUR": 377986.12
       },
       {
         "nif": "511010435",
-        "name": "EEM - Empresa de Electricidade da Madeira, S.A.",
-        "count": 7,
-        "valueEUR": 268706.65
+        "name": "EEM - Empresa de Electricidade da Madeira, SA",
+        "count": 8,
+        "valueEUR": 288619.04
       },
       {
         "nif": "503035416",
-        "name": "Hospital Professor Doutor Fernando Fonseca, E. P. E.",
+        "name": "Unidade Local de Saude Amadora\\/Sintra, E.P.E.",
         "count": 9,
         "valueEUR": 174289.73
       },
@@ -1495,22 +1505,16 @@
         "valueEUR": 157210.76
       },
       {
+        "nif": "509822932",
+        "name": "Unidade Local de Saúde da Região de Leiria, EPE",
+        "count": 22,
+        "valueEUR": 146817.89
+      },
+      {
         "nif": "506361390",
-        "name": "Unidade Local de Saúde de Matosinhos, E. P. E.",
+        "name": "Unidade Local de Saúde de Matosinhos, EPE",
         "count": 5,
         "valueEUR": 142048
-      },
-      {
-        "nif": "508331471",
-        "name": "Centro Hospitalar do Porto, E.P.E. (CHP)",
-        "count": 1,
-        "valueEUR": 139988.24
-      },
-      {
-        "nif": "600014665",
-        "name": "Secretaria-Geral do MAI",
-        "count": 1,
-        "valueEUR": 135914.2
       }
     ],
     "topSuppliers": []

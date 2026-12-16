@@ -1,20 +1,20 @@
 {
   "schemaVersion": 1,
   "nif": "506697347",
-  "canonicalName": "Freguesia de Insua",
+  "canonicalName": "Freguesia de Ínsua",
   "declaredNames": [
     "Freguesia de ínsua"
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 3,
+    "totalContracts": 4,
     "supplierCount": 0,
     "supplierTotalEUR": 0,
-    "buyerCount": 3,
-    "buyerTotalEUR": 106816.5
+    "buyerCount": 4,
+    "buyerTotalEUR": 255316.5
   },
   "politicians": [
     {
@@ -44,11 +44,32 @@
           "valueEUR": 17827.8
         },
         "competitorCount": 0
+      },
+      {
+        "year": 2026,
+        "supplier": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "buyer": {
+          "count": 1,
+          "valueEUR": 148500
+        },
+        "competitorCount": 0
       }
     ],
     "byProcedureType": {},
     "supplierTop": [],
     "buyerTop": [
+      {
+        "id": 15628810,
+        "date": "2026-09-04",
+        "procedureType": "Consulta Prévia",
+        "valueEUR": 148500,
+        "otherPartyNif": "503828203",
+        "otherPartyName": "AXB - Engenharia e Construções, Lda.",
+        "object": "CPR E 2026/0001 - Reposição e reparação de infraestruturas e equipamentos públicos municipais de suporte às populações destruídos pelos incê"
+      },
       {
         "id": 8727748,
         "date": "2021-05-12",
@@ -86,9 +107,15 @@
       "meanDiscountPct": null
     },
     "distinctBuyers": 0,
-    "distinctSuppliers": 1,
+    "distinctSuppliers": 2,
     "topBuyers": [],
     "topSuppliers": [
+      {
+        "nif": "503828203",
+        "name": "AXB - Engenharia e Construções, Lda.",
+        "count": 1,
+        "valueEUR": 148500
+      },
       {
         "nif": "505796295",
         "name": "Gumervias - Construção Civil e Obras Públicas Lda",

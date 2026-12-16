@@ -5,6 +5,24 @@
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-11106/declaracoes",
   "offices": [
     {
+      "role": "Membro",
+      "entity": "LIVRE - Partido Político",
+      "board": "Grupo de Contacto",
+      "startDate": "2026-07-11T23:00:00.000Z",
+      "endDate": null,
+      "natureTypeLabel": "Inicial",
+      "year": 2026
+    },
+    {
+      "role": "Deputado",
+      "entity": "Assembleia da República - XVII Legislatura",
+      "board": "Assembleia da República",
+      "startDate": "2026-03-12T00:00:00.000Z",
+      "endDate": "2026-04-10T20:47:00.000Z",
+      "natureTypeLabel": "Replace",
+      "year": 2026
+    },
+    {
       "role": "Deputado",
       "entity": "Assembleia da República - XVII Legislatura",
       "board": "Assembleia da República",
@@ -23,8 +41,8 @@
       "year": 2026
     }
   ],
-  "declarationCount": 2,
-  "mostRecentDeclarationId": 14086,
+  "declarationCount": 4,
+  "mostRecentDeclarationId": 14816,
   "parliamentary": {
     "matched": true,
     "ambiguous": false,
@@ -38,7 +56,7 @@
       "XVII"
     ],
     "initiativeCount": 33,
-    "interventionCount": 0,
+    "interventionCount": 18,
     "committeeCount": 8
   },
   "companies": [
@@ -47,6 +65,38 @@
       "displayName": "Assembleia Municipal de Oeiras",
       "canonicalName": "Município de Oeiras",
       "links": [
+        {
+          "kind": "activity",
+          "declarationId": 14816,
+          "ongoing": true,
+          "declaredRole": "Membro de Assembleia Municipal",
+          "declaredStartDate": "2021-10-15T11:22:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "support",
+          "declarationId": 14816,
+          "ongoing": true,
+          "declaredRole": "Senhas de Presença",
+          "declaredStartDate": "2021-10-15T16:00:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "activity",
+          "declarationId": 14815,
+          "ongoing": true,
+          "declaredRole": "Membro de Assembleia Municipal",
+          "declaredStartDate": "2021-10-15T11:22:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "support",
+          "declarationId": 14815,
+          "ongoing": true,
+          "declaredRole": "Senhas de Presença",
+          "declaredStartDate": "2021-10-15T16:06:00Z",
+          "declarationYear": 2026
+        },
         {
           "kind": "activity",
           "declarationId": 14086,
@@ -115,9 +165,93 @@
       }
     },
     {
+      "nif": "600054128",
+      "displayName": "Grupo Parlamentar do LIVRE/Assembleia da República",
+      "canonicalName": "Assembleia da República",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 14816,
+          "ongoing": false,
+          "declaredRole": "Chefe de Gabinete",
+          "declaredStartDate": "2022-03-29T15:55:00Z",
+          "declaredEndDate": "2026-03-11T16:56:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "activity",
+          "declarationId": 14815,
+          "ongoing": false,
+          "declaredRole": "Chefe de Gabinete",
+          "declaredStartDate": "2022-03-29T16:04:00Z",
+          "declaredEndDate": "2026-03-11T17:04:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "activity",
+          "declarationId": 14815,
+          "ongoing": true,
+          "declaredRole": "Chefe de Gabinete",
+          "declaredStartDate": "2026-04-11T16:05:00Z",
+          "declarationYear": 2026
+        }
+      ],
+      "tier": "C",
+      "exposure": null
+    },
+    {
       "nif": "902015486",
       "displayName": "Assembleia do Partido LIVRE",
       "links": [
+        {
+          "kind": "activity",
+          "declarationId": 14816,
+          "ongoing": true,
+          "declaredRole": "Membro",
+          "declaredStartDate": "2022-03-05T00:00:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "activity",
+          "declarationId": 14816,
+          "ongoing": true,
+          "declaredRole": "Membro",
+          "declaredStartDate": "2025-01-21T00:00:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "activity",
+          "declarationId": 14816,
+          "ongoing": true,
+          "declaredRole": "Membro",
+          "declaredStartDate": "2024-09-24T23:00:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "activity",
+          "declarationId": 14815,
+          "ongoing": false,
+          "declaredRole": "Membro",
+          "declaredStartDate": "2022-03-05T00:00:00Z",
+          "declaredEndDate": "2026-07-11T00:18:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "activity",
+          "declarationId": 14815,
+          "ongoing": true,
+          "declaredRole": "Membro",
+          "declaredStartDate": "2025-01-21T00:00:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "activity",
+          "declarationId": 14815,
+          "ongoing": true,
+          "declaredRole": "Membro",
+          "declaredStartDate": "2024-09-24T23:00:00Z",
+          "declarationYear": 2026
+        },
         {
           "kind": "activity",
           "declarationId": 14086,
@@ -173,7 +307,7 @@
   ],
   "selfContracting": null,
   "totals": {
-    "linkedCompanies": 2,
+    "linkedCompanies": 3,
     "companiesWithContracts": 1,
     "totalExposureEUR": 152631.68
   }

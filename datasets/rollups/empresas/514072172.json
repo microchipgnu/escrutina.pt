@@ -7,12 +7,12 @@
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 34,
-    "supplierCount": 34,
-    "supplierTotalEUR": 920350,
+    "totalContracts": 38,
+    "supplierCount": 38,
+    "supplierTotalEUR": 1112648.78,
     "buyerCount": 0,
     "buyerTotalEUR": 0
   },
@@ -30,15 +30,15 @@
       ],
       "ongoing": true,
       "exposure": {
-        "contractCount": 35,
-        "totalValueEUR": 986110,
-        "ajusteDiretoCount": 18,
-        "ajusteDiretoValueEUR": 247400,
-        "distinctBuyers": 16,
+        "contractCount": 38,
+        "totalValueEUR": 1112648.78,
+        "ajusteDiretoCount": 20,
+        "ajusteDiretoValueEUR": 302410,
+        "distinctBuyers": 17,
         "firstYear": 2019,
         "lastYear": 2026,
-        "duringLinkCount": 34,
-        "duringLinkValueEUR": 975310
+        "duringLinkCount": 37,
+        "duringLinkValueEUR": 1101848.78
       }
     }
   ],
@@ -107,8 +107,8 @@
       {
         "year": 2025,
         "supplier": {
-          "count": 8,
-          "valueEUR": 212090
+          "count": 9,
+          "valueEUR": 283618.78
         },
         "buyer": {
           "count": 0,
@@ -119,8 +119,8 @@
       {
         "year": 2026,
         "supplier": {
-          "count": 4,
-          "valueEUR": 205950
+          "count": 6,
+          "valueEUR": 260960
         },
         "buyer": {
           "count": 0,
@@ -135,8 +135,12 @@
         "valueEUR": 727910
       },
       "Ajuste Direto Regime Geral": {
-        "count": 18,
-        "valueEUR": 247400
+        "count": 20,
+        "valueEUR": 302410
+      },
+      "Contratação excluída II": {
+        "count": 1,
+        "valueEUR": 71528.78
       },
       "Ajuste direto simplificado ao abrigo da Lei n.º 30/2021, de 21.05": {
         "count": 1,
@@ -161,6 +165,16 @@
         "otherPartyNif": "506664686",
         "otherPartyName": "Município de Moimenta da Beira",
         "object": "Aquisição de Serviços de Apoio Técnico Especializado no Âmbito dos Fundos Europeus e Nacionais - proposta de abertura de procedimento para f"
+      },
+      {
+        "id": 15544976,
+        "date": "2025-01-02",
+        "procedureType": "Contratação excluída II",
+        "valueEUR": 71528.78,
+        "valueAmendedEUR": 140168.78,
+        "otherPartyNif": "508752000",
+        "otherPartyName": "Unidade Local de Saúde da Guarda, EPE",
+        "object": "Aquisição de Serviços Médicos - Medicina Interna"
       },
       {
         "id": 10141511,
@@ -217,6 +231,15 @@
         "otherPartyNif": "505161974",
         "otherPartyName": "Município de Mêda",
         "object": "Aquisição de serviços de elaboração, instrução, submissão e consequente acompanhamento de candidaturas do Município Mêda aos FEEI e Fundos N"
+      },
+      {
+        "id": 15900897,
+        "date": "2026-10-26",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 35760,
+        "otherPartyNif": "506843190",
+        "otherPartyName": "Município de Armamar",
+        "object": "Elaboração e acompanhamento de candidaturas do Município aos Fundos Europeus Estruturais e de Investimento e a fundos nacionais"
       },
       {
         "id": 10676111,
@@ -309,6 +332,15 @@
         "object": "Aquisição de serviços de elaboração e acompanhamento de candidaturas a fundos nacionais e comunitários"
       },
       {
+        "id": 15889105,
+        "date": "2026-11-03",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 19250,
+        "otherPartyNif": "506852032",
+        "otherPartyName": "Município de Sernancelhe",
+        "object": "Aquisição de serviços de elaboração e acompanhamento de candidaturas a fundos nacionais e comunitários"
+      },
+      {
         "id": 9452412,
         "date": "2022-09-01",
         "procedureType": "Ajuste Direto Regime Geral",
@@ -359,7 +391,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 16000,
         "otherPartyNif": "501067191",
-        "otherPartyName": "Município de Tavira",
+        "otherPartyName": "Municipio de Tavira",
         "object": "Aquisição de serviços para elaboração da Carta Educativa de 2.ª Geração de Tavira"
       },
       {
@@ -479,7 +511,7 @@
         "valueEUR": 38850,
         "valueAmendedEUR": 38850,
         "otherPartyNif": "503518689",
-        "otherPartyName": "Associação de Municípios do Douro Superior",
+        "otherPartyName": "Associação de Municípios do Douro Superior de Fins Específicos",
         "object": "Prestação de Serviços de Elaboração/Revisão das Cartas Educativas"
       }
     ],
@@ -492,14 +524,14 @@
       "valueEUR": 0
     },
     "amendments": {
-      "amendedContractCount": 2,
-      "amendmentDeltaEUR": 0
+      "amendedContractCount": 3,
+      "amendmentDeltaEUR": 68640
     },
     "discounts": {
       "withAnuncioCount": 0,
       "meanDiscountPct": null
     },
-    "distinctBuyers": 16,
+    "distinctBuyers": 17,
     "distinctSuppliers": 0,
     "topBuyers": [
       {
@@ -515,16 +547,16 @@
         "valueEUR": 164580
       },
       {
+        "nif": "506843190",
+        "name": "Município de Armamar",
+        "count": 5,
+        "valueEUR": 162200
+      },
+      {
         "nif": "506664686",
         "name": "Município de Moimenta da Beira",
         "count": 3,
         "valueEUR": 150050
-      },
-      {
-        "nif": "506843190",
-        "name": "Município de Armamar",
-        "count": 4,
-        "valueEUR": 126440
       },
       {
         "nif": "506601455",
@@ -533,16 +565,22 @@
         "valueEUR": 107300
       },
       {
+        "nif": "506852032",
+        "name": "Município de Sernancelhe",
+        "count": 5,
+        "valueEUR": 79750
+      },
+      {
+        "nif": "508752000",
+        "name": "Unidade Local de Saúde da Guarda, EPE",
+        "count": 1,
+        "valueEUR": 71528.78
+      },
+      {
         "nif": "506666018",
         "name": "Município de Carrazeda de Ansiães",
         "count": 3,
         "valueEUR": 67040
-      },
-      {
-        "nif": "506852032",
-        "name": "Município de Sernancelhe",
-        "count": 4,
-        "valueEUR": 60500
       },
       {
         "nif": "506572218",
@@ -555,12 +593,6 @@
         "name": "Município de Tondela",
         "count": 1,
         "valueEUR": 19950
-      },
-      {
-        "nif": "509832016",
-        "name": "Capital Douro - Associação Industrial, Comercial e de Serviços de S. João da Pesqueira",
-        "count": 1,
-        "valueEUR": 19800
       }
     ],
     "topSuppliers": []

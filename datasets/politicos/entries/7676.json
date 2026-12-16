@@ -1,0 +1,136 @@
+{
+  "schemaVersion": 1,
+  "holderId": 7676,
+  "name": "Jorge Manuel Nobre de Sousa",
+  "nif": null,
+  "oppositionKeys": [],
+  "declarations": [
+    {
+      "declarationId": 14993,
+      "natureType": 1,
+      "natureTypeLabel": "Inicial",
+      "year": 2026,
+      "startDate": "2024-12-27T09:52:00.000Z",
+      "endDate": null,
+      "entity": "Marinha",
+      "board": "Chefe do Estado-Maior da Armada",
+      "role": "Chefe do Estado-Maior da Armada",
+      "deliveryDate": "2026-10-17T17:40:04.933Z"
+    }
+  ],
+  "mostRecentDeclarationId": 14993,
+  "content": [
+    {
+      "declarationId": 14993,
+      "fields": [
+        {
+          "uuid": "b8de313d-cc0d-445d-b211-368794d7a2df",
+          "label": "Exercício de funções em regime de exclusividade",
+          "type": "RadioBtn",
+          "value": "1"
+        },
+        {
+          "uuid": "54854c64-5845-40bb-a536-8c03da55420a",
+          "label": "Sexo",
+          "type": "RadioBtn",
+          "value": "M"
+        },
+        {
+          "uuid": "a5bf96eb-8af0-4c05-bb76-a15f57f8490d",
+          "label": "Naturalidade",
+          "type": "Text",
+          "value": "LISBOA"
+        },
+        {
+          "uuid": "25fa81a1-70d2-4fca-8292-4717ba2e8cdb",
+          "label": "Data nascimento",
+          "type": "DatePicker",
+          "value": "1963-05-28T00:00:00"
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826211",
+          "label": "Estado Civil",
+          "type": "Multiselect",
+          "value": 1
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826212",
+          "label": "Regime de Bens",
+          "type": "Multiselect",
+          "value": 0
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826213",
+          "label": "Nome do cônjuge ou unido/a de facto",
+          "type": "Text",
+          "value": "Marta de Jesus Pereira Barroso Sousa"
+        },
+        {
+          "uuid": "2b75bfd8-392e-49d7-866f-1353a5e765c3",
+          "label": "Concelho",
+          "type": "Text",
+          "value": "CASCAIS"
+        }
+      ],
+      "lists": [
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 0,
+          "cells": {
+            "col1": "2.º Comandante Operacional das Forças Armadas",
+            "col2": "Estado-Maior-General das Forças Armadas",
+            "col3": "Militar, defesa nacional",
+            "col4": "Oeiras",
+            "col5": "1",
+            "col6": "2022-07-08T16:14:00Z",
+            "col7": "2024-12-26T17:15:00Z",
+            "col8": null,
+            "col9": "600010180"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 1,
+          "cells": {
+            "col1": "Comandante Naval",
+            "col2": "Marinha",
+            "col3": "Militar, defesa nacional",
+            "col4": "Base Naval Alfeite",
+            "col5": "1",
+            "col6": "2022-01-12T17:27:00Z",
+            "col7": "2022-07-05T16:27:00Z",
+            "col8": null,
+            "col9": "600012662"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 2,
+          "cells": {
+            "col1": "Subchefe do Estado-Maior do Comando Conjunto",
+            "col2": "Estado-Maior General das Forças Armadas",
+            "col3": "Militar, defesa nacional",
+            "col4": "Oeiras",
+            "col5": "1",
+            "col6": "2019-11-19T17:29:00Z",
+            "col7": "2021-12-31T17:30:00Z",
+            "col8": null,
+            "col9": "600010180"
+          }
+        }
+      ],
+      "hiddenByReason": {
+        "0": 242,
+        "1": 113,
+        "4": 11,
+        "5": 1
+      }
+    }
+  ],
+  "provenance": {
+    "sourceId": "entidade_transparencia",
+    "sourceUrl": "https://entidadetransparencia.pt/titularidades/holder-7676/declaracoes",
+    "fetchedAt": "2026-12-16T15:59:18.126Z",
+    "extractorVersion": "ept-declarations@0.2.0"
+  }
+}

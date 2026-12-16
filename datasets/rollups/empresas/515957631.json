@@ -1,9 +1,10 @@
 {
   "schemaVersion": 1,
   "nif": "515957631",
-  "canonicalName": "Águas Públicas da Serra da Estrela, EIM, SA",
+  "canonicalName": "Águas Públicas da Serra da Estrela, E.I.M. SA",
   "declaredNames": [
     "APDSE",
+    "APDSE - Aguas Publicas da Serra da Estrela, EIM",
     "APdSE",
     "APdSE, EIM",
     "Águas Públicas da Serra da Estrela",
@@ -11,16 +12,39 @@
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 144,
+    "totalContracts": 155,
     "supplierCount": 1,
     "supplierTotalEUR": 7000,
-    "buyerCount": 143,
-    "buyerTotalEUR": 12747222.36
+    "buyerCount": 154,
+    "buyerTotalEUR": 13180307.53
   },
   "politicians": [
+    {
+      "holderId": 1779,
+      "name": "José Francisco Tavares Rolo",
+      "tier": "B",
+      "kinds": [
+        "activity"
+      ],
+      "roles": [
+        "Presidente do Conselho de Administração"
+      ],
+      "ongoing": false,
+      "exposure": {
+        "contractCount": 1,
+        "totalValueEUR": 7000,
+        "ajusteDiretoCount": 0,
+        "ajusteDiretoValueEUR": 0,
+        "distinctBuyers": 1,
+        "firstYear": 2025,
+        "lastYear": 2025,
+        "duringLinkCount": 0,
+        "duringLinkValueEUR": 0
+      }
+    },
     {
       "holderId": 4114,
       "name": "António Luciano da Silva Ribeiro",
@@ -219,8 +243,8 @@
           "valueEUR": 0
         },
         "buyer": {
-          "count": 9,
-          "valueEUR": 664125.3
+          "count": 18,
+          "valueEUR": 1010360.47
         },
         "competitorCount": 0
       }
@@ -311,6 +335,7 @@
         "date": "2025-09-01",
         "procedureType": "Concurso público",
         "valueEUR": 461050.86,
+        "valueAmendedEUR": 514973.72,
         "discountPct": 0.0686,
         "otherPartyNif": "501371974",
         "otherPartyName": "Amadeu Gonçalves Cura & Filhos Lda.",
@@ -444,6 +469,7 @@
         "date": "2025-08-20",
         "procedureType": "Concurso público",
         "valueEUR": 165889.3,
+        "valueAmendedEUR": 199597.17,
         "discountPct": 0.2344,
         "otherPartyNif": "509502385",
         "otherPartyName": "OPUALTE - Construções, SA",
@@ -458,6 +484,16 @@
         "otherPartyNif": "507689127",
         "otherPartyName": "Samuel Augusto, lda.",
         "object": "Execução das empreitadas: Ampliação da Rede de Drenagem de Águas Residuais na Rua Quinta das Rigueiras – Vila Nova de Tazem | Drenagem Publi"
+      },
+      {
+        "id": 15739077,
+        "date": "2026-10-06",
+        "procedureType": "Concurso público",
+        "valueEUR": 150000,
+        "discountPct": 0,
+        "otherPartyNif": "500433402",
+        "otherPartyName": "Alves Bandeira & Cia, Lda.",
+        "object": "Fornecimento Contínuo de Combustíveis Rodoviários 2026/27"
       },
       {
         "id": 8320211,
@@ -733,15 +769,6 @@
         "otherPartyNif": "500697370",
         "otherPartyName": "Petrogal, S.A.",
         "object": "Fornecimento Contínuo Combustíveis Rodoviários"
-      },
-      {
-        "id": 12198547,
-        "date": "2025-12-22",
-        "procedureType": "Consulta Prévia",
-        "valueEUR": 62182.05,
-        "otherPartyNif": "507738950",
-        "otherPartyName": "Luságua - Serviços Ambientais, S.A.",
-        "object": "Serviço de Amostragem e de Análises do Programa de Controlo de Qualidade da Água para Consumo Humano e do Programa de Controlo da Qualidade "
       }
     ],
     "competitorTop": [],
@@ -750,8 +777,8 @@
       "valueEUR": 0
     },
     "buyerNotShown": {
-      "count": 95,
-      "valueEUR": 2550261.93
+      "count": 104,
+      "valueEUR": 2808679.15
     },
     "amendments": {
       "amendedContractCount": 0,
@@ -827,10 +854,10 @@
         "valueEUR": 452358.54
       },
       {
-        "nif": "500940231",
-        "name": "GENERALI SEGUROS, SA",
-        "count": 6,
-        "valueEUR": 328446.32
+        "nif": "500433402",
+        "name": "Alves Bandeira & Cia, Lda.",
+        "count": 3,
+        "valueEUR": 385000
       }
     ]
   }

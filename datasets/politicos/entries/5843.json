@@ -2,9 +2,45 @@
   "schemaVersion": 1,
   "holderId": 5843,
   "name": "Bruno Miguel Pedrosa Ventura",
-  "nif": "226113000",
+  "nif": null,
   "oppositionKeys": [],
   "declarations": [
+    {
+      "declarationId": 15127,
+      "natureType": 16,
+      "natureTypeLabel": "Replace",
+      "year": 2026,
+      "startDate": "2024-03-26T13:22:00.000Z",
+      "endDate": null,
+      "entity": "Assembleia da República",
+      "board": "Assembleia da República",
+      "role": "Deputado",
+      "deliveryDate": "2026-11-11T15:10:04.560Z"
+    },
+    {
+      "declarationId": 15126,
+      "natureType": 16,
+      "natureTypeLabel": "Replace",
+      "year": 2026,
+      "startDate": "2025-06-03T12:22:00.000Z",
+      "endDate": null,
+      "entity": "Assembleia da República - XVII Legislatura",
+      "board": "Assembleia da República",
+      "role": "Deputado",
+      "deliveryDate": "2026-11-11T15:06:15.140Z"
+    },
+    {
+      "declarationId": 15125,
+      "natureType": 16,
+      "natureTypeLabel": "Replace",
+      "year": 2026,
+      "startDate": "2025-06-03T12:22:00.000Z",
+      "endDate": null,
+      "entity": "Assembleia da República - XVII Legislatura",
+      "board": "Assembleia da República",
+      "role": "Deputado",
+      "deliveryDate": "2026-11-11T15:01:42.133Z"
+    },
     {
       "declarationId": 7470,
       "natureType": 2,
@@ -66,8 +102,311 @@
       "deliveryDate": "2024-05-21T17:09:58.410Z"
     }
   ],
-  "mostRecentDeclarationId": 7470,
+  "mostRecentDeclarationId": 15127,
   "content": [
+    {
+      "declarationId": 15127,
+      "fields": [
+        {
+          "uuid": "b8de313d-cc0d-445d-b211-368794d7a2df",
+          "label": "Exercício de funções em regime de exclusividade",
+          "type": "RadioBtn",
+          "value": "1"
+        },
+        {
+          "uuid": "54854c64-5845-40bb-a536-8c03da55420a",
+          "label": "Sexo",
+          "type": "RadioBtn",
+          "value": "M"
+        },
+        {
+          "uuid": "a5bf96eb-8af0-4c05-bb76-a15f57f8490d",
+          "label": "Naturalidade",
+          "type": "Text",
+          "value": "São Sebastião da Pedreira"
+        },
+        {
+          "uuid": "25fa81a1-70d2-4fca-8292-4717ba2e8cdb",
+          "label": "Data nascimento",
+          "type": "DatePicker",
+          "value": "1980-04-23T22:00:00"
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826211",
+          "label": "Estado Civil",
+          "type": "Multiselect",
+          "value": 1
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826212",
+          "label": "Regime de Bens",
+          "type": "Multiselect",
+          "value": 0
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826213",
+          "label": "Nome do cônjuge ou unido/a de facto",
+          "type": "Text",
+          "value": "Ana Sofia Rodrigues dos Santos Ventura"
+        },
+        {
+          "uuid": "2b75bfd8-392e-49d7-866f-1353a5e765c3",
+          "label": "Concelho",
+          "type": "Text",
+          "value": "Lisboa"
+        }
+      ],
+      "lists": [
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 0,
+          "cells": {
+            "col1": "Director de Recursos Humanos",
+            "col2": "EMEL",
+            "col3": "Mobilidade Urbana",
+            "col4": "Lisboa",
+            "col5": "1",
+            "col6": "2023-03-01T15:07:00Z",
+            "col7": "2024-03-25T15:08:00Z",
+            "col8": null,
+            "col9": "503311332"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 1,
+          "cells": {
+            "col1": "Assessor de Administração",
+            "col2": "Global Media Groupo",
+            "col3": "Comunicação Social",
+            "col4": "Lisboa",
+            "col5": "1",
+            "col6": "2021-01-04T15:09:00Z",
+            "col7": "2023-02-28T15:09:00Z",
+            "col8": null,
+            "col9": "502535369"
+          }
+        }
+      ],
+      "hiddenByReason": {
+        "0": 262,
+        "1": 105,
+        "4": 12,
+        "5": 1
+      }
+    },
+    {
+      "declarationId": 15126,
+      "fields": [
+        {
+          "uuid": "b8de313d-cc0d-445d-b211-368794d7a2df",
+          "label": "Exercício de funções em regime de exclusividade",
+          "type": "RadioBtn",
+          "value": "1"
+        },
+        {
+          "uuid": "54854c64-5845-40bb-a536-8c03da55420a",
+          "label": "Sexo",
+          "type": "RadioBtn",
+          "value": "M"
+        },
+        {
+          "uuid": "a5bf96eb-8af0-4c05-bb76-a15f57f8490d",
+          "label": "Naturalidade",
+          "type": "Text",
+          "value": "São Sebastião da Pedreira"
+        },
+        {
+          "uuid": "25fa81a1-70d2-4fca-8292-4717ba2e8cdb",
+          "label": "Data nascimento",
+          "type": "DatePicker",
+          "value": "1980-04-23T22:00:00"
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826211",
+          "label": "Estado Civil",
+          "type": "Multiselect",
+          "value": 1
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826212",
+          "label": "Regime de Bens",
+          "type": "Multiselect",
+          "value": 0
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826213",
+          "label": "Nome do cônjuge ou unido/a de facto",
+          "type": "Text",
+          "value": "Ana Sofia Rodrigues dos Santos Ventura"
+        },
+        {
+          "uuid": "2b75bfd8-392e-49d7-866f-1353a5e765c3",
+          "label": "Concelho",
+          "type": "Text",
+          "value": "Lisboa"
+        }
+      ],
+      "lists": [
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 0,
+          "cells": {
+            "col1": "Director Recursos Humanos",
+            "col2": "EMEL",
+            "col3": "Mobilidade Urbana",
+            "col4": "Lisboa",
+            "col5": "1",
+            "col6": "2023-03-01T15:03:00Z",
+            "col7": "2024-03-25T15:04:00Z",
+            "col8": null,
+            "col9": "503311332"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 1,
+          "cells": {
+            "col1": "Assessor de Admnistração",
+            "col2": "Global Media Group",
+            "col3": "Comunicação Social",
+            "col4": "Lisboa",
+            "col5": "1",
+            "col6": "2021-01-04T15:05:00Z",
+            "col7": "2023-02-28T15:05:00Z",
+            "col8": null,
+            "col9": "502535369"
+          }
+        }
+      ],
+      "hiddenByReason": {
+        "0": 232,
+        "1": 102,
+        "4": 12,
+        "5": 1
+      }
+    },
+    {
+      "declarationId": 15125,
+      "fields": [
+        {
+          "uuid": "b8de313d-cc0d-445d-b211-368794d7a2df",
+          "label": "Exercício de funções em regime de exclusividade",
+          "type": "RadioBtn",
+          "value": "1"
+        },
+        {
+          "uuid": "54854c64-5845-40bb-a536-8c03da55420a",
+          "label": "Sexo",
+          "type": "RadioBtn",
+          "value": "M"
+        },
+        {
+          "uuid": "a5bf96eb-8af0-4c05-bb76-a15f57f8490d",
+          "label": "Naturalidade",
+          "type": "Text",
+          "value": "São Sebastião da Pedreira"
+        },
+        {
+          "uuid": "25fa81a1-70d2-4fca-8292-4717ba2e8cdb",
+          "label": "Data nascimento",
+          "type": "DatePicker",
+          "value": "1980-04-23T22:00:00"
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826211",
+          "label": "Estado Civil",
+          "type": "Multiselect",
+          "value": 1
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826212",
+          "label": "Regime de Bens",
+          "type": "Multiselect",
+          "value": 0
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826213",
+          "label": "Nome do cônjuge ou unido/a de facto",
+          "type": "Text",
+          "value": "Ana Sofia Rodrigues dos Santos Ventura"
+        },
+        {
+          "uuid": "2b75bfd8-392e-49d7-866f-1353a5e765c3",
+          "label": "Concelho",
+          "type": "Text",
+          "value": "Lisboa"
+        }
+      ],
+      "lists": [
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 0,
+          "cells": {
+            "col1": "Deputado Municipal",
+            "col2": "Município de Vila Franca de Xira",
+            "col3": "Pública- Política",
+            "col4": "Vila Franca de Xira",
+            "col5": "1",
+            "col6": "2025-10-29T12:36:00Z",
+            "col7": null,
+            "col8": null,
+            "col9": "506614913"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 1,
+          "cells": {
+            "col1": "Director de Recursos Humanos",
+            "col2": "EMEL",
+            "col3": "Mobilidade Urbana",
+            "col4": "Lisboa",
+            "col5": "1",
+            "col6": "2023-03-01T14:55:00Z",
+            "col7": "2024-03-25T14:55:00Z",
+            "col8": null,
+            "col9": "503311332"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 2,
+          "cells": {
+            "col1": "Assessor de Administração",
+            "col2": "Global Media Group",
+            "col3": "Comunicação Social",
+            "col4": "Lisboa",
+            "col5": "1",
+            "col6": "2021-01-04T14:57:00Z",
+            "col7": "2023-02-28T14:58:00Z",
+            "col8": null,
+            "col9": "502535369"
+          }
+        },
+        {
+          "templateUuid": "62fb0107-a68d-4ba2-822b-bc8adc54369b",
+          "rowIndex": 0,
+          "cells": {
+            "col1": "Senha de Presença",
+            "col2": "Município de Vila Franca de Xira",
+            "col3": "Pública- Política",
+            "col4": "Política",
+            "col5": "2025-10-29T12:40:00Z",
+            "col6": "506614913",
+            "col7": null,
+            "col8": 0,
+            "col9": null
+          }
+        }
+      ],
+      "hiddenByReason": {
+        "0": 232,
+        "1": 102,
+        "4": 12,
+        "5": 1
+      }
+    },
     {
       "declarationId": 7470,
       "fields": [
@@ -408,7 +747,7 @@
   "provenance": {
     "sourceId": "entidade_transparencia",
     "sourceUrl": "https://entidadetransparencia.pt/titularidades/holder-5843/declaracoes",
-    "fetchedAt": "2026-04-22T16:20:04.794Z",
+    "fetchedAt": "2026-12-16T15:49:48.743Z",
     "extractorVersion": "ept-declarations@0.2.0"
   }
 }

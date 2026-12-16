@@ -10,7 +10,25 @@
       "board": "Parlamento Europeu",
       "startDate": "2024-07-16T16:28:00.000Z",
       "endDate": "2029-07-15T23:00:00.000Z",
+      "natureTypeLabel": "Replace",
+      "year": 2026
+    },
+    {
+      "role": "Deputado(a) ao Parlamento Europeu",
+      "entity": "Parlamento Europeu",
+      "board": "Parlamento Europeu",
+      "startDate": "2024-07-16T16:28:00.000Z",
+      "endDate": "2029-07-15T23:00:00.000Z",
       "natureTypeLabel": "Substituição",
+      "year": 2026
+    },
+    {
+      "role": "Deputado",
+      "entity": "Assembleia da República",
+      "board": "Assembleia da República",
+      "startDate": "2022-03-29T16:28:00.000Z",
+      "endDate": "2024-03-25T00:00:00.000Z",
+      "natureTypeLabel": "Replace",
       "year": 2026
     },
     {
@@ -41,15 +59,31 @@
       "year": 2024
     }
   ],
-  "declarationCount": 5,
-  "mostRecentDeclarationId": 14112,
+  "declarationCount": 7,
+  "mostRecentDeclarationId": 14347,
   "parliamentary": null,
   "companies": [
     {
       "nif": "501559094",
       "displayName": "Faculdade de Ciências Sociais e Humanas - Universidade Nova",
-      "canonicalName": "UNL - Faculdade de Ciências e Tecnologia",
+      "canonicalName": "Universidade Nova de Lisboa - Reitoria",
       "links": [
+        {
+          "kind": "activity",
+          "declarationId": 14347,
+          "ongoing": true,
+          "declaredRole": "Professor Universitário",
+          "declaredStartDate": "2008-09-08T23:00:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "activity",
+          "declarationId": 14346,
+          "ongoing": true,
+          "declaredRole": "Professor Universitário",
+          "declaredStartDate": "2008-09-08T23:00:00Z",
+          "declarationYear": 2026
+        },
         {
           "kind": "activity",
           "declarationId": 14112,
@@ -85,15 +119,15 @@
       ],
       "tier": "C",
       "exposure": {
-        "contractCount": 323,
-        "totalValueEUR": 27466273.94,
-        "ajusteDiretoCount": 211,
-        "ajusteDiretoValueEUR": 10748312.89,
-        "distinctBuyers": 156,
+        "contractCount": 345,
+        "totalValueEUR": 28742848.52,
+        "ajusteDiretoCount": 217,
+        "ajusteDiretoValueEUR": 10873602.89,
+        "distinctBuyers": 164,
         "firstYear": 2014,
         "lastYear": 2026,
-        "duringLinkCount": 322,
-        "duringLinkValueEUR": 27464389.94,
+        "duringLinkCount": 343,
+        "duringLinkValueEUR": 28732647.38,
         "byYear": [
           [
             2014,
@@ -147,8 +181,8 @@
           ],
           [
             2024,
-            32,
-            1197849.17
+            33,
+            1395849.17
           ],
           [
             2025,
@@ -157,8 +191,8 @@
           ],
           [
             2026,
-            35,
-            5857637.44
+            56,
+            6936212.02
           ]
         ]
       }
@@ -168,6 +202,6 @@
   "totals": {
     "linkedCompanies": 1,
     "companiesWithContracts": 1,
-    "totalExposureEUR": 27466273.94
+    "totalExposureEUR": 28742848.52
   }
 }

@@ -1,0 +1,150 @@
+{
+  "schemaVersion": 1,
+  "nif": "512046573",
+  "canonicalName": "Centro Social e Cultural da Atalhada",
+  "declaredNames": [
+    "Centro Social e Cultural da Atalhada"
+  ],
+  "country": {
+    "name": "Portugal",
+    "code": "PRT"
+  },
+  "lifetime": {
+    "totalContracts": 3,
+    "supplierCount": 1,
+    "supplierTotalEUR": 1650,
+    "buyerCount": 2,
+    "buyerTotalEUR": 66789.23
+  },
+  "politicians": [
+    {
+      "holderId": 3165,
+      "name": "Cristina de Fátima Silva Calisto",
+      "tier": "B",
+      "kinds": [
+        "activity"
+      ],
+      "roles": [
+        "Presidente da Assembleia Geral"
+      ],
+      "ongoing": true,
+      "exposure": {
+        "contractCount": 1,
+        "totalValueEUR": 1650,
+        "ajusteDiretoCount": 1,
+        "ajusteDiretoValueEUR": 1650,
+        "distinctBuyers": 1,
+        "firstYear": 2018,
+        "lastYear": 2018,
+        "duringLinkCount": 0,
+        "duringLinkValueEUR": 0
+      }
+    }
+  ],
+  "activity": {
+    "perYear": [
+      {
+        "year": 2018,
+        "supplier": {
+          "count": 1,
+          "valueEUR": 1650
+        },
+        "buyer": {
+          "count": 1,
+          "valueEUR": 29299.94
+        },
+        "competitorCount": 0
+      },
+      {
+        "year": 2023,
+        "supplier": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "buyer": {
+          "count": 1,
+          "valueEUR": 37489.29
+        },
+        "competitorCount": 0
+      }
+    ],
+    "byProcedureType": {
+      "Ajuste Direto Regime Geral": {
+        "count": 1,
+        "valueEUR": 1650
+      }
+    },
+    "supplierTop": [
+      {
+        "id": 9996323,
+        "date": "2018-10-10",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 1650,
+        "otherPartyNif": "672002612",
+        "otherPartyName": "Escola Básica Integrada da Lagoa",
+        "object": "aquisição de bens alimentares para o bufete escolar para o ano letivo 2018/2019"
+      }
+    ],
+    "buyerTop": [
+      {
+        "id": 10269248,
+        "date": "2023-09-27",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 37489.29,
+        "otherPartyNif": "512022100",
+        "otherPartyName": "SOTERMÁQUINAS - Sociedade Terceirense Máquinas e Acessórios, S.A.",
+        "object": "Aquisição de viatura elétrica de passageiros de 9 lugares, para transporte de crianças."
+      },
+      {
+        "id": 4752601,
+        "date": "2018-05-17",
+        "procedureType": "Consulta Prévia",
+        "valueEUR": 29299.94,
+        "otherPartyNif": "512003688",
+        "otherPartyName": "CentrumAçor, Comércio de viaturas e máquinas, S.A.",
+        "object": "Aquisição de viatura de passageiros com 16 ou mais lugares para transporte de crianças e jovens, dos espaços escolares para os CATL´s do Cen"
+      }
+    ],
+    "competitorTop": [],
+    "supplierNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "buyerNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "amendments": {
+      "amendedContractCount": 0,
+      "amendmentDeltaEUR": 0
+    },
+    "discounts": {
+      "withAnuncioCount": 0,
+      "meanDiscountPct": null
+    },
+    "distinctBuyers": 1,
+    "distinctSuppliers": 2,
+    "topBuyers": [
+      {
+        "nif": "672002612",
+        "name": "Escola Básica Integrada da Lagoa",
+        "count": 1,
+        "valueEUR": 1650
+      }
+    ],
+    "topSuppliers": [
+      {
+        "nif": "512022100",
+        "name": "SOTERMÁQUINAS - Sociedade Terceirense Máquinas e Acessórios, S.A.",
+        "count": 1,
+        "valueEUR": 37489.29
+      },
+      {
+        "nif": "512003688",
+        "name": "CentrumAçor, Comércio de viaturas e máquinas, S.A.",
+        "count": 1,
+        "valueEUR": 29299.94
+      }
+    ]
+  }
+}

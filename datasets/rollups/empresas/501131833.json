@@ -7,14 +7,14 @@
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 7,
+    "totalContracts": 10,
     "supplierCount": 0,
     "supplierTotalEUR": 0,
-    "buyerCount": 7,
-    "buyerTotalEUR": 123907.8
+    "buyerCount": 10,
+    "buyerTotalEUR": 407547.8
   },
   "politicians": [
     {
@@ -69,11 +69,50 @@
           "valueEUR": 43151.8
         },
         "competitorCount": 0
+      },
+      {
+        "year": 2026,
+        "supplier": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "buyer": {
+          "count": 3,
+          "valueEUR": 283640
+        },
+        "competitorCount": 0
       }
     ],
     "byProcedureType": {},
     "supplierTop": [],
     "buyerTop": [
+      {
+        "id": 15676077,
+        "date": "2026-07-14",
+        "procedureType": "Consulta Prévia",
+        "valueEUR": 171720,
+        "otherPartyNif": "502064560",
+        "otherPartyName": "QUINTA DA ROSA - VINHOS, S.A.",
+        "object": "Cessão de exploração de estabelecimento comercial"
+      },
+      {
+        "id": 16075564,
+        "date": "2026-11-30",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 79500,
+        "otherPartyNif": "505729296",
+        "otherPartyName": "Pavimentações António Rodrigues da Silva & Filhos, Lda.",
+        "object": "Empreitada de reconversão e pavimentação - Campo de futebol em parque de estacionamento"
+      },
+      {
+        "id": 15882360,
+        "date": "2026-10-29",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 32420,
+        "otherPartyNif": "517116049",
+        "otherPartyName": "Hélder Santos Morgado Unipessoal Lda",
+        "object": "Empreitada de execução de guarda-corpos – Marginal do Pinhão"
+      },
       {
         "id": 11633774,
         "date": "2025-08-04",
@@ -156,9 +195,27 @@
       "meanDiscountPct": null
     },
     "distinctBuyers": 0,
-    "distinctSuppliers": 7,
+    "distinctSuppliers": 10,
     "topBuyers": [],
     "topSuppliers": [
+      {
+        "nif": "502064560",
+        "name": "QUINTA DA ROSA - VINHOS, S.A.",
+        "count": 1,
+        "valueEUR": 171720
+      },
+      {
+        "nif": "505729296",
+        "name": "Pavimentações António Rodrigues da Silva & Filhos, Lda.",
+        "count": 1,
+        "valueEUR": 79500
+      },
+      {
+        "nif": "517116049",
+        "name": "Hélder Santos Morgado Unipessoal Lda",
+        "count": 1,
+        "valueEUR": 32420
+      },
       {
         "nif": "500266743",
         "name": "SOINCA - SOCIEDADE INDUSTRIAL DE CUCUJÃES, S.A.",

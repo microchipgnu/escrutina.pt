@@ -19,6 +19,61 @@
   "parliamentary": null,
   "companies": [
     {
+      "nif": "515140384",
+      "displayName": "GestPub",
+      "canonicalName": "GESTPUB – GESTÃO PÚBLICA E CONSULTORIA AUTÁRQUICA, LIMITADA",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 10496,
+          "ongoing": false,
+          "declaredRole": "Consultora",
+          "declaredStartDate": "2024-04-30T23:00:00Z",
+          "declaredEndDate": "2025-10-29T00:00:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "C",
+      "exposure": {
+        "contractCount": 28,
+        "totalValueEUR": 692724,
+        "ajusteDiretoCount": 17,
+        "ajusteDiretoValueEUR": 308799,
+        "distinctBuyers": 20,
+        "firstYear": 2022,
+        "lastYear": 2026,
+        "duringLinkCount": 7,
+        "duringLinkValueEUR": 110099,
+        "byYear": [
+          [
+            2022,
+            1,
+            77000
+          ],
+          [
+            2023,
+            4,
+            92650
+          ],
+          [
+            2024,
+            5,
+            81300
+          ],
+          [
+            2025,
+            5,
+            82099
+          ],
+          [
+            2026,
+            13,
+            359675
+          ]
+        ]
+      }
+    },
+    {
       "nif": "505187531",
       "displayName": "Câmara Municipal de Cascais",
       "canonicalName": "Município de Cascais",
@@ -54,61 +109,6 @@
             2025,
             1,
             30000
-          ]
-        ]
-      }
-    },
-    {
-      "nif": "515140384",
-      "displayName": "GestPub",
-      "canonicalName": "GestPub - Gestão Pública e Consultoria Autárquica",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 10496,
-          "ongoing": false,
-          "declaredRole": "Consultora",
-          "declaredStartDate": "2024-04-30T23:00:00Z",
-          "declaredEndDate": "2025-10-29T00:00:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "C",
-      "exposure": {
-        "contractCount": 22,
-        "totalValueEUR": 531224,
-        "ajusteDiretoCount": 12,
-        "ajusteDiretoValueEUR": 178299,
-        "distinctBuyers": 16,
-        "firstYear": 2022,
-        "lastYear": 2026,
-        "duringLinkCount": 7,
-        "duringLinkValueEUR": 110099,
-        "byYear": [
-          [
-            2022,
-            1,
-            77000
-          ],
-          [
-            2023,
-            4,
-            92650
-          ],
-          [
-            2024,
-            5,
-            81300
-          ],
-          [
-            2025,
-            5,
-            82099
-          ],
-          [
-            2026,
-            7,
-            198175
           ]
         ]
       }
@@ -209,6 +209,6 @@
   "totals": {
     "linkedCompanies": 6,
     "companiesWithContracts": 3,
-    "totalExposureEUR": 1134663
+    "totalExposureEUR": 1296163
   }
 }

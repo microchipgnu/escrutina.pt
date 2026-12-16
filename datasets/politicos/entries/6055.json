@@ -2,9 +2,21 @@
   "schemaVersion": 1,
   "holderId": 6055,
   "name": "Ana Elisabete Laborda Oliveira",
-  "nif": "238037010",
+  "nif": null,
   "oppositionKeys": [],
   "declarations": [
+    {
+      "declarationId": 14503,
+      "natureType": 2,
+      "natureTypeLabel": "Substituição",
+      "year": 2026,
+      "startDate": "2025-06-02T23:00:00.000Z",
+      "endDate": null,
+      "entity": "Assembleia da República - XVII Legislatura",
+      "board": "Assembleia da República",
+      "role": "Deputado",
+      "deliveryDate": "2026-08-03T14:56:18.457Z"
+    },
     {
       "declarationId": 12889,
       "natureType": 2,
@@ -54,8 +66,147 @@
       "deliveryDate": "2024-05-27T22:40:16.640Z"
     }
   ],
-  "mostRecentDeclarationId": 12889,
+  "mostRecentDeclarationId": 14503,
   "content": [
+    {
+      "declarationId": 14503,
+      "fields": [
+        {
+          "uuid": "b8de313d-cc0d-445d-b211-368794d7a2df",
+          "label": "Exercício de funções em regime de exclusividade",
+          "type": "RadioBtn",
+          "value": "1"
+        },
+        {
+          "uuid": "54854c64-5845-40bb-a536-8c03da55420a",
+          "label": "Sexo",
+          "type": "RadioBtn",
+          "value": "F"
+        },
+        {
+          "uuid": "a5bf96eb-8af0-4c05-bb76-a15f57f8490d",
+          "label": "Naturalidade",
+          "type": "Text",
+          "value": "Buarcos"
+        },
+        {
+          "uuid": "25fa81a1-70d2-4fca-8292-4717ba2e8cdb",
+          "label": "Data nascimento",
+          "type": "DatePicker",
+          "value": "1984-04-10T00:00:00"
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826211",
+          "label": "Estado Civil",
+          "type": "Multiselect",
+          "value": 5
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826213",
+          "label": "Nome do cônjuge ou unido/a de facto",
+          "type": "Text",
+          "value": "Tiago Patricio Cadima Jorge"
+        },
+        {
+          "uuid": "2b75bfd8-392e-49d7-866f-1353a5e765c3",
+          "label": "Concelho",
+          "type": "Text",
+          "value": "Figueira da Foz"
+        }
+      ],
+      "lists": [
+        {
+          "templateUuid": "70fdd906-58d5-4682-967d-90ae90805436",
+          "rowIndex": 0,
+          "cells": {
+            "col4": 0.1,
+            "col17": null,
+            "col18": null,
+            "col19": null
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 0,
+          "cells": {
+            "col1": "Membro do Conselho Geral",
+            "col2": "Ass. Humanitária dos Bombeiros Voluntários Fig.Foz",
+            "col3": "Social",
+            "col4": "Figueira da Foz",
+            "col5": "0",
+            "col6": "2021-01-01T00:00:00Z",
+            "col7": null,
+            "col8": "false",
+            "col9": "501090797"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 1,
+          "cells": {
+            "col1": "Consultora",
+            "col2": "Município da Figueira da Foz",
+            "col3": "Câmara Municipal da Figueira da Foz",
+            "col4": "Figueira da Foz",
+            "col5": "1",
+            "col6": "2022-11-15T00:00:00Z",
+            "col7": "2023-05-14T23:00:00Z",
+            "col8": null,
+            "col9": "501305580"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 2,
+          "cells": {
+            "col1": "Assistente de direcção",
+            "col2": "Relâmpago Azul, Lda.",
+            "col3": "Hotelaria e Restauração",
+            "col4": "Praia da Tocha",
+            "col5": "1",
+            "col6": "2022-11-15T00:00:00Z",
+            "col7": "2023-06-29T23:00:00Z",
+            "col8": null,
+            "col9": "509869076"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 3,
+          "cells": {
+            "col1": "Recepcionista",
+            "col2": "Federação de Campismo e Montanhismo de Portugal",
+            "col3": "Turismo",
+            "col4": "Lisboa",
+            "col5": "1",
+            "col6": "2023-05-07T23:00:00Z",
+            "col7": "2024-03-31T23:00:00Z",
+            "col8": null,
+            "col9": "500110360"
+          }
+        },
+        {
+          "templateUuid": "9b58c917-b14c-4eed-9b3c-40c3d99d45da",
+          "rowIndex": 0,
+          "cells": {
+            "col1": "Relâmpago Azul, Lda",
+            "col2": "Hotelaria e Restauração",
+            "col3": "Praia da Tocha",
+            "col4": 10000,
+            "col5": 0.1,
+            "col6": 2,
+            "col7": "509869076",
+            "col8": 4
+          }
+        }
+      ],
+      "hiddenByReason": {
+        "0": 250,
+        "1": 119,
+        "4": 11,
+        "5": 1
+      }
+    },
     {
       "declarationId": 12889,
       "fields": [
@@ -568,7 +719,7 @@
   "provenance": {
     "sourceId": "entidade_transparencia",
     "sourceUrl": "https://entidadetransparencia.pt/titularidades/holder-6055/declaracoes",
-    "fetchedAt": "2026-04-22T16:29:27.605Z",
+    "fetchedAt": "2026-12-16T15:46:10.032Z",
     "extractorVersion": "ept-declarations@0.2.0"
   }
 }

@@ -1,11 +1,21 @@
 {
   "schemaVersion": 1,
   "nif": "501183671",
-  "canonicalName": null,
+  "canonicalName": "SOCIEDADE PORTUGUESA DE MATERIAIS",
   "declaredNames": [
     "SOC PORTUGUESA DE MATERIAIS"
   ],
-  "lifetime": null,
+  "country": {
+    "name": "Portugal",
+    "code": "PRT"
+  },
+  "lifetime": {
+    "totalContracts": 1,
+    "supplierCount": 1,
+    "supplierTotalEUR": 850,
+    "buyerCount": 0,
+    "buyerTotalEUR": 0
+  },
   "politicians": [
     {
       "holderId": 6167,
@@ -18,13 +28,50 @@
         "Gestão de projetos"
       ],
       "ongoing": false,
-      "exposure": null
+      "exposure": {
+        "contractCount": 1,
+        "totalValueEUR": 850,
+        "ajusteDiretoCount": 0,
+        "ajusteDiretoValueEUR": 0,
+        "distinctBuyers": 1,
+        "firstYear": null,
+        "lastYear": null,
+        "duringLinkCount": 0,
+        "duringLinkValueEUR": 0
+      }
     }
   ],
   "activity": {
-    "perYear": [],
-    "byProcedureType": {},
-    "supplierTop": [],
+    "perYear": [
+      {
+        "year": 2026,
+        "supplier": {
+          "count": 1,
+          "valueEUR": 850
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
+      }
+    ],
+    "byProcedureType": {
+      "Ajuste direto simplificado ao abrigo da Lei n.º 30/2021, de 21.05": {
+        "count": 1,
+        "valueEUR": 850
+      }
+    },
+    "supplierTop": [
+      {
+        "id": 15540325,
+        "procedureType": "Ajuste direto simplificado ao abrigo da Lei n.º 30/2021, de 21.05",
+        "valueEUR": 850,
+        "otherPartyNif": "508424780",
+        "otherPartyName": "Laboratório Nacional de Energia e Geologia, IP",
+        "object": "Inscrição de Maria Alexandra Esteves na conferência \"Sol-Gel 2026 International Conference,  no âmbito da divulgação científica dos trabalho"
+      }
+    ],
     "buyerTop": [],
     "competitorTop": [],
     "supplierNotShown": {
@@ -43,9 +90,16 @@
       "withAnuncioCount": 0,
       "meanDiscountPct": null
     },
-    "distinctBuyers": 0,
+    "distinctBuyers": 1,
     "distinctSuppliers": 0,
-    "topBuyers": [],
+    "topBuyers": [
+      {
+        "nif": "508424780",
+        "name": "Laboratório Nacional de Energia e Geologia, IP",
+        "count": 1,
+        "valueEUR": 850
+      }
+    ],
     "topSuppliers": []
   }
 }

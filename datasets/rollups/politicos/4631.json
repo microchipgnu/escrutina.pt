@@ -66,6 +66,45 @@
       }
     },
     {
+      "nif": "510834108",
+      "displayName": "FREGUESIA NEVOGILDE",
+      "canonicalName": "União das Freguesias de Aldoar, Foz do Douro e Nevogilde",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 10119,
+          "ongoing": true,
+          "declaredRole": "PRESIDENTE JUNTA DE FREGUESIA",
+          "declaredStartDate": "2021-10-19T23:00:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "B",
+      "exposure": {
+        "contractCount": 2,
+        "totalValueEUR": 10500,
+        "ajusteDiretoCount": 0,
+        "ajusteDiretoValueEUR": 0,
+        "distinctBuyers": 1,
+        "firstYear": 2025,
+        "lastYear": 2026,
+        "duringLinkCount": 2,
+        "duringLinkValueEUR": 10500,
+        "byYear": [
+          [
+            2025,
+            1,
+            5000
+          ],
+          [
+            2026,
+            1,
+            5500
+          ]
+        ]
+      }
+    },
+    {
       "nif": "505279460",
       "displayName": "MUNICIPIO LOUSADA",
       "canonicalName": "Município de Lousada",
@@ -80,23 +119,6 @@
         }
       ],
       "tier": "C",
-      "exposure": null
-    },
-    {
-      "nif": "510834108",
-      "displayName": "FREGUESIA NEVOGILDE",
-      "canonicalName": "Freguesia de Aldoar Foz do Douro e Nevogilde",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 10119,
-          "ongoing": true,
-          "declaredRole": "PRESIDENTE JUNTA DE FREGUESIA",
-          "declaredStartDate": "2021-10-19T23:00:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "B",
       "exposure": null
     },
     {
@@ -127,7 +149,7 @@
   "selfContracting": null,
   "totals": {
     "linkedCompanies": 4,
-    "companiesWithContracts": 1,
-    "totalExposureEUR": 80864.38
+    "companiesWithContracts": 2,
+    "totalExposureEUR": 91364.38
   }
 }

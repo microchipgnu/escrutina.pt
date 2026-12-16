@@ -8,12 +8,12 @@
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 40,
-    "supplierCount": 40,
-    "supplierTotalEUR": 2987991.82,
+    "totalContracts": 41,
+    "supplierCount": 41,
+    "supplierTotalEUR": 2989668.08,
     "buyerCount": 0,
     "buyerTotalEUR": 0
   },
@@ -30,13 +30,13 @@
       ],
       "ongoing": false,
       "exposure": {
-        "contractCount": 22,
-        "totalValueEUR": 2099439.3,
-        "ajusteDiretoCount": 21,
-        "ajusteDiretoValueEUR": 1426039.3,
+        "contractCount": 23,
+        "totalValueEUR": 2101115.56,
+        "ajusteDiretoCount": 22,
+        "ajusteDiretoValueEUR": 1427715.56,
         "distinctBuyers": 2,
         "firstYear": 2012,
-        "lastYear": 2025,
+        "lastYear": 2026,
         "duringLinkCount": 1,
         "duringLinkValueEUR": 162601.6
       }
@@ -53,13 +53,13 @@
       ],
       "ongoing": false,
       "exposure": {
-        "contractCount": 22,
-        "totalValueEUR": 2099439.3,
-        "ajusteDiretoCount": 21,
-        "ajusteDiretoValueEUR": 1426039.3,
+        "contractCount": 23,
+        "totalValueEUR": 2101115.56,
+        "ajusteDiretoCount": 22,
+        "ajusteDiretoValueEUR": 1427715.56,
         "distinctBuyers": 2,
         "firstYear": 2012,
-        "lastYear": 2025,
+        "lastYear": 2026,
         "duringLinkCount": 5,
         "duringLinkValueEUR": 239051.02
       }
@@ -76,13 +76,13 @@
       ],
       "ongoing": false,
       "exposure": {
-        "contractCount": 22,
-        "totalValueEUR": 2099439.3,
-        "ajusteDiretoCount": 21,
-        "ajusteDiretoValueEUR": 1426039.3,
+        "contractCount": 23,
+        "totalValueEUR": 2101115.56,
+        "ajusteDiretoCount": 22,
+        "ajusteDiretoValueEUR": 1427715.56,
         "distinctBuyers": 2,
         "firstYear": 2012,
-        "lastYear": 2025,
+        "lastYear": 2026,
         "duringLinkCount": 5,
         "duringLinkValueEUR": 1050975.12
       }
@@ -221,12 +221,24 @@
           "valueEUR": 0
         },
         "competitorCount": 0
+      },
+      {
+        "year": 2026,
+        "supplier": {
+          "count": 1,
+          "valueEUR": 1676.26
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
       }
     ],
     "byProcedureType": {
       "Ajuste Direto Regime Geral": {
-        "count": 21,
-        "valueEUR": 1426039.3
+        "count": 22,
+        "valueEUR": 1427715.56
       },
       "Concurso público": {
         "count": 1,
@@ -413,7 +425,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 8633,
         "otherPartyNif": "600021610",
-        "otherPartyName": "Estado Maior do Exército",
+        "otherPartyName": "Estado-Maior do Exército",
         "object": "B0210-2014_Manutenção corretiva do simulador PANDUR"
       },
       {
@@ -433,6 +445,15 @@
         "otherPartyNif": "600010686",
         "otherPartyName": "Estado Maior da Força Aérea",
         "object": "Suporte ao Simulador SEPS"
+      },
+      {
+        "id": 15704175,
+        "date": "2026-09-29",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 1676.26,
+        "otherPartyNif": "600010686",
+        "otherPartyName": "Estado Maior da Força Aérea",
+        "object": "REP_PROJETOR_SIMULADOR_SEPSI"
       }
     ],
     "buyerTop": [],
@@ -468,12 +489,12 @@
       {
         "nif": "600010686",
         "name": "Estado Maior da Força Aérea",
-        "count": 19,
-        "valueEUR": 1330506.3
+        "count": 20,
+        "valueEUR": 1332182.56
       },
       {
         "nif": "600021610",
-        "name": "Estado Maior do Exército",
+        "name": "Estado-Maior do Exército",
         "count": 3,
         "valueEUR": 768933
       }

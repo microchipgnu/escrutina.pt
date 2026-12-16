@@ -1,9 +1,18 @@
 {
   "schemaVersion": 1,
   "holderId": 5013,
-  "name": "Ana Maria Pereira Abrunhosa Trigueiros de Aragão",
+  "name": "Ana Maria Pereira Abrunhosa",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-5013/declaracoes",
   "offices": [
+    {
+      "role": "Presidente da Câmara Municipal",
+      "entity": "Câmara Municipal de Coimbra",
+      "board": "Câmara Municipal",
+      "startDate": "2025-12-04T18:10:00.000Z",
+      "endDate": null,
+      "natureTypeLabel": "Inicial",
+      "year": 2026
+    },
     {
       "role": "Deputado",
       "entity": "Assembleia da República",
@@ -32,13 +41,31 @@
       "year": 2024
     }
   ],
-  "declarationCount": 3,
-  "mostRecentDeclarationId": 327,
+  "declarationCount": 4,
+  "mostRecentDeclarationId": 14962,
   "parliamentary": null,
-  "companies": [],
+  "companies": [
+    {
+      "nif": "186230850",
+      "displayName": "Assembleia da República",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 14962,
+          "ongoing": false,
+          "declaredRole": "Deputada",
+          "declaredStartDate": "2024-04-01T23:00:00Z",
+          "declaredEndDate": "2025-03-19T00:00:00Z",
+          "declarationYear": 2026
+        }
+      ],
+      "tier": "C",
+      "exposure": null
+    }
+  ],
   "selfContracting": null,
   "totals": {
-    "linkedCompanies": 0,
+    "linkedCompanies": 1,
     "companiesWithContracts": 0,
     "totalExposureEUR": 0
   }

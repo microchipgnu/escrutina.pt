@@ -7,12 +7,12 @@
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 1,
-    "supplierCount": 1,
-    "supplierTotalEUR": 15000,
+    "totalContracts": 2,
+    "supplierCount": 2,
+    "supplierTotalEUR": 58200,
     "buyerCount": 0,
     "buyerTotalEUR": 0
   },
@@ -28,13 +28,52 @@
         "Ajudas de custo"
       ],
       "ongoing": false,
-      "exposure": null
+      "exposure": {
+        "contractCount": 1,
+        "totalValueEUR": 43200,
+        "ajusteDiretoCount": 0,
+        "ajusteDiretoValueEUR": 0,
+        "distinctBuyers": 1,
+        "firstYear": 2026,
+        "lastYear": 2026,
+        "duringLinkCount": 0,
+        "duringLinkValueEUR": 0
+      }
     }
   ],
   "activity": {
-    "perYear": [],
-    "byProcedureType": {},
-    "supplierTop": [],
+    "perYear": [
+      {
+        "year": 2026,
+        "supplier": {
+          "count": 1,
+          "valueEUR": 43200
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
+      }
+    ],
+    "byProcedureType": {
+      "Concurso público": {
+        "count": 1,
+        "valueEUR": 43200
+      }
+    },
+    "supplierTop": [
+      {
+        "id": 15758752,
+        "date": "2026-09-02",
+        "procedureType": "Concurso público",
+        "valueEUR": 43200,
+        "discountPct": -0.0286,
+        "otherPartyNif": "506741400",
+        "otherPartyName": "Município de Póvoa de Varzim",
+        "object": "Concessão de serviço público da gestão, exploração e manutenção da residência de estudantes da Póvoa de Varzim"
+      }
+    ],
     "buyerTop": [],
     "competitorTop": [],
     "supplierNotShown": {
@@ -50,12 +89,28 @@
       "amendmentDeltaEUR": 0
     },
     "discounts": {
-      "withAnuncioCount": 0,
-      "meanDiscountPct": null
+      "withAnuncioCount": 1,
+      "meanDiscountPct": -0.0286,
+      "histogram": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
     },
-    "distinctBuyers": 0,
+    "distinctBuyers": 1,
     "distinctSuppliers": 0,
-    "topBuyers": [],
+    "topBuyers": [
+      {
+        "nif": "506741400",
+        "name": "Município de Póvoa de Varzim",
+        "count": 1,
+        "valueEUR": 43200
+      }
+    ],
     "topSuppliers": []
   }
 }

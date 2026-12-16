@@ -7,14 +7,14 @@
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 5,
+    "totalContracts": 8,
     "supplierCount": 0,
     "supplierTotalEUR": 0,
-    "buyerCount": 5,
-    "buyerTotalEUR": 142578
+    "buyerCount": 8,
+    "buyerTotalEUR": 181928
   },
   "politicians": [
     {
@@ -68,6 +68,18 @@
           "valueEUR": 19425
         },
         "competitorCount": 0
+      },
+      {
+        "year": 2026,
+        "supplier": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "buyer": {
+          "count": 3,
+          "valueEUR": 39350
+        },
+        "competitorCount": 0
       }
     ],
     "byProcedureType": {},
@@ -101,6 +113,15 @@
         "object": "CONSTRUÇÃO DE 16 SEPULTURAS DUPLAS DE CONSUMPÇÃO AERÓBIA NO CEMITÉRIO DE FERRAGUDO ( ZONA 2 )"
       },
       {
+        "id": 15665311,
+        "date": "2026-09-22",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 19500,
+        "otherPartyNif": "509941540",
+        "otherPartyName": "L2 - INVESTIMENTOS &  CONSTRUÇÃO, LDA.",
+        "object": "Prestação de serviços de reparações pontuais, nivelamento, pavimentação e consolidação de caminhos de circulação e áreas de parques, compree"
+      },
+      {
         "id": 11941389,
         "date": "2025-08-01",
         "procedureType": "Ajuste Direto Regime Geral",
@@ -110,6 +131,15 @@
         "object": "“Siadap, Contratação Publica, Formação e Consultoria Contabilistica” - Serviços \n1\tFormação inicial e continua da plataforma FreCloud; \n2\tDi"
       },
       {
+        "id": 15811845,
+        "date": "2026-09-08",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 15200,
+        "otherPartyNif": "509898670",
+        "otherPartyName": "Ritmo Jovem, Sons, Ldª",
+        "object": "Prestação de serviços e fornecimento de equipamento audiovisual para apoio aos eventos promovidos e dinamizados pela Freguesia de Ferragudo,"
+      },
+      {
         "id": 1397660,
         "date": "2014-12-02",
         "procedureType": "Ajuste Direto Regime Geral",
@@ -117,6 +147,15 @@
         "otherPartyNif": "503736902",
         "otherPartyName": "JARDIPINA  Manutenção",
         "object": "Construção da horta urbana de Ferragudo"
+      },
+      {
+        "id": 15808999,
+        "date": "2026-09-07",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 4650,
+        "otherPartyNif": "516856693",
+        "otherPartyName": "G Gorgulho",
+        "object": "Prestação de serviços de renovação, reparação, tratamento e acabamento de estruturas de madeira, no âmbito da melhoria e manutenção das aces"
       }
     ],
     "competitorTop": [],
@@ -137,7 +176,7 @@
       "meanDiscountPct": null
     },
     "distinctBuyers": 0,
-    "distinctSuppliers": 5,
+    "distinctSuppliers": 8,
     "topBuyers": [],
     "topSuppliers": [
       {
@@ -159,16 +198,34 @@
         "valueEUR": 21595
       },
       {
+        "nif": "509941540",
+        "name": "L2 - INVESTIMENTOS &  CONSTRUÇÃO, LDA.",
+        "count": 1,
+        "valueEUR": 19500
+      },
+      {
         "nif": "502801824",
         "name": "GLOBALSOFT - CLOUD BUSINESS AND SOFTWARE CONSULTING, LDA",
         "count": 1,
         "valueEUR": 19425
       },
       {
+        "nif": "509898670",
+        "name": "Ritmo Jovem, Sons, Ldª",
+        "count": 1,
+        "valueEUR": 15200
+      },
+      {
         "nif": "503736902",
         "name": "JARDIPINA  Manutenção",
         "count": 1,
         "valueEUR": 14050
+      },
+      {
+        "nif": "516856693",
+        "name": "G Gorgulho",
+        "count": 1,
+        "valueEUR": 4650
       }
     ]
   }

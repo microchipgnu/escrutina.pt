@@ -5,6 +5,15 @@
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-970/declaracoes",
   "offices": [
     {
+      "role": "Secretário Nacional",
+      "entity": "Partido Socialista",
+      "board": "Secretariado Nacional",
+      "startDate": "2026-04-19T13:36:00.000Z",
+      "endDate": null,
+      "natureTypeLabel": "Substituição",
+      "year": 2026
+    },
+    {
       "role": "Presidente da Câmara Municipal",
       "entity": "Câmara Municipal de Matosinhos",
       "board": "Câmara Municipal",
@@ -14,8 +23,8 @@
       "year": 2025
     }
   ],
-  "declarationCount": 1,
-  "mostRecentDeclarationId": 8204,
+  "declarationCount": 2,
+  "mostRecentDeclarationId": 14271,
   "parliamentary": null,
   "companies": [
     {
@@ -23,6 +32,14 @@
       "displayName": "Matosinhos Sport",
       "canonicalName": "MS - Matosinhos Sport - Empresa Municipal de Gestão e Equipamentos Desportivos e de Lazer, EM",
       "links": [
+        {
+          "kind": "activity",
+          "declarationId": 14271,
+          "ongoing": true,
+          "declaredRole": "Presidente Conselho Administração",
+          "declaredStartDate": "2025-11-03T11:16:00Z",
+          "declarationYear": 2026
+        },
         {
           "kind": "activity",
           "declarationId": 8204,
@@ -89,6 +106,14 @@
       "links": [
         {
           "kind": "activity",
+          "declarationId": 14271,
+          "ongoing": true,
+          "declaredRole": "Membro Assembleia Intermunicipal",
+          "declaredStartDate": "2017-11-27T11:19:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "activity",
           "declarationId": 8204,
           "ongoing": true,
           "declaredRole": "Membro Assembleia Intermunicipal",
@@ -133,6 +158,14 @@
       "links": [
         {
           "kind": "activity",
+          "declarationId": 14271,
+          "ongoing": true,
+          "declaredRole": "Vogal Não Executiva",
+          "declaredStartDate": "2025-10-01T10:18:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "activity",
           "declarationId": 8204,
           "ongoing": true,
           "declaredRole": "Vogal Não Executiva",
@@ -161,10 +194,34 @@
       }
     },
     {
+      "nif": "501312188",
+      "displayName": "Partido Socialista",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 14271,
+          "ongoing": true,
+          "declaredRole": "Membro do Secretariado Nacional",
+          "declaredStartDate": "2026-04-19T14:50:00Z",
+          "declarationYear": 2026
+        }
+      ],
+      "tier": "C",
+      "exposure": null
+    },
+    {
       "nif": "502823305",
       "displayName": "AMP",
       "canonicalName": "Área Metropolitana do Porto",
       "links": [
+        {
+          "kind": "activity",
+          "declarationId": 14271,
+          "ongoing": true,
+          "declaredRole": "Membro Conselho Metropolitano",
+          "declaredStartDate": "2025-11-17T11:20:00Z",
+          "declarationYear": 2026
+        },
         {
           "kind": "activity",
           "declarationId": 8204,
@@ -180,7 +237,7 @@
   ],
   "selfContracting": null,
   "totals": {
-    "linkedCompanies": 4,
+    "linkedCompanies": 5,
     "companiesWithContracts": 3,
     "totalExposureEUR": 4084428.16
   }

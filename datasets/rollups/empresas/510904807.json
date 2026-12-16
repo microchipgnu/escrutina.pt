@@ -1,0 +1,138 @@
+{
+  "schemaVersion": 1,
+  "nif": "510904807",
+  "canonicalName": "TangerineCloud - Consultoria de Gestão, Lda.",
+  "declaredNames": [
+    "TangerineCloud",
+    "TangerineCloud Consultoes de Gestão Lda"
+  ],
+  "country": {
+    "name": "Portugal",
+    "code": "PRT"
+  },
+  "lifetime": {
+    "totalContracts": 1,
+    "supplierCount": 1,
+    "supplierTotalEUR": 18900,
+    "buyerCount": 0,
+    "buyerTotalEUR": 0
+  },
+  "politicians": [
+    {
+      "holderId": 12337,
+      "name": "Jorge Gustavo Paupério Ribeirinho Machado",
+      "tier": "C",
+      "kinds": [
+        "activity"
+      ],
+      "roles": [
+        "Consultor"
+      ],
+      "ongoing": false,
+      "exposure": {
+        "contractCount": 1,
+        "totalValueEUR": 18900,
+        "ajusteDiretoCount": 1,
+        "ajusteDiretoValueEUR": 18900,
+        "distinctBuyers": 1,
+        "firstYear": 2023,
+        "lastYear": 2023,
+        "duringLinkCount": 1,
+        "duringLinkValueEUR": 18900
+      }
+    }
+  ],
+  "activity": {
+    "perYear": [
+      {
+        "year": 2021,
+        "supplier": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 2
+      },
+      {
+        "year": 2023,
+        "supplier": {
+          "count": 1,
+          "valueEUR": 18900
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
+      }
+    ],
+    "byProcedureType": {
+      "Ajuste Direto Regime Geral": {
+        "count": 1,
+        "valueEUR": 18900
+      }
+    },
+    "supplierTop": [
+      {
+        "id": 10234604,
+        "date": "2023-09-11",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 18900,
+        "otherPartyNif": "501460888",
+        "otherPartyName": "Instituto da Habitação e da Reabilitação Urbana, IP",
+        "object": "Serviços de Apoio Técnico ao IFRRU 2020, para avaliação da execução, no âmbito dos acordos de financiamento celebrados com as Entidades Gest"
+      }
+    ],
+    "buyerTop": [],
+    "competitorTop": [
+      {
+        "id": 7680667,
+        "date": "2021-04-26",
+        "procedureType": "Consulta Prévia",
+        "valueEUR": 44050,
+        "otherPartyNif": "507718666",
+        "otherPartyName": "Águas e Energia do Porto E.M",
+        "object": "CNS 32/20 Projeto Pessoas, Cultura e Organização – Fase II"
+      },
+      {
+        "id": 8646459,
+        "date": "2021-12-15",
+        "procedureType": "Consulta Prévia",
+        "valueEUR": 17181,
+        "otherPartyNif": "507718666",
+        "otherPartyName": "Águas e Energia do Porto E.M",
+        "object": "CNS 44/21 Sistema D2C – Gestão das Consequências"
+      }
+    ],
+    "supplierNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "buyerNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "amendments": {
+      "amendedContractCount": 0,
+      "amendmentDeltaEUR": 0
+    },
+    "discounts": {
+      "withAnuncioCount": 0,
+      "meanDiscountPct": null
+    },
+    "distinctBuyers": 1,
+    "distinctSuppliers": 0,
+    "topBuyers": [
+      {
+        "nif": "501460888",
+        "name": "Instituto da Habitação e da Reabilitação Urbana, IP",
+        "count": 1,
+        "valueEUR": 18900
+      }
+    ],
+    "topSuppliers": []
+  }
+}

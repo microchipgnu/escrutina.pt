@@ -7,14 +7,14 @@
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 1,
+    "totalContracts": 2,
     "supplierCount": 0,
     "supplierTotalEUR": 0,
-    "buyerCount": 1,
-    "buyerTotalEUR": 29781
+    "buyerCount": 2,
+    "buyerTotalEUR": 49681
   },
   "politicians": [
     {
@@ -44,6 +44,18 @@
           "valueEUR": 29781
         },
         "competitorCount": 0
+      },
+      {
+        "year": 2026,
+        "supplier": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "buyer": {
+          "count": 1,
+          "valueEUR": 19900
+        },
+        "competitorCount": 0
       }
     ],
     "byProcedureType": {},
@@ -57,6 +69,15 @@
         "otherPartyNif": "516287338",
         "otherPartyName": "Custódio Pereira Areias Tender, S.A.",
         "object": "Pavimentação de arruamentos na freguesia de Vassal"
+      },
+      {
+        "id": 15496773,
+        "date": "2026-08-06",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 19900,
+        "otherPartyNif": "517219603",
+        "otherPartyName": "CARDOSOCONCEPT, Sociedade Unipessoal, Lda.",
+        "object": "Aquisição de viatura ligeira de mercadorias"
       }
     ],
     "competitorTop": [],
@@ -77,7 +98,7 @@
       "meanDiscountPct": null
     },
     "distinctBuyers": 0,
-    "distinctSuppliers": 1,
+    "distinctSuppliers": 2,
     "topBuyers": [],
     "topSuppliers": [
       {
@@ -85,6 +106,12 @@
         "name": "Custódio Pereira Areias Tender, S.A.",
         "count": 1,
         "valueEUR": 29781
+      },
+      {
+        "nif": "517219603",
+        "name": "CARDOSOCONCEPT, Sociedade Unipessoal, Lda.",
+        "count": 1,
+        "valueEUR": 19900
       }
     ]
   }

@@ -9,14 +9,14 @@
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 2987,
+    "totalContracts": 3148,
     "supplierCount": 5,
     "supplierTotalEUR": 43508.2,
-    "buyerCount": 2982,
-    "buyerTotalEUR": 147944436.03
+    "buyerCount": 3143,
+    "buyerTotalEUR": 154535523.89
   },
   "politicians": [
     {
@@ -31,6 +31,29 @@
         "Senha de presença"
       ],
       "ongoing": true,
+      "exposure": {
+        "contractCount": 5,
+        "totalValueEUR": 43508.2,
+        "ajusteDiretoCount": 5,
+        "ajusteDiretoValueEUR": 43508.2,
+        "distinctBuyers": 1,
+        "firstYear": 2013,
+        "lastYear": 2016,
+        "duringLinkCount": 0,
+        "duringLinkValueEUR": 0
+      }
+    },
+    {
+      "holderId": 3058,
+      "name": "Fabrício António de Sousa Pereira",
+      "tier": "C",
+      "kinds": [
+        "support"
+      ],
+      "roles": [
+        "1351,24 euros com 80 euros de descontos"
+      ],
+      "ongoing": false,
       "exposure": {
         "contractCount": 5,
         "totalValueEUR": 43508.2,
@@ -244,8 +267,8 @@
           "valueEUR": 0
         },
         "buyer": {
-          "count": 145,
-          "valueEUR": 6723780.37
+          "count": 275,
+          "valueEUR": 12111953.62
         },
         "competitorCount": 0
       }
@@ -290,7 +313,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 4621.97,
         "otherPartyNif": "503148776",
-        "otherPartyName": "Administração Regional de Saúde de Lisboa e Vale do Tejo, I.P.",
+        "otherPartyName": "Administração Regional de Saúde de Lisboa e Vale do Tejo, I. P.",
         "object": "Fornecimento de água para o ACES Arco Ribeirinho - ano de 2013."
       },
       {
@@ -299,7 +322,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 4098.08,
         "otherPartyNif": "503148776",
-        "otherPartyName": "Administração Regional de Saúde de Lisboa e Vale do Tejo, I.P.",
+        "otherPartyName": "Administração Regional de Saúde de Lisboa e Vale do Tejo, I. P.",
         "object": "Fornecimento de Águas para o ano de 2013 - ACES Arco Ribeirinho"
       }
     ],
@@ -369,7 +392,7 @@
         "date": "2025-12-29",
         "procedureType": "Ao abrigo de acordo-quadro (art.º 258.º)",
         "valueEUR": 2160000,
-        "valueAmendedEUR": 2178333.25,
+        "valueAmendedEUR": 2184265.49,
         "otherPartyNif": "503504564",
         "otherPartyName": "EDP COMERCIAL – COMERCIALIZAÇÃO DE ENERGIA, S.A.",
         "object": "Aquisição de Energia Elétrica para Abastecimento das Instalações Municipais, ao abrigo do Acordo Quadro para Fornecimento de Energia em Regi"
@@ -437,7 +460,7 @@
         "date": "2025-03-10",
         "procedureType": "Concurso público",
         "valueEUR": 1270298.69,
-        "valueAmendedEUR": 1365544.3,
+        "valueAmendedEUR": 1287216.44,
         "discountPct": 0.2326,
         "otherPartyNif": "501461396",
         "otherPartyName": "Protecnil - Sociedade Tecnica de Construções, SA",
@@ -522,6 +545,16 @@
         "object": "Programa Municipal de Repavimentações"
       },
       {
+        "id": 15737981,
+        "date": "2026-08-31",
+        "procedureType": "Concurso público",
+        "valueEUR": 811278.77,
+        "discountPct": 0.1509,
+        "otherPartyNif": "501705856",
+        "otherPartyName": "MANUEL DA GRAÇA PEIXITO, LDA",
+        "object": "Requalificação do Eixo Urbano entre a Travessa do Mercado e a Estação Ferroviária de Alhos Vedros"
+      },
+      {
         "id": 9528315,
         "date": "2022-10-25",
         "procedureType": "Concurso público",
@@ -598,6 +631,7 @@
         "date": "2025-08-22",
         "procedureType": "Concurso público",
         "valueEUR": 662269.32,
+        "valueAmendedEUR": 679196.22,
         "discountPct": 0.0539,
         "otherPartyNif": "500243719",
         "otherPartyName": "Securitas - Serviços e Tecnologia de Segurança, SA",
@@ -658,6 +692,7 @@
         "date": "2026-05-08",
         "procedureType": "Concurso público",
         "valueEUR": 553712.72,
+        "valueAmendedEUR": 599851.53,
         "discountPct": 0.258,
         "otherPartyNif": "503847933",
         "otherPartyName": "Topbet-Trabalhos de Obras Publicas e Pavimentos Betuminosos S.A.",
@@ -726,6 +761,8 @@
         "date": "2022-11-22",
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 487804.88,
+        "otherPartyNif": "503504564",
+        "otherPartyName": "EDP Comercial - Comercialização de Energia, S.A.",
         "object": "Fornecimento de energia elétrica em baixa tensão normal (BTN), baixa tensão especial (BTE) e média tensão (MT) para as instalações Municipai"
       },
       {
@@ -786,17 +823,6 @@
         "otherPartyNif": "510170030",
         "otherPartyName": "Urbehydraulic, Lda",
         "object": "Recuperação do Parque Urbano da Quinta da Fonte da Prata"
-      },
-      {
-        "id": 10261591,
-        "date": "2023-09-25",
-        "procedureType": "Concurso público",
-        "valueEUR": 413421.03,
-        "valueAmendedEUR": 417872.97,
-        "discountPct": 0.1698,
-        "otherPartyNif": "500918880",
-        "otherPartyName": "FIDELIDADE - COMPANHIA DE SEGUROS, SA",
-        "object": "prestação de serviços de seguros para diversos ramos, pelo período de 12 meses"
       }
     ],
     "competitorTop": [],
@@ -805,8 +831,8 @@
       "valueEUR": 0
     },
     "buyerNotShown": {
-      "count": 2697,
-      "valueEUR": 76244527.39
+      "count": 2827,
+      "valueEUR": 81234842.9
     },
     "amendments": {
       "amendedContractCount": 0,
@@ -817,11 +843,11 @@
       "meanDiscountPct": null
     },
     "distinctBuyers": 1,
-    "distinctSuppliers": 655,
+    "distinctSuppliers": 694,
     "topBuyers": [
       {
         "nif": "503148776",
-        "name": "Administração Regional de Saúde de Lisboa e Vale do Tejo, I.P.",
+        "name": "Administração Regional de Saúde de Lisboa e Vale do Tejo, I. P.",
         "count": 5,
         "valueEUR": 43508.2
       }
@@ -836,8 +862,8 @@
       {
         "nif": "503504564",
         "name": "EDP Comercial - Comercialização de Energia, S.A.",
-        "count": 13,
-        "valueEUR": 9887875.01
+        "count": 15,
+        "valueEUR": 10519761
       },
       {
         "nif": "500697370",
@@ -859,7 +885,7 @@
       },
       {
         "nif": "510170030",
-        "name": "Urbehydraulic, Lda",
+        "name": "Urbehydraulic",
         "count": 23,
         "valueEUR": 2773009.97
       },
@@ -868,6 +894,12 @@
         "name": "Leaseplan Portugal - Comércio e Aluguer de Automóveis e Equipamentos, Unipessoal, Lda.",
         "count": 21,
         "valueEUR": 2735556.49
+      },
+      {
+        "nif": "501705856",
+        "name": "Manuel da Graça Peixito, Ldª",
+        "count": 24,
+        "valueEUR": 2703301.18
       },
       {
         "nif": "504631080",
@@ -880,12 +912,6 @@
         "name": "Armando Cunha S.A.",
         "count": 7,
         "valueEUR": 2220794.99
-      },
-      {
-        "nif": "509723560",
-        "name": "WIKIBUILD, S.A.",
-        "count": 2,
-        "valueEUR": 2195340.64
       }
     ]
   }

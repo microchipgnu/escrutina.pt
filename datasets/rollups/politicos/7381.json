@@ -8,14 +8,32 @@
       "role": "Vice-Presidente",
       "entity": "Instituto de Gestão Financeira da Segurança Social, I.P.",
       "board": "Conselho Diretivo",
+      "startDate": "2025-07-01T14:41:00.000Z",
+      "endDate": "2025-10-22T18:10:00.000Z",
+      "natureTypeLabel": "ReElection",
+      "year": 2026
+    },
+    {
+      "role": "Vice-Presidente",
+      "entity": "Instituto de Gestão Financeira da Segurança Social, I.P.",
+      "board": "Conselho Diretivo",
+      "startDate": "2024-12-18T15:41:00.000Z",
+      "endDate": "2025-10-22T18:13:00.000Z",
+      "natureTypeLabel": "Cessação",
+      "year": 2026
+    },
+    {
+      "role": "Vice-Presidente",
+      "entity": "Instituto de Gestão Financeira da Segurança Social, I.P.",
+      "board": "Conselho Diretivo",
       "startDate": "2024-12-18T15:41:00.000Z",
       "endDate": null,
       "natureTypeLabel": "Inicial",
       "year": 2025
     }
   ],
-  "declarationCount": 1,
-  "mostRecentDeclarationId": 4536,
+  "declarationCount": 3,
+  "mostRecentDeclarationId": 14167,
   "parliamentary": null,
   "companies": [
     {
@@ -23,6 +41,22 @@
       "displayName": "ISCTE-IUL",
       "canonicalName": "ISCTE - Instituto Universitário de Lisboa",
       "links": [
+        {
+          "kind": "activity",
+          "declarationId": 14167,
+          "ongoing": true,
+          "declaredRole": "DOCENTE",
+          "declaredStartDate": "2017-08-31T23:00:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "activity",
+          "declarationId": 14166,
+          "ongoing": true,
+          "declaredRole": "DOCENTE",
+          "declaredStartDate": "2017-08-31T23:00:00Z",
+          "declarationYear": 2026
+        },
         {
           "kind": "activity",
           "declarationId": 4536,
@@ -34,15 +68,15 @@
       ],
       "tier": "C",
       "exposure": {
-        "contractCount": 122,
-        "totalValueEUR": 3835827.25,
-        "ajusteDiretoCount": 87,
-        "ajusteDiretoValueEUR": 1828581.27,
-        "distinctBuyers": 72,
+        "contractCount": 127,
+        "totalValueEUR": 4179663.35,
+        "ajusteDiretoCount": 88,
+        "ajusteDiretoValueEUR": 1841806.27,
+        "distinctBuyers": 75,
         "firstYear": 2012,
         "lastYear": 2026,
-        "duringLinkCount": 79,
-        "duringLinkValueEUR": 2702509.39,
+        "duringLinkCount": 84,
+        "duringLinkValueEUR": 3046345.49,
         "byYear": [
           [
             2012,
@@ -116,8 +150,8 @@
           ],
           [
             2026,
-            2,
-            39690
+            7,
+            383526.1
           ]
         ]
       }
@@ -126,6 +160,24 @@
       "nif": "513594051",
       "displayName": "HERACLES MGMT SERVICES",
       "links": [
+        {
+          "kind": "activity",
+          "declarationId": 14167,
+          "ongoing": false,
+          "declaredRole": "MOE",
+          "declaredStartDate": "2015-06-21T23:00:00Z",
+          "declaredEndDate": "2024-12-17T16:54:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "activity",
+          "declarationId": 14166,
+          "ongoing": false,
+          "declaredRole": "MOE",
+          "declaredStartDate": "2015-06-21T23:00:00Z",
+          "declaredEndDate": "2024-12-17T16:54:00Z",
+          "declarationYear": 2026
+        },
         {
           "kind": "activity",
           "declarationId": 4536,
@@ -145,6 +197,24 @@
       "links": [
         {
           "kind": "activity",
+          "declarationId": 14167,
+          "ongoing": false,
+          "declaredRole": "MOE",
+          "declaredStartDate": "2021-09-30T23:00:00Z",
+          "declaredEndDate": "2024-12-17T16:53:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "activity",
+          "declarationId": 14166,
+          "ongoing": false,
+          "declaredRole": "MOE",
+          "declaredStartDate": "2021-09-30T23:00:00Z",
+          "declaredEndDate": "2024-12-17T16:53:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "activity",
           "declarationId": 4536,
           "ongoing": false,
           "declaredRole": "MOE",
@@ -161,6 +231,6 @@
   "totals": {
     "linkedCompanies": 3,
     "companiesWithContracts": 1,
-    "totalExposureEUR": 3835827.25
+    "totalExposureEUR": 4179663.35
   }
 }

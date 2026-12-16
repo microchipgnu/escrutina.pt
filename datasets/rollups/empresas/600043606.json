@@ -1,21 +1,21 @@
 {
   "schemaVersion": 1,
   "nif": "600043606",
-  "canonicalName": "Gabinete do Primeiro Ministro",
+  "canonicalName": "Gabinete do Primeiro-Ministro",
   "declaredNames": [
     "Gabinete do Primeiro-Ministro",
     "Governo da República"
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 42,
+    "totalContracts": 44,
     "supplierCount": 0,
     "supplierTotalEUR": 0,
-    "buyerCount": 42,
-    "buyerTotalEUR": 7381093.74
+    "buyerCount": 44,
+    "buyerTotalEUR": 7415375.6
   },
   "politicians": [
     {
@@ -40,6 +40,19 @@
       ],
       "roles": [
         "Chefe de Gabinete"
+      ],
+      "ongoing": false,
+      "exposure": null
+    },
+    {
+      "holderId": 12703,
+      "name": "Nuno Caetano Lopes de Barros Poiares",
+      "tier": "C",
+      "kinds": [
+        "activity"
+      ],
+      "roles": [
+        "Assessor do Primeiro-Ministro"
       ],
       "ongoing": false,
       "exposure": null
@@ -174,8 +187,8 @@
           "valueEUR": 0
         },
         "buyer": {
-          "count": 2,
-          "valueEUR": 17544.57
+          "count": 4,
+          "valueEUR": 51826.43
         },
         "competitorCount": 0
       },
@@ -227,6 +240,7 @@
         "date": "2026-03-10",
         "procedureType": "Consulta Prévia",
         "valueEUR": 50440,
+        "valueAmendedEUR": 40255,
         "otherPartyNif": "502650230",
         "otherPartyName": "VALPI RENT, LDA",
         "object": "CPR/1693/2025 Aquisição de veículos na modalidade de rent a car para o ano 2026  Médio Inferior Híbrido-plug in e inferior Híbrido"
@@ -257,6 +271,15 @@
         "otherPartyNif": "502167610",
         "otherPartyName": "LeasePlan Portugal - Comércio e Aluguer de Automóveis e Equipamentos Unipessoal, Lda",
         "object": "Fornecimento, em regime de aluguer operacional pelo período de 12 (doze) meses de 5 (cinco) viaturas usadas da marca RENAULT Megane"
+      },
+      {
+        "id": 15970255,
+        "date": "2025-09-19",
+        "procedureType": "Concurso público",
+        "valueEUR": 22841.86,
+        "otherPartyNif": "502650230",
+        "otherPartyName": "VALPI Rent",
+        "object": "Aluguer de veículos na modalidade de rent-a-car"
       },
       {
         "id": 1027690,
@@ -337,6 +360,15 @@
         "otherPartyNif": "502587652",
         "otherPartyName": "Benecar, Automóveis S.A.",
         "object": "Aluguer de 7 viaturas, por 60 dias, para o GPM"
+      },
+      {
+        "id": 15923508,
+        "date": "2025-09-19",
+        "procedureType": "Concurso público",
+        "valueEUR": 11440,
+        "otherPartyNif": "514401168",
+        "otherPartyName": "SCCStar - Alug. Viaturas, Unip. Lda",
+        "object": "Aluguer de veículos na modalidade de rent-a-car"
       },
       {
         "id": 9944971,
@@ -482,9 +514,9 @@
       },
       {
         "nif": "502650230",
-        "name": "VALPI RENT, LDA",
-        "count": 1,
-        "valueEUR": 50440
+        "name": "VALPI Rent",
+        "count": 2,
+        "valueEUR": 73281.86
       },
       {
         "nif": "503587419",
@@ -500,9 +532,15 @@
       },
       {
         "nif": "502167610",
-        "name": "Leaseplan Portugal - Comércio e aluguer de Automóveis e Equipamentos Unipessoal, Lda.",
+        "name": "LeasePlan Portugal - Comércio e Aluguer de Automóveis e Equipamentos Unipessoal, Lda",
         "count": 3,
         "valueEUR": 43093.74
+      },
+      {
+        "nif": "514401168",
+        "name": "SCCStar - Alug. Viaturas, Unip. Lda",
+        "count": 2,
+        "valueEUR": 19340
       },
       {
         "nif": "504059521",
@@ -521,12 +559,6 @@
         "name": "Benecar, Automóveis S.A.",
         "count": 1,
         "valueEUR": 11760
-      },
-      {
-        "nif": "509465331",
-        "name": "Xailes e Bailes Produções, Unipessoal Lda",
-        "count": 1,
-        "valueEUR": 11000
       }
     ]
   }

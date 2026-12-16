@@ -1,11 +1,21 @@
 {
   "schemaVersion": 1,
   "nif": "507365860",
-  "canonicalName": null,
+  "canonicalName": "Freguesia de Vilar",
   "declaredNames": [
     "FREGUESIA DE VILAR"
   ],
-  "lifetime": null,
+  "country": {
+    "name": "Portugal",
+    "code": "PRT"
+  },
+  "lifetime": {
+    "totalContracts": 2,
+    "supplierCount": 0,
+    "supplierTotalEUR": 0,
+    "buyerCount": 2,
+    "buyerTotalEUR": 23280
+  },
   "politicians": [
     {
       "holderId": 4643,
@@ -22,10 +32,38 @@
     }
   ],
   "activity": {
-    "perYear": [],
+    "perYear": [
+      {
+        "year": 2026,
+        "supplier": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "buyer": {
+          "count": 2,
+          "valueEUR": 23280
+        },
+        "competitorCount": 0
+      }
+    ],
     "byProcedureType": {},
     "supplierTop": [],
-    "buyerTop": [],
+    "buyerTop": [
+      {
+        "id": 15589738,
+        "date": "2026-08-04",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 11640,
+        "object": "Aquisição de serviços de cantonagem para a Freguesia de Vilar"
+      },
+      {
+        "id": 15593091,
+        "date": "2026-08-04",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 11640,
+        "object": "Aquisição de serviços de cantonagem para a Freguesia de Vilar"
+      }
+    ],
     "competitorTop": [],
     "supplierNotShown": {
       "count": 0,

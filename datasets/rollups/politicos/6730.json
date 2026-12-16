@@ -10,6 +10,15 @@
       "board": "Câmara Municipal",
       "startDate": "2025-11-05T13:18:00.000Z",
       "endDate": null,
+      "natureTypeLabel": "Substituição",
+      "year": 2026
+    },
+    {
+      "role": "Vereador",
+      "entity": "Câmara Municipal da Amadora",
+      "board": "Câmara Municipal",
+      "startDate": "2025-11-05T13:18:00.000Z",
+      "endDate": null,
       "natureTypeLabel": "Inicial",
       "year": 2025
     },
@@ -23,8 +32,8 @@
       "year": 2024
     }
   ],
-  "declarationCount": 2,
-  "mostRecentDeclarationId": 10873,
+  "declarationCount": 3,
+  "mostRecentDeclarationId": 14526,
   "parliamentary": null,
   "companies": [
     {
@@ -32,6 +41,23 @@
       "displayName": "ISCSP",
       "canonicalName": "Instituto Superior de Ciências Sociais e Políticas",
       "links": [
+        {
+          "kind": "activity",
+          "declarationId": 14526,
+          "ongoing": false,
+          "declaredRole": "Docente Universitário",
+          "declaredStartDate": "2021-09-01T12:53:00Z",
+          "declaredEndDate": "2024-08-31T12:54:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "activity",
+          "declarationId": 14526,
+          "ongoing": true,
+          "declaredRole": "Docente Universitário",
+          "declaredStartDate": "2024-09-01T12:58:00Z",
+          "declarationYear": 2026
+        },
         {
           "kind": "activity",
           "declarationId": 10873,
@@ -133,8 +159,17 @@
     {
       "nif": "503311332",
       "displayName": "EMEL",
-      "canonicalName": "Empresa Municipal de Mobilidade e Estacionamento de Lisboa, E. M., S.A.",
+      "canonicalName": "EMEL - Empresa Municipal de Mobilidade e Estacionamento de Lisboa, EM, SA",
       "links": [
+        {
+          "kind": "activity",
+          "declarationId": 14526,
+          "ongoing": false,
+          "declaredRole": "Técnico Superior",
+          "declaredStartDate": "2024-12-03T13:56:00Z",
+          "declaredEndDate": "2026-06-30T09:57:00Z",
+          "declarationYear": 2026
+        },
         {
           "kind": "activity",
           "declarationId": 10873,
@@ -168,8 +203,8 @@
           ],
           [
             2023,
-            3,
-            13756.04
+            2,
+            8634.1
           ],
           [
             2024,
@@ -196,6 +231,24 @@
       "links": [
         {
           "kind": "activity",
+          "declarationId": 14526,
+          "ongoing": false,
+          "declaredRole": "Secretário Metropolitano Executivo",
+          "declaredStartDate": "2014-06-11T12:39:00Z",
+          "declaredEndDate": "2024-11-30T13:39:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "activity",
+          "declarationId": 14526,
+          "ongoing": false,
+          "declaredRole": "Secretario Metropolitano Não Executivo",
+          "declaredStartDate": "2024-12-01T13:41:00Z",
+          "declaredEndDate": "2025-11-03T13:41:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "activity",
           "declarationId": 10873,
           "ongoing": false,
           "declaredRole": "Secretário Metropolitano Executivo",
@@ -215,11 +268,27 @@
       ],
       "tier": "C",
       "exposure": null
+    },
+    {
+      "nif": "600087468",
+      "displayName": "Estrutura de Missão para a Expansão do Sistema de Informação",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 14526,
+          "ongoing": true,
+          "declaredRole": "Coordenador Adjunto",
+          "declaredStartDate": "2026-07-01T09:56:00Z",
+          "declarationYear": 2026
+        }
+      ],
+      "tier": "C",
+      "exposure": null
     }
   ],
   "selfContracting": null,
   "totals": {
-    "linkedCompanies": 3,
+    "linkedCompanies": 4,
     "companiesWithContracts": 2,
     "totalExposureEUR": 1668143.29
   }

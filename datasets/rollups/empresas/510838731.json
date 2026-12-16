@@ -7,12 +7,12 @@
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 7,
-    "supplierCount": 6,
-    "supplierTotalEUR": 39900,
+    "totalContracts": 8,
+    "supplierCount": 7,
+    "supplierTotalEUR": 45400,
     "buyerCount": 1,
     "buyerTotalEUR": 8828.7
   },
@@ -29,15 +29,15 @@
       ],
       "ongoing": true,
       "exposure": {
-        "contractCount": 6,
-        "totalValueEUR": 39900,
-        "ajusteDiretoCount": 3,
-        "ajusteDiretoValueEUR": 20900,
+        "contractCount": 7,
+        "totalValueEUR": 45400,
+        "ajusteDiretoCount": 4,
+        "ajusteDiretoValueEUR": 26400,
         "distinctBuyers": 1,
         "firstYear": 2023,
         "lastYear": 2026,
-        "duringLinkCount": 2,
-        "duringLinkValueEUR": 12500
+        "duringLinkCount": 3,
+        "duringLinkValueEUR": 18000
       }
     }
   ],
@@ -70,8 +70,8 @@
       {
         "year": 2026,
         "supplier": {
-          "count": 1,
-          "valueEUR": 7000
+          "count": 2,
+          "valueEUR": 12500
         },
         "buyer": {
           "count": 0,
@@ -82,8 +82,8 @@
     ],
     "byProcedureType": {
       "Ajuste Direto Regime Geral": {
-        "count": 3,
-        "valueEUR": 20900
+        "count": 4,
+        "valueEUR": 26400
       },
       "Consulta Prévia": {
         "count": 3,
@@ -97,7 +97,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 8250,
         "otherPartyNif": "501442600",
-        "otherPartyName": "Centro de Emprego e Formação Profissional de Évora",
+        "otherPartyName": "Centro de Formação e Reabilitação Profissional de Alcoitão",
         "object": "PR2025326/121 - CEDÊNCIA DE INSTALAÇÕES PARA FORMAÇÃO NAS MODALIDADES DE ATIVOS EMPREGADOS E VIDA ATIVA ADULTOS"
       },
       {
@@ -106,7 +106,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 7150,
         "otherPartyNif": "501442600",
-        "otherPartyName": "Instituto do Emprego e da Formação Profissional, I. P.",
+        "otherPartyName": "Centro de Formação e Reabilitação Profissional de Alcoitão",
         "object": "PR2023326/1159 - CEDENCIA DE INSTALAÇÕES PARA ATIVOS EMPREGADOS E VIDA ATIVA"
       },
       {
@@ -115,7 +115,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 7000,
         "otherPartyNif": "501442600",
-        "otherPartyName": "Instituto do Emprego e da Formação Profissional, IP",
+        "otherPartyName": "Centro de Formação e Reabilitação Profissional de Alcoitão",
         "object": "PR2026326/335 - SERVIÇO DE CEDÊNCIA DE INSTALAÇÕES PARA FORMAÇÃO NA MODALIDADE DE CURSOS DE ESPECIALIZAÇÃO DE ESPECIALIZAÇÃO TECNOLÓGICA"
       },
       {
@@ -124,7 +124,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 6500,
         "otherPartyNif": "501442600",
-        "otherPartyName": "Instituto do Emprego e da Formação Profissional, I. P.",
+        "otherPartyName": "Centro de Formação e Reabilitação Profissional de Alcoitão",
         "object": "PR2025326/899 - CEDÊNCIA DE INSTALAÇÕES NA MODALIDADE DE PROFICIÊNCIA DIGITAL"
       },
       {
@@ -133,7 +133,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 5500,
         "otherPartyNif": "501442600",
-        "otherPartyName": "Instituto do Emprego e da Formação Profissional, I. P.",
+        "otherPartyName": "Centro de Formação e Reabilitação Profissional de Alcoitão",
         "object": "PR2023326/161 - CEDENCIA DE INSTALAÇÕES PARA FORMAÇÃO EM VIDA ATIVA"
       },
       {
@@ -142,8 +142,17 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 5500,
         "otherPartyNif": "501442600",
-        "otherPartyName": "Instituto do Emprego e da Formação Profissional, IP",
+        "otherPartyName": "Centro de Formação e Reabilitação Profissional de Alcoitão",
         "object": "PR2025326/1285 - SERVIÇO DE CEDÊNCIA DE INSTALAÇÕES PARA FORMAÇÃO NA MODALIDADE DE VIDA ATIVA"
+      },
+      {
+        "id": 15990178,
+        "date": "2026-11-17",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 5500,
+        "otherPartyNif": "501442600",
+        "otherPartyName": "Centro de Formação e Reabilitação Profissional de Alcoitão",
+        "object": "PR2026326/874 - SERVIÇO DE CEDÊNCIA DE INSTALAÇÕES PARA FORMAÇÃO NA MODALIDADE DE VIDA ATIVA"
       }
     ],
     "buyerTop": [
@@ -179,9 +188,9 @@
     "topBuyers": [
       {
         "nif": "501442600",
-        "name": "Instituto do Emprego e da Formação Profissional, I. P.",
-        "count": 6,
-        "valueEUR": 39900
+        "name": "Centro de Formação e Reabilitação Profissional de Alcoitão",
+        "count": 7,
+        "valueEUR": 45400
       }
     ],
     "topSuppliers": [

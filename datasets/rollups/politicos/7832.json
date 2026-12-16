@@ -8,6 +8,15 @@
       "role": "Vogal",
       "entity": "Casa Pia de Lisboa, I.P.",
       "board": "Conselho Diretivo",
+      "startDate": "2026-09-09T20:55:00.000Z",
+      "endDate": null,
+      "natureTypeLabel": "ReElection",
+      "year": 2026
+    },
+    {
+      "role": "Vogal",
+      "entity": "Casa Pia de Lisboa, I.P.",
+      "board": "Conselho Diretivo",
       "startDate": "2026-02-01T21:55:00.000Z",
       "endDate": null,
       "natureTypeLabel": "Inicial",
@@ -23,8 +32,8 @@
       "year": 2025
     }
   ],
-  "declarationCount": 2,
-  "mostRecentDeclarationId": 13397,
+  "declarationCount": 3,
+  "mostRecentDeclarationId": 15110,
   "parliamentary": null,
   "companies": [
     {
@@ -32,6 +41,15 @@
       "displayName": "Hospital de Cascais",
       "canonicalName": "GALO SAÚDE - PARCERIAS CASCAIS, S.A.",
       "links": [
+        {
+          "kind": "activity",
+          "declarationId": 15110,
+          "ongoing": false,
+          "declaredRole": "Psicóloga Clínica",
+          "declaredStartDate": "2025-11-11T00:26:00Z",
+          "declaredEndDate": "2026-01-31T00:26:00Z",
+          "declarationYear": 2026
+        },
         {
           "kind": "activity",
           "declarationId": 13397,
@@ -69,6 +87,15 @@
       "links": [
         {
           "kind": "activity",
+          "declarationId": 15110,
+          "ongoing": false,
+          "declaredRole": "Vereadora",
+          "declaredStartDate": "2022-11-09T00:24:00Z",
+          "declaredEndDate": "2025-11-10T00:24:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "activity",
           "declarationId": 13397,
           "ongoing": false,
           "declaredRole": "Vereadora",
@@ -79,15 +106,15 @@
       ],
       "tier": "C",
       "exposure": {
-        "contractCount": 76,
-        "totalValueEUR": 3360896.41,
+        "contractCount": 80,
+        "totalValueEUR": 3511694.56,
         "ajusteDiretoCount": 39,
         "ajusteDiretoValueEUR": 770521.32,
-        "distinctBuyers": 37,
+        "distinctBuyers": 40,
         "firstYear": 2012,
         "lastYear": 2026,
-        "duringLinkCount": 25,
-        "duringLinkValueEUR": 590870.78,
+        "duringLinkCount": 26,
+        "duringLinkValueEUR": 643270.78,
         "byYear": [
           [
             2012,
@@ -151,13 +178,48 @@
           ],
           [
             2025,
-            15,
-            240145.71
+            16,
+            292545.71
           ],
           [
             2026,
-            14,
-            2018668.2
+            17,
+            2117066.35
+          ]
+        ]
+      }
+    },
+    {
+      "nif": "501390642",
+      "displayName": "Casa Pia de Lisboa, IP",
+      "canonicalName": "Casa Pia de Lisboa, IP",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 15110,
+          "ongoing": false,
+          "declaredRole": "Vogal",
+          "declaredStartDate": "2026-02-01T21:27:00Z",
+          "declaredEndDate": "2026-09-08T20:28:00Z",
+          "declarationYear": 2026
+        }
+      ],
+      "tier": "B",
+      "exposure": {
+        "contractCount": 1,
+        "totalValueEUR": 921421.83,
+        "ajusteDiretoCount": 0,
+        "ajusteDiretoValueEUR": 0,
+        "distinctBuyers": 1,
+        "firstYear": 2017,
+        "lastYear": 2017,
+        "duringLinkCount": 0,
+        "duringLinkValueEUR": 0,
+        "byYear": [
+          [
+            2017,
+            1,
+            921421.83
           ]
         ]
       }
@@ -165,8 +227,8 @@
   ],
   "selfContracting": null,
   "totals": {
-    "linkedCompanies": 2,
-    "companiesWithContracts": 2,
-    "totalExposureEUR": 884895552.52
+    "linkedCompanies": 3,
+    "companiesWithContracts": 3,
+    "totalExposureEUR": 885967772.5
   }
 }

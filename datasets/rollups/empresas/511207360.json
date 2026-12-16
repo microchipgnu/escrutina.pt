@@ -7,14 +7,14 @@
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 27,
+    "totalContracts": 28,
     "supplierCount": 5,
     "supplierTotalEUR": 159851.04,
-    "buyerCount": 22,
-    "buyerTotalEUR": 669098.26
+    "buyerCount": 23,
+    "buyerTotalEUR": 685098.26
   },
   "politicians": [
     {
@@ -114,6 +114,18 @@
         "buyer": {
           "count": 2,
           "valueEUR": 74920
+        },
+        "competitorCount": 0
+      },
+      {
+        "year": 2026,
+        "supplier": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "buyer": {
+          "count": 1,
+          "valueEUR": 16000
         },
         "competitorCount": 0
       }
@@ -257,6 +269,15 @@
         "object": "Aquisição de detergentes destinados à Lavandaria do Lar de Idosos de Santana, valências Estrutura Residencial – lar para 58 pessoas idosas e"
       },
       {
+        "id": 15947893,
+        "date": "2026-10-20",
+        "procedureType": "Contratação excluída II",
+        "valueEUR": 16000,
+        "otherPartyNif": "511041942",
+        "otherPartyName": "QUINTA DO FURÃO",
+        "object": "Prestação integrada de serviços de disponibilização de espaço, catering e alimentação, alojamento, transferes e apoio técnico e multimédia p"
+      },
+      {
         "id": 6300565,
         "date": "2020-01-30",
         "procedureType": "Ajuste Direto Regime Geral",
@@ -338,7 +359,7 @@
       "meanDiscountPct": null
     },
     "distinctBuyers": 0,
-    "distinctSuppliers": 11,
+    "distinctSuppliers": 12,
     "topBuyers": [],
     "topSuppliers": [
       {
@@ -396,10 +417,10 @@
         "valueEUR": 24120.03
       },
       {
-        "nif": "511157657",
-        "name": "MCF - Gabinete de contabilidade, Gestão e Serviços, lda",
+        "nif": "511041942",
+        "name": "QUINTA DO FURÃO",
         "count": 1,
-        "valueEUR": 14760
+        "valueEUR": 16000
       }
     ]
   }

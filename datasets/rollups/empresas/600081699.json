@@ -7,14 +7,14 @@
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 72,
+    "totalContracts": 75,
     "supplierCount": 0,
     "supplierTotalEUR": 0,
-    "buyerCount": 72,
-    "buyerTotalEUR": 955705.74
+    "buyerCount": 75,
+    "buyerTotalEUR": 1008505.74
   },
   "politicians": [
     {
@@ -164,11 +164,32 @@
           "valueEUR": 2373
         },
         "competitorCount": 0
+      },
+      {
+        "year": 2026,
+        "supplier": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "buyer": {
+          "count": 3,
+          "valueEUR": 52800
+        },
+        "competitorCount": 0
       }
     ],
     "byProcedureType": {},
     "supplierTop": [],
     "buyerTop": [
+      {
+        "id": 15986530,
+        "date": "2026-02-04",
+        "procedureType": "Consulta Prévia",
+        "valueEUR": 42372,
+        "otherPartyNif": "501933840",
+        "otherPartyName": "Beltrão Coelho Minho",
+        "object": "Assistência Técnica de Equipamentos de Cópia e Impressão"
+      },
       {
         "id": 962015,
         "date": "2013-12-31",
@@ -607,15 +628,6 @@
         "otherPartyNif": "505042037",
         "otherPartyName": "Sumol+Compal Marcas, S.A.",
         "object": "Aquisição de Bebidas"
-      },
-      {
-        "id": 3012265,
-        "date": "2017-02-01",
-        "procedureType": "Ajuste Direto Regime Geral",
-        "valueEUR": 6206.96,
-        "otherPartyNif": "501945121",
-        "otherPartyName": "Machado da Costa & Filhos, Lda",
-        "object": "Aquisição de bolachas e chocolates"
       }
     ],
     "competitorTop": [],
@@ -624,8 +636,8 @@
       "valueEUR": 0
     },
     "buyerNotShown": {
-      "count": 22,
-      "valueEUR": 93084.33
+      "count": 25,
+      "valueEUR": 109719.29
     },
     "amendments": {
       "amendedContractCount": 0,
@@ -658,6 +670,12 @@
         "valueEUR": 118054.12
       },
       {
+        "nif": "501933840",
+        "name": "Beltrão Coelho - Sistemas de Escritório, Ld.ª",
+        "count": 4,
+        "valueEUR": 86956.2
+      },
+      {
         "nif": "502287730",
         "name": "Fontenova - Livraria e Papelaria, Lda",
         "count": 2,
@@ -674,12 +692,6 @@
         "name": "Machado da Costa & Filhos, Lda",
         "count": 8,
         "valueEUR": 51934.23
-      },
-      {
-        "nif": "501933840",
-        "name": "Beltrão Coelho - Sistemas de Escritório, Ld.ª",
-        "count": 3,
-        "valueEUR": 44584.2
       },
       {
         "nif": "503183997",

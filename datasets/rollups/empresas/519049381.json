@@ -1,11 +1,21 @@
 {
   "schemaVersion": 1,
   "nif": "519049381",
-  "canonicalName": null,
+  "canonicalName": "Freguesia de Gandarela",
   "declaredNames": [
     "Junta Gandarela"
   ],
-  "lifetime": null,
+  "country": {
+    "name": "Portugal",
+    "code": "PRT"
+  },
+  "lifetime": {
+    "totalContracts": 1,
+    "supplierCount": 0,
+    "supplierTotalEUR": 0,
+    "buyerCount": 1,
+    "buyerTotalEUR": 43292.93
+  },
   "politicians": [
     {
       "holderId": 1178,
@@ -22,10 +32,33 @@
     }
   ],
   "activity": {
-    "perYear": [],
+    "perYear": [
+      {
+        "year": 2026,
+        "supplier": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "buyer": {
+          "count": 1,
+          "valueEUR": 43292.93
+        },
+        "competitorCount": 0
+      }
+    ],
     "byProcedureType": {},
     "supplierTop": [],
-    "buyerTop": [],
+    "buyerTop": [
+      {
+        "id": 15983812,
+        "date": "2026-11-20",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 43292.93,
+        "otherPartyNif": "510121500",
+        "otherPartyName": "Construções Xavier Lemos, Unipessoal, Lda.",
+        "object": "Construção de casa de banho na centralidade de Gandarela: Movimento de terras e estruturas resistentes, paramentos interiores e exteriores e"
+      }
+    ],
     "competitorTop": [],
     "supplierNotShown": {
       "count": 0,
@@ -44,8 +77,15 @@
       "meanDiscountPct": null
     },
     "distinctBuyers": 0,
-    "distinctSuppliers": 0,
+    "distinctSuppliers": 1,
     "topBuyers": [],
-    "topSuppliers": []
+    "topSuppliers": [
+      {
+        "nif": "510121500",
+        "name": "Construções Xavier Lemos, Unipessoal, Lda.",
+        "count": 1,
+        "valueEUR": 43292.93
+      }
+    ]
   }
 }

@@ -8,14 +8,14 @@
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 1,
+    "totalContracts": 2,
     "supplierCount": 0,
     "supplierTotalEUR": 0,
-    "buyerCount": 1,
-    "buyerTotalEUR": 21244
+    "buyerCount": 2,
+    "buyerTotalEUR": 27984
   },
   "politicians": [
     {
@@ -47,6 +47,18 @@
           "valueEUR": 21244
         },
         "competitorCount": 0
+      },
+      {
+        "year": 2026,
+        "supplier": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "buyer": {
+          "count": 1,
+          "valueEUR": 6740
+        },
+        "competitorCount": 0
       }
     ],
     "byProcedureType": {},
@@ -60,6 +72,13 @@
         "otherPartyNif": "506648591",
         "otherPartyName": "Noel Monteiro - Escultura, Lda.",
         "object": "Aquisição de Serviços de Construção de Duas Estátuas"
+      },
+      {
+        "id": 15419797,
+        "date": "2026-06-01",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 6740,
+        "object": "Limpeza de caminhos vicinais na Freguesia de Seixo de Manhoses"
       }
     ],
     "competitorTop": [],

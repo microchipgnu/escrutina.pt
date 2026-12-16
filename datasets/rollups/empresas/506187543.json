@@ -1,21 +1,23 @@
 {
   "schemaVersion": 1,
   "nif": "506187543",
-  "canonicalName": "Município de Palmela",
+  "canonicalName": "MUNICÍPIO DE PALMELA",
   "declaredNames": [
     "Assembleia Municipal de Palmela",
-    "Câmara Municipal Palmela"
+    "Câmara Municipal Palmela",
+    "Câmara Municipal de Palmela",
+    "Município de Palmela"
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 3037,
+    "totalContracts": 3152,
     "supplierCount": 6,
     "supplierTotalEUR": 32174.12,
-    "buyerCount": 3031,
-    "buyerTotalEUR": 195295005.77
+    "buyerCount": 3146,
+    "buyerTotalEUR": 201107369.32
   },
   "politicians": [
     {
@@ -52,6 +54,53 @@
       "roles": [
         "Deputado Municipal",
         "Senhas de presença"
+      ],
+      "ongoing": true,
+      "exposure": {
+        "contractCount": 6,
+        "totalValueEUR": 32174.12,
+        "ajusteDiretoCount": 6,
+        "ajusteDiretoValueEUR": 32174.12,
+        "distinctBuyers": 1,
+        "firstYear": 2013,
+        "lastYear": 2016,
+        "duringLinkCount": 0,
+        "duringLinkValueEUR": 0
+      }
+    },
+    {
+      "holderId": 12760,
+      "name": "João Pedro Lobo Espalha",
+      "tier": "C",
+      "kinds": [
+        "other_activity"
+      ],
+      "roles": [
+        "OIL Poceirão/Marateca PRR-CD"
+      ],
+      "ongoing": false,
+      "exposure": {
+        "contractCount": 6,
+        "totalValueEUR": 32174.12,
+        "ajusteDiretoCount": 6,
+        "ajusteDiretoValueEUR": 32174.12,
+        "distinctBuyers": 1,
+        "firstYear": 2013,
+        "lastYear": 2016,
+        "duringLinkCount": 0,
+        "duringLinkValueEUR": 0
+      }
+    },
+    {
+      "holderId": 12762,
+      "name": "Ana Teresa Vicente Custódio de Sá",
+      "tier": "B",
+      "kinds": [
+        "activity"
+      ],
+      "roles": [
+        "Membro Assembleia Municipal",
+        "Presidente de Câmara"
       ],
       "ongoing": true,
       "exposure": {
@@ -196,8 +245,8 @@
           "valueEUR": 0
         },
         "buyer": {
-          "count": 223,
-          "valueEUR": 19128268.48
+          "count": 222,
+          "valueEUR": 19049909.32
         },
         "competitorCount": 0
       },
@@ -208,8 +257,8 @@
           "valueEUR": 0
         },
         "buyer": {
-          "count": 259,
-          "valueEUR": 15093447.4
+          "count": 252,
+          "valueEUR": 14558516.81
         },
         "competitorCount": 0
       },
@@ -244,8 +293,8 @@
           "valueEUR": 0
         },
         "buyer": {
-          "count": 92,
-          "valueEUR": 4760996.14
+          "count": 187,
+          "valueEUR": 10071197.93
         },
         "competitorCount": 0
       }
@@ -290,7 +339,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 3777.1,
         "otherPartyNif": "503148776",
-        "otherPartyName": "Administração Regional de Saúde de Lisboa e Vale do Tejo, I.P.",
+        "otherPartyName": "Administração Regional de Saúde de Lisboa e Vale do Tejo, I. P.",
         "object": "Fornecimento de Águas para o ano de 2013 - ACES Arrábida"
       },
       {
@@ -299,7 +348,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 3757.93,
         "otherPartyNif": "503148776",
-        "otherPartyName": "Administração Regional de Saúde de Lisboa e Vale do Tejo, I.P.",
+        "otherPartyName": "Administração Regional de Saúde de Lisboa e Vale do Tejo, I. P.",
         "object": "Fornecimento de Água para o ACES Arrábida, para o ano de 2013."
       },
       {
@@ -319,8 +368,8 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 12923496.79,
         "valueAmendedEUR": 13930369.11,
-        "otherPartyNif": "516230050",
-        "otherPartyName": "AMENER III SMART ENERGY, UNIPESSOAL, LDA.",
+        "otherPartyNif": "514153652",
+        "otherPartyName": "AMENER - EFICIÊNCIA ENERGÉTICA, LDA.",
         "object": "Implementação de medidas de melhoria de eficiência energética no \"Sistema de Iluminação Pública (SIP) no concelho de Palmela\""
       },
       {
@@ -388,7 +437,7 @@
         "date": "2025-03-05",
         "procedureType": "Concurso público",
         "valueEUR": 2054499.85,
-        "valueAmendedEUR": 2069418.67,
+        "valueAmendedEUR": 2100849.83,
         "discountPct": 0.07,
         "otherPartyNif": "509663613",
         "otherPartyName": "Miguel A. Simoes - Construção Civil e Instalações Técnicas Especiais, Unipessoal, Lda.",
@@ -427,7 +476,7 @@
         "date": "2025-01-26",
         "procedureType": "Concurso público",
         "valueEUR": 1680466.93,
-        "valueAmendedEUR": 1702423.49,
+        "valueAmendedEUR": 1721313.76,
         "discountPct": -0.1837,
         "otherPartyNif": "504075497",
         "otherPartyName": "CIP – Construção, S.A.",
@@ -619,6 +668,7 @@
         "date": "2025-06-16",
         "procedureType": "Concurso público",
         "valueEUR": 659352.47,
+        "valueAmendedEUR": 726111.47,
         "discountPct": 0.0905,
         "otherPartyNif": "503847933",
         "otherPartyName": "Topbet-Trabalhos de Obras Publicas e Pavimentos Betuminosos S.A.",
@@ -732,6 +782,7 @@
         "date": "2025-09-16",
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 470547.09,
+        "valueAmendedEUR": 511116.14,
         "otherPartyNif": "507928636",
         "otherPartyName": "BÁRBARA & BÁRBARA - CONSTRUÇÕES, LDA.",
         "object": "Requalificação do Espaço Público - Avenida da Liberdade, Águas de Moura"
@@ -791,7 +842,7 @@
         "date": "2025-03-25",
         "procedureType": "Concurso público",
         "valueEUR": 446888.16,
-        "valueAmendedEUR": 446888.16,
+        "valueAmendedEUR": 500512.41,
         "discountPct": 0.0017,
         "otherPartyNif": "514690186",
         "otherPartyName": "LSM - Serviços e  Manutenção, Ldª",
@@ -814,8 +865,8 @@
       "valueEUR": 0
     },
     "buyerNotShown": {
-      "count": 2467,
-      "valueEUR": 105705830.19
+      "count": 2554,
+      "valueEUR": 110402742.23
     },
     "amendments": {
       "amendedContractCount": 0,
@@ -826,11 +877,11 @@
       "meanDiscountPct": null
     },
     "distinctBuyers": 1,
-    "distinctSuppliers": 756,
+    "distinctSuppliers": 781,
     "topBuyers": [
       {
         "nif": "503148776",
-        "name": "Administração Regional de Saúde de Lisboa e Vale do Tejo, I.P.",
+        "name": "Administração Regional de Saúde de Lisboa e Vale do Tejo, I. P.",
         "count": 6,
         "valueEUR": 32174.12
       }
@@ -862,7 +913,7 @@
       },
       {
         "nif": "501323325",
-        "name": "UNISELF - Sociedade de Restaurantes Públicos e Privados, SA",
+        "name": "Uniself-sociedade de Restaurant. Publi. e Privados",
         "count": 8,
         "valueEUR": 7169649.83
       },
@@ -881,8 +932,8 @@
       {
         "nif": "505845539",
         "name": "Rodolixo - Gestão de Resíduos, Lda",
-        "count": 22,
-        "valueEUR": 4703354.37
+        "count": 23,
+        "valueEUR": 4738694.37
       },
       {
         "nif": "510287050",

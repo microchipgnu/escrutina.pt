@@ -3,11 +3,12 @@
   "nif": "901866318",
   "canonicalName": "INST.CIÊNCIAS BIOMÉDICAS ABEL SALAZARUNIV. PORTO",
   "declaredNames": [
-    "INSTITUTO DE CIÊNCIAS BIOMÉDICAS DE ABEL SALAZAR DA UNIV. DO"
+    "INSTITUTO DE CIÊNCIAS BIOMÉDICAS DE ABEL SALAZAR DA UNIV. DO",
+    "Instituto de Ciências Biomédicas Abel Salazar da Univ. Porto"
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
     "totalContracts": 1,
@@ -17,6 +18,29 @@
     "buyerTotalEUR": 0
   },
   "politicians": [
+    {
+      "holderId": 5403,
+      "name": "José Fernando da Rocha Barros",
+      "tier": "C",
+      "kinds": [
+        "activity"
+      ],
+      "roles": [
+        "Prof Catedrát Conv, 30%, renovável em setembro de cada ano"
+      ],
+      "ongoing": false,
+      "exposure": {
+        "contractCount": 1,
+        "totalValueEUR": 10600,
+        "ajusteDiretoCount": 1,
+        "ajusteDiretoValueEUR": 10600,
+        "distinctBuyers": 1,
+        "firstYear": 2025,
+        "lastYear": 2025,
+        "duringLinkCount": 1,
+        "duringLinkValueEUR": 10600
+      }
+    },
     {
       "holderId": 9134,
       "name": "Cláudia Margarida Pereira Vieira",
@@ -69,7 +93,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 10600,
         "otherPartyNif": "501305912",
-        "otherPartyName": "Município de Matosinhos",
+        "otherPartyName": "Câmara Municipal de Matosinhos",
         "object": "ESTUDO PARA AVALIAÇÃO DA QUALIDADE DA ÁGUA DA PRAIA DE MATOSINHOS"
       }
     ],
@@ -96,7 +120,7 @@
     "topBuyers": [
       {
         "nif": "501305912",
-        "name": "Município de Matosinhos",
+        "name": "Câmara Municipal de Matosinhos",
         "count": 1,
         "valueEUR": 10600
       }

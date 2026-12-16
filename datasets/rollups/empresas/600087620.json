@@ -7,14 +7,14 @@
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 12,
+    "totalContracts": 14,
     "supplierCount": 0,
     "supplierTotalEUR": 0,
-    "buyerCount": 12,
-    "buyerTotalEUR": 727584.85
+    "buyerCount": 14,
+    "buyerTotalEUR": 795625.35
   },
   "politicians": [
     {
@@ -101,8 +101,8 @@
           "valueEUR": 0
         },
         "buyer": {
-          "count": 1,
-          "valueEUR": 30000
+          "count": 2,
+          "valueEUR": 68040.5
         },
         "competitorCount": 0
       }
@@ -166,6 +166,15 @@
         "object": "Procedimento de Ajuste Direto para a contratação de serviços externos de apoio jurídico com vista à elaboração prévia de parecer e preparaçã"
       },
       {
+        "id": 15676446,
+        "date": "2026-09-18",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 38040.5,
+        "otherPartyNif": "514230096",
+        "otherPartyName": "ZENITRAVEL - VIAGENS E TURISMO",
+        "object": "Prestação de serviços de transporte aéreo e de alojamento"
+      },
+      {
         "id": 11304666,
         "date": "2025-02-21",
         "procedureType": "Ajuste Direto Regime Geral",
@@ -188,6 +197,7 @@
         "date": "2026-06-23",
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 30000,
+        "valueAmendedEUR": 23500,
         "otherPartyNif": "500297177",
         "otherPartyName": "Viagens Abreu, S.A.",
         "object": "AJUSTE DIRETO PARA A AQUISIÇÃO DE SERVIÇOS DE PASSAGENS AÉREAS, ALOJAMENTO E OUTROS SERVIÇOS COMPLEMENTARES NECESSÁRIOS À REALIZAÇÃO DE DESL"
@@ -247,7 +257,7 @@
       "meanDiscountPct": null
     },
     "distinctBuyers": 0,
-    "distinctSuppliers": 13,
+    "distinctSuppliers": 14,
     "topBuyers": [],
     "topSuppliers": [
       {
@@ -287,6 +297,12 @@
         "valueEUR": 39000
       },
       {
+        "nif": "514230096",
+        "name": "ZENITRAVEL - VIAGENS E TURISMO",
+        "count": 1,
+        "valueEUR": 38040.5
+      },
+      {
         "nif": "514835117",
         "name": "Associação para o Desenvolvimento do Atlantic International Research Centre - ( AD AIR CENTRE)",
         "count": 1,
@@ -303,12 +319,6 @@
         "name": "Viagens Abreu, S.A.",
         "count": 1,
         "valueEUR": 30000
-      },
-      {
-        "nif": "512093601",
-        "name": "Ilhas de Valor, S.A.",
-        "count": 1,
-        "valueEUR": 25847
       }
     ]
   }

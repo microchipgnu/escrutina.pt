@@ -7,14 +7,14 @@
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 56,
-    "supplierCount": 0,
-    "supplierTotalEUR": 0,
-    "buyerCount": 56,
-    "buyerTotalEUR": 2092134.67
+    "totalContracts": 61,
+    "supplierCount": 1,
+    "supplierTotalEUR": 10000,
+    "buyerCount": 60,
+    "buyerTotalEUR": 2133334.67
   },
   "politicians": [
     {
@@ -28,7 +28,17 @@
         "Presidente do Conselho de Fundadores"
       ],
       "ongoing": true,
-      "exposure": null
+      "exposure": {
+        "contractCount": 1,
+        "totalValueEUR": 10000,
+        "ajusteDiretoCount": 0,
+        "ajusteDiretoValueEUR": 0,
+        "distinctBuyers": 1,
+        "firstYear": 2025,
+        "lastYear": 2025,
+        "duringLinkCount": 1,
+        "duringLinkValueEUR": 10000
+      }
     },
     {
       "holderId": 4408,
@@ -41,7 +51,17 @@
         "Vogal da Comissão de Vencimentos"
       ],
       "ongoing": false,
-      "exposure": null
+      "exposure": {
+        "contractCount": 1,
+        "totalValueEUR": 10000,
+        "ajusteDiretoCount": 0,
+        "ajusteDiretoValueEUR": 0,
+        "distinctBuyers": 1,
+        "firstYear": 2025,
+        "lastYear": 2025,
+        "duringLinkCount": 0,
+        "duringLinkValueEUR": 0
+      }
     }
   ],
   "activity": {
@@ -157,18 +177,45 @@
       {
         "year": 2025,
         "supplier": {
-          "count": 0,
-          "valueEUR": 0
+          "count": 1,
+          "valueEUR": 10000
         },
         "buyer": {
           "count": 1,
           "valueEUR": 11799
         },
         "competitorCount": 0
+      },
+      {
+        "year": 2026,
+        "supplier": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "buyer": {
+          "count": 4,
+          "valueEUR": 41200
+        },
+        "competitorCount": 0
       }
     ],
-    "byProcedureType": {},
-    "supplierTop": [],
+    "byProcedureType": {
+      "Contratação excluída II": {
+        "count": 1,
+        "valueEUR": 10000
+      }
+    },
+    "supplierTop": [
+      {
+        "id": 15655759,
+        "date": "2025-11-10",
+        "procedureType": "Contratação excluída II",
+        "valueEUR": 10000,
+        "otherPartyNif": "506833224",
+        "otherPartyName": "Municipio de Vila Real de Santo António",
+        "object": "Apoio financeiro a atribuir no âmbito do protocolo com a Fundação do Desporto"
+      }
+    ],
     "buyerTop": [
       {
         "id": 9593816,
@@ -399,6 +446,15 @@
         "object": "Serviços de implementação do Programa de Desfibrilhação Automática Externa (PDAE) na Rede de CAR´s."
       },
       {
+        "id": 15397260,
+        "date": "2026-05-27",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 19680,
+        "otherPartyNif": "507047249",
+        "otherPartyName": "Vitor Almeida & Associados SROC, Lda.",
+        "object": "Prestação de serviços de revisão legal das contas"
+      },
+      {
         "id": 5739455,
         "date": "2019-07-17",
         "procedureType": "Ajuste Direto Regime Geral",
@@ -497,6 +553,15 @@
         "object": "Capacitação dos recursos humanos da Fundação do Desporto na área da contratação pública"
       },
       {
+        "id": 15893542,
+        "date": "2026-10-27",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 11520,
+        "otherPartyNif": "510237649",
+        "otherPartyName": "Plurisoluções  Consultoria Lda.",
+        "object": "Prestação de serviços de assessoria técnica aos processos de contratação pública da Fundação do desporto"
+      },
+      {
         "id": 6838148,
         "procedureType": "Ajuste direto simplificado",
         "valueEUR": 11095,
@@ -584,6 +649,20 @@
         "object": "Prestação de Serviços de Assessoria- Gestão da Mudança nos Processos de Transformação Digital- Identificação dos Processos e Workflows"
       },
       {
+        "id": 15413894,
+        "date": "2026-06-01",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 5000,
+        "object": "Prestação de serviços de gestão de conteúdos e plataformas digitais da Rede Nacional de Centros de Alto Rendimento HIGHSPORTUGAL"
+      },
+      {
+        "id": 15414245,
+        "date": "2026-06-01",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 5000,
+        "object": "Prestação de serviços de gestão de conteúdos e plataformas digitais da Fundação do Desporto"
+      },
+      {
         "id": 5427896,
         "date": "2019-03-18",
         "procedureType": "Ajuste Direto Regime Geral",
@@ -591,42 +670,6 @@
         "otherPartyNif": "510237649",
         "otherPartyName": "Plurisoluções -Soluções e Consultoria",
         "object": "Serviços técnicos de apoio na área da contratação pública"
-      },
-      {
-        "id": 7385222,
-        "date": "2020-12-11",
-        "procedureType": "Ao abrigo de acordo-quadro (art.º 259.º)",
-        "valueEUR": 3430,
-        "otherPartyNif": "500697370",
-        "otherPartyName": "PETROGAL",
-        "object": "PA01_2020_AQCR19"
-      },
-      {
-        "id": 8910024,
-        "date": "2021-11-24",
-        "procedureType": "Ao abrigo de acordo-quadro (art.º 259.º)",
-        "valueEUR": 3430,
-        "valueAmendedEUR": 5145,
-        "otherPartyNif": "500697370",
-        "otherPartyName": "Petrogal, S.A.",
-        "object": "Fornecimento de combustíveis rodoviários ao abrigo dos lotes 1, 2, 5 e 8 do Acordo Quadro para o fornecimento de combustíveis rodoviários"
-      },
-      {
-        "id": 5629489,
-        "date": "2019-05-25",
-        "procedureType": "Ajuste Direto Regime Geral",
-        "valueEUR": 3000,
-        "otherPartyNif": "513514090",
-        "otherPartyName": "Racc Screenconcept, Lda",
-        "object": "AD 04/2019 - Locação de equipamentos de cópia e impressão"
-      },
-      {
-        "id": 6778777,
-        "procedureType": "Ajuste direto simplificado",
-        "valueEUR": 2760,
-        "otherPartyNif": "515334960",
-        "otherPartyName": "dispensador Alcool Gel",
-        "object": "Aquisição de dispensador vertical de álcool gel com pedal"
       }
     ],
     "competitorTop": [],
@@ -635,8 +678,8 @@
       "valueEUR": 0
     },
     "buyerNotShown": {
-      "count": 6,
-      "valueEUR": 6663
+      "count": 10,
+      "valueEUR": 19283
     },
     "amendments": {
       "amendedContractCount": 0,
@@ -646,9 +689,16 @@
       "withAnuncioCount": 0,
       "meanDiscountPct": null
     },
-    "distinctBuyers": 0,
+    "distinctBuyers": 1,
     "distinctSuppliers": 41,
-    "topBuyers": [],
+    "topBuyers": [
+      {
+        "nif": "506833224",
+        "name": "Municipio de Vila Real de Santo António",
+        "count": 1,
+        "valueEUR": 10000
+      }
+    ],
     "topSuppliers": [
       {
         "nif": "504551221",

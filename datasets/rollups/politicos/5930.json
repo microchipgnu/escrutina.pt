@@ -1,9 +1,27 @@
 {
   "schemaVersion": 1,
   "holderId": 5930,
-  "name": "Luísa Maria Lobo Da Costa Macedo Areosa Ribeiro",
+  "name": "Luísa Maria Lobo da Costa Macedo Areosa Ribeiro",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-5930/declaracoes",
   "offices": [
+    {
+      "role": "Vereadora",
+      "entity": "Câmara Municipal do Cartaxo",
+      "board": "Câmara Municipal",
+      "startDate": "2025-11-03T12:07:00.000Z",
+      "endDate": "2029-11-15T16:29:00.000Z",
+      "natureTypeLabel": "Inicial",
+      "year": 2026
+    },
+    {
+      "role": "Deputado",
+      "entity": "Assembleia da República",
+      "board": "Assembleia da República",
+      "startDate": "2024-03-26T00:00:00.000Z",
+      "endDate": "2025-06-01T23:00:00.000Z",
+      "natureTypeLabel": "Cessação",
+      "year": 2026
+    },
     {
       "role": "Deputado",
       "entity": "Assembleia da República",
@@ -23,14 +41,147 @@
       "year": 2024
     }
   ],
-  "declarationCount": 2,
-  "mostRecentDeclarationId": 2213,
+  "declarationCount": 4,
+  "mostRecentDeclarationId": 14989,
   "parliamentary": null,
-  "companies": [],
+  "companies": [
+    {
+      "nif": "502633220",
+      "displayName": "Vorwerk",
+      "canonicalName": "Vorwerk",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 14989,
+          "ongoing": false,
+          "declaredRole": "Comercial Bimby",
+          "declaredStartDate": "2006-09-04T23:00:00Z",
+          "declaredEndDate": "2024-03-25T00:00:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "activity",
+          "declarationId": 14958,
+          "ongoing": false,
+          "declaredRole": "Comercial Bimby",
+          "declaredStartDate": "2006-09-04T23:00:00Z",
+          "declaredEndDate": "2024-03-25T00:00:00Z",
+          "declarationYear": 2026
+        }
+      ],
+      "tier": "C",
+      "exposure": {
+        "contractCount": 1,
+        "totalValueEUR": 1056.1,
+        "ajusteDiretoCount": 0,
+        "ajusteDiretoValueEUR": 0,
+        "distinctBuyers": 1,
+        "firstYear": 2021,
+        "lastYear": 2021,
+        "duringLinkCount": 1,
+        "duringLinkValueEUR": 1056.1,
+        "byYear": [
+          [
+            2021,
+            1,
+            1056.1
+          ]
+        ]
+      }
+    },
+    {
+      "nif": "506780902",
+      "displayName": "Câmara Municipal do Cartaxo",
+      "canonicalName": "Município do Cartaxo",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 14989,
+          "ongoing": false,
+          "declaredRole": "Membro da Assembleia Municipal",
+          "declaredStartDate": "2021-10-20T23:00:00Z",
+          "declaredEndDate": "2025-11-02T00:00:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "activity",
+          "declarationId": 14958,
+          "ongoing": false,
+          "declaredRole": "Membro da Assembleia Municipal",
+          "declaredStartDate": "2021-10-20T23:00:00Z",
+          "declaredEndDate": "2025-11-02T00:00:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "activity",
+          "declarationId": 14958,
+          "ongoing": true,
+          "declaredRole": "Vereadora",
+          "declaredStartDate": "2025-11-03T00:00:00Z",
+          "declarationYear": 2026
+        }
+      ],
+      "tier": "C",
+      "exposure": null
+    },
+    {
+      "nif": "600054128",
+      "displayName": "AR",
+      "canonicalName": "Assembleia da República",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 14989,
+          "ongoing": false,
+          "declaredRole": "DEPUTADA",
+          "declaredStartDate": "2024-03-26T00:00:00Z",
+          "declaredEndDate": "2025-06-01T23:00:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "activity",
+          "declarationId": 14958,
+          "ongoing": false,
+          "declaredRole": "Deputada",
+          "declaredStartDate": "2024-03-26T00:00:00Z",
+          "declaredEndDate": "2025-06-01T23:00:00Z",
+          "declarationYear": 2026
+        }
+      ],
+      "tier": "C",
+      "exposure": null
+    },
+    {
+      "nif": "600079791",
+      "displayName": "Agrupamento de Escolas Marcelino Mesquita",
+      "canonicalName": "Agrupamento de Escolas Marcelino Mesquita do Cartaxo",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 14989,
+          "ongoing": true,
+          "declaredRole": "Professora",
+          "declaredStartDate": "1986-08-31T23:00:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "activity",
+          "declarationId": 14958,
+          "ongoing": false,
+          "declaredRole": "Professora",
+          "declaredStartDate": "1986-08-31T23:00:00Z",
+          "declaredEndDate": "2024-03-25T00:00:00Z",
+          "declarationYear": 2026
+        }
+      ],
+      "tier": "C",
+      "exposure": null
+    }
+  ],
   "selfContracting": null,
   "totals": {
-    "linkedCompanies": 0,
-    "companiesWithContracts": 0,
-    "totalExposureEUR": 0
+    "linkedCompanies": 4,
+    "companiesWithContracts": 1,
+    "totalExposureEUR": 1056.1
   }
 }

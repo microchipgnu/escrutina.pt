@@ -7,14 +7,14 @@
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 3,
+    "totalContracts": 4,
     "supplierCount": 0,
     "supplierTotalEUR": 0,
-    "buyerCount": 3,
-    "buyerTotalEUR": 81779.52
+    "buyerCount": 4,
+    "buyerTotalEUR": 163707.02
   },
   "politicians": [
     {
@@ -68,11 +68,32 @@
           "valueEUR": 18104.5
         },
         "competitorCount": 0
+      },
+      {
+        "year": 2026,
+        "supplier": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "buyer": {
+          "count": 1,
+          "valueEUR": 81927.5
+        },
+        "competitorCount": 0
       }
     ],
     "byProcedureType": {},
     "supplierTop": [],
     "buyerTop": [
+      {
+        "id": 15603564,
+        "date": "2026-07-17",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 81927.5,
+        "otherPartyNif": "519163796",
+        "otherPartyName": "Ivo Sequeira Lima, Unipessoal",
+        "object": "Renovação e conservação de telhado de fibrocimento."
+      },
       {
         "id": 10144669,
         "date": "2023-07-12",
@@ -119,9 +140,15 @@
       "meanDiscountPct": null
     },
     "distinctBuyers": 0,
-    "distinctSuppliers": 3,
+    "distinctSuppliers": 4,
     "topBuyers": [],
     "topSuppliers": [
+      {
+        "nif": "519163796",
+        "name": "Ivo Sequeira Lima, Unipessoal",
+        "count": 1,
+        "valueEUR": 81927.5
+      },
       {
         "nif": "512037353",
         "name": "Auto Açoreana, Lda",

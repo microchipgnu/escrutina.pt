@@ -3,11 +3,12 @@
   "nif": "513584595",
   "canonicalName": "GESTLEGAL, Lda",
   "declaredNames": [
-    "GestLegal"
+    "GestLegal",
+    "Gestlegal, consultadoria e serviços"
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
     "totalContracts": 6,
@@ -20,6 +21,29 @@
     {
       "holderId": 6877,
       "name": "Susana Maria Aires de Sousa",
+      "tier": "C",
+      "kinds": [
+        "activity"
+      ],
+      "roles": [
+        "Direitos de Autor"
+      ],
+      "ongoing": true,
+      "exposure": {
+        "contractCount": 6,
+        "totalValueEUR": 18186.99,
+        "ajusteDiretoCount": 4,
+        "ajusteDiretoValueEUR": 7601.49,
+        "distinctBuyers": 3,
+        "firstYear": 2017,
+        "lastYear": 2024,
+        "duringLinkCount": 1,
+        "duringLinkValueEUR": 6360
+      }
+    },
+    {
+      "holderId": 12375,
+      "name": "Maria Paula Bonifácio Ribeiro de Faria",
       "tier": "C",
       "kinds": [
         "activity"
@@ -117,8 +141,9 @@
         "date": "2024-04-12",
         "procedureType": "Consulta Prévia",
         "valueEUR": 6360,
+        "valueAmendedEUR": 6945.8,
         "otherPartyNif": "501413197",
-        "otherPartyName": "Universidade do Porto",
+        "otherPartyName": "Universidade do Porto - Escola Superior de Enfermagem (ESEP)",
         "object": "Aquisição de serviços de edição e paginação da Revista da Faculdade de Direito da Universidade do Porto"
       },
       {
@@ -127,7 +152,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 4225.5,
         "otherPartyNif": "501413197",
-        "otherPartyName": "Universidade do Porto",
+        "otherPartyName": "Universidade do Porto - Escola Superior de Enfermagem (ESEP)",
         "object": "Edição, distribuição e venda de revista da Faculdade de Direito da Universidade do Porto"
       },
       {
@@ -136,7 +161,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 42.45,
         "otherPartyNif": "501328599",
-        "otherPartyName": "Autoridade de Supervisão de Seguros e Fundos de Pensões (ASF)",
+        "otherPartyName": "Autoridade de Supervisão de Seguros e Fundos de Pensões",
         "object": "Revista Legislação Jurisprud. - NRO 2017/00903"
       },
       {
@@ -145,7 +170,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 42.45,
         "otherPartyNif": "501328599",
-        "otherPartyName": "Autoridade de Supervisão de Seguros e Fundos de Pensões (ASF)",
+        "otherPartyName": "Autoridade de Supervisão de Seguros e Fundos de Pensões",
         "object": "Assinatura Revista"
       },
       {
@@ -154,7 +179,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 36.59,
         "otherPartyNif": "501328599",
-        "otherPartyName": "Autoridade de Supervisão de Seguros e Fundos de Pensões (ASF)",
+        "otherPartyName": "Autoridade de Supervisão de Seguros e Fundos de Pensões",
         "object": "Renovação assinatura NRO. 2017/00332"
       }
     ],
@@ -166,7 +191,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 12274.5,
         "otherPartyNif": "501617582",
-        "otherPartyName": "Universidade de Coimbra",
+        "otherPartyName": "Universidade de Coimbra (OE)",
         "object": "17I00404 - Aquisição de 1050 exemplares da obra “Estudos em Homenagem ao Prof. Doutor Costa Andrade”, para a Faculdade de Direito da Unievrs"
       }
     ],
@@ -179,8 +204,8 @@
       "valueEUR": 0
     },
     "amendments": {
-      "amendedContractCount": 0,
-      "amendmentDeltaEUR": 0
+      "amendedContractCount": 1,
+      "amendmentDeltaEUR": 585.8
     },
     "discounts": {
       "withAnuncioCount": 0,
@@ -191,7 +216,7 @@
     "topBuyers": [
       {
         "nif": "501413197",
-        "name": "Universidade do Porto",
+        "name": "Universidade do Porto - Escola Superior de Enfermagem (ESEP)",
         "count": 2,
         "valueEUR": 10585.5
       },
@@ -203,7 +228,7 @@
       },
       {
         "nif": "501328599",
-        "name": "Autoridade de Supervisão de Seguros e Fundos de Pensões (ASF)",
+        "name": "Autoridade de Supervisão de Seguros e Fundos de Pensões",
         "count": 3,
         "valueEUR": 121.49
       }

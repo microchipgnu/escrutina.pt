@@ -3,18 +3,19 @@
   "nif": "508820111",
   "canonicalName": "Escola Superior Náutica Infante D. Henrique",
   "declaredNames": [
-    "Escola Náutica Infante Dom Henrique"
+    "Escola Náutica Infante Dom Henrique",
+    "Escola Superior Nática Infante D Henrique"
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 340,
-    "supplierCount": 12,
-    "supplierTotalEUR": 489230.28,
-    "buyerCount": 328,
-    "buyerTotalEUR": 17143806.16
+    "totalContracts": 357,
+    "supplierCount": 13,
+    "supplierTotalEUR": 555930.28,
+    "buyerCount": 344,
+    "buyerTotalEUR": 17443765.27
   },
   "politicians": [
     {
@@ -29,8 +30,8 @@
       ],
       "ongoing": false,
       "exposure": {
-        "contractCount": 10,
-        "totalValueEUR": 467730,
+        "contractCount": 11,
+        "totalValueEUR": 534430,
         "ajusteDiretoCount": 5,
         "ajusteDiretoValueEUR": 168170,
         "distinctBuyers": 3,
@@ -38,6 +39,29 @@
         "lastYear": 2026,
         "duringLinkCount": 9,
         "duringLinkValueEUR": 416530
+      }
+    },
+    {
+      "holderId": 12509,
+      "name": "Jorge Miguel Alberto de Miranda",
+      "tier": "B",
+      "kinds": [
+        "activity"
+      ],
+      "roles": [
+        "Presidente do Conselho Geral"
+      ],
+      "ongoing": false,
+      "exposure": {
+        "contractCount": 11,
+        "totalValueEUR": 534430,
+        "ajusteDiretoCount": 5,
+        "ajusteDiretoValueEUR": 168170,
+        "distinctBuyers": 3,
+        "firstYear": 2015,
+        "lastYear": 2026,
+        "duringLinkCount": 2,
+        "duringLinkValueEUR": 117900
       }
     }
   ],
@@ -182,8 +206,8 @@
           "valueEUR": 0
         },
         "buyer": {
-          "count": 33,
-          "valueEUR": 4524374.64
+          "count": 29,
+          "valueEUR": 4237983.14
         },
         "competitorCount": 0
       },
@@ -194,8 +218,8 @@
           "valueEUR": 0
         },
         "buyer": {
-          "count": 76,
-          "valueEUR": 2988836.57
+          "count": 57,
+          "valueEUR": 2118511.54
         },
         "competitorCount": 0
       },
@@ -214,20 +238,20 @@
       {
         "year": 2026,
         "supplier": {
-          "count": 1,
-          "valueEUR": 51200
+          "count": 2,
+          "valueEUR": 117900
         },
         "buyer": {
-          "count": 30,
-          "valueEUR": 1608570.21
+          "count": 43,
+          "valueEUR": 1768225.67
         },
         "competitorCount": 0
       }
     ],
     "byProcedureType": {
       "Concurso público": {
-        "count": 4,
-        "valueEUR": 248360
+        "count": 5,
+        "valueEUR": 315060
       },
       "Ajuste Direto Regime Geral": {
         "count": 5,
@@ -248,6 +272,16 @@
         "otherPartyNif": "600008878",
         "otherPartyName": "Guarda Nacional Republicana",
         "object": "Aquisição de Formação Marítima para os militares da Unidade de Controlo Costeiro da Guarda Nacional Republicana (UCC/GNR)"
+      },
+      {
+        "id": 15588519,
+        "date": "2026-09-03",
+        "procedureType": "Concurso público",
+        "valueEUR": 66700,
+        "discountPct": 0.0045,
+        "otherPartyNif": "600008878",
+        "otherPartyName": "Guarda Nacional Republicana",
+        "object": "FORMAÇÃO PARA CURSOS DE NAVEGAÇÃO E SEGURANÇA MARÍTIMA: NÍVEL COSTEIRO"
       },
       {
         "id": 4672608,
@@ -330,7 +364,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 26500,
         "otherPartyNif": "511137753",
-        "otherPartyName": "APRAM - Administração dos Portos da Região Autónoma da Madeira, S. A.",
+        "otherPartyName": "APRAM - Administração dos Portos da Região Autónoma da Madeira, SA",
         "object": "Estudo para análise das condições de operação e ensaio de manobras no porto do Caniçal"
       }
     ],
@@ -404,16 +438,6 @@
         "object": "Aquisição de equipamentos para laboratórios da Escola Superior Náutica Infante D. Henrique (projeto Blue Hub School)"
       },
       {
-        "id": 10464055,
-        "date": "2024-01-04",
-        "procedureType": "Concurso público",
-        "valueEUR": 250515,
-        "discountPct": 0.7817,
-        "otherPartyNif": "508049237",
-        "otherPartyName": "Equiditec - Equipamentos e Formação, Lda.",
-        "object": "Aquisição de equipamentos para laboratórios da Escola Superior Náutica Infante D. Henrique (projeto Blue Hub School)"
-      },
-      {
         "id": 11531301,
         "date": "2025-06-03",
         "procedureType": "Concurso público",
@@ -422,16 +446,6 @@
         "otherPartyNif": "508648785",
         "otherPartyName": "TRUSTVISION - EQUIPAMENTOS, SISTEMAS E TELECOMUNICAÇÕES, LDA",
         "object": "Fornecimento e instalação de equipamentos de redes e sistemas informáticos da  ENIDH"
-      },
-      {
-        "id": 10464053,
-        "date": "2024-01-04",
-        "procedureType": "Concurso público",
-        "valueEUR": 185617,
-        "discountPct": 0.8383,
-        "otherPartyNif": "508049237",
-        "otherPartyName": "Equiditec - Equipamentos e Formação, Lda.",
-        "object": "Aquisição de equipamentos para laboratórios da Escola Superior Náutica Infante D. Henrique (projeto Blue Hub School)"
       },
       {
         "id": 10464053,
@@ -470,16 +484,6 @@
         "otherPartyNif": "513356924",
         "otherPartyName": "GOON SERVICES, LDA",
         "object": "Aquisição de serviços de higiene e limpeza da Escola Superior Náutica Infante D. Henrique durante 12 meses"
-      },
-      {
-        "id": 10450339,
-        "date": "2023-12-19",
-        "procedureType": "Concurso público",
-        "valueEUR": 140800,
-        "discountPct": 0.8773,
-        "otherPartyNif": "514065915",
-        "otherPartyName": "EXPT - SISTEMAS DE ENSINO E PESQUISA PARA LABORATÓRIO, LDA",
-        "object": "Aquisição de equipamentos para laboratórios da Escola Superior Náutica Infante D. Henrique (projeto Blue Hub School)"
       },
       {
         "id": 10450339,
@@ -638,16 +642,6 @@
         "object": "Aquisição de equipamentos para laboratórios da Escola Superior Náutica Infante D. Henrique (projeto Blue Hub School)"
       },
       {
-        "id": 10464073,
-        "date": "2024-01-04",
-        "procedureType": "Concurso público",
-        "valueEUR": 99900,
-        "discountPct": 0.913,
-        "otherPartyNif": "509400825",
-        "otherPartyName": "Bee2Solutions, Lda",
-        "object": "Aquisição de equipamentos para laboratórios da Escola Superior Náutica Infante D. Henrique (projeto Blue Hub School)"
-      },
-      {
         "id": 10652068,
         "date": "2024-03-28",
         "procedureType": "Concurso público",
@@ -664,16 +658,6 @@
         "otherPartyNif": "508010829",
         "otherPartyName": "Função Original, Lda",
         "object": "«Prestação de serviços de higiene e limpeza para o período de Fevereiro a Dezembro de 2023 para as instalações da ENIDH»"
-      },
-      {
-        "id": 10464047,
-        "date": "2024-01-04",
-        "procedureType": "Concurso público",
-        "valueEUR": 94999,
-        "discountPct": 0.9172,
-        "otherPartyNif": "509014208",
-        "otherPartyName": "Scansci - Equipamentos de laboratório Lda",
-        "object": "Aquisição de equipamentos para laboratórios da Escola Superior Náutica Infante D. Henrique (projeto Blue Hub School)"
       },
       {
         "id": 10464047,
@@ -713,15 +697,6 @@
         "otherPartyNif": "509459285",
         "otherPartyName": "NAVALETHES, LDA.",
         "object": "Aquisição de embarcações de salvamento rápidas"
-      },
-      {
-        "id": 10948203,
-        "date": "2023-12-19",
-        "procedureType": "Ao abrigo de acordo-quadro (art.º 259.º)",
-        "valueEUR": 85000,
-        "otherPartyNif": "502124083",
-        "otherPartyName": "Iberdrola Clientes Portugal Unipessoal",
-        "object": "Fornecimento de eletricidade em regime de mercado livre para Portugal Continental"
       },
       {
         "id": 10948203,
@@ -781,16 +756,6 @@
         "object": "Aquisição de equipamentos para laboratórios da Escola Superior Náutica Infante D. Henrique (projeto Blue Hub School)"
       },
       {
-        "id": 10464077,
-        "date": "2024-01-04",
-        "procedureType": "Concurso público",
-        "valueEUR": 73632,
-        "discountPct": 0.9358,
-        "otherPartyNif": "508049237",
-        "otherPartyName": "Equiditec - Equipamentos e Formação, Lda.",
-        "object": "Aquisição de equipamentos para laboratórios da Escola Superior Náutica Infante D. Henrique (projeto Blue Hub School)"
-      },
-      {
         "id": 2369768,
         "date": "2016-04-18",
         "procedureType": "Ao abrigo de acordo-quadro (art.º 259.º)",
@@ -817,6 +782,74 @@
         "otherPartyNif": "500347506",
         "otherPartyName": "Eurest Portugal Lda",
         "object": "aquisição de serviços para o fornecimento de refeições confecionadas e serviços associados ao funcionamento do refeitório da ENIDH - 26 de s"
+      },
+      {
+        "id": 7802323,
+        "date": "2021-08-06",
+        "procedureType": "Consulta Prévia",
+        "valueEUR": 67897.73,
+        "otherPartyNif": "502665629",
+        "otherPartyName": "MST - Multiserviços Técnicos, Lda.",
+        "object": "Empreitada para reparação de salas e oficinas na ENIDH"
+      },
+      {
+        "id": 11562996,
+        "date": "2025-07-09",
+        "procedureType": "Concurso público",
+        "valueEUR": 65103.88,
+        "valueAmendedEUR": 74996.88,
+        "discountPct": 0.8857,
+        "otherPartyNif": "510268625",
+        "otherPartyName": "Ciberadvantage, Lda.",
+        "object": "Lote 5 : Fornecimento e instalação de uma Rede de Cabos Estruturada em CAT6a e Fibras Óticas"
+      },
+      {
+        "id": 9192150,
+        "date": "2022-03-30",
+        "procedureType": "Consulta Prévia",
+        "valueEUR": 63243.72,
+        "otherPartyNif": "502120070",
+        "otherPartyName": "KONICA MINOLTA BUSINESS SOLUTIONS PORTUGAL, UNIPESSOAL, LDA",
+        "object": "Aquisição Serviço de Cópia e Impressão em Regime de Outsourcing"
+      },
+      {
+        "id": 10464061,
+        "date": "2024-01-04",
+        "procedureType": "Concurso público",
+        "valueEUR": 60306,
+        "discountPct": 0.9475,
+        "otherPartyNif": "514265906",
+        "otherPartyName": "SEEFIND, LDA",
+        "object": "Aquisição de equipamentos para laboratórios da Escola Superior Náutica Infante D. Henrique (projeto Blue Hub School)"
+      },
+      {
+        "id": 11973952,
+        "date": "2025-11-24",
+        "procedureType": "Concurso público",
+        "valueEUR": 59379.75,
+        "discountPct": 0,
+        "otherPartyNif": "505954800",
+        "otherPartyName": "Infosquad",
+        "object": "Reforço e modernização da infraestrutura de cibersegurança da ENIDH"
+      },
+      {
+        "id": 10833521,
+        "date": "2024-07-17",
+        "procedureType": "Concurso público",
+        "valueEUR": 58320,
+        "discountPct": 0.1255,
+        "otherPartyNif": "514308060",
+        "otherPartyName": "DIPJ - SERVIÇOS, LDA.",
+        "object": "Aquisição de serviços de higiene e limpeza da Escola Superior Náutica Infante D. Henrique"
+      },
+      {
+        "id": 15025255,
+        "date": "2026-05-28",
+        "procedureType": "Consulta Prévia",
+        "valueEUR": 57500,
+        "otherPartyNif": "504012681",
+        "otherPartyName": "DFK & Associados,SROC, Lda",
+        "object": "Aquisição de serviços de serviços de Fiscal Único - 5 anos"
       }
     ],
     "competitorTop": [],
@@ -825,19 +858,19 @@
       "valueEUR": 0
     },
     "buyerNotShown": {
-      "count": 282,
-      "valueEUR": 4598883.31
+      "count": 272,
+      "valueEUR": 4100534.16
     },
     "amendments": {
       "amendedContractCount": 0,
       "amendmentDeltaEUR": 0
     },
     "discounts": {
-      "withAnuncioCount": 4,
-      "meanDiscountPct": 0.0109,
+      "withAnuncioCount": 5,
+      "meanDiscountPct": 0.0096,
       "histogram": [
         0,
-        3,
+        4,
         1,
         0,
         0,
@@ -846,17 +879,17 @@
       ]
     },
     "distinctBuyers": 3,
-    "distinctSuppliers": 160,
+    "distinctSuppliers": 164,
     "topBuyers": [
       {
         "nif": "600008878",
         "name": "Guarda Nacional Republicana",
-        "count": 7,
-        "valueEUR": 359230
+        "count": 8,
+        "valueEUR": 425930
       },
       {
         "nif": "511137753",
-        "name": "APRAM - Administração dos Portos da Região Autónoma da Madeira, S. A.",
+        "name": "APRAM - Administração dos Portos da Região Autónoma da Madeira, SA",
         "count": 2,
         "valueEUR": 77700
       },
@@ -875,12 +908,6 @@
         "valueEUR": 4648531.68
       },
       {
-        "nif": "508049237",
-        "name": "Equiditec, Equipamentos e Formação, Lda",
-        "count": 12,
-        "valueEUR": 1045177.86
-      },
-      {
         "nif": "502115505",
         "name": "CLEMARQUE - Engenharia e Construções, Lda.",
         "count": 1,
@@ -893,10 +920,10 @@
         "valueEUR": 554629.87
       },
       {
-        "nif": "514065915",
-        "name": "EXPT - SISTEMAS DE ENSINO E PESQUISA PARA LABORATÓRIO, LDA",
-        "count": 2,
-        "valueEUR": 281600
+        "nif": "508049237",
+        "name": "Equiditec, Equipamentos e Formação, Lda",
+        "count": 7,
+        "valueEUR": 528758.86
       },
       {
         "nif": "515608106",
@@ -927,6 +954,12 @@
         "name": "Pulsar - Equipamentos Maritimos e Industriais,Lda",
         "count": 8,
         "valueEUR": 202030.84
+      },
+      {
+        "nif": "500347506",
+        "name": "Eurest",
+        "count": 3,
+        "valueEUR": 198504
       }
     ]
   }

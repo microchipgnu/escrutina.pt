@@ -59,8 +59,8 @@
       "year": 2024
     }
   ],
-  "declarationCount": 6,
-  "mostRecentDeclarationId": 13770,
+  "declarationCount": 7,
+  "mostRecentDeclarationId": 14765,
   "parliamentary": {
     "matched": true,
     "ambiguous": false,
@@ -73,8 +73,8 @@
       "XVI",
       "XVII"
     ],
-    "initiativeCount": 231,
-    "interventionCount": 21,
+    "initiativeCount": 416,
+    "interventionCount": 28,
     "committeeCount": 8
   },
   "companies": [
@@ -83,6 +83,15 @@
       "displayName": "Exército Português",
       "canonicalName": "Estado-Maior do Exército",
       "links": [
+        {
+          "kind": "activity",
+          "declarationId": 14765,
+          "ongoing": false,
+          "declaredRole": "Militar",
+          "declaredStartDate": "1981-09-28T18:45:00Z",
+          "declaredEndDate": "2024-03-25T19:51:00Z",
+          "declarationYear": 2026
+        },
         {
           "kind": "activity",
           "declarationId": 13770,
@@ -122,11 +131,11 @@
       ],
       "tier": "C",
       "exposure": {
-        "contractCount": 91,
-        "totalValueEUR": 824961.81,
-        "ajusteDiretoCount": 67,
-        "ajusteDiretoValueEUR": 694258.87,
-        "distinctBuyers": 46,
+        "contractCount": 95,
+        "totalValueEUR": 867478.09,
+        "ajusteDiretoCount": 68,
+        "ajusteDiretoValueEUR": 705778.87,
+        "distinctBuyers": 48,
         "firstYear": 2012,
         "lastYear": 2026,
         "duringLinkCount": 60,
@@ -204,8 +213,8 @@
           ],
           [
             2026,
-            3,
-            26258.68
+            7,
+            68774.96
           ]
         ]
       }
@@ -213,8 +222,16 @@
     {
       "nif": "506811662",
       "displayName": "Assembleia Municipal Sabugal",
-      "canonicalName": "Município de Sabugal",
+      "canonicalName": "Município do Sabugal",
       "links": [
+        {
+          "kind": "activity",
+          "declarationId": 14765,
+          "ongoing": true,
+          "declaredRole": "Deputado Municipal",
+          "declaredStartDate": "2025-10-31T12:35:00Z",
+          "declarationYear": 2026
+        },
         {
           "kind": "activity",
           "declarationId": 13770,
@@ -265,8 +282,16 @@
     {
       "nif": "500379327",
       "displayName": "Assembleia da República",
-      "canonicalName": "Valor Horizontal - Sociedade Imobiliária, S.A.",
+      "canonicalName": "Papelaria Americana, SA",
       "links": [
+        {
+          "kind": "activity",
+          "declarationId": 14765,
+          "ongoing": true,
+          "declaredRole": "Deputado",
+          "declaredStartDate": "2024-03-26T00:00:00Z",
+          "declarationYear": 2026
+        },
         {
           "kind": "activity",
           "declarationId": 13770,
@@ -302,15 +327,15 @@
       ],
       "tier": "C",
       "exposure": {
-        "contractCount": 5,
-        "totalValueEUR": 5123.41,
+        "contractCount": 6,
+        "totalValueEUR": 8660.85,
         "ajusteDiretoCount": 4,
         "ajusteDiretoValueEUR": 4093.83,
-        "distinctBuyers": 4,
+        "distinctBuyers": 5,
         "firstYear": 2012,
-        "lastYear": 2015,
-        "duringLinkCount": 0,
-        "duringLinkValueEUR": 0,
+        "lastYear": 2026,
+        "duringLinkCount": 1,
+        "duringLinkValueEUR": 3537.44,
         "byYear": [
           [
             2012,
@@ -326,6 +351,11 @@
             2015,
             1,
             202.8
+          ],
+          [
+            2026,
+            1,
+            3537.44
           ]
         ]
       }
@@ -335,6 +365,15 @@
       "displayName": "Assembleia Municipal de Mafra",
       "canonicalName": "Município de Mafra",
       "links": [
+        {
+          "kind": "activity",
+          "declarationId": 14765,
+          "ongoing": false,
+          "declaredRole": "Deputado Municipal",
+          "declaredStartDate": "2021-10-02T17:42:00Z",
+          "declaredEndDate": "2023-02-10T18:43:00Z",
+          "declarationYear": 2026
+        },
         {
           "kind": "activity",
           "declarationId": 13770,
@@ -396,8 +435,16 @@
     {
       "nif": "513025766",
       "displayName": "ACIMRBSE",
-      "canonicalName": "Comunidade Intermunicipal Região Beiras e Serra da Estrela",
+      "canonicalName": "Comunidade Intermunicipal das Beiras e Serra da Estrela",
       "links": [
+        {
+          "kind": "activity",
+          "declarationId": 14765,
+          "ongoing": true,
+          "declaredRole": "Deputado Intermunicipal",
+          "declaredStartDate": "2026-01-27T12:10:00Z",
+          "declarationYear": 2026
+        },
         {
           "kind": "activity",
           "declarationId": 13770,
@@ -415,6 +462,6 @@
   "totals": {
     "linkedCompanies": 5,
     "companiesWithContracts": 3,
-    "totalExposureEUR": 880001.02
+    "totalExposureEUR": 926054.74
   }
 }

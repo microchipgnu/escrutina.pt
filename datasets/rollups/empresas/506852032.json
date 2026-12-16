@@ -3,22 +3,36 @@
   "nif": "506852032",
   "canonicalName": "Município de Sernancelhe",
   "declaredNames": [
+    "ASSEMBLEIA DE COMPARTES",
     "Camara Municipal de Sernancelhe",
     "Câmara Municipal",
     "Câmara Municipal de Sernancelhe"
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 1571,
+    "totalContracts": 1717,
     "supplierCount": 0,
     "supplierTotalEUR": 0,
-    "buyerCount": 1571,
-    "buyerTotalEUR": 73749149.17
+    "buyerCount": 1717,
+    "buyerTotalEUR": 78233707.81
   },
   "politicians": [
+    {
+      "holderId": 3823,
+      "name": "Luís Manuel Faustino Nobre dos Santos",
+      "tier": "B",
+      "kinds": [
+        "activity"
+      ],
+      "roles": [
+        "PRESIDENTE DO CONSELHO DIRETIVO DA ASSEMBLEIA DOS COMPARTES"
+      ],
+      "ongoing": true,
+      "exposure": null
+    },
     {
       "holderId": 6059,
       "name": "Carlos Silva Santiago",
@@ -249,8 +263,8 @@
           "valueEUR": 0
         },
         "buyer": {
-          "count": 136,
-          "valueEUR": 3252630.63
+          "count": 209,
+          "valueEUR": 6907104.52
         },
         "competitorCount": 0
       }
@@ -259,11 +273,21 @@
     "supplierTop": [],
     "buyerTop": [
       {
+        "id": 15495140,
+        "date": "2026-08-03",
+        "procedureType": "Concurso público",
+        "valueEUR": 1353506.07,
+        "discountPct": 0.1015,
+        "otherPartyNif": "515888427",
+        "otherPartyName": "Ambidag, Lda",
+        "object": "Alteração e Ampliação da Escola Básica do 1º ciclo de Sernancelhe."
+      },
+      {
         "id": 11140658,
         "date": "2025-01-06",
         "procedureType": "Concurso público",
         "valueEUR": 1312000,
-        "valueAmendedEUR": 1312536.69,
+        "valueAmendedEUR": 1312536.99,
         "otherPartyNif": "504929550",
         "otherPartyName": "MATOS & PINTO, Construções Lda",
         "object": "Construção de Habitação Multifamiliar na Rua Nova do Cemitério - ELH."
@@ -314,8 +338,8 @@
         "procedureType": "Concurso público",
         "valueEUR": 747245.9,
         "discountPct": 0.1138,
-        "otherPartyNif": "507513908",
-        "otherPartyName": "I-Sete Inovação Soluções Económicas e Tecnologias Ecológicas, SA",
+        "otherPartyNif": "509263976",
+        "otherPartyName": "Enernel-Sistemas de Energia, Lda",
         "object": "Requalificação Energética da Iluminação Pública de Sernancelhe"
       },
       {
@@ -338,6 +362,16 @@
         "otherPartyNif": "503694479",
         "otherPartyName": "Floponor, SA",
         "object": "construção de obras de urbanização da zona empresarial de Sernancelhe - fase 2"
+      },
+      {
+        "id": 15600616,
+        "date": "2026-08-31",
+        "procedureType": "Concurso público",
+        "valueEUR": 564264,
+        "discountPct": 0.0204,
+        "otherPartyNif": "504276514",
+        "otherPartyName": "RESUR - Gestão de Resíduos e Higiene Urbana Lda",
+        "object": "Aquisição de Serviços de Recolha e Transporte a Destino Final de Resíduos Sólidos Urbanos no Concelho de Sernancelhe."
       },
       {
         "id": 2229884,
@@ -365,6 +399,7 @@
         "date": "2025-05-29",
         "procedureType": "Concurso público",
         "valueEUR": 531340.71,
+        "valueAmendedEUR": 540812.81,
         "discountPct": 0.0199,
         "otherPartyNif": "506034453",
         "otherPartyName": "Gualdim Anciães Amado & Filhos lda",
@@ -508,7 +543,7 @@
         "date": "2025-09-15",
         "procedureType": "Concurso público",
         "valueEUR": 349980.79,
-        "valueAmendedEUR": 401325.86,
+        "valueAmendedEUR": 402877.06,
         "discountPct": 0.0429,
         "otherPartyNif": "515819352",
         "otherPartyName": "SL3D, Lda.",
@@ -560,6 +595,7 @@
         "date": "2025-11-26",
         "procedureType": "Concurso público",
         "valueEUR": 298985.3,
+        "valueAmendedEUR": 320509.3,
         "discountPct": 0.0167,
         "otherPartyNif": "513157301",
         "otherPartyName": "ASCENDETALENTO - UNIPESSOAL LDA",
@@ -570,6 +606,7 @@
         "date": "2025-09-26",
         "procedureType": "Concurso público",
         "valueEUR": 286486.89,
+        "valueAmendedEUR": 284745.23,
         "discountPct": 0.1023,
         "otherPartyNif": "506908909",
         "otherPartyName": "TERRAPLANAGENS OLIVEIRA & SEQUEIRA, LDA",
@@ -591,6 +628,7 @@
         "date": "2026-01-20",
         "procedureType": "Concurso público",
         "valueEUR": 285334.21,
+        "valueAmendedEUR": 292260.35,
         "discountPct": 0.0245,
         "otherPartyNif": "506034453",
         "otherPartyName": "Gualdim Anciaes Amado & Filhos, Lda",
@@ -747,27 +785,6 @@
         "otherPartyNif": "501559914",
         "otherPartyName": "EMBEIRAL, ENGENHARIA E CONSTRUÇÃO SA",
         "object": "Obras de Urbanização do Loteamento no Terreno sito na Confluência da Avenida das Tílias com a Rua da Calçada em Sernancelhe"
-      },
-      {
-        "id": 11726833,
-        "date": "2025-09-03",
-        "procedureType": "Concurso público",
-        "valueEUR": 204736.24,
-        "valueAmendedEUR": 206260.58,
-        "discountPct": 0,
-        "otherPartyNif": "505355760",
-        "otherPartyName": "ENERMETER-SISTEMAS DE MEDIÇÃO, UNIPESSOAL LDA",
-        "object": "Fornecimento e instalação de contadores inteligentes em várias freguesias do concelho de Sernancelhe."
-      },
-      {
-        "id": 4494262,
-        "date": "2018-05-14",
-        "procedureType": "Concurso público",
-        "valueEUR": 203985.08,
-        "discountPct": 0.15,
-        "otherPartyNif": "506034453",
-        "otherPartyName": "Gualdim Anciães Amado & Filhos, Lda",
-        "object": "CONSTRUÇÃO DE ADUTORAS ENTRE VILA DA PONTE, FREIXINHO E PENSO"
       }
     ],
     "competitorTop": [],
@@ -776,8 +793,8 @@
       "valueEUR": 0
     },
     "buyerNotShown": {
-      "count": 1470,
-      "valueEUR": 32901868.59
+      "count": 1543,
+      "valueEUR": 35047293.73
     },
     "amendments": {
       "amendedContractCount": 0,
@@ -788,7 +805,7 @@
       "meanDiscountPct": null
     },
     "distinctBuyers": 0,
-    "distinctSuppliers": 368,
+    "distinctSuppliers": 385,
     "topBuyers": [],
     "topSuppliers": [
       {
@@ -822,34 +839,34 @@
         "valueEUR": 1483081.38
       },
       {
+        "nif": "515888427",
+        "name": "AMBIDAG",
+        "count": 3,
+        "valueEUR": 1416911.98
+      },
+      {
         "nif": "506127818",
         "name": "LARLUX LDA",
-        "count": 15,
-        "valueEUR": 1192368.84
+        "count": 16,
+        "valueEUR": 1246368.84
+      },
+      {
+        "nif": "504276514",
+        "name": "Resur - Gestão de Resíduos e Higiene Urbana, Lda",
+        "count": 7,
+        "valueEUR": 1046285
       },
       {
         "nif": "513157301",
         "name": "ASCENDETALENTO, Unipessoal, Lda",
-        "count": 6,
-        "valueEUR": 961549.89
+        "count": 7,
+        "valueEUR": 1012669.3
       },
       {
         "nif": "506488616",
         "name": "Luís Leitão e Filho Lda",
         "count": 11,
         "valueEUR": 950227.05
-      },
-      {
-        "nif": "507513908",
-        "name": "I-SETE – Inovação, Soluções Económicas e Tecnologia Ecológica, Lda.",
-        "count": 4,
-        "valueEUR": 939582.3
-      },
-      {
-        "nif": "509263976",
-        "name": "Enernel Sistemas de Energia, Lda",
-        "count": 5,
-        "valueEUR": 798403.92
       }
     ]
   }

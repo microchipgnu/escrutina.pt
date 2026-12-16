@@ -8,14 +8,14 @@
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 1,
+    "totalContracts": 2,
     "supplierCount": 0,
     "supplierTotalEUR": 0,
-    "buyerCount": 1,
-    "buyerTotalEUR": 118714.9
+    "buyerCount": 2,
+    "buyerTotalEUR": 184812.64
   },
   "politicians": [
     {
@@ -58,6 +58,18 @@
           "valueEUR": 118714.9
         },
         "competitorCount": 0
+      },
+      {
+        "year": 2026,
+        "supplier": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "buyer": {
+          "count": 1,
+          "valueEUR": 66097.74
+        },
+        "competitorCount": 0
       }
     ],
     "byProcedureType": {},
@@ -71,6 +83,15 @@
         "otherPartyNif": "506299007",
         "otherPartyName": "Pinhalfer - Caixilharias e Serralharia, Lda",
         "object": "Trabalhos de construção civil de reabilitação de um edifício existente a destinar a Centro Museológico da Arte Cesteira da Ribeira de Nisa."
+      },
+      {
+        "id": 15601037,
+        "date": "2026-09-08",
+        "procedureType": "Consulta Prévia",
+        "valueEUR": 66097.74,
+        "otherPartyNif": "514327200",
+        "otherPartyName": "MJBP",
+        "object": "Remodelação da Cobertura do Espaço Multiusos da Freguesia de Ribeira de Nisa"
       }
     ],
     "competitorTop": [],
@@ -91,7 +112,7 @@
       "meanDiscountPct": null
     },
     "distinctBuyers": 0,
-    "distinctSuppliers": 1,
+    "distinctSuppliers": 2,
     "topBuyers": [],
     "topSuppliers": [
       {
@@ -99,6 +120,12 @@
         "name": "Pinhalfer - Caixilharias e Serralharia, Lda",
         "count": 1,
         "valueEUR": 118714.9
+      },
+      {
+        "nif": "514327200",
+        "name": "MJBP",
+        "count": 1,
+        "valueEUR": 66097.74
       }
     ]
   }

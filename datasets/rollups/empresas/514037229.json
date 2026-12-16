@@ -7,12 +7,12 @@
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 12,
-    "supplierCount": 12,
-    "supplierTotalEUR": 223255.18,
+    "totalContracts": 13,
+    "supplierCount": 13,
+    "supplierTotalEUR": 243105.18,
     "buyerCount": 0,
     "buyerTotalEUR": 0
   },
@@ -30,15 +30,15 @@
       ],
       "ongoing": true,
       "exposure": {
-        "contractCount": 12,
-        "totalValueEUR": 223255.18,
-        "ajusteDiretoCount": 4,
-        "ajusteDiretoValueEUR": 40823.14,
-        "distinctBuyers": 6,
+        "contractCount": 13,
+        "totalValueEUR": 243105.18,
+        "ajusteDiretoCount": 5,
+        "ajusteDiretoValueEUR": 60673.14,
+        "distinctBuyers": 7,
         "firstYear": 2019,
         "lastYear": 2026,
-        "duringLinkCount": 9,
-        "duringLinkValueEUR": 202528.98
+        "duringLinkCount": 10,
+        "duringLinkValueEUR": 222378.98
       }
     }
   ],
@@ -107,8 +107,8 @@
       {
         "year": 2026,
         "supplier": {
-          "count": 1,
-          "valueEUR": 15900
+          "count": 2,
+          "valueEUR": 35750
         },
         "buyer": {
           "count": 0,
@@ -122,13 +122,13 @@
         "count": 2,
         "valueEUR": 118315.53
       },
+      "Ajuste Direto Regime Geral": {
+        "count": 5,
+        "valueEUR": 60673.14
+      },
       "Consulta Prévia": {
         "count": 3,
         "valueEUR": 43390.31
-      },
-      "Ajuste Direto Regime Geral": {
-        "count": 4,
-        "valueEUR": 40823.14
       },
       "Ajuste direto simplificado": {
         "count": 3,
@@ -143,7 +143,7 @@
         "valueEUR": 91287.68,
         "discountPct": 0.0001,
         "otherPartyNif": "508203970",
-        "otherPartyName": "Instituto Nacional de Medicina Legal e Ciências Forenses, I. P.",
+        "otherPartyName": "Instituto Nacional de Medicina Legal e Ciências Forenses, IP",
         "object": "Delegação Sul_9270_Fornecimento e instalação de equipamento para a sala de autópsias e frigoríficos mortuários para o GMLF da Grande Lisboa "
       },
       {
@@ -152,7 +152,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 28250,
         "otherPartyNif": "510123210",
-        "otherPartyName": "Centro Hospitalar do Baixo Vouga, E.P.E.",
+        "otherPartyName": "Unidade Local de Saúde da Região de Aveiro, EPE",
         "object": "Fornecimento e Instalação de Frigorífico Mortuário, Carros e Armários"
       },
       {
@@ -162,8 +162,17 @@
         "valueEUR": 27027.85,
         "discountPct": 0.0517,
         "otherPartyNif": "508203970",
-        "otherPartyName": "Instituto Nacional de Medicina Legal e Ciências Forenses, I. P.",
+        "otherPartyName": "Instituto Nacional de Medicina Legal e Ciências Forenses, IP",
         "object": "5262009630- Substituição de câmaras frigoríficas do GMLF do Barlavento Algarvio do INMLCF, I.P."
+      },
+      {
+        "id": 15454030,
+        "date": "2026-06-03",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 19850,
+        "otherPartyNif": "506361381",
+        "otherPartyName": "Unidade Local de Saúde de Barcelos\\/Esposende, EPE",
+        "object": "AD 47003426 - Aquisição de frigorífico mortuário para 6 corpos e Carro Elevatório Elétrico"
       },
       {
         "id": 7329103,
@@ -197,7 +206,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 8890,
         "otherPartyNif": "508203970",
-        "otherPartyName": "Instituto Nacional de Medicina Legal e Ciências Forenses, I. P.",
+        "otherPartyName": "Instituto Nacional de Medicina Legal e Ciências Forenses, IP",
         "object": "Delegação Sul_9297_Câmara frigorífica para Portalegre e prateleira para câmara frigorífica de Elvas, do INMLCF, IP"
       },
       {
@@ -206,7 +215,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 8340.31,
         "otherPartyNif": "510123210",
-        "otherPartyName": "Centro Hospitalar do Baixo Vouga, E.P.E.",
+        "otherPartyName": "Unidade Local de Saúde da Região de Aveiro, EPE",
         "object": "Fornecimento de 1 Frigorífico Mortuário para 2 Corpos e 1 Carro Elevatório Elétrico"
       },
       {
@@ -215,7 +224,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 7125,
         "otherPartyNif": "508203970",
-        "otherPartyName": "Instituto Nacional de Medicina Legal e Ciências Forenses, I. P.",
+        "otherPartyName": "Instituto Nacional de Medicina Legal e Ciências Forenses, IP",
         "object": "Delegação Sul_8005_Equipamento Sala de Autópsias DS/Cascais/Santarém"
       },
       {
@@ -224,7 +233,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 6800,
         "otherPartyNif": "508094461",
-        "otherPartyName": "Unidade Local de Saúde do Norte Alentejano, E. P. E.",
+        "otherPartyName": "Unidade Local de Saúde do Alto Alentejo, EPE",
         "object": "Aquisição de Câmara de Cadáveres para o Centro de Saúde de Ponte de Sôr"
       },
       {
@@ -232,7 +241,7 @@
         "procedureType": "Ajuste direto simplificado",
         "valueEUR": 4298.85,
         "otherPartyNif": "507618319",
-        "otherPartyName": "Centro Hospitalar de Lisboa Ocidental, E. P. E.",
+        "otherPartyName": "Unidade Local de Saúde de Lisboa Ocidental, E. P. E.",
         "object": "11805600 - Fornecimento de carro elevatório eléctrico e rectificação de alturas no interior dos frigoríficos da Morgue"
       },
       {
@@ -253,7 +262,7 @@
         "valueEUR": 15839.4,
         "discountPct": 0.0891,
         "otherPartyNif": "509822932",
-        "otherPartyName": "Centro Hospitalar de Leiria, E. P. E.",
+        "otherPartyName": "Unidade Local de Saúde da Região de Leiria, EPE",
         "object": "A4/1700/2022 - sacos para transporte cadaveres"
       },
       {
@@ -291,18 +300,18 @@
         0
       ]
     },
-    "distinctBuyers": 6,
+    "distinctBuyers": 7,
     "distinctSuppliers": 0,
     "topBuyers": [
       {
         "nif": "508203970",
-        "name": "Instituto Nacional de Medicina Legal e Ciências Forenses, I. P.",
+        "name": "Instituto Nacional de Medicina Legal e Ciências Forenses, IP",
         "count": 5,
         "valueEUR": 150230.53
       },
       {
         "nif": "510123210",
-        "name": "Centro Hospitalar do Baixo Vouga, E.P.E.",
+        "name": "Unidade Local de Saúde da Região de Aveiro, EPE",
         "count": 2,
         "valueEUR": 36590.31
       },
@@ -313,14 +322,20 @@
         "valueEUR": 25201.34
       },
       {
+        "nif": "506361381",
+        "name": "Unidade Local de Saúde de Barcelos\\/Esposende, EPE",
+        "count": 1,
+        "valueEUR": 19850
+      },
+      {
         "nif": "508094461",
-        "name": "Unidade Local de Saúde do Norte Alentejano, E. P. E.",
+        "name": "Unidade Local de Saúde do Alto Alentejo, EPE",
         "count": 1,
         "valueEUR": 6800
       },
       {
         "nif": "507618319",
-        "name": "Centro Hospitalar de Lisboa Ocidental, E. P. E.",
+        "name": "Unidade Local de Saúde de Lisboa Ocidental, E. P. E.",
         "count": 1,
         "valueEUR": 4298.85
       },

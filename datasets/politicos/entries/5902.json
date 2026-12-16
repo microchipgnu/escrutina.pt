@@ -2,9 +2,21 @@
   "schemaVersion": 1,
   "holderId": 5902,
   "name": "João José Rodrigues Tilly",
-  "nif": "187537763",
+  "nif": null,
   "oppositionKeys": [],
   "declarations": [
+    {
+      "declarationId": 14257,
+      "natureType": 16,
+      "natureTypeLabel": "Replace",
+      "year": 2026,
+      "startDate": "2025-06-02T23:00:00.000Z",
+      "endDate": null,
+      "entity": "Assembleia da República",
+      "board": "Assembleia da República",
+      "role": "Deputado",
+      "deliveryDate": "2026-07-07T17:43:15.927Z"
+    },
     {
       "declarationId": 6845,
       "natureType": 32,
@@ -54,8 +66,132 @@
       "deliveryDate": "2024-05-22T19:03:18.010Z"
     }
   ],
-  "mostRecentDeclarationId": 6845,
+  "mostRecentDeclarationId": 14257,
   "content": [
+    {
+      "declarationId": 14257,
+      "fields": [
+        {
+          "uuid": "b8de313d-cc0d-445d-b211-368794d7a2df",
+          "label": "Exercício de funções em regime de exclusividade",
+          "type": "RadioBtn",
+          "value": "1"
+        },
+        {
+          "uuid": "54854c64-5845-40bb-a536-8c03da55420a",
+          "label": "Sexo",
+          "type": "RadioBtn",
+          "value": "M"
+        },
+        {
+          "uuid": "a5bf96eb-8af0-4c05-bb76-a15f57f8490d",
+          "label": "Naturalidade",
+          "type": "Text",
+          "value": "Português"
+        },
+        {
+          "uuid": "25fa81a1-70d2-4fca-8292-4717ba2e8cdb",
+          "label": "Data nascimento",
+          "type": "DatePicker",
+          "value": "1960-05-30T23:00:00"
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826211",
+          "label": "Estado Civil",
+          "type": "Multiselect",
+          "value": 2
+        },
+        {
+          "uuid": "2b75bfd8-392e-49d7-866f-1353a5e765c3",
+          "label": "Concelho",
+          "type": "Text",
+          "value": "Seia"
+        }
+      ],
+      "lists": [
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 0,
+          "cells": {
+            "col1": "professor",
+            "col2": "Agrupamento de Escolas de Seia",
+            "col3": "Estabelecimento de Ensino",
+            "col4": "Seia",
+            "col5": "0",
+            "col6": "1985-09-01T17:42:00Z",
+            "col7": "2024-03-25T18:43:00Z",
+            "col8": "false",
+            "col9": "600084388"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 1,
+          "cells": {
+            "col1": "Membro do Conselho Nacional do partido CHEGA",
+            "col2": "Partido CHEGA",
+            "col3": "Política",
+            "col4": "Rua Miguel Lupi 12 - 1ºdrt. 1200-725 Lisboa",
+            "col5": "0",
+            "col6": "2024-01-01T00:00:00Z",
+            "col7": null,
+            "col8": "false",
+            "col9": "515540420"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 2,
+          "cells": {
+            "col1": "Deputado Municipal ",
+            "col2": "Assembleia Municipal de Seia",
+            "col3": "Política",
+            "col4": "Seia",
+            "col5": "0",
+            "col6": "2021-10-16T23:00:00Z",
+            "col7": null,
+            "col8": "false",
+            "col9": "506676170"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 3,
+          "cells": {
+            "col1": "Deputado ",
+            "col2": "Assembleia da República",
+            "col3": "Orgão de Soberania",
+            "col4": "Lisboa",
+            "col5": "1",
+            "col6": "2024-03-26T00:00:00Z",
+            "col7": null,
+            "col8": "false",
+            "col9": "600054128"
+          }
+        },
+        {
+          "templateUuid": "62fb0107-a68d-4ba2-822b-bc8adc54369b",
+          "rowIndex": 0,
+          "cells": {
+            "col1": "525,80€",
+            "col2": "Município de Seia",
+            "col3": "Assembleia Municipal de Seia",
+            "col4": "Senhas de presença como Deputado Municipal",
+            "col5": "2025-01-01T00:00:00Z",
+            "col6": "506676170",
+            "col7": "2025-12-31T00:00:00Z",
+            "col8": 0,
+            "col9": null
+          }
+        }
+      ],
+      "hiddenByReason": {
+        "0": 200,
+        "1": 82,
+        "4": 10,
+        "5": 1
+      }
+    },
     {
       "declarationId": 6845,
       "fields": [
@@ -420,7 +556,7 @@
   "provenance": {
     "sourceId": "entidade_transparencia",
     "sourceUrl": "https://entidadetransparencia.pt/titularidades/holder-5902/declaracoes",
-    "fetchedAt": "2026-04-22T16:14:03.852Z",
+    "fetchedAt": "2026-12-16T15:57:48.232Z",
     "extractorVersion": "ept-declarations@0.2.0"
   }
 }

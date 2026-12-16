@@ -5,6 +5,24 @@
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-6003/declaracoes",
   "offices": [
     {
+      "role": "Tesoureiro",
+      "entity": "Junta de Freguesia de Vila do Conde",
+      "board": "Junta de Freguesia",
+      "startDate": "2026-05-20T14:13:00.000Z",
+      "endDate": "2029-10-31T15:13:00.000Z",
+      "natureTypeLabel": "Replace",
+      "year": 2026
+    },
+    {
+      "role": "Tesoureiro",
+      "entity": "Junta de Freguesia de Vila do Conde",
+      "board": "Junta de Freguesia",
+      "startDate": "2026-05-20T14:13:00.000Z",
+      "endDate": "2029-10-31T15:13:00.000Z",
+      "natureTypeLabel": "Substituição",
+      "year": 2026
+    },
+    {
       "role": "Vogal",
       "entity": "Junta de Freguesia de Vila do Conde",
       "board": "Junta de Freguesia",
@@ -14,13 +32,46 @@
       "year": 2025
     }
   ],
-  "declarationCount": 1,
-  "mostRecentDeclarationId": 8526,
+  "declarationCount": 3,
+  "mostRecentDeclarationId": 14700,
   "parliamentary": null,
-  "companies": [],
+  "companies": [
+    {
+      "nif": "510068413",
+      "displayName": "MorgadodaCosta - Artigos de Pesca, Lda",
+      "links": [
+        {
+          "kind": "shareholding",
+          "declarationId": 14700,
+          "ongoing": true,
+          "declaredSharePercent": 0.5,
+          "declaredSocialValueEUR": 500000,
+          "declarationYear": 2026
+        }
+      ],
+      "tier": "A",
+      "exposure": null
+    },
+    {
+      "nif": "515028258",
+      "displayName": "Escola Náutica Vasco da Gama",
+      "links": [
+        {
+          "kind": "shareholding",
+          "declarationId": 14700,
+          "ongoing": true,
+          "declaredSharePercent": 1,
+          "declaredSocialValueEUR": 250000,
+          "declarationYear": 2026
+        }
+      ],
+      "tier": "A",
+      "exposure": null
+    }
+  ],
   "selfContracting": null,
   "totals": {
-    "linkedCompanies": 0,
+    "linkedCompanies": 2,
     "companiesWithContracts": 0,
     "totalExposureEUR": 0
   }

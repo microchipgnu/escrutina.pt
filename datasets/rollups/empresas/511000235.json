@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
   "nif": "511000235",
-  "canonicalName": "Empresa do Diário de Notícias, Lda.",
+  "canonicalName": "Diário de Noticias",
   "declaredNames": [
     "Diario de Noticias"
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 174,
-    "supplierCount": 174,
-    "supplierTotalEUR": 3736055.77,
+    "totalContracts": 186,
+    "supplierCount": 186,
+    "supplierTotalEUR": 3939059.71,
     "buyerCount": 0,
     "buyerTotalEUR": 0
   },
@@ -29,15 +29,15 @@
       ],
       "ongoing": true,
       "exposure": {
-        "contractCount": 171,
-        "totalValueEUR": 3642321.37,
-        "ajusteDiretoCount": 153,
-        "ajusteDiretoValueEUR": 3021955.29,
+        "contractCount": 181,
+        "totalValueEUR": 3820725.31,
+        "ajusteDiretoCount": 161,
+        "ajusteDiretoValueEUR": 3110109.23,
         "distinctBuyers": 36,
         "firstYear": 2013,
         "lastYear": 2026,
-        "duringLinkCount": 23,
-        "duringLinkValueEUR": 531653.9
+        "duringLinkCount": 33,
+        "duringLinkValueEUR": 710057.84
       }
     }
   ],
@@ -202,24 +202,28 @@
       {
         "year": 2026,
         "supplier": {
-          "count": 15,
-          "valueEUR": 367428.9
+          "count": 25,
+          "valueEUR": 545832.84
         },
         "buyer": {
           "count": 0,
           "valueEUR": 0
         },
-        "competitorCount": 0
+        "competitorCount": 2
       }
     ],
     "byProcedureType": {
       "Ajuste Direto Regime Geral": {
-        "count": 153,
-        "valueEUR": 3021955.29
+        "count": 161,
+        "valueEUR": 3110109.23
       },
       "Consulta Prévia": {
-        "count": 18,
-        "valueEUR": 620366.08
+        "count": 19,
+        "valueEUR": 640616.08
+      },
+      "Concurso público": {
+        "count": 1,
+        "valueEUR": 70000
       }
     },
     "supplierTop": [
@@ -247,7 +251,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 88950,
         "otherPartyNif": "511233639",
-        "otherPartyName": "Município de Calheta",
+        "otherPartyName": "Câmara Municipal da Calheta",
         "object": "Realização de diversos eventos por ocasião do Natal de 2018"
       },
       {
@@ -283,8 +287,18 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 72500,
         "otherPartyNif": "671000527",
-        "otherPartyName": "Secretaria Regional do Turismo e Cultura",
+        "otherPartyName": "Secretaria Regional de Turismo, Ambiente e Cultura",
         "object": "Fornecimento de prestação de serviços para produção de Revista Especial no âmbito das comemorações dos 600 anos da descoberta das ilhas do P"
+      },
+      {
+        "id": 15628674,
+        "date": "2026-09-16",
+        "procedureType": "Concurso público",
+        "valueEUR": 70000,
+        "discountPct": 0.5,
+        "otherPartyNif": "671000497",
+        "otherPartyName": "Secretaria Regional de Educação, Ciência e Tecnologia",
+        "object": "aquisição de serviços de Impressão e Distribuição de Suplementos nos Órgãos de Comunicação Social da RAM, 8 Suplementos de 16 páginas, para "
       },
       {
         "id": 2845875,
@@ -292,7 +306,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 63000,
         "otherPartyNif": "671000527",
-        "otherPartyName": "Secretaria Regional da Economia, Turismo e Cultura",
+        "otherPartyName": "Secretaria Regional de Turismo, Ambiente e Cultura",
         "object": "Fornecimento de um serviço público de informação relevante ao tecido empresarial regional/empreendedores potenciais"
       },
       {
@@ -319,7 +333,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 60000,
         "otherPartyNif": "671001310",
-        "otherPartyName": "Vice-Presidência do Governo Regional e dos Assuntos Parlamentares da Região Autónoma da Madeira",
+        "otherPartyName": "Secretaria Regional das Finanças",
         "object": "Aquisição de serviços de publicação e divulgação no âmbito das atribuições finalísticas da Direção Regional do Património e Informática - Pr"
       },
       {
@@ -355,7 +369,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 42500,
         "otherPartyNif": "511233639",
-        "otherPartyName": "Município da Calheta",
+        "otherPartyName": "Câmara Municipal da Calheta",
         "object": "Realização de um espetáculo para a celebração do Dia da Criança com o Pocoyo, Heidi, Abelha Maia e a Ovelha Choné."
       },
       {
@@ -382,7 +396,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 40000,
         "otherPartyNif": "511217315",
-        "otherPartyName": "Câmara Municipal do Funchal",
+        "otherPartyName": "Município do Funchal",
         "object": "Prestação de serviços de publicações impressas de editais, convocatória e avisos na Região Autónoma da Madeira em Diário Regional"
       },
       {
@@ -400,7 +414,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 40000,
         "otherPartyNif": "511217315",
-        "otherPartyName": "Câmara Municipal do Funchal",
+        "otherPartyName": "Município do Funchal",
         "object": "Prestação de serviços de publicações impressas de editais, convocatórias e avisos na Região Autônoma da Madeira em Diário Regional"
       },
       {
@@ -427,7 +441,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 35000,
         "otherPartyNif": "671001310",
-        "otherPartyName": "Vice-Presidência do Governo Regional da Região Autónoma da Madeira",
+        "otherPartyName": "Secretaria Regional das Finanças",
         "object": "Aquisição de serviços de publicação regional  - Proc. 62/AD/2017."
       },
       {
@@ -454,7 +468,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 33000,
         "otherPartyNif": "671001310",
-        "otherPartyName": "Secretaria Regional das Finanças e da Administração Pública",
+        "otherPartyName": "Secretaria Regional das Finanças",
         "object": "Serviços de publicação no âmbito das atribuições da DRPAGESP - Diário de Notícias (Processo 26/AD/2016)"
       },
       {
@@ -483,6 +497,15 @@
         "otherPartyNif": "671000624",
         "otherPartyName": "Assembleia Legislativa da Região Autónoma da Madeira",
         "object": "Conceção e publicação de conteúdos sobre 50 personalidades da autonomia"
+      },
+      {
+        "id": 15459087,
+        "date": "2026-07-30",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 28500,
+        "otherPartyNif": "671001310",
+        "otherPartyName": "Secretaria Regional das Finanças",
+        "object": "Contrato de aquisição de serviços de publicação e divulgação regional no âmbito das atribuições da Direção Regional do Património"
       },
       {
         "id": 10200975,
@@ -526,7 +549,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 26950,
         "otherPartyNif": "671000497",
-        "otherPartyName": "Secretaria Regional de Educação",
+        "otherPartyName": "Secretaria Regional de Educação, Ciência e Tecnologia",
         "object": "Procedimento por ajuste direto para celebração de contrato de serviços de organização logística de eventos na Venezuela - comemorações do di"
       },
       {
@@ -544,7 +567,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 26900,
         "otherPartyNif": "511239068",
-        "otherPartyName": "Município de Porto Moniz",
+        "otherPartyName": "Município do Porto Moniz",
         "object": "PUBLICIDADE NO DIÁRIO DE NOTÍCIAS PARA O ANO DE 2023"
       },
       {
@@ -553,7 +576,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 26500,
         "otherPartyNif": "671001310",
-        "otherPartyName": "Vice-Presidência do Governo Regional da Região Autónoma da Madeira",
+        "otherPartyName": "Secretaria Regional das Finanças",
         "object": "PROCEDIMENTO POR AJUSTE DIRETO PARA A AQUISIÇÃO DE SERVIÇOS DE ORGANIZAÇÃO LOGÍSTICA DE EVENTOS PARA A COMUNIDADE MADEIRENSE E EMPRESÁRIOS D"
       },
       {
@@ -562,7 +585,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 26500,
         "otherPartyNif": "671000527",
-        "otherPartyName": "Secretaria Regional do Turismo e Cultura",
+        "otherPartyName": "Secretaria Regional de Turismo, Ambiente e Cultura",
         "object": "Fornecimento de prestação de serviços para produção de revista especial no âmbito das comemorações dos 600 anos da Descoberta das Ilhas do P"
       },
       {
@@ -571,7 +594,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 26400,
         "otherPartyNif": "671000594",
-        "otherPartyName": "Presidência do Governo Regional da Madeira",
+        "otherPartyName": "Presidência do Governo Regional",
         "object": "PRODUÇÃO E IMPRESSÃO DE LIVRO SOBRE AS COMUNIDADES MADEIRENSES NA DIÁSPORA."
       },
       {
@@ -589,7 +612,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 26125,
         "otherPartyNif": "671000594",
-        "otherPartyName": "Presidência do Governo Regional da Madeira",
+        "otherPartyName": "Presidência do Governo Regional",
         "object": "Procedimento por Ajuste Direto para fornecimento de 1900 exemplares do Livro “Diáspora – As Pontes que Unem a Madeira ao Mundo\" (950 undidad"
       },
       {
@@ -643,7 +666,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 25000,
         "otherPartyNif": "600086615",
-        "otherPartyName": "(XIII GRM) Secretaria Regional de Agricultura e Desenvolvimento Rural",
+        "otherPartyName": "Secretaria Regional de Agricultura e Desenvolvimento Rural",
         "object": "Aquisição de 12.500 exemplares da publicação da revista “Casas do Povo – com a Nossa População” editada como encarte na edição de 25/09/2020"
       },
       {
@@ -652,7 +675,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 25000,
         "otherPartyNif": "511152302",
-        "otherPartyName": "Instituto de Desenvolvimento Empresarial da Região Autónoma da Madeira",
+        "otherPartyName": "Instituto de Desenvolvimento Empresarial, IP-RAM",
         "object": "Aquisição de Serviços de Publicações em meio de comunicação regional para o IDE, IP-RAM"
       },
       {
@@ -661,7 +684,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 24800,
         "otherPartyNif": "511280521",
-        "otherPartyName": "Instituto de Desenvolvimento Regional, IP-RAM",
+        "otherPartyName": "Instituto de Desenvolvimento Regional",
         "object": "Aquisição de Serviços de Publicidade Online e Multimédia no Âmbito do Apoio Concedido Pelos Fundos Europeus na RAM - DNM"
       },
       {
@@ -688,7 +711,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 24300,
         "otherPartyNif": "511233620",
-        "otherPartyName": "Município de Câmara de Lobos",
+        "otherPartyName": "Câmara Municipal de Câmara de Lobos",
         "object": "Aquisição de serviços para publicação de publicidade em órgãos de imprensa regional escrita"
       },
       {
@@ -697,7 +720,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 24300,
         "otherPartyNif": "511233620",
-        "otherPartyName": "Município de Câmara de Lobos",
+        "otherPartyName": "Câmara Municipal de Câmara de Lobos",
         "object": "Publicação de anúncios na imprensa regional escrita"
       },
       {
@@ -715,7 +738,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 23700,
         "otherPartyNif": "511278241",
-        "otherPartyName": "GESBA - Empresa de Gestão do Sector da Banana, Lda.",
+        "otherPartyName": "GESBA - Empresa de Gestão do Sector da Banana, Lda",
         "object": "Prestação de serviços publicidade para promoção da marca Banana da Madeira e do museu inserido no Centro de Desenvolvimento da Banana da Mad"
       },
       {
@@ -733,7 +756,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 23000,
         "otherPartyNif": "511233620",
-        "otherPartyName": "Município de Câmara de Lobos",
+        "otherPartyName": "Câmara Municipal de Câmara de Lobos",
         "object": "Aquisição de serviços para o agenciamento e produção de um espetáculo musical - Concerto do Panda"
       },
       {
@@ -751,7 +774,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 22000,
         "otherPartyNif": "671000594",
-        "otherPartyName": "Presidência do Governo Regional da Madeira",
+        "otherPartyName": "Presidência do Governo Regional",
         "object": "Publicação de um suplemento especial em revista na imprensa regional"
       },
       {
@@ -760,7 +783,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 22000,
         "otherPartyNif": "600086615",
-        "otherPartyName": "Secretaria Regional de Agricultura e Pescas",
+        "otherPartyName": "Secretaria Regional de Agricultura e Desenvolvimento Rural",
         "object": "Aquisição de serviços de publicação de suplemento jornalistico \"Agricultura XXI\""
       },
       {
@@ -769,8 +792,17 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 20711.9,
         "otherPartyNif": "671001310",
-        "otherPartyName": "Vice-Presidência do Governo Regional da Região Autónoma da Madeira",
+        "otherPartyName": "Secretaria Regional das Finanças",
         "object": "Fornecimento de 250 Livros «Madeira Trails Experiences» e de 150 Livros «140 Anos do Diário"
+      },
+      {
+        "id": 15386935,
+        "date": "2026-07-15",
+        "procedureType": "Consulta Prévia",
+        "valueEUR": 20250,
+        "otherPartyNif": "511244681",
+        "otherPartyName": "Município de Santa Cruz",
+        "object": "Aquisição de Serviços de Publicidade Agenda Turística e Cultural 2026/2027"
       },
       {
         "id": 4452335,
@@ -787,7 +819,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 20000,
         "otherPartyNif": "671000497",
-        "otherPartyName": "Secretaria Regional de Educação",
+        "otherPartyName": "Secretaria Regional de Educação, Ciência e Tecnologia",
         "object": "Prestação do serviço de publicação de vários suplementos num diário da imprensa escrita da Região Autónoma da Madeira"
       },
       {
@@ -796,7 +828,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 20000,
         "otherPartyNif": "671000497",
-        "otherPartyName": "Secretaria Regional de Educação",
+        "otherPartyName": "Secretaria Regional de Educação, Ciência e Tecnologia",
         "object": "Contrato de Serviços de Organização Logística de evento na África do Sul"
       },
       {
@@ -805,7 +837,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 20000,
         "otherPartyNif": "600086615",
-        "otherPartyName": "Secretaria Regional de Agricultura e Pescas",
+        "otherPartyName": "Secretaria Regional de Agricultura e Desenvolvimento Rural",
         "object": "Serviços de publicidade"
       },
       {
@@ -841,7 +873,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 19900,
         "otherPartyNif": "511244681",
-        "otherPartyName": "Câmara Municipal de Santa Cruz",
+        "otherPartyName": "Município de Santa Cruz",
         "object": "Aquisição de serviços de publicidade no Diário de Notícias - Agenda Cultural e Turística de Santa Cruz 2024-2025"
       },
       {
@@ -859,7 +891,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 19000,
         "otherPartyNif": "671000594",
-        "otherPartyName": "Presidência do Governo Regional da Madeira",
+        "otherPartyName": "Presidência do Governo Regional",
         "object": "Publicação de um suplemento especial em revista na imprensa regional"
       },
       {
@@ -877,7 +909,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 18250,
         "otherPartyNif": "671001310",
-        "otherPartyName": "Vice-Presidência do Governo Regional e dos Assuntos Parlamentares da Região Autónoma da Madeira",
+        "otherPartyName": "Secretaria Regional das Finanças",
         "object": "Prestação de serviços de, “Publicação de destacável, de quatro páginas a cores, em forma de capa falsa, com forte divulgação em edição digit"
       },
       {
@@ -904,7 +936,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 18000,
         "otherPartyNif": "511244681",
-        "otherPartyName": "Câmara Municipal de Santa Cruz",
+        "otherPartyName": "Município de Santa Cruz",
         "object": "Aquisição de serviços De Publicidade Em Jornal (Edição Impressa + Edição Digital: Banners)"
       },
       {
@@ -913,7 +945,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 18000,
         "otherPartyNif": "511239980",
-        "otherPartyName": "Câmara Municipal de Santana",
+        "otherPartyName": "Município de Santana",
         "object": "Contratação de Espetáculo Infantil para o Dia da Criança - A Banda do Panda e Amigos\""
       },
       {
@@ -922,7 +954,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 17600,
         "otherPartyNif": "511244681",
-        "otherPartyName": "Câmara Municipal de Santa Cruz",
+        "otherPartyName": "Município de Santa Cruz",
         "object": "Aquisição de serviços de publicidade no Diário de Notícias,"
       },
       {
@@ -940,7 +972,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 17300,
         "otherPartyNif": "511284349",
-        "otherPartyName": "Instituto de Administração da Saúde e Assuntos Sociais, IP-RAM",
+        "otherPartyName": "Instituto de Administração da Saúde, IP-RAM",
         "object": "Aquisição de serviços de publicação de campanhas publicitárias"
       },
       {
@@ -976,7 +1008,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 16500,
         "otherPartyNif": "671001329",
-        "otherPartyName": "Secretaria Regional dos Equipamentos e Infraestruturas",
+        "otherPartyName": "Secretaria Regional de Equipamentos e Infraestruturas",
         "object": "Campanha de Sensibilização Rodoviária para o Período de Natal e do Ano Novo"
       },
       {
@@ -987,6 +1019,15 @@
         "otherPartyNif": "671001329",
         "otherPartyName": "Secretaria Regional de Equipamentos e Infraestruturas",
         "object": "Campanha de Sensibilização Rodoviária para o período de Natal e de Ano Novo - 2020"
+      },
+      {
+        "id": 15526904,
+        "date": "2026-08-13",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 16500,
+        "otherPartyNif": "511217315",
+        "otherPartyName": "Município do Funchal",
+        "object": "Prestação de serviços de publicação - publicação de revista encartada alusiva ao 518.º Aniversário da Cidade do Funchal no Diário de Notícia"
       },
       {
         "id": 9337881,
@@ -1003,7 +1044,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 15884.4,
         "otherPartyNif": "511239980",
-        "otherPartyName": "Câmara Municipal de Santana",
+        "otherPartyName": "Município de Santana",
         "object": "Aquisição de Serviços de Publicidade e Divulgação"
       },
       {
@@ -1012,7 +1053,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 15850,
         "otherPartyNif": "671000497",
-        "otherPartyName": "Secretaria Regional de Educação",
+        "otherPartyName": "Secretaria Regional de Educação, Ciência e Tecnologia",
         "object": "1)\tO presente Caderno de Encargos compreende as cláusulas a incluir no contrato a celebrar na sequência do procedimento pré-contratual de aj"
       },
       {
@@ -1030,8 +1071,17 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 15500,
         "otherPartyNif": "671000594",
-        "otherPartyName": "Presidência do Governo Regional da Madeira",
+        "otherPartyName": "Presidência do Governo Regional",
         "object": "Realização, impressão e  distribuição, de um Suplemento Especial Alusivo aos 200 dias de Governo"
+      },
+      {
+        "id": 15679454,
+        "date": "2026-09-25",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 15500,
+        "otherPartyNif": "511239440",
+        "otherPartyName": "Município de Machico",
+        "object": "PRESTAÇÃO DE SERVIÇOS PARA A ORGANIZAÇÃO DO EVENTO \"FORTE À PROVA 2026\""
       },
       {
         "id": 11061636,
@@ -1057,7 +1107,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 14953.62,
         "otherPartyNif": "511239980",
-        "otherPartyName": "Câmara Municipal de Santana",
+        "otherPartyName": "Município de Santana",
         "object": "Aquisição de Serviços de Publicidade e Divulgação 24/25"
       },
       {
@@ -1066,7 +1116,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 14768,
         "otherPartyNif": "511278241",
-        "otherPartyName": "GESBA - Empresa de Gestão do Sector da Banana, Lda.",
+        "otherPartyName": "GESBA - Empresa de Gestão do Sector da Banana, Lda",
         "object": "Prestação de serviços publicidade para promoção da marca Banana da Madeira, na edição impressa e na plataforma digital do Diário de Notícias"
       },
       {
@@ -1075,57 +1125,22 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 14464.5,
         "otherPartyNif": "511239980",
-        "otherPartyName": "Câmara Municipal de Santana",
+        "otherPartyName": "Município de Santana",
         "object": "Aquisição de Serviços de Publicidade e Divulgação em Imprensa Regional Escrita e Digital  Diário de Notícias da Madeira  26/27"
-      },
-      {
-        "id": 4487118,
-        "date": "2018-04-19",
-        "procedureType": "Ajuste Direto Regime Geral",
-        "valueEUR": 14356.2,
-        "otherPartyNif": "511278241",
-        "otherPartyName": "GESBA - Empresa de Gestão do Sector da Banana, Lda.",
-        "object": "O contrato tem por objeto a prestação de serviços publicidade para promoção da marca Banana da Madeira"
-      },
-      {
-        "id": 9427435,
-        "date": "2022-07-21",
-        "procedureType": "Ajuste Direto Regime Geral",
-        "valueEUR": 14000,
-        "otherPartyNif": "511239068",
-        "otherPartyName": "Município do Porto Moniz",
-        "object": "PRESTAÇÃO DE SERVIÇOS DE PUBLICIDADE DO EVENTO SEMANA DO MAR 2022"
-      },
-      {
-        "id": 4879361,
-        "date": "2018-10-11",
-        "procedureType": "Ajuste Direto Regime Geral",
-        "valueEUR": 13846.7,
-        "otherPartyNif": "511280521",
-        "otherPartyName": "Instituto de Desenvolvimento Regional, IP-RAM",
-        "object": "Aquisição de Serviços de Publicações/Inserções publicitárias no Diário de Noticias, Lda. – Programa Madeira 14-20 e POSEUR, para o Instituto"
-      },
-      {
-        "id": 8498760,
-        "date": "2021-12-06",
-        "procedureType": "Ajuste Direto Regime Geral",
-        "valueEUR": 13450,
-        "otherPartyNif": "671000497",
-        "otherPartyName": "Secretaria Regional de Educação, Ciência e Tecnologia",
-        "object": "Ajuste Direto para a aquisição de serviço de publicitação de encarte dedicado ao ensino superior"
-      },
-      {
-        "id": 5329838,
-        "date": "2019-03-07",
-        "procedureType": "Ajuste Direto Regime Geral",
-        "valueEUR": 13408.64,
-        "otherPartyNif": "671000497",
-        "otherPartyName": "Secretaria Regional de Educação",
-        "object": "Aquisição de 64 assinaturas de publicações diárias do Diário de noticias para as Escolas de 1.º ciclo da RAM"
       }
     ],
     "buyerTop": [],
     "competitorTop": [
+      {
+        "id": 15628751,
+        "date": "2026-09-16",
+        "procedureType": "Concurso público",
+        "valueEUR": 70000,
+        "discountPct": 0.5,
+        "otherPartyNif": "671000497",
+        "otherPartyName": "Secretaria Regional de Educação, Ciência e Tecnologia",
+        "object": "aquisição de serviços de Impressão e Distribuição de Suplementos nos Órgãos de Comunicação Social da RAM, 8 Suplementos de 16 páginas, para "
+      },
       {
         "id": 3489486,
         "date": "2017-07-05",
@@ -1133,7 +1148,7 @@
         "valueEUR": 58000,
         "discountPct": 0.0333,
         "otherPartyNif": "509574513",
-        "otherPartyName": "A. R. M. - Águas e Resíduos da Madeira, S. A.",
+        "otherPartyName": "ARM - Águas e Resíduos da Madeira, S.A.",
         "object": "Divulgação de campanhas e ações de comunicação e sensibilização nas áreas temáticas dos resíduos e das águas da ARM, S.A., através de public"
       },
       {
@@ -1142,7 +1157,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 50000,
         "otherPartyNif": "671001310",
-        "otherPartyName": "Vice-Presidência do Governo Regional e dos Assuntos Parlamentares da Região Autónoma da Madeira",
+        "otherPartyName": "Secretaria Regional das Finanças",
         "object": "Aquisição de serviços de publicação e divulgação no âmbito das atribuições da Direção Regional do Património - Processo n.º 31/CPR/2021"
       },
       {
@@ -1151,7 +1166,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 50000,
         "otherPartyNif": "671001310",
-        "otherPartyName": "Vice-Presidência do Governo Regional e dos Assuntos Parlamentares da Região Autónoma da Madeira",
+        "otherPartyName": "Secretaria Regional das Finanças",
         "object": "Aquisição de serviços de publicação e divulgação no âmbito das atribuições da Direção Regional do Património - Processo n.º 31/CPR/2021"
       },
       {
@@ -1169,7 +1184,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 21400,
         "otherPartyNif": "511233620",
-        "otherPartyName": "Município de Câmara de Lobos",
+        "otherPartyName": "Câmara Municipal de Câmara de Lobos",
         "object": "Aquisição de serviços para publicação de publicidade em órgãos de imprensa regional escrita"
       },
       {
@@ -1178,8 +1193,17 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 21400,
         "otherPartyNif": "511233620",
-        "otherPartyName": "Município de Câmara de Lobos",
+        "otherPartyName": "Câmara Municipal de Câmara de Lobos",
         "object": "Publicação de anúncios na imprensa regional escrita"
+      },
+      {
+        "id": 15386934,
+        "date": "2026-07-15",
+        "procedureType": "Consulta Prévia",
+        "valueEUR": 21000,
+        "otherPartyNif": "511244681",
+        "otherPartyName": "Município de Santa Cruz",
+        "object": "Aquisição de Serviços de Publicidade Agenda Turística e Cultural 2026/2027"
       },
       {
         "id": 10247151,
@@ -1187,7 +1211,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 18975,
         "otherPartyNif": "671001299",
-        "otherPartyName": "Secretaria Regional de Ambiente, Recursos Naturais e Alterações Climáticas",
+        "otherPartyName": "Secretaria Regional de Agricultura e Pescas",
         "object": "CPr. N.º 6 - Aquisição de Serviços de Organização de Seminários/Workshops no âmbito do Projeto ESIA"
       },
       {
@@ -1196,7 +1220,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 18299.02,
         "otherPartyNif": "511233620",
-        "otherPartyName": "Município de Câmara de Lobos",
+        "otherPartyName": "Câmara Municipal de Câmara de Lobos",
         "object": "Publicação de publicidade obrigatória (anúncios , avisos e editais)"
       },
       {
@@ -1205,7 +1229,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 14820,
         "otherPartyNif": "511239980",
-        "otherPartyName": "Câmara Municipal de Santana",
+        "otherPartyName": "Município de Santana",
         "object": "Aquisição de Serviços de Publicidade e Divulgação"
       },
       {
@@ -1214,13 +1238,13 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 7500,
         "otherPartyNif": "511239980",
-        "otherPartyName": "Câmara Municipal de Santana",
+        "otherPartyName": "Município de Santana",
         "object": "Aquisição de Serviços de Publicidade e Divulgação"
       }
     ],
     "supplierNotShown": {
-      "count": 71,
-      "valueEUR": 571965.41
+      "count": 81,
+      "valueEUR": 668680.89
     },
     "buyerNotShown": {
       "count": 0,
@@ -1231,8 +1255,17 @@
       "amendmentDeltaEUR": 0
     },
     "discounts": {
-      "withAnuncioCount": 0,
-      "meanDiscountPct": null
+      "withAnuncioCount": 1,
+      "meanDiscountPct": 0.5,
+      "histogram": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ]
     },
     "distinctBuyers": 36,
     "distinctSuppliers": 0,
@@ -1240,20 +1273,20 @@
       {
         "nif": "511217315",
         "name": "Município do Funchal",
-        "count": 18,
-        "valueEUR": 700510
-      },
-      {
-        "nif": "671001310",
-        "name": "Secretaria Regional das Finanças e da Administração Pública",
-        "count": 13,
-        "valueEUR": 325061.9
+        "count": 19,
+        "valueEUR": 717010
       },
       {
         "nif": "671000497",
-        "name": "Secretaria Regional de Educação",
-        "count": 19,
-        "valueEUR": 300006.94
+        "name": "Secretaria Regional de Educação, Ciência e Tecnologia",
+        "count": 21,
+        "valueEUR": 382910.88
+      },
+      {
+        "nif": "671001310",
+        "name": "Secretaria Regional das Finanças",
+        "count": 14,
+        "valueEUR": 353561.9
       },
       {
         "nif": "511027303",
@@ -1263,13 +1296,13 @@
       },
       {
         "nif": "511233639",
-        "name": "Município de Calheta",
+        "name": "Câmara Municipal da Calheta",
         "count": 6,
         "valueEUR": 244990
       },
       {
         "nif": "671000527",
-        "name": "Secretaria Regional da Economia, Turismo e Cultura",
+        "name": "Secretaria Regional de Turismo, Ambiente e Cultura",
         "count": 6,
         "valueEUR": 207367.21
       },
@@ -1281,19 +1314,19 @@
       },
       {
         "nif": "511233620",
-        "name": "Município de Câmara de Lobos",
+        "name": "Câmara Municipal de Câmara de Lobos",
         "count": 6,
         "valueEUR": 132728.06
       },
       {
         "nif": "511270305",
-        "name": "Instituto do Vinho do Bordado e do Artesanato da Madeira, I. P.",
-        "count": 14,
-        "valueEUR": 122306.72
+        "name": "Instituto do Vinho, do Bordado e do Artesanato da Madeira, IP-RAM",
+        "count": 15,
+        "valueEUR": 129806.72
       },
       {
         "nif": "671000594",
-        "name": "Presidência do Governo Regional da Madeira",
+        "name": "Presidência do Governo Regional",
         "count": 6,
         "valueEUR": 118953.75
       }

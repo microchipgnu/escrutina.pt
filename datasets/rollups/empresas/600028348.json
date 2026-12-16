@@ -1,20 +1,20 @@
 {
   "schemaVersion": 1,
   "nif": "600028348",
-  "canonicalName": "Instituto Politécnico de Portalegre",
+  "canonicalName": "Universidade Politécnica de Portalegre",
   "declaredNames": [
     "Instituto Politécnico de Portalegre"
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 639,
-    "supplierCount": 33,
-    "supplierTotalEUR": 735565.38,
-    "buyerCount": 606,
-    "buyerTotalEUR": 33350262.31
+    "totalContracts": 671,
+    "supplierCount": 34,
+    "supplierTotalEUR": 775021.38,
+    "buyerCount": 637,
+    "buyerTotalEUR": 34595024.57
   },
   "politicians": [
     {
@@ -29,15 +29,15 @@
       ],
       "ongoing": true,
       "exposure": {
-        "contractCount": 30,
-        "totalValueEUR": 671484.97,
+        "contractCount": 31,
+        "totalValueEUR": 710940.97,
         "ajusteDiretoCount": 22,
         "ajusteDiretoValueEUR": 295599.05,
         "distinctBuyers": 14,
         "firstYear": 2012,
         "lastYear": 2026,
-        "duringLinkCount": 15,
-        "duringLinkValueEUR": 478966.08
+        "duringLinkCount": 16,
+        "duringLinkValueEUR": 518422.08
       }
     },
     {
@@ -52,8 +52,8 @@
       ],
       "ongoing": false,
       "exposure": {
-        "contractCount": 30,
-        "totalValueEUR": 671484.97,
+        "contractCount": 31,
+        "totalValueEUR": 710940.97,
         "ajusteDiretoCount": 22,
         "ajusteDiretoValueEUR": 295599.05,
         "distinctBuyers": 14,
@@ -75,8 +75,8 @@
       ],
       "ongoing": false,
       "exposure": {
-        "contractCount": 30,
-        "totalValueEUR": 671484.97,
+        "contractCount": 31,
+        "totalValueEUR": 710940.97,
         "ajusteDiretoCount": 22,
         "ajusteDiretoValueEUR": 295599.05,
         "distinctBuyers": 14,
@@ -216,8 +216,8 @@
           "valueEUR": 74500
         },
         "buyer": {
-          "count": 58,
-          "valueEUR": 2355022.91
+          "count": 57,
+          "valueEUR": 2215230.31
         },
         "competitorCount": 0
       },
@@ -228,8 +228,8 @@
           "valueEUR": 0
         },
         "buyer": {
-          "count": 81,
-          "valueEUR": 9651915.31
+          "count": 80,
+          "valueEUR": 9481471.31
         },
         "competitorCount": 0
       },
@@ -260,24 +260,24 @@
       {
         "year": 2026,
         "supplier": {
-          "count": 1,
-          "valueEUR": 40000
+          "count": 2,
+          "valueEUR": 79456
         },
         "buyer": {
-          "count": 47,
-          "valueEUR": 1501754.41
+          "count": 65,
+          "valueEUR": 2176674.08
         },
         "competitorCount": 0
       }
     ],
     "byProcedureType": {
+      "Consulta Prévia": {
+        "count": 7,
+        "valueEUR": 296400.92
+      },
       "Ajuste Direto Regime Geral": {
         "count": 22,
         "valueEUR": 295599.05
-      },
-      "Consulta Prévia": {
-        "count": 6,
-        "valueEUR": 256944.92
       },
       "Concurso público": {
         "count": 2,
@@ -320,7 +320,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 40000,
         "otherPartyNif": "505839067",
-        "otherPartyName": "AREANATejo - Agência Regional de Energia e Ambiente do Norte Alentejano e Tejo",
+        "otherPartyName": "AREANATEJO - AGÊNCIA REGIONAL DE ENERGIA E AMBIENTE DO NORTE ALENTEJANO E TEJO",
         "object": "Contratação de serviços de peritos externos para integração de Estrutura Técnica Intermunicipal no âmbito do Projeto LIFE22-CET-SMART (10112"
       },
       {
@@ -333,12 +333,21 @@
         "object": "O presente procedimento tem por objeto a celebração de um contrato de aquisição de serviços no âmbito da Atividade 5 – Observatório do Progr"
       },
       {
+        "id": 15694211,
+        "date": "2026-09-28",
+        "procedureType": "Consulta Prévia",
+        "valueEUR": 39456,
+        "otherPartyNif": "509020690",
+        "otherPartyName": "Comunidade Intermunicipal do Alto Alentejo",
+        "object": "Serviços de formação para execução do \"Plano de Formação da CIMAA - 19 ações de formação - áreas diversas”, de acordo com as especificações "
+      },
+      {
         "id": 982478,
         "date": "2013-04-18",
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 30000,
         "otherPartyNif": "505839067",
-        "otherPartyName": "AREANATejo - Agência Regional de Energia e Ambiente do Norte Alentejano e Tejo",
+        "otherPartyName": "AREANATEJO - AGÊNCIA REGIONAL DE ENERGIA E AMBIENTE DO NORTE ALENTEJANO E TEJO",
         "object": "Organização do primeiro Congresso Internacional de Bioenergia em Portugal, produção de programa científico e recepção de comunicações, entre"
       },
       {
@@ -356,7 +365,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 25000,
         "otherPartyNif": "510089224",
-        "otherPartyName": "Instituto Português do Desporto e Juventude, I. P.",
+        "otherPartyName": "Instituto Português do Desporto e Juventude, I.P.",
         "object": "Aquisição de serviços para dinamização da Ação 1 - rede de fomento de negócios da rede de perceção e gestão de negócios"
       },
       {
@@ -419,7 +428,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 18650,
         "otherPartyNif": "505839067",
-        "otherPartyName": "AREANATejo - Agência Regional de Energia e Ambiente do Norte Alentejano e Tejo",
+        "otherPartyName": "AREANATEJO - AGÊNCIA REGIONAL DE ENERGIA E AMBIENTE DO NORTE ALENTEJANO E TEJO",
         "object": "Prestação de serviços para desenvolvimento metodologias de participação dos cidadãos na comunidade de energia renovável e desenho de um plan"
       },
       {
@@ -446,7 +455,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 16260,
         "otherPartyNif": "504236091",
-        "otherPartyName": "ADRAL - Agência de Desenvolvimento Regional do Alentejo, S. A.",
+        "otherPartyName": "ADRAL - Agência de Desenvolvimento Regional do Alentejo, SA",
         "object": "Contrato de Aquisição de serviços de elaboração do documento de \"Estratégia de Especialização Inteligente\" no âmbito da plataforma Alto Alen"
       },
       {
@@ -456,7 +465,7 @@
         "valueEUR": 12501,
         "discountPct": 0.5,
         "otherPartyNif": "510306624",
-        "otherPartyName": "Agência Portuguesa do Ambiente, I. P.",
+        "otherPartyName": "Agência Portuguesa do Ambiente, IP",
         "object": "Aquisição de serviços para a realização de estudo de materiais combustíveis com origem em resíduos (COR) usados ou gerados em Portugal"
       },
       {
@@ -492,7 +501,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 6097.56,
         "otherPartyNif": "505839067",
-        "otherPartyName": "AREANATejo - Agência Regional de Energia e Ambiente do Norte Alentejano e Tejo",
+        "otherPartyName": "AREANATEJO - AGÊNCIA REGIONAL DE ENERGIA E AMBIENTE DO NORTE ALENTEJANO E TEJO",
         "object": "Contratação de Serviço de estudo de detalhe sobre os produtos energéticos mais relevantes do Alto Alentejo e respectivas características téc"
       },
       {
@@ -501,7 +510,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 5700,
         "otherPartyNif": "502618418",
-        "otherPartyName": "Faculdade Ciências Universidade Lisboa",
+        "otherPartyName": "Faculdade de Ciências (FCULisboa)",
         "object": "Aquisição de Serviços de Caracterização e Análise de Paisagem da Herdade da Vargem Fresca"
       },
       {
@@ -537,7 +546,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 2853.96,
         "otherPartyNif": "505839067",
-        "otherPartyName": "AREANATejo - Agência Regional de Energia e Ambiente do Norte Alentejano e Tejo",
+        "otherPartyName": "AREANATEJO - AGÊNCIA REGIONAL DE ENERGIA E AMBIENTE DO NORTE ALENTEJANO E TEJO",
         "object": "Contratação de Serviços para produção e realização de conteúdo audiovisual, no âmbito do Projeto EduFootprint (738), aprovado no âmbito do P"
       },
       {
@@ -546,7 +555,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 225,
         "otherPartyNif": "510345271",
-        "otherPartyName": "Instituto Nacional de Investigação Agrária e Veterinária, I. P.",
+        "otherPartyName": "Instituto Nacional de Investigação Agrária e Veterinária, IP",
         "object": "Análise de amostras de solo"
       },
       {
@@ -555,7 +564,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 150,
         "otherPartyNif": "510345271",
-        "otherPartyName": "Instituto Nacional de Investigação Agrária e Veterinária, I. P.",
+        "otherPartyName": "Instituto Nacional de Investigação Agrária e Veterinária, IP",
         "object": "Análises"
       }
     ],
@@ -565,9 +574,10 @@
         "date": "2024-11-18",
         "procedureType": "Concurso público",
         "valueEUR": 4196488,
-        "discountPct": -34.6845,
-        "otherPartyNif": "501489126",
-        "otherPartyName": "DOMINGOS DA SILVA TEIXEIRA, S.A",
+        "valueAmendedEUR": 4257067.8,
+        "discountPct": 0.0008,
+        "otherPartyNif": "500058806",
+        "otherPartyName": "CARI CONSTRUTORES S.A",
         "object": "Empreitada de Conceção-Construção da Residência de Estudantes Palacete Visconde de Cidraes, sita na Rua 5 de Outubro, em Portalegre"
       },
       {
@@ -575,7 +585,7 @@
         "date": "2023-12-22",
         "procedureType": "Concurso público",
         "valueEUR": 3831766.58,
-        "valueAmendedEUR": 4052833.56,
+        "valueAmendedEUR": 4384001.27,
         "discountPct": 0.0562,
         "otherPartyNif": "500340030",
         "otherPartyName": "Damião & Belo, Lda.",
@@ -617,6 +627,7 @@
         "date": "2025-08-01",
         "procedureType": "Concurso público",
         "valueEUR": 309858.02,
+        "valueAmendedEUR": 309858.02,
         "discountPct": 0.1026,
         "otherPartyNif": "509537421",
         "otherPartyName": "Esculpideia Compra e Venda de Imóveis, Lda.",
@@ -657,6 +668,7 @@
         "date": "2024-03-08",
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 251842.38,
+        "valueAmendedEUR": 257098.19,
         "otherPartyNif": "514549238",
         "otherPartyName": "Reerguer – Reconstrução e Construção de Imóveis, Lda.",
         "object": "Empreitada para Construção da Residência de Estudantes no Edifício Mouzinho de Albuquerque, em Portalegre, no âmbito do Projeto PRR"
@@ -666,6 +678,7 @@
         "date": "2025-12-03",
         "procedureType": "Concurso público",
         "valueEUR": 250000,
+        "valueAmendedEUR": 250000,
         "discountPct": 0,
         "object": "Prestação de Serviços de Engenharia de Suporte para Funcionamento de Eletrolisador SOEC no âmbito do Projeto HYFUELUP"
       },
@@ -677,6 +690,16 @@
         "otherPartyNif": "980245974",
         "otherPartyName": "ENDESA ENERGIA, S.A. - SUCURSAL EM PORTUGAL",
         "object": "Procedimento agregado ao abrigo do lote 1 do acordo quadro para o fornecimento de eletricidade em regime de mercado livre para Portugal Cont"
+      },
+      {
+        "id": 15417691,
+        "date": "2026-07-20",
+        "procedureType": "Concurso público",
+        "valueEUR": 215000,
+        "discountPct": 0,
+        "otherPartyNif": "501418180",
+        "otherPartyName": "Transalpino - Viagens e Turismo, Lda",
+        "object": "Aquisição de serviços de transporte aéreo, alojamento e outros serviços complementares para o Instituto Politécnico de Portalegre_2026_2027"
       },
       {
         "id": 11532321,
@@ -767,15 +790,6 @@
         "object": "Fornecimento de eletricidade em regime de mercado livre para Portugal Continental"
       },
       {
-        "id": 10470655,
-        "date": "2023-12-21",
-        "procedureType": "Ao abrigo de acordo-quadro (art.º 259.º)",
-        "valueEUR": 170444,
-        "otherPartyNif": "502124083",
-        "otherPartyName": "Iberdrola Clientes Portugal, Unipessoal, Lda.",
-        "object": "Fornecimento de eletricidade em regime de mercado livre para Portugal Continental"
-      },
-      {
         "id": 10900046,
         "date": "2024-08-07",
         "procedureType": "Concurso público",
@@ -832,15 +846,6 @@
         "otherPartyNif": "500697370",
         "otherPartyName": "Petrogal,S.A.",
         "object": "Procedimento agregado ao abrigo do lote 1 do acordo quadro para o fornecimento de eletricidade em regime de mercado livre para Portugal Cont"
-      },
-      {
-        "id": 9847367,
-        "date": "2022-12-29",
-        "procedureType": "Ao abrigo de acordo-quadro (art.º 259.º)",
-        "valueEUR": 139792.6,
-        "otherPartyNif": "980245974",
-        "otherPartyName": "Endesa Energia, S.A. – Sucursal Portugal",
-        "object": "Fornecimento de eletricidade em regime de mercado livre para Portugal Continental"
       },
       {
         "id": 9847367,
@@ -924,6 +929,7 @@
         "date": "2025-11-21",
         "procedureType": "Consulta Prévia",
         "valueEUR": 112405.58,
+        "valueAmendedEUR": 138292.58,
         "otherPartyNif": "509537421",
         "otherPartyName": "Esculpideia Compra e Venda de Imóveis, lda",
         "object": "Empreitada de Adaptação e Redistribuição de Espaço de Garagem da Residência de Estudantes da Abrunheira no âmbito do Projeto PRR/PNAES"
@@ -1047,6 +1053,16 @@
         "otherPartyNif": "503653179",
         "otherPartyName": "Nautilus, SA",
         "object": "Aquisição de Equipamentos para a Residência de Estudantes Palacete Visconde Cidraes, no âmbito do Projeto PRR_PNAES"
+      },
+      {
+        "id": 11395085,
+        "date": "2024-12-04",
+        "procedureType": "Concurso público",
+        "valueEUR": 79572.2,
+        "discountPct": 0.7922,
+        "otherPartyNif": "513222847",
+        "otherPartyName": "SMART SUPREME SOLUTIONS – TECNOLOGIA DE ENGENHARIA – UNIPESSOAL, LDA",
+        "object": "Aquisição de equipamento para melhoria da eficiência energética da Escola Superior de Biociências de Elvas do Instituto Politécnico de Porta"
       }
     ],
     "competitorTop": [
@@ -1056,7 +1072,7 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 220500,
         "otherPartyNif": "503904040",
-        "otherPartyName": "Fundação para a Ciência e a Tecnologia, I. P.",
+        "otherPartyName": "Fundação para a Ciência e a Tecnologia I.P.",
         "object": "RI/00139/2024 - Constituição de Centros para a Gestão de Dados de Investigação - LIP"
       },
       {
@@ -1065,7 +1081,7 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 220500,
         "otherPartyNif": "503904040",
-        "otherPartyName": "Fundação para a Ciência e a Tecnologia, I. P.",
+        "otherPartyName": "Fundação para a Ciência e a Tecnologia I.P.",
         "object": "RI/00139/2024 - Constituição de Centros para a Gestão de Dados de Investigação - CCG/ZGDV"
       },
       {
@@ -1074,7 +1090,7 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 220500,
         "otherPartyNif": "503904040",
-        "otherPartyName": "Fundação para a Ciência e a Tecnologia, I. P.",
+        "otherPartyName": "Fundação para a Ciência e a Tecnologia I.P.",
         "object": "RI/00139/2024 - Constituição de Centros para a Gestão de Dados de Investigação - Univ. Lisboa"
       },
       {
@@ -1083,7 +1099,7 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 220500,
         "otherPartyNif": "503904040",
-        "otherPartyName": "Fundação para a Ciência e a Tecnologia, I. P.",
+        "otherPartyName": "Fundação para a Ciência e a Tecnologia I.P.",
         "object": "RI/00139/2024 - Constituição de Centros para a Gestão de Dados de Investigação - Nova.ID"
       },
       {
@@ -1092,7 +1108,7 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 220500,
         "otherPartyNif": "503904040",
-        "otherPartyName": "Fundação para a Ciência e a Tecnologia, I. P.",
+        "otherPartyName": "Fundação para a Ciência e a Tecnologia I.P.",
         "object": "RI/00378/2024 - Contratação de serviços para a constituição de 4 Centro para a Gestão de Dados de Investigação - Univ. Porto"
       },
       {
@@ -1101,7 +1117,7 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 220500,
         "otherPartyNif": "503904040",
-        "otherPartyName": "Fundação para a Ciência e a Tecnologia, I. P.",
+        "otherPartyName": "Fundação para a Ciência e a Tecnologia I.P.",
         "object": "RI/00378/2024 - Contratação de serviços para a constituição de 4 Centro para a Gestão de Dados de Investigação - Aibili"
       },
       {
@@ -1110,7 +1126,7 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 220200,
         "otherPartyNif": "503904040",
-        "otherPartyName": "Fundação para a Ciência e a Tecnologia, I. P.",
+        "otherPartyName": "Fundação para a Ciência e a Tecnologia I.P.",
         "object": "RI/00139/2024 - Constituição de Centros para a Gestão de Dados de Investigação - Bio.Data"
       },
       {
@@ -1119,7 +1135,7 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 220000,
         "otherPartyNif": "503904040",
-        "otherPartyName": "Fundação para a Ciência e a Tecnologia, I. P.",
+        "otherPartyName": "Fundação para a Ciência e a Tecnologia I.P.",
         "object": "RI/00139/2024 - Constituição de Centros para a Gestão de Dados de Investigação - INESTEC"
       },
       {
@@ -1128,7 +1144,7 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 219442.94,
         "otherPartyNif": "503904040",
-        "otherPartyName": "Fundação para a Ciência e a Tecnologia, I. P.",
+        "otherPartyName": "Fundação para a Ciência e a Tecnologia I.P.",
         "object": "RI/00139/2024 - Constituição de Centros para a Gestão de Dados de Investigação  - Universidade Aveiro"
       },
       {
@@ -1137,7 +1153,7 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 219000,
         "otherPartyNif": "503904040",
-        "otherPartyName": "Fundação para a Ciência e a Tecnologia, I. P.",
+        "otherPartyName": "Fundação para a Ciência e a Tecnologia I.P.",
         "object": "RI/00139/2024 - Constituição de Centros para a Gestão de Dados de Investigação - Univ. Algarve"
       },
       {
@@ -1146,7 +1162,7 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 204600,
         "otherPartyNif": "503904040",
-        "otherPartyName": "Fundação para a Ciência e a Tecnologia, I. P.",
+        "otherPartyName": "Fundação para a Ciência e a Tecnologia I.P.",
         "object": "RI/00139/2024 - Constituição de Centros para a Gestão de Dados de Investigação - Associação ISCTE"
       },
       {
@@ -1155,7 +1171,7 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 204125.51,
         "otherPartyNif": "503904040",
-        "otherPartyName": "Fundação para a Ciência e a Tecnologia, I. P.",
+        "otherPartyName": "Fundação para a Ciência e a Tecnologia I.P.",
         "object": "RI/00139/2024 - Constituição de Centros para a Gestão de Dados de Investigação - ISA"
       },
       {
@@ -1164,7 +1180,7 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 120000,
         "otherPartyNif": "503904040",
-        "otherPartyName": "Fundação para a Ciência e a Tecnologia, I. P.",
+        "otherPartyName": "Fundação para a Ciência e a Tecnologia I.P.",
         "object": "RI/00378/2024 - Contratação de serviços para a constituição de 4 Centro para a Gestão de Dados de Investigação - UBI"
       },
       {
@@ -1183,8 +1199,8 @@
       "valueEUR": 0
     },
     "buyerNotShown": {
-      "count": 525,
-      "valueEUR": 12070208.66
+      "count": 541,
+      "valueEUR": 12450556.13
     },
     "amendments": {
       "amendedContractCount": 1,
@@ -1204,17 +1220,17 @@
       ]
     },
     "distinctBuyers": 14,
-    "distinctSuppliers": 276,
+    "distinctSuppliers": 277,
     "topBuyers": [
       {
         "nif": "509020690",
         "name": "Comunidade Intermunicipal do Alto Alentejo",
-        "count": 4,
-        "valueEUR": 240883.9
+        "count": 5,
+        "valueEUR": 280339.9
       },
       {
         "nif": "505839067",
-        "name": "AREANATejo - Agência Regional de Energia e Ambiente do Norte Alentejano e Tejo",
+        "name": "AREANATEJO - AGÊNCIA REGIONAL DE ENERGIA E AMBIENTE DO NORTE ALENTEJANO E TEJO",
         "count": 5,
         "valueEUR": 97601.52
       },
@@ -1244,7 +1260,7 @@
       },
       {
         "nif": "510089224",
-        "name": "Instituto Português do Desporto e Juventude, I. P.",
+        "name": "Instituto Português do Desporto e Juventude, I.P.",
         "count": 1,
         "valueEUR": 25000
       },
@@ -1256,7 +1272,7 @@
       },
       {
         "nif": "504236091",
-        "name": "ADRAL - Agência de Desenvolvimento Regional do Alentejo, S. A.",
+        "name": "ADRAL - Agência de Desenvolvimento Regional do Alentejo, SA",
         "count": 1,
         "valueEUR": 16260
       },
@@ -1299,16 +1315,16 @@
         "valueEUR": 1544640.37
       },
       {
-        "nif": "980245974",
-        "name": "Endesa Energia S.A.",
-        "count": 4,
-        "valueEUR": 633505.2
-      },
-      {
         "nif": "500697370",
         "name": "PETROGAL, S.A.",
         "count": 11,
         "valueEUR": 627754.74
+      },
+      {
+        "nif": "501418180",
+        "name": "Transalpino – Viagens e Turismo, Lda",
+        "count": 3,
+        "valueEUR": 625000
       },
       {
         "nif": "509537421",
@@ -1317,16 +1333,16 @@
         "valueEUR": 514444.5
       },
       {
-        "nif": "500948208",
-        "name": "ILC Instrumentos de Laboratório e Científicos Lda",
-        "count": 5,
-        "valueEUR": 491971.5
-      },
-      {
         "nif": "503653179",
         "name": "NAUTILUS, S.A",
-        "count": 5,
-        "valueEUR": 478156.48
+        "count": 6,
+        "valueEUR": 496357.69
+      },
+      {
+        "nif": "980245974",
+        "name": "Endesa Energia S.A.",
+        "count": 3,
+        "valueEUR": 493712.6
       }
     ]
   }

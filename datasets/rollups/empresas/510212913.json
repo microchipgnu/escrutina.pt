@@ -7,12 +7,12 @@
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 1,
-    "supplierCount": 1,
-    "supplierTotalEUR": 1800,
+    "totalContracts": 3,
+    "supplierCount": 3,
+    "supplierTotalEUR": 19630.82,
     "buyerCount": 0,
     "buyerTotalEUR": 0
   },
@@ -29,11 +29,11 @@
       ],
       "ongoing": false,
       "exposure": {
-        "contractCount": 2,
-        "totalValueEUR": 19506.67,
+        "contractCount": 3,
+        "totalValueEUR": 19630.82,
         "ajusteDiretoCount": 2,
         "ajusteDiretoValueEUR": 19506.67,
-        "distinctBuyers": 2,
+        "distinctBuyers": 3,
         "firstYear": 2019,
         "lastYear": 2026,
         "duringLinkCount": 0,
@@ -82,8 +82,8 @@
       {
         "year": 2026,
         "supplier": {
-          "count": 1,
-          "valueEUR": 17706.67
+          "count": 2,
+          "valueEUR": 17830.82
         },
         "buyer": {
           "count": 0,
@@ -96,6 +96,10 @@
       "Ajuste Direto Regime Geral": {
         "count": 2,
         "valueEUR": 19506.67
+      },
+      "Ajuste direto simplificado ao abrigo da Lei n.º 30/2021, de 21.05": {
+        "count": 1,
+        "valueEUR": 124.15
       }
     },
     "supplierTop": [
@@ -114,8 +118,16 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 1800,
         "otherPartyNif": "501442600",
-        "otherPartyName": "Instituto do Emprego e da Formação Profissional, I. P.",
+        "otherPartyName": "Centro de Formação e Reabilitação Profissional de Alcoitão",
         "object": "C-EFPI - AJUSTE DIRETO Nº20194420563 - Aquisição de cedência temporária de instalações e serviços conexos para o desenvolvimento da ação de "
+      },
+      {
+        "id": 15993475,
+        "procedureType": "Ajuste direto simplificado ao abrigo da Lei n.º 30/2021, de 21.05",
+        "valueEUR": 124.15,
+        "otherPartyNif": "600084396",
+        "otherPartyName": "Agrupamento de Escolas de Nelas",
+        "object": "Bilhetes Hotel Parque Serra Lousã"
       }
     ],
     "buyerTop": [],
@@ -387,7 +399,7 @@
       "withAnuncioCount": 0,
       "meanDiscountPct": null
     },
-    "distinctBuyers": 2,
+    "distinctBuyers": 3,
     "distinctSuppliers": 0,
     "topBuyers": [
       {
@@ -398,9 +410,15 @@
       },
       {
         "nif": "501442600",
-        "name": "Instituto do Emprego e da Formação Profissional, I. P.",
+        "name": "Centro de Formação e Reabilitação Profissional de Alcoitão",
         "count": 1,
         "valueEUR": 1800
+      },
+      {
+        "nif": "600084396",
+        "name": "Agrupamento de Escolas de Nelas",
+        "count": 1,
+        "valueEUR": 124.15
       }
     ],
     "topSuppliers": []

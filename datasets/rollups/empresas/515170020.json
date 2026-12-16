@@ -7,12 +7,12 @@
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 2,
-    "supplierCount": 2,
-    "supplierTotalEUR": 63827.25,
+    "totalContracts": 4,
+    "supplierCount": 4,
+    "supplierTotalEUR": 86919.15,
     "buyerCount": 0,
     "buyerTotalEUR": 0
   },
@@ -29,13 +29,13 @@
       ],
       "ongoing": false,
       "exposure": {
-        "contractCount": 2,
-        "totalValueEUR": 63827.25,
+        "contractCount": 4,
+        "totalValueEUR": 86919.15,
         "ajusteDiretoCount": 2,
         "ajusteDiretoValueEUR": 63827.25,
-        "distinctBuyers": 2,
+        "distinctBuyers": 3,
         "firstYear": 2021,
-        "lastYear": 2023,
+        "lastYear": 2026,
         "duringLinkCount": 1,
         "duringLinkValueEUR": 24637.25
       }
@@ -66,12 +66,40 @@
           "valueEUR": 0
         },
         "competitorCount": 0
+      },
+      {
+        "year": 2025,
+        "supplier": {
+          "count": 1,
+          "valueEUR": 11200
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
+      },
+      {
+        "year": 2026,
+        "supplier": {
+          "count": 1,
+          "valueEUR": 11891.9
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
       }
     ],
     "byProcedureType": {
       "Ajuste Direto Regime Geral": {
         "count": 2,
         "valueEUR": 63827.25
+      },
+      "Contratação excluída II": {
+        "count": 2,
+        "valueEUR": 23091.9
       }
     },
     "supplierTop": [
@@ -92,6 +120,24 @@
         "otherPartyNif": "500051062",
         "otherPartyName": "Município de Sintra",
         "object": "Aquisição de serviços de transporte no âmbito do Projeto SMILE"
+      },
+      {
+        "id": 15589198,
+        "date": "2026-06-12",
+        "procedureType": "Contratação excluída II",
+        "valueEUR": 11891.9,
+        "otherPartyNif": "506833224",
+        "otherPartyName": "Municipio de Vila Real de Santo António",
+        "object": "Protocolo de parceria entre Pedalar Sem Idade e o Município de Vila Real de Santo António"
+      },
+      {
+        "id": 15701152,
+        "date": "2025-03-18",
+        "procedureType": "Contratação excluída II",
+        "valueEUR": 11200,
+        "otherPartyNif": "506833224",
+        "otherPartyName": "Municipio de Vila Real de Santo António",
+        "object": "Protocolo para implementação do projeto da associação Pedalar sem Idade - Trishaw - Ano: 2025"
       }
     ],
     "buyerTop": [],
@@ -112,7 +158,7 @@
       "withAnuncioCount": 0,
       "meanDiscountPct": null
     },
-    "distinctBuyers": 2,
+    "distinctBuyers": 3,
     "distinctSuppliers": 0,
     "topBuyers": [
       {
@@ -126,6 +172,12 @@
         "name": "Município de Sintra",
         "count": 1,
         "valueEUR": 24637.25
+      },
+      {
+        "nif": "506833224",
+        "name": "Municipio de Vila Real de Santo António",
+        "count": 2,
+        "valueEUR": 23091.9
       }
     ],
     "topSuppliers": []

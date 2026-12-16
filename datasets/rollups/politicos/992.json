@@ -19,50 +19,6 @@
   "parliamentary": null,
   "companies": [
     {
-      "nif": "503508780",
-      "displayName": "Serra do Açor - Assoc. Desenvolv. Regional",
-      "canonicalName": "Serra do Açor - Associação de Desenvolvimento Regional",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 13142,
-          "ongoing": true,
-          "declaredRole": "Vogal da direcção",
-          "declaredStartDate": "2017-10-22T23:00:00Z",
-          "declarationYear": 2026
-        }
-      ],
-      "tier": "B",
-      "exposure": {
-        "contractCount": 14,
-        "totalValueEUR": 1134748.36,
-        "ajusteDiretoCount": 1,
-        "ajusteDiretoValueEUR": 42938.72,
-        "distinctBuyers": 4,
-        "firstYear": 2024,
-        "lastYear": 2026,
-        "duringLinkCount": 14,
-        "duringLinkValueEUR": 1134748.36,
-        "byYear": [
-          [
-            2024,
-            3,
-            171610.54
-          ],
-          [
-            2025,
-            7,
-            551637.82
-          ],
-          [
-            2026,
-            4,
-            411500
-          ]
-        ]
-      }
-    },
-    {
       "nif": "508354617",
       "displayName": "Comunidade Intermunicipal da Região de Coimbra",
       "canonicalName": "Comunidade Intermunicipal da Região de Coimbra",
@@ -78,15 +34,15 @@
       ],
       "tier": "B",
       "exposure": {
-        "contractCount": 6,
-        "totalValueEUR": 73837.96,
+        "contractCount": 7,
+        "totalValueEUR": 1568656.04,
         "ajusteDiretoCount": 2,
         "ajusteDiretoValueEUR": 37409.53,
-        "distinctBuyers": 3,
+        "distinctBuyers": 4,
         "firstYear": 2019,
-        "lastYear": 2020,
-        "duringLinkCount": 0,
-        "duringLinkValueEUR": 0,
+        "lastYear": 2025,
+        "duringLinkCount": 1,
+        "duringLinkValueEUR": 1494818.08,
         "byYear": [
           [
             2019,
@@ -97,6 +53,55 @@
             2020,
             5,
             68363.96
+          ],
+          [
+            2025,
+            1,
+            1494818.08
+          ]
+        ]
+      }
+    },
+    {
+      "nif": "503508780",
+      "displayName": "Serra do Açor - Assoc. Desenvolv. Regional",
+      "canonicalName": "ADESA - Associação Desenvolvimento da Serra do Açor",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 13142,
+          "ongoing": true,
+          "declaredRole": "Vogal da direcção",
+          "declaredStartDate": "2017-10-22T23:00:00Z",
+          "declarationYear": 2026
+        }
+      ],
+      "tier": "B",
+      "exposure": {
+        "contractCount": 19,
+        "totalValueEUR": 1514956.24,
+        "ajusteDiretoCount": 1,
+        "ajusteDiretoValueEUR": 42938.72,
+        "distinctBuyers": 4,
+        "firstYear": 2024,
+        "lastYear": 2026,
+        "duringLinkCount": 19,
+        "duringLinkValueEUR": 1514956.24,
+        "byYear": [
+          [
+            2024,
+            3,
+            171610.54
+          ],
+          [
+            2025,
+            8,
+            615397.82
+          ],
+          [
+            2026,
+            8,
+            727947.88
           ]
         ]
       }
@@ -146,6 +151,6 @@
   "totals": {
     "linkedCompanies": 4,
     "companiesWithContracts": 2,
-    "totalExposureEUR": 1208586.32
+    "totalExposureEUR": 3083612.28
   }
 }

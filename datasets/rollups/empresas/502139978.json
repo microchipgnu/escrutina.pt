@@ -7,12 +7,12 @@
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 1,
-    "supplierCount": 1,
-    "supplierTotalEUR": 12355,
+    "totalContracts": 5,
+    "supplierCount": 5,
+    "supplierTotalEUR": 349805,
     "buyerCount": 0,
     "buyerTotalEUR": 0
   },
@@ -29,13 +29,13 @@
       ],
       "ongoing": false,
       "exposure": {
-        "contractCount": 1,
-        "totalValueEUR": 12355,
-        "ajusteDiretoCount": 1,
-        "ajusteDiretoValueEUR": 12355,
-        "distinctBuyers": 1,
+        "contractCount": 5,
+        "totalValueEUR": 349805,
+        "ajusteDiretoCount": 3,
+        "ajusteDiretoValueEUR": 34805,
+        "distinctBuyers": 3,
         "firstYear": 2021,
-        "lastYear": 2021,
+        "lastYear": 2026,
         "duringLinkCount": 1,
         "duringLinkValueEUR": 12355
       }
@@ -54,15 +54,58 @@
           "valueEUR": 0
         },
         "competitorCount": 0
+      },
+      {
+        "year": 2026,
+        "supplier": {
+          "count": 4,
+          "valueEUR": 337450
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
       }
     ],
     "byProcedureType": {
+      "Contratação excluída II": {
+        "count": 2,
+        "valueEUR": 315000
+      },
       "Ajuste Direto Regime Geral": {
-        "count": 1,
-        "valueEUR": 12355
+        "count": 3,
+        "valueEUR": 34805
       }
     },
     "supplierTop": [
+      {
+        "id": 15480106,
+        "date": "2026-08-10",
+        "procedureType": "Contratação excluída II",
+        "valueEUR": 280000,
+        "otherPartyNif": "506836860",
+        "otherPartyName": "Naturtejo Empresa de Turismo, EIM",
+        "object": "Pretende-se contratar a Filarmónica Idanhense, NIF 502139978, pelo preço base de 280.000,00 €, acrescido de IVA à taxa legal em vigor, para "
+      },
+      {
+        "id": 15374556,
+        "date": "2026-07-24",
+        "procedureType": "Contratação excluída II",
+        "valueEUR": 35000,
+        "otherPartyNif": "506836860",
+        "otherPartyName": "Naturtejo Empresa de Turismo, EIM",
+        "object": "Pretende-se adquirir os seguintes espetáculos de natureza artística para a Feira Raiana 2026\n- União Portuguesa [25 de julho] [21:00] [Palco"
+      },
+      {
+        "id": 15659961,
+        "date": "2026-09-21",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 13500,
+        "otherPartyNif": "501294104",
+        "otherPartyName": "Município de Setúbal",
+        "object": "CONCERTO DO DIA DA CIDADE NO AMBITO DAS COMEMORAÇÕES BOCAGEANAS"
+      },
       {
         "id": 7585274,
         "date": "2021-03-24",
@@ -71,6 +114,15 @@
         "otherPartyNif": "503010952",
         "otherPartyName": "Centro Municipal de Cultura e Desenvolvimento de Idanha-a-Nova",
         "object": "Serviços recreativos de produtores teatrais, grupos de cantores, bandas de música e orquestras"
+      },
+      {
+        "id": 15589582,
+        "date": "2026-09-07",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 8950,
+        "otherPartyNif": "501294104",
+        "otherPartyName": "Município de Setúbal",
+        "object": "ATUAÇÃO DE JOÃO MENDONZA & PERPÉTUA AZEITONENSE NO PALCO SANTIAGO - FEIRA DE SANTIAGO 2026"
       }
     ],
     "buyerTop": [],
@@ -91,9 +143,21 @@
       "withAnuncioCount": 0,
       "meanDiscountPct": null
     },
-    "distinctBuyers": 1,
+    "distinctBuyers": 3,
     "distinctSuppliers": 0,
     "topBuyers": [
+      {
+        "nif": "506836860",
+        "name": "Naturtejo Empresa de Turismo, EIM",
+        "count": 2,
+        "valueEUR": 315000
+      },
+      {
+        "nif": "501294104",
+        "name": "Município de Setúbal",
+        "count": 2,
+        "valueEUR": 22450
+      },
       {
         "nif": "503010952",
         "name": "Centro Municipal de Cultura e Desenvolvimento de Idanha-a-Nova",

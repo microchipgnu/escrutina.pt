@@ -7,14 +7,14 @@
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 19,
+    "totalContracts": 27,
     "supplierCount": 0,
     "supplierTotalEUR": 0,
-    "buyerCount": 19,
-    "buyerTotalEUR": 743548.35
+    "buyerCount": 27,
+    "buyerTotalEUR": 1258107.18
   },
   "politicians": [
     {
@@ -88,8 +88,8 @@
           "valueEUR": 0
         },
         "buyer": {
-          "count": 4,
-          "valueEUR": 54249.9
+          "count": 11,
+          "valueEUR": 558508.73
         },
         "competitorCount": 0
       }
@@ -108,6 +108,15 @@
         "object": "Empreitada de ampliação do Cemitério de Negreiros"
       },
       {
+        "id": 15463933,
+        "date": "2026-08-06",
+        "procedureType": "Consulta Prévia",
+        "valueEUR": 149994.55,
+        "otherPartyNif": "504213709",
+        "otherPartyName": "M. Couto Alves, S.A.",
+        "object": "Rede de abastecimento de água e rede de drenagem de águas residuais Rua Principal - EM 505, em Negreiros"
+      },
+      {
         "id": 10085547,
         "date": "2023-06-20",
         "procedureType": "Consulta Prévia",
@@ -115,6 +124,24 @@
         "otherPartyNif": "513889159",
         "otherPartyName": "Vimagreen, Unipessoal, S.A.",
         "object": "Arrelvamento do Campo de Futebol"
+      },
+      {
+        "id": 15989598,
+        "date": "2026-11-17",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 141520,
+        "otherPartyNif": "508903785",
+        "otherPartyName": "Construções Camposinhos Ferreira Lda",
+        "object": "Ampliação do Cemitério de Negreiros (Fase 2)"
+      },
+      {
+        "id": 15465893,
+        "date": "2026-08-06",
+        "procedureType": "Consulta Prévia",
+        "valueEUR": 107500,
+        "otherPartyNif": "510293549",
+        "otherPartyName": "Construções Pedro Machado Lda",
+        "object": "Requalificação do Museu de Chavão"
       },
       {
         "id": 10174306,
@@ -153,6 +180,20 @@
         "otherPartyNif": "508903785",
         "otherPartyName": "CONSTRUÇOES CAMPOSINHOS FERREIRA LDA",
         "object": "Construção de parque de estacionamento na Rua de São João em Chavão"
+      },
+      {
+        "id": 15499401,
+        "date": "2026-08-13",
+        "procedureType": "Consulta Prévia",
+        "valueEUR": 40620,
+        "object": "Serviços de jardinagem"
+      },
+      {
+        "id": 15513533,
+        "date": "2026-08-14",
+        "procedureType": "Consulta Prévia",
+        "valueEUR": 34200,
+        "object": "Aquisição de serviços de limpeza das vias públicas."
       },
       {
         "id": 13855891,
@@ -198,6 +239,15 @@
         "object": "Pavimentação da Rua do Ferreiro do Alto"
       },
       {
+        "id": 15985946,
+        "date": "2026-11-20",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 17365.28,
+        "otherPartyNif": "509229417",
+        "otherPartyName": "Postura Inteligente Unipessoal, Lda",
+        "object": "Intervenções na Travessa da Fernandes, Rua da Agrela e Rua do Monte Porreiro"
+      },
+      {
         "id": 10816453,
         "date": "2024-03-12",
         "procedureType": "Ajuste Direto Regime Geral",
@@ -223,6 +273,15 @@
         "otherPartyNif": "517854368",
         "otherPartyName": "PARALELOIDILICO LDA",
         "object": "Pavimentação da Travessa de S. João, em Chavão"
+      },
+      {
+        "id": 15985758,
+        "date": "2026-11-20",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 13059,
+        "otherPartyNif": "504547763",
+        "otherPartyName": "CAFÉ PORTELA LDA.",
+        "object": "Aquisição de serviços de fornecimento de refeição para o almoço de Natal de 2026"
       },
       {
         "id": 12063721,
@@ -295,14 +354,26 @@
       "meanDiscountPct": null
     },
     "distinctBuyers": 0,
-    "distinctSuppliers": 11,
+    "distinctSuppliers": 12,
     "topBuyers": [],
     "topSuppliers": [
       {
         "nif": "508903785",
         "name": "Construções Camposinhos Ferreira Lda",
-        "count": 5,
-        "valueEUR": 351080.4
+        "count": 6,
+        "valueEUR": 492600.4
+      },
+      {
+        "nif": "510293549",
+        "name": "Construções Pedro Machado Lda",
+        "count": 4,
+        "valueEUR": 221810
+      },
+      {
+        "nif": "504213709",
+        "name": "M. Couto Alves, S.A.",
+        "count": 1,
+        "valueEUR": 149994.55
       },
       {
         "nif": "513889159",
@@ -311,34 +382,28 @@
         "valueEUR": 142947.45
       },
       {
-        "nif": "510293549",
-        "name": "Construções Pedro Machado Lda",
-        "count": 3,
-        "valueEUR": 114310
-      },
-      {
         "nif": "517854368",
         "name": "PARALELOIDILICO LDA",
         "count": 2,
         "valueEUR": 40711.6
       },
       {
-        "nif": "510616291",
-        "name": "Astroparalelo Pavimentação, Unipessoal, Lda.",
-        "count": 1,
-        "valueEUR": 17640
-      },
-      {
         "nif": "509229417",
         "name": "Postura Inteligente Unipessoal, Lda",
-        "count": 1,
-        "valueEUR": 13630.6
+        "count": 2,
+        "valueEUR": 30995.88
       },
       {
         "nif": "504547763",
         "name": "CAFÉ PORTELA LDA.",
+        "count": 2,
+        "valueEUR": 24789
+      },
+      {
+        "nif": "510616291",
+        "name": "Astroparalelo Pavimentação, Unipessoal, Lda.",
         "count": 1,
-        "valueEUR": 11730
+        "valueEUR": 17640
       },
       {
         "nif": "505918684",
@@ -351,12 +416,6 @@
         "name": "Gtur Transportes de passageiro Unipessoal Lda",
         "count": 1,
         "valueEUR": 8700
-      },
-      {
-        "nif": "518697592",
-        "name": "PAULO MANUEL CARVALHO, UNIPESSOAL LDA.",
-        "count": 1,
-        "valueEUR": 8166.3
       }
     ]
   }

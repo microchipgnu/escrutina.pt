@@ -10,6 +10,15 @@
       "board": "Assembleia da República",
       "startDate": "2025-06-03T13:38:00.000Z",
       "endDate": null,
+      "natureTypeLabel": "Replace",
+      "year": 2026
+    },
+    {
+      "role": "Deputado",
+      "entity": "Assembleia da República",
+      "board": "Assembleia da República",
+      "startDate": "2025-06-03T13:38:00.000Z",
+      "endDate": null,
       "natureTypeLabel": "Substituição",
       "year": 2025
     },
@@ -23,8 +32,8 @@
       "year": 2025
     }
   ],
-  "declarationCount": 2,
-  "mostRecentDeclarationId": 7188,
+  "declarationCount": 5,
+  "mostRecentDeclarationId": 14888,
   "parliamentary": {
     "matched": true,
     "ambiguous": false,
@@ -37,9 +46,9 @@
       "XVI",
       "XVII"
     ],
-    "initiativeCount": 16,
-    "interventionCount": 6,
-    "committeeCount": 5
+    "initiativeCount": 23,
+    "interventionCount": 13,
+    "committeeCount": 6
   },
   "companies": [
     {
@@ -74,6 +83,33 @@
       "links": [
         {
           "kind": "activity",
+          "declarationId": 14888,
+          "ongoing": false,
+          "declaredRole": "Assessor do Grupo Parlamentar do PSD",
+          "declaredStartDate": "2023-12-01T11:01:00Z",
+          "declaredEndDate": "2025-06-02T10:01:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "activity",
+          "declarationId": 14276,
+          "ongoing": false,
+          "declaredRole": "Assessor do Grupo Parlamentar do PSD",
+          "declaredStartDate": "2023-12-01T11:01:00Z",
+          "declaredEndDate": "2025-06-02T10:01:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "activity",
+          "declarationId": 14275,
+          "ongoing": false,
+          "declaredRole": "Assessor do Grupo Parlamentar do PSD",
+          "declaredStartDate": "2023-12-01T11:01:00Z",
+          "declaredEndDate": "2025-06-02T10:01:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "activity",
           "declarationId": 7188,
           "ongoing": false,
           "declaredRole": "Assessor do Grupo Parlamentar do PSD",
@@ -97,8 +133,59 @@
     {
       "nif": "515131083",
       "displayName": "REN PRO, SA",
-      "canonicalName": "REN Pro, S.A.",
+      "canonicalName": "REN PRO, S.A.",
       "links": [
+        {
+          "kind": "activity",
+          "declarationId": 14888,
+          "ongoing": false,
+          "declaredRole": "Quadro Técnico (funções suspensas actualmente)",
+          "declaredStartDate": "1994-10-17T10:25:00Z",
+          "declaredEndDate": "2023-11-30T11:25:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "support",
+          "declarationId": 14888,
+          "ongoing": true,
+          "declaredRole": "Benefício Eletricidade",
+          "declaredStartDate": "2025-01-01T18:47:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "activity",
+          "declarationId": 14276,
+          "ongoing": false,
+          "declaredRole": "Quadro Técnico (funções suspensas actualmente)",
+          "declaredStartDate": "1994-10-17T10:25:00Z",
+          "declaredEndDate": "2023-11-30T11:25:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "support",
+          "declarationId": 14276,
+          "ongoing": true,
+          "declaredRole": "Benefício Eletricidade",
+          "declaredStartDate": "2025-01-01T18:57:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "activity",
+          "declarationId": 14275,
+          "ongoing": false,
+          "declaredRole": "Quadro Técnico (funções suspensas actualmente)",
+          "declaredStartDate": "1994-10-17T10:25:00Z",
+          "declaredEndDate": "2023-11-30T11:25:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "support",
+          "declarationId": 14275,
+          "ongoing": true,
+          "declaredRole": "Benefício Eletricidade",
+          "declaredStartDate": "2025-01-01T18:47:00Z",
+          "declarationYear": 2026
+        },
         {
           "kind": "activity",
           "declarationId": 7188,
@@ -120,11 +207,28 @@
       ],
       "tier": "C",
       "exposure": null
+    },
+    {
+      "nif": "600054128",
+      "displayName": "Assembleia da República",
+      "canonicalName": "Assembleia da República",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 14888,
+          "ongoing": true,
+          "declaredRole": "Deputado à Assembleia da República",
+          "declaredStartDate": "2025-06-03T12:59:00Z",
+          "declarationYear": 2026
+        }
+      ],
+      "tier": "C",
+      "exposure": null
     }
   ],
   "selfContracting": null,
   "totals": {
-    "linkedCompanies": 3,
+    "linkedCompanies": 4,
     "companiesWithContracts": 0,
     "totalExposureEUR": 0
   }

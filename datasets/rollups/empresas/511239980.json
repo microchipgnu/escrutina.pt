@@ -8,14 +8,14 @@
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 565,
+    "totalContracts": 598,
     "supplierCount": 1,
     "supplierTotalEUR": 17.68,
-    "buyerCount": 564,
-    "buyerTotalEUR": 31566080.45
+    "buyerCount": 597,
+    "buyerTotalEUR": 34460575.9
   },
   "politicians": [
     {
@@ -222,8 +222,8 @@
           "valueEUR": 0
         },
         "buyer": {
-          "count": 40,
-          "valueEUR": 1634490.65
+          "count": 64,
+          "valueEUR": 4094744.52
         },
         "competitorCount": 0
       }
@@ -231,6 +231,16 @@
     "byProcedureType": {},
     "supplierTop": [],
     "buyerTop": [
+      {
+        "id": 15544285,
+        "date": "2026-08-27",
+        "procedureType": "Concurso limitado por prévia qualificação",
+        "valueEUR": 1047457.5,
+        "discountPct": 0.0024,
+        "otherPartyNif": "511023723",
+        "otherPartyName": "AFAVIAS - Engenharia e Construções, S.A.",
+        "object": "Reabilitação do Miradouro da Vigia - São Jorge_2026"
+      },
       {
         "id": 11447664,
         "date": "2025-05-12",
@@ -260,6 +270,16 @@
         "otherPartyNif": "511023723",
         "otherPartyName": "AFAVIAS-Engenharia e Construções, SA",
         "object": "Recuperação e Beneficiação de Caminhos e Veredas Municipais"
+      },
+      {
+        "id": 15760968,
+        "date": "2026-10-12",
+        "procedureType": "Concurso público",
+        "valueEUR": 627000,
+        "discountPct": 0.3625,
+        "otherPartyNif": "511099177",
+        "otherPartyName": "TECNOVIA - MADEIRA, SOCIEDADE DE EMPREITADAS, S.A.",
+        "object": "Beneficiação de Pavimento Betuminoso em Caminhos Municipais do Concelho de Santana - 2026"
       },
       {
         "id": 7649302,
@@ -665,6 +685,15 @@
         "object": "Recuperação e Beneficiação de caminhos municipais - Lombo Grande - São Roque do Faial e Lombo Galego-Faial"
       },
       {
+        "id": 15522669,
+        "date": "2026-08-21",
+        "procedureType": "Consulta Prévia",
+        "valueEUR": 178779.7,
+        "otherPartyNif": "511035896",
+        "otherPartyName": "JOSÉ AVELINO PINTO, CONSTRUÇÃO E ENGENHARIA, S.A.",
+        "object": "Construção de acesso agrícola no sítio do Atalho - Cova da Abelhinha  Vereda do Vilão"
+      },
+      {
         "id": 7871130,
         "date": "2021-09-24",
         "procedureType": "Consulta Prévia",
@@ -672,34 +701,6 @@
         "otherPartyNif": "513992928",
         "otherPartyName": "Rubrica Perfeita - Construções , Lda",
         "object": "Beneficiação de Caminhos Municipais da Freguesia de São Jorge"
-      },
-      {
-        "id": 2331521,
-        "date": "2016-08-08",
-        "procedureType": "Ajuste Direto Regime Geral",
-        "valueEUR": 178464.02,
-        "otherPartyNif": "511035896",
-        "otherPartyName": "JOSÉ AVELINO PINTO - CONSTRUÇÕES E ENGENHARIA, S.A.",
-        "object": "Repavimentação da Rua Dr. Albino Menezes - Santana"
-      },
-      {
-        "id": 6602717,
-        "date": "2020-05-18",
-        "procedureType": "Consulta Prévia",
-        "valueEUR": 177900,
-        "otherPartyNif": "513992928",
-        "otherPartyName": "Rubrica Perfeita - Construções , Lda",
-        "object": "Alargamento da Vereda da Figueira, Pavimentação do Caminho do Rosal e Betonagem do leito do Córrego junto à igreja - São Jorge"
-      },
-      {
-        "id": 4184585,
-        "date": "2018-01-19",
-        "procedureType": "Concurso público",
-        "valueEUR": 174522.33,
-        "discountPct": 0.1953,
-        "otherPartyNif": "511023723",
-        "otherPartyName": "AFAVIAS - ENGENHARIA E CONSTRUÇÕES, S.A.",
-        "object": "BENEFICIAÇÃO E PAVIMENTAÇÃO DO CAMINHO AGRÍCOLA DA FAJÃ DOS VIMIEIROS - ILHA"
       }
     ],
     "competitorTop": [],
@@ -708,8 +709,8 @@
       "valueEUR": 0
     },
     "buyerNotShown": {
-      "count": 441,
-      "valueEUR": 15161378.52
+      "count": 465,
+      "valueEUR": 16299281.54
     },
     "amendments": {
       "amendedContractCount": 0,
@@ -720,20 +721,32 @@
       "meanDiscountPct": null
     },
     "distinctBuyers": 0,
-    "distinctSuppliers": 131,
+    "distinctSuppliers": 137,
     "topBuyers": [],
     "topSuppliers": [
       {
         "nif": "511035896",
         "name": "JOSÉ AVELINO PINTO - CONSTRUÇÃO E ENGENHARIA, S.A.",
-        "count": 15,
-        "valueEUR": 3252167.74
+        "count": 16,
+        "valueEUR": 3430947.44
       },
       {
         "nif": "511068298",
-        "name": "J.C.F. CONSTRUÇÕES DE SANTANA",
+        "name": "JCF - Construções de Santana",
         "count": 25,
         "valueEUR": 2768133.97
+      },
+      {
+        "nif": "511023723",
+        "name": "AFAVIAS - ENGENHARIA E CONSTRUÇÕES, S.A",
+        "count": 5,
+        "valueEUR": 2655799.9
+      },
+      {
+        "nif": "513992928",
+        "name": "Rúbrica Perfeita Construções Lda",
+        "count": 14,
+        "valueEUR": 1940809
       },
       {
         "nif": "511251980",
@@ -742,22 +755,16 @@
         "valueEUR": 1886652.08
       },
       {
-        "nif": "513992928",
-        "name": "Rúbrica Perfeita Construções Lda",
-        "count": 13,
-        "valueEUR": 1769509
-      },
-      {
-        "nif": "511023723",
-        "name": "AFAVIAS - ENGENHARIA E CONSTRUÇÕES, S.A",
-        "count": 4,
-        "valueEUR": 1608342.4
-      },
-      {
         "nif": "509604293",
         "name": "OBRAX - Construções, Lda.",
         "count": 6,
         "valueEUR": 1167939.17
+      },
+      {
+        "nif": "511099177",
+        "name": "TECNOVIA MADEIRA - SOCIEDADE DE EMPREITADAS S.A.",
+        "count": 3,
+        "valueEUR": 979000
       },
       {
         "nif": "511226640",
@@ -776,12 +783,6 @@
         "name": "Som ao Vivo, Ldª",
         "count": 14,
         "valueEUR": 788989.43
-      },
-      {
-        "nif": "511232381",
-        "name": "Joel Louro Abreu Unipessoal Ldº",
-        "count": 18,
-        "valueEUR": 700425.86
       }
     ]
   }

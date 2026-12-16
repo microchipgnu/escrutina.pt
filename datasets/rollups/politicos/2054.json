@@ -1,9 +1,18 @@
 {
   "schemaVersion": 1,
   "holderId": 2054,
-  "name": "Hélder Manuel Sebastião Rosalino",
+  "name": "Helder Manuel Sebastião Rosalino",
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-2054/declaracoes",
   "offices": [
+    {
+      "role": "Presidente Executivo",
+      "entity": "VALORA - Serviços de Apoio à Emissão Monetária, S.A.",
+      "board": "Conselho de Administração",
+      "startDate": "2026-03-31T23:00:00.000Z",
+      "endDate": null,
+      "natureTypeLabel": "Substituição",
+      "year": 2026
+    },
     {
       "role": "Vogal",
       "entity": "VALORA - Serviços de Apoio à Emissão Monetária, S.A.",
@@ -68,8 +77,8 @@
       "year": 2024
     }
   ],
-  "declarationCount": 7,
-  "mostRecentDeclarationId": 7255,
+  "declarationCount": 8,
+  "mostRecentDeclarationId": 14484,
   "parliamentary": null,
   "companies": [
     {
@@ -77,6 +86,24 @@
       "displayName": "Valora - Serviços de Emissão Monetária",
       "canonicalName": "VALORA, SERVIÇOS DE APOIO À EMISSÃO MONETÁRIA, SA",
       "links": [
+        {
+          "kind": "activity",
+          "declarationId": 14484,
+          "ongoing": false,
+          "declaredRole": "Administrador Não Executivo",
+          "declaredStartDate": "2016-05-31T23:00:00Z",
+          "declaredEndDate": "2023-03-30T23:00:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "activity",
+          "declarationId": 14484,
+          "ongoing": false,
+          "declaredRole": "Vogal do Conselho de Administração",
+          "declaredStartDate": "2025-02-01T00:00:00Z",
+          "declaredEndDate": "2026-03-31T11:58:00Z",
+          "declarationYear": 2026
+        },
         {
           "kind": "activity",
           "declarationId": 7255,
@@ -178,6 +205,15 @@
       "links": [
         {
           "kind": "activity",
+          "declarationId": 14484,
+          "ongoing": false,
+          "declaredRole": "Administrador Não Executivo",
+          "declaredStartDate": "2014-09-29T17:25:00Z",
+          "declaredEndDate": "2024-09-30T17:32:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "activity",
           "declarationId": 4545,
           "ongoing": false,
           "declaredRole": "Administrador Não Executivo",
@@ -252,8 +288,17 @@
     {
       "nif": "500792771",
       "displayName": "Banco de Portugal",
-      "canonicalName": "Banco de Portugal",
+      "canonicalName": "BANCO DE PORTUGAL",
       "links": [
+        {
+          "kind": "activity",
+          "declarationId": 14484,
+          "ongoing": false,
+          "declaredRole": "Administrador",
+          "declaredStartDate": "2014-09-09T23:00:00Z",
+          "declaredEndDate": "2024-09-08T23:00:00Z",
+          "declarationYear": 2026
+        },
         {
           "kind": "activity",
           "declarationId": 7255,
@@ -320,11 +365,29 @@
       ],
       "tier": "B",
       "exposure": null
+    },
+    {
+      "nif": "506860256",
+      "displayName": "Assembleia de Freguesia de Pêro Pinheiro",
+      "canonicalName": "Freguesia de Pero Pinheiro",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 14484,
+          "ongoing": false,
+          "declaredRole": "Presidente da Assembleia de Freguesia de Pêro Pinheiro",
+          "declaredStartDate": "2025-11-04T11:26:00Z",
+          "declaredEndDate": "2029-10-07T10:30:00Z",
+          "declarationYear": 2026
+        }
+      ],
+      "tier": "B",
+      "exposure": null
     }
   ],
   "selfContracting": null,
   "totals": {
-    "linkedCompanies": 3,
+    "linkedCompanies": 4,
     "companiesWithContracts": 2,
     "totalExposureEUR": 191990.54
   }

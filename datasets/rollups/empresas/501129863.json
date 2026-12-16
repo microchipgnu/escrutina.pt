@@ -7,12 +7,12 @@
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 6,
-    "supplierCount": 6,
-    "supplierTotalEUR": 164134,
+    "totalContracts": 8,
+    "supplierCount": 8,
+    "supplierTotalEUR": 216211.18,
     "buyerCount": 0,
     "buyerTotalEUR": 0
   },
@@ -29,15 +29,15 @@
       ],
       "ongoing": true,
       "exposure": {
-        "contractCount": 6,
-        "totalValueEUR": 164134,
+        "contractCount": 8,
+        "totalValueEUR": 216211.18,
         "ajusteDiretoCount": 2,
         "ajusteDiretoValueEUR": 39471,
         "distinctBuyers": 1,
         "firstYear": 2022,
-        "lastYear": 2025,
-        "duringLinkCount": 6,
-        "duringLinkValueEUR": 164134
+        "lastYear": 2026,
+        "duringLinkCount": 8,
+        "duringLinkValueEUR": 216211.18
       }
     }
   ],
@@ -114,12 +114,24 @@
           "valueEUR": 0
         },
         "competitorCount": 0
+      },
+      {
+        "year": 2026,
+        "supplier": {
+          "count": 2,
+          "valueEUR": 52077.18
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
       }
     ],
     "byProcedureType": {
       "Consulta Prévia": {
-        "count": 4,
-        "valueEUR": 124663
+        "count": 6,
+        "valueEUR": 176740.18
       },
       "Ajuste Direto Regime Geral": {
         "count": 2,
@@ -135,6 +147,15 @@
         "otherPartyNif": "506788490",
         "otherPartyName": "Município de Alcochete",
         "object": "Aquisição de Serviços de Apoio e Vigilância na Piscina Municipal de Alcochete"
+      },
+      {
+        "id": 15609098,
+        "date": "2026-09-09",
+        "procedureType": "Consulta Prévia",
+        "valueEUR": 32241,
+        "otherPartyNif": "506788490",
+        "otherPartyName": "Município de Alcochete",
+        "object": "AQUISIÇÃO DE SERVIÇOS DE APOIO E VIGILÂNCIA NA PISCINA MUNICIPAL DE ALCOCHETE"
       },
       {
         "id": 10956585,
@@ -173,6 +194,15 @@
         "object": "estação de Serviço de Transporte de Criança no âmbito da alínea b) nº 1 artº 1, portaria 9/2023"
       },
       {
+        "id": 15629536,
+        "date": "2026-09-15",
+        "procedureType": "Consulta Prévia",
+        "valueEUR": 19836.18,
+        "otherPartyNif": "506788490",
+        "otherPartyName": "Município de Alcochete",
+        "object": "AQUISIÇÃO DE SERVIÇOS PARA TRANSPORTE DE CRIANÇA (COM MOTORISTA)"
+      },
+      {
         "id": 10946793,
         "date": "2024-09-25",
         "procedureType": "Ajuste Direto Regime Geral",
@@ -191,7 +221,7 @@
         "valueEUR": 454893.36,
         "discountPct": 0.627,
         "otherPartyNif": "509186998",
-        "otherPartyName": "Centro Hospitalar Barreiro Montijo, E. P. E.",
+        "otherPartyName": "Unidade Local de Saúde do Arco Ribeirinho, EPE",
         "object": "1900013/2019 Fornecimento de Serviços de Transporte de Doentes ao CHBM EPE, para o ano 2019"
       },
       {
@@ -201,7 +231,7 @@
         "valueEUR": 376644,
         "discountPct": 0.6912,
         "otherPartyNif": "509186998",
-        "otherPartyName": "Centro Hospitalar Barreiro Montijo, E. P. E.",
+        "otherPartyName": "Unidade Local de Saúde do Arco Ribeirinho, EPE",
         "object": "1900013/2019 Fornecimento de Serviços de Transporte de Doentes ao CHBM EPE, para o ano 2019"
       },
       {
@@ -211,7 +241,7 @@
         "valueEUR": 136739.2,
         "discountPct": 0,
         "otherPartyNif": "509186998",
-        "otherPartyName": "CHBM - Centro Hospital Barreiro Montijo, EPE",
+        "otherPartyName": "Unidade Local de Saúde do Arco Ribeirinho, EPE",
         "object": "S10023/2018 Fornecimento de Serviços de Transporte de Doentes ao CHBM, EPE"
       }
     ],
@@ -237,8 +267,8 @@
       {
         "nif": "506788490",
         "name": "Município de Alcochete",
-        "count": 6,
-        "valueEUR": 164134
+        "count": 8,
+        "valueEUR": 216211.18
       }
     ],
     "topSuppliers": []

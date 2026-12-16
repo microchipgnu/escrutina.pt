@@ -8,6 +8,15 @@
       "role": "Deputado",
       "entity": "Assembleia da República",
       "board": "Assembleia da República",
+      "startDate": "2024-03-26T00:00:00.000Z",
+      "endDate": null,
+      "natureTypeLabel": "Substituição",
+      "year": 2026
+    },
+    {
+      "role": "Deputado",
+      "entity": "Assembleia da República",
+      "board": "Assembleia da República",
       "startDate": "2025-07-02T23:00:00.000Z",
       "endDate": null,
       "natureTypeLabel": "ReElection",
@@ -41,8 +50,8 @@
       "year": 2024
     }
   ],
-  "declarationCount": 4,
-  "mostRecentDeclarationId": 6752,
+  "declarationCount": 5,
+  "mostRecentDeclarationId": 15092,
   "parliamentary": {
     "matched": true,
     "ambiguous": false,
@@ -55,16 +64,32 @@
       "XVI",
       "XVII"
     ],
-    "initiativeCount": 103,
-    "interventionCount": 77,
-    "committeeCount": 14
+    "initiativeCount": 115,
+    "interventionCount": 80,
+    "committeeCount": 15
   },
   "companies": [
     {
       "nif": "502801034",
       "displayName": "Medialivre, SA",
-      "canonicalName": "Medialivre, S.A.",
+      "canonicalName": "Medialivre SA",
       "links": [
+        {
+          "kind": "activity",
+          "declarationId": 15092,
+          "ongoing": true,
+          "declaredRole": "Comentador CMTV",
+          "declaredStartDate": "2018-09-30T23:00:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "activity",
+          "declarationId": 15092,
+          "ongoing": true,
+          "declaredRole": "Articulista Medialivre",
+          "declaredStartDate": "2024-01-01T15:56:00Z",
+          "declarationYear": 2026
+        },
         {
           "kind": "activity",
           "declarationId": 6752,
@@ -132,15 +157,15 @@
       ],
       "tier": "C",
       "exposure": {
-        "contractCount": 438,
-        "totalValueEUR": 13812588.58,
-        "ajusteDiretoCount": 380,
-        "ajusteDiretoValueEUR": 7835068.27,
-        "distinctBuyers": 151,
+        "contractCount": 463,
+        "totalValueEUR": 15017752.13,
+        "ajusteDiretoCount": 402,
+        "ajusteDiretoValueEUR": 8351166.82,
+        "distinctBuyers": 155,
         "firstYear": 2013,
         "lastYear": 2026,
-        "duringLinkCount": 327,
-        "duringLinkValueEUR": 12025598.17,
+        "duringLinkCount": 352,
+        "duringLinkValueEUR": 13230761.72,
         "byYear": [
           [
             2013,
@@ -209,8 +234,8 @@
           ],
           [
             2026,
-            25,
-            1570491.03
+            50,
+            2775654.58
           ]
         ]
       }
@@ -220,6 +245,14 @@
       "displayName": "Assembleia Municipal do Barreiro",
       "canonicalName": "Município do Barreiro",
       "links": [
+        {
+          "kind": "activity",
+          "declarationId": 15092,
+          "ongoing": true,
+          "declaredRole": "Presidente",
+          "declaredStartDate": "2017-09-30T23:00:00Z",
+          "declarationYear": 2026
+        },
         {
           "kind": "activity",
           "declarationId": 6752,
@@ -320,6 +353,22 @@
       "exposure": null
     },
     {
+      "nif": "519712390",
+      "displayName": "Subvoga Consulting and Marketing",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 15092,
+          "ongoing": true,
+          "declaredRole": "Sócio-Gerente",
+          "declaredStartDate": "2026-10-23T16:26:00Z",
+          "declarationYear": 2026
+        }
+      ],
+      "tier": "B",
+      "exposure": null
+    },
+    {
       "nif": "600054128",
       "displayName": "Assembleia da República",
       "canonicalName": "Assembleia da República",
@@ -340,8 +389,8 @@
   ],
   "selfContracting": null,
   "totals": {
-    "linkedCompanies": 4,
+    "linkedCompanies": 5,
     "companiesWithContracts": 2,
-    "totalExposureEUR": 13998437.69
+    "totalExposureEUR": 15203601.24
   }
 }

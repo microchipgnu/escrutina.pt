@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
   "nif": "503535630",
-  "canonicalName": "CEDOUA - Centro Estudos de Direito ordenamento Urb. Ambiente",
+  "canonicalName": "Cedoua - Cent.est.direito Ord.urn.ambien",
   "declaredNames": [
     "CEDOUA"
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 4,
-    "supplierCount": 4,
-    "supplierTotalEUR": 293300,
+    "totalContracts": 6,
+    "supplierCount": 6,
+    "supplierTotalEUR": 361800,
     "buyerCount": 0,
     "buyerTotalEUR": 0
   },
@@ -29,15 +29,15 @@
       ],
       "ongoing": true,
       "exposure": {
-        "contractCount": 3,
-        "totalValueEUR": 191750,
-        "ajusteDiretoCount": 3,
-        "ajusteDiretoValueEUR": 191750,
-        "distinctBuyers": 3,
+        "contractCount": 4,
+        "totalValueEUR": 211000,
+        "ajusteDiretoCount": 4,
+        "ajusteDiretoValueEUR": 211000,
+        "distinctBuyers": 4,
         "firstYear": 2019,
         "lastYear": 2026,
-        "duringLinkCount": 3,
-        "duringLinkValueEUR": 191750
+        "duringLinkCount": 4,
+        "duringLinkValueEUR": 211000
       }
     },
     {
@@ -52,11 +52,11 @@
       ],
       "ongoing": false,
       "exposure": {
-        "contractCount": 3,
-        "totalValueEUR": 191750,
-        "ajusteDiretoCount": 3,
-        "ajusteDiretoValueEUR": 191750,
-        "distinctBuyers": 3,
+        "contractCount": 4,
+        "totalValueEUR": 211000,
+        "ajusteDiretoCount": 4,
+        "ajusteDiretoValueEUR": 211000,
+        "distinctBuyers": 4,
         "firstYear": 2019,
         "lastYear": 2026,
         "duringLinkCount": 0,
@@ -93,8 +93,8 @@
       {
         "year": 2026,
         "supplier": {
-          "count": 1,
-          "valueEUR": 49250
+          "count": 2,
+          "valueEUR": 68500
         },
         "buyer": {
           "count": 0,
@@ -105,8 +105,8 @@
     ],
     "byProcedureType": {
       "Ajuste Direto Regime Geral": {
-        "count": 3,
-        "valueEUR": 191750
+        "count": 4,
+        "valueEUR": 211000
       }
     },
     "supplierTop": [
@@ -116,7 +116,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 135000,
         "otherPartyNif": "506064433",
-        "otherPartyName": "GAIURB - Urbanismo e Habitação, E. E. M.",
+        "otherPartyName": "Gaiurb - Urbanismo e Habitação, EM",
         "object": "Aquisição de serviços jurídicos para realização de auditoria externa a processos urbanísticos"
       },
       {
@@ -127,6 +127,15 @@
         "otherPartyNif": "501158740",
         "otherPartyName": "Município de Espinho",
         "object": "Aquisição de Serviços de Auditoria Externa"
+      },
+      {
+        "id": 15944840,
+        "date": "2026-11-17",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 19250,
+        "otherPartyNif": "501305580",
+        "otherPartyName": "Município da Figueira da Foz",
+        "object": "ADG 193/2026 _Aquisição de serviços para emissão de parecer jurídico sobre a aplicação da Norma Específica 9 do POC-OMG"
       },
       {
         "id": 5642217,
@@ -156,12 +165,12 @@
       "withAnuncioCount": 0,
       "meanDiscountPct": null
     },
-    "distinctBuyers": 3,
+    "distinctBuyers": 4,
     "distinctSuppliers": 0,
     "topBuyers": [
       {
         "nif": "506064433",
-        "name": "GAIURB - Urbanismo e Habitação, E. E. M.",
+        "name": "Gaiurb - Urbanismo e Habitação, EM",
         "count": 1,
         "valueEUR": 135000
       },
@@ -170,6 +179,12 @@
         "name": "Município de Espinho",
         "count": 1,
         "valueEUR": 49250
+      },
+      {
+        "nif": "501305580",
+        "name": "Município da Figueira da Foz",
+        "count": 1,
+        "valueEUR": 19250
       },
       {
         "nif": "501305564",

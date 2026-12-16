@@ -2,9 +2,21 @@
   "schemaVersion": 1,
   "holderId": 606,
   "name": "Pedro Manuel Amaro Martins Vaz",
-  "nif": "214609693",
+  "nif": null,
   "oppositionKeys": [],
   "declarations": [
+    {
+      "declarationId": 14919,
+      "natureType": 2,
+      "natureTypeLabel": "Substituição",
+      "year": 2026,
+      "startDate": "2025-06-03T18:25:00.000Z",
+      "endDate": null,
+      "entity": "Assembleia da República",
+      "board": "Assembleia da República",
+      "role": "Deputado",
+      "deliveryDate": "2026-10-05T19:29:29.733Z"
+    },
     {
       "declarationId": 12681,
       "natureType": 2,
@@ -102,8 +114,82 @@
       "deliveryDate": "2024-05-08T15:31:53.627Z"
     }
   ],
-  "mostRecentDeclarationId": 12681,
+  "mostRecentDeclarationId": 14919,
   "content": [
+    {
+      "declarationId": 14919,
+      "fields": [
+        {
+          "uuid": "b8de313d-cc0d-445d-b211-368794d7a2df",
+          "label": "Exercício de funções em regime de exclusividade",
+          "type": "RadioBtn",
+          "value": "1"
+        },
+        {
+          "uuid": "54854c64-5845-40bb-a536-8c03da55420a",
+          "label": "Sexo",
+          "type": "RadioBtn",
+          "value": "M"
+        },
+        {
+          "uuid": "a5bf96eb-8af0-4c05-bb76-a15f57f8490d",
+          "label": "Naturalidade",
+          "type": "Text",
+          "value": "Abrantes (S. João)"
+        },
+        {
+          "uuid": "25fa81a1-70d2-4fca-8292-4717ba2e8cdb",
+          "label": "Data nascimento",
+          "type": "DatePicker",
+          "value": "1979-11-25T00:00:00"
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826211",
+          "label": "Estado Civil",
+          "type": "Multiselect",
+          "value": 0
+        },
+        {
+          "uuid": "2b75bfd8-392e-49d7-866f-1353a5e765c3",
+          "label": "Concelho",
+          "type": "Text",
+          "value": "LISBOA"
+        }
+      ],
+      "lists": [
+        {
+          "templateUuid": "70fdd906-58d5-4682-967d-90ae90805436",
+          "rowIndex": 0,
+          "cells": {
+            "col4": 0.05,
+            "col17": null,
+            "col18": null,
+            "col19": null
+          }
+        },
+        {
+          "templateUuid": "9b58c917-b14c-4eed-9b3c-40c3d99d45da",
+          "rowIndex": 0,
+          "cells": {
+            "col1": "SHIFTIFY - ESTRATÉGIAS DE SUSTENTABILIDADE LDA",
+            "col2": "Consultoria Ambiental",
+            "col3": "Lisboa",
+            "col4": 250000,
+            "col5": 0.05,
+            "col6": 2,
+            "col7": "518231690",
+            "col8": 1
+          }
+        }
+      ],
+      "hiddenByReason": {
+        "0": 204,
+        "1": 124,
+        "3": 26,
+        "4": 11,
+        "5": 1
+      }
+    },
     {
       "declarationId": 12681,
       "fields": [
@@ -613,7 +699,7 @@
   "provenance": {
     "sourceId": "entidade_transparencia",
     "sourceUrl": "https://entidadetransparencia.pt/titularidades/holder-606/declaracoes",
-    "fetchedAt": "2026-04-22T17:10:52.643Z",
+    "fetchedAt": "2026-12-16T16:10:23.551Z",
     "extractorVersion": "ept-declarations@0.2.0"
   }
 }

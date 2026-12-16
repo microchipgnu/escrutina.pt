@@ -7,12 +7,12 @@
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 2,
-    "supplierCount": 2,
-    "supplierTotalEUR": 83134,
+    "totalContracts": 3,
+    "supplierCount": 3,
+    "supplierTotalEUR": 99205.68,
     "buyerCount": 0,
     "buyerTotalEUR": 0
   },
@@ -29,13 +29,13 @@
       ],
       "ongoing": false,
       "exposure": {
-        "contractCount": 2,
-        "totalValueEUR": 83134,
-        "ajusteDiretoCount": 2,
-        "ajusteDiretoValueEUR": 83134,
-        "distinctBuyers": 2,
+        "contractCount": 3,
+        "totalValueEUR": 99205.68,
+        "ajusteDiretoCount": 3,
+        "ajusteDiretoValueEUR": 99205.68,
+        "distinctBuyers": 3,
         "firstYear": 2016,
-        "lastYear": 2017,
+        "lastYear": 2026,
         "duringLinkCount": 0,
         "duringLinkValueEUR": 0
       }
@@ -78,12 +78,24 @@
           "valueEUR": 0
         },
         "competitorCount": 1
+      },
+      {
+        "year": 2026,
+        "supplier": {
+          "count": 1,
+          "valueEUR": 16071.68
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
       }
     ],
     "byProcedureType": {
       "Ajuste Direto Regime Geral": {
-        "count": 2,
-        "valueEUR": 83134
+        "count": 3,
+        "valueEUR": 99205.68
       }
     },
     "supplierTop": [
@@ -104,6 +116,15 @@
         "otherPartyNif": "501272968",
         "otherPartyName": "Município de Elvas",
         "object": "2.ª Fase do Plano de Reabilitação do Comércio Local no Centro Histórico de Elvas"
+      },
+      {
+        "id": 15919299,
+        "date": "2026-10-20",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 16071.68,
+        "otherPartyNif": "509932584",
+        "otherPartyName": "Unidade Local de Saúde do Nordeste, EPE",
+        "object": "21260050 - Aquisição de serviços de acompanhamento das ações de formação candidaturas PESSOAS2030"
       }
     ],
     "buyerTop": [],
@@ -135,7 +156,7 @@
       "withAnuncioCount": 0,
       "meanDiscountPct": null
     },
-    "distinctBuyers": 2,
+    "distinctBuyers": 3,
     "distinctSuppliers": 0,
     "topBuyers": [
       {
@@ -149,6 +170,12 @@
         "name": "Município de Elvas",
         "count": 1,
         "valueEUR": 32374
+      },
+      {
+        "nif": "509932584",
+        "name": "Unidade Local de Saúde do Nordeste, EPE",
+        "count": 1,
+        "valueEUR": 16071.68
       }
     ],
     "topSuppliers": []

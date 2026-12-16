@@ -1,21 +1,21 @@
 {
   "schemaVersion": 1,
   "nif": "600010686",
-  "canonicalName": "Centro de Formação Militar e Técnica da Força Aérea",
+  "canonicalName": "Estado Maior da Força Aérea",
   "declaredNames": [
     "Força Aérea",
     "Força Aérea Portuguesa"
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 11113,
-    "supplierCount": 42,
-    "supplierTotalEUR": 1779169.3,
-    "buyerCount": 11071,
-    "buyerTotalEUR": 1413320273.4
+    "totalContracts": 12245,
+    "supplierCount": 46,
+    "supplierTotalEUR": 2284686,
+    "buyerCount": 12199,
+    "buyerTotalEUR": 1471719292.94
   },
   "politicians": [
     {
@@ -32,11 +32,11 @@
       ],
       "ongoing": false,
       "exposure": {
-        "contractCount": 35,
-        "totalValueEUR": 1691672.63,
+        "contractCount": 38,
+        "totalValueEUR": 2052811.63,
         "ajusteDiretoCount": 12,
         "ajusteDiretoValueEUR": 368812.91,
-        "distinctBuyers": 11,
+        "distinctBuyers": 13,
         "firstYear": 2012,
         "lastYear": 2026,
         "duringLinkCount": 21,
@@ -55,11 +55,11 @@
       ],
       "ongoing": false,
       "exposure": {
-        "contractCount": 35,
-        "totalValueEUR": 1691672.63,
+        "contractCount": 38,
+        "totalValueEUR": 2052811.63,
         "ajusteDiretoCount": 12,
         "ajusteDiretoValueEUR": 368812.91,
-        "distinctBuyers": 11,
+        "distinctBuyers": 13,
         "firstYear": 2012,
         "lastYear": 2026,
         "duringLinkCount": 22,
@@ -184,8 +184,8 @@
           "valueEUR": 0
         },
         "buyer": {
-          "count": 302,
-          "valueEUR": 89758395.86
+          "count": 301,
+          "valueEUR": 89153517.81
         },
         "competitorCount": 0
       },
@@ -196,8 +196,8 @@
           "valueEUR": 74237.69
         },
         "buyer": {
-          "count": 401,
-          "valueEUR": 82265573.1
+          "count": 399,
+          "valueEUR": 82145797.33
         },
         "competitorCount": 0
       },
@@ -221,7 +221,7 @@
         },
         "buyer": {
           "count": 1387,
-          "valueEUR": 146880342.94
+          "valueEUR": 146876169.44
         },
         "competitorCount": 0
       },
@@ -232,28 +232,28 @@
           "valueEUR": 676578.18
         },
         "buyer": {
-          "count": 1903,
-          "valueEUR": 441087074.07
+          "count": 1902,
+          "valueEUR": 441080074.57
         },
         "competitorCount": 0
       },
       {
         "year": 2026,
         "supplier": {
-          "count": 6,
-          "valueEUR": 336936.03
+          "count": 9,
+          "valueEUR": 698075.03
         },
         "buyer": {
-          "count": 959,
-          "valueEUR": 101922715.66
+          "count": 1776,
+          "valueEUR": 147996034.43
         },
         "competitorCount": 20
       }
     ],
     "byProcedureType": {
       "Contratação excluída II": {
-        "count": 23,
-        "valueEUR": 1322859.72
+        "count": 26,
+        "valueEUR": 1683998.72
       },
       "Ajuste Direto Regime Geral": {
         "count": 12,
@@ -262,12 +262,21 @@
     },
     "supplierTop": [
       {
+        "id": 15664794,
+        "date": "2026-09-08",
+        "procedureType": "Contratação excluída II",
+        "valueEUR": 180691.82,
+        "otherPartyNif": "600012662",
+        "otherPartyName": "Superintendência do Material - Direção de Infraestruturas",
+        "object": "3026008638/Aquisição de serviços aéreos FAP - SOR SOMTU26 ROMÉNIA"
+      },
+      {
         "id": 11096563,
         "date": "2024-12-18",
         "procedureType": "Contratação excluída II",
         "valueEUR": 161400,
         "otherPartyNif": "600012662",
-        "otherPartyName": "Ministério da Defesa Nacional - Marinha",
+        "otherPartyName": "Superintendência do Material - Direção de Infraestruturas",
         "object": "3024013607/Curso de pilotagem básica"
       },
       {
@@ -276,7 +285,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 150000,
         "otherPartyNif": "600065790",
-        "otherPartyName": "Direcção-Geral de Política de Defesa Nacional (DGPDN)",
+        "otherPartyName": "Direção-Geral de Política de Defesa Nacional",
         "object": "CTM COM RM/P12 - TRANSPORTE DA AERONAVE C<br/>ESSNA FTB 337G"
       },
       {
@@ -285,8 +294,17 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 144377.7,
         "otherPartyNif": "600012662",
-        "otherPartyName": "Ministério da Defesa Nacional - Marinha",
+        "otherPartyName": "Superintendência do Material - Direção de Infraestruturas",
         "object": "Aquisição de Serviços de transporte de Material Militar"
+      },
+      {
+        "id": 15629774,
+        "date": "2026-09-16",
+        "procedureType": "Contratação excluída II",
+        "valueEUR": 131447.18,
+        "otherPartyNif": "600014665",
+        "otherPartyName": "Secretaria-Geral do Ministério da Administração Interna",
+        "object": "Eleições STP26 - Aq. de Transporte Força Aerea Portuguesa para Transporte Boletins de Voto"
       },
       {
         "id": 11821614,
@@ -294,7 +312,7 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 121930.29,
         "otherPartyNif": "600012662",
-        "otherPartyName": "Ministério da Defesa Nacional - Marinha",
+        "otherPartyName": "Superintendência do Material - Direção de Infraestruturas",
         "object": "3025010762/SERVIÇOS AÉREOS FAP - FND ROM25"
       },
       {
@@ -303,7 +321,7 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 92669.94,
         "otherPartyNif": "600012662",
-        "otherPartyName": "Ministério da Defesa Nacional - Marinha",
+        "otherPartyName": "Superintendência do Material - Direção de Infraestruturas",
         "object": "3025007380 - Aquisição de Serviços de transporte de Material Militar"
       },
       {
@@ -312,7 +330,7 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 92016.26,
         "otherPartyNif": "600012662",
-        "otherPartyName": "Ministério da Defesa Nacional - Marinha",
+        "otherPartyName": "Superintendência do Material - Direção de Infraestruturas",
         "object": "3026002555/Serviço com encargos da EH/BA6 2026"
       },
       {
@@ -321,7 +339,7 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 70000,
         "otherPartyNif": "600012662",
-        "otherPartyName": "Ministério da Defesa Nacional - Marinha",
+        "otherPartyName": "Superintendência do Material - Direção de Infraestruturas",
         "object": "3026000422/Fornecimento de alimentação 2026 - BA6 Montijo"
       },
       {
@@ -375,8 +393,17 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 52408.43,
         "otherPartyNif": "600012662",
-        "otherPartyName": "Ministério da Defesa Nacional - Marinha",
+        "otherPartyName": "Superintendência do Material - Direção de Infraestruturas",
         "object": "TRANSPORTE FAP DE MATERIAL DEU-PRT"
+      },
+      {
+        "id": 15536527,
+        "date": "2026-08-18",
+        "procedureType": "Contratação excluída II",
+        "valueEUR": 49000,
+        "otherPartyNif": "600054128",
+        "otherPartyName": "Assembleia da República",
+        "object": "Fretamento da aeronave FALCON da Força Aérea para deslocação de uma delegação da Comissão de Defesa Nacional às Forças Nacionais Destacadas "
       },
       {
         "id": 11331974,
@@ -384,7 +411,7 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 48373.98,
         "otherPartyNif": "600012662",
-        "otherPartyName": "Ministério da Defesa Nacional - Marinha",
+        "otherPartyName": "Superintendência do Material - Direção de Infraestruturas",
         "object": "3025003694/Encargos Gerais EH 2025"
       },
       {
@@ -393,7 +420,7 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 42500,
         "otherPartyNif": "600012662",
-        "otherPartyName": "Ministério da Defesa Nacional - Marinha",
+        "otherPartyName": "Superintendência do Material - Direção de Infraestruturas",
         "object": "3025003768/FORNECIMENTO DE ALIMENTAÇÃO PARA O ANO 2025 - (FAP - BA6 MONTIJO)"
       },
       {
@@ -402,7 +429,7 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 40940.57,
         "otherPartyNif": "600012662",
-        "otherPartyName": "Ministério da Defesa Nacional - Marinha",
+        "otherPartyName": "Superintendência do Material - Direção de Infraestruturas",
         "object": "FORNECIMENTO DE ÁGUA, LUZ, GÁS E RSU PARA O ANO 2024 - (FAP - BA6 MONTIJO)"
       },
       {
@@ -411,7 +438,7 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 40864.49,
         "otherPartyNif": "600012662",
-        "otherPartyName": "Ministério da Defesa Nacional - Marinha",
+        "otherPartyName": "Superintendência do Material - Direção de Infraestruturas",
         "object": "3024010699/Projeção e retração 6FND Roménia 2024"
       },
       {
@@ -429,7 +456,7 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 31306.62,
         "otherPartyNif": "600012662",
-        "otherPartyName": "Ministério da Defesa Nacional - Marinha",
+        "otherPartyName": "Superintendência do Material - Direção de Infraestruturas",
         "object": "3024009853/Fornecimento de Combustível de aviação JP8 e Gasóleo Rodoviário Força Aérea"
       },
       {
@@ -438,7 +465,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 30000,
         "otherPartyNif": "506697320",
-        "otherPartyName": "Município de Viseu",
+        "otherPartyName": "Municipio de Viseu",
         "object": "Aquisição de 2 viaturas de combate a incêndios"
       },
       {
@@ -447,7 +474,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 27187,
         "otherPartyNif": "600082555",
-        "otherPartyName": "Direção-Geral da Administração Interna",
+        "otherPartyName": "DGAI",
         "object": "Aquisição serviços de transporte de boletins de voto para as regiões autónomas dos Açores e Madeira para a eleição dos Órgãos das Autarquias"
       },
       {
@@ -456,7 +483,7 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 24390.24,
         "otherPartyNif": "600012662",
-        "otherPartyName": "Ministério da Defesa Nacional - Marinha",
+        "otherPartyName": "Superintendência do Material - Direção de Infraestruturas",
         "object": "3025010107/Encargos Gerais EH 2025 (02)"
       },
       {
@@ -483,7 +510,7 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 17707.28,
         "otherPartyNif": "600012662",
-        "otherPartyName": "Ministério da Defesa Nacional - Marinha",
+        "otherPartyName": "Superintendência do Material - Direção de Infraestruturas",
         "object": "3026002454/Aquisição de serviço alojamento e refeições Alcochete"
       },
       {
@@ -492,7 +519,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 15857.67,
         "otherPartyNif": "509821197",
-        "otherPartyName": "Unidade Local de Saúde de São João, E. P. E.",
+        "otherPartyName": "Unidade Local de Saúde de São João, EPE",
         "object": "Transporte Força Aérea - ULSSJ para Madrid"
       },
       {
@@ -519,7 +546,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 10200,
         "otherPartyNif": "600012662",
-        "otherPartyName": "Ministério da Defesa Nacional Marinha",
+        "otherPartyName": "Superintendência do Material - Direção de Infraestruturas",
         "object": "3013021987 - Serviço de Análises e Óleos e Lubrificantes"
       },
       {
@@ -546,7 +573,7 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 7361.81,
         "otherPartyNif": "508481287",
-        "otherPartyName": "Unidade Local de Saúde de Santa Maria, EPE",
+        "otherPartyName": "Unidade Local de Saúde de Santa Maria, E. P. E.",
         "object": "“Prestação de serviços de transporte em ambulância (dezembro de 2025)"
       },
       {
@@ -555,7 +582,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 6362.69,
         "otherPartyNif": "600012662",
-        "otherPartyName": "Ministério da Defesa Nacional - Marinha",
+        "otherPartyName": "Superintendência do Material - Direção de Infraestruturas",
         "object": "3022018676 - SERVIÇO DE APOIO A UNIDADE"
       },
       {
@@ -564,7 +591,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 6115.61,
         "otherPartyNif": "600012662",
-        "otherPartyName": "MDN - Direção-Geral da Autoridade Marítima",
+        "otherPartyName": "Superintendência do Material - Direção de Infraestruturas",
         "object": "3020015457/Regularização Combustível Força Aérea"
       },
       {
@@ -1075,7 +1102,7 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 136017.81,
         "otherPartyNif": "508481287",
-        "otherPartyName": "Unidade Local de Saúde de Santa Maria, EPE",
+        "otherPartyName": "Unidade Local de Saúde de Santa Maria, E. P. E.",
         "object": "“Prestação de serviços de transporte em ambulância (dezembro de 2025)"
       },
       {
@@ -1084,7 +1111,7 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 86979.89,
         "otherPartyNif": "508481287",
-        "otherPartyName": "Unidade Local de Saúde de Santa Maria, EPE",
+        "otherPartyName": "Unidade Local de Saúde de Santa Maria, E. P. E.",
         "object": "“Prestação de serviços de transporte em ambulância (dezembro de 2025)"
       },
       {
@@ -1093,7 +1120,7 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 50761.91,
         "otherPartyNif": "508481287",
-        "otherPartyName": "Unidade Local de Saúde de Santa Maria, EPE",
+        "otherPartyName": "Unidade Local de Saúde de Santa Maria, E. P. E.",
         "object": "“Prestação de serviços de transporte em ambulância (dezembro de 2025)"
       },
       {
@@ -1102,7 +1129,7 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 36550.05,
         "otherPartyNif": "508481287",
-        "otherPartyName": "Unidade Local de Saúde de Santa Maria, EPE",
+        "otherPartyName": "Unidade Local de Saúde de Santa Maria, E. P. E.",
         "object": "“Prestação de serviços de transporte em ambulância (dezembro de 2025)"
       },
       {
@@ -1111,7 +1138,7 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 24083.19,
         "otherPartyNif": "508481287",
-        "otherPartyName": "Unidade Local de Saúde de Santa Maria, EPE",
+        "otherPartyName": "Unidade Local de Saúde de Santa Maria, E. P. E.",
         "object": "“Prestação de serviços de transporte em ambulância (dezembro de 2025)"
       },
       {
@@ -1120,7 +1147,7 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 22592.41,
         "otherPartyNif": "508481287",
-        "otherPartyName": "Unidade Local de Saúde de Santa Maria, EPE",
+        "otherPartyName": "Unidade Local de Saúde de Santa Maria, E. P. E.",
         "object": "“Prestação de serviços de transporte em ambulância (dezembro de 2025)"
       },
       {
@@ -1129,7 +1156,7 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 18597.39,
         "otherPartyNif": "508481287",
-        "otherPartyName": "Unidade Local de Saúde de Santa Maria, EPE",
+        "otherPartyName": "Unidade Local de Saúde de Santa Maria, E. P. E.",
         "object": "“Prestação de serviços de transporte em ambulância (dezembro de 2025)"
       },
       {
@@ -1138,7 +1165,7 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 14736.31,
         "otherPartyNif": "508481287",
-        "otherPartyName": "Unidade Local de Saúde de Santa Maria, EPE",
+        "otherPartyName": "Unidade Local de Saúde de Santa Maria, E. P. E.",
         "object": "“Prestação de serviços de transporte em ambulância (dezembro de 2025)"
       },
       {
@@ -1147,7 +1174,7 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 14411.59,
         "otherPartyNif": "508481287",
-        "otherPartyName": "Unidade Local de Saúde de Santa Maria, EPE",
+        "otherPartyName": "Unidade Local de Saúde de Santa Maria, E. P. E.",
         "object": "“Prestação de serviços de transporte em ambulância (dezembro de 2025)"
       },
       {
@@ -1156,7 +1183,7 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 11128.21,
         "otherPartyNif": "508481287",
-        "otherPartyName": "Unidade Local de Saúde de Santa Maria, EPE",
+        "otherPartyName": "Unidade Local de Saúde de Santa Maria, E. P. E.",
         "object": "“Prestação de serviços de transporte em ambulância (dezembro de 2025)"
       },
       {
@@ -1165,7 +1192,7 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 10174.38,
         "otherPartyNif": "508481287",
-        "otherPartyName": "Unidade Local de Saúde de Santa Maria, EPE",
+        "otherPartyName": "Unidade Local de Saúde de Santa Maria, E. P. E.",
         "object": "“Prestação de serviços de transporte em ambulância (dezembro de 2025)"
       },
       {
@@ -1174,7 +1201,7 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 7866.26,
         "otherPartyNif": "508481287",
-        "otherPartyName": "Unidade Local de Saúde de Santa Maria, EPE",
+        "otherPartyName": "Unidade Local de Saúde de Santa Maria, E. P. E.",
         "object": "“Prestação de serviços de transporte em ambulância (dezembro de 2025)"
       },
       {
@@ -1183,7 +1210,7 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 7566.22,
         "otherPartyNif": "508481287",
-        "otherPartyName": "Unidade Local de Saúde de Santa Maria, EPE",
+        "otherPartyName": "Unidade Local de Saúde de Santa Maria, E. P. E.",
         "object": "“Prestação de serviços de transporte em ambulância (dezembro de 2025)"
       },
       {
@@ -1192,7 +1219,7 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 6684.34,
         "otherPartyNif": "508481287",
-        "otherPartyName": "Unidade Local de Saúde de Santa Maria, EPE",
+        "otherPartyName": "Unidade Local de Saúde de Santa Maria, E. P. E.",
         "object": "“Prestação de serviços de transporte em ambulância (dezembro de 2025)"
       },
       {
@@ -1201,7 +1228,7 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 6671.4,
         "otherPartyNif": "508481287",
-        "otherPartyName": "Unidade Local de Saúde de Santa Maria, EPE",
+        "otherPartyName": "Unidade Local de Saúde de Santa Maria, E. P. E.",
         "object": "“Prestação de serviços de transporte em ambulância (dezembro de 2025)"
       },
       {
@@ -1210,7 +1237,7 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 5823.45,
         "otherPartyNif": "508481287",
-        "otherPartyName": "Unidade Local de Saúde de Santa Maria, EPE",
+        "otherPartyName": "Unidade Local de Saúde de Santa Maria, E. P. E.",
         "object": "“Prestação de serviços de transporte em ambulância (dezembro de 2025)"
       },
       {
@@ -1219,7 +1246,7 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 5770.55,
         "otherPartyNif": "508481287",
-        "otherPartyName": "Unidade Local de Saúde de Santa Maria, EPE",
+        "otherPartyName": "Unidade Local de Saúde de Santa Maria, E. P. E.",
         "object": "“Prestação de serviços de transporte em ambulância (dezembro de 2025)"
       },
       {
@@ -1228,7 +1255,7 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 5343.95,
         "otherPartyNif": "508481287",
-        "otherPartyName": "Unidade Local de Saúde de Santa Maria, EPE",
+        "otherPartyName": "Unidade Local de Saúde de Santa Maria, E. P. E.",
         "object": "“Prestação de serviços de transporte em ambulância (dezembro de 2025)"
       },
       {
@@ -1237,7 +1264,7 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 5090.42,
         "otherPartyNif": "508481287",
-        "otherPartyName": "Unidade Local de Saúde de Santa Maria, EPE",
+        "otherPartyName": "Unidade Local de Saúde de Santa Maria, E. P. E.",
         "object": "“Prestação de serviços de transporte em ambulância (dezembro de 2025)"
       },
       {
@@ -1246,7 +1273,7 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 5062.55,
         "otherPartyNif": "508481287",
-        "otherPartyName": "Unidade Local de Saúde de Santa Maria, EPE",
+        "otherPartyName": "Unidade Local de Saúde de Santa Maria, E. P. E.",
         "object": "“Prestação de serviços de transporte em ambulância (dezembro de 2025)"
       }
     ],
@@ -1255,8 +1282,8 @@
       "valueEUR": 0
     },
     "buyerNotShown": {
-      "count": 8816,
-      "valueEUR": 541698418.71
+      "count": 9629,
+      "valueEUR": 587035910.66
     },
     "amendments": {
       "amendedContractCount": 0,
@@ -1266,14 +1293,14 @@
       "withAnuncioCount": 0,
       "meanDiscountPct": null
     },
-    "distinctBuyers": 11,
-    "distinctSuppliers": 1361,
+    "distinctBuyers": 13,
+    "distinctSuppliers": 1444,
     "topBuyers": [
       {
         "nif": "600012662",
-        "name": "Ministério da Defesa Nacional Marinha",
-        "count": 17,
-        "valueEUR": 1003564.1
+        "name": "Superintendência do Material - Direção de Infraestruturas",
+        "count": 18,
+        "valueEUR": 1184255.92
       },
       {
         "nif": "600008878",
@@ -1283,9 +1310,21 @@
       },
       {
         "nif": "600065790",
-        "name": "Direcção-Geral de Política de Defesa Nacional (DGPDN)",
+        "name": "Direção-Geral de Política de Defesa Nacional",
         "count": 3,
         "valueEUR": 165845.25
+      },
+      {
+        "nif": "600014665",
+        "name": "Secretaria-Geral do Ministério da Administração Interna",
+        "count": 1,
+        "valueEUR": 131447.18
+      },
+      {
+        "nif": "600054128",
+        "name": "Assembleia da República",
+        "count": 1,
+        "valueEUR": 49000
       },
       {
         "nif": "517392259",
@@ -1295,13 +1334,13 @@
       },
       {
         "nif": "506697320",
-        "name": "Município de Viseu",
+        "name": "Municipio de Viseu",
         "count": 1,
         "valueEUR": 30000
       },
       {
         "nif": "600082555",
-        "name": "Direção-Geral da Administração Interna",
+        "name": "DGAI",
         "count": 1,
         "valueEUR": 27187
       },
@@ -1316,26 +1355,14 @@
         "name": "Unidade Local de Saúde de Santa Maria, E. P. E.",
         "count": 3,
         "valueEUR": 23446.55
-      },
-      {
-        "nif": "600018709",
-        "name": "Direção-Geral do Tribunal de Contas",
-        "count": 1,
-        "valueEUR": 21976.5
-      },
-      {
-        "nif": "509821197",
-        "name": "Unidade Local de Saúde de São João, E. P. E.",
-        "count": 1,
-        "valueEUR": 15857.67
       }
     ],
     "topSuppliers": [
       {
         "nif": "500697370",
         "name": "Petróleos de Portugal - Petrogal, S.A.",
-        "count": 110,
-        "valueEUR": 163330034.46
+        "count": 112,
+        "valueEUR": 163639953.16
       },
       {
         "nif": "503067563",
@@ -1346,14 +1373,14 @@
       {
         "nif": "502371749",
         "name": "HELIBRAVO AVIAÇÃO, LDA.",
-        "count": 24,
-        "valueEUR": 150157909.95
+        "count": 27,
+        "valueEUR": 150574092.13
       },
       {
         "nif": "503546054",
         "name": "BABCOCK MISSION CRITICAL SERVICES PORTUGAL, UNIPESSOAL LDA",
-        "count": 7,
-        "valueEUR": 54504434.08
+        "count": 8,
+        "valueEUR": 54507837.33
       },
       {
         "nif": "503811874",
@@ -1369,7 +1396,7 @@
       },
       {
         "nif": "501239880",
-        "name": "HELIPORTUGAL, S.A.",
+        "name": "Heliportugal - Trabalhos e Transporte Aéreo, Representações, Importação e Exportações, S.A.",
         "count": 4,
         "valueEUR": 36828208.59
       },
@@ -1382,8 +1409,8 @@
       {
         "nif": "514689161",
         "name": "TAG Maintenance Services Portugal, Unipessoal, Ldª",
-        "count": 77,
-        "valueEUR": 21748722.72
+        "count": 83,
+        "valueEUR": 22338472.72
       },
       {
         "nif": "516397281",

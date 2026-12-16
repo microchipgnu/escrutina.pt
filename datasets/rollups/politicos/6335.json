@@ -6,6 +6,15 @@
   "offices": [
     {
       "role": "Subdiretor-Geral",
+      "entity": "Direção-Geral da Economia",
+      "board": "Subdiretor-Geral",
+      "startDate": "2026-08-01T11:22:00.000Z",
+      "endDate": null,
+      "natureTypeLabel": "Inicial",
+      "year": 2026
+    },
+    {
+      "role": "Subdiretor-Geral",
       "entity": "Centro de Planeamento e de Avaliação de Políticas Públicas (PLANAPP)",
       "board": "Direção",
       "startDate": "2025-03-01T12:22:00.000Z",
@@ -23,15 +32,128 @@
       "year": 2024
     }
   ],
-  "declarationCount": 2,
-  "mostRecentDeclarationId": 5042,
+  "declarationCount": 3,
+  "mostRecentDeclarationId": 14754,
   "parliamentary": null,
   "companies": [
     {
+      "nif": "501201920",
+      "displayName": "Universidade de Évora",
+      "canonicalName": "Universidade de Évora",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 14754,
+          "ongoing": false,
+          "declaredRole": "Docente/Professor Convidado",
+          "declaredStartDate": "2026-02-12T00:00:00Z",
+          "declaredEndDate": "2026-02-12T11:45:00Z",
+          "declarationYear": 2026
+        }
+      ],
+      "tier": "C",
+      "exposure": {
+        "contractCount": 163,
+        "totalValueEUR": 12101082.44,
+        "ajusteDiretoCount": 113,
+        "ajusteDiretoValueEUR": 3008498.31,
+        "distinctBuyers": 85,
+        "firstYear": 2012,
+        "lastYear": 2026,
+        "duringLinkCount": 1,
+        "duringLinkValueEUR": 19900,
+        "byYear": [
+          [
+            2012,
+            11,
+            490681.6
+          ],
+          [
+            2013,
+            15,
+            347014.44
+          ],
+          [
+            2014,
+            10,
+            306462
+          ],
+          [
+            2015,
+            5,
+            405502.4
+          ],
+          [
+            2016,
+            8,
+            88562.68
+          ],
+          [
+            2017,
+            10,
+            740453.63
+          ],
+          [
+            2018,
+            10,
+            934606
+          ],
+          [
+            2019,
+            19,
+            1882389.52
+          ],
+          [
+            2020,
+            11,
+            316699.42
+          ],
+          [
+            2021,
+            7,
+            174800
+          ],
+          [
+            2022,
+            13,
+            312445.82
+          ],
+          [
+            2023,
+            9,
+            2622626.04
+          ],
+          [
+            2024,
+            9,
+            494990.55
+          ],
+          [
+            2025,
+            10,
+            419895.26
+          ],
+          [
+            2026,
+            16,
+            2563953.08
+          ]
+        ]
+      }
+    },
+    {
       "nif": "509744036",
       "displayName": "IPPS-IUL (ISCTE-IUL)",
-      "canonicalName": "IPPS-ISCTE",
+      "canonicalName": "IPPS-IUL - Instituto para as Políticas Públicas e Sociais",
       "links": [
+        {
+          "kind": "activity",
+          "declarationId": 14754,
+          "ongoing": true,
+          "declaredRole": "Docente/Professor Convidado",
+          "declaredStartDate": "2021-07-22T23:00:00Z",
+          "declarationYear": 2026
+        },
         {
           "kind": "activity",
           "declarationId": 5042,
@@ -51,15 +173,15 @@
       ],
       "tier": "C",
       "exposure": {
-        "contractCount": 74,
-        "totalValueEUR": 2493636.08,
+        "contractCount": 80,
+        "totalValueEUR": 2686486.08,
         "ajusteDiretoCount": 29,
         "ajusteDiretoValueEUR": 507245.95,
-        "distinctBuyers": 43,
+        "distinctBuyers": 44,
         "firstYear": 2012,
         "lastYear": 2026,
-        "duringLinkCount": 62,
-        "duringLinkValueEUR": 2242453.61,
+        "duringLinkCount": 68,
+        "duringLinkValueEUR": 2435303.61,
         "byYear": [
           [
             2012,
@@ -123,17 +245,34 @@
           ],
           [
             2026,
-            18,
-            546299.04
+            24,
+            739149.04
           ]
         ]
       }
+    },
+    {
+      "nif": "600088146",
+      "displayName": "Direção-Geral da Economia",
+      "canonicalName": "Direção-Geral da Economia",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 14754,
+          "ongoing": true,
+          "declaredRole": "Subdiretor-Geral",
+          "declaredStartDate": "2026-08-01T10:47:00Z",
+          "declarationYear": 2026
+        }
+      ],
+      "tier": "C",
+      "exposure": null
     }
   ],
   "selfContracting": null,
   "totals": {
-    "linkedCompanies": 1,
-    "companiesWithContracts": 1,
-    "totalExposureEUR": 2493636.08
+    "linkedCompanies": 3,
+    "companiesWithContracts": 2,
+    "totalExposureEUR": 14787568.52
   }
 }

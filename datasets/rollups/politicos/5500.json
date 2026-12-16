@@ -9,6 +9,15 @@
       "entity": "Assembleia da República - XVII Legislatura",
       "board": "Assembleia da República",
       "startDate": "2024-03-26T00:00:00.000Z",
+      "endDate": "2025-11-01T00:00:00.000Z",
+      "natureTypeLabel": "Cessação",
+      "year": 2026
+    },
+    {
+      "role": "Deputado",
+      "entity": "Assembleia da República - XVII Legislatura",
+      "board": "Assembleia da República",
+      "startDate": "2024-03-26T00:00:00.000Z",
       "endDate": null,
       "natureTypeLabel": "ReElection",
       "year": 2025
@@ -32,8 +41,8 @@
       "year": 2024
     }
   ],
-  "declarationCount": 3,
-  "mostRecentDeclarationId": 5329,
+  "declarationCount": 4,
+  "mostRecentDeclarationId": 15007,
   "parliamentary": {
     "matched": true,
     "ambiguous": false,
@@ -54,8 +63,16 @@
     {
       "nif": "511233639",
       "displayName": "Câmara Municipal da Calheta",
-      "canonicalName": "Município da Calheta",
+      "canonicalName": "Câmara Municipal da Calheta",
       "links": [
+        {
+          "kind": "activity",
+          "declarationId": 15007,
+          "ongoing": true,
+          "declaredRole": "Vereadora",
+          "declaredStartDate": "2021-10-17T23:00:00Z",
+          "declarationYear": 2026
+        },
         {
           "kind": "activity",
           "declarationId": 5329,
@@ -115,6 +132,23 @@
       "nif": "201078740",
       "displayName": "Assembleia da República",
       "links": [
+        {
+          "kind": "activity",
+          "declarationId": 15007,
+          "ongoing": true,
+          "declaredRole": "Deputada",
+          "declaredStartDate": "2024-04-05T19:06:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "activity",
+          "declarationId": 15007,
+          "ongoing": false,
+          "declaredRole": "Professora",
+          "declaredStartDate": "2023-10-10T19:07:00Z",
+          "declaredEndDate": "2024-04-05T19:08:00Z",
+          "declarationYear": 2026
+        },
         {
           "kind": "activity",
           "declarationId": 5329,

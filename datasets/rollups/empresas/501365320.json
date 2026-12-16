@@ -1,21 +1,21 @@
 {
   "schemaVersion": 1,
   "nif": "501365320",
-  "canonicalName": "Freguesia de Arneiro das Milhariças",
+  "canonicalName": "Freguesia do Arneiro das Milhariças",
   "declaredNames": [
     "Junta de Freguesia de Arneiro das Milhariças",
     "Junta de freguesia de Arneiro das Milhariças"
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 14,
+    "totalContracts": 15,
     "supplierCount": 0,
     "supplierTotalEUR": 0,
-    "buyerCount": 14,
-    "buyerTotalEUR": 473554.29
+    "buyerCount": 15,
+    "buyerTotalEUR": 490841.79
   },
   "politicians": [
     {
@@ -130,6 +130,18 @@
           "valueEUR": 20212
         },
         "competitorCount": 0
+      },
+      {
+        "year": 2026,
+        "supplier": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "buyer": {
+          "count": 1,
+          "valueEUR": 17287.5
+        },
+        "competitorCount": 0
       }
     ],
     "byProcedureType": {},
@@ -210,6 +222,15 @@
         "object": "PAVIMENTAÇÃO DA RUA DO FUTURO"
       },
       {
+        "id": 15795971,
+        "date": "2026-09-10",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 17287.5,
+        "otherPartyNif": "500870578",
+        "otherPartyName": "Matos & Neves",
+        "object": "Verifica-se a necessidade da obra de pavimentação da Rua Rua Vale Cabras e Estrada do Marco, dado se encontrarem em situação de extrema nece"
+      },
+      {
         "id": 6804162,
         "date": "2020-05-25",
         "procedureType": "Ajuste Direto Regime Geral",
@@ -271,7 +292,7 @@
       "meanDiscountPct": null
     },
     "distinctBuyers": 0,
-    "distinctSuppliers": 6,
+    "distinctSuppliers": 7,
     "topBuyers": [],
     "topSuppliers": [
       {
@@ -303,6 +324,12 @@
         "name": "CONSTRUÇÕES JOSÉ VIEIRA, LDª",
         "count": 1,
         "valueEUR": 18047.72
+      },
+      {
+        "nif": "500870578",
+        "name": "Matos & Neves",
+        "count": 1,
+        "valueEUR": 17287.5
       },
       {
         "nif": "517436540",

@@ -7,14 +7,14 @@
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 17,
+    "totalContracts": 22,
     "supplierCount": 0,
     "supplierTotalEUR": 0,
-    "buyerCount": 17,
-    "buyerTotalEUR": 875235.08
+    "buyerCount": 22,
+    "buyerTotalEUR": 1444094.94
   },
   "politicians": [
     {
@@ -76,8 +76,8 @@
           "valueEUR": 0
         },
         "buyer": {
-          "count": 4,
-          "valueEUR": 270113.3
+          "count": 6,
+          "valueEUR": 580559.86
         },
         "competitorCount": 0
       }
@@ -85,6 +85,16 @@
     "byProcedureType": {},
     "supplierTop": [],
     "buyerTop": [
+      {
+        "id": 15800903,
+        "date": "2026-10-16",
+        "procedureType": "Concurso público",
+        "valueEUR": 262860.56,
+        "discountPct": 0.0102,
+        "otherPartyNif": "509608540",
+        "otherPartyName": "LIGALOTE, LDA",
+        "object": "Ampliação Do Parque De Merendas Senhora Do Campo Da Freguesia De Tebosa"
+      },
       {
         "id": 15298552,
         "date": "2026-06-19",
@@ -108,8 +118,9 @@
         "date": "2026-06-15",
         "procedureType": "Consulta Prévia",
         "valueEUR": 99535.82,
+        "valueAmendedEUR": 112011.26,
         "otherPartyNif": "500951977",
-        "otherPartyName": "Fernandes&Fernandes",
+        "otherPartyName": "Fernandes&Fernandes;,Lda",
         "object": "Pavimentação da Rua de Codeçoso e da Travessa das Grelhas, por lotes"
       },
       {
@@ -138,6 +149,16 @@
         "otherPartyNif": "505398125",
         "otherPartyName": "CONSTRUÇÕES IRMÃOS VIEIRA CARVALHO LDA",
         "object": "Requalificação da Rua da Quinta do Paço"
+      },
+      {
+        "id": 15946986,
+        "date": "2026-11-16",
+        "procedureType": "Concurso público",
+        "valueEUR": 47586,
+        "discountPct": 0,
+        "otherPartyNif": "515580619",
+        "otherPartyName": "Carina Ramos Unipessoal Lda",
+        "object": "Fornecimento e transporte de refeições escolares preparadas, para o ano letivo de 2026/2027"
       },
       {
         "id": 10859276,
@@ -181,8 +202,9 @@
         "date": "2026-06-15",
         "procedureType": "Consulta Prévia",
         "valueEUR": 18313.67,
+        "valueAmendedEUR": 22560.71,
         "otherPartyNif": "500951977",
-        "otherPartyName": "Fernandes&Fernandes",
+        "otherPartyName": "Fernandes&Fernandes;,Lda",
         "object": "Pavimentação da Rua de Codeçoso e da Travessa das Grelhas, por lotes"
       },
       {
@@ -235,6 +257,12 @@
     "topBuyers": [],
     "topSuppliers": [
       {
+        "nif": "509608540",
+        "name": "LIGALOTE, LDA.",
+        "count": 2,
+        "valueEUR": 356410.56
+      },
+      {
         "nif": "505398125",
         "name": "Construções Irmãos Vieira Carvalho, Lda",
         "count": 3,
@@ -254,21 +282,15 @@
       },
       {
         "nif": "500951977",
-        "name": "Fernandes&Fernandes",
+        "name": "Fernandes&Fernandes;,Lda",
         "count": 2,
         "valueEUR": 117849.49
       },
       {
-        "nif": "509608540",
-        "name": "LIGALOTE, LDA.",
-        "count": 1,
-        "valueEUR": 93550
-      },
-      {
         "nif": "515580619",
         "name": "CARINA RAMOS, UNIPESSOAL LDA",
-        "count": 1,
-        "valueEUR": 32292
+        "count": 2,
+        "valueEUR": 79878
       },
       {
         "nif": "502419210",

@@ -7,12 +7,12 @@
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 857,
-    "supplierCount": 857,
-    "supplierTotalEUR": 438041521.27,
+    "totalContracts": 932,
+    "supplierCount": 932,
+    "supplierTotalEUR": 497422002.88,
     "buyerCount": 0,
     "buyerTotalEUR": 0
   },
@@ -29,11 +29,11 @@
       ],
       "ongoing": false,
       "exposure": {
-        "contractCount": 828,
-        "totalValueEUR": 474540656.47,
-        "ajusteDiretoCount": 309,
-        "ajusteDiretoValueEUR": 25686663.25,
-        "distinctBuyers": 178,
+        "contractCount": 885,
+        "totalValueEUR": 492430618.48,
+        "ajusteDiretoCount": 323,
+        "ajusteDiretoValueEUR": 26692401.89,
+        "distinctBuyers": 186,
         "firstYear": 2012,
         "lastYear": 2026,
         "duringLinkCount": 359,
@@ -197,7 +197,7 @@
           "count": 0,
           "valueEUR": 0
         },
-        "competitorCount": 451
+        "competitorCount": 450
       },
       {
         "year": 2025,
@@ -209,41 +209,45 @@
           "count": 0,
           "valueEUR": 0
         },
-        "competitorCount": 338
+        "competitorCount": 341
       },
       {
         "year": 2026,
         "supplier": {
-          "count": 78,
-          "valueEUR": 64089555.94
+          "count": 135,
+          "valueEUR": 81979517.95
         },
         "buyer": {
           "count": 0,
           "valueEUR": 0
         },
-        "competitorCount": 226
+        "competitorCount": 377
       }
     ],
     "byProcedureType": {
       "Concurso público": {
-        "count": 362,
-        "valueEUR": 339138251.54
+        "count": 393,
+        "valueEUR": 355449397.34
       },
       "Concurso limitado por prévia qualificação": {
         "count": 10,
         "valueEUR": 101176361.41
       },
       "Ajuste Direto Regime Geral": {
-        "count": 309,
-        "valueEUR": 25686663.25
+        "count": 323,
+        "valueEUR": 26692401.89
       },
       "Consulta Prévia": {
-        "count": 144,
-        "valueEUR": 8320339.25
+        "count": 155,
+        "valueEUR": 8833416.82
       },
       "Consulta Prévia Simplificada": {
         "count": 1,
         "valueEUR": 190131.11
+      },
+      "Ao abrigo de acordo-quadro (art.º 258.º)": {
+        "count": 1,
+        "valueEUR": 60000
       },
       "Contratação excluída II": {
         "count": 1,
@@ -303,7 +307,7 @@
         "valueEUR": 18948619.96,
         "discountPct": 0.2963,
         "otherPartyNif": "514280956",
-        "otherPartyName": "Empresa Municipal de Ambiente do Porto, E. M., S. A.",
+        "otherPartyName": "Empresa Municipal de Ambiente do Porto, EM, SA",
         "object": "Prestação de serviços de limpeza pública no município do Porto"
       },
       {
@@ -313,7 +317,7 @@
         "valueEUR": 14717326.08,
         "discountPct": 0.4298,
         "otherPartyNif": "680000054",
-        "otherPartyName": "Serviços Municipalizados de Água e Saneamento da Câmara Municipal de Sintra",
+        "otherPartyName": "Serviços Municipalizados de Sintra (SMAS)",
         "object": "Prestação de serviços de aluguer operacional de viaturas para recolha de resíduos sólidos urbanos - Lote II"
       },
       {
@@ -324,7 +328,7 @@
         "valueAmendedEUR": 13999999.28,
         "discountPct": 0,
         "otherPartyNif": "505060868",
-        "otherPartyName": "Maiambiente, E. M.",
+        "otherPartyName": "Maiambiente, EM",
         "object": "Aquisição de Serviços de Limpeza Urbana no Concelho da Maia"
       },
       {
@@ -362,6 +366,7 @@
         "date": "2026-04-01",
         "procedureType": "Concurso público",
         "valueEUR": 9305600,
+        "valueAmendedEUR": 9305600,
         "discountPct": 0.0785,
         "otherPartyNif": "505941350",
         "otherPartyName": "Município de Santarém",
@@ -375,7 +380,7 @@
         "valueAmendedEUR": 12128875,
         "discountPct": 0.2212,
         "otherPartyNif": "506833224",
-        "otherPartyName": "Município de Vila Real de Santo António",
+        "otherPartyName": "Municipio de Vila Real de Santo António",
         "object": "Prestação de serviços de recolha de resíduos sólidos urbanos, recolha de objetos volumosos (“monstros” ou “monos”) e resíduos verdes, lavage"
       },
       {
@@ -385,7 +390,7 @@
         "valueEUR": 7776000,
         "discountPct": 0.136,
         "otherPartyNif": "505060868",
-        "otherPartyName": "Maiambiente Empresa Municipal do Ambiente, E. M.",
+        "otherPartyName": "Maiambiente, EM",
         "object": "Serviço de limpeza urbana no município da Maia"
       },
       {
@@ -425,7 +430,7 @@
         "valueEUR": 6080000,
         "discountPct": 0.24,
         "otherPartyNif": "505542331",
-        "otherPartyName": "Resíduos do Nordeste, E. I. M.",
+        "otherPartyName": "Resíduos do Nordeste, EIM, SA",
         "object": "Serviços de gestão de recolha indiferenciada de resíduos urbanos da Terra Quente Transmontana"
       },
       {
@@ -446,7 +451,7 @@
         "valueEUR": 5666760,
         "discountPct": 0.01,
         "otherPartyNif": "505170876",
-        "otherPartyName": "Município de Lagos",
+        "otherPartyName": "MUNICIPIO DE LAGOS",
         "object": "Aquisição de serviços de Limpeza Urbana no concelho de Lagos"
       },
       {
@@ -458,6 +463,15 @@
         "otherPartyNif": "506804240",
         "otherPartyName": "Município de Lagoa",
         "object": "Recolha de resíduos urbanos indiferenciados e de biorresíduos no concelho de Lagoa e lavagem de contentores"
+      },
+      {
+        "id": 15990347,
+        "date": "2026-11-24",
+        "procedureType": "Concurso público",
+        "valueEUR": 5034299.88,
+        "otherPartyNif": "510840230",
+        "otherPartyName": "União das Freguesias de Sintra (Santa Maria e São Miguel, São Martinho e São Pedro de Penaferrim)",
+        "object": "CT-26/00837 - Aquisição de serviços de limpeza urbana, pelo período de 36 meses"
       },
       {
         "id": 10159061,
@@ -496,7 +510,7 @@
         "valueAmendedEUR": 4002795.02,
         "discountPct": 0,
         "otherPartyNif": "505170876",
-        "otherPartyName": "Município de Lagos",
+        "otherPartyName": "MUNICIPIO DE LAGOS",
         "object": "Aquisição de serviços de limpeza urbana para o Concelho de Lagos"
       },
       {
@@ -526,7 +540,7 @@
         "valueEUR": 3744000,
         "discountPct": 0.025,
         "otherPartyNif": "502444010",
-        "otherPartyName": "Tratolixo - Tratamento de Residuos Sólidos, E. I. M. - Empresa Intermunicipal, S. A.",
+        "otherPartyName": "Tratolixo - Tratamento de Residuos Sólidos, EIM - Empresa Intermunicipal, SA",
         "object": "Serviços de Transporte, Recepção, Triagem e Expedição de Embalagens de Plástico, Metal e Ecal através do Sistema Integrado de Gestão de Resí"
       },
       {
@@ -536,7 +550,7 @@
         "valueEUR": 3484709.28,
         "discountPct": 0.083,
         "otherPartyNif": "506804240",
-        "otherPartyName": "MUNICÍPIO DE LAGOA",
+        "otherPartyName": "Município de Lagoa",
         "object": "Concurso Público para a Prestação de Serviços de Limpeza Urbana do Concelho de Lagoa durante o período de 3 anos\nA área de execução do contr"
       },
       {
@@ -544,9 +558,8 @@
         "date": "2024-05-28",
         "procedureType": "Concurso público",
         "valueEUR": 3379534,
-        "discountPct": 0.8529,
-        "otherPartyNif": "500051062",
-        "otherPartyName": "Município de Sintra",
+        "otherPartyNif": "510837808",
+        "otherPartyName": "Freguesia de Colares",
         "object": "Aquisição de serviços de limpeza urbana, pelo período de 31 meses: Lote 4 – Sintra"
       },
       {
@@ -566,7 +579,7 @@
         "valueEUR": 3058712.48,
         "valueAmendedEUR": 6328661.95,
         "otherPartyNif": "514280956",
-        "otherPartyName": "Empresa Municipal de Ambiente do Porto, E. M., S. A.",
+        "otherPartyName": "Empresa Municipal de Ambiente do Porto, EM, SA",
         "object": "“Prestação de Serviços de Limpeza do Espaço Público no Município do Porto”"
       },
       {
@@ -576,7 +589,7 @@
         "valueEUR": 3032831.04,
         "discountPct": 0,
         "otherPartyNif": "505656000",
-        "otherPartyName": "Município de Rio Maior",
+        "otherPartyName": "Municipio de Rio Maior",
         "object": "Recolha de resíduos urbanos no concelho de Rio Maior"
       },
       {
@@ -594,9 +607,8 @@
         "date": "2024-05-28",
         "procedureType": "Concurso público",
         "valueEUR": 2920895,
-        "discountPct": 0.8729,
-        "otherPartyNif": "500051062",
-        "otherPartyName": "Município de Sintra",
+        "otherPartyNif": "509012868",
+        "otherPartyName": "União das Freguesias do Cacém e São Marcos",
         "object": "Aquisição de serviços de limpeza urbana, pelo período de 31 meses: Lote 5 – Algueirão - Mem Martins"
       },
       {
@@ -606,7 +618,7 @@
         "valueEUR": 2889193.14,
         "valueAmendedEUR": 3530197.21,
         "otherPartyNif": "506783146",
-        "otherPartyName": "MUNICIPIO DE ALBERGARIA-A-VELHA",
+        "otherPartyName": "Município de Albergaria-a-Velha",
         "object": "Aquisição de Serviços de Recolha e Transporte de Resíduos Urbanos a\r destino final e Limpeza Urbana, pelas entidades que integram o Agrupame"
       },
       {
@@ -616,7 +628,7 @@
         "valueEUR": 2884429.2,
         "valueAmendedEUR": 3405197.48,
         "otherPartyNif": "508195390",
-        "otherPartyName": "REN SERVIÇOS, S.A.",
+        "otherPartyName": "REN - Serviços, SA",
         "object": "PC-2022-000250 - Prestação Serviços de Gestão Integrada da Vegetação nas faixas de servidão e do património da RNT - Lote 1"
       },
       {
@@ -645,7 +657,7 @@
         "valueEUR": 2664000.36,
         "discountPct": 0.1,
         "otherPartyNif": "505170876",
-        "otherPartyName": "Município de Lagos",
+        "otherPartyName": "MUNICIPIO DE LAGOS",
         "object": "Aquisição de serviços de limpeza urbana na área do Município de Lagos."
       },
       {
@@ -686,7 +698,7 @@
         "valueEUR": 2311898.8,
         "discountPct": 0.6967,
         "otherPartyNif": "505313618",
-        "otherPartyName": "VERDELAFÕES - ASSOCIAÇÃO DE PRODUTOS FLORESTAIS",
+        "otherPartyName": "VerdeLafões - Associação de Produtores Florestais",
         "object": "PRESTAÇÃO DE SERVIÇOS FLORESTAIS, NO ÂMBITO DA EXECUÇÃO DA CANDIDATURA DECORRENTE DO AVISO PRR Nº 03/C08-I01.01/2022, APROVADA PELO FUNDO AM"
       },
       {
@@ -696,7 +708,7 @@
         "valueEUR": 2222402.4,
         "discountPct": 0.1292,
         "otherPartyNif": "505170876",
-        "otherPartyName": "Município de Lagos",
+        "otherPartyName": "MUNICIPIO DE LAGOS",
         "object": "Serviços de limpeza urbana na área do Município de Lagos."
       },
       {
@@ -704,7 +716,7 @@
         "date": "2018-12-07",
         "procedureType": "Concurso público",
         "valueEUR": 2159999,
-        "valueAmendedEUR": 2369412.32,
+        "valueAmendedEUR": 2710754.11,
         "discountPct": 0.1,
         "otherPartyNif": "505985217",
         "otherPartyName": "Município de Vizela",
@@ -717,7 +729,7 @@
         "valueEUR": 2137500,
         "discountPct": 0.4346,
         "otherPartyNif": "505176300",
-        "otherPartyName": "Águas do Algarve, S. A.",
+        "otherPartyName": "Águas do Algarve, SA",
         "object": "Aquisição de Serviços de Gestão das Faixas de Combustível e Espaços Verdes nas Instalações da Águas do Algarve, S.A."
       },
       {
@@ -757,7 +769,7 @@
         "valueEUR": 1963000,
         "discountPct": 0.0335,
         "otherPartyNif": "506741400",
-        "otherPartyName": "Município da Póvoa de Varzim",
+        "otherPartyName": "Município de Póvoa de Varzim",
         "object": "Recolha e transporte de resíduos urbanos na Póvoa de Varzim"
       },
       {
@@ -765,9 +777,8 @@
         "date": "2024-05-28",
         "procedureType": "Concurso público",
         "valueEUR": 1932729,
-        "discountPct": 0.9159,
-        "otherPartyNif": "500051062",
-        "otherPartyName": "Município de Sintra",
+        "otherPartyNif": "506856704",
+        "otherPartyName": "Freguesia de Colares",
         "object": "Aquisição de serviços de limpeza urbana, pelo período de 31 meses: Lote 1 – Almargem do Bispo, Pêro Pinheiro, Montelavar"
       },
       {
@@ -795,10 +806,19 @@
         "date": "2024-05-28",
         "procedureType": "Concurso público",
         "valueEUR": 1853924,
-        "discountPct": 0.9193,
+        "otherPartyNif": "509012868",
+        "otherPartyName": "União das Freguesias do Cacém e São Marcos",
+        "object": "Aquisição de serviços de limpeza urbana, pelo período de 31 meses: Lote 2 – São João das Lampas e Terrugem"
+      },
+      {
+        "id": 15918330,
+        "date": "2026-11-02",
+        "procedureType": "Concurso público",
+        "valueEUR": 1759099.8,
+        "discountPct": 0.9514,
         "otherPartyNif": "500051062",
         "otherPartyName": "Município de Sintra",
-        "object": "Aquisição de serviços de limpeza urbana, pelo período de 31 meses: Lote 2 – São João das Lampas e Terrugem"
+        "object": "aquisição de serviços de limpeza urbana, para as 15 freguesias do Município de Sintra, pelo período de 36 meses: Lote 13 – São João das Lamp"
       },
       {
         "id": 7491591,
@@ -870,6 +890,16 @@
         "object": "Prestação de serviços de recolha e transporte de resíduos urbanos a destino final e fornecimento, colocação, substituição, manutenção, lavag"
       },
       {
+        "id": 15470090,
+        "date": "2026-08-06",
+        "procedureType": "Concurso público",
+        "valueEUR": 1405226.02,
+        "discountPct": 0.1293,
+        "otherPartyNif": "506741400",
+        "otherPartyName": "Município de Póvoa de Varzim",
+        "object": "Prestação de serviços de recolha e transporte de resíduos urbanos no concelho da Póvoa de Varzim"
+      },
+      {
         "id": 11602968,
         "date": "2025-07-24",
         "procedureType": "Concurso público",
@@ -915,10 +945,19 @@
         "date": "2024-05-28",
         "procedureType": "Concurso público",
         "valueEUR": 1327687,
-        "discountPct": 0.9422,
-        "otherPartyNif": "500051062",
-        "otherPartyName": "Município de Sintra",
+        "otherPartyNif": "510837808",
+        "otherPartyName": "Freguesia de Colares",
         "object": "Aquisição de serviços de limpeza urbana, pelo período de 31 meses: Lote 3 – Colares"
+      },
+      {
+        "id": 15518669,
+        "date": "2026-08-20",
+        "procedureType": "Concurso público",
+        "valueEUR": 1293389.28,
+        "discountPct": 0.7963,
+        "otherPartyNif": "501305912",
+        "otherPartyName": "Câmara Municipal de Matosinhos",
+        "object": "PRESTAÇÃO DE SERVIÇOS PARA A MANUTENÇÃO/MELHORAMENTO DE PARQUES E JARDINS DO CONCELHO DE MATOSINHOS"
       },
       {
         "id": 11267752,
@@ -927,7 +966,7 @@
         "valueEUR": 1279305,
         "discountPct": 0.6123,
         "otherPartyNif": "510342647",
-        "otherPartyName": "Instituto da Conservação da Natureza e das Florestas, I. P.",
+        "otherPartyName": "Instituto da Conservação da Natureza e das Florestas, IP",
         "object": "Aquisição de serviços para a implementação de ações de controlo do nemátode-da-madeira-do pinheiro e da bactéria Xylella fastidiosa"
       },
       {
@@ -957,8 +996,18 @@
         "valueEUR": 1141334.1,
         "discountPct": 0.1221,
         "otherPartyNif": "506741400",
-        "otherPartyName": "Município da Póvoa de Varzim",
+        "otherPartyName": "Município de Póvoa de Varzim",
         "object": "Limpeza urbana na Póvoa de Varzim e Aver-o-Mar"
+      },
+      {
+        "id": 15917802,
+        "date": "2026-11-02",
+        "procedureType": "Concurso público",
+        "valueEUR": 1124389.92,
+        "discountPct": 0.969,
+        "otherPartyNif": "500051062",
+        "otherPartyName": "Município de Sintra",
+        "object": "aquisição de serviços de limpeza urbana, para as 15 freguesias do Município de Sintra, pelo período de 36 meses: Lote 3 – Almargem do Bispo"
       },
       {
         "id": 7568761,
@@ -967,8 +1016,28 @@
         "valueEUR": 1082050,
         "discountPct": 0.422,
         "otherPartyNif": "506187543",
-        "otherPartyName": "Município de Palmela",
+        "otherPartyName": "MUNICÍPIO DE PALMELA",
         "object": "Prestação de serviços de gestão de resíduos no Concelho de Palmela"
+      },
+      {
+        "id": 15918170,
+        "date": "2026-11-02",
+        "procedureType": "Concurso público",
+        "valueEUR": 1043699.88,
+        "discountPct": 0.9712,
+        "otherPartyNif": "500051062",
+        "otherPartyName": "Município de Sintra",
+        "object": "aquisição de serviços de limpeza urbana, para as 15 freguesias do Município de Sintra, pelo período de 36 meses: Lote 10 – Pêro Pinheiro"
+      },
+      {
+        "id": 15917933,
+        "date": "2026-11-02",
+        "procedureType": "Concurso público",
+        "valueEUR": 1043699.76,
+        "discountPct": 0.9712,
+        "otherPartyNif": "500051062",
+        "otherPartyName": "Município de Sintra",
+        "object": "aquisição de serviços de limpeza urbana, para as 15 freguesias do Município de Sintra, pelo período de 36 meses: Lote 9 – Montelavar"
       },
       {
         "id": 11362558,
@@ -977,7 +1046,7 @@
         "valueEUR": 1033200,
         "discountPct": 0.1559,
         "otherPartyNif": "505170876",
-        "otherPartyName": "Município de Lagos",
+        "otherPartyName": "MUNICIPIO DE LAGOS",
         "object": "Aquisição de serviços de Limpeza e Manutenção das Zonas Balneares no concelho de Lagos"
       },
       {
@@ -987,7 +1056,7 @@
         "valueEUR": 1014494.38,
         "discountPct": 0.2196,
         "otherPartyNif": "505060868",
-        "otherPartyName": "Maiambiente Empresa Municipal do Ambiente, E. M.",
+        "otherPartyName": "Maiambiente, EM",
         "object": "Concurso Público para a Recolha Seletiva em Ecopontos e Vidrões e Recolha Indiferenciada em Contentores Semienterrados em diversas zonas do "
       },
       {
@@ -1016,7 +1085,7 @@
         "procedureType": "Concurso limitado por prévia qualificação",
         "valueEUR": 939929.3,
         "otherPartyNif": "507866673",
-        "otherPartyName": "REN - REDE ELÉCTRICA NACIONAL, S.A.",
+        "otherPartyName": "REN - Rede Eléctrica Nacional, SA",
         "object": "PC-2025-000680 - Prestação de Serviços para Implementação de Medidas Compensatórias - Lote 3"
       },
       {
@@ -1027,7 +1096,7 @@
         "valueAmendedEUR": 1007017.77,
         "discountPct": 0.7358,
         "otherPartyNif": "501305912",
-        "otherPartyName": "Município de Matosinhos",
+        "otherPartyName": "Câmara Municipal de Matosinhos",
         "object": "MANUTENÇÃO/MELHORAMENTO DE PARQUES E JARDINS DO CONCELHO DE MATOSINHOS"
       },
       {
@@ -1045,7 +1114,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 884884.82,
         "otherPartyNif": "506841561",
-        "otherPartyName": "Munícipio de Fafe",
+        "otherPartyName": "Município de Fafe",
         "object": "Aquisição de serviços de recolha de resíduos indiferenciados e limpeza urbana no Concelho de Fafe"
       },
       {
@@ -1096,7 +1165,7 @@
         "valueAmendedEUR": 805273.39,
         "discountPct": 0.9714,
         "otherPartyNif": "503933813",
-        "otherPartyName": "Infraestruturas de Portugal, S. A.",
+        "otherPartyName": "Infraestruturas de Portugal",
         "object": "EXECUÇÃO DE TRABALHOS DE GESTÃO DE VEGETAÇÃO 2020-2022 (ETGV2020-2022) - 18 LOTES (E-contratos 5010043724)"
       },
       {
@@ -1123,7 +1192,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 740000,
         "otherPartyNif": "503539473",
-        "otherPartyName": "MUNICÍPIO DE ALBUFEIRA",
+        "otherPartyName": "Município de Albufeira",
         "object": "Prestação de serviços de recolha, transporte de resíduos urbanos, limpeza urbana e serviços auxiliares, no município de Albufeira"
       },
       {
@@ -1173,7 +1242,7 @@
         "valueEUR": 697500,
         "discountPct": 0.1442,
         "otherPartyNif": "505170876",
-        "otherPartyName": "Município de Lagos",
+        "otherPartyName": "MUNICIPIO DE LAGOS",
         "object": "Aquisição de serviços de limpeza e manutenção de zonas balneares na área do município de Lagos"
       },
       {
@@ -1186,75 +1255,6 @@
         "otherPartyNif": "502098139",
         "otherPartyName": "Município de Loulé",
         "object": "CONTRATAÇÃO DOS SERVIÇOS DE RECOLHA E TRANSPORTE A DESTINO FINAL DE RESÍDUOS URBANOS, NO CONCELHO DE LOULÉ"
-      },
-      {
-        "id": 10583654,
-        "date": "2024-02-26",
-        "procedureType": "Concurso público",
-        "valueEUR": 671000,
-        "discountPct": 0,
-        "otherPartyNif": "500051062",
-        "otherPartyName": "Município de Sintra",
-        "object": "Aquisição de serviços de varrição mecânica para 4 meses"
-      },
-      {
-        "id": 10541793,
-        "date": "2024-02-05",
-        "procedureType": "Concurso público",
-        "valueEUR": 664798.8,
-        "valueAmendedEUR": 830998.5,
-        "discountPct": 0,
-        "otherPartyNif": "506810267",
-        "otherPartyName": "Município de Vila Pouca de Aguiar",
-        "object": "Prestação de serviços de recolha e transporte a destino final de resíduos sólidos urbanos, fornecimento, colocação, lavagem e manutenção de "
-      },
-      {
-        "id": 1349663,
-        "date": "2014-12-30",
-        "procedureType": "Concurso público",
-        "valueEUR": 653079.36,
-        "discountPct": 0.0282,
-        "otherPartyNif": "506810267",
-        "otherPartyName": "Município de Vila Pouca de Aguiar",
-        "object": "Prestação de Serviços de Recolha e Transporte a Destino Final de Resíduos Sólidos Urbanos, Fornecimento, colocação, Lavagem e Manutenção de "
-      },
-      {
-        "id": 1323068,
-        "date": "2014-12-12",
-        "procedureType": "Concurso público",
-        "valueEUR": 645000,
-        "discountPct": 0.0786,
-        "otherPartyNif": "502098139",
-        "otherPartyName": "Município de Loulé",
-        "object": "CONTRATAÇÃO DE SERVIÇOS DE LIMPEZA URBANA NUMA ÁREA DE ALMANCIL E DE QUARTEIRA , CONCELHO DE LOULÉ."
-      },
-      {
-        "id": 11344648,
-        "date": "2025-04-10",
-        "procedureType": "Ajuste Direto Regime Geral",
-        "valueEUR": 637500,
-        "otherPartyNif": "506833224",
-        "otherPartyName": "Município de Vila Real de Santo António",
-        "object": "Prestação de serviços de recolha de resíduos sólidos urbanos, recolha de objetos volumosos (“monstros” ou “monos”) e resíduos verdes, lavage"
-      },
-      {
-        "id": 11650356,
-        "date": "2025-08-19",
-        "procedureType": "Ajuste Direto Regime Geral",
-        "valueEUR": 637500,
-        "otherPartyNif": "506833224",
-        "otherPartyName": "Município de Vila Real de Santo António",
-        "object": "Prestação de serviços de recolha de resíduos sólidos urbanos, recolha de objetos volumosos (monstros ou monos) e resíduos verdes, lavage"
-      },
-      {
-        "id": 9567144,
-        "date": "2022-08-23",
-        "procedureType": "Concurso público",
-        "valueEUR": 626066.84,
-        "discountPct": 0.6503,
-        "otherPartyNif": "506829260",
-        "otherPartyName": "Município do Peso da Régua",
-        "object": "Prestação de serviços de Gestão dos Resíduos Urbanos e Limpeza Urbana dos Concelhos do Vale do Douro- Norte"
       }
     ],
     "buyerTop": [],
@@ -1267,7 +1267,7 @@
         "valueAmendedEUR": 51807098.65,
         "discountPct": 0.0219,
         "otherPartyNif": "502788283",
-        "otherPartyName": "ASSOCIAÇÃO DE MUNICIPIOS DA REGIÃO DO PLANALTO BEIRÃO",
+        "otherPartyName": "Associação de Municípios da Região do Planalto Beirão",
         "object": "Concurso Público Internacional para \"Prestação de Serviços de Recolha e Transporte a Destino Final de Resíduos Urbanos, e de Lavagem, Manute"
       },
       {
@@ -1277,7 +1277,7 @@
         "valueEUR": 40000943.84,
         "discountPct": 0.1111,
         "otherPartyNif": "503539473",
-        "otherPartyName": "MUNICÍPIO DE ALBUFEIRA",
+        "otherPartyName": "Município de Albufeira",
         "object": "Concurso público com publicação no JOUE para prestação de serviços de recolha, transporte de resíduos urbanos e limpeza urbana, no município"
       },
       {
@@ -1297,7 +1297,7 @@
         "valueEUR": 33774000.04,
         "discountPct": 0.0153,
         "otherPartyNif": "501073655",
-        "otherPartyName": "Município do Marco de Canaveses\n501073655 - Município de Marco de Canaveses",
+        "otherPartyName": "Município de Marco de Canaveses",
         "object": "Aquisição de serviços de recolha, transporte a aterro de resíduos urbanos, limpeza urbana no Concelho de Marco de Canaveses"
       },
       {
@@ -1307,7 +1307,7 @@
         "valueEUR": 32916892.8,
         "discountPct": 0.0004,
         "otherPartyNif": "505542331",
-        "otherPartyName": "Resíduos do Nordeste, E. I. M., S. A.",
+        "otherPartyName": "Resíduos do Nordeste, EIM, SA",
         "object": "Serviços de Gestão de Recolha Indiferenciada, Recolha Seletiva,\r Transporte de Resíduos e Limpeza Urbana nos Municípios da Terra Fria Transm"
       },
       {
@@ -1339,8 +1339,18 @@
         "valueAmendedEUR": 19867043.73,
         "discountPct": 0.0115,
         "otherPartyNif": "512096481",
-        "otherPartyName": "MUSAMI - Operações Municipais do Ambiente, E. I. M., S. A.",
+        "otherPartyName": "MUSAMI - Operações Municipais do Ambiente, EIM, SA",
         "object": "Aquisição de Serviços de Recolha e Transporte de Resíduos Urbanos dos Concelhos de Ponta Delgada, Lagoa, Ribeira Grande e Vila Franca do Cam"
+      },
+      {
+        "id": 15999743,
+        "date": "2026-11-24",
+        "procedureType": "Concurso público",
+        "valueEUR": 18862172.6,
+        "discountPct": 0.8549,
+        "otherPartyNif": "503933813",
+        "otherPartyName": "Infraestruturas de Portugal",
+        "object": "Empreitada - EXECUÇÃO DE TRABALHOS DE GESTÃO DE VEGETAÇÃO 2026-2031 - 6 LOTES"
       },
       {
         "id": 7294332,
@@ -1352,6 +1362,16 @@
         "otherPartyNif": "502177080",
         "otherPartyName": "Município de Mafra",
         "object": "Aquisição de Serviços de Recolha e Transporte de Resíduos Urbanos a Destino Final e Manutenção e Lavagem de Contentores."
+      },
+      {
+        "id": 15988041,
+        "date": "2026-11-18",
+        "procedureType": "Concurso público",
+        "valueEUR": 18803242.8,
+        "discountPct": 0.8554,
+        "otherPartyNif": "503933813",
+        "otherPartyName": "Infraestruturas de Portugal",
+        "object": "Empreitada - EXECUÇÃO DE TRABALHOS DE GESTÃO DE VEGETAÇÃO 2026-2031 - 6 LOTES"
       },
       {
         "id": 10396684,
@@ -1371,8 +1391,18 @@
         "valueAmendedEUR": 18038496.12,
         "discountPct": 0.1501,
         "otherPartyNif": "515545236",
-        "otherPartyName": "Tejo Ambiente - Empresa Intermunicipal de Ambiente do Médio Tejo, E. I. M., S. A.",
+        "otherPartyName": "Tejo Ambiente - Empresa Intermunicipal de Ambiente do Médio Tejo, EIM, SA",
         "object": "PRESTAÇÃO DE SERVIÇOS DE RECOLHA E TRANSPORTE DE RESÍDUOS URBANOS, LAVAGEM E DESINFEÇÃO DE CONTENTORES"
+      },
+      {
+        "id": 16000005,
+        "date": "2026-11-25",
+        "procedureType": "Concurso público",
+        "valueEUR": 15939000.55,
+        "discountPct": 0.8774,
+        "otherPartyNif": "503933813",
+        "otherPartyName": "Infraestruturas de Portugal",
+        "object": "Empreitada - EXECUÇÃO DE TRABALHOS DE GESTÃO DE VEGETAÇÃO 2026-2031 - 6 LOTES"
       },
       {
         "id": 7603756,
@@ -1381,8 +1411,18 @@
         "valueEUR": 14495000.64,
         "discountPct": 0.0337,
         "otherPartyNif": "505060868",
-        "otherPartyName": "Maiambiente, E. M.",
+        "otherPartyName": "Maiambiente, EM",
         "object": "Contratação dos Serviços de Recolha Porta-a-Porta e Recolha em Contentores de Via Pública no Município da Maia"
+      },
+      {
+        "id": 15457219,
+        "date": "2026-08-04",
+        "procedureType": "Concurso público",
+        "valueEUR": 13750515.99,
+        "discountPct": 0.0178,
+        "otherPartyNif": "506804240",
+        "otherPartyName": "Município de Lagoa",
+        "object": "Recolha de resíduos urbanos indiferenciados e de biorresíduos no concelho de Lagoa e lavagem de contentores"
       },
       {
         "id": 6572154,
@@ -1402,7 +1442,7 @@
         "valueEUR": 12622796.29,
         "discountPct": 0.1438,
         "otherPartyNif": "502599189",
-        "otherPartyName": "Associação de Municípios do Vale do Sousa (VALSOUSA)",
+        "otherPartyName": "Associação de Municípios do Vale do Sousa",
         "object": "Aquisição de serviços de Recolha e Transporte a Aterro de Resíduos Urbanos, Limpeza Urbana e Outros, nos Concelhos de Felgueiras e Lousada"
       },
       {
@@ -1417,13 +1457,23 @@
         "object": "Prestação de serviços para recolha de resíduos sólidos no concelho de Vila Nova de Famalicão"
       },
       {
+        "id": 15987705,
+        "date": "2026-11-12",
+        "procedureType": "Concurso público",
+        "valueEUR": 11480192.75,
+        "discountPct": 0.9117,
+        "otherPartyNif": "503933813",
+        "otherPartyName": "Infraestruturas de Portugal",
+        "object": "Empreitada - EXECUÇÃO DE TRABALHOS DE GESTÃO DE VEGETAÇÃO 2026-2031 - 6 LOTES"
+      },
+      {
         "id": 4514249,
         "date": "2018-05-21",
         "procedureType": "Concurso público",
         "valueEUR": 10735000.32,
         "discountPct": 0.5841,
         "otherPartyNif": "680000054",
-        "otherPartyName": "Serviços Municipalizados de Água e Saneamento da Câmara Municipal de Sintra",
+        "otherPartyName": "Serviços Municipalizados de Sintra (SMAS)",
         "object": "Prestação de serviços de aluguer operacional de viaturas para recolha de resíduos sólidos urbanos - Lote I, III e IV"
       },
       {
@@ -1433,7 +1483,7 @@
         "valueEUR": 10274760,
         "discountPct": 0.1181,
         "otherPartyNif": "506236838",
-        "otherPartyName": "TROFAMBIENTE, E.M - SOCIEDADE UNIPESSOAL, LDA.",
+        "otherPartyName": "Trofambiente, EM, Sociedade Unipessoal, Lda.",
         "object": "Prestação de Serviços de Recolha de Resíduos Urbanos no Concelho da Trofa"
       },
       {
@@ -1465,86 +1515,34 @@
         "otherPartyNif": "506641376",
         "otherPartyName": "Município de Vila Verde",
         "object": "Recolha de Resíduos Sólidos Urbanos no Concelho de Vila Verde"
-      },
-      {
-        "id": 10161301,
-        "date": "2023-07-24",
-        "procedureType": "Concurso público",
-        "valueEUR": 7984097.28,
-        "discountPct": 0.2012,
-        "otherPartyNif": "505586401",
-        "otherPartyName": "Município de Porto de Mós",
-        "object": "Aquisição de serviços de recolha e transporte a destino final adequado de resíduos urbanos (RU), resíduos de construção e demolição (RCD) RC"
-      },
-      {
-        "id": 4718251,
-        "date": "2018-05-26",
-        "procedureType": "Concurso público",
-        "valueEUR": 7801000.2,
-        "discountPct": 0.2499,
-        "otherPartyNif": "506415082",
-        "otherPartyName": "Município de Coimbra",
-        "object": "Recolha e transporte de resíduos e limpeza urbana"
-      },
-      {
-        "id": 4965316,
-        "date": "2018-11-07",
-        "procedureType": "Concurso público",
-        "valueEUR": 7800010.56,
-        "valueAmendedEUR": 8170158.66,
-        "discountPct": 0.25,
-        "otherPartyNif": "501305580",
-        "otherPartyName": "Município da Figueira da Foz",
-        "object": "contratação de serviços para recolha e transporte de resíduos sólidos urbanos, lavagem e manutenção de contentores no Concelho da Figueira d"
-      },
-      {
-        "id": 5500639,
-        "date": "2019-02-05",
-        "procedureType": "Concurso público",
-        "valueEUR": 7399344,
-        "valueAmendedEUR": 9215964,
-        "discountPct": 0.0134,
-        "otherPartyNif": "506302970",
-        "otherPartyName": "Municipio de Oliveira de Azeméis",
-        "object": "Prestação de Serviços para Recolha, Transporte e Deposição de Resíduos Sólidos Urbanos e Limpeza Urbana"
-      },
-      {
-        "id": 6162461,
-        "date": "2019-12-19",
-        "procedureType": "Concurso público",
-        "valueEUR": 6988878.44,
-        "discountPct": 0.086,
-        "otherPartyNif": "506821480",
-        "otherPartyName": "Município de Azambuja",
-        "object": "DIOM/F106/18 Aquisição de serviços para recolha e transporte de resíduos urbanos, volumosos e verdes, recolha de RCD, limpeza urbana de gran"
       }
     ],
     "supplierNotShown": {
-      "count": 728,
-      "valueEUR": 72379861.57
+      "count": 785,
+      "valueEUR": 82100964.04
     },
     "buyerNotShown": {
       "count": 0,
       "valueEUR": 0
     },
     "amendments": {
-      "amendedContractCount": 61,
-      "amendmentDeltaEUR": 11520420.83
+      "amendedContractCount": 72,
+      "amendmentDeltaEUR": 12244819.62
     },
     "discounts": {
-      "withAnuncioCount": 343,
-      "meanDiscountPct": 0.2822,
+      "withAnuncioCount": 368,
+      "meanDiscountPct": 0.2849,
       "histogram": [
         0,
-        97,
+        104,
         27,
-        37,
-        36,
-        40,
-        106
+        39,
+        41,
+        44,
+        113
       ]
     },
-    "distinctBuyers": 178,
+    "distinctBuyers": 186,
     "distinctSuppliers": 0,
     "topBuyers": [
       {
@@ -1566,12 +1564,6 @@
         "valueEUR": 27100000
       },
       {
-        "nif": "500051062",
-        "name": "Município de Sintra",
-        "count": 33,
-        "valueEUR": 26933152
-      },
-      {
         "nif": "505181266",
         "name": "Município de Leiria",
         "count": 8,
@@ -1579,27 +1571,33 @@
       },
       {
         "nif": "505060868",
-        "name": "Maiambiente, EEM",
+        "name": "Maiambiente, EM",
         "count": 13,
         "valueEUR": 23783439.03
       },
       {
         "nif": "514280956",
-        "name": "Empresa Municipal de Ambiente do Porto, E. M., S. A.",
+        "name": "Empresa Municipal de Ambiente do Porto, EM, SA",
         "count": 10,
         "valueEUR": 23525505.4
+      },
+      {
+        "nif": "500051062",
+        "name": "Município de Sintra",
+        "count": 32,
+        "valueEUR": 20489272.36
+      },
+      {
+        "nif": "505170876",
+        "name": "MUNICIPIO DE LAGOS",
+        "count": 37,
+        "valueEUR": 19721203.04
       },
       {
         "nif": "501306870",
         "name": "Município de Santo Tirso",
         "count": 2,
         "valueEUR": 19659998.24
-      },
-      {
-        "nif": "505170876",
-        "name": "Município de Lagos",
-        "count": 34,
-        "valueEUR": 19388479.71
       },
       {
         "nif": "503539473",

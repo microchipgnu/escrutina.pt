@@ -37,6 +37,84 @@
   "parliamentary": null,
   "companies": [
     {
+      "nif": "502547952",
+      "displayName": "Associação Portuguesa de Apoio à Vítima",
+      "canonicalName": "Associação Portuguesa de Apoio à Vítima",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 6696,
+          "ongoing": false,
+          "declaredRole": "Vogal da Direção da APAV",
+          "declaredStartDate": "2024-01-10T00:00:00Z",
+          "declaredEndDate": "2024-03-31T23:00:00Z",
+          "declarationYear": 2025
+        },
+        {
+          "kind": "activity",
+          "declarationId": 4270,
+          "ongoing": false,
+          "declaredRole": "Vogal da Direção da APAV",
+          "declaredStartDate": "2024-01-10T00:00:00Z",
+          "declaredEndDate": "2024-03-31T23:00:00Z",
+          "declarationYear": 2025
+        },
+        {
+          "kind": "activity",
+          "declarationId": 832,
+          "ongoing": false,
+          "declaredRole": "Vogal da Direção da APAV",
+          "declaredStartDate": "2024-01-10T00:00:00Z",
+          "declaredEndDate": "2024-03-31T23:00:00Z",
+          "declarationYear": 2024
+        }
+      ],
+      "tier": "B",
+      "exposure": {
+        "contractCount": 9,
+        "totalValueEUR": 252049,
+        "ajusteDiretoCount": 6,
+        "ajusteDiretoValueEUR": 65389,
+        "distinctBuyers": 7,
+        "firstYear": 2013,
+        "lastYear": 2026,
+        "duringLinkCount": 0,
+        "duringLinkValueEUR": 0,
+        "byYear": [
+          [
+            2013,
+            2,
+            19860
+          ],
+          [
+            2018,
+            1,
+            1150
+          ],
+          [
+            2022,
+            2,
+            30879
+          ],
+          [
+            2023,
+            1,
+            7150
+          ],
+          [
+            2024,
+            1,
+            7500
+          ],
+          [
+            2026,
+            2,
+            185510
+          ]
+        ]
+      }
+    },
+    {
       "nif": "500792968",
       "displayName": "Caixa Geral de Aposentações",
       "canonicalName": "Caixa Geral de Aposentações",
@@ -110,84 +188,6 @@
       }
     },
     {
-      "nif": "502547952",
-      "displayName": "Associação Portuguesa de Apoio à Vítima",
-      "canonicalName": "APAV - Associação Portuguesa de Apoio à Vítima",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 6696,
-          "ongoing": false,
-          "declaredRole": "Vogal da Direção da APAV",
-          "declaredStartDate": "2024-01-10T00:00:00Z",
-          "declaredEndDate": "2024-03-31T23:00:00Z",
-          "declarationYear": 2025
-        },
-        {
-          "kind": "activity",
-          "declarationId": 4270,
-          "ongoing": false,
-          "declaredRole": "Vogal da Direção da APAV",
-          "declaredStartDate": "2024-01-10T00:00:00Z",
-          "declaredEndDate": "2024-03-31T23:00:00Z",
-          "declarationYear": 2025
-        },
-        {
-          "kind": "activity",
-          "declarationId": 832,
-          "ongoing": false,
-          "declaredRole": "Vogal da Direção da APAV",
-          "declaredStartDate": "2024-01-10T00:00:00Z",
-          "declaredEndDate": "2024-03-31T23:00:00Z",
-          "declarationYear": 2024
-        }
-      ],
-      "tier": "B",
-      "exposure": {
-        "contractCount": 8,
-        "totalValueEUR": 67089,
-        "ajusteDiretoCount": 6,
-        "ajusteDiretoValueEUR": 65389,
-        "distinctBuyers": 6,
-        "firstYear": 2013,
-        "lastYear": 2026,
-        "duringLinkCount": 0,
-        "duringLinkValueEUR": 0,
-        "byYear": [
-          [
-            2013,
-            2,
-            19860
-          ],
-          [
-            2018,
-            1,
-            1150
-          ],
-          [
-            2022,
-            2,
-            30879
-          ],
-          [
-            2023,
-            1,
-            7150
-          ],
-          [
-            2024,
-            1,
-            7500
-          ],
-          [
-            2026,
-            1,
-            550
-          ]
-        ]
-      }
-    },
-    {
       "nif": "600019039",
       "displayName": "Supremo Tribunal de Justiça",
       "canonicalName": "Supremo Tribunal de Justiça",
@@ -228,6 +228,6 @@
   "totals": {
     "linkedCompanies": 3,
     "companiesWithContracts": 2,
-    "totalExposureEUR": 291761.97
+    "totalExposureEUR": 476721.97
   }
 }

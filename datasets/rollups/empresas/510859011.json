@@ -8,12 +8,12 @@
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 1,
-    "supplierCount": 1,
-    "supplierTotalEUR": 18900,
+    "totalContracts": 2,
+    "supplierCount": 2,
+    "supplierTotalEUR": 28740,
     "buyerCount": 0,
     "buyerTotalEUR": 0
   },
@@ -31,15 +31,15 @@
       ],
       "ongoing": true,
       "exposure": {
-        "contractCount": 1,
-        "totalValueEUR": 18900,
-        "ajusteDiretoCount": 0,
-        "ajusteDiretoValueEUR": 0,
+        "contractCount": 2,
+        "totalValueEUR": 28740,
+        "ajusteDiretoCount": 1,
+        "ajusteDiretoValueEUR": 9840,
         "distinctBuyers": 1,
         "firstYear": 2024,
-        "lastYear": 2024,
-        "duringLinkCount": 1,
-        "duringLinkValueEUR": 18900
+        "lastYear": 2026,
+        "duringLinkCount": 2,
+        "duringLinkValueEUR": 28740
       }
     }
   ],
@@ -56,12 +56,28 @@
           "valueEUR": 0
         },
         "competitorCount": 0
+      },
+      {
+        "year": 2026,
+        "supplier": {
+          "count": 1,
+          "valueEUR": 9840
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
       }
     ],
     "byProcedureType": {
       "Consulta Prévia": {
         "count": 1,
         "valueEUR": 18900
+      },
+      "Ajuste Direto Regime Geral": {
+        "count": 1,
+        "valueEUR": 9840
       }
     },
     "supplierTop": [
@@ -71,8 +87,17 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 18900,
         "otherPartyNif": "506866432",
-        "otherPartyName": "Porto Vivo, SRU - Sociedade de Reabilitação Urbana do Porto, E. M., S. A.",
+        "otherPartyName": "Porto Vivo, SRU - Sociedade de Reabilitação Urbana do Porto, EM, SA",
         "object": "Sserviços de consultoria em contabilidade"
+      },
+      {
+        "id": 15427243,
+        "date": "2026-07-31",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 9840,
+        "otherPartyNif": "506866432",
+        "otherPartyName": "Porto Vivo, SRU - Sociedade de Reabilitação Urbana do Porto, EM, SA",
+        "object": "SERVIÇOS DE CONSULTORIA EM CONTABILIDADE"
       }
     ],
     "buyerTop": [],
@@ -98,9 +123,9 @@
     "topBuyers": [
       {
         "nif": "506866432",
-        "name": "Porto Vivo, SRU - Sociedade de Reabilitação Urbana do Porto, E. M., S. A.",
-        "count": 1,
-        "valueEUR": 18900
+        "name": "Porto Vivo, SRU - Sociedade de Reabilitação Urbana do Porto, EM, SA",
+        "count": 2,
+        "valueEUR": 28740
       }
     ],
     "topSuppliers": []

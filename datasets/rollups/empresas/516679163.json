@@ -7,12 +7,12 @@
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 3,
-    "supplierCount": 3,
-    "supplierTotalEUR": 44480,
+    "totalContracts": 4,
+    "supplierCount": 4,
+    "supplierTotalEUR": 59480,
     "buyerCount": 0,
     "buyerTotalEUR": 0
   },
@@ -30,15 +30,15 @@
       ],
       "ongoing": true,
       "exposure": {
-        "contractCount": 3,
-        "totalValueEUR": 44480,
-        "ajusteDiretoCount": 3,
-        "ajusteDiretoValueEUR": 44480,
-        "distinctBuyers": 3,
+        "contractCount": 4,
+        "totalValueEUR": 59480,
+        "ajusteDiretoCount": 4,
+        "ajusteDiretoValueEUR": 59480,
+        "distinctBuyers": 4,
         "firstYear": 2023,
         "lastYear": 2026,
-        "duringLinkCount": 3,
-        "duringLinkValueEUR": 44480
+        "duringLinkCount": 4,
+        "duringLinkValueEUR": 59480
       }
     }
   ],
@@ -83,8 +83,8 @@
       {
         "year": 2026,
         "supplier": {
-          "count": 1,
-          "valueEUR": 19980
+          "count": 2,
+          "valueEUR": 34980
         },
         "buyer": {
           "count": 0,
@@ -95,8 +95,8 @@
     ],
     "byProcedureType": {
       "Ajuste Direto Regime Geral": {
-        "count": 3,
-        "valueEUR": 44480
+        "count": 4,
+        "valueEUR": 59480
       }
     },
     "supplierTop": [
@@ -120,6 +120,15 @@
         "object": "O objeto principal é a “Aquisição de Serviços Especializados de Assistência Técnica para a elaboração de um Plano Integral de Impulso da Eco"
       },
       {
+        "id": 15775959,
+        "date": "2026-10-09",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 15000,
+        "otherPartyNif": "506149811",
+        "otherPartyName": "Município de Montalegre",
+        "object": "Aquisição de serviços de Consultoria Técnica para diagnóstico territorial e conceção/estruturação da oferta de roteiros turísticos."
+      },
+      {
         "id": 9939535,
         "date": "2023-03-31",
         "procedureType": "Ajuste Direto Regime Geral",
@@ -137,7 +146,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 41900,
         "otherPartyNif": "501413197",
-        "otherPartyName": "Universidade do Porto",
+        "otherPartyName": "Universidade do Porto - Escola Superior de Enfermagem (ESEP)",
         "object": "REALIZAÇÃO DE ESTUDOS PARA PROJETO ATLANTIC SUNSET"
       },
       {
@@ -212,7 +221,7 @@
       "withAnuncioCount": 0,
       "meanDiscountPct": null
     },
-    "distinctBuyers": 3,
+    "distinctBuyers": 4,
     "distinctSuppliers": 0,
     "topBuyers": [
       {
@@ -220,6 +229,12 @@
         "name": "Município de Ponte de Lima",
         "count": 1,
         "valueEUR": 19980
+      },
+      {
+        "nif": "506149811",
+        "name": "Município de Montalegre",
+        "count": 1,
+        "valueEUR": 15000
       },
       {
         "nif": "508754496",

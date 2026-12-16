@@ -5,6 +5,15 @@
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-7970/declaracoes",
   "offices": [
     {
+      "role": "Vogal",
+      "entity": "Florestgal - Empresa de Gestão e Desenvolvimento Florestal, S.A.",
+      "board": "Conselho de Administração",
+      "startDate": "2026-05-31T23:00:00.000Z",
+      "endDate": null,
+      "natureTypeLabel": "Inicial",
+      "year": 2026
+    },
+    {
       "role": "Diretor Municipal",
       "entity": "Câmara Municipal de Lisboa",
       "board": "Câmara Municipal",
@@ -14,8 +23,8 @@
       "year": 2026
     }
   ],
-  "declarationCount": 1,
-  "mostRecentDeclarationId": 13480,
+  "declarationCount": 2,
+  "mostRecentDeclarationId": 14915,
   "parliamentary": null,
   "companies": [
     {
@@ -23,6 +32,15 @@
       "displayName": "Câmara Municipal de Lisboa",
       "canonicalName": "Município de Lisboa",
       "links": [
+        {
+          "kind": "activity",
+          "declarationId": 14915,
+          "ongoing": false,
+          "declaredRole": "Diretora Municipal",
+          "declaredStartDate": "2021-12-03T00:00:00Z",
+          "declaredEndDate": "2026-01-20T19:39:00Z",
+          "declarationYear": 2026
+        },
         {
           "kind": "activity",
           "declarationId": 13480,
@@ -35,15 +53,15 @@
       ],
       "tier": "B",
       "exposure": {
-        "contractCount": 76,
-        "totalValueEUR": 3360896.41,
+        "contractCount": 80,
+        "totalValueEUR": 3511694.56,
         "ajusteDiretoCount": 39,
         "ajusteDiretoValueEUR": 770521.32,
-        "distinctBuyers": 37,
+        "distinctBuyers": 40,
         "firstYear": 2012,
         "lastYear": 2026,
-        "duringLinkCount": 30,
-        "duringLinkValueEUR": 662275.33,
+        "duringLinkCount": 31,
+        "duringLinkValueEUR": 714675.33,
         "byYear": [
           [
             2012,
@@ -107,13 +125,13 @@
           ],
           [
             2025,
-            15,
-            240145.71
+            16,
+            292545.71
           ],
           [
             2026,
-            14,
-            2018668.2
+            17,
+            2117066.35
           ]
         ]
       }
@@ -121,8 +139,17 @@
     {
       "nif": "504194569",
       "displayName": "Agência de Energia e Ambiente de Lisboa, Lisboa E-Nova",
-      "canonicalName": "Lisboa E-Nova – Agência de Energia e Ambiente de Lisboa",
+      "canonicalName": "Lisboa E-Nova - Agência de Energia de Ambiente de Lisboa",
       "links": [
+        {
+          "kind": "activity",
+          "declarationId": 14915,
+          "ongoing": false,
+          "declaredRole": "Vogal Não Executiva no Conselho de Administração",
+          "declaredStartDate": "2022-03-16T00:00:00Z",
+          "declaredEndDate": "2026-03-23T00:00:00Z",
+          "declarationYear": 2026
+        },
         {
           "kind": "activity",
           "declarationId": 13480,
@@ -213,6 +240,6 @@
   "totals": {
     "linkedCompanies": 2,
     "companiesWithContracts": 2,
-    "totalExposureEUR": 5219941.79
+    "totalExposureEUR": 5370739.94
   }
 }

@@ -2,9 +2,33 @@
   "schemaVersion": 1,
   "holderId": 11106,
   "name": "Tomás Perestrelo de Vasconcelos Cardoso Pereira",
-  "nif": "269475770",
+  "nif": null,
   "oppositionKeys": [],
   "declarations": [
+    {
+      "declarationId": 14816,
+      "natureType": 16,
+      "natureTypeLabel": "Replace",
+      "year": 2026,
+      "startDate": "2026-03-12T00:00:00.000Z",
+      "endDate": "2026-04-10T20:47:00.000Z",
+      "entity": "Assembleia da República - XVII Legislatura",
+      "board": "Assembleia da República",
+      "role": "Deputado",
+      "deliveryDate": "2026-09-17T01:24:31.077Z"
+    },
+    {
+      "declarationId": 14815,
+      "natureType": 1,
+      "natureTypeLabel": "Inicial",
+      "year": 2026,
+      "startDate": "2026-07-11T23:00:00.000Z",
+      "endDate": null,
+      "entity": "LIVRE - Partido Político",
+      "board": "Grupo de Contacto",
+      "role": "Membro",
+      "deliveryDate": "2026-09-17T01:19:37.800Z"
+    },
     {
       "declarationId": 14086,
       "natureType": 4,
@@ -30,8 +54,307 @@
       "deliveryDate": "2026-04-20T14:01:04.157Z"
     }
   ],
-  "mostRecentDeclarationId": 14086,
+  "mostRecentDeclarationId": 14816,
   "content": [
+    {
+      "declarationId": 14816,
+      "fields": [
+        {
+          "uuid": "b8de313d-cc0d-445d-b211-368794d7a2df",
+          "label": "Exercício de funções em regime de exclusividade",
+          "type": "RadioBtn",
+          "value": "1"
+        },
+        {
+          "uuid": "54854c64-5845-40bb-a536-8c03da55420a",
+          "label": "Sexo",
+          "type": "RadioBtn",
+          "value": "M"
+        },
+        {
+          "uuid": "a5bf96eb-8af0-4c05-bb76-a15f57f8490d",
+          "label": "Naturalidade",
+          "type": "Text",
+          "value": "Lisboa"
+        },
+        {
+          "uuid": "25fa81a1-70d2-4fca-8292-4717ba2e8cdb",
+          "label": "Data nascimento",
+          "type": "DatePicker",
+          "value": "1993-08-25T00:00:00"
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826211",
+          "label": "Estado Civil",
+          "type": "Multiselect",
+          "value": 0
+        },
+        {
+          "uuid": "2b75bfd8-392e-49d7-866f-1353a5e765c3",
+          "label": "Concelho",
+          "type": "Text",
+          "value": "Oeiras"
+        }
+      ],
+      "lists": [
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 0,
+          "cells": {
+            "col1": "Membro de Assembleia Municipal",
+            "col2": "Assembleia Municipal de Oeiras",
+            "col3": "Órgão Deliberativo do Município de Oeiras",
+            "col4": "Biblioteca Municipal de Oeiras",
+            "col5": "0",
+            "col6": "2021-10-15T11:22:00Z",
+            "col7": null,
+            "col8": null,
+            "col9": "500745943"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 1,
+          "cells": {
+            "col1": "Membro",
+            "col2": "Assembleia do Partido LIVRE",
+            "col3": "Órgão deliberativo do Partido LIVRE",
+            "col4": "Lisboa",
+            "col5": "0",
+            "col6": "2022-03-05T00:00:00Z",
+            "col7": null,
+            "col8": null,
+            "col9": "902015486"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 2,
+          "cells": {
+            "col1": "Membro",
+            "col2": "Grupo de Coordenação Local do LIVRE no Distrito de Lisboa",
+            "col3": "Órgão de Coordenação Distrital do LIVRE em Lisboa",
+            "col4": "Lisboa",
+            "col5": "0",
+            "col6": "2025-01-21T00:00:00Z",
+            "col7": null,
+            "col8": null,
+            "col9": "902015486"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 3,
+          "cells": {
+            "col1": "Membro",
+            "col2": "Grupo de Coordenação Intermunicipal Oeiras-Cascais do LIVRE",
+            "col3": "Órgão de Coordenação do LIVRE em Oeiras e Cascais",
+            "col4": "Lisboa",
+            "col5": "0",
+            "col6": "2024-09-24T23:00:00Z",
+            "col7": null,
+            "col8": null,
+            "col9": "902015486"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 4,
+          "cells": {
+            "col1": "Chefe de Gabinete",
+            "col2": "Grupo Parlamentar do LIVRE/Assembleia da República",
+            "col3": "Grupo Parlamentar de Partido Político na AR",
+            "col4": "Palácio de São Bento, Lisboa",
+            "col5": "1",
+            "col6": "2022-03-29T15:55:00Z",
+            "col7": "2026-03-11T16:56:00Z",
+            "col8": null,
+            "col9": "600054128"
+          }
+        },
+        {
+          "templateUuid": "62fb0107-a68d-4ba2-822b-bc8adc54369b",
+          "rowIndex": 0,
+          "cells": {
+            "col1": "Senhas de Presença",
+            "col2": "Assembleia Municipal de Oeiras",
+            "col3": "Órgão Deliberativo do Município de Oeiras",
+            "col4": "Senhas de presença por participação em reuniões da A.M.O.",
+            "col5": "2021-10-15T16:00:00Z",
+            "col6": "500745943",
+            "col7": null,
+            "col8": 0,
+            "col9": null
+          }
+        }
+      ],
+      "hiddenByReason": {
+        "0": 208,
+        "1": 86,
+        "4": 12,
+        "5": 1
+      }
+    },
+    {
+      "declarationId": 14815,
+      "fields": [
+        {
+          "uuid": "d34723dc-dc8f-4515-abc3-eb2a16d58ed1",
+          "label": "Outro Titular",
+          "type": "Text",
+          "value": "Tomás Perestrelo de Vasconcelos Cardoso Pereira"
+        },
+        {
+          "uuid": "b8de313d-cc0d-445d-b211-368794d7a2df",
+          "label": "Exercício de funções em regime de exclusividade",
+          "type": "RadioBtn",
+          "value": "0"
+        },
+        {
+          "uuid": "54854c64-5845-40bb-a536-8c03da55420a",
+          "label": "Sexo",
+          "type": "RadioBtn",
+          "value": "M"
+        },
+        {
+          "uuid": "a5bf96eb-8af0-4c05-bb76-a15f57f8490d",
+          "label": "Naturalidade",
+          "type": "Text",
+          "value": "Lisboa"
+        },
+        {
+          "uuid": "25fa81a1-70d2-4fca-8292-4717ba2e8cdb",
+          "label": "Data nascimento",
+          "type": "DatePicker",
+          "value": "1993-08-25T00:00:00"
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826211",
+          "label": "Estado Civil",
+          "type": "Multiselect",
+          "value": 0
+        },
+        {
+          "uuid": "2b75bfd8-392e-49d7-866f-1353a5e765c3",
+          "label": "Concelho",
+          "type": "Text",
+          "value": "Oeiras"
+        }
+      ],
+      "lists": [
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 0,
+          "cells": {
+            "col1": "Membro de Assembleia Municipal",
+            "col2": "Assembleia Municipal de Oeiras",
+            "col3": "Órgão Deliberativo do Município de Oeiras",
+            "col4": "Biblioteca Municipal de Oeiras",
+            "col5": "0",
+            "col6": "2021-10-15T11:22:00Z",
+            "col7": null,
+            "col8": null,
+            "col9": "500745943"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 1,
+          "cells": {
+            "col1": "Membro",
+            "col2": "Assembleia do Partido LIVRE",
+            "col3": "Órgão deliberativo do Partido LIVRE",
+            "col4": "Lisboa",
+            "col5": "0",
+            "col6": "2022-03-05T00:00:00Z",
+            "col7": "2026-07-11T00:18:00Z",
+            "col8": null,
+            "col9": "902015486"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 2,
+          "cells": {
+            "col1": "Membro",
+            "col2": "Grupo de Coordenação Local do LIVRE no Distrito de Lisboa",
+            "col3": "Órgão de Coordenação Distrital do LIVRE em Lisboa",
+            "col4": "Lisboa",
+            "col5": "0",
+            "col6": "2025-01-21T00:00:00Z",
+            "col7": null,
+            "col8": null,
+            "col9": "902015486"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 3,
+          "cells": {
+            "col1": "Membro",
+            "col2": "Grupo de Coordenação Intermunicipal Oeiras-Cascais do LIVRE",
+            "col3": "Órgão de Coordenação do LIVRE em Oeiras e Cascais",
+            "col4": "Lisboa",
+            "col5": "0",
+            "col6": "2024-09-24T23:00:00Z",
+            "col7": null,
+            "col8": null,
+            "col9": "902015486"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 4,
+          "cells": {
+            "col1": "Chefe de Gabinete",
+            "col2": "Grupo Parlamentar do LIVRE na Assembleia da República",
+            "col3": "Grupo Parlamentar de Partido Político na AR",
+            "col4": "Palácio de S. Bento, Lisboa",
+            "col5": "1",
+            "col6": "2022-03-29T16:04:00Z",
+            "col7": "2026-03-11T17:04:00Z",
+            "col8": null,
+            "col9": "600054128"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 5,
+          "cells": {
+            "col1": "Chefe de Gabinete",
+            "col2": "Grupo Parlamentar do LIVRE na Assembleia da República",
+            "col3": "Grupo Parlamentar de Partido Política na AR",
+            "col4": "Palácio de S.Bento, Lisboa",
+            "col5": "1",
+            "col6": "2026-04-11T16:05:00Z",
+            "col7": null,
+            "col8": null,
+            "col9": "600054128"
+          }
+        },
+        {
+          "templateUuid": "62fb0107-a68d-4ba2-822b-bc8adc54369b",
+          "rowIndex": 0,
+          "cells": {
+            "col1": "Senhas de Presença",
+            "col2": "Assembleia Municipal de Oeiras",
+            "col3": "Órgão Deliberativo do Município de Oeiras",
+            "col4": "Senhas de presença por participação em reuniões da A.M.O",
+            "col5": "2021-10-15T16:06:00Z",
+            "col6": "500745943",
+            "col7": null,
+            "col8": 0,
+            "col9": null
+          }
+        }
+      ],
+      "hiddenByReason": {
+        "0": 208,
+        "1": 86,
+        "4": 12,
+        "5": 1
+      }
+    },
     {
       "declarationId": 14086,
       "fields": [
@@ -254,7 +577,7 @@
   "provenance": {
     "sourceId": "entidade_transparencia",
     "sourceUrl": "https://entidadetransparencia.pt/titularidades/holder-11106/declaracoes",
-    "fetchedAt": "2026-07-27T06:36:26.014Z",
+    "fetchedAt": "2026-12-16T16:14:56.937Z",
     "extractorVersion": "ept-declarations@0.2.0"
   }
 }

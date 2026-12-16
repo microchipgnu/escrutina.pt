@@ -2,9 +2,21 @@
   "schemaVersion": 1,
   "holderId": 2069,
   "name": "João Rui de Sousa Simões Fernandes Marrana",
-  "nif": "107329050",
+  "nif": null,
   "oppositionKeys": [],
   "declarations": [
+    {
+      "declarationId": 14496,
+      "natureType": 1,
+      "natureTypeLabel": "Inicial",
+      "year": 2026,
+      "startDate": "2026-07-21T23:00:00.000Z",
+      "endDate": null,
+      "entity": "Comissão de Coordenação e Desenvolvimento Regional do Norte, I.P.",
+      "board": "Comissão Diretiva",
+      "role": "Vogal Executivo",
+      "deliveryDate": "2026-08-03T10:07:02.577Z"
+    },
     {
       "declarationId": 13212,
       "natureType": 4,
@@ -42,8 +54,117 @@
       "deliveryDate": "2025-02-07T10:47:22.363Z"
     }
   ],
-  "mostRecentDeclarationId": 13212,
+  "mostRecentDeclarationId": 14496,
   "content": [
+    {
+      "declarationId": 14496,
+      "fields": [
+        {
+          "uuid": "22cdd43f-aebd-43c1-8b47-0eafedb644c8",
+          "label": "Outro Órgão",
+          "type": "Text",
+          "value": "Autoridade de Gestão  INTERREG Espaço Atlântico"
+        },
+        {
+          "uuid": "6a4b3e2d-c82c-49f8-a1c0-5ad86ddb0d67",
+          "label": "Outro Cargo/Função",
+          "type": "Text",
+          "value": "Vogal Executivo"
+        },
+        {
+          "uuid": "d34723dc-dc8f-4515-abc3-eb2a16d58ed1",
+          "label": "Outro Titular",
+          "type": "Text",
+          "value": "João Rui de Sousa Simões Fernandes Marrana"
+        },
+        {
+          "uuid": "b8de313d-cc0d-445d-b211-368794d7a2df",
+          "label": "Exercício de funções em regime de exclusividade",
+          "type": "RadioBtn",
+          "value": "1"
+        },
+        {
+          "uuid": "54854c64-5845-40bb-a536-8c03da55420a",
+          "label": "Sexo",
+          "type": "RadioBtn",
+          "value": "M"
+        },
+        {
+          "uuid": "a5bf96eb-8af0-4c05-bb76-a15f57f8490d",
+          "label": "Naturalidade",
+          "type": "Text",
+          "value": "Portuguesa"
+        },
+        {
+          "uuid": "25fa81a1-70d2-4fca-8292-4717ba2e8cdb",
+          "label": "Data nascimento",
+          "type": "DatePicker",
+          "value": "1962-08-12T00:00:00"
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826211",
+          "label": "Estado Civil",
+          "type": "Multiselect",
+          "value": 1
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826212",
+          "label": "Regime de Bens",
+          "type": "Multiselect",
+          "value": 0
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826213",
+          "label": "Nome do cônjuge ou unido/a de facto",
+          "type": "Text",
+          "value": "Maria Fernanda Lopes Brandão Pinto de Almeida"
+        },
+        {
+          "uuid": "2b75bfd8-392e-49d7-866f-1353a5e765c3",
+          "label": "Concelho",
+          "type": "Text",
+          "value": "Porto"
+        }
+      ],
+      "lists": [
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 0,
+          "cells": {
+            "col1": "Administrador Executivo",
+            "col2": "AGIT - Agência para a Gestão do Sistema Intermodal ... SA",
+            "col3": "Gestão do sistema de títulos e tarifários intermodais",
+            "col4": "Praça 8 de Maio, 38",
+            "col5": "0",
+            "col6": "2024-12-20T00:00:00Z",
+            "col7": "2025-08-30T23:00:00Z",
+            "col8": null,
+            "col9": "518376419"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 1,
+          "cells": {
+            "col1": "Presidente do Conselho de Administração",
+            "col2": "Metro-Mondego, SA",
+            "col3": "Sociedade Anónima de capitais exclusivamente públicos",
+            "col4": "Coimbra",
+            "col5": "1",
+            "col6": "2019-07-23T23:00:00Z",
+            "col7": "2026-02-28T00:00:00Z",
+            "col8": null,
+            "col9": "503671320"
+          }
+        }
+      ],
+      "hiddenByReason": {
+        "0": 278,
+        "1": 108,
+        "4": 10,
+        "5": 1
+      }
+    },
     {
       "declarationId": 13212,
       "fields": [
@@ -302,7 +423,7 @@
   "provenance": {
     "sourceId": "entidade_transparencia",
     "sourceUrl": "https://entidadetransparencia.pt/titularidades/holder-2069/declaracoes",
-    "fetchedAt": "2026-04-22T16:51:24.313Z",
+    "fetchedAt": "2026-12-16T15:58:35.366Z",
     "extractorVersion": "ept-declarations@0.2.0"
   }
 }

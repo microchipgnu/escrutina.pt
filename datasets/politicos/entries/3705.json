@@ -1,0 +1,103 @@
+{
+  "schemaVersion": 1,
+  "holderId": 3705,
+  "name": "João Carlos Silva Marques",
+  "nif": null,
+  "oppositionKeys": [],
+  "declarations": [
+    {
+      "declarationId": 14710,
+      "natureType": 32,
+      "natureTypeLabel": "ReElection",
+      "year": 2026,
+      "startDate": "2026-06-30T23:00:00.000Z",
+      "endDate": null,
+      "entity": "Caixa Capital, Sociedade de Capital de Risco, S.A.",
+      "board": "Conselho de Administração",
+      "role": "Vogal",
+      "deliveryDate": "2026-08-30T13:04:04.370Z"
+    }
+  ],
+  "mostRecentDeclarationId": 14710,
+  "content": [
+    {
+      "declarationId": 14710,
+      "fields": [
+        {
+          "uuid": "b8de313d-cc0d-445d-b211-368794d7a2df",
+          "label": "Exercício de funções em regime de exclusividade",
+          "type": "RadioBtn",
+          "value": "1"
+        },
+        {
+          "uuid": "54854c64-5845-40bb-a536-8c03da55420a",
+          "label": "Sexo",
+          "type": "RadioBtn",
+          "value": "M"
+        },
+        {
+          "uuid": "a5bf96eb-8af0-4c05-bb76-a15f57f8490d",
+          "label": "Naturalidade",
+          "type": "Text",
+          "value": "Faro"
+        },
+        {
+          "uuid": "25fa81a1-70d2-4fca-8292-4717ba2e8cdb",
+          "label": "Data nascimento",
+          "type": "DatePicker",
+          "value": "1974-02-07T00:00:00"
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826211",
+          "label": "Estado Civil",
+          "type": "Multiselect",
+          "value": 0
+        },
+        {
+          "uuid": "2b75bfd8-392e-49d7-866f-1353a5e765c3",
+          "label": "Concelho",
+          "type": "Text",
+          "value": "Lisboa"
+        }
+      ],
+      "lists": [
+        {
+          "templateUuid": "112c6561-4a51-4f79-b637-bbd8d2c0c74c",
+          "rowIndex": 1,
+          "cells": {
+            "col17": "706389077",
+            "col18": "16,6%"
+          }
+        },
+        {
+          "templateUuid": "112c6561-4a51-4f79-b637-bbd8d2c0c74c",
+          "rowIndex": 2,
+          "cells": {
+            "col17": "706389077",
+            "col18": "16,6%"
+          }
+        },
+        {
+          "templateUuid": "112c6561-4a51-4f79-b637-bbd8d2c0c74c",
+          "rowIndex": 3,
+          "cells": {
+            "col17": "706389077",
+            "col18": "16,6%"
+          }
+        }
+      ],
+      "hiddenByReason": {
+        "0": 221,
+        "1": 109,
+        "4": 10,
+        "5": 1
+      }
+    }
+  ],
+  "provenance": {
+    "sourceId": "entidade_transparencia",
+    "sourceUrl": "https://entidadetransparencia.pt/titularidades/holder-3705/declaracoes",
+    "fetchedAt": "2026-12-16T15:57:28.547Z",
+    "extractorVersion": "ept-declarations@0.2.0"
+  }
+}

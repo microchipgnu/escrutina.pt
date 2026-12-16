@@ -10,6 +10,15 @@
       "board": "Conselho de Administração",
       "startDate": "2026-01-12T00:00:00.000Z",
       "endDate": null,
+      "natureTypeLabel": "Substituição",
+      "year": 2026
+    },
+    {
+      "role": "Presidente",
+      "entity": "INFRAQUINTA - Empresa de Infraestruturas da Quinta do Lago, E.M.",
+      "board": "Conselho de Administração",
+      "startDate": "2026-01-12T00:00:00.000Z",
+      "endDate": null,
       "natureTypeLabel": "ReElection",
       "year": 2026
     },
@@ -23,8 +32,8 @@
       "year": 2025
     }
   ],
-  "declarationCount": 2,
-  "mostRecentDeclarationId": 12544,
+  "declarationCount": 3,
+  "mostRecentDeclarationId": 14228,
   "parliamentary": null,
   "companies": [
     {
@@ -32,6 +41,14 @@
       "displayName": "Universidade do Algarve",
       "canonicalName": "Universidade do Algarve",
       "links": [
+        {
+          "kind": "activity",
+          "declarationId": 14228,
+          "ongoing": true,
+          "declaredRole": "Professor Auxiliar Convidado",
+          "declaredStartDate": "2022-12-02T15:14:00Z",
+          "declarationYear": 2026
+        },
         {
           "kind": "activity",
           "declarationId": 12544,
@@ -51,15 +68,15 @@
       ],
       "tier": "C",
       "exposure": {
-        "contractCount": 96,
-        "totalValueEUR": 2814189.44,
-        "ajusteDiretoCount": 71,
-        "ajusteDiretoValueEUR": 1429992.29,
-        "distinctBuyers": 44,
+        "contractCount": 100,
+        "totalValueEUR": 3024159.57,
+        "ajusteDiretoCount": 72,
+        "ajusteDiretoValueEUR": 1436080.79,
+        "distinctBuyers": 48,
         "firstYear": 2012,
         "lastYear": 2026,
-        "duringLinkCount": 33,
-        "duringLinkValueEUR": 1197517.41,
+        "duringLinkCount": 37,
+        "duringLinkValueEUR": 1407487.54,
         "byYear": [
           [
             2012,
@@ -118,8 +135,8 @@
           ],
           [
             2023,
-            9,
-            268000.9
+            10,
+            423329.1
           ],
           [
             2024,
@@ -128,13 +145,13 @@
           ],
           [
             2025,
-            9,
-            635170.85
+            10,
+            641259.35
           ],
           [
             2026,
-            6,
-            108562.4
+            8,
+            157115.83
           ]
         ]
       }
@@ -144,6 +161,14 @@
       "displayName": "Fundação António Aleixo",
       "canonicalName": "Fundação António Aleixo",
       "links": [
+        {
+          "kind": "activity",
+          "declarationId": 14228,
+          "ongoing": true,
+          "declaredRole": "Presidente do Conselho Fiscal",
+          "declaredStartDate": "2022-01-03T15:10:00Z",
+          "declarationYear": 2026
+        },
         {
           "kind": "activity",
           "declarationId": 12544,
@@ -170,6 +195,14 @@
       "links": [
         {
           "kind": "activity",
+          "declarationId": 14228,
+          "ongoing": true,
+          "declaredRole": "Presidente do Conselho Fiscal",
+          "declaredStartDate": "2023-11-27T15:12:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "activity",
           "declarationId": 12544,
           "ongoing": true,
           "declaredRole": "Presidente do Conselho Fiscal",
@@ -193,6 +226,6 @@
   "totals": {
     "linkedCompanies": 3,
     "companiesWithContracts": 1,
-    "totalExposureEUR": 2814189.44
+    "totalExposureEUR": 3024159.57
   }
 }

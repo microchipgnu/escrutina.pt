@@ -1,0 +1,125 @@
+{
+  "schemaVersion": 1,
+  "nif": "515877255",
+  "canonicalName": "TEMPO EFICAZ LDA",
+  "declaredNames": [
+    "Tempo Eficaz, Lda"
+  ],
+  "country": {
+    "name": "Portugal",
+    "code": "PRT"
+  },
+  "lifetime": {
+    "totalContracts": 2,
+    "supplierCount": 2,
+    "supplierTotalEUR": 23535,
+    "buyerCount": 0,
+    "buyerTotalEUR": 0
+  },
+  "politicians": [
+    {
+      "holderId": 12518,
+      "name": "Isilda Maria Mendes Guerreiro",
+      "tier": "A",
+      "kinds": [
+        "shareholding"
+      ],
+      "roles": [],
+      "ongoing": true,
+      "exposure": {
+        "contractCount": 2,
+        "totalValueEUR": 23535,
+        "ajusteDiretoCount": 2,
+        "ajusteDiretoValueEUR": 23535,
+        "distinctBuyers": 1,
+        "firstYear": 2020,
+        "lastYear": 2021,
+        "duringLinkCount": 2,
+        "duringLinkValueEUR": 23535
+      }
+    }
+  ],
+  "activity": {
+    "perYear": [
+      {
+        "year": 2020,
+        "supplier": {
+          "count": 1,
+          "valueEUR": 11350
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
+      },
+      {
+        "year": 2021,
+        "supplier": {
+          "count": 1,
+          "valueEUR": 12185
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
+      }
+    ],
+    "byProcedureType": {
+      "Ajuste Direto Regime Geral": {
+        "count": 2,
+        "valueEUR": 23535
+      }
+    },
+    "supplierTop": [
+      {
+        "id": 7566539,
+        "date": "2021-03-09",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 12185,
+        "otherPartyNif": "502098139",
+        "otherPartyName": "Município de Loulé",
+        "object": "AJUSTE DIRETO (REGIME GERAL) PARA A CONTRATAÇÃO DE SERVIÇOS DE PUBLICIDADE – NO JORNAL “A VOZ DE LOULÉ”."
+      },
+      {
+        "id": 6532949,
+        "date": "2020-04-20",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 11350,
+        "otherPartyNif": "502098139",
+        "otherPartyName": "Município de Loulé",
+        "object": "AJUSTE DIRETO (REGIME GERAL) PARA A CONTRATAÇÃO DE SERVIÇOS DE PUBLICIDADE – NO JORNAL “A VOZ DE LOULÉ”."
+      }
+    ],
+    "buyerTop": [],
+    "competitorTop": [],
+    "supplierNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "buyerNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "amendments": {
+      "amendedContractCount": 0,
+      "amendmentDeltaEUR": 0
+    },
+    "discounts": {
+      "withAnuncioCount": 0,
+      "meanDiscountPct": null
+    },
+    "distinctBuyers": 1,
+    "distinctSuppliers": 0,
+    "topBuyers": [
+      {
+        "nif": "502098139",
+        "name": "Município de Loulé",
+        "count": 2,
+        "valueEUR": 23535
+      }
+    ],
+    "topSuppliers": []
+  }
+}

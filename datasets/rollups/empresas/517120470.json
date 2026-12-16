@@ -1,11 +1,21 @@
 {
   "schemaVersion": 1,
   "nif": "517120470",
-  "canonicalName": null,
+  "canonicalName": "AZR - GESTÃO TERRITORIAL S.A.",
   "declaredNames": [
     "AZR - Gestão Territorial, S.A."
   ],
-  "lifetime": null,
+  "country": {
+    "name": "Portugal",
+    "code": "PRT"
+  },
+  "lifetime": {
+    "totalContracts": 1,
+    "supplierCount": 1,
+    "supplierTotalEUR": 188076,
+    "buyerCount": 0,
+    "buyerTotalEUR": 0
+  },
   "politicians": [
     {
       "holderId": 6845,
@@ -18,13 +28,51 @@
         "Presidente da Administração - Por Inerência"
       ],
       "ongoing": true,
-      "exposure": null
+      "exposure": {
+        "contractCount": 1,
+        "totalValueEUR": 188076,
+        "ajusteDiretoCount": 1,
+        "ajusteDiretoValueEUR": 188076,
+        "distinctBuyers": 1,
+        "firstYear": 2026,
+        "lastYear": 2026,
+        "duringLinkCount": 1,
+        "duringLinkValueEUR": 188076
+      }
     }
   ],
   "activity": {
-    "perYear": [],
-    "byProcedureType": {},
-    "supplierTop": [],
+    "perYear": [
+      {
+        "year": 2026,
+        "supplier": {
+          "count": 1,
+          "valueEUR": 188076
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
+      }
+    ],
+    "byProcedureType": {
+      "Ajuste Direto Regime Geral": {
+        "count": 1,
+        "valueEUR": 188076
+      }
+    },
+    "supplierTop": [
+      {
+        "id": 15621246,
+        "date": "2026-08-31",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 188076,
+        "otherPartyNif": "506814343",
+        "otherPartyName": "Município de Mação",
+        "object": "Processo n.º 86/2026 – Manutenção das Faixas de Gestão de Combustível (FGC) sob responsabilidade do Município de Mação, incluindo remoção de"
+      }
+    ],
     "buyerTop": [],
     "competitorTop": [],
     "supplierNotShown": {
@@ -43,9 +91,16 @@
       "withAnuncioCount": 0,
       "meanDiscountPct": null
     },
-    "distinctBuyers": 0,
+    "distinctBuyers": 1,
     "distinctSuppliers": 0,
-    "topBuyers": [],
+    "topBuyers": [
+      {
+        "nif": "506814343",
+        "name": "Município de Mação",
+        "count": 1,
+        "valueEUR": 188076
+      }
+    ],
     "topSuppliers": []
   }
 }

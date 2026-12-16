@@ -8,14 +8,14 @@
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 55,
+    "totalContracts": 65,
     "supplierCount": 1,
     "supplierTotalEUR": 49300,
-    "buyerCount": 54,
-    "buyerTotalEUR": 12982766.42
+    "buyerCount": 64,
+    "buyerTotalEUR": 13787444.26
   },
   "politicians": [
     {
@@ -27,6 +27,29 @@
       ],
       "roles": [
         "Secretário da Assembleia Geral"
+      ],
+      "ongoing": true,
+      "exposure": {
+        "contractCount": 1,
+        "totalValueEUR": 49300,
+        "ajusteDiretoCount": 1,
+        "ajusteDiretoValueEUR": 49300,
+        "distinctBuyers": 1,
+        "firstYear": 2017,
+        "lastYear": 2017,
+        "duringLinkCount": 0,
+        "duringLinkValueEUR": 0
+      }
+    },
+    {
+      "holderId": 8423,
+      "name": "Adelino da Silva Cunha",
+      "tier": "C",
+      "kinds": [
+        "activity"
+      ],
+      "roles": [
+        "1 secretário Assembleia Geral"
       ],
       "ongoing": true,
       "exposure": {
@@ -182,8 +205,8 @@
           "valueEUR": 0
         },
         "buyer": {
-          "count": 12,
-          "valueEUR": 4417298.47
+          "count": 10,
+          "valueEUR": 4352640.67
         },
         "competitorCount": 0
       },
@@ -218,8 +241,8 @@
           "valueEUR": 0
         },
         "buyer": {
-          "count": 1,
-          "valueEUR": 348923.86
+          "count": 11,
+          "valueEUR": 1153601.7
         },
         "competitorCount": 0
       }
@@ -248,8 +271,8 @@
         "procedureType": "Concurso limitado por prévia qualificação",
         "valueEUR": 2680251.7,
         "discountPct": 0.0976,
-        "otherPartyNif": "500499675",
-        "otherPartyName": "DACOP-CONSTRUÇÕES E OBRAS PÚBLICAS, S.A",
+        "otherPartyNif": "513531572",
+        "otherPartyName": "Fullprojekts Lda",
         "object": "Empreitada de Alteração e Ampliação de um Edifício destinado a Estrutura Residencial para Pessoas Idosas (ERPI)"
       },
       {
@@ -290,6 +313,7 @@
         "date": "2025-11-20",
         "procedureType": "Concurso limitado por prévia qualificação",
         "valueEUR": 1241991.55,
+        "valueAmendedEUR": 1525814.35,
         "discountPct": 0.08,
         "otherPartyNif": "508165946",
         "otherPartyName": "ENGIMOV CONSTRUÇÕES, SA.",
@@ -316,6 +340,15 @@
         "object": "Empreitada de Remodelação do Lar da Oliveira (resposta social ERPI com capacidade para 40 utentes)"
       },
       {
+        "id": 15485496,
+        "date": "2026-07-31",
+        "procedureType": "Consulta Prévia Simplificada",
+        "valueEUR": 168826.46,
+        "otherPartyNif": "516089862",
+        "otherPartyName": "Pms",
+        "object": "Aquisição de Mobiliário e outros Equipamentos para o Lar da Oliveira (resposta Social ERPI)"
+      },
+      {
         "id": 10703382,
         "date": "2024-05-06",
         "procedureType": "Consulta Prévia",
@@ -323,6 +356,35 @@
         "otherPartyNif": "516308076",
         "otherPartyName": "Reservamais, Lda.",
         "object": "RENOVAÇÃO E AUMENTO DO DESEMPENHO ENERGÁTICO DOS EDIFICIOS DE SERVIÇOS | LANHAS - VILA VERDE"
+      },
+      {
+        "id": 15385354,
+        "date": "2026-06-22",
+        "procedureType": "Consulta Prévia",
+        "valueEUR": 145725.08,
+        "otherPartyNif": "508165946",
+        "otherPartyName": "ENGIMOV, CONSTRUÇÕES, S.A",
+        "object": "Movimentação de Terras e Muros exteriores em Pedra - Casa Mãe  em Lanhas | Vila Verde  & Criação de Nova Sala Berçário - Clube dos Pequenos "
+      },
+      {
+        "id": 15425831,
+        "date": "2026-07-31",
+        "procedureType": "Concurso público",
+        "valueEUR": 145367.79,
+        "discountPct": 0.293,
+        "otherPartyNif": "509504876",
+        "otherPartyName": "Desafio Impar Lda",
+        "object": "Aquisição de Equipamento móvel e informático para o felizMENTElar (resposta social ERPI))"
+      },
+      {
+        "id": 15425833,
+        "date": "2026-07-31",
+        "procedureType": "Concurso público",
+        "valueEUR": 94764.48,
+        "discountPct": 0.3478,
+        "otherPartyNif": "508560152",
+        "otherPartyName": "Bramédica Fisio - Produtos de Saúde, Lda",
+        "object": "Aquisição de Equipamento móvel e informático para a CASA MÃE (resposta social CACI e RAI)"
       },
       {
         "id": 9373169,
@@ -359,6 +421,15 @@
         "otherPartyNif": "514811790",
         "otherPartyName": "FEEL PROJETOS",
         "object": "AQUISIÇÃO PRESTAÇÃO SERVIÇOS DE ELABORAÇÃO DOS PROJETOS DE ARQUITETURA, PROJETOS DE ESPECIALIDADES E PROJETOS DE EXECUÇÃO CONSTRUÇÃO EDIFÍCI"
+      },
+      {
+        "id": 15409359,
+        "date": "2026-07-29",
+        "procedureType": "Consulta Prévia",
+        "valueEUR": 69250.5,
+        "otherPartyNif": "516607839",
+        "otherPartyName": "Doutora Saúde - Produtos de Saúde, Lda",
+        "object": "aquisição de equipamento móvel para Casas da Aldeia"
       },
       {
         "id": 11444662,
@@ -434,6 +505,15 @@
         "object": "Forenecimento e instalação de equipamento hoteleiro (cozinha) e lavandaria"
       },
       {
+        "id": 15889395,
+        "date": "2026-10-27",
+        "procedureType": "Consulta Prévia",
+        "valueEUR": 48600,
+        "otherPartyNif": "505877244",
+        "otherPartyName": "Germacar - Comércio e Reparação Automóvel, Lda",
+        "object": "Aquisição de veiculo ligeiro de passageiros de 9 lugares com transformação para 1 cadeira de rodas elétrico"
+      },
+      {
         "id": 11324840,
         "date": "2025-03-27",
         "procedureType": "Consulta Prévia",
@@ -459,6 +539,15 @@
         "otherPartyNif": "515018848",
         "otherPartyName": "ORIZEC - Gestão, Coordenação e Fiscalização, Unipessoal, Lda.",
         "object": "Aquisição da prestação de serviços de fiscalização e coordenação de segurança e saúde da empreitada para a construção de raiz de edifício de"
+      },
+      {
+        "id": 15888785,
+        "date": "2026-05-20",
+        "procedureType": "Consulta Prévia",
+        "valueEUR": 45934.5,
+        "otherPartyNif": "509515665",
+        "otherPartyName": "Auto Reno Minho Comercio de Automóveis Lda.",
+        "object": "Aquisição veículos ligeiros de passageiros de 9 lugares com transformação para duas cadeiras de rodas"
       },
       {
         "id": 11716965,
@@ -495,6 +584,15 @@
         "object": "AQUISIÇÃO DA PRESTAÇÃO DE SERVIÇOS PARA A EXECUÇÃO DO PROJETO DE ARQUITETURA, PROJETOS DE ESPECIALIDADES E PROJETO DE EXECUÇÃO PARA A REQUAL"
       },
       {
+        "id": 15409338,
+        "date": "2026-07-13",
+        "procedureType": "Consulta Prévia",
+        "valueEUR": 38610.97,
+        "otherPartyNif": "510243452",
+        "otherPartyName": "ECJ - Comércio, Serviços e Consultoria, Lda",
+        "object": "AQUISIÇÃO DE EQUIPAMENTO MÓVEL PARA O CLUBE DOS PEQUENOS"
+      },
+      {
         "id": 10173357,
         "date": "2023-04-18",
         "procedureType": "Consulta Prévia",
@@ -511,24 +609,6 @@
         "otherPartyNif": "502154250",
         "otherPartyName": "Benjamim Araújo Lda.",
         "object": "aquisição de viatura 100% elétrica ligeiro de mercadorias"
-      },
-      {
-        "id": 10424683,
-        "date": "2023-10-27",
-        "procedureType": "Consulta Prévia",
-        "valueEUR": 32328.9,
-        "otherPartyNif": "502154250",
-        "otherPartyName": "Benjamim Araújo Lda.",
-        "object": "aquisição de viatura 100% elétrica ligeiro de mercadorias"
-      },
-      {
-        "id": 10424687,
-        "date": "2023-11-24",
-        "procedureType": "Consulta Prévia",
-        "valueEUR": 32328.9,
-        "otherPartyNif": "500115966",
-        "otherPartyName": "FILINTO MOTA, SUCRS.,S.A.",
-        "object": "CONTRATAÇÃO DE AQUISIÇÃO DE VEÍCULO 100% ELÉTRICO LIGEIRO DE MERCADORIAS"
       },
       {
         "id": 10424687,
@@ -574,6 +654,15 @@
         "otherPartyNif": "500115966",
         "otherPartyName": "FILINTO MOTA, SUCRS.,S.A.",
         "object": "AQUISIÇÃO DE VIATURA 100% ELETRICA LIGEIRA DE MERCADORIAS"
+      },
+      {
+        "id": 15890356,
+        "date": "2026-10-27",
+        "procedureType": "Consulta Prévia",
+        "valueEUR": 27884.72,
+        "otherPartyNif": "505877244",
+        "otherPartyName": "Germacar - Comércio e Reparação Automóvel, Lda",
+        "object": "Aquisição de veiculo ligeiro de passageiro de 5 lugares, 100 % elétrico"
       },
       {
         "id": 11237352,
@@ -630,77 +719,14 @@
         "object": "CONTRATAÇÃO DE FISCALIZAÇÃO DA OBRA E COORDENAÇÃO DE SEGURANÇÇA E SAÚDE DURANTE A EXECUÇÃO DA EMPREITADA DE CONSTRUÇÃO DE EDIFÍCIO DESTINAD "
       },
       {
-        "id": 10173012,
-        "date": "2023-05-03",
-        "procedureType": "Ajuste Direto Regime Geral",
-        "valueEUR": 19700,
-        "otherPartyNif": "510947271",
-        "otherPartyName": "Serralharia Valença Fernandes Lda.",
-        "object": "AQUISIÇÃO DE SERVIÇOS DE SERRALHARIA PARA A QUINTA DO SENHOR - RECONSTRUÇÃO DA RAMADA E CARAMANCHÃO"
-      },
-      {
-        "id": 604945,
-        "date": "2012-02-24",
-        "procedureType": "Ajuste Direto Regime Geral",
-        "valueEUR": 18750,
-        "otherPartyNif": "509081096",
-        "otherPartyName": "Sentidos Suaves, Lda.",
-        "object": "Pretação de serviços de fiscalização da empreitada de Construção de Raiz de um Lar de Idosos e Serviço de Apoio Domiciliário (SADI)."
-      },
-      {
-        "id": 10199293,
-        "date": "2022-07-08",
-        "procedureType": "Ajuste Direto Regime Geral",
-        "valueEUR": 17716,
-        "otherPartyNif": "501835156",
-        "otherPartyName": "Novafrio Industria Comercio e Refrigeração, Lda",
-        "object": "AQUISIÇÃO DO EQUIPAMENTO PARA A LAVANDARIA DO FELIZMENTELAR"
-      },
-      {
-        "id": 10171481,
-        "date": "2023-02-16",
-        "procedureType": "Ajuste Direto Regime Geral",
-        "valueEUR": 13000,
-        "otherPartyNif": "514811790",
-        "otherPartyName": "FE&L lda",
-        "object": "AQUISIÇÃO DA PRESTAÇÃO DE SERVIÇOS PARA A EXECUÇÃO DO PROJETO DE ARQUITETURA, PROJETOS DE ESPECIALIDADES E PROJETO DE EXECUÇÃO PARA A REQUAL"
-      },
-      {
-        "id": 9485840,
-        "date": "2022-09-05",
-        "procedureType": "Ajuste Direto Regime Geral",
-        "valueEUR": 12675.89,
-        "otherPartyNif": "513732837",
-        "otherPartyName": "NovaVerdeIT- Soluções Informáticas, LDA",
-        "object": "Aquisição de equipamento informático para ofeliMENTElar"
-      },
-      {
-        "id": 10171105,
-        "date": "2022-07-25",
-        "procedureType": "Ajuste Direto Regime Geral",
-        "valueEUR": 12648.75,
-        "otherPartyNif": "506143295",
-        "otherPartyName": "Mercatohome - Comércio Têxtil Lda",
-        "object": "AQUISIÇÃO DE FARDAMENTO E VESTUÁRIO DE HOTELARIA PARA A ESTRUTURA FELIZMENTELAR"
-      },
-      {
-        "id": 11065789,
-        "date": "2024-12-04",
-        "procedureType": "Ajuste Direto Regime Geral",
-        "valueEUR": 11000,
-        "valueAmendedEUR": 11000,
-        "otherPartyNif": "504220950",
-        "otherPartyName": "Serração s. vicente",
-        "object": "FORNECIMENTO E EXECUÇÃO DE ESPIGUEIRO"
-      },
-      {
-        "id": 1109374,
-        "date": "2014-06-30",
-        "procedureType": "Ajuste Direto Regime Geral",
-        "valueEUR": 10500,
-        "otherPartyNif": "509357350",
-        "otherPartyName": "Agilfrio - Equipamento para hotelaria e climatização, Lda.",
-        "object": "Fornecimento máquina lavar roupa de alta centrifugação"
+        "id": 15425834,
+        "date": "2026-07-31",
+        "procedureType": "Concurso público",
+        "valueEUR": 19713.34,
+        "discountPct": 0.8643,
+        "otherPartyNif": "505984822",
+        "otherPartyName": "João A.V.Pimenta Lda - Divitec",
+        "object": "Aquisição de Equipamento móvel e informático para a CASA MÃE (resposta social CACI e RAI)"
       }
     ],
     "competitorTop": [],
@@ -709,8 +735,8 @@
       "valueEUR": 0
     },
     "buyerNotShown": {
-      "count": 5,
-      "valueEUR": 42033
+      "count": 13,
+      "valueEUR": 158023.64
     },
     "amendments": {
       "amendedContractCount": 0,
@@ -721,7 +747,7 @@
       "meanDiscountPct": null
     },
     "distinctBuyers": 1,
-    "distinctSuppliers": 29,
+    "distinctSuppliers": 35,
     "topBuyers": [
       {
         "nif": "506797627",
@@ -734,8 +760,8 @@
       {
         "nif": "508165946",
         "name": "ENGIMOV CONSTRUÇÕES, SA.",
-        "count": 4,
-        "valueEUR": 5749900.65
+        "count": 5,
+        "valueEUR": 5895625.73
       },
       {
         "nif": "500499675",
@@ -768,6 +794,12 @@
         "valueEUR": 848000
       },
       {
+        "nif": "509504876",
+        "name": "Desafio Impar Lda",
+        "count": 4,
+        "valueEUR": 275451.05
+      },
+      {
         "nif": "514811790",
         "name": "FEEL PROJETOS",
         "count": 4,
@@ -780,16 +812,10 @@
         "valueEUR": 174650
       },
       {
-        "nif": "502154250",
-        "name": "Benjamim Araújo Lda.",
-        "count": 5,
-        "valueEUR": 157728.64
-      },
-      {
-        "nif": "516308076",
-        "name": "Reservamais, Lda.",
-        "count": 2,
-        "valueEUR": 157275
+        "nif": "516089862",
+        "name": "Pms",
+        "count": 1,
+        "valueEUR": 168826.46
       }
     ]
   }

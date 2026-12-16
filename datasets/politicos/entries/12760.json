@@ -1,0 +1,127 @@
+{
+  "schemaVersion": 1,
+  "holderId": 12760,
+  "name": "João Pedro Lobo Espalha",
+  "nif": null,
+  "oppositionKeys": [],
+  "declarations": [
+    {
+      "declarationId": 15141,
+      "natureType": 4,
+      "natureTypeLabel": "Cessação",
+      "year": 2026,
+      "startDate": "2021-10-16T10:22:00.000Z",
+      "endDate": "2025-11-02T11:22:00.000Z",
+      "entity": "Junta de Freguesia de Pinhal Novo",
+      "board": "Junta de Freguesia",
+      "role": "Vogal",
+      "deliveryDate": "2026-11-13T12:33:01.957Z"
+    }
+  ],
+  "mostRecentDeclarationId": 15141,
+  "content": [
+    {
+      "declarationId": 15141,
+      "fields": [
+        {
+          "uuid": "d34723dc-dc8f-4515-abc3-eb2a16d58ed1",
+          "label": "Outro Titular",
+          "type": "Text",
+          "value": "João Pedro Lobo Espalha"
+        },
+        {
+          "uuid": "b8de313d-cc0d-445d-b211-368794d7a2df",
+          "label": "Exercício de funções em regime de exclusividade",
+          "type": "RadioBtn",
+          "value": "1"
+        },
+        {
+          "uuid": "54854c64-5845-40bb-a536-8c03da55420a",
+          "label": "Sexo",
+          "type": "RadioBtn",
+          "value": "M"
+        },
+        {
+          "uuid": "a5bf96eb-8af0-4c05-bb76-a15f57f8490d",
+          "label": "Naturalidade",
+          "type": "Text",
+          "value": "PINHAL NOVO"
+        },
+        {
+          "uuid": "25fa81a1-70d2-4fca-8292-4717ba2e8cdb",
+          "label": "Data nascimento",
+          "type": "DatePicker",
+          "value": "1995-07-31T00:00:00"
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826211",
+          "label": "Estado Civil",
+          "type": "Multiselect",
+          "value": 1
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826212",
+          "label": "Regime de Bens",
+          "type": "Multiselect",
+          "value": 0
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826213",
+          "label": "Nome do cônjuge ou unido/a de facto",
+          "type": "Text",
+          "value": "Maria Beatriz Rebelo Garcia Lobo Espalha"
+        },
+        {
+          "uuid": "2b75bfd8-392e-49d7-866f-1353a5e765c3",
+          "label": "Concelho",
+          "type": "Text",
+          "value": "PALMELA"
+        }
+      ],
+      "lists": [
+        {
+          "templateUuid": "62fb0107-a68d-4ba2-822b-bc8adc54369b",
+          "rowIndex": 0,
+          "cells": {
+            "col1": "Compensação por encargos",
+            "col2": "Junta de Freguesia de Pinhal Novo",
+            "col3": "Autarquia Local",
+            "col4": "Financeira/Pecuniária",
+            "col5": "2021-10-16T11:04:00Z",
+            "col6": "506916880",
+            "col7": "2025-02-06T12:04:00Z",
+            "col8": null,
+            "col9": null
+          }
+        },
+        {
+          "templateUuid": "b1f8c095-fe0c-4bb3-b493-902dc0c31232",
+          "rowIndex": 0,
+          "cells": {
+            "col1": "OIL Poceirão/Marateca PRR-CD",
+            "col2": "Câmara Municipal de Palmela",
+            "col3": "Autarquia Local",
+            "col4": "Palmela",
+            "col5": "2023-07-04T11:06:00Z",
+            "col6": "506187543",
+            "col7": "2025-02-06T12:07:00Z",
+            "col8": "false"
+          }
+        }
+      ],
+      "hiddenByReason": {
+        "0": 200,
+        "1": 106,
+        "4": 10,
+        "5": 1,
+        "6": 1
+      }
+    }
+  ],
+  "provenance": {
+    "sourceId": "entidade_transparencia",
+    "sourceUrl": "https://entidadetransparencia.pt/titularidades/holder-12760/declaracoes",
+    "fetchedAt": "2026-12-16T15:58:27.854Z",
+    "extractorVersion": "ept-declarations@0.2.0"
+  }
+}

@@ -7,12 +7,12 @@
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 21,
-    "supplierCount": 21,
-    "supplierTotalEUR": 359394.55,
+    "totalContracts": 24,
+    "supplierCount": 24,
+    "supplierTotalEUR": 447768.55,
     "buyerCount": 0,
     "buyerTotalEUR": 0
   },
@@ -27,15 +27,15 @@
       "roles": [],
       "ongoing": true,
       "exposure": {
-        "contractCount": 21,
-        "totalValueEUR": 359394.55,
-        "ajusteDiretoCount": 12,
-        "ajusteDiretoValueEUR": 164565.5,
-        "distinctBuyers": 12,
+        "contractCount": 24,
+        "totalValueEUR": 447768.55,
+        "ajusteDiretoCount": 14,
+        "ajusteDiretoValueEUR": 243944.5,
+        "distinctBuyers": 14,
         "firstYear": 2017,
-        "lastYear": 2025,
-        "duringLinkCount": 21,
-        "duringLinkValueEUR": 359394.55
+        "lastYear": 2026,
+        "duringLinkCount": 24,
+        "duringLinkValueEUR": 447768.55
       }
     }
   ],
@@ -148,26 +148,51 @@
           "valueEUR": 0
         },
         "competitorCount": 4
+      },
+      {
+        "year": 2026,
+        "supplier": {
+          "count": 3,
+          "valueEUR": 88374
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 1
       }
     ],
     "byProcedureType": {
+      "Ajuste Direto Regime Geral": {
+        "count": 14,
+        "valueEUR": 243944.5
+      },
       "Consulta Prévia": {
         "count": 9,
         "valueEUR": 194829.05
       },
-      "Ajuste Direto Regime Geral": {
-        "count": 12,
-        "valueEUR": 164565.5
+      "Concurso público": {
+        "count": 1,
+        "valueEUR": 8995
       }
     },
     "supplierTop": [
+      {
+        "id": 15971596,
+        "date": "2026-11-16",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 49448,
+        "otherPartyNif": "506816184",
+        "otherPartyName": "Município de Almodôvar",
+        "object": "Aquisição da Sinalização da Rota dos Saberes e Sabores do Medronho"
+      },
       {
         "id": 10228141,
         "date": "2023-09-06",
         "procedureType": "Consulta Prévia",
         "valueEUR": 36678,
         "otherPartyNif": "506811662",
-        "otherPartyName": "Município de Sabugal",
+        "otherPartyName": "Município do Sabugal",
         "object": "AQUISIÇÃO DE BENS E SERVIÇOS PARA IMPLEMENTAÇÃO ESTRATÉGIA INTEGRADA DE MELHORIA DAS CONDIÇÕES DE VISITA DA RESERVA NATURAL DA SERRA DA MALC"
       },
       {
@@ -178,6 +203,15 @@
         "otherPartyNif": "506901173",
         "otherPartyName": "Município de Braga",
         "object": "CPR/129/23/DCP - Aquisição de Serviços no Âmbito do Património Ambiental"
+      },
+      {
+        "id": 15757633,
+        "date": "2026-10-09",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 29931,
+        "otherPartyNif": "507330536",
+        "otherPartyName": "Freguesia de Palmeira",
+        "object": "Empreitada de instalação de Percursos Pedestres – Palmeira e Santo Estêvão/Rio Cávado"
       },
       {
         "id": 11540928,
@@ -203,7 +237,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 26949.05,
         "otherPartyNif": "501073655",
-        "otherPartyName": "Município do Marco de Canaveses",
+        "otherPartyName": "Município de Marco de Canaveses",
         "object": "FORNECIMENTO E COLOCAÇÃO DE SINALÉTICA – GRANDE ROTA DO MARCO DE CANAVESES"
       },
       {
@@ -221,7 +255,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 23750,
         "otherPartyNif": "510839118",
-        "otherPartyName": "União das Freguesias de  Real, Dume e Semelhe",
+        "otherPartyName": "União das Freguesias de Real, Dume e Semelhe",
         "object": "Criação de dois percursos pedestres na União de Freguesias de Real, Dume e Semelhe"
       },
       {
@@ -286,6 +320,16 @@
         "otherPartyNif": "507007239",
         "otherPartyName": "Freguesia de Tadim",
         "object": "Aquisição de bens e serviços destinados à implementação do Projeto “Trilho da Castro das Caldas” e Variante (“Trilho das Candeias”)"
+      },
+      {
+        "id": 15539169,
+        "date": "2026-07-29",
+        "procedureType": "Concurso público",
+        "valueEUR": 8995,
+        "discountPct": 0.9227,
+        "otherPartyNif": "502098139",
+        "otherPartyName": "Município de Loulé",
+        "object": "Contratação de serviços para definição e implementação de percursos pedestres e para fornecimento contínuo de sinalética e equipamentos de a"
       },
       {
         "id": 7732319,
@@ -354,6 +398,16 @@
     "buyerTop": [],
     "competitorTop": [
       {
+        "id": 15790852,
+        "date": "2026-10-14",
+        "procedureType": "Concurso público",
+        "valueEUR": 99902.38,
+        "discountPct": 0.1269,
+        "otherPartyNif": "506829197",
+        "otherPartyName": "Município de Vila Nova de Foz Côa",
+        "object": "12/26 - Construção de Rede de Percursos Pedestres"
+      },
+      {
         "id": 9954575,
         "date": "2023-05-02",
         "procedureType": "Concurso público",
@@ -387,7 +441,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 21977,
         "otherPartyNif": "506064433",
-        "otherPartyName": "GAIURB - Urbanismo e Habitação, E. E. M.",
+        "otherPartyName": "Gaiurb - Urbanismo e Habitação, EM",
         "object": "Aquisição de serviços de consultoria e de recolha de dados de monitorização relativos à utilização das infraestruturas e mobiliário urbano n"
       },
       {
@@ -406,7 +460,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 20000.01,
         "otherPartyNif": "501067191",
-        "otherPartyName": "Município de Tavira",
+        "otherPartyName": "Municipio de Tavira",
         "object": "Aquisição e implementação de sinalética para percursos pedestres"
       },
       {
@@ -460,10 +514,19 @@
       "amendmentDeltaEUR": 0
     },
     "discounts": {
-      "withAnuncioCount": 0,
-      "meanDiscountPct": null
+      "withAnuncioCount": 1,
+      "meanDiscountPct": 0.9227,
+      "histogram": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ]
     },
-    "distinctBuyers": 12,
+    "distinctBuyers": 14,
     "distinctSuppliers": 0,
     "topBuyers": [
       {
@@ -473,8 +536,14 @@
         "valueEUR": 144957
       },
       {
+        "nif": "506816184",
+        "name": "Município de Almodôvar",
+        "count": 2,
+        "valueEUR": 54428
+      },
+      {
         "nif": "506811662",
-        "name": "Município de Sabugal",
+        "name": "Município do Sabugal",
         "count": 1,
         "valueEUR": 36678
       },
@@ -485,6 +554,12 @@
         "valueEUR": 32636.05
       },
       {
+        "nif": "507330536",
+        "name": "Freguesia de Palmeira",
+        "count": 1,
+        "valueEUR": 29931
+      },
+      {
         "nif": "510836569",
         "name": "União das Freguesias de Escudeiros e Penso (Santo Estevão e São Vicente)",
         "count": 1,
@@ -492,7 +567,7 @@
       },
       {
         "nif": "510839118",
-        "name": "União das Freguesias de  Real, Dume e Semelhe",
+        "name": "União das Freguesias de Real, Dume e Semelhe",
         "count": 1,
         "valueEUR": 23750
       },
@@ -513,18 +588,6 @@
         "name": "União das Freguesias de Merelim (São Paio), Panoias e Parada de Tibães",
         "count": 1,
         "valueEUR": 16344
-      },
-      {
-        "nif": "506632920",
-        "name": "Município da Póvoa de Lanhoso",
-        "count": 1,
-        "valueEUR": 12525
-      },
-      {
-        "nif": "507007239",
-        "name": "Freguesia de Tadim",
-        "count": 1,
-        "valueEUR": 11801
       }
     ],
     "topSuppliers": []

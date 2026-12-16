@@ -2,9 +2,21 @@
   "schemaVersion": 1,
   "holderId": 5151,
   "name": "André Alexandre Pinotes Batista",
-  "nif": "218098685",
+  "nif": null,
   "oppositionKeys": [],
   "declarations": [
+    {
+      "declarationId": 15092,
+      "natureType": 2,
+      "natureTypeLabel": "Substituição",
+      "year": 2026,
+      "startDate": "2024-03-26T00:00:00.000Z",
+      "endDate": null,
+      "entity": "Assembleia da República",
+      "board": "Assembleia da República",
+      "role": "Deputado",
+      "deliveryDate": "2026-11-04T17:42:44.377Z"
+    },
     {
       "declarationId": 6752,
       "natureType": 16,
@@ -54,8 +66,127 @@
       "deliveryDate": "2024-05-23T16:14:31.840Z"
     }
   ],
-  "mostRecentDeclarationId": 6752,
+  "mostRecentDeclarationId": 15092,
   "content": [
+    {
+      "declarationId": 15092,
+      "fields": [
+        {
+          "uuid": "b8de313d-cc0d-445d-b211-368794d7a2df",
+          "label": "Exercício de funções em regime de exclusividade",
+          "type": "RadioBtn",
+          "value": "0"
+        },
+        {
+          "uuid": "54854c64-5845-40bb-a536-8c03da55420a",
+          "label": "Sexo",
+          "type": "RadioBtn",
+          "value": "M"
+        },
+        {
+          "uuid": "a5bf96eb-8af0-4c05-bb76-a15f57f8490d",
+          "label": "Naturalidade",
+          "type": "Text",
+          "value": "Portuguesa"
+        },
+        {
+          "uuid": "25fa81a1-70d2-4fca-8292-4717ba2e8cdb",
+          "label": "Data nascimento",
+          "type": "DatePicker",
+          "value": "1984-04-13T00:00:00"
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826211",
+          "label": "Estado Civil",
+          "type": "Multiselect",
+          "value": 2
+        },
+        {
+          "uuid": "2b75bfd8-392e-49d7-866f-1353a5e765c3",
+          "label": "Concelho",
+          "type": "Text",
+          "value": "Barreiro"
+        }
+      ],
+      "lists": [
+        {
+          "templateUuid": "70fdd906-58d5-4682-967d-90ae90805436",
+          "rowIndex": 0,
+          "cells": {
+            "col4": 1,
+            "col17": null,
+            "col18": null,
+            "col19": null
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 0,
+          "cells": {
+            "col1": "Presidente",
+            "col2": "Assembleia Municipal do Barreiro",
+            "col3": "Órgão de Sobarania",
+            "col4": "Barreiro",
+            "col5": "0",
+            "col6": "2017-09-30T23:00:00Z",
+            "col7": null,
+            "col8": "false",
+            "col9": "506673626"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 1,
+          "cells": {
+            "col1": "Comentador CMTV",
+            "col2": "Medialivre, SA",
+            "col3": "Media",
+            "col4": "Rua Luciana Stegagno, nº3 1549-023",
+            "col5": "1",
+            "col6": "2018-09-30T23:00:00Z",
+            "col7": null,
+            "col8": "false",
+            "col9": "502801034"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 2,
+          "cells": {
+            "col1": "Articulista Medialivre",
+            "col2": "Medialivre, SA",
+            "col3": "Imprensa Escrita",
+            "col4": "Rua Luciana Stegagno nº3 1549-023 Lisboa",
+            "col5": "1",
+            "col6": "2024-01-01T15:56:00Z",
+            "col7": null,
+            "col8": "false",
+            "col9": "502801034"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 3,
+          "cells": {
+            "col1": "Sócio-Gerente",
+            "col2": "Subvoga Consulting and Marketing",
+            "col3": "Sociedade de consultoria estratégica em comunicação",
+            "col4": "Barreiro",
+            "col5": "1",
+            "col6": "2026-10-23T16:26:00Z",
+            "col7": null,
+            "col8": null,
+            "col9": "519712390"
+          }
+        }
+      ],
+      "hiddenByReason": {
+        "0": 209,
+        "1": 91,
+        "4": 10,
+        "5": 1
+      }
+    },
     {
       "declarationId": 6752,
       "fields": [
@@ -526,7 +657,7 @@
   "provenance": {
     "sourceId": "entidade_transparencia",
     "sourceUrl": "https://entidadetransparencia.pt/titularidades/holder-5151/declaracoes",
-    "fetchedAt": "2026-04-22T16:12:54.948Z",
+    "fetchedAt": "2026-12-16T15:47:22.246Z",
     "extractorVersion": "ept-declarations@0.2.0"
   }
 }

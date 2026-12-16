@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
   "nif": "500379327",
-  "canonicalName": "Valor Horizontal - Sociedade Imobiliária, S.A.",
+  "canonicalName": "Papelaria Americana, SA",
   "declaredNames": [
     "Assembleia da República"
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 67,
-    "supplierCount": 67,
-    "supplierTotalEUR": 938149.84,
+    "totalContracts": 68,
+    "supplierCount": 68,
+    "supplierTotalEUR": 941687.28,
     "buyerCount": 0,
     "buyerTotalEUR": 0
   },
@@ -30,13 +30,13 @@
       ],
       "ongoing": false,
       "exposure": {
-        "contractCount": 5,
-        "totalValueEUR": 5123.41,
+        "contractCount": 6,
+        "totalValueEUR": 8660.85,
         "ajusteDiretoCount": 4,
         "ajusteDiretoValueEUR": 4093.83,
-        "distinctBuyers": 4,
+        "distinctBuyers": 5,
         "firstYear": 2012,
-        "lastYear": 2015,
+        "lastYear": 2026,
         "duringLinkCount": 0,
         "duringLinkValueEUR": 0
       }
@@ -53,13 +53,13 @@
       ],
       "ongoing": false,
       "exposure": {
-        "contractCount": 5,
-        "totalValueEUR": 5123.41,
+        "contractCount": 6,
+        "totalValueEUR": 8660.85,
         "ajusteDiretoCount": 4,
         "ajusteDiretoValueEUR": 4093.83,
-        "distinctBuyers": 4,
+        "distinctBuyers": 5,
         "firstYear": 2012,
-        "lastYear": 2015,
+        "lastYear": 2026,
         "duringLinkCount": 0,
         "duringLinkValueEUR": 0
       }
@@ -76,15 +76,15 @@
       ],
       "ongoing": true,
       "exposure": {
-        "contractCount": 5,
-        "totalValueEUR": 5123.41,
+        "contractCount": 6,
+        "totalValueEUR": 8660.85,
         "ajusteDiretoCount": 4,
         "ajusteDiretoValueEUR": 4093.83,
-        "distinctBuyers": 4,
+        "distinctBuyers": 5,
         "firstYear": 2012,
-        "lastYear": 2015,
-        "duringLinkCount": 0,
-        "duringLinkValueEUR": 0
+        "lastYear": 2026,
+        "duringLinkCount": 1,
+        "duringLinkValueEUR": 3537.44
       }
     },
     {
@@ -99,13 +99,13 @@
       ],
       "ongoing": false,
       "exposure": {
-        "contractCount": 5,
-        "totalValueEUR": 5123.41,
+        "contractCount": 6,
+        "totalValueEUR": 8660.85,
         "ajusteDiretoCount": 4,
         "ajusteDiretoValueEUR": 4093.83,
-        "distinctBuyers": 4,
+        "distinctBuyers": 5,
         "firstYear": 2012,
-        "lastYear": 2015,
+        "lastYear": 2026,
         "duringLinkCount": 0,
         "duringLinkValueEUR": 0
       }
@@ -122,13 +122,13 @@
       ],
       "ongoing": false,
       "exposure": {
-        "contractCount": 5,
-        "totalValueEUR": 5123.41,
+        "contractCount": 6,
+        "totalValueEUR": 8660.85,
         "ajusteDiretoCount": 4,
         "ajusteDiretoValueEUR": 4093.83,
-        "distinctBuyers": 4,
+        "distinctBuyers": 5,
         "firstYear": 2012,
-        "lastYear": 2015,
+        "lastYear": 2026,
         "duringLinkCount": 0,
         "duringLinkValueEUR": 0
       }
@@ -171,6 +171,18 @@
           "valueEUR": 0
         },
         "competitorCount": 0
+      },
+      {
+        "year": 2026,
+        "supplier": {
+          "count": 1,
+          "valueEUR": 3537.44
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
       }
     ],
     "byProcedureType": {
@@ -178,12 +190,25 @@
         "count": 4,
         "valueEUR": 4093.83
       },
+      "Consulta Prévia": {
+        "count": 1,
+        "valueEUR": 3537.44
+      },
       "Concurso público": {
         "count": 1,
         "valueEUR": 1029.58
       }
     },
     "supplierTop": [
+      {
+        "id": 15547022,
+        "date": "2026-08-24",
+        "procedureType": "Consulta Prévia",
+        "valueEUR": 3537.44,
+        "otherPartyNif": "506361608",
+        "otherPartyName": "Unidade Local de Saúde do Médio Tejo, EPE",
+        "object": "Aquisição de Material Diverso de Consumo Hoteleiro"
+      },
       {
         "id": 646458,
         "date": "2012-12-28",
@@ -209,7 +234,7 @@
         "valueEUR": 1029.58,
         "discountPct": 0.9933,
         "otherPartyNif": "501390642",
-        "otherPartyName": "Casa Pia de Lisboa, I. P.",
+        "otherPartyName": "Casa Pia de Lisboa, IP",
         "object": "Aquisição de Livros, Manuais Escolares, Dicionários e Prontuários para os diversos CED da CPL,I.P., para o ano letivo 2014/2015"
       },
       {
@@ -218,7 +243,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 202.8,
         "otherPartyNif": "503122165",
-        "otherPartyName": "Administração Regional de Saúde do Centro, I. P.",
+        "otherPartyName": "Administração Regional de Saúde do Centro, IP",
         "object": "Material de economato"
       },
       {
@@ -239,7 +264,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 3000,
         "otherPartyNif": "505656000",
-        "otherPartyName": "Município de Rio Maior",
+        "otherPartyName": "Municipio de Rio Maior",
         "object": "Fornecimento de papel para fotocópia, durante o ano de 2012"
       },
       {
@@ -248,7 +273,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 2300,
         "otherPartyNif": "505656000",
-        "otherPartyName": "Município de Rio Maior",
+        "otherPartyName": "Municipio de Rio Maior",
         "object": "Fornecimento de consumos de secretaria, durante o ano de 2012"
       }
     ],
@@ -277,7 +302,7 @@
         1
       ]
     },
-    "distinctBuyers": 4,
+    "distinctBuyers": 5,
     "distinctSuppliers": 0,
     "topBuyers": [
       {
@@ -287,14 +312,20 @@
         "valueEUR": 3799.41
       },
       {
+        "nif": "506361608",
+        "name": "Unidade Local de Saúde do Médio Tejo, EPE",
+        "count": 1,
+        "valueEUR": 3537.44
+      },
+      {
         "nif": "501390642",
-        "name": "Casa Pia de Lisboa, I. P.",
+        "name": "Casa Pia de Lisboa, IP",
         "count": 1,
         "valueEUR": 1029.58
       },
       {
         "nif": "503122165",
-        "name": "Administração Regional de Saúde do Centro, I. P.",
+        "name": "Administração Regional de Saúde do Centro, IP",
         "count": 1,
         "valueEUR": 202.8
       },

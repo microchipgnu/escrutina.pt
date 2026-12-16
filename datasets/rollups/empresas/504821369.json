@@ -7,14 +7,14 @@
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 146,
-    "supplierCount": 2,
-    "supplierTotalEUR": 135000,
-    "buyerCount": 144,
-    "buyerTotalEUR": 3195723.16
+    "totalContracts": 152,
+    "supplierCount": 4,
+    "supplierTotalEUR": 330000,
+    "buyerCount": 148,
+    "buyerTotalEUR": 3278723.16
   },
   "politicians": [
     {
@@ -29,15 +29,15 @@
       ],
       "ongoing": true,
       "exposure": {
-        "contractCount": 2,
-        "totalValueEUR": 135000,
+        "contractCount": 4,
+        "totalValueEUR": 330000,
         "ajusteDiretoCount": 0,
         "ajusteDiretoValueEUR": 0,
         "distinctBuyers": 1,
         "firstYear": 2025,
         "lastYear": 2026,
-        "duringLinkCount": 1,
-        "duringLinkValueEUR": 45000
+        "duringLinkCount": 2,
+        "duringLinkValueEUR": 120000
       }
     }
   ],
@@ -202,8 +202,8 @@
       {
         "year": 2025,
         "supplier": {
-          "count": 1,
-          "valueEUR": 90000
+          "count": 2,
+          "valueEUR": 210000
         },
         "buyer": {
           "count": 4,
@@ -214,31 +214,49 @@
       {
         "year": 2026,
         "supplier": {
-          "count": 1,
-          "valueEUR": 45000
+          "count": 2,
+          "valueEUR": 120000
         },
         "buyer": {
-          "count": 0,
-          "valueEUR": 0
+          "count": 4,
+          "valueEUR": 83000
         },
         "competitorCount": 0
       }
     ],
     "byProcedureType": {
       "Contratação excluída II": {
-        "count": 2,
-        "valueEUR": 135000
+        "count": 4,
+        "valueEUR": 330000
       }
     },
     "supplierTop": [
+      {
+        "id": 16000171,
+        "date": "2025-06-12",
+        "procedureType": "Contratação excluída II",
+        "valueEUR": 120000,
+        "otherPartyNif": "505170876",
+        "otherPartyName": "MUNICIPIO DE LAGOS",
+        "object": "Pagamento de Quotas 2025 às Terras do Infante – Associação de Municípios"
+      },
       {
         "id": 11552705,
         "date": "2025-02-06",
         "procedureType": "Contratação excluída II",
         "valueEUR": 90000,
         "otherPartyNif": "505170876",
-        "otherPartyName": "Município de Lagos",
+        "otherPartyName": "MUNICIPIO DE LAGOS",
         "object": "Quotas 2025 - Terras do Infante Associação de Municípios"
+      },
+      {
+        "id": 15664799,
+        "date": "2026-03-20",
+        "procedureType": "Contratação excluída II",
+        "valueEUR": 75000,
+        "otherPartyNif": "505170876",
+        "otherPartyName": "MUNICIPIO DE LAGOS",
+        "object": "Pagamento de quotas às Terras do Infante - Associação de Munícipes para o ano 2026"
       },
       {
         "id": 14365177,
@@ -246,7 +264,7 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 45000,
         "otherPartyNif": "505170876",
-        "otherPartyName": "Município de Lagos",
+        "otherPartyName": "MUNICIPIO DE LAGOS",
         "object": "Quotas 2026 - Terras do Infante - Associação de Municípios"
       }
     ],
@@ -423,6 +441,13 @@
         "object": "Aquisição de serviços de reparação da máquina florestal GALOTRAX 200."
       },
       {
+        "id": 15796571,
+        "date": "2026-09-04",
+        "procedureType": "Consulta Prévia",
+        "valueEUR": 35000,
+        "object": "Aquisição de serviços continuados de Máquinas em prontidão operacional e intervenção em incêndios rurais"
+      },
+      {
         "id": 9922720,
         "date": "2023-04-10",
         "procedureType": "Consulta Prévia",
@@ -592,6 +617,15 @@
         "object": "Fornecimento de equipamentos de proteção individual e de comunicação para equipas de sapadores florestais"
       },
       {
+        "id": 15795948,
+        "date": "2026-09-07",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 18000,
+        "otherPartyNif": "501390324",
+        "otherPartyName": "Extincêndios - Equipamentos de proteção e Segurança,SA",
+        "object": "Fornecimento continuado de equipamentos de proteção individual para sapadores florestais"
+      },
+      {
         "id": 9866427,
         "date": "2023-01-16",
         "procedureType": "Ajuste Direto Regime Geral",
@@ -626,6 +660,22 @@
         "otherPartyNif": "506389618",
         "otherPartyName": "António Fortunato & Leiria Duarte S.R.O.C., Lda",
         "object": "Auditoria externa para certificação legal das contas"
+      },
+      {
+        "id": 15795858,
+        "date": "2026-09-01",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 15000,
+        "object": "Aquisição de serviços continuados para reparação e manutenção de tratores agrícolas"
+      },
+      {
+        "id": 15796678,
+        "date": "2026-10-09",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 15000,
+        "otherPartyNif": "506389618",
+        "otherPartyName": "ANTÓNIO FORTUNATO & ASSOCIADOS ? SROC, LDA",
+        "object": "Aquisição de serviços de auditoria externa das contas"
       },
       {
         "id": 4823539,
@@ -663,40 +713,6 @@
         "otherPartyNif": "504526146",
         "otherPartyName": "DIRECT HIT - PRESTAÇÃO DE SERVIÇOS A EMPRESAS UNIPESSOAL, LDA",
         "object": "Aquisição de serviços de Encarregado da Proteção de Dados e Responsável de Acesso à Informação"
-      },
-      {
-        "id": 5266814,
-        "date": "2019-02-11",
-        "procedureType": "Ajuste Direto Regime Geral",
-        "valueEUR": 12999.84,
-        "otherPartyNif": "506389618",
-        "otherPartyName": "Fortunato & Rafael - Sociedade de Revisores Oficiais de Contas, Lda",
-        "object": "Aquisição de serviços para Auditoria Externa e Verificação (Certificação Legal e parecer) das Contas da Terra do Infante - Associação de Mun"
-      },
-      {
-        "id": 2110683,
-        "date": "2015-09-23",
-        "procedureType": "Ajuste Direto Regime Geral",
-        "valueEUR": 12535,
-        "otherPartyNif": "502673400",
-        "otherPartyName": "Geoterra - Estudos e Serviços Integrados, Lda",
-        "object": "Aquisição de serviços para revisão do Plano Municipal de Defesa da Floresta contra Incêndios dos Concelhos de Aljezur, Lagos e Vila do Bispo"
-      },
-      {
-        "id": 10273529,
-        "date": "2023-09-21",
-        "procedureType": "Consulta Prévia",
-        "valueEUR": 12513.88,
-        "otherPartyNif": "503454109",
-        "otherPartyName": "Ageas Seguros",
-        "object": "Aquisição de apólices de seguros de trabalho e de automóveis"
-      },
-      {
-        "id": 9867263,
-        "date": "2022-09-06",
-        "procedureType": "Ajuste Direto Regime Geral",
-        "valueEUR": 12269.5,
-        "object": "Fornecimento de Baldozer e resguardo para substituição sobre o trator New Holland TK 4060 (Lagos)"
       }
     ],
     "competitorTop": [],
@@ -705,8 +721,8 @@
       "valueEUR": 0
     },
     "buyerNotShown": {
-      "count": 71,
-      "valueEUR": 259859.89
+      "count": 75,
+      "valueEUR": 310178.11
     },
     "amendments": {
       "amendedContractCount": 0,
@@ -721,9 +737,9 @@
     "topBuyers": [
       {
         "nif": "505170876",
-        "name": "Município de Lagos",
-        "count": 2,
-        "valueEUR": 135000
+        "name": "MUNICIPIO DE LAGOS",
+        "count": 4,
+        "valueEUR": 330000
       }
     ],
     "topSuppliers": [
@@ -776,16 +792,16 @@
         "valueEUR": 83056.07
       },
       {
+        "nif": "501390324",
+        "name": "Extincêndios, SA",
+        "count": 5,
+        "valueEUR": 77703.9
+      },
+      {
         "nif": "508720460",
         "name": "Normas Verdes - Exploração Florestal Unipessoal, Lda",
         "count": 2,
         "valueEUR": 68850
-      },
-      {
-        "nif": "505955342",
-        "name": "Caetano Auto, S.A",
-        "count": 3,
-        "valueEUR": 65298.04
       }
     ]
   }

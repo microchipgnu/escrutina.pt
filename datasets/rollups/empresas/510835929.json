@@ -7,14 +7,14 @@
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 46,
-    "supplierCount": 0,
-    "supplierTotalEUR": 0,
-    "buyerCount": 46,
-    "buyerTotalEUR": 666192.82
+    "totalContracts": 106,
+    "supplierCount": 2,
+    "supplierTotalEUR": 10500,
+    "buyerCount": 104,
+    "buyerTotalEUR": 1380082.64
   },
   "politicians": [
     {
@@ -28,7 +28,17 @@
         "Membro Assembleia de Freguesia"
       ],
       "ongoing": true,
-      "exposure": null
+      "exposure": {
+        "contractCount": 2,
+        "totalValueEUR": 10500,
+        "ajusteDiretoCount": 0,
+        "ajusteDiretoValueEUR": 0,
+        "distinctBuyers": 1,
+        "firstYear": 2025,
+        "lastYear": 2026,
+        "duringLinkCount": 1,
+        "duringLinkValueEUR": 5500
+      }
     }
   ],
   "activity": {
@@ -148,8 +158,8 @@
           "valueEUR": 0
         },
         "buyer": {
-          "count": 3,
-          "valueEUR": 50400
+          "count": 4,
+          "valueEUR": 58800
         },
         "competitorCount": 0
       },
@@ -164,10 +174,70 @@
           "valueEUR": 289642.82
         },
         "competitorCount": 0
+      },
+      {
+        "year": 2024,
+        "supplier": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "buyer": {
+          "count": 16,
+          "valueEUR": 180603.67
+        },
+        "competitorCount": 0
+      },
+      {
+        "year": 2025,
+        "supplier": {
+          "count": 1,
+          "valueEUR": 5000
+        },
+        "buyer": {
+          "count": 17,
+          "valueEUR": 228799.69
+        },
+        "competitorCount": 0
+      },
+      {
+        "year": 2026,
+        "supplier": {
+          "count": 1,
+          "valueEUR": 5500
+        },
+        "buyer": {
+          "count": 24,
+          "valueEUR": 296086.46
+        },
+        "competitorCount": 6
       }
     ],
-    "byProcedureType": {},
-    "supplierTop": [],
+    "byProcedureType": {
+      "Contratação excluída II": {
+        "count": 2,
+        "valueEUR": 10500
+      }
+    },
+    "supplierTop": [
+      {
+        "id": 15458687,
+        "date": "2026-07-14",
+        "procedureType": "Contratação excluída II",
+        "valueEUR": 5500,
+        "otherPartyNif": "507718640",
+        "otherPartyName": "Ágora - Cultura e Desporto do Porto, E.M., S.A.",
+        "object": "Rugas de São João 2026"
+      },
+      {
+        "id": 15756843,
+        "date": "2025-06-17",
+        "procedureType": "Contratação excluída II",
+        "valueEUR": 5000,
+        "otherPartyNif": "507718640",
+        "otherPartyName": "Ágora - Cultura e Desporto do Porto, E.M., S.A.",
+        "object": "R_844/2025UOE - Rusgas de São João 2025 - Regulamento e Contratação - FG. CEDOF, ILDEF, SÉ, MIRAGAIA, NICOLAU E VITÓRIA"
+      }
+    ],
     "buyerTop": [
       {
         "id": 10514310,
@@ -175,6 +245,22 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 64800,
         "object": "Assessoria jurídica e de patrocínio jurídico"
+      },
+      {
+        "id": 15634025,
+        "date": "2024-07-03",
+        "procedureType": "Consulta Prévia",
+        "valueEUR": 56203.83,
+        "otherPartyNif": "502924160",
+        "otherPartyName": "Caixiave –Indústria de Caixilharia, S.A.",
+        "object": "Substituição de caixilharias e fornecimento e montagem de janelas em PVC energeticamente eficientes no Edifício de Santo Ildefonso"
+      },
+      {
+        "id": 16064440,
+        "date": "2026-11-24",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 48000,
+        "object": "Aquisição de Serviços de Assessoria Jurídica na modalidade de contrato de avença"
       },
       {
         "id": 1361931,
@@ -202,6 +288,13 @@
         "object": "Assessoria e apoio ao Gabinete do Presidente"
       },
       {
+        "id": 15679643,
+        "date": "2025-07-25",
+        "procedureType": "Consulta Prévia",
+        "valueEUR": 28000,
+        "object": "Serviços de Assessoria"
+      },
+      {
         "id": 10460073,
         "date": "2023-08-25",
         "procedureType": "Consulta Prévia",
@@ -209,6 +302,51 @@
         "otherPartyNif": "504872168",
         "otherPartyName": "Amercris – Informática e Serviços, Lda",
         "object": "Serviços de manutenção e assistência técnica preventiva das aplicações Medidata SA"
+      },
+      {
+        "id": 15679644,
+        "date": "2025-06-18",
+        "procedureType": "Consulta Prévia",
+        "valueEUR": 24250,
+        "otherPartyNif": "516134957",
+        "otherPartyName": "Só Catering II, Lda",
+        "object": "Aquisição de Serviços de Fornecimento de Refeição no âmbito da atividade convívio de São João dos Seniores da União de Freguesias"
+      },
+      {
+        "id": 15788057,
+        "date": "2025-12-12",
+        "procedureType": "Consulta Prévia",
+        "valueEUR": 21910,
+        "otherPartyNif": "503917125",
+        "otherPartyName": "VEFA TRAVEL - VIAGENS E TURISMO, UNIPESSOAL LDA",
+        "object": "Prestação de Serviços de fornecimento de refeição e de animação, no âmbito da atividade convívio de Natal da UFCHP"
+      },
+      {
+        "id": 15726420,
+        "date": "2026-09-03",
+        "procedureType": "Consulta Prévia",
+        "valueEUR": 20730,
+        "otherPartyNif": "500010960",
+        "otherPartyName": "SAFTUR-Viagens e Turismo Lda.",
+        "object": "Aquisição de Serviços de Fornecimento de transporte, almoço lanche e animação: Passeio Anual da União de Freguesias"
+      },
+      {
+        "id": 15641055,
+        "date": "2024-12-10",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 19998,
+        "otherPartyNif": "503917125",
+        "otherPartyName": "VEFA TRAVEL - VIAGENS E TURISMO, UNIPESSOAL LDA",
+        "object": "Organização do convívio de natal dos seniores da UFCHP, incluindo transporte, almoço, lanche e animação"
+      },
+      {
+        "id": 15645653,
+        "date": "2025-04-16",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 19975,
+        "otherPartyNif": "516134957",
+        "otherPartyName": "Só Catering II, Lda",
+        "object": "Fornecimento de refeição no âmbito da atividade convívio de Páscoa da UFCHP"
       },
       {
         "id": 7735538,
@@ -220,6 +358,22 @@
         "object": "EMPREITADA PARA OBRAS DE SUBSTITUIÇÃO INTEGRAL DE TELHADO E REABILITAÇÃO DE CLARABOIA DO EDIFÍCIO DA SÉ"
       },
       {
+        "id": 15713267,
+        "date": "2026-09-29",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 19876.5,
+        "otherPartyNif": "504872168",
+        "otherPartyName": "Amercris - Informática e Serviços, LDA.",
+        "object": "Aquisição de Serviços de Desenvolvimento, Atualização e respectiva instalação das aplicações da Medidata"
+      },
+      {
+        "id": 15713503,
+        "date": "2026-03-18",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 19800,
+        "object": "Maestro dos Coros da União de Freguesias do Centro Histórico do Porto"
+      },
+      {
         "id": 10492727,
         "date": "2023-12-11",
         "procedureType": "Ajuste Direto Regime Geral",
@@ -227,6 +381,15 @@
         "otherPartyNif": "510666434",
         "otherPartyName": "Só Catering – Fornecimento e Gestão de Catering Lda.",
         "object": "FORNECIMENTO DE REFEIÇÃO E DE ANIMAÇÃO, NO ÂMBITO DA ATIVIDADE CONVÍCIO DE NATAL DOS SENIORES"
+      },
+      {
+        "id": 15705822,
+        "date": "2026-06-16",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 19035,
+        "otherPartyNif": "516134957",
+        "otherPartyName": "Só Catering II, Lda",
+        "object": "Fornecimento de Refeição no âmbito da atividade convívio de São João dos seniores da União de Freguesias"
       },
       {
         "id": 1429685,
@@ -319,6 +482,50 @@
         "object": "Aquisição de Serviços de Consultadoria Contabilística"
       },
       {
+        "id": 15642206,
+        "date": "2025-01-03",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 18000,
+        "otherPartyNif": "518350665",
+        "otherPartyName": "Risk4security, Unipessoal, Lda.",
+        "object": "Implementação das Normas e de Encarregado de Proteção de Dados no Âmbito do RGPD"
+      },
+      {
+        "id": 15644320,
+        "date": "2025-02-27",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 17275,
+        "valueAmendedEUR": 17275,
+        "otherPartyNif": "503917125",
+        "otherPartyName": "VEFA TRAVEL - VIAGENS E TURISMO, UNIPESSOAL LDA",
+        "object": "Organização do Convívio de Carnaval dos séniores da UFCHP, inclui transporte, almoço, lanche e animação"
+      },
+      {
+        "id": 15708393,
+        "date": "2026-07-07",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 16150,
+        "otherPartyNif": "517956640",
+        "otherPartyName": "Rmmoments Events, Unipessoal, Lda",
+        "object": "Aluguer Insufláveis para a Festa Final do Aluno 2026"
+      },
+      {
+        "id": 15624889,
+        "date": "2024-01-31",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 16000,
+        "object": "Serviços de arquitetura - obras de requalificação do prédio sito no Largo Tito Fontes, n.os 149 e 153, no Porto"
+      },
+      {
+        "id": 15661739,
+        "date": "2025-06-20",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 16000,
+        "otherPartyNif": "517770881",
+        "otherPartyName": "Positividade e Abundância, Unipessoal, Lda",
+        "object": "Aluguer de bens e aquisição de serviços para animação das Festas de São João"
+      },
+      {
         "id": 10455159,
         "date": "2023-06-15",
         "procedureType": "Consulta Prévia",
@@ -333,6 +540,13 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 14580,
         "object": "SERVIÇOS DE ASSISTÊNCIA TÉCNICA INFORMÁTICA"
+      },
+      {
+        "id": 15918986,
+        "date": "2026-10-30",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 14580,
+        "object": "Aquisição de serviços de assistência técnica informática"
       },
       {
         "id": 9488537,
@@ -360,11 +574,79 @@
         "object": "Cobertura fotográfica de um evento relacionado com a União de Freguesias (1 por mês);\nCobertura de vídeo de um evento relacionado com a Uniã"
       },
       {
+        "id": 15663191,
+        "date": "2026-02-27",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 14400,
+        "object": "Serviços Assessoria Gabinete da Presidência"
+      },
+      {
+        "id": 15710123,
+        "date": "2026-08-31",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 14400,
+        "otherPartyNif": "506110060",
+        "otherPartyName": "Belsende, Lda",
+        "object": "Aquisição de Serviços de Comunicação e Imagem"
+      },
+      {
+        "id": 15805787,
+        "date": "2026-10-20",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 14400,
+        "object": "Aquisição de Serviços de Assessoria na Organização de Eventos"
+      },
+      {
+        "id": 15650499,
+        "date": "2025-07-11",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 14159.29,
+        "otherPartyNif": "515458260",
+        "otherPartyName": "José Pinto Lopes Unipessoal, Lda",
+        "object": "Aquisição de Serviços de fornecimento de refeição e animação_Passeio Anual dos Fregueses"
+      },
+      {
         "id": 10491384,
         "date": "2023-11-16",
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 12750,
         "object": "Serviços de arquitetura - elaboração de projeto de execução de obras de requalificação do prédio sito na Rua do Comércio do Porto, n.º 7, em"
+      },
+      {
+        "id": 15626735,
+        "date": "2024-02-09",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 12650,
+        "otherPartyNif": "517907968",
+        "otherPartyName": "Sérgio Carvalho - Arquitectura Unipessoal, Lda",
+        "object": "ELABORAÇÃO DE PROJETO DE EXECUÇÃO DE OBRAS DE REQUALIFICAÇÃO DO PRÉDIO SITO NO LARGO SÃO JOÃO NOVO, 3 E 4 NO PORTO"
+      },
+      {
+        "id": 15651866,
+        "date": "2025-11-20",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 12575.5,
+        "otherPartyNif": "500010960",
+        "otherPartyName": "SAFTUR-Viagens e Turismo Lda.",
+        "object": "Prestação de serviços organização do almoço convívio de São Martinho dos seniores da UFCHP, incluindo transporte, almoço, lanche e animação"
+      },
+      {
+        "id": 15664376,
+        "date": "2025-06-16",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 12500,
+        "otherPartyNif": "517956640",
+        "otherPartyName": "Rmmoments Events, Unipessoal, Lda",
+        "object": "Aluguer Insufláveis para a festa de final de ano de 2025"
+      },
+      {
+        "id": 15633269,
+        "date": "2024-09-12",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 12452,
+        "otherPartyNif": "502228210",
+        "otherPartyName": "Turisdouro-Transportes Fluviais, Lda",
+        "object": "Transporte de Barco_Passeio Sénior ao Douro"
       },
       {
         "id": 10490168,
@@ -374,202 +656,78 @@
         "object": "Instrutor de 'zumba' para o desenvolvimento do projeto 'Freguesias Ativas'"
       },
       {
-        "id": 1429684,
-        "date": "2013-11-20",
+        "id": 15632597,
+        "date": "2024-07-25",
         "procedureType": "Ajuste Direto Regime Geral",
-        "valueEUR": 10800,
-        "otherPartyNif": "508039274",
-        "otherPartyName": "SIGI SIST INTEGRADOS GESTÃO INFORMAÇÃO LDA",
-        "object": "Assessoria e consultadoria no âmbito organização, desenvolvimento e operacionalização dos procedimentos contabilísticos exigidos pelo POCAL"
-      },
-      {
-        "id": 1459083,
-        "date": "2015-03-25",
-        "procedureType": "Ajuste Direto Regime Geral",
-        "valueEUR": 10800,
-        "otherPartyNif": "508039274",
-        "otherPartyName": "SIGI – Sistemas Integrados de Gestão da Informação Lda.",
-        "object": "Assessoria e consultadoria no âmbito organização, desenvolvimento e operacionalização dos procedimentos contabilísticos exigidos pelo POCAL."
-      },
-      {
-        "id": 2169752,
-        "date": "2016-03-17",
-        "procedureType": "Ajuste Direto Regime Geral",
-        "valueEUR": 10800,
-        "otherPartyNif": "508039274",
-        "otherPartyName": "SIGI - Sistemas Integrados de Gestão da Informação Lda.",
-        "object": "Prestação de Serviços de Assessoria e Consultadoria Administrativa e Contabilística"
-      },
-      {
-        "id": 5648968,
-        "date": "2017-03-24",
-        "procedureType": "Ajuste Direto Regime Geral",
-        "valueEUR": 10800,
-        "otherPartyNif": "508039274",
-        "otherPartyName": "SIGI - SISTEMAS INTEGRADOS DE GESTÃO DA INFORMAÇÃO LDA",
-        "object": "Prestação de Serviços de Contabilidade e Finanças - Renovação Contrato de Avença"
-      },
-      {
-        "id": 5649004,
-        "date": "2018-03-24",
-        "procedureType": "Ajuste Direto Regime Geral",
-        "valueEUR": 10800,
-        "otherPartyNif": "508039274",
-        "otherPartyName": "SIGI - SISTEMAS INTEGRADOS DE GESTÃO DA INFORMAÇÃO LDA",
-        "object": "Prestação de Serviços de Contabilidade e Administração - Renovação Contrato de Avença"
-      },
-      {
-        "id": 5736063,
-        "date": "2019-07-19",
-        "procedureType": "Ajuste Direto Regime Geral",
-        "valueEUR": 10800,
-        "otherPartyNif": "508039274",
-        "otherPartyName": "SIGI - SISTEMAS INTEGRADOS DE GESTÃO DA INFORMAÇÃO LDA.",
-        "object": "Prestação de Serviços Contabilidade - Renovação do Contrato de Avença"
-      },
-      {
-        "id": 7805274,
-        "date": "2020-02-01",
-        "procedureType": "Ajuste Direto Regime Geral",
-        "valueEUR": 10800,
-        "otherPartyNif": "508039274",
-        "otherPartyName": "SIGI- Sistemas Integrados de Gestão da Informação Lda.",
-        "object": "Renovação do Contrato de Prestação de Serviços de Assessoria e Consultadoria Administrativa e Contabilística"
-      },
-      {
-        "id": 7912421,
-        "date": "2021-01-01",
-        "procedureType": "Ajuste Direto Regime Geral",
-        "valueEUR": 10800,
-        "otherPartyNif": "508039274",
-        "otherPartyName": "SIGI- Sistemas Integrados de Gestão da Informação Lda.",
-        "object": "Assessoria e Consultadoria Administrativa e Contabilística - Renovação do Contrato de Prestação de Serviços em regime de avença"
-      },
-      {
-        "id": 10466860,
-        "date": "2023-08-21",
-        "procedureType": "Ajuste Direto Regime Geral",
-        "valueEUR": 9690,
+        "valueEUR": 11812.5,
         "otherPartyNif": "501564624",
-        "otherPartyName": "Quinta dos Compadres Serviços de Restauração, Lda",
-        "object": "Fornecimento de refeições (300 pessoas) e de animação, no âmbito do passeio anual dos seniores (Viseu) da União de Freguesias."
-      },
-      {
-        "id": 5648980,
-        "date": "2017-01-12",
-        "procedureType": "Ajuste Direto Regime Geral",
-        "valueEUR": 8100,
-        "otherPartyNif": "504872168",
-        "otherPartyName": "AMERCRIS-INFORMÁTICA E SERVIÇOS, LDA.",
-        "object": "Prestação de serviços de Assistência na área da Informática - Renovação do Contrato de Avença"
-      },
-      {
-        "id": 5649010,
-        "date": "2018-01-09",
-        "procedureType": "Ajuste Direto Regime Geral",
-        "valueEUR": 8100,
-        "otherPartyNif": "504872168",
-        "otherPartyName": "AMERCRIS-INFORMÁTICA E SERVIÇOS, LDA.",
-        "object": "Prestação de serviços de Assistência na área da Informática - Renovação do Contrato de Avença"
-      },
-      {
-        "id": 5736065,
-        "date": "2019-07-19",
-        "procedureType": "Ajuste Direto Regime Geral",
-        "valueEUR": 8100,
-        "otherPartyNif": "504872168",
-        "otherPartyName": "AMERCRIS - INFORMÁTICA E SERVIÇOS LDA.",
-        "object": "Prestação de Serviços Assistência - Software - Renovação do Contrato de Avença"
-      },
-      {
-        "id": 10466859,
-        "date": "2023-06-30",
-        "procedureType": "Ajuste Direto Regime Geral",
-        "valueEUR": 6603.8,
-        "otherPartyNif": "500292566",
-        "otherPartyName": "União de Transportes dos Carvalhos, Lda",
-        "object": "Serviços de transporte - Autocarros (2) para transportar as crianças que frequentam os ATLs, de gestão da autarquia, para a Praia de Matosin"
-      },
-      {
-        "id": 5739310,
-        "date": "2019-07-19",
-        "procedureType": "Ajuste Direto Regime Geral",
-        "valueEUR": 5520,
-        "otherPartyNif": "506838730",
-        "otherPartyName": "ASSOCIAÇÃO PORTO DIGITAL",
-        "object": "Prestação de Serviços REDE-WIFI - Renovação do Contrato de Avença"
-      },
-      {
-        "id": 10491375,
-        "date": "2023-10-22",
-        "procedureType": "Ajuste Direto Regime Geral",
-        "valueEUR": 4800,
-        "object": "MAESTRO DO CORO DA UNIÃO DE FREGUESIAS DO CENTRO HISTÓRICO"
-      },
-      {
-        "id": 2174992,
-        "date": "2015-11-19",
-        "procedureType": "Ajuste Direto Regime Geral",
-        "valueEUR": 4500,
-        "otherPartyNif": "510900470",
-        "otherPartyName": "Interstellar Cloud, Unipessoal Lda.",
-        "object": "Assistência Técnica na área dos sistemas informáticos."
-      },
-      {
-        "id": 10492697,
-        "date": "2023-11-22",
-        "procedureType": "Ajuste Direto Regime Geral",
-        "valueEUR": 4200,
-        "object": "MAESTRO - GRUPO CORAL PORTUENSE"
-      },
-      {
-        "id": 10464097,
-        "date": "2023-03-01",
-        "procedureType": "Ajuste Direto Regime Geral",
-        "valueEUR": 4024.55,
-        "otherPartyNif": "504308289",
-        "otherPartyName": "CPCECHO, Lda",
-        "object": "Renovação de licença Office 365"
-      },
-      {
-        "id": 10464096,
-        "date": "2023-02-24",
-        "procedureType": "Ajuste Direto Regime Geral",
-        "valueEUR": 4000,
-        "object": "Assessoria jurídica, no âmbito do Orçamento Colaborativo 2023,"
-      },
-      {
-        "id": 1429687,
-        "date": "2015-03-18",
-        "procedureType": "Ajuste Direto Regime Geral",
-        "valueEUR": 3300,
-        "object": "Ensaiador musical  e responsabilidade pelas atuações do Coro da União de Freguesias"
-      },
-      {
-        "id": 2169753,
-        "date": "2016-03-17",
-        "procedureType": "Ajuste Direto Regime Geral",
-        "valueEUR": 3300,
-        "object": "Prestação de Serviços de Ensaiador Musical"
-      },
-      {
-        "id": 10490167,
-        "date": "2023-09-09",
-        "procedureType": "Ajuste Direto Regime Geral",
-        "valueEUR": 2750,
-        "otherPartyNif": "503387592",
-        "otherPartyName": "Transviagens, Transporte em Autocarros, Lda",
-        "object": "5 (cinco) veículos de transporte coletivo de passageiros - autocarros (um de 63, um de 59 e 3 de 55 lugares+1), com motorista,"
+        "otherPartyName": "A QUINTA DOS COMPADRES - SERVIÇOS DE RESTAURAÇÃO LDA",
+        "object": "Fornecimento de Refeição e Animação: Passeio Sénior a Águeda e Viseu"
       }
     ],
-    "competitorTop": [],
+    "competitorTop": [
+      {
+        "id": 15458606,
+        "date": "2026-07-14",
+        "procedureType": "Contratação excluída II",
+        "valueEUR": 5500,
+        "otherPartyNif": "507718640",
+        "otherPartyName": "Ágora - Cultura e Desporto do Porto, E.M., S.A.",
+        "object": "Rugas de São João 2026"
+      },
+      {
+        "id": 15458660,
+        "date": "2026-07-14",
+        "procedureType": "Contratação excluída II",
+        "valueEUR": 5500,
+        "otherPartyNif": "507718640",
+        "otherPartyName": "Ágora - Cultura e Desporto do Porto, E.M., S.A.",
+        "object": "Rugas de São João 2026"
+      },
+      {
+        "id": 15458678,
+        "date": "2026-07-14",
+        "procedureType": "Contratação excluída II",
+        "valueEUR": 5500,
+        "otherPartyNif": "507718640",
+        "otherPartyName": "Ágora - Cultura e Desporto do Porto, E.M., S.A.",
+        "object": "Rugas de São João 2026"
+      },
+      {
+        "id": 15458704,
+        "date": "2026-07-14",
+        "procedureType": "Contratação excluída II",
+        "valueEUR": 5500,
+        "otherPartyNif": "507718640",
+        "otherPartyName": "Ágora - Cultura e Desporto do Porto, E.M., S.A.",
+        "object": "Rugas de São João 2026"
+      },
+      {
+        "id": 15458715,
+        "date": "2026-07-14",
+        "procedureType": "Contratação excluída II",
+        "valueEUR": 5500,
+        "otherPartyNif": "507718640",
+        "otherPartyName": "Ágora - Cultura e Desporto do Porto, E.M., S.A.",
+        "object": "Rugas de São João 2026"
+      },
+      {
+        "id": 15458738,
+        "date": "2026-07-14",
+        "procedureType": "Contratação excluída II",
+        "valueEUR": 5500,
+        "otherPartyNif": "507718640",
+        "otherPartyName": "Ágora - Cultura e Desporto do Porto, E.M., S.A.",
+        "object": "Rugas de São João 2026"
+      }
+    ],
     "supplierNotShown": {
       "count": 0,
       "valueEUR": 0
     },
     "buyerNotShown": {
-      "count": 0,
-      "valueEUR": 0
+      "count": 54,
+      "valueEUR": 362145.55
     },
     "amendments": {
       "amendedContractCount": 0,
@@ -579,9 +737,16 @@
       "withAnuncioCount": 0,
       "meanDiscountPct": null
     },
-    "distinctBuyers": 0,
-    "distinctSuppliers": 16,
-    "topBuyers": [],
+    "distinctBuyers": 1,
+    "distinctSuppliers": 38,
+    "topBuyers": [
+      {
+        "nif": "507718640",
+        "name": "Ágora - Cultura e Desporto do Porto, E.M., S.A.",
+        "count": 2,
+        "valueEUR": 10500
+      }
+    ],
     "topSuppliers": [
       {
         "nif": "510962343",
@@ -596,10 +761,28 @@
         "valueEUR": 118800
       },
       {
+        "nif": "503917125",
+        "name": "VEFA TRAVEL - VIAGENS E TURISMO, UNIPESSOAL LDA",
+        "count": 4,
+        "valueEUR": 70791.8
+      },
+      {
         "nif": "504872168",
         "name": "AMERCRIS-INFORMÁTICA E SERVIÇOS, LDA.",
-        "count": 4,
-        "valueEUR": 49500
+        "count": 5,
+        "valueEUR": 69376.5
+      },
+      {
+        "nif": "516134957",
+        "name": "Só Catering II, Lda",
+        "count": 3,
+        "valueEUR": 63260
+      },
+      {
+        "nif": "502924160",
+        "name": "Caixiave –Indústria de Caixilharia, S.A.",
+        "count": 1,
+        "valueEUR": 56203.83
       },
       {
         "nif": "502328916",
@@ -608,40 +791,22 @@
         "valueEUR": 34950
       },
       {
+        "nif": "500010960",
+        "name": "SAFTUR-Viagens e Turismo Lda.",
+        "count": 2,
+        "valueEUR": 33305.5
+      },
+      {
         "nif": "514363770",
         "name": "Aigo  Contabilidade Unipessoal, Lda",
         "count": 2,
         "valueEUR": 32400
       },
       {
-        "nif": "505902710",
-        "name": "PAULO BESSA, UNIPESSOAL LDA.",
-        "count": 1,
-        "valueEUR": 19880
-      },
-      {
-        "nif": "510666434",
-        "name": "Só Catering – Fornecimento e Gestão de Catering Lda.",
-        "count": 1,
-        "valueEUR": 19750
-      },
-      {
-        "nif": "509348963",
-        "name": "Ricardo cardoso, Maria de Magalhães, Raquel Beleza, Ana Raquel Conceição - Sociedade de Advogados, S.P., R.L.",
-        "count": 1,
-        "valueEUR": 18000
-      },
-      {
-        "nif": "503670693",
-        "name": "Bravantic Evolving Technology, S.A",
-        "count": 1,
-        "valueEUR": 15194.47
-      },
-      {
         "nif": "506110060",
         "name": "Belsende, Lda",
-        "count": 1,
-        "valueEUR": 14400
+        "count": 2,
+        "valueEUR": 28800
       }
     ]
   }

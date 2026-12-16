@@ -5,6 +5,15 @@
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-5132/declaracoes",
   "offices": [
     {
+      "role": "Secretário Nacional",
+      "entity": "Partido Socialista",
+      "board": "Secretariado Nacional",
+      "startDate": "2026-04-19T08:24:00.000Z",
+      "endDate": null,
+      "natureTypeLabel": "Inicial",
+      "year": 2026
+    },
+    {
       "role": "Deputado",
       "entity": "Assembleia da República",
       "board": "Assembleia da República",
@@ -14,14 +23,123 @@
       "year": 2024
     }
   ],
-  "declarationCount": 1,
-  "mostRecentDeclarationId": 2338,
+  "declarationCount": 2,
+  "mostRecentDeclarationId": 14372,
   "parliamentary": null,
-  "companies": [],
+  "companies": [
+    {
+      "nif": "501676430",
+      "displayName": "Taipas Turitermas CIPRL",
+      "canonicalName": "Taipas-Turitermas-Cooperativa de Interesse Público, RL",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 14372,
+          "ongoing": false,
+          "declaredRole": "Diretor Executivo",
+          "declaredStartDate": "2024-09-30T23:00:00Z",
+          "declaredEndDate": "2025-06-29T23:00:00Z",
+          "declarationYear": 2026
+        }
+      ],
+      "tier": "B",
+      "exposure": {
+        "contractCount": 2,
+        "totalValueEUR": 16437,
+        "ajusteDiretoCount": 2,
+        "ajusteDiretoValueEUR": 16437,
+        "distinctBuyers": 1,
+        "firstYear": 2022,
+        "lastYear": 2025,
+        "duringLinkCount": 1,
+        "duringLinkValueEUR": 4460,
+        "byYear": [
+          [
+            2022,
+            1,
+            11977
+          ],
+          [
+            2025,
+            1,
+            4460
+          ]
+        ]
+      }
+    },
+    {
+      "nif": "501312188",
+      "displayName": "Partido Socialista",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 14372,
+          "ongoing": true,
+          "declaredRole": "Chefe de Gabinete",
+          "declaredStartDate": "2025-06-30T23:00:00Z",
+          "declarationYear": 2026
+        }
+      ],
+      "tier": "C",
+      "exposure": null
+    },
+    {
+      "nif": "518131289",
+      "displayName": "Luís Soares Unipessoal, Lda",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 14372,
+          "ongoing": false,
+          "declaredRole": "Gerente",
+          "declaredStartDate": "2024-04-14T23:00:00Z",
+          "declaredEndDate": "2024-09-29T23:00:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "activity",
+          "declarationId": 14372,
+          "ongoing": false,
+          "declaredRole": "Gerente",
+          "declaredStartDate": "2024-09-30T23:00:00Z",
+          "declaredEndDate": "2025-05-05T23:00:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "shareholding",
+          "declarationId": 14372,
+          "ongoing": true,
+          "declaredSharePercent": 1,
+          "declaredSocialValueEUR": 50000,
+          "declarationYear": 2026
+        }
+      ],
+      "tier": "A",
+      "exposure": null
+    },
+    {
+      "nif": "600054128",
+      "displayName": "Assembleia da República",
+      "canonicalName": "Assembleia da República",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 14372,
+          "ongoing": false,
+          "declaredRole": "Deputado",
+          "declaredStartDate": "2022-12-03T00:00:00Z",
+          "declaredEndDate": "2024-03-26T00:00:00Z",
+          "declarationYear": 2026
+        }
+      ],
+      "tier": "C",
+      "exposure": null
+    }
+  ],
   "selfContracting": null,
   "totals": {
-    "linkedCompanies": 0,
-    "companiesWithContracts": 0,
-    "totalExposureEUR": 0
+    "linkedCompanies": 4,
+    "companiesWithContracts": 1,
+    "totalExposureEUR": 16437
   }
 }

@@ -7,12 +7,12 @@
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 2,
-    "supplierCount": 1,
-    "supplierTotalEUR": 5092.08,
+    "totalContracts": 3,
+    "supplierCount": 2,
+    "supplierTotalEUR": 10842.08,
     "buyerCount": 1,
     "buyerTotalEUR": 59394
   },
@@ -29,13 +29,36 @@
       ],
       "ongoing": false,
       "exposure": {
-        "contractCount": 1,
-        "totalValueEUR": 5092.08,
-        "ajusteDiretoCount": 1,
-        "ajusteDiretoValueEUR": 5092.08,
+        "contractCount": 2,
+        "totalValueEUR": 10842.08,
+        "ajusteDiretoCount": 2,
+        "ajusteDiretoValueEUR": 10842.08,
         "distinctBuyers": 1,
         "firstYear": 2022,
-        "lastYear": 2022,
+        "lastYear": 2026,
+        "duringLinkCount": 1,
+        "duringLinkValueEUR": 5092.08
+      }
+    },
+    {
+      "holderId": 6029,
+      "name": "José Luís Pereira Carneiro",
+      "tier": "B",
+      "kinds": [
+        "activity"
+      ],
+      "roles": [
+        "Vogal do Conselho de Administração da Fundação Eça de Queiro"
+      ],
+      "ongoing": false,
+      "exposure": {
+        "contractCount": 2,
+        "totalValueEUR": 10842.08,
+        "ajusteDiretoCount": 2,
+        "ajusteDiretoValueEUR": 10842.08,
+        "distinctBuyers": 1,
+        "firstYear": 2022,
+        "lastYear": 2026,
         "duringLinkCount": 1,
         "duringLinkValueEUR": 5092.08
       }
@@ -52,13 +75,36 @@
       ],
       "ongoing": true,
       "exposure": {
-        "contractCount": 1,
-        "totalValueEUR": 5092.08,
-        "ajusteDiretoCount": 1,
-        "ajusteDiretoValueEUR": 5092.08,
+        "contractCount": 2,
+        "totalValueEUR": 10842.08,
+        "ajusteDiretoCount": 2,
+        "ajusteDiretoValueEUR": 10842.08,
         "distinctBuyers": 1,
         "firstYear": 2022,
-        "lastYear": 2022,
+        "lastYear": 2026,
+        "duringLinkCount": 2,
+        "duringLinkValueEUR": 10842.08
+      }
+    },
+    {
+      "holderId": 12350,
+      "name": "Afonso Reis Cabral",
+      "tier": "B",
+      "kinds": [
+        "activity"
+      ],
+      "roles": [
+        "Presidente do Conselho de Administração"
+      ],
+      "ongoing": false,
+      "exposure": {
+        "contractCount": 2,
+        "totalValueEUR": 10842.08,
+        "ajusteDiretoCount": 2,
+        "ajusteDiretoValueEUR": 10842.08,
+        "distinctBuyers": 1,
+        "firstYear": 2022,
+        "lastYear": 2026,
         "duringLinkCount": 1,
         "duringLinkValueEUR": 5092.08
       }
@@ -89,15 +135,36 @@
           "valueEUR": 0
         },
         "competitorCount": 0
+      },
+      {
+        "year": 2026,
+        "supplier": {
+          "count": 1,
+          "valueEUR": 5750
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
       }
     ],
     "byProcedureType": {
       "Ajuste Direto Regime Geral": {
-        "count": 1,
-        "valueEUR": 5092.08
+        "count": 2,
+        "valueEUR": 10842.08
       }
     },
     "supplierTop": [
+      {
+        "id": 15763546,
+        "date": "2026-10-12",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 5750,
+        "otherPartyNif": "506854299",
+        "otherPartyName": "Município de Baião",
+        "object": "Aquisição de serviços de atividades Culturais na Fundação Eça de Queiroz"
+      },
       {
         "id": 9142538,
         "date": "2022-03-22",
@@ -142,8 +209,8 @@
       {
         "nif": "506854299",
         "name": "Município de Baião",
-        "count": 1,
-        "valueEUR": 5092.08
+        "count": 2,
+        "valueEUR": 10842.08
       }
     ],
     "topSuppliers": [

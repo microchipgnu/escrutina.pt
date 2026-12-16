@@ -9,14 +9,14 @@
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 12,
+    "totalContracts": 13,
     "supplierCount": 1,
     "supplierTotalEUR": 19966.63,
-    "buyerCount": 11,
-    "buyerTotalEUR": 107626.17
+    "buyerCount": 12,
+    "buyerTotalEUR": 110983.51
   },
   "politicians": [
     {
@@ -162,6 +162,18 @@
           "valueEUR": 8400
         },
         "competitorCount": 0
+      },
+      {
+        "year": 2026,
+        "supplier": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "buyer": {
+          "count": 1,
+          "valueEUR": 3357.34
+        },
+        "competitorCount": 0
       }
     ],
     "byProcedureType": {
@@ -177,7 +189,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 19966.63,
         "otherPartyNif": "506187543",
-        "otherPartyName": "Município de Palmela",
+        "otherPartyName": "MUNICÍPIO DE PALMELA",
         "object": "Elaboração de estudo para a implementação de ações de promoção da economia circular junto das adegas e agroindústrias, fomentando a economia"
       }
     ],
@@ -232,6 +244,7 @@
         "date": "2024-07-22",
         "procedureType": "Consulta Prévia",
         "valueEUR": 4440,
+        "valueAmendedEUR": 4890,
         "otherPartyNif": "501266259",
         "otherPartyName": "Oliveira, Reis & Associados, SROC, Lda.",
         "object": "Verificação e certificação de despesas de operações da responsabilidade da Agência de Energia e Ambiente da Arrábida, ENA, enquanto Parceiro"
@@ -241,9 +254,19 @@
         "date": "2024-07-22",
         "procedureType": "Consulta Prévia",
         "valueEUR": 3960,
+        "valueAmendedEUR": 4593.6,
         "otherPartyNif": "509231799",
         "otherPartyName": "A. ZÓZIMO & M.LOURENÇO, SROC",
         "object": "Verificação e certificação de despesas de operações da responsabilidade da Agência de Energia e Ambiente da Arrábida, ENA, enquanto Parceiro"
+      },
+      {
+        "id": 15802022,
+        "date": "2026-03-30",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 3357.34,
+        "otherPartyNif": "507768469",
+        "otherPartyName": "LTX Iluminação Técnica",
+        "object": "Fornecimento de postes e luminárias AYA para espaços verdes no Município de Setúbal"
       },
       {
         "id": 3711714,
@@ -302,11 +325,11 @@
       "meanDiscountPct": null
     },
     "distinctBuyers": 1,
-    "distinctSuppliers": 8,
+    "distinctSuppliers": 9,
     "topBuyers": [
       {
         "nif": "506187543",
-        "name": "Município de Palmela",
+        "name": "MUNICÍPIO DE PALMELA",
         "count": 1,
         "valueEUR": 19966.63
       }
@@ -353,6 +376,12 @@
         "name": "Oliveira, Reis & Associados, SROC, Lda.",
         "count": 1,
         "valueEUR": 4440
+      },
+      {
+        "nif": "507768469",
+        "name": "LTX Iluminação Técnica",
+        "count": 1,
+        "valueEUR": 3357.34
       },
       {
         "nif": "500697370",

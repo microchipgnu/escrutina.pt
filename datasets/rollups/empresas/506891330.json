@@ -9,14 +9,14 @@
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 21,
+    "totalContracts": 33,
     "supplierCount": 0,
     "supplierTotalEUR": 0,
-    "buyerCount": 21,
-    "buyerTotalEUR": 490262.65
+    "buyerCount": 33,
+    "buyerTotalEUR": 923157.45
   },
   "politicians": [
     {
@@ -52,14 +52,26 @@
         "competitorCount": 0
       },
       {
-        "year": 2025,
+        "year": 2024,
         "supplier": {
           "count": 0,
           "valueEUR": 0
         },
         "buyer": {
           "count": 3,
-          "valueEUR": 51180
+          "valueEUR": 91964.8
+        },
+        "competitorCount": 0
+      },
+      {
+        "year": 2025,
+        "supplier": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "buyer": {
+          "count": 6,
+          "valueEUR": 241680
         },
         "competitorCount": 0
       },
@@ -70,8 +82,8 @@
           "valueEUR": 0
         },
         "buyer": {
-          "count": 2,
-          "valueEUR": 59250
+          "count": 3,
+          "valueEUR": 99250
         },
         "competitorCount": 0
       }
@@ -80,6 +92,42 @@
     "supplierTop": [],
     "buyerTop": [
       {
+        "id": 15428300,
+        "date": "2025-01-01",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 72000,
+        "otherPartyNif": "516174029",
+        "otherPartyName": "Coragem Graúda,Lda.",
+        "object": "manutenção de zonas verdes"
+      },
+      {
+        "id": 15402448,
+        "date": "2024-07-12",
+        "procedureType": "Consulta Prévia",
+        "valueEUR": 70000,
+        "otherPartyNif": "501857249",
+        "otherPartyName": "2AB - Comércio e Serviços de Equipamentos,Lda.",
+        "object": "Aquisição de Varredora Mecânica"
+      },
+      {
+        "id": 15428110,
+        "date": "2025-01-01",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 60000,
+        "otherPartyNif": "516618776",
+        "otherPartyName": "buganvilia dançarina,lda.",
+        "object": "deservagem de passeios e bermas"
+      },
+      {
+        "id": 15428260,
+        "date": "2025-01-01",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 58500,
+        "otherPartyNif": "516013092",
+        "otherPartyName": "Composição Platinada, Lda",
+        "object": "varrição das ruas da cidade"
+      },
+      {
         "id": 15241592,
         "date": "2026-05-01",
         "procedureType": "Consulta Prévia",
@@ -87,6 +135,15 @@
         "otherPartyNif": "518573869",
         "otherPartyName": "lagoas entrelaçadas",
         "object": "manutenção de zonas verdes da freguesia de vila ranca de xira."
+      },
+      {
+        "id": 15428606,
+        "date": "2026-05-06",
+        "procedureType": "Consulta Prévia",
+        "valueEUR": 40000,
+        "otherPartyNif": "518987108",
+        "otherPartyName": "jornamarialva,lda.",
+        "object": "desmatação de terrenos municipais, deservagem de passeios e bermas na freguesia de vila franca de xira"
       },
       {
         "id": 10426953,
@@ -159,6 +216,15 @@
         "object": "serviços de consultadoria contabilistica"
       },
       {
+        "id": 15413144,
+        "date": "2024-01-18",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 12000,
+        "otherPartyNif": "509496237",
+        "otherPartyName": "Cityhall- consultadoria pública e privada,lda.",
+        "object": "serviços de consultadoria e assessoria de contabilidade."
+      },
+      {
         "id": 15240232,
         "date": "2026-04-01",
         "procedureType": "Ajuste Direto Regime Geral",
@@ -171,6 +237,15 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 10000,
         "object": "serviços em regime de avença na área da informática"
+      },
+      {
+        "id": 15403641,
+        "date": "2024-03-01",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 9964.8,
+        "otherPartyNif": "503700258",
+        "otherPartyName": "NV-Tecnologis e sistemas de informação,Lda.",
+        "object": "serviços de aluguer de copiadores"
       },
       {
         "id": 10426773,
@@ -232,9 +307,21 @@
       "meanDiscountPct": null
     },
     "distinctBuyers": 0,
-    "distinctSuppliers": 7,
+    "distinctSuppliers": 12,
     "topBuyers": [],
     "topSuppliers": [
+      {
+        "nif": "516174029",
+        "name": "Coragem Graúda, Unipessoal, Lda",
+        "count": 5,
+        "valueEUR": 119000
+      },
+      {
+        "nif": "501857249",
+        "name": "2AB - Comércio e Serviços de Equipamentos,Lda.",
+        "count": 1,
+        "valueEUR": 70000
+      },
       {
         "nif": "518573869",
         "name": "Lagoas Entrelaçadas,Lda.",
@@ -242,10 +329,28 @@
         "valueEUR": 67680
       },
       {
-        "nif": "516174029",
-        "name": "Coragem Graúda, Unipessoal, Lda",
-        "count": 4,
-        "valueEUR": 47000
+        "nif": "516618776",
+        "name": "buganvilia dançarina,lda.",
+        "count": 1,
+        "valueEUR": 60000
+      },
+      {
+        "nif": "516013092",
+        "name": "Composição Platinada, Lda",
+        "count": 1,
+        "valueEUR": 58500
+      },
+      {
+        "nif": "518987108",
+        "name": "jornamarialva,lda.",
+        "count": 1,
+        "valueEUR": 40000
+      },
+      {
+        "nif": "509496237",
+        "name": "Cityhall- consultadoria pública e privada,lda.",
+        "count": 2,
+        "valueEUR": 24000
       },
       {
         "nif": "516172808",
@@ -264,18 +369,6 @@
         "name": "O Plátano - Construção e Manutenção Espaços Verdes, Unipessoal, Lda",
         "count": 1,
         "valueEUR": 18200
-      },
-      {
-        "nif": "504071629",
-        "name": "Par - Sistem - Sistemas Inteligentes Gestão Controlo de Estacionamento, Lda",
-        "count": 1,
-        "valueEUR": 15417
-      },
-      {
-        "nif": "509496237",
-        "name": "Cityhall - Consultadoria Pública e Privada,Lda.",
-        "count": 1,
-        "valueEUR": 12000
       }
     ]
   }

@@ -3,18 +3,20 @@
   "nif": "507252047",
   "canonicalName": "Freguesia de Tortosendo",
   "declaredNames": [
-    "Freguesia de Tortosendo"
+    "Freguesia de Tortosendo",
+    "Junta de Freguesia de Tortosendo",
+    "Junta de Freguesia de Tortsendo"
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 43,
+    "totalContracts": 45,
     "supplierCount": 7,
     "supplierTotalEUR": 109897.75,
-    "buyerCount": 36,
-    "buyerTotalEUR": 490148.19
+    "buyerCount": 38,
+    "buyerTotalEUR": 507428.19
   },
   "politicians": [
     {
@@ -28,6 +30,31 @@
         "Presidente"
       ],
       "ongoing": false,
+      "exposure": {
+        "contractCount": 5,
+        "totalValueEUR": 70198.8,
+        "ajusteDiretoCount": 5,
+        "ajusteDiretoValueEUR": 70198.8,
+        "distinctBuyers": 2,
+        "firstYear": 2019,
+        "lastYear": 2023,
+        "duringLinkCount": 0,
+        "duringLinkValueEUR": 0
+      }
+    },
+    {
+      "holderId": 12373,
+      "name": "Maximiano José Prata Ribeiro",
+      "tier": "B",
+      "kinds": [
+        "activity",
+        "support"
+      ],
+      "roles": [
+        "Compensação para Encargos",
+        "Vogal"
+      ],
+      "ongoing": true,
       "exposure": {
         "contractCount": 5,
         "totalValueEUR": 70198.8,
@@ -174,6 +201,18 @@
           "valueEUR": 39395
         },
         "competitorCount": 0
+      },
+      {
+        "year": 2026,
+        "supplier": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "buyer": {
+          "count": 2,
+          "valueEUR": 17280
+        },
+        "competitorCount": 0
       }
     ],
     "byProcedureType": {
@@ -226,7 +265,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 1875,
         "otherPartyNif": "501442600",
-        "otherPartyName": "Instituto do Emprego e da Formação Profissional, I. P.",
+        "otherPartyName": "Centro de Formação e Reabilitação Profissional de Alcoitão",
         "object": "Cedência de instalações para ação de Operador de Distribuição 03 EFA B3 Covilhã"
       }
     ],
@@ -302,6 +341,13 @@
         "object": "aquisição de serviços de recepção aos campistas, vigia e guarda, limpeza dos balneários do parque de campismo Carlos Pinto sito na Ponte Ped"
       },
       {
+        "id": 15994949,
+        "date": "2026-11-24",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 9600,
+        "object": "Aquisição de serviços de limpeza e manutenção das ruas da Freguesia"
+      },
+      {
         "id": 9251420,
         "date": "2022-04-29",
         "procedureType": "Ajuste Direto Regime Geral",
@@ -309,6 +355,13 @@
         "otherPartyNif": "504556223",
         "otherPartyName": "RIATEX- LANDSCAPE, FORESTRY AND BIOMASS, LDA",
         "object": "corte e poda de árvores na EN 230 Tortosendo"
+      },
+      {
+        "id": 15995149,
+        "date": "2026-11-24",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 7680,
+        "object": "Aquisição de serviços de limpeza e manutenção das ruas da Freguesia"
       },
       {
         "id": 1280006,
@@ -521,7 +574,7 @@
       },
       {
         "nif": "501442600",
-        "name": "Instituto do Emprego e da Formação Profissional, I. P.",
+        "name": "Centro de Formação e Reabilitação Profissional de Alcoitão",
         "count": 1,
         "valueEUR": 1875
       }

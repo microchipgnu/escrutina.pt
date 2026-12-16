@@ -1,11 +1,21 @@
 {
   "schemaVersion": 1,
   "nif": "510834566",
-  "canonicalName": null,
+  "canonicalName": "União das Freguesias de Arcos e Mogofores",
   "declaredNames": [
     "FREGUESIA DE ARCOS E MOGOFORES"
   ],
-  "lifetime": null,
+  "country": {
+    "name": "Portugal",
+    "code": "PRT"
+  },
+  "lifetime": {
+    "totalContracts": 1,
+    "supplierCount": 0,
+    "supplierTotalEUR": 0,
+    "buyerCount": 1,
+    "buyerTotalEUR": 19990
+  },
   "politicians": [
     {
       "holderId": 2784,
@@ -22,10 +32,33 @@
     }
   ],
   "activity": {
-    "perYear": [],
+    "perYear": [
+      {
+        "year": 2026,
+        "supplier": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "buyer": {
+          "count": 1,
+          "valueEUR": 19990
+        },
+        "competitorCount": 0
+      }
+    ],
     "byProcedureType": {},
     "supplierTop": [],
-    "buyerTop": [],
+    "buyerTop": [
+      {
+        "id": 15885507,
+        "date": "2026-09-14",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 19990,
+        "otherPartyNif": "516623478",
+        "otherPartyName": "Daniel Seabra Barros Unipessoal, Lda",
+        "object": "Empreitada de Requalificação do largo do parque das merendas com memorial ao Tony - Mogofores"
+      }
+    ],
     "competitorTop": [],
     "supplierNotShown": {
       "count": 0,
@@ -44,8 +77,15 @@
       "meanDiscountPct": null
     },
     "distinctBuyers": 0,
-    "distinctSuppliers": 0,
+    "distinctSuppliers": 1,
     "topBuyers": [],
-    "topSuppliers": []
+    "topSuppliers": [
+      {
+        "nif": "516623478",
+        "name": "Daniel Seabra Barros Unipessoal, Lda",
+        "count": 1,
+        "valueEUR": 19990
+      }
+    ]
   }
 }

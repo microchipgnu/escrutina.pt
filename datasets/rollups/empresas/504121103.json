@@ -8,12 +8,12 @@
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 2,
-    "supplierCount": 2,
-    "supplierTotalEUR": 73402.68,
+    "totalContracts": 3,
+    "supplierCount": 3,
+    "supplierTotalEUR": 91018.2,
     "buyerCount": 0,
     "buyerTotalEUR": 0
   },
@@ -31,15 +31,15 @@
       ],
       "ongoing": true,
       "exposure": {
-        "contractCount": 2,
-        "totalValueEUR": 73402.68,
-        "ajusteDiretoCount": 1,
-        "ajusteDiretoValueEUR": 17990,
-        "distinctBuyers": 2,
+        "contractCount": 3,
+        "totalValueEUR": 91018.2,
+        "ajusteDiretoCount": 2,
+        "ajusteDiretoValueEUR": 35605.52,
+        "distinctBuyers": 3,
         "firstYear": 2018,
-        "lastYear": 2024,
-        "duringLinkCount": 2,
-        "duringLinkValueEUR": 73402.68
+        "lastYear": 2026,
+        "duringLinkCount": 3,
+        "duringLinkValueEUR": 91018.2
       }
     }
   ],
@@ -68,6 +68,18 @@
           "valueEUR": 0
         },
         "competitorCount": 0
+      },
+      {
+        "year": 2026,
+        "supplier": {
+          "count": 1,
+          "valueEUR": 17615.52
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
       }
     ],
     "byProcedureType": {
@@ -76,8 +88,8 @@
         "valueEUR": 55412.68
       },
       "Ajuste Direto Regime Geral": {
-        "count": 1,
-        "valueEUR": 17990
+        "count": 2,
+        "valueEUR": 35605.52
       }
     },
     "supplierTop": [
@@ -98,6 +110,15 @@
         "otherPartyNif": "500122237",
         "otherPartyName": "Fundação INATEL",
         "object": "Substituição de caixilharia exterior no edifício da Fundação INATEL, em Évora"
+      },
+      {
+        "id": 15615309,
+        "date": "2026-09-14",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 17615.52,
+        "otherPartyNif": "501603409",
+        "otherPartyName": "Cinemateca Portuguesa - Museu do Cinema, IP",
+        "object": "AD/41/2026 - Empreitada para substituição de caixilharias na sala do CIRP (espaço 5.2), no edifício sede"
       }
     ],
     "buyerTop": [],
@@ -118,7 +139,7 @@
       "withAnuncioCount": 0,
       "meanDiscountPct": null
     },
-    "distinctBuyers": 2,
+    "distinctBuyers": 3,
     "distinctSuppliers": 0,
     "topBuyers": [
       {
@@ -132,6 +153,12 @@
         "name": "Fundação INATEL",
         "count": 1,
         "valueEUR": 17990
+      },
+      {
+        "nif": "501603409",
+        "name": "Cinemateca Portuguesa - Museu do Cinema, IP",
+        "count": 1,
+        "valueEUR": 17615.52
       }
     ],
     "topSuppliers": []

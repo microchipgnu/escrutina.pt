@@ -10,17 +10,43 @@
       "board": "Câmara Municipal",
       "startDate": "2025-10-31T20:11:00.000Z",
       "endDate": null,
+      "natureTypeLabel": "Substituição",
+      "year": 2026
+    },
+    {
+      "role": "Vereador",
+      "entity": "Câmara Municipal de Bragança",
+      "board": "Câmara Municipal",
+      "startDate": "2025-10-31T20:11:00.000Z",
+      "endDate": null,
       "natureTypeLabel": "Inicial",
       "year": 2026
     }
   ],
-  "declarationCount": 1,
-  "mostRecentDeclarationId": 12088,
+  "declarationCount": 2,
+  "mostRecentDeclarationId": 14927,
   "parliamentary": null,
-  "companies": [],
+  "companies": [
+    {
+      "nif": "219632111",
+      "displayName": "Autoridade Tributária e Aduaneira",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 14927,
+          "ongoing": true,
+          "declaredRole": "GITA",
+          "declaredStartDate": "2007-04-30T23:00:00Z",
+          "declarationYear": 2026
+        }
+      ],
+      "tier": "C",
+      "exposure": null
+    }
+  ],
   "selfContracting": null,
   "totals": {
-    "linkedCompanies": 0,
+    "linkedCompanies": 1,
     "companiesWithContracts": 0,
     "totalExposureEUR": 0
   }

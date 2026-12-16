@@ -8,21 +8,39 @@
       "role": "Presidente",
       "entity": "AdP - Águas de Portugal, SGPS, S.A.",
       "board": "Conselho de Administração",
+      "startDate": "2026-07-16T23:00:00.000Z",
+      "endDate": "2028-12-31T15:20:00.000Z",
+      "natureTypeLabel": "ReElection",
+      "year": 2026
+    },
+    {
+      "role": "Presidente",
+      "entity": "AdP - Águas de Portugal, SGPS, S.A.",
+      "board": "Conselho de Administração",
       "startDate": "2024-06-04T23:00:00.000Z",
       "endDate": "2025-12-31T00:00:00.000Z",
       "natureTypeLabel": "Inicial",
       "year": 2025
     }
   ],
-  "declarationCount": 1,
-  "mostRecentDeclarationId": 5283,
+  "declarationCount": 2,
+  "mostRecentDeclarationId": 14978,
   "parliamentary": null,
   "companies": [
     {
       "nif": "501559094",
       "displayName": "FCT Lisboa",
-      "canonicalName": "UNL - Faculdade de Ciências e Tecnologia",
+      "canonicalName": "Universidade Nova de Lisboa - Reitoria",
       "links": [
+        {
+          "kind": "activity",
+          "declarationId": 14978,
+          "ongoing": false,
+          "declaredRole": "Professor Universitário",
+          "declaredStartDate": "1984-04-02T23:00:00Z",
+          "declaredEndDate": "2024-06-04T23:00:00Z",
+          "declarationYear": 2026
+        },
         {
           "kind": "activity",
           "declarationId": 5283,
@@ -35,11 +53,11 @@
       ],
       "tier": "C",
       "exposure": {
-        "contractCount": 323,
-        "totalValueEUR": 27466273.94,
-        "ajusteDiretoCount": 211,
-        "ajusteDiretoValueEUR": 10748312.89,
-        "distinctBuyers": 156,
+        "contractCount": 345,
+        "totalValueEUR": 28742848.52,
+        "ajusteDiretoCount": 217,
+        "ajusteDiretoValueEUR": 10873602.89,
+        "distinctBuyers": 164,
         "firstYear": 2014,
         "lastYear": 2026,
         "duringLinkCount": 204,
@@ -97,8 +115,8 @@
           ],
           [
             2024,
-            32,
-            1197849.17
+            33,
+            1395849.17
           ],
           [
             2025,
@@ -107,8 +125,8 @@
           ],
           [
             2026,
-            35,
-            5857637.44
+            56,
+            6936212.02
           ]
         ]
       }
@@ -116,8 +134,16 @@
     {
       "nif": "500700800",
       "displayName": "Automovel Clube de Portugal",
-      "canonicalName": "Automóvel Clube de Portugal",
+      "canonicalName": "AUTOMÓVEL CLUB DE PORTUGAL",
       "links": [
+        {
+          "kind": "activity",
+          "declarationId": 14978,
+          "ongoing": true,
+          "declaredRole": "Vogal da Direção",
+          "declaredStartDate": "2023-04-02T23:00:00Z",
+          "declarationYear": 2026
+        },
         {
           "kind": "activity",
           "declarationId": 5283,
@@ -129,15 +155,15 @@
       ],
       "tier": "B",
       "exposure": {
-        "contractCount": 30,
-        "totalValueEUR": 1981644.74,
+        "contractCount": 32,
+        "totalValueEUR": 2033644.74,
         "ajusteDiretoCount": 30,
         "ajusteDiretoValueEUR": 1981644.74,
-        "distinctBuyers": 11,
+        "distinctBuyers": 12,
         "firstYear": 2013,
-        "lastYear": 2025,
-        "duringLinkCount": 8,
-        "duringLinkValueEUR": 259867.72,
+        "lastYear": 2026,
+        "duringLinkCount": 10,
+        "duringLinkValueEUR": 311867.72,
         "byYear": [
           [
             2013,
@@ -181,13 +207,18 @@
           ],
           [
             2024,
-            4,
-            131837.72
+            5,
+            173837.72
           ],
           [
             2025,
             2,
             95500
+          ],
+          [
+            2026,
+            1,
+            10000
           ]
         ]
       }
@@ -197,6 +228,14 @@
       "displayName": "SISIDRO, LDA",
       "canonicalName": "Sisidro - Gabinete de Estudos de Sistemas Ambientais, Lda.",
       "links": [
+        {
+          "kind": "shareholding",
+          "declarationId": 14978,
+          "ongoing": true,
+          "declaredSharePercent": 1,
+          "declaredSocialValueEUR": 500000,
+          "declarationYear": 2026
+        },
         {
           "kind": "shareholding",
           "declarationId": 5283,
@@ -249,8 +288,17 @@
     {
       "nif": "500645345",
       "displayName": "GELPEIXE",
-      "canonicalName": "GELPEIXE",
+      "canonicalName": "Gelpeixe",
       "links": [
+        {
+          "kind": "activity",
+          "declarationId": 14978,
+          "ongoing": false,
+          "declaredRole": "Vogal Conselho Fiscal",
+          "declaredStartDate": "2024-03-14T00:00:00Z",
+          "declaredEndDate": "2024-06-04T23:00:00Z",
+          "declarationYear": 2026
+        },
         {
           "kind": "activity",
           "declarationId": 5283,
@@ -303,6 +351,15 @@
       "links": [
         {
           "kind": "activity",
+          "declarationId": 14978,
+          "ongoing": false,
+          "declaredRole": "Deputado Municipal",
+          "declaredStartDate": "2021-09-30T23:00:00Z",
+          "declaredEndDate": "2024-06-04T23:00:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "activity",
           "declarationId": 5283,
           "ongoing": false,
           "declaredRole": "Deputado Municipal",
@@ -319,6 +376,6 @@
   "totals": {
     "linkedCompanies": 5,
     "companiesWithContracts": 4,
-    "totalExposureEUR": 29948657.42
+    "totalExposureEUR": 31277232
   }
 }

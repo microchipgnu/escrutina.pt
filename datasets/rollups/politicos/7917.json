@@ -9,19 +9,86 @@
       "entity": "Unidade Local de Saúde de Amadora/Sintra, E.P.E.",
       "board": "Conselho de Administração",
       "startDate": "2025-03-04T18:48:00.000Z",
+      "endDate": "2026-02-18T16:10:00.000Z",
+      "natureTypeLabel": "Cessação",
+      "year": 2026
+    },
+    {
+      "role": "Vogal",
+      "entity": "Unidade Local de Saúde de Amadora/Sintra, E.P.E.",
+      "board": "Conselho de Administração",
+      "startDate": "2025-03-04T18:48:00.000Z",
       "endDate": null,
       "natureTypeLabel": "Inicial",
       "year": 2026
     }
   ],
-  "declarationCount": 1,
-  "mostRecentDeclarationId": 12795,
+  "declarationCount": 2,
+  "mostRecentDeclarationId": 14321,
   "parliamentary": null,
   "companies": [
+    {
+      "nif": "503035416",
+      "displayName": "Unidade Local de Amadora Sintra",
+      "canonicalName": "Unidade Local de Saude Amadora/Sintra, E.P.E.",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 14321,
+          "ongoing": false,
+          "declaredRole": "Vogal",
+          "declaredStartDate": "2025-03-04T16:17:00Z",
+          "declaredEndDate": "2026-02-18T16:17:00Z",
+          "declarationYear": 2026
+        }
+      ],
+      "tier": "B",
+      "exposure": {
+        "contractCount": 16,
+        "totalValueEUR": 490450.3,
+        "ajusteDiretoCount": 2,
+        "ajusteDiretoValueEUR": 30188,
+        "distinctBuyers": 6,
+        "firstYear": 2016,
+        "lastYear": 2026,
+        "duringLinkCount": 4,
+        "duringLinkValueEUR": 166932.01,
+        "byYear": [
+          [
+            2016,
+            1,
+            24000
+          ],
+          [
+            2024,
+            3,
+            170707
+          ],
+          [
+            2025,
+            4,
+            166932.01
+          ],
+          [
+            2026,
+            8,
+            128811.29
+          ]
+        ]
+      }
+    },
     {
       "nif": "508481278",
       "displayName": "Unidade Local de Saúde de Santa Maria",
       "links": [
+        {
+          "kind": "activity",
+          "declarationId": 14321,
+          "ongoing": true,
+          "declaredRole": "Administradora Hospitalar",
+          "declaredStartDate": "2001-02-01T00:00:00Z",
+          "declarationYear": 2026
+        },
         {
           "kind": "activity",
           "declarationId": 12795,
@@ -37,8 +104,8 @@
   ],
   "selfContracting": null,
   "totals": {
-    "linkedCompanies": 1,
-    "companiesWithContracts": 0,
-    "totalExposureEUR": 0
+    "linkedCompanies": 2,
+    "companiesWithContracts": 1,
+    "totalExposureEUR": 490450.3
   }
 }

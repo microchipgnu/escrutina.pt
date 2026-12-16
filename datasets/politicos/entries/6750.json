@@ -2,9 +2,69 @@
   "schemaVersion": 1,
   "holderId": 6750,
   "name": "Sandro Manuel Botelho Raposo",
-  "nif": "198154135",
+  "nif": null,
   "oppositionKeys": [],
   "declarations": [
+    {
+      "declarationId": 15083,
+      "natureType": 16,
+      "natureTypeLabel": "Replace",
+      "year": 2026,
+      "startDate": "2024-07-11T15:35:00.000Z",
+      "endDate": null,
+      "entity": "SATA - Gestão de Aeródromos, S.A.",
+      "board": "Conselho de Administração",
+      "role": "Vogal Executivo",
+      "deliveryDate": "2026-11-03T11:31:23.847Z"
+    },
+    {
+      "declarationId": 15082,
+      "natureType": 16,
+      "natureTypeLabel": "Replace",
+      "year": 2026,
+      "startDate": "2024-07-11T15:35:00.000Z",
+      "endDate": null,
+      "entity": "SATA Internacional - Azores Airlines, S.A.",
+      "board": "Conselho de Administração",
+      "role": "Vogal Executivo",
+      "deliveryDate": "2026-11-03T11:30:22.707Z"
+    },
+    {
+      "declarationId": 15081,
+      "natureType": 16,
+      "natureTypeLabel": "Replace",
+      "year": 2026,
+      "startDate": "2024-07-11T15:35:00.000Z",
+      "endDate": null,
+      "entity": "SATA Holding, S.A.",
+      "board": "Conselho de Administração",
+      "role": "Vogal Executivo",
+      "deliveryDate": "2026-11-03T11:29:19.490Z"
+    },
+    {
+      "declarationId": 15080,
+      "natureType": 16,
+      "natureTypeLabel": "Replace",
+      "year": 2026,
+      "startDate": "2024-07-11T15:35:00.000Z",
+      "endDate": null,
+      "entity": "SATA Air Açores - Sociedade Açoriana de Transportes Aéreos, S.A.",
+      "board": "Conselho de Administração",
+      "role": "Vogal Executivo",
+      "deliveryDate": "2026-11-03T11:27:58.733Z"
+    },
+    {
+      "declarationId": 15079,
+      "natureType": 1,
+      "natureTypeLabel": "Inicial",
+      "year": 2026,
+      "startDate": "2026-04-02T00:00:00.000Z",
+      "endDate": null,
+      "entity": "SATA Handling, S.A.",
+      "board": "Conselho de Administração",
+      "role": "Vogal",
+      "deliveryDate": "2026-11-03T11:25:51.997Z"
+    },
     {
       "declarationId": 13953,
       "natureType": 16,
@@ -102,8 +162,724 @@
       "deliveryDate": "2024-09-08T17:16:33.140Z"
     }
   ],
-  "mostRecentDeclarationId": 13953,
+  "mostRecentDeclarationId": 15083,
   "content": [
+    {
+      "declarationId": 15083,
+      "fields": [
+        {
+          "uuid": "d34723dc-dc8f-4515-abc3-eb2a16d58ed1",
+          "label": "Outro Titular",
+          "type": "Text",
+          "value": "Sandro Manuel Botelho Raposo"
+        },
+        {
+          "uuid": "b8de313d-cc0d-445d-b211-368794d7a2df",
+          "label": "Exercício de funções em regime de exclusividade",
+          "type": "RadioBtn",
+          "value": "0"
+        },
+        {
+          "uuid": "54854c64-5845-40bb-a536-8c03da55420a",
+          "label": "Sexo",
+          "type": "RadioBtn",
+          "value": "M"
+        },
+        {
+          "uuid": "a5bf96eb-8af0-4c05-bb76-a15f57f8490d",
+          "label": "Naturalidade",
+          "type": "Text",
+          "value": "Rosto do Cão (Livramento)"
+        },
+        {
+          "uuid": "25fa81a1-70d2-4fca-8292-4717ba2e8cdb",
+          "label": "Data nascimento",
+          "type": "DatePicker",
+          "value": "1974-03-08T00:00:00"
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826211",
+          "label": "Estado Civil",
+          "type": "Multiselect",
+          "value": 1
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826212",
+          "label": "Regime de Bens",
+          "type": "Multiselect",
+          "value": 0
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826213",
+          "label": "Nome do cônjuge ou unido/a de facto",
+          "type": "Text",
+          "value": "Sandra Patricia Bulhoes Torres Raposo"
+        },
+        {
+          "uuid": "2b75bfd8-392e-49d7-866f-1353a5e765c3",
+          "label": "Concelho",
+          "type": "Text",
+          "value": "Ponta Delgada"
+        }
+      ],
+      "lists": [
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 0,
+          "cells": {
+            "col1": "Vogal executivo",
+            "col2": "SATA Holding, S.A.",
+            "col3": "Sociedade Holding do grupo SATA - aviação comercial",
+            "col4": "Ponta Delgada",
+            "col5": "1",
+            "col6": "2024-07-11T12:21:00Z",
+            "col7": null,
+            "col8": null,
+            "col9": "517234351"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 1,
+          "cells": {
+            "col1": "Vogal executivo",
+            "col2": "SATA Air Açores – Sociedade Açoriana de Transportes Aéreos, ",
+            "col3": "Companhia aérea comercial",
+            "col4": "Ponta Delgada",
+            "col5": "1",
+            "col6": "2024-07-11T12:22:00Z",
+            "col7": null,
+            "col8": null,
+            "col9": "512005095"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 2,
+          "cells": {
+            "col1": "Vogal executivo",
+            "col2": "SATA Internacional – Azores Airlines, S.A.",
+            "col3": "Companhia aérea comercial",
+            "col4": "Ponta Delgada",
+            "col5": "1",
+            "col6": "2024-07-11T12:24:00Z",
+            "col7": null,
+            "col8": null,
+            "col9": "512029393"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 3,
+          "cells": {
+            "col1": "Vogal executivo",
+            "col2": "SATA Gestão de Aeródromos, S.A.",
+            "col3": "Sociedade gestora de aeródromos dos Açores",
+            "col4": "Ponta Delgada",
+            "col5": "1",
+            "col6": "2024-07-11T10:46:00Z",
+            "col7": null,
+            "col8": null,
+            "col9": "512087954"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 4,
+          "cells": {
+            "col1": "Vogal Executivo",
+            "col2": "SATA Handling, S.A.",
+            "col3": "Prestação de Serviços de Assistência em Escala",
+            "col4": "Ponta Delgada",
+            "col5": "1",
+            "col6": "2026-04-02T00:00:00Z",
+            "col7": null,
+            "col8": null,
+            "col9": "519251423"
+          }
+        }
+      ],
+      "hiddenByReason": {
+        "0": 227,
+        "1": 92,
+        "4": 11,
+        "5": 1
+      }
+    },
+    {
+      "declarationId": 15082,
+      "fields": [
+        {
+          "uuid": "d34723dc-dc8f-4515-abc3-eb2a16d58ed1",
+          "label": "Outro Titular",
+          "type": "Text",
+          "value": "Sandro Manuel Botelho Raposo"
+        },
+        {
+          "uuid": "b8de313d-cc0d-445d-b211-368794d7a2df",
+          "label": "Exercício de funções em regime de exclusividade",
+          "type": "RadioBtn",
+          "value": "0"
+        },
+        {
+          "uuid": "54854c64-5845-40bb-a536-8c03da55420a",
+          "label": "Sexo",
+          "type": "RadioBtn",
+          "value": "M"
+        },
+        {
+          "uuid": "a5bf96eb-8af0-4c05-bb76-a15f57f8490d",
+          "label": "Naturalidade",
+          "type": "Text",
+          "value": "Rosto do Cão (Livramento)"
+        },
+        {
+          "uuid": "25fa81a1-70d2-4fca-8292-4717ba2e8cdb",
+          "label": "Data nascimento",
+          "type": "DatePicker",
+          "value": "1974-03-08T00:00:00"
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826211",
+          "label": "Estado Civil",
+          "type": "Multiselect",
+          "value": 1
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826212",
+          "label": "Regime de Bens",
+          "type": "Multiselect",
+          "value": 0
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826213",
+          "label": "Nome do cônjuge ou unido/a de facto",
+          "type": "Text",
+          "value": "Sandra Patricia Bulhoes Torres Raposo"
+        },
+        {
+          "uuid": "2b75bfd8-392e-49d7-866f-1353a5e765c3",
+          "label": "Concelho",
+          "type": "Text",
+          "value": "Ponta Delgada"
+        }
+      ],
+      "lists": [
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 0,
+          "cells": {
+            "col1": "Vogal Executivo",
+            "col2": "SATA Holding, S.A.",
+            "col3": "Sociedade holding do Grupo",
+            "col4": "Ponta Delgada",
+            "col5": "1",
+            "col6": "2024-07-11T00:00:00Z",
+            "col7": null,
+            "col8": null,
+            "col9": "517234351"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 1,
+          "cells": {
+            "col1": "Vogal Executivo",
+            "col2": "SATA Air Açores – Sociedade Açoriana de Transportes Aéreos, ",
+            "col3": "Companhia aérea comercial",
+            "col4": "Ponta Delgada",
+            "col5": "1",
+            "col6": "2024-07-11T00:00:00Z",
+            "col7": null,
+            "col8": null,
+            "col9": "512005095"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 2,
+          "cells": {
+            "col1": "Vogal Executivo",
+            "col2": "SATA Gestão de Aeródromos, S.A.",
+            "col3": "Sociedade Gestora de aeródromos dos Açores",
+            "col4": "Ponta Delgada",
+            "col5": "1",
+            "col6": "2024-07-11T00:00:00Z",
+            "col7": null,
+            "col8": null,
+            "col9": "512087954"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 3,
+          "cells": {
+            "col1": "Vogal Executivo",
+            "col2": "SATA Internacional - Azores Airlines, S.A.",
+            "col3": "Companhia aérea comercial",
+            "col4": "Ponta Delgada",
+            "col5": "1",
+            "col6": "2024-07-11T10:48:00Z",
+            "col7": null,
+            "col8": null,
+            "col9": "512029393"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 4,
+          "cells": {
+            "col1": "Vogal Executivo",
+            "col2": "SATA Handling, S.A.",
+            "col3": "Prestação de Serviços de Assistência em Escala",
+            "col4": "Ponta Delgada",
+            "col5": "1",
+            "col6": "2026-04-02T00:00:00Z",
+            "col7": null,
+            "col8": null,
+            "col9": "519251423"
+          }
+        }
+      ],
+      "hiddenByReason": {
+        "0": 227,
+        "1": 92,
+        "4": 11,
+        "5": 1
+      }
+    },
+    {
+      "declarationId": 15081,
+      "fields": [
+        {
+          "uuid": "d34723dc-dc8f-4515-abc3-eb2a16d58ed1",
+          "label": "Outro Titular",
+          "type": "Text",
+          "value": "Sandro Manuel Botelho Raposo"
+        },
+        {
+          "uuid": "b8de313d-cc0d-445d-b211-368794d7a2df",
+          "label": "Exercício de funções em regime de exclusividade",
+          "type": "RadioBtn",
+          "value": "0"
+        },
+        {
+          "uuid": "54854c64-5845-40bb-a536-8c03da55420a",
+          "label": "Sexo",
+          "type": "RadioBtn",
+          "value": "M"
+        },
+        {
+          "uuid": "a5bf96eb-8af0-4c05-bb76-a15f57f8490d",
+          "label": "Naturalidade",
+          "type": "Text",
+          "value": "Rosto do Cão (Livramento)"
+        },
+        {
+          "uuid": "25fa81a1-70d2-4fca-8292-4717ba2e8cdb",
+          "label": "Data nascimento",
+          "type": "DatePicker",
+          "value": "1974-03-08T00:00:00"
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826211",
+          "label": "Estado Civil",
+          "type": "Multiselect",
+          "value": 1
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826212",
+          "label": "Regime de Bens",
+          "type": "Multiselect",
+          "value": 0
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826213",
+          "label": "Nome do cônjuge ou unido/a de facto",
+          "type": "Text",
+          "value": "Sandra Patricia Bulhoes Torres Raposo"
+        },
+        {
+          "uuid": "2b75bfd8-392e-49d7-866f-1353a5e765c3",
+          "label": "Concelho",
+          "type": "Text",
+          "value": "Ponta Delgada"
+        }
+      ],
+      "lists": [
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 0,
+          "cells": {
+            "col1": "Vogal Executivo",
+            "col2": "SATA Air Açores – Sociedade Açoriana de Transportes Aéreos, ",
+            "col3": "Companhia aérea comercial",
+            "col4": "Ponta Delgada",
+            "col5": "1",
+            "col6": "2024-07-11T00:00:00Z",
+            "col7": null,
+            "col8": null,
+            "col9": "512005095"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 1,
+          "cells": {
+            "col1": "Vogal Executivo",
+            "col2": "SATA Internacional – Azores Airlines, S.A.",
+            "col3": "Companhia aérea comercial",
+            "col4": "Ponta Delgada",
+            "col5": "1",
+            "col6": "2024-07-11T00:00:00Z",
+            "col7": null,
+            "col8": null,
+            "col9": "512029393"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 2,
+          "cells": {
+            "col1": "Vogal Executivo",
+            "col2": "SATA Gestão de Aeródromos, S.A.",
+            "col3": "Sociedade Gestora de aeródromos dos Açores",
+            "col4": "Ponta Delgada",
+            "col5": "1",
+            "col6": "2024-07-11T00:00:00Z",
+            "col7": null,
+            "col8": null,
+            "col9": "512087954"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 3,
+          "cells": {
+            "col1": "Vogal Executivo",
+            "col2": "SATA Holding, S.A.",
+            "col3": "Sociedade Holding do grupo SATA - aviação comercial",
+            "col4": "Ponta Delgada",
+            "col5": "1",
+            "col6": "2024-07-11T10:49:00Z",
+            "col7": null,
+            "col8": null,
+            "col9": "517234351"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 4,
+          "cells": {
+            "col1": "Vogal Executivo",
+            "col2": "SATA Handling, S.A.",
+            "col3": "Prestação de Serviços de Assistência em Escala",
+            "col4": "Ponta Delgada",
+            "col5": "1",
+            "col6": "2026-04-02T00:00:00Z",
+            "col7": null,
+            "col8": null,
+            "col9": "519251423"
+          }
+        }
+      ],
+      "hiddenByReason": {
+        "0": 227,
+        "1": 92,
+        "4": 11,
+        "5": 1
+      }
+    },
+    {
+      "declarationId": 15080,
+      "fields": [
+        {
+          "uuid": "d34723dc-dc8f-4515-abc3-eb2a16d58ed1",
+          "label": "Outro Titular",
+          "type": "Text",
+          "value": "Sandro Manuel Botelho Raposo"
+        },
+        {
+          "uuid": "b8de313d-cc0d-445d-b211-368794d7a2df",
+          "label": "Exercício de funções em regime de exclusividade",
+          "type": "RadioBtn",
+          "value": "0"
+        },
+        {
+          "uuid": "54854c64-5845-40bb-a536-8c03da55420a",
+          "label": "Sexo",
+          "type": "RadioBtn",
+          "value": "M"
+        },
+        {
+          "uuid": "a5bf96eb-8af0-4c05-bb76-a15f57f8490d",
+          "label": "Naturalidade",
+          "type": "Text",
+          "value": "Rosto do Cão (Livramento)"
+        },
+        {
+          "uuid": "25fa81a1-70d2-4fca-8292-4717ba2e8cdb",
+          "label": "Data nascimento",
+          "type": "DatePicker",
+          "value": "1974-03-08T00:00:00"
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826211",
+          "label": "Estado Civil",
+          "type": "Multiselect",
+          "value": 1
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826212",
+          "label": "Regime de Bens",
+          "type": "Multiselect",
+          "value": 0
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826213",
+          "label": "Nome do cônjuge ou unido/a de facto",
+          "type": "Text",
+          "value": "Sandra Patricia Bulhoes Torres Raposo"
+        },
+        {
+          "uuid": "2b75bfd8-392e-49d7-866f-1353a5e765c3",
+          "label": "Concelho",
+          "type": "Text",
+          "value": "Ponta Delgada"
+        }
+      ],
+      "lists": [
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 0,
+          "cells": {
+            "col1": "Vogal Executivo",
+            "col2": "SATA Holding, S.A.",
+            "col3": "Sociedade holding do Grupo",
+            "col4": "Ponta Delgada",
+            "col5": "1",
+            "col6": "2024-07-11T00:00:00Z",
+            "col7": null,
+            "col8": null,
+            "col9": "517234351"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 1,
+          "cells": {
+            "col1": "Vogal Executivo",
+            "col2": "SATA Internacional – Azores Airlines, S.A.",
+            "col3": "Companhia aérea comercial",
+            "col4": "Ponta Delgada",
+            "col5": "1",
+            "col6": "2024-07-11T00:00:00Z",
+            "col7": null,
+            "col8": null,
+            "col9": "512029393"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 2,
+          "cells": {
+            "col1": "Vogal Executivo",
+            "col2": "SATA Gestão de Aeródromos, S.A.",
+            "col3": "Sociedade Gestora de aeródromos dos Açores",
+            "col4": "Ponta Delgada",
+            "col5": "1",
+            "col6": "2024-07-11T00:00:00Z",
+            "col7": null,
+            "col8": null,
+            "col9": "512087954"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 3,
+          "cells": {
+            "col1": "Vogal Executivo",
+            "col2": "SATA Air Açores - Sociedade Açoriana de Transportes Aéreos",
+            "col3": "Companhia aérea comercial",
+            "col4": "Ponta Delgada",
+            "col5": "1",
+            "col6": "2024-07-11T10:51:00Z",
+            "col7": null,
+            "col8": null,
+            "col9": "512005095"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 4,
+          "cells": {
+            "col1": "Vogal Executivo",
+            "col2": "SATA Handling, S.A.",
+            "col3": "Prestação de Serviços de Assistência em Escala",
+            "col4": "Ponta Delgada",
+            "col5": "1",
+            "col6": "2026-04-02T00:00:00Z",
+            "col7": null,
+            "col8": null,
+            "col9": "519251423"
+          }
+        }
+      ],
+      "hiddenByReason": {
+        "0": 227,
+        "1": 92,
+        "4": 11,
+        "5": 1
+      }
+    },
+    {
+      "declarationId": 15079,
+      "fields": [
+        {
+          "uuid": "6a4b3e2d-c82c-49f8-a1c0-5ad86ddb0d67",
+          "label": "Outro Cargo/Função",
+          "type": "Text",
+          "value": "Vogal Executivo"
+        },
+        {
+          "uuid": "d34723dc-dc8f-4515-abc3-eb2a16d58ed1",
+          "label": "Outro Titular",
+          "type": "Text",
+          "value": "Sandro Manuel Botelho Raposo"
+        },
+        {
+          "uuid": "b8de313d-cc0d-445d-b211-368794d7a2df",
+          "label": "Exercício de funções em regime de exclusividade",
+          "type": "RadioBtn",
+          "value": "0"
+        },
+        {
+          "uuid": "54854c64-5845-40bb-a536-8c03da55420a",
+          "label": "Sexo",
+          "type": "RadioBtn",
+          "value": "M"
+        },
+        {
+          "uuid": "a5bf96eb-8af0-4c05-bb76-a15f57f8490d",
+          "label": "Naturalidade",
+          "type": "Text",
+          "value": "Rosto do Cão (Livramento)"
+        },
+        {
+          "uuid": "25fa81a1-70d2-4fca-8292-4717ba2e8cdb",
+          "label": "Data nascimento",
+          "type": "DatePicker",
+          "value": "1974-03-08T00:00:00"
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826211",
+          "label": "Estado Civil",
+          "type": "Multiselect",
+          "value": 1
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826212",
+          "label": "Regime de Bens",
+          "type": "Multiselect",
+          "value": 0
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826213",
+          "label": "Nome do cônjuge ou unido/a de facto",
+          "type": "Text",
+          "value": "Sandra Patricia Bulhoes Torres Raposo"
+        },
+        {
+          "uuid": "2b75bfd8-392e-49d7-866f-1353a5e765c3",
+          "label": "Concelho",
+          "type": "Text",
+          "value": "Ponta Delgada"
+        }
+      ],
+      "lists": [
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 0,
+          "cells": {
+            "col1": "Vogal Executivo",
+            "col2": "SATA Holding, S.A.",
+            "col3": "Sociedade holding do Grupo",
+            "col4": "Ponta Delgada",
+            "col5": "1",
+            "col6": "2024-07-11T00:00:00Z",
+            "col7": null,
+            "col8": null,
+            "col9": "517234351"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 1,
+          "cells": {
+            "col1": "Vogal Executivo",
+            "col2": "SATA Internacional – Azores Airlines, S.A.",
+            "col3": "Companhia aérea comercial",
+            "col4": "Ponta Delgada",
+            "col5": "1",
+            "col6": "2024-07-11T00:00:00Z",
+            "col7": null,
+            "col8": null,
+            "col9": "512029393"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 2,
+          "cells": {
+            "col1": "Vogal Executivo",
+            "col2": "SATA Gestão de Aeródromos, S.A.",
+            "col3": "Sociedade Gestora de aeródromos dos Açores",
+            "col4": "Ponta Delgada",
+            "col5": "1",
+            "col6": "2024-07-11T00:00:00Z",
+            "col7": null,
+            "col8": null,
+            "col9": "512087954"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 3,
+          "cells": {
+            "col1": "Vogal Executivo",
+            "col2": "SATA Air Açores - Sociedade Açoriana de Transportes Aéreos",
+            "col3": "Companhia aérea comercial",
+            "col4": "Ponta Delgada",
+            "col5": "1",
+            "col6": "2024-07-11T10:51:00Z",
+            "col7": null,
+            "col8": null,
+            "col9": "512005095"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 4,
+          "cells": {
+            "col1": "Vogal Executivo",
+            "col2": "SATA Handling, S.A.",
+            "col3": "Prestação de Serviços de Assistência em Escala",
+            "col4": "Ponta Delgada",
+            "col5": "1",
+            "col6": "2026-04-02T00:00:00Z",
+            "col7": null,
+            "col8": null,
+            "col9": "519251423"
+          }
+        }
+      ],
+      "hiddenByReason": {
+        "0": 227,
+        "1": 92,
+        "4": 11,
+        "5": 1
+      }
+    },
     {
       "declarationId": 13953,
       "fields": [
@@ -880,7 +1656,7 @@
   "provenance": {
     "sourceId": "entidade_transparencia",
     "sourceUrl": "https://entidadetransparencia.pt/titularidades/holder-6750/declaracoes",
-    "fetchedAt": "2026-07-27T06:34:52.161Z",
+    "fetchedAt": "2026-12-16T16:13:14.183Z",
     "extractorVersion": "ept-declarations@0.2.0"
   }
 }

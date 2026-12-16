@@ -1,0 +1,139 @@
+{
+  "schemaVersion": 1,
+  "holderId": 6102,
+  "name": "João Pedro Marquis Garcia Rodrigues",
+  "nif": null,
+  "oppositionKeys": [],
+  "declarations": [
+    {
+      "declarationId": 14587,
+      "natureType": 1,
+      "natureTypeLabel": "Inicial",
+      "year": 2026,
+      "startDate": "2026-07-01T10:08:00.000Z",
+      "endDate": null,
+      "entity": "Comissão Nacional para os Direitos das Crianças e Jovens",
+      "board": "Comissão Nacional",
+      "role": "Diretor Executivo",
+      "deliveryDate": "2026-08-13T13:40:33.573Z"
+    }
+  ],
+  "mostRecentDeclarationId": 14587,
+  "content": [
+    {
+      "declarationId": 14587,
+      "fields": [
+        {
+          "uuid": "c83b94a9-5d7a-4061-a001-0c3522d2e533",
+          "label": "Outra Entidade",
+          "type": "Text",
+          "value": "Comissão Nacional para os Direitos das Crianças e Jovens"
+        },
+        {
+          "uuid": "6a4b3e2d-c82c-49f8-a1c0-5ad86ddb0d67",
+          "label": "Outro Cargo/Função",
+          "type": "Text",
+          "value": "Diretor Executivo"
+        },
+        {
+          "uuid": "d34723dc-dc8f-4515-abc3-eb2a16d58ed1",
+          "label": "Outro Titular",
+          "type": "Text",
+          "value": "João Pedro Marquis Garcia da Eira Rodrigues"
+        },
+        {
+          "uuid": "b8de313d-cc0d-445d-b211-368794d7a2df",
+          "label": "Exercício de funções em regime de exclusividade",
+          "type": "RadioBtn",
+          "value": "1"
+        },
+        {
+          "uuid": "54854c64-5845-40bb-a536-8c03da55420a",
+          "label": "Sexo",
+          "type": "RadioBtn",
+          "value": "M"
+        },
+        {
+          "uuid": "a5bf96eb-8af0-4c05-bb76-a15f57f8490d",
+          "label": "Naturalidade",
+          "type": "Text",
+          "value": "Arranhó "
+        },
+        {
+          "uuid": "25fa81a1-70d2-4fca-8292-4717ba2e8cdb",
+          "label": "Data nascimento",
+          "type": "DatePicker",
+          "value": "1989-06-05T00:00:00"
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826211",
+          "label": "Estado Civil",
+          "type": "Multiselect",
+          "value": 1
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826212",
+          "label": "Regime de Bens",
+          "type": "Multiselect",
+          "value": 0
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826213",
+          "label": "Nome do cônjuge ou unido/a de facto",
+          "type": "Text",
+          "value": "Inês Sofia Oliveira da Eira Rodrigues"
+        },
+        {
+          "uuid": "2b75bfd8-392e-49d7-866f-1353a5e765c3",
+          "label": "Concelho",
+          "type": "Text",
+          "value": "ARRUDA DOS VINHOS"
+        }
+      ],
+      "lists": [
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 0,
+          "cells": {
+            "col1": "Vereador (sem pelouro)",
+            "col2": "Município de Arruda dos Vinhos",
+            "col3": "Administração local",
+            "col4": "Arruda dos vinhos",
+            "col5": "0",
+            "col6": "2021-09-27T12:35:00Z",
+            "col7": "2025-04-09T23:00:00Z",
+            "col8": null,
+            "col9": "505307685"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 1,
+          "cells": {
+            "col1": "Advogado",
+            "col2": "AICEP",
+            "col3": "Investimento e internacionalização da economia portuguesa",
+            "col4": "Lisboa",
+            "col5": "1",
+            "col6": "2022-07-01T12:38:00Z",
+            "col7": "2024-04-14T12:38:00Z",
+            "col8": null,
+            "col9": "506320120"
+          }
+        }
+      ],
+      "hiddenByReason": {
+        "0": 233,
+        "1": 87,
+        "4": 10,
+        "5": 1
+      }
+    }
+  ],
+  "provenance": {
+    "sourceId": "entidade_transparencia",
+    "sourceUrl": "https://entidadetransparencia.pt/titularidades/holder-6102/declaracoes",
+    "fetchedAt": "2026-12-16T15:58:28.547Z",
+    "extractorVersion": "ept-declarations@0.2.0"
+  }
+}

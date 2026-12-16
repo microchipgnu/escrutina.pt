@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
   "nif": "980420636",
-  "canonicalName": "ZURICH INSURANCE PLC - SUCURSAL EM PORTUGAL",
+  "canonicalName": "ZURICH",
   "declaredNames": [
     "Zurich"
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 184,
-    "supplierCount": 184,
-    "supplierTotalEUR": 5637468.27,
+    "totalContracts": 211,
+    "supplierCount": 211,
+    "supplierTotalEUR": 5887960.77,
     "buyerCount": 0,
     "buyerTotalEUR": 0
   },
@@ -29,15 +29,15 @@
       ],
       "ongoing": true,
       "exposure": {
-        "contractCount": 182,
-        "totalValueEUR": 3829820.53,
-        "ajusteDiretoCount": 95,
-        "ajusteDiretoValueEUR": 1192455.8,
-        "distinctBuyers": 78,
+        "contractCount": 224,
+        "totalValueEUR": 4478895.71,
+        "ajusteDiretoCount": 104,
+        "ajusteDiretoValueEUR": 1313941.62,
+        "distinctBuyers": 87,
         "firstYear": 2012,
         "lastYear": 2026,
-        "duringLinkCount": 172,
-        "duringLinkValueEUR": 3828628.24
+        "duringLinkCount": 214,
+        "duringLinkValueEUR": 4477703.42
       }
     }
   ],
@@ -106,8 +106,8 @@
       {
         "year": 2017,
         "supplier": {
-          "count": 6,
-          "valueEUR": 222079.87
+          "count": 7,
+          "valueEUR": 236853.32
         },
         "buyer": {
           "count": 0,
@@ -154,50 +154,50 @@
       {
         "year": 2021,
         "supplier": {
-          "count": 28,
-          "valueEUR": 824389.67
+          "count": 30,
+          "valueEUR": 837139.32
         },
         "buyer": {
           "count": 0,
           "valueEUR": 0
         },
-        "competitorCount": 12
+        "competitorCount": 10
       },
       {
         "year": 2022,
         "supplier": {
-          "count": 7,
-          "valueEUR": 60554.56
+          "count": 13,
+          "valueEUR": 179918.4
         },
         "buyer": {
           "count": 0,
           "valueEUR": 0
         },
-        "competitorCount": 11
+        "competitorCount": 10
       },
       {
         "year": 2023,
         "supplier": {
-          "count": 11,
-          "valueEUR": 102310.75
+          "count": 18,
+          "valueEUR": 356241.68
         },
         "buyer": {
           "count": 0,
           "valueEUR": 0
         },
-        "competitorCount": 7
+        "competitorCount": 5
       },
       {
         "year": 2024,
         "supplier": {
-          "count": 8,
-          "valueEUR": 71530.44
+          "count": 9,
+          "valueEUR": 90418.49
         },
         "buyer": {
           "count": 0,
           "valueEUR": 0
         },
-        "competitorCount": 33
+        "competitorCount": 32
       },
       {
         "year": 2025,
@@ -214,28 +214,28 @@
       {
         "year": 2026,
         "supplier": {
-          "count": 7,
-          "valueEUR": 74902.3
+          "count": 32,
+          "valueEUR": 304271.56
         },
         "buyer": {
           "count": 0,
           "valueEUR": 0
         },
-        "competitorCount": 3
+        "competitorCount": 13
       }
     ],
     "byProcedureType": {
       "Consulta Prévia": {
-        "count": 65,
-        "valueEUR": 1741778.57
+        "count": 79,
+        "valueEUR": 1982867.98
       },
       "Ajuste Direto Regime Geral": {
-        "count": 95,
-        "valueEUR": 1192455.8
+        "count": 104,
+        "valueEUR": 1313941.62
       },
       "Concurso público": {
-        "count": 12,
-        "valueEUR": 894393.87
+        "count": 31,
+        "valueEUR": 1180893.82
       },
       "Ajuste direto simplificado ao abrigo da Lei n.º 30/2021, de 21.05": {
         "count": 8,
@@ -254,8 +254,18 @@
         "valueEUR": 219000.23,
         "discountPct": 0.3306,
         "otherPartyNif": "509309844",
-        "otherPartyName": "Unidade Local de Saúde de Castelo Branco, E. P. E.",
+        "otherPartyName": "Unidade Local de Saúde de Castelo Branco, EPE",
         "object": "AQUISIÇÃO DE SEGUROS NO RAMO DE ACIDENTES DE TRABALHO PARA OS TRABALHADORES DA ULSCB, DURANTE O ANO DE 2026"
+      },
+      {
+        "id": 10430798,
+        "date": "2023-12-29",
+        "procedureType": "Concurso público",
+        "valueEUR": 155890,
+        "discountPct": 0.083,
+        "otherPartyNif": "504152980",
+        "otherPartyName": "Universidade Politécnica de Castelo Branco",
+        "object": "IPCB-2023CP011 Prestação de serviços de seguros 2024/2026"
       },
       {
         "id": 3988153,
@@ -264,7 +274,7 @@
         "valueEUR": 150000,
         "discountPct": 0,
         "otherPartyNif": "504152980",
-        "otherPartyName": "Instituto Politécnico de Castelo Branco",
+        "otherPartyName": "Universidade Politécnica de Castelo Branco",
         "object": "IPCB-2017CP002 - Prestação de serviços de seguros"
       },
       {
@@ -274,7 +284,7 @@
         "valueEUR": 133500,
         "discountPct": 0.11,
         "otherPartyNif": "504152980",
-        "otherPartyName": "Instituto Politécnico de Castelo Branco",
+        "otherPartyName": "Universidade Politécnica de Castelo Branco",
         "object": "Prestação de serviços de seguro"
       },
       {
@@ -284,7 +294,7 @@
         "valueEUR": 108925.59,
         "discountPct": 0.9318,
         "otherPartyNif": "502444010",
-        "otherPartyName": "Tratolixo - Tratamento de Residuos Sólidos, E. I. M. - Empresa Intermunicipal, S. A.",
+        "otherPartyName": "Tratolixo - Tratamento de Residuos Sólidos, EIM - Empresa Intermunicipal, SA",
         "object": "Aquisição de Serviços de Seguros - Responsabilidade Civil Exploração e Produtos, Responsabilidade Civil - Ambiental e Responsabilidade Civil"
       },
       {
@@ -302,10 +312,21 @@
         "date": "2025-10-31",
         "procedureType": "Concurso público",
         "valueEUR": 88053.61,
+        "valueAmendedEUR": 99842.56,
         "discountPct": 0.0731,
         "otherPartyNif": "506602222",
         "otherPartyName": "Freguesia de Benfica",
         "object": "Concurso Público n.º 13/2025 – Aquisição de serviços de seguros para a Junta de Freguesia de Benfica referentes a acidentes de trabalho e de"
+      },
+      {
+        "id": 15695197,
+        "date": "2026-09-24",
+        "procedureType": "Concurso público",
+        "valueEUR": 69807.58,
+        "discountPct": 0.0946,
+        "otherPartyNif": "504236679",
+        "otherPartyName": "D. Sancho - Ensino, Lda",
+        "object": "AQUISIÇÃO DE SERVIÇOS PARA A CELEBRAÇÃO E MANUTENÇÃO DE APÓLICES DE SEGUROS, DIRETAMENTE ÀS SEGURADORAS, NOS RAMOS DE ACIDENTES DE TRABALHO,"
       },
       {
         "id": 7855240,
@@ -313,7 +334,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 68595.08,
         "otherPartyNif": "507207416",
-        "otherPartyName": "Colégio Rainha D. Leonor, S. A.",
+        "otherPartyName": "Colégio Rainha D. Leonor, SA",
         "object": "Aquisição de serviços para a celebração e manutenção de apólices de seguros, diretamente às Seguradoras, nos ramos de Acidentes no Trabalho,"
       },
       {
@@ -322,7 +343,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 65989.12,
         "otherPartyNif": "505506149",
-        "otherPartyName": "ETPR - Escola Técnica e Profissional do Ribatejo, S. A.",
+        "otherPartyName": "ETPR - Escola Técnica e Profissional do Ribatejo, SA",
         "object": "Aquisição de serviços para a celebração e manutenção de apólices de seguros, diretamente às Seguradoras, nos ramos de Acidentes no Trabalho,"
       },
       {
@@ -331,7 +352,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 64364.28,
         "otherPartyNif": "504649752",
-        "otherPartyName": "Escola Profissional da Fundação D. Mariana Seixas, L.da",
+        "otherPartyName": "Escola Profissional D. Mariana Seixas, Lda",
         "object": "Aquisição de apólices de seguros 2018/2019, 2019/2020 e 2020/2021"
       },
       {
@@ -340,7 +361,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 63253.01,
         "otherPartyNif": "501758089",
-        "otherPartyName": "Instituto D. João V, L.da",
+        "otherPartyName": "Instituto D. João V, Lda",
         "object": "Aquisição de apólices de seguros 2018/2019, 2019/2020 e 2020/2021"
       },
       {
@@ -349,7 +370,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 62658.88,
         "otherPartyNif": "504649752",
-        "otherPartyName": "Escola Profissional D. Mariana Seixas, L.da",
+        "otherPartyName": "Escola Profissional D. Mariana Seixas, Lda",
         "object": "Aquisição de serviços para a celebração e manutenção de apólices de seguros, diretamente às Seguradoras, nos ramos de Acidentes no Trabalho,"
       },
       {
@@ -358,7 +379,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 61814.37,
         "otherPartyNif": "504491270",
-        "otherPartyName": "EPAMG - Sociedade de Ensino Profissional, L.da",
+        "otherPartyName": "EPAMG - Sociedade de Ensino Profissional, Lda",
         "object": "Aquisição de Apólices Seguros 2018/2019, 2019/2020 e 2020/2021"
       },
       {
@@ -367,7 +388,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 60912.97,
         "otherPartyNif": "505506149",
-        "otherPartyName": "ETPR - Escola Técnica e Profissional do Ribatejo, S. A.",
+        "otherPartyName": "ETPR - Escola Técnica e Profissional do Ribatejo, SA",
         "object": "Aquisição de Apólices Seguros 2018/2019, 2019/2020 e 2020/2021"
       },
       {
@@ -376,7 +397,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 60623.06,
         "otherPartyNif": "504547313",
-        "otherPartyName": "Escola Profissional da Mealhada, L.da",
+        "otherPartyName": "Escola Profissional da Mealhada, Unipessoal, Lda",
         "object": "Aquisição de Apólices de Seguros para os anos letivos 2020/2021, 2021/2022 e 2022/2023"
       },
       {
@@ -385,8 +406,17 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 60371.78,
         "otherPartyNif": "507207416",
-        "otherPartyName": "Colégio Rainha D. Leonor, S. A.",
+        "otherPartyName": "Colégio Rainha D. Leonor, SA",
         "object": "Aquisição de apólices de seguros 2018/2019, 2019/2020 e 2020/2021"
+      },
+      {
+        "id": 9494250,
+        "date": "2022-10-11",
+        "procedureType": "Consulta Prévia",
+        "valueEUR": 59772.17,
+        "otherPartyNif": "504236679",
+        "otherPartyName": "D. Sancho - Ensino, Lda",
+        "object": "Aquisição de Serviços para a celebração e manutenção e Apólices de Seguros, da D. Sancho Ensino, Lda. – Escola Profissional do Infante"
       },
       {
         "id": 1317081,
@@ -403,7 +433,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 56787.54,
         "otherPartyNif": "503251178",
-        "otherPartyName": "Colégio Dr. Luís Pereira da Costa, S. A.",
+        "otherPartyName": "Colégio Dr. Luís Pereira da Costa, SA",
         "object": "Aquisição e apólices de seguros 2018/2019, 2019/2020 e 2020/2021"
       },
       {
@@ -421,7 +451,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 51411.18,
         "otherPartyNif": "507253639",
-        "otherPartyName": "ETPM - Escola Técnica e Profissional de Mafra, S. A.",
+        "otherPartyName": "ETPM - Escola Técnica e Profissional de Mafra, SA",
         "object": "Aquisição de Apólices Seguros 2018/2019, 2019/2020 e 2020/2021"
       },
       {
@@ -430,7 +460,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 49223.54,
         "otherPartyNif": "507253639",
-        "otherPartyName": "ETPM - Escola Técnica e Profissional de Mafra, S. A.",
+        "otherPartyName": "ETPM - Escola Técnica e Profissional de Mafra, SA",
         "object": "Aquisição de serviços para a celebração e manutenção de apólices de seguros, diretamente às Seguradoras, nos ramos de Acidentes no Trabalho,"
       },
       {
@@ -439,7 +469,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 48195.59,
         "otherPartyNif": "507207416",
-        "otherPartyName": "Colégio Rainha D. Leonor, S. A.",
+        "otherPartyName": "Colégio Rainha D. Leonor, SA",
         "object": "Aquisição de apólices de seguros para os anos de 2016/2017 e 2017/2018"
       },
       {
@@ -448,7 +478,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 44561.75,
         "otherPartyNif": "501536965",
-        "otherPartyName": "Instituto Vaz Serra, Sociedade de Ensino, Cultura e Recreio, S. A.",
+        "otherPartyName": "Instituto Vaz Serra, Sociedade de Ensino, Cultura e Recreio, SA",
         "object": "Aquisição de Apólices Seguros 2018/2019, 2019/2020 e 2020/2021"
       },
       {
@@ -457,7 +487,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 44107.37,
         "otherPartyNif": "508894034",
-        "otherPartyName": "E. T. P. M. M. - Escola Técnica e Profissional Marquês de Marialva, S. A.",
+        "otherPartyName": "E. T. P. M. M. - Escola Técnica e Profissional Marquês de Marialva, SA",
         "object": "Aquisição de serviços para a celebração e manutenção de apólices de seguros, diretamente às Seguradoras, nos ramos de Acidentes no Trabalho,"
       },
       {
@@ -466,7 +496,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 43377.89,
         "otherPartyNif": "506361438",
-        "otherPartyName": "Instituto Português de Oncologia de Coimbra Francisco Gentil, E. P. E.",
+        "otherPartyName": "Instit. Port. Oncologia Coimbra Francisco Gentil",
         "object": "SEGUROS ACIDENTES TRABALHO 1ºTRIM 2016"
       },
       {
@@ -475,7 +505,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 43340.92,
         "otherPartyNif": "503251178",
-        "otherPartyName": "Colégio Dr. Luís Pereira da Costa, S. A.",
+        "otherPartyName": "Colégio Dr. Luís Pereira da Costa, SA",
         "object": "Aquisição de serviços para a celebração e manutenção de apólices de seguros, diretamente às Seguradoras, nos ramos de Acidentes no Trabalho,"
       },
       {
@@ -484,7 +514,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 41508.66,
         "otherPartyNif": "501758089",
-        "otherPartyName": "Instituto D. João V, L.da",
+        "otherPartyName": "Instituto D. João V, Lda",
         "object": "Aquisição de serviços para a celebração e manutenção de apólices de seguros, diretamente às Seguradoras, nos ramos de Acidentes no Trabalho,"
       },
       {
@@ -493,7 +523,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 39626.33,
         "otherPartyNif": "501758089",
-        "otherPartyName": "Instituto D. João V, L.da",
+        "otherPartyName": "Instituto D. João V, Lda",
         "object": "Aquisição de apólices de seguros para os anos de 2016/2017 e 2017/2018"
       },
       {
@@ -502,7 +532,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 38532.28,
         "otherPartyNif": "501536965",
-        "otherPartyName": "Instituto Vaz Serra, Sociedade de Ensino, Cultura e Recreio, S. A.",
+        "otherPartyName": "Instituto Vaz Serra, Sociedade de Ensino, Cultura e Recreio, SA",
         "object": "Aquisição de serviços para a celebração e manutenção de apólices de seguros, diretamente às Seguradoras, nos ramos de Acidentes no Trabalho,"
       },
       {
@@ -511,7 +541,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 37737.9,
         "otherPartyNif": "504649752",
-        "otherPartyName": "Escola Profissional da Fundação D. Mariana Seixas, L.da",
+        "otherPartyName": "Escola Profissional D. Mariana Seixas, Lda",
         "object": "Aquisição de apólices de seguros para os anos 2016/2017 e 2017/2018"
       },
       {
@@ -520,7 +550,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 37344.93,
         "otherPartyNif": "508894034",
-        "otherPartyName": "E. T. P. M. M. - Escola Técnica e Profissional Marquês de Marialva, S. A.",
+        "otherPartyName": "E. T. P. M. M. - Escola Técnica e Profissional Marquês de Marialva, SA",
         "object": "Aquisição de apólices de seguros 2018/2019, 2019/2020 e 2020/2021"
       },
       {
@@ -529,7 +559,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 37000,
         "otherPartyNif": "501510184",
-        "otherPartyName": "Iscte - Instituto Universitário de Lisboa",
+        "otherPartyName": "ISCTE - Instituto Universitário de Lisboa",
         "object": "2018/SFPRH/UPC/57 -CONTRATAÇÃO DE APÓLICE DE SEGURO ALL-RISKS 18/19"
       },
       {
@@ -539,8 +569,17 @@
         "valueEUR": 36477.25,
         "discountPct": 0.003,
         "otherPartyNif": "501227083",
-        "otherPartyName": "Associação para a Recuperação de Cidadãos Inadaptados da Lousã (ARCIL)",
+        "otherPartyName": "Associação Para a Recuperação de Cidadãos Inadaptados da Lousã - ARCIL",
         "object": "Aquisição de Apólice de Seguro de Acidentes de Trabalho para o ano 2026"
+      },
+      {
+        "id": 10343214,
+        "date": "2023-11-15",
+        "procedureType": "Consulta Prévia",
+        "valueEUR": 33600,
+        "otherPartyNif": "501462244",
+        "otherPartyName": "ALTERNÂNCIA - Ensino e Formação Profissional, C. R. L.",
+        "object": "Aquisição de serviços de seguros de acidentes pessoais dos alunos e formandos da Alternância"
       },
       {
         "id": 3872346,
@@ -548,7 +587,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 33193.15,
         "otherPartyNif": "503251178",
-        "otherPartyName": "Colégio Dr. Luís Pereira da Costa, S. A.",
+        "otherPartyName": "Colégio Dr. Luís Pereira da Costa, SA",
         "object": "Aquisição de apólices de seguros para os anos de 2016/2017 e 2017/2018"
       },
       {
@@ -557,7 +596,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 32570.34,
         "otherPartyNif": "504491270",
-        "otherPartyName": "EPAMG - Sociedade de Ensino Profissional, L.da",
+        "otherPartyName": "EPAMG - Sociedade de Ensino Profissional, Lda",
         "object": "Aquisição de serviços para a celebração e manutenção de apólices de seguros, diretamente às Seguradoras, nos ramos de Acidentes no Trabalho,"
       },
       {
@@ -575,7 +614,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 31788.37,
         "otherPartyNif": "509521584",
-        "otherPartyName": "Nazaré Forma - Ensino, Formação e Certificação Profissional, L.da",
+        "otherPartyName": "Nazaré Forma - Ensino, Formação e Certificação Profissional, Lda",
         "object": "Aquisição de Apólices de Seguros para os anos letivos 2020/2021, 2021/2022 e 2022/2023"
       },
       {
@@ -588,13 +627,31 @@
         "object": "O objeto do contrato consiste na contratação de seguros para formação profissional para a Associação Comercial e Industrial e Serviços de Ba"
       },
       {
+        "id": 15908155,
+        "date": "2026-10-29",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 29031.26,
+        "otherPartyNif": "514419628",
+        "otherPartyName": "Colégio de Lamego - 1859, Lda.",
+        "object": "AQUISIÇÃO DE SERVIÇOS PARA A CELEBRAÇÃO E MANUTENÇÃO DE APÓLICES DE SEGUROS, DIRETAMENTE ÀS SEGURADORAS, NOS RAMOS DE ACIDENTES DE TRABALHO,"
+      },
+      {
+        "id": 9434421,
+        "date": "2022-09-02",
+        "procedureType": "Consulta Prévia",
+        "valueEUR": 28800,
+        "otherPartyNif": "501462244",
+        "otherPartyName": "ALTERNÂNCIA - Ensino e Formação Profissional, C. R. L.",
+        "object": "Aquisição de serviços de seguros de acidentes pessoais dos alunos e formandos da Alternância"
+      },
+      {
         "id": 12224829,
         "date": "2025-12-24",
         "procedureType": "Concurso público",
         "valueEUR": 26548.6,
         "discountPct": 0.0004,
         "otherPartyNif": "501227083",
-        "otherPartyName": "Associação para a Recuperação de Cidadãos Inadaptados da Lousã (ARCIL)",
+        "otherPartyName": "Associação Para a Recuperação de Cidadãos Inadaptados da Lousã - ARCIL",
         "object": "Aquisição de Apólices de Seguros para o Ramo Automóvel"
       },
       {
@@ -612,7 +669,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 26077.26,
         "otherPartyNif": "501536965",
-        "otherPartyName": "Instituto Vaz Serra, Sociedade de Ensino, Cultura e Recreio, S. A.",
+        "otherPartyName": "Instituto Vaz Serra, Sociedade de Ensino, Cultura e Recreio, SA",
         "object": "Aquisição se apólices de seguros para os anos 2016/2017 e 2017/2018"
       },
       {
@@ -621,7 +678,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 25599.81,
         "otherPartyNif": "506190412",
-        "otherPartyName": "Externato Dom Fuas Roupinho, L.da",
+        "otherPartyName": "Externato Dom Fuas Roupinho, Lda",
         "object": "Aquisição de Apólices Seguros 2018/2019, 2019/2020 e 2020/2021"
       },
       {
@@ -639,7 +696,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 24919.04,
         "otherPartyNif": "504695037",
-        "otherPartyName": "Sociedade Difusora de Ensino da Figueira da Foz, L. da",
+        "otherPartyName": "SODENFOR - Sociedade Difusora de Ensino da Figueira da Foz, Lda",
         "object": "Aquisição de Apólices Seguros 2018/2019, 2019/2020 e 2020/2021"
       },
       {
@@ -657,8 +714,17 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 24681.37,
         "otherPartyNif": "507207416",
-        "otherPartyName": "Colégio Rainha D. Leonor, S. A.",
+        "otherPartyName": "Colégio Rainha D. Leonor, SA",
         "object": "Aquisição de apólices de seguros para o ano letivo 2015/16"
+      },
+      {
+        "id": 9159292,
+        "date": "2022-03-25",
+        "procedureType": "Consulta Prévia",
+        "valueEUR": 24670.04,
+        "otherPartyNif": "504503219",
+        "otherPartyName": "ProSena - Empresa Promotora de Serviços de Ensino, SA",
+        "object": "Aquisição de serviços para a celebração e manutenção de apólices de seguros, diretamente às Seguradoras, nos ramos de Acidentes de Trabalho,"
       },
       {
         "id": 11721462,
@@ -666,7 +732,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 24347.18,
         "otherPartyNif": "504547313",
-        "otherPartyName": "Escola Profissional da Mealhada, Unipessoal, L.da",
+        "otherPartyName": "Escola Profissional da Mealhada, Unipessoal, Lda",
         "object": "Aquisição de serviços para a celebração e manutenção de apólices de seguros, para a sociedade Escola Profissional da Mealhada, Unipessoal, L"
       },
       {
@@ -675,7 +741,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 23234.51,
         "otherPartyNif": "504647040",
-        "otherPartyName": "Asssociação para a Escola Profissional de Artes da Covilhã",
+        "otherPartyName": "Associação para a Escola Profissional de Artes da Covilhã",
         "object": "Aquisição de serviços para a celebração e manutenção de apólices de seguros, diretamente às Seguradoras, nos ramos de Acidentes no Trabalho,"
       },
       {
@@ -684,7 +750,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 22865.08,
         "otherPartyNif": "504503219",
-        "otherPartyName": "ProSena - Empresa Promotora de Serviços de Ensino, S. A.",
+        "otherPartyName": "ProSena - Empresa Promotora de Serviços de Ensino, SA",
         "object": "Fornecimento de serviços de apólices de seguro"
       },
       {
@@ -693,7 +759,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 22731.76,
         "otherPartyNif": "505506149",
-        "otherPartyName": "ETPR - Escola Técnica e Profissional do Ribatejo, S. A.",
+        "otherPartyName": "ETPR - Escola Técnica e Profissional do Ribatejo, SA",
         "object": "Aquisição de apólices de seguros para os anos de 2016/2017 e 2017/2018"
       },
       {
@@ -702,7 +768,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 22640.08,
         "otherPartyNif": "504647040",
-        "otherPartyName": "Asssociação para a Escola Profissional de Artes da Covilhã",
+        "otherPartyName": "Associação para a Escola Profissional de Artes da Covilhã",
         "object": "Aquisição de Apólices de Seguros 2018/2019, 2019/2020 e 2020/2021"
       },
       {
@@ -720,7 +786,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 21437.02,
         "otherPartyNif": "508894034",
-        "otherPartyName": "E. T. P. M. M. - Escola Técnica e Profissional Marquês de Marialva, S. A.",
+        "otherPartyName": "E. T. P. M. M. - Escola Técnica e Profissional Marquês de Marialva, SA",
         "object": "Contrato para a aquisição de apólices de seguros para os anos 2016/2017 e 2017/2018"
       },
       {
@@ -729,7 +795,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 21214.82,
         "otherPartyNif": "501758089",
-        "otherPartyName": "Instituto D. João V, L.da",
+        "otherPartyName": "Instituto D. João V, Lda",
         "object": "Aquisição de apólices de seguros para o ano letivo de 2015/2016"
       },
       {
@@ -738,7 +804,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 20599.48,
         "otherPartyNif": "507253639",
-        "otherPartyName": "ETPM - Escola Técnica e Profissional de Mafra, S. A.",
+        "otherPartyName": "ETPM - Escola Técnica e Profissional de Mafra, SA",
         "object": "Aquisição de apólices de seguros para os anos letivos 2016/2017 e 2017/2018"
       },
       {
@@ -747,7 +813,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 20244.06,
         "otherPartyNif": "504534440",
-        "otherPartyName": "Soenprol - Sociedade de Ensino Profissional, L.da",
+        "otherPartyName": "Soenprol - Sociedade de Ensino Profissional, Lda",
         "object": "Aquisição de serviços para a celebração e manutenção de apólices de seguros, diretamente às Seguradoras, nos ramos de Acidentes no Trabalho,"
       },
       {
@@ -765,7 +831,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 19536.43,
         "otherPartyNif": "504695037",
-        "otherPartyName": "SODENFOR - Sociedade Difusora de Ensino da Figueira da Foz, L.da",
+        "otherPartyName": "SODENFOR - Sociedade Difusora de Ensino da Figueira da Foz, Lda",
         "object": "Aquisição de serviços para a celebração e manutenção de apólices de seguros, diretamente às Seguradoras, nos ramos de Acidentes no Trabalho,"
       },
       {
@@ -774,7 +840,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 19215.84,
         "otherPartyNif": "600034984",
-        "otherPartyName": "Escola Profissional de Fermil",
+        "otherPartyName": "Escola Profissional Agrícola Eng.º Silva Nunes, Molares - Celorico de Basto",
         "object": "SEGURO ACIDENTES PESSOAIS - ENSINO"
       },
       {
@@ -783,7 +849,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 19000,
         "otherPartyNif": "506919056",
-        "otherPartyName": "PsiPorto - Centro de Psicologia, L.da",
+        "otherPartyName": "PsiPorto - Centro de Psicologia, Lda.",
         "object": "Aquisição seguros acidentes pessoais"
       },
       {
@@ -794,6 +860,15 @@
         "otherPartyNif": "501226010",
         "otherPartyName": "CIRE - Centro de Integração e Reabilitação de Tomar",
         "object": "Aquisição de Serviços de seguro"
+      },
+      {
+        "id": 10445657,
+        "date": "2024-01-09",
+        "procedureType": "Consulta Prévia",
+        "valueEUR": 18888.05,
+        "otherPartyNif": "501227083",
+        "otherPartyName": "Associação Para a Recuperação de Cidadãos Inadaptados da Lousã - ARCIL",
+        "object": "Aquisição de serviços para contratação de apólices de seguros do Ramo Frota Automóvel"
       },
       {
         "id": 11951418,
@@ -810,7 +885,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 18613.16,
         "otherPartyNif": "504649752",
-        "otherPartyName": "Escola Profissional da Fundação D. Mariana Seixas, L.da",
+        "otherPartyName": "Escola Profissional D. Mariana Seixas, Lda",
         "object": "Contrato para a Aquisição de apólices de seguros para o ano letivo 2015/2016"
       },
       {
@@ -819,7 +894,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 18528.8,
         "otherPartyNif": "600034984",
-        "otherPartyName": "Escola Profissional de Fermil, Molares - Celorico de Basto",
+        "otherPartyName": "Escola Profissional Agrícola Eng.º Silva Nunes, Molares - Celorico de Basto",
         "object": "SEGURO ESCOLAR"
       },
       {
@@ -828,8 +903,17 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 18370.22,
         "otherPartyNif": "504491270",
-        "otherPartyName": "EPAMG - Sociedade de Ensino Profissional, L.da",
+        "otherPartyName": "EPAMG - Sociedade de Ensino Profissional, Lda",
         "object": "Aquisição de apólices de seguros para os anos de 2016/2017 e 2017/2018"
+      },
+      {
+        "id": 15881077,
+        "date": "2026-10-28",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 18325.87,
+        "otherPartyNif": "506602222",
+        "otherPartyName": "Freguesia de Benfica",
+        "object": "Ajuste Direto n.º 111/2026 - Aquisição de serviços de seguros para a Junta de Freguesia de Benfica referentes a acidentes de trabalho e de a"
       },
       {
         "id": 3925616,
@@ -837,7 +921,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 18094.16,
         "otherPartyNif": "506190412",
-        "otherPartyName": "Externato Dom Fuas Roupinho, L.da",
+        "otherPartyName": "Externato Dom Fuas Roupinho, Lda",
         "object": "Aquisição de apólices de seguros para os anos 2016/2017 e 2017/2018"
       },
       {
@@ -846,7 +930,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 17949.12,
         "otherPartyNif": "504534440",
-        "otherPartyName": "Soenprol - Sociedade de Ensino Profissional, L.da",
+        "otherPartyName": "Soenprol - Sociedade de Ensino Profissional, Lda",
         "object": "Aquisição de Apólices de Seguros para 2018/2019, 2019/2020 e 2020/2021"
       },
       {
@@ -855,8 +939,17 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 17806.42,
         "otherPartyNif": "504647040",
-        "otherPartyName": "Asssociação para a Escola Profissional de Artes da Covilhã",
+        "otherPartyName": "Associação para a Escola Profissional de Artes da Covilhã",
         "object": "Aquisição de apólices de seguros para os anos de 2016/2017 e 2017/2018"
+      },
+      {
+        "id": 15756341,
+        "date": "2026-09-21",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 17708.02,
+        "otherPartyNif": "680038671",
+        "otherPartyName": "Universidade Politécnica de Beja",
+        "object": "Aquisição de serviços de seguros - diversos ramos"
       },
       {
         "id": 7832493,
@@ -864,7 +957,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 17562.91,
         "otherPartyNif": "600034984",
-        "otherPartyName": "Escola Profissional de Fermil, Molares - Celorico de Basto",
+        "otherPartyName": "Escola Profissional Agrícola Eng.º Silva Nunes, Molares - Celorico de Basto",
         "object": "SEGURO ESCOLAR"
       },
       {
@@ -873,7 +966,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 17202.28,
         "otherPartyNif": "503251178",
-        "otherPartyName": "Colégio Dr. Luís Pereira da Costa, S. A.",
+        "otherPartyName": "Colégio Dr. Luís Pereira da Costa, SA",
         "object": "Aquisição de apólices de seguros para o ano letivo 2015/16"
       },
       {
@@ -910,7 +1003,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 16707.46,
         "otherPartyNif": "504695037",
-        "otherPartyName": "Sociedade Difusora de Ensino da Figueira da Foz, L. da",
+        "otherPartyName": "SODENFOR - Sociedade Difusora de Ensino da Figueira da Foz, Lda",
         "object": "Aquisição de apólices de seguros para os anos 2016/2017 e 2017/2018"
       },
       {
@@ -919,7 +1012,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 16556.89,
         "otherPartyNif": "504899651",
-        "otherPartyName": "Gondhumanis - Educação e Formação, L.da",
+        "otherPartyName": "Gondhumanis - Educação e Formação, Lda",
         "object": "Aquisição de serviços para a celebração e manutenção de apólices de seguros, para a sociedade Gondhumanis - Educação e Formação, Lda., propr"
       },
       {
@@ -928,7 +1021,7 @@
         "procedureType": "Concurso público",
         "valueEUR": 16500,
         "otherPartyNif": "600044068",
-        "otherPartyName": "Serviços de Acção Social do Instituto Politécnico de Castelo Branco",
+        "otherPartyName": "Serviço de Ação Social da Universidade Politécnica de Castelo Branco",
         "object": "Prestação de serviços de seguro"
       },
       {
@@ -937,7 +1030,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 16463.22,
         "otherPartyNif": "506190412",
-        "otherPartyName": "Externato Dom Fuas Roupinho, L.da",
+        "otherPartyName": "Externato Dom Fuas Roupinho, Lda",
         "object": "Aquisição de serviços para a celebração e manutenção de apólices de seguros, diretamente às Seguradoras, nos ramos de Acidentes no Trabalho,"
       },
       {
@@ -946,7 +1039,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 15924.12,
         "otherPartyNif": "600034984",
-        "otherPartyName": "Escola Profissional Agrícola Engº. Silva Nunes, Molares, Celorico de Basto",
+        "otherPartyName": "Escola Profissional Agrícola Eng.º Silva Nunes, Molares - Celorico de Basto",
         "object": "SEGURO ESCOLAR / ACIDENTES PESSOAIS / RESPONSABILIDADE CIVIL E LABORAÇÃO DE MÁQUINAS"
       },
       {
@@ -955,8 +1048,26 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 15412.99,
         "otherPartyNif": "505506149",
-        "otherPartyName": "ETPR - Escola Técnica e Profissional do Ribatejo, S. A.",
+        "otherPartyName": "ETPR - Escola Técnica e Profissional do Ribatejo, SA",
         "object": "Aquisição de apólices de seguros para o ano letivo de 2015/16"
+      },
+      {
+        "id": 10363913,
+        "date": "2023-11-22",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 15349.24,
+        "otherPartyNif": "504676326",
+        "otherPartyName": "Esproser - Escola Profissional, SA",
+        "object": "Aquisição de Seguros"
+      },
+      {
+        "id": 15366118,
+        "date": "2026-07-13",
+        "procedureType": "Consulta Prévia",
+        "valueEUR": 15255.79,
+        "otherPartyNif": "506782832",
+        "otherPartyName": "FREGUESIA DE RAMALDE",
+        "object": "Aquisição de serviços de seguros de Acidentes de Trabalho"
       },
       {
         "id": 8392169,
@@ -974,7 +1085,7 @@
         "valueEUR": 15113.64,
         "discountPct": 0.0207,
         "otherPartyNif": "501227083",
-        "otherPartyName": "Associação para a Recuperação de Cidadãos Inadaptados da Lousã (A. R. C. I. L.)",
+        "otherPartyName": "Associação Para a Recuperação de Cidadãos Inadaptados da Lousã - ARCIL",
         "object": "Aquisição de Apólices de Seguros de acidentes pessoais para utentes"
       },
       {
@@ -983,7 +1094,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 15000,
         "otherPartyNif": "506919056",
-        "otherPartyName": "PsiPorto - Centro de Psicologia, L.da",
+        "otherPartyName": "PsiPorto - Centro de Psicologia, Lda.",
         "object": "Aquisição de serviços de seguro de acidentes pessoais"
       },
       {
@@ -992,8 +1103,36 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 14815,
         "otherPartyNif": "504745557",
-        "otherPartyName": "Instituto Profissional da Sertã, L.da",
+        "otherPartyName": "Instituto Profissional da Sertã, Lda",
         "object": "Aquisição de Apólices de Seguros para os anos letivos 2020/2021, 2021/2022 e 2022/2023"
+      },
+      {
+        "id": 15599790,
+        "date": "2026-09-03",
+        "procedureType": "Concurso público",
+        "valueEUR": 14807.15,
+        "discountPct": 0.7957,
+        "otherPartyNif": "504547313",
+        "otherPartyName": "Escola Profissional da Mealhada, Unipessoal, Lda",
+        "object": "Serviço de Apólices de Seguros durante o ano letivo de 2026/2027"
+      },
+      {
+        "id": 4044011,
+        "date": "2017-12-20",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 14773.45,
+        "otherPartyNif": "600083349",
+        "otherPartyName": "Autoridade para as Condições do Trabalho",
+        "object": "Fornecimento de Seguros para a Frota Automóvel com apólice única de frota."
+      },
+      {
+        "id": 10323462,
+        "date": "2023-10-31",
+        "procedureType": "Consulta Prévia",
+        "valueEUR": 14524.32,
+        "otherPartyNif": "504899651",
+        "otherPartyName": "Gondhumanis - Educação e Formação, Lda",
+        "object": "Serviços para a celebração e manutenção de apólices de seguros, código de CPV 66510000-8, diretamente às seguradoras, nos ramos de Acidentes"
       },
       {
         "id": 11651917,
@@ -1001,7 +1140,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 14417.84,
         "otherPartyNif": "600034984",
-        "otherPartyName": "Escola Profissional Agrícola Engº. Silva Nunes, Molares, Celorico de Basto",
+        "otherPartyName": "Escola Profissional Agrícola Eng.º Silva Nunes, Molares - Celorico de Basto",
         "object": "SEGURO ESCOLAR / ACIDENTES PESSOAIS / RESPONSABILIDADE CIVIL E LABORAÇÃO DE MÁQUINAS"
       },
       {
@@ -1010,153 +1149,17 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 14330.81,
         "otherPartyNif": "502613092",
-        "otherPartyName": "IP Património - Administração e Gestão Imobiliária, S. A.",
+        "otherPartyName": "IP Património - Administração e Gestão Imobiliária, SA",
         "object": "Renovação da Apólice de Seguro Patrimonial tipo Multirriscos - Anuidade 2021/2022"
       },
       {
-        "id": 14881110,
-        "date": "2026-05-15",
-        "procedureType": "Consulta Prévia",
-        "valueEUR": 13859.34,
-        "otherPartyNif": "512017050",
-        "otherPartyName": "Universidade dos Açores",
-        "object": "Aquisição do Seguro de Acidentes Pessoais - Escolar Grupo – Alunos"
-      },
-      {
-        "id": 9497598,
-        "date": "2022-10-11",
-        "procedureType": "Ajuste Direto Regime Geral",
-        "valueEUR": 13682,
-        "otherPartyNif": "504676326",
-        "otherPartyName": "Esproser - Escola Profissional, S. A.",
-        "object": "Aquisição de seguros obrigatórios para o ano lectivo 2022/2023."
-      },
-      {
-        "id": 11406395,
-        "date": "2025-05-06",
-        "procedureType": "Consulta Prévia",
-        "valueEUR": 13539.9,
-        "valueAmendedEUR": 13859.04,
-        "otherPartyNif": "512017050",
-        "otherPartyName": "Universidade dos Açores",
-        "object": "SEGURO DE ACIDENTES PESSOAIS – ESCOLAR GRUPO – ALUNOS"
-      },
-      {
-        "id": 5068803,
-        "date": "2018-12-17",
-        "procedureType": "Ajuste Direto Regime Geral",
-        "valueEUR": 13063,
-        "otherPartyNif": "600083349",
-        "otherPartyName": "Autoridade para as Condições do Trabalho",
-        "object": "Aquisição de Seguros Obrigatório de Responsabilidade Civil Automóvel da frota da ACT"
-      },
-      {
-        "id": 6122963,
-        "date": "2019-11-25",
-        "procedureType": "Ajuste Direto Regime Geral",
-        "valueEUR": 13063,
-        "otherPartyNif": "600083349",
-        "otherPartyName": "Autoridade para as Condições do Trabalho",
-        "object": "Aquisição de seguros obrigatório de responsabilidade civil automóvel da frota da ACT 2020."
-      },
-      {
-        "id": 2318655,
-        "date": "2015-09-01",
-        "procedureType": "Ajuste Direto Regime Geral",
-        "valueEUR": 12960.35,
-        "otherPartyNif": "503906565",
-        "otherPartyName": "PROFESSO - Promoção da Formação e Ensino, S. A.",
-        "object": "Contrato aquisição de apólices de seguros para o ano 2015/16"
-      },
-      {
-        "id": 2313279,
-        "date": "2015-09-01",
-        "procedureType": "Ajuste Direto Regime Geral",
-        "valueEUR": 12811.96,
-        "otherPartyNif": "501536965",
-        "otherPartyName": "Instituto Vaz Serra, Sociedade de Ensino, Cultura e Recreio, S. A.",
-        "object": "Aquisição de apólices de seguros para o ano letivo 2015/2016"
-      },
-      {
-        "id": 7109119,
-        "date": "2020-07-31",
-        "procedureType": "Consulta Prévia",
-        "valueEUR": 12800,
-        "otherPartyNif": "509656226",
-        "otherPartyName": "Associação Portuguesa de Paralisia Cerebral de Faro",
-        "object": "Aquisição de serviços de seguros de acidentes de trabalho dos colaboradores da APPC FARO (Sede e CAVI)"
-      },
-      {
-        "id": 10429689,
-        "date": "2020-09-01",
-        "procedureType": "Consulta Prévia",
-        "valueEUR": 12780.32,
-        "otherPartyNif": "500807914",
-        "otherPartyName": "CERCIBEJA - Cooperativa para a Educação, Reabilitação, Capacitação e Inclusão de Beja, C. R. L.",
-        "object": "Aquisição da carteira de seguros da CERCIBEJA"
-      },
-      {
-        "id": 494207,
-        "date": "2012-03-01",
-        "procedureType": "Ajuste Direto Regime Geral",
-        "valueEUR": 12492.3,
-        "otherPartyNif": "501383018",
-        "otherPartyName": "Associação de Municípios da Terra Quente Transmontana",
-        "object": "O Contrato tem por objecto a aquisição de prestação de serviços de seguros para as modalidades de  “frota automóvel”, “multirriscos” e “máqu"
-      },
-      {
-        "id": 9387802,
-        "date": "2022-07-27",
-        "procedureType": "Ajuste Direto Regime Geral",
-        "valueEUR": 12444.84,
-        "otherPartyNif": "500122270",
-        "otherPartyName": "Fundação Raquel e Martin Sain",
-        "object": "AQUISIÇÃO DE SERVIÇOS DE SEGUROS"
-      },
-      {
-        "id": 9494282,
-        "date": "2022-09-12",
-        "procedureType": "Consulta Prévia",
-        "valueEUR": 12436.5,
-        "otherPartyNif": "600034984",
-        "otherPartyName": "Escola Profissional de Fermil, Celorico de Basto.",
-        "object": "SEGURO ESCOLAR / ACIDENTES PESSOAIS / RESPONSABILIDADE CIVIL E LABORAÇÃO DE MÁQUINAS"
-      },
-      {
-        "id": 10190378,
-        "date": "2023-08-11",
-        "procedureType": "Consulta Prévia",
-        "valueEUR": 12414.75,
-        "otherPartyNif": "600034984",
-        "otherPartyName": "Escola Profissional Agrícola Engº. Silva Nunes, Molares, Celorico de Basto",
-        "object": "SEGURO ESCOLAR"
-      },
-      {
-        "id": 15191505,
-        "date": "2026-04-14",
-        "procedureType": "Consulta Prévia",
-        "valueEUR": 11959.74,
-        "otherPartyNif": "501627413",
-        "otherPartyName": "Associação Nacional de Municípios Portugueses",
-        "object": "Aquisição de seguro de acidentes de trabalho, por parte da ANMP, para todos os seus trabalhadores"
-      },
-      {
-        "id": 11721430,
-        "date": "2025-09-10",
-        "procedureType": "Consulta Prévia",
-        "valueEUR": 11841.58,
-        "otherPartyNif": "509521584",
-        "otherPartyName": "Nazaré Forma - Ensino, Formação e Certificação Profissional, L.da",
-        "object": "Serviços para a celebração e manutenção de apólices de seguros, para a sociedade Nazaré Forma – Ensino, Formação e Certificação Profissional"
-      },
-      {
-        "id": 8241652,
-        "date": "2021-10-15",
-        "procedureType": "Ajuste Direto Regime Geral",
-        "valueEUR": 11719.79,
-        "otherPartyNif": "516508423",
-        "otherPartyName": "Escola Profissional D. Afonso Henriques, Unipessoal, L.da",
-        "object": "Aquisição de serviços para a celebração e manutenção de apólices de seguros, diretamente às Seguradoras, nos ramos de Acidentes no Trabalho,"
+        "id": 10430990,
+        "date": "2023-12-29",
+        "procedureType": "Concurso público",
+        "valueEUR": 14110,
+        "otherPartyNif": "600044068",
+        "otherPartyName": "Serviço de Ação Social da Universidade Politécnica de Castelo Branco",
+        "object": "IPCB-2023CP011 Prestação de serviços de seguros 2024/2026"
       }
     ],
     "buyerTop": [],
@@ -1168,7 +1171,7 @@
         "valueEUR": 1419341.43,
         "discountPct": 0.3459,
         "otherPartyNif": "502444010",
-        "otherPartyName": "Tratolixo - Tratamento de Residuos Sólidos, E. I. M. - Empresa Intermunicipal, S. A.",
+        "otherPartyName": "Tratolixo - Tratamento de Residuos Sólidos, EIM - Empresa Intermunicipal, SA",
         "object": "Aquisição de Seguros"
       },
       {
@@ -1178,7 +1181,7 @@
         "valueEUR": 887728.75,
         "discountPct": 0.1838,
         "otherPartyNif": "507396081",
-        "otherPartyName": "EMAC - Empresa de Ambiente de Cascais, E. M., S. A.",
+        "otherPartyName": "EMAC - Empresa de Ambiente de Cascais, EM, SA",
         "object": "CP. 001.DAF.2014 - Concurso Público para a Aquisição de Apólices de Seguros"
       },
       {
@@ -1189,7 +1192,7 @@
         "valueAmendedEUR": 646352.3,
         "discountPct": 0.7531,
         "otherPartyNif": "502444010",
-        "otherPartyName": "Tratolixo - Tratamento de Residuos Sólidos, E. I. M. - Empresa Intermunicipal, S. A.",
+        "otherPartyName": "Tratolixo - Tratamento de Residuos Sólidos, EIM - Empresa Intermunicipal, SA",
         "object": "Aquisição de Seguros"
       },
       {
@@ -1199,7 +1202,7 @@
         "valueEUR": 338088.75,
         "discountPct": 0.1375,
         "otherPartyNif": "502444010",
-        "otherPartyName": "Tratolixo - Tratamento de Residuos Sólidos, E. I. M. - Empresa Intermunicipal, S. A.",
+        "otherPartyName": "Tratolixo - Tratamento de Residuos Sólidos, EIM - Empresa Intermunicipal, SA",
         "object": "23.DF.01 - Concurso público para aquisição de serviços de seguros (Lote 2)"
       },
       {
@@ -1209,7 +1212,7 @@
         "valueEUR": 216715.19,
         "discountPct": 0.3342,
         "otherPartyNif": "509309844",
-        "otherPartyName": "Unidade Local de Saúde de Castelo Branco, E. P. E.",
+        "otherPartyName": "Unidade Local de Saúde de Castelo Branco, EPE",
         "object": "AQUISIÇÃO DE SEGUROS NO RAMO SEGUROS DE ACIDENTES DE TRABALHO PARA OS TRABALHADORES DA ULSCB DURANTE O ANO DE 2025"
       },
       {
@@ -1219,7 +1222,7 @@
         "valueEUR": 188996.69,
         "discountPct": 0.1071,
         "otherPartyNif": "508752000",
-        "otherPartyName": "UNIDADE LOCAL DE SAÚDE DA GUARDA, E.P.E",
+        "otherPartyName": "Unidade Local de Saúde da Guarda, EPE",
         "object": "Aquisição de Serviços de Seguro de Acidentes de trabalho para o Universo de Trabalhadores da ULS Guarda em CIT para o ano de 2022"
       },
       {
@@ -1229,7 +1232,7 @@
         "valueEUR": 187802.99,
         "discountPct": 0.0116,
         "otherPartyNif": "504915266",
-        "otherPartyName": "Inframoura - Empresa de Infraestruturas de Vilamoura, E. M.",
+        "otherPartyName": "Inframoura - Empresa de Infraestruturas de Vilamoura, EM",
         "object": "Serviços de Seguros"
       },
       {
@@ -1239,7 +1242,7 @@
         "valueEUR": 187156.37,
         "discountPct": 0.1877,
         "otherPartyNif": "509309844",
-        "otherPartyName": "Unidade Local de Saúde de Castelo Branco, E. P. E.",
+        "otherPartyName": "Unidade Local de Saúde de Castelo Branco, EPE",
         "object": "AQUISIÇÃO DE SEGUROS NO RAMO DE ACIDENTES DE TRABALHO PARA A UNIDADE LOCAL DE SAÚDE DE CASTELO BRANCO, E.P.E."
       },
       {
@@ -1259,18 +1262,8 @@
         "valueEUR": 161512.29,
         "discountPct": 0.0537,
         "otherPartyNif": "505506149",
-        "otherPartyName": "ETPR - Escola Técnica e Profissional do Ribatejo, S. A.",
+        "otherPartyName": "ETPR - Escola Técnica e Profissional do Ribatejo, SA",
         "object": "Aquisição de serviços para a celebração e manutenção de apólices de seguros para a Escola Técnica e Profissional do Ribatejo (ETPR)."
-      },
-      {
-        "id": 10430798,
-        "date": "2023-12-29",
-        "procedureType": "Concurso público",
-        "valueEUR": 155890,
-        "discountPct": 0.083,
-        "otherPartyNif": "504152980",
-        "otherPartyName": "Instituto Politécnico de Castelo Branco",
-        "object": "IPCB-2023CP011 Prestação de serviços de seguros 2024/2026"
       },
       {
         "id": 9438703,
@@ -1289,7 +1282,7 @@
         "valueEUR": 132003.63,
         "discountPct": 0.2457,
         "otherPartyNif": "508752000",
-        "otherPartyName": "Unidade Local de Saúde da Guarda, E. P. E.",
+        "otherPartyName": "Unidade Local de Saúde da Guarda, EPE",
         "object": "Aquisição de Serviços de Seguro de Acidentes de trabalho para o\r Universo de Trabalhadores da ULS Guarda em regime CIT para o ano de 2023"
       },
       {
@@ -1299,7 +1292,7 @@
         "valueEUR": 95061.25,
         "discountPct": 0.2651,
         "otherPartyNif": "504649752",
-        "otherPartyName": "Escola Profissional D. Mariana Seixas, L.da",
+        "otherPartyName": "Escola Profissional D. Mariana Seixas, Lda",
         "object": "Aquisição de serviços para a celebração e manutenção de apólices de seguros para a Escola Profissional Mariana Seixas (EPMS), na sede e no p"
       },
       {
@@ -1309,7 +1302,7 @@
         "valueEUR": 90619.25,
         "discountPct": 0.2596,
         "otherPartyNif": "507253639",
-        "otherPartyName": "ETPM - Escola Técnica e Profissional de Mafra, S. A.",
+        "otherPartyName": "ETPM - Escola Técnica e Profissional de Mafra, SA",
         "object": "Aquisição de serviços para a celebração e manutenção de apólices de seguros para a Escola Técnica e Profissional de Mafra (ETPM)."
       },
       {
@@ -1319,7 +1312,7 @@
         "valueEUR": 88360.49,
         "discountPct": 0.2504,
         "otherPartyNif": "508894034",
-        "otherPartyName": "E. T. P. M. M. - Escola Técnica e Profissional Marquês de Marialva, S. A.",
+        "otherPartyName": "E. T. P. M. M. - Escola Técnica e Profissional Marquês de Marialva, SA",
         "object": "Aquisição de serviços para a celebração e manutenção de apólices de seguros, para a Escola Técnico Profissional de Cantanhede (ETPC)."
       },
       {
@@ -1340,7 +1333,7 @@
         "valueEUR": 87091,
         "discountPct": 0.2276,
         "otherPartyNif": "501758089",
-        "otherPartyName": "Instituto D. João V, L.da",
+        "otherPartyName": "Instituto D. João V, Lda",
         "object": "Aquisição de serviços para a celebração e manutenção de apólices de seguros, para a escola Instituto D. João V (IDJV)."
       },
       {
@@ -1350,7 +1343,7 @@
         "valueEUR": 81096,
         "discountPct": 0.9626,
         "otherPartyNif": "502444010",
-        "otherPartyName": "Tratolixo - Tratamento de Residuos Sólidos, E. I. M. - Empresa Intermunicipal, S. A.",
+        "otherPartyName": "Tratolixo - Tratamento de Residuos Sólidos, EIM - Empresa Intermunicipal, SA",
         "object": "Aquisição de Seguros"
       },
       {
@@ -1370,7 +1363,7 @@
         "valueEUR": 74747.42,
         "discountPct": 0.2339,
         "otherPartyNif": "501536965",
-        "otherPartyName": "Instituto Vaz Serra, Sociedade de Ensino, Cultura e Recreio, S. A.",
+        "otherPartyName": "Instituto Vaz Serra, Sociedade de Ensino, Cultura e Recreio, SA",
         "object": "Aquisição de serviços para a celebração e manutenção de apólices de seguros, para a escola Instituto Vaz Serra (IVS)."
       },
       {
@@ -1388,7 +1381,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 67389.59,
         "otherPartyNif": "505987449",
-        "otherPartyName": "Município de Figueira de Castelo Rodrigo",
+        "otherPartyName": "Municipio de Figueira de Castelo Rodrigo",
         "object": "Aquisição de serviços de Seguro de Acidentes de Trabalho"
       },
       {
@@ -1398,8 +1391,18 @@
         "valueEUR": 66366.53,
         "discountPct": 0.265,
         "otherPartyNif": "504491270",
-        "otherPartyName": "EPAMG - Sociedade de Ensino Profissional, L.da",
+        "otherPartyName": "EPAMG - Sociedade de Ensino Profissional, Lda",
         "object": "Aquisição de serviços para celebração e manutenção de apólices de seguros, para a Escola Profissional e Artística da Marinha Grande (EPAMG)."
+      },
+      {
+        "id": 15607946,
+        "date": "2026-09-11",
+        "procedureType": "Concurso público",
+        "valueEUR": 57519,
+        "discountPct": 0.281,
+        "otherPartyNif": "500224200",
+        "otherPartyName": "MCPF - Colégio Internato dos Carvalhos",
+        "object": "Aquisição de apólice de seguros escolar"
       },
       {
         "id": 10283436,
@@ -1413,92 +1416,92 @@
       }
     ],
     "supplierNotShown": {
-      "count": 82,
-      "valueEUR": 424507.22
+      "count": 124,
+      "valueEUR": 732138.83
     },
     "buyerNotShown": {
       "count": 0,
       "valueEUR": 0
     },
     "amendments": {
-      "amendedContractCount": 5,
-      "amendmentDeltaEUR": 35868.21
+      "amendedContractCount": 7,
+      "amendmentDeltaEUR": 47660.41
     },
     "discounts": {
-      "withAnuncioCount": 11,
-      "meanDiscountPct": 0.2469,
+      "withAnuncioCount": 18,
+      "meanDiscountPct": 0.3955,
       "histogram": [
         0,
         3,
         1,
-        1,
+        3,
         2,
         2,
-        2
+        7
       ]
     },
-    "distinctBuyers": 78,
+    "distinctBuyers": 87,
     "distinctSuppliers": 0,
     "topBuyers": [
       {
         "nif": "504152980",
-        "name": "Instituto Politécnico de Castelo Branco",
-        "count": 2,
-        "valueEUR": 283500
+        "name": "Universidade Politécnica de Castelo Branco",
+        "count": 3,
+        "valueEUR": 439390
       },
       {
         "nif": "509309844",
-        "name": "Unidade Local de Saúde de Castelo Branco, E. P. E.",
+        "name": "Unidade Local de Saúde de Castelo Branco, EPE",
         "count": 1,
         "valueEUR": 219000.23
       },
       {
         "nif": "507207416",
-        "name": "Colégio Rainha D. Leonor, S. A.",
+        "name": "Colégio Rainha D. Leonor, SA",
         "count": 4,
         "valueEUR": 201843.82
       },
       {
         "nif": "504649752",
-        "name": "Escola Profissional da Fundação D. Mariana Seixas, L.da",
+        "name": "Escola Profissional D. Mariana Seixas, Lda",
         "count": 4,
         "valueEUR": 183374.22
       },
       {
         "nif": "501758089",
-        "name": "Instituto D. João V, L.da",
+        "name": "Instituto D. João V, Lda",
         "count": 4,
         "valueEUR": 165602.82
       },
       {
         "nif": "505506149",
-        "name": "ETPR - Escola Técnica e Profissional do Ribatejo, S. A.",
+        "name": "ETPR - Escola Técnica e Profissional do Ribatejo, SA",
         "count": 4,
         "valueEUR": 165046.84
       },
       {
         "nif": "503251178",
-        "name": "Colégio Dr. Luís Pereira da Costa, S. A.",
+        "name": "Colégio Dr. Luís Pereira da Costa, SA",
         "count": 4,
         "valueEUR": 150523.89
       },
       {
-        "nif": "501536965",
-        "name": "Instituto Vaz Serra, Sociedade de Ensino, Cultura e Recreio, S. A.",
-        "count": 4,
-        "valueEUR": 121983.25
+        "nif": "501227083",
+        "name": "Associação Para a Recuperação de Cidadãos Inadaptados da Lousã - ARCIL",
+        "count": 14,
+        "valueEUR": 132053.87
       },
       {
-        "nif": "507253639",
-        "name": "ETPM - Escola Técnica e Profissional de Mafra, S. A.",
-        "count": 3,
-        "valueEUR": 121234.2
+        "nif": "504236679",
+        "name": "D. Sancho - Ensino, Lda",
+        "count": 2,
+        "valueEUR": 129579.75
       },
       {
-        "nif": "506627888",
-        "name": "Município de Vimioso",
-        "count": 3,
-        "valueEUR": 113670.7
+        "nif": "600034984",
+        "name": "Escola Profissional Agrícola Eng.º Silva Nunes, Molares - Celorico de Basto",
+        "count": 8,
+        "valueEUR": 123715.42
       }
     ],
     "topSuppliers": []

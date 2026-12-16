@@ -1,20 +1,20 @@
 {
   "schemaVersion": 1,
   "nif": "680033629",
-  "canonicalName": "Serviços Municipalizados de Setúbal",
+  "canonicalName": "Serviços Municipalizados de Setubal",
   "declaredNames": [
     "Serviços Municipalizados de Setúbal"
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 592,
-    "supplierCount": 5,
-    "supplierTotalEUR": 58235,
-    "buyerCount": 587,
-    "buyerTotalEUR": 39513871.49
+    "totalContracts": 657,
+    "supplierCount": 6,
+    "supplierTotalEUR": 63879.77,
+    "buyerCount": 651,
+    "buyerTotalEUR": 44162960.25
   },
   "politicians": [
     {
@@ -29,15 +29,15 @@
       ],
       "ongoing": true,
       "exposure": {
-        "contractCount": 5,
-        "totalValueEUR": 58235,
+        "contractCount": 6,
+        "totalValueEUR": 63879.77,
         "ajusteDiretoCount": 0,
         "ajusteDiretoValueEUR": 0,
         "distinctBuyers": 1,
         "firstYear": 2024,
-        "lastYear": 2025,
-        "duringLinkCount": 5,
-        "duringLinkValueEUR": 58235
+        "lastYear": 2026,
+        "duringLinkCount": 6,
+        "duringLinkValueEUR": 63879.77
       }
     }
   ],
@@ -50,8 +50,8 @@
           "valueEUR": 0
         },
         "buyer": {
-          "count": 139,
-          "valueEUR": 9316365.4
+          "count": 138,
+          "valueEUR": 7353289.4
         },
         "competitorCount": 0
       },
@@ -82,20 +82,20 @@
       {
         "year": 2026,
         "supplier": {
-          "count": 0,
-          "valueEUR": 0
+          "count": 1,
+          "valueEUR": 5644.77
         },
         "buyer": {
-          "count": 75,
-          "valueEUR": 6236177.9
+          "count": 128,
+          "valueEUR": 8964498.36
         },
         "competitorCount": 0
       }
     ],
     "byProcedureType": {
       "Contratação excluída II": {
-        "count": 5,
-        "valueEUR": 58235
+        "count": 6,
+        "valueEUR": 63879.77
       }
     },
     "supplierTop": [
@@ -143,6 +143,15 @@
         "otherPartyNif": "501294104",
         "otherPartyName": "Município de Setúbal",
         "object": "SERVIÇOS DESCARGA E RECOLHA DE AFLUENTE DE FOSSAS SÉPTICAS - ECOPARQUE DO OUTÃO"
+      },
+      {
+        "id": 15810526,
+        "date": "2026-10-22",
+        "procedureType": "Contratação excluída II",
+        "valueEUR": 5644.77,
+        "otherPartyNif": "501294104",
+        "otherPartyName": "Município de Setúbal",
+        "object": "Prestação de serviços para execução de ramais de ligação dos bebedouros do Parque da Várzea - Setúbal"
       }
     ],
     "buyerTop": [
@@ -175,15 +184,6 @@
         "object": "FORNECIMENTO DE ENERGIA ELÉTRICA EM BTN, BTE E MT, REGIME DE MERCADO LIVRE, INSTALAÇÕES SMS, BIÉNIO 2024/25"
       },
       {
-        "id": 10400327,
-        "date": "2023-12-18",
-        "procedureType": "Ao abrigo de acordo-quadro (art.º 259.º)",
-        "valueEUR": 1963076,
-        "otherPartyNif": "980245974",
-        "otherPartyName": "Endesa Energia, S.A. – Sucursal Portugal",
-        "object": "FORNECIMENTO DE ENERGIA ELÉTRICA EM BTN, BTE E MT, REGIME DE MERCADO LIVRE, INSTALAÇÕES SMS, BIÉNIO 2024/25"
-      },
-      {
         "id": 11726862,
         "date": "2025-08-11",
         "procedureType": "Concurso público",
@@ -198,6 +198,7 @@
         "date": "2024-08-30",
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 1118500,
+        "valueAmendedEUR": 1295163.76,
         "otherPartyNif": "500821291",
         "otherPartyName": "Megavia - Construções e Obras Públicas, s.A",
         "object": "EMPREITADA – PROLONGAMENTO DAS REDES DE ÁGUA E SANEAMENTO ÀS RUAS BAÍA DO SADO, MONTINHO DA COTOVIA E RUAS ADJACENTES – II FASE"
@@ -227,6 +228,7 @@
         "date": "2026-01-27",
         "procedureType": "Concurso público",
         "valueEUR": 829002.97,
+        "valueAmendedEUR": 829002.97,
         "discountPct": 0.0671,
         "otherPartyNif": "513388150",
         "otherPartyName": "Mafrágua, Lda.",
@@ -248,6 +250,7 @@
         "date": "2025-12-29",
         "procedureType": "Ao abrigo de acordo-quadro (art.º 259.º)",
         "valueEUR": 549084.8,
+        "valueAmendedEUR": 689084.8,
         "otherPartyNif": "500246963",
         "otherPartyName": "REPSOL PORTUGUESA, LDA.",
         "object": "Fornecimento continuo de combustíveis rodoviários, abrigo do Lote 1 do A.Q. de fornecimento de combustíveis rodoviários em Portugal Continen"
@@ -295,11 +298,21 @@
         "date": "2024-01-26",
         "procedureType": "Concurso público",
         "valueEUR": 473236.67,
-        "valueAmendedEUR": 473236.67,
+        "valueAmendedEUR": 526621.59,
         "discountPct": 0.0273,
         "otherPartyNif": "500918880",
         "otherPartyName": "Fidelidade Companhia de Seguros, S.A.",
         "object": "AQUISIÇÃO DE APÓLICES DE SEGUROS PARA OS RAMOS DE ACIDENTES DE TRABALHO, FROTA AUTOMÓVEL, MULTIRRISCOS PATRIMONIAIS, RESPONSABILIDADE CIVIL "
+      },
+      {
+        "id": 15929739,
+        "date": "2026-11-05",
+        "procedureType": "Concurso público",
+        "valueEUR": 472130,
+        "discountPct": 0.0365,
+        "otherPartyNif": "503193364",
+        "otherPartyName": "Simopeças, Lda.",
+        "object": "Aquisição de duas viaturas elétricas pesadas, no âmbito do Programa Recolha Bio 2025 do Fundo Ambiental, destinadas à recolha seletiva de re"
       },
       {
         "id": 10829548,
@@ -394,7 +407,7 @@
         "date": "2025-02-14",
         "procedureType": "Concurso público",
         "valueEUR": 270254.2,
-        "valueAmendedEUR": 308844.22,
+        "valueAmendedEUR": 331844.22,
         "discountPct": 0.2987,
         "otherPartyNif": "513208852",
         "otherPartyName": "Detalhes de Outrora - Unipessoal, Lda.",
@@ -460,6 +473,16 @@
         "object": "AQUISIÇÃO DE SERVIÇOS DE MANUTENÇÃO, OPERAÇÃO E HOSTING DA SUITE APLICACIONAL AQUAMATRIX, PELO PERÍODO DE 36 MESES"
       },
       {
+        "id": 15918203,
+        "date": "2026-08-25",
+        "procedureType": "Concurso público",
+        "valueEUR": 220582.05,
+        "discountPct": 0.0455,
+        "otherPartyNif": "503360783",
+        "otherPartyName": "ULTRAGÁS - INSTALAÇÕES COMÉRCIO E PROJECTOS DE GÁS, S.A.",
+        "object": "Empreitada de Reabilitação da Rede de Água na Rua Cidade de Porto Seguro e Envolventes"
+      },
+      {
         "id": 11059647,
         "date": "2024-06-24",
         "procedureType": "Concurso público",
@@ -470,13 +493,23 @@
         "object": "Aquisição de serviços de lavagem e desinfeção de contentores de 800 litros de superfície e em profundidade no município de Setúbal"
       },
       {
+        "id": 15572461,
+        "date": "2026-09-02",
+        "procedureType": "Concurso público",
+        "valueEUR": 214111,
+        "discountPct": 0.0008,
+        "otherPartyNif": "501165150",
+        "otherPartyName": "SOTKON PORTUGAL - SISTEMAS DE RESIDUOS, SA",
+        "object": "Procedimento de concurso público para a requalificação do sistema de deposição de resíduos urbanos na Avenida Luísa Todi, em Setúbal, inclui"
+      },
+      {
         "id": 11969328,
         "date": "2025-07-07",
         "procedureType": "Concurso público",
         "valueEUR": 208190,
         "discountPct": 0.1485,
         "otherPartyNif": "504169777",
-        "otherPartyName": "MAN Truck &amp",
+        "otherPartyName": "MAN Truck & Bus Portugal, Soc. Unip., Lda",
         "object": "Aquisição de Viatura de Recolha de Resíduos Urbanos com Grua"
       },
       {
@@ -538,6 +571,16 @@
         "otherPartyNif": "509944647",
         "otherPartyName": "Construbuild - Services, Limitada",
         "object": "Reabilitação das Redes de Água e Saneamento na Avenida Luísa Todi (Rotunda das Fontaínhas)"
+      },
+      {
+        "id": 15696106,
+        "date": "2026-08-28",
+        "procedureType": "Concurso público",
+        "valueEUR": 169977.5,
+        "discountPct": 0.1988,
+        "otherPartyNif": "514999713",
+        "otherPartyName": "BLUEOTTER Circular, S.A.",
+        "object": "Aquisição de serviços especializados de limpeza e desobstrução de coletores da rede de drenagem pluvial em todo o concelho de Setúbal, inclu"
       },
       {
         "id": 10510431,
@@ -606,35 +649,6 @@
         "otherPartyNif": "513218033",
         "otherPartyName": "COLICAPELA 2 - CONSTRUÇÕES, LDA.",
         "object": "EMPREITADA DE CONSTRUÇÃO DE GABINETES – EDIFÍCIO DE SERVIÇOS OPERACIONAIS,   POÇOILOS, SETÚBAL"
-      },
-      {
-        "id": 11059691,
-        "date": "2024-06-24",
-        "procedureType": "Concurso público",
-        "valueEUR": 149550.26,
-        "discountPct": 0.6079,
-        "otherPartyNif": "503210560",
-        "otherPartyName": "Suma, Serviços Urbanos e Meio Ambiente, S.A.",
-        "object": "Aquisição de serviços de lavagem e desinfeção de contentores de 800 litros de superfície e em profundidade no município de Setúbal"
-      },
-      {
-        "id": 11840020,
-        "date": "2025-07-09",
-        "procedureType": "Concurso público",
-        "valueEUR": 148194.4,
-        "discountPct": 0.0038,
-        "otherPartyNif": "509944647",
-        "otherPartyName": "Construbuild Services, Lda.",
-        "object": "EMPREITADA PARA REPARAÇÃO DE ROTURAS E CONSTRUÇÃO DE RAMAIS NAS REDES DE ABASTECIMENTO DE ÁGUA, SANEAMENTO E PLUVIAL – SETÚBAL E AZEITÃO"
-      },
-      {
-        "id": 10216294,
-        "date": "2023-08-29",
-        "procedureType": "Consulta Prévia",
-        "valueEUR": 147581.73,
-        "otherPartyNif": "502856025",
-        "otherPartyName": "EDUARDO PIRES - CONSTRUÇÕES, LDA",
-        "object": "EMPREITADA DE REABILITAÇÃO DA REDE DE ÁGUA NA ZONA DA JARDIA"
       }
     ],
     "competitorTop": [],
@@ -643,8 +657,8 @@
       "valueEUR": 0
     },
     "buyerNotShown": {
-      "count": 554,
-      "valueEUR": 17633677.23
+      "count": 606,
+      "valueEUR": 19730523.53
     },
     "amendments": {
       "amendedContractCount": 0,
@@ -655,21 +669,21 @@
       "meanDiscountPct": null
     },
     "distinctBuyers": 1,
-    "distinctSuppliers": 225,
+    "distinctSuppliers": 239,
     "topBuyers": [
       {
         "nif": "501294104",
         "name": "Município de Setúbal",
-        "count": 5,
-        "valueEUR": 58235
+        "count": 6,
+        "valueEUR": 63879.77
       }
     ],
     "topSuppliers": [
       {
         "nif": "980245974",
         "name": "Endesa Energia, S.A. – Sucursal Portugal",
-        "count": 4,
-        "valueEUR": 6420851.95
+        "count": 3,
+        "valueEUR": 4457775.95
       },
       {
         "nif": "501157344",

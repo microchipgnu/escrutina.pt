@@ -9,12 +9,12 @@
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 99,
-    "supplierCount": 99,
-    "supplierTotalEUR": 1569584.72,
+    "totalContracts": 112,
+    "supplierCount": 112,
+    "supplierTotalEUR": 2295821.42,
     "buyerCount": 0,
     "buyerTotalEUR": 0
   },
@@ -33,11 +33,11 @@
       ],
       "ongoing": false,
       "exposure": {
-        "contractCount": 100,
-        "totalValueEUR": 1644004.72,
-        "ajusteDiretoCount": 77,
-        "ajusteDiretoValueEUR": 981867.72,
-        "distinctBuyers": 55,
+        "contractCount": 111,
+        "totalValueEUR": 2284141.42,
+        "ajusteDiretoCount": 83,
+        "ajusteDiretoValueEUR": 1254247.72,
+        "distinctBuyers": 59,
         "firstYear": 2012,
         "lastYear": 2026,
         "duringLinkCount": 0,
@@ -58,15 +58,15 @@
       ],
       "ongoing": true,
       "exposure": {
-        "contractCount": 100,
-        "totalValueEUR": 1644004.72,
-        "ajusteDiretoCount": 77,
-        "ajusteDiretoValueEUR": 981867.72,
-        "distinctBuyers": 55,
+        "contractCount": 111,
+        "totalValueEUR": 2284141.42,
+        "ajusteDiretoCount": 83,
+        "ajusteDiretoValueEUR": 1254247.72,
+        "distinctBuyers": 59,
         "firstYear": 2012,
         "lastYear": 2026,
-        "duringLinkCount": 36,
-        "duringLinkValueEUR": 914538.63
+        "duringLinkCount": 47,
+        "duringLinkValueEUR": 1554675.33
       }
     },
     {
@@ -82,15 +82,38 @@
       ],
       "ongoing": false,
       "exposure": {
-        "contractCount": 100,
-        "totalValueEUR": 1644004.72,
-        "ajusteDiretoCount": 77,
-        "ajusteDiretoValueEUR": 981867.72,
-        "distinctBuyers": 55,
+        "contractCount": 111,
+        "totalValueEUR": 2284141.42,
+        "ajusteDiretoCount": 83,
+        "ajusteDiretoValueEUR": 1254247.72,
+        "distinctBuyers": 59,
         "firstYear": 2012,
         "lastYear": 2026,
         "duringLinkCount": 51,
         "duringLinkValueEUR": 536641.5
+      }
+    },
+    {
+      "holderId": 12337,
+      "name": "Jorge Gustavo Paupério Ribeirinho Machado",
+      "tier": "C",
+      "kinds": [
+        "activity"
+      ],
+      "roles": [
+        "Docente"
+      ],
+      "ongoing": true,
+      "exposure": {
+        "contractCount": 111,
+        "totalValueEUR": 2284141.42,
+        "ajusteDiretoCount": 83,
+        "ajusteDiretoValueEUR": 1254247.72,
+        "distinctBuyers": 59,
+        "firstYear": 2012,
+        "lastYear": 2026,
+        "duringLinkCount": 14,
+        "duringLinkValueEUR": 369013.7
       }
     }
   ],
@@ -267,8 +290,8 @@
       {
         "year": 2026,
         "supplier": {
-          "count": 10,
-          "valueEUR": 204697
+          "count": 21,
+          "valueEUR": 844833.7
         },
         "buyer": {
           "count": 0,
@@ -279,12 +302,12 @@
     ],
     "byProcedureType": {
       "Ajuste Direto Regime Geral": {
-        "count": 77,
-        "valueEUR": 981867.72
+        "count": 83,
+        "valueEUR": 1254247.72
       },
       "Contratação excluída II": {
-        "count": 22,
-        "valueEUR": 647337
+        "count": 27,
+        "valueEUR": 1015093.7
       },
       "Setores especiais – isenção parte II": {
         "count": 1,
@@ -292,6 +315,15 @@
       }
     },
     "supplierTop": [
+      {
+        "id": 15479843,
+        "date": "2026-01-16",
+        "procedureType": "Contratação excluída II",
+        "valueEUR": 235100,
+        "otherPartyNif": "511284349",
+        "otherPartyName": "Instituto de Administração da Saúde, IP-RAM",
+        "object": "Aquisição de serviços de formação profissional organizada pelo IASAÚDE, IP–RAM: PADIS - Programa de Alta Direção de Instituições de Saúde, p"
+      },
       {
         "id": 11601964,
         "date": "2025-02-06",
@@ -302,13 +334,31 @@
         "object": "Aquisição de serviços de formação profissinal organizada pelo IASAUDE, IP-RAM: Gestão e Liderança em Saúde (GLS), para profissionais trabalh"
       },
       {
+        "id": 15466354,
+        "date": "2026-02-23",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 125000,
+        "otherPartyNif": "508085888",
+        "otherPartyName": "Unidade Local de Saúde do Alentejo Central, EPE",
+        "object": "Aquisição de Plano de Formação PADIS 2026"
+      },
+      {
         "id": 11766241,
         "date": "2025-10-01",
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 114500,
         "otherPartyNif": "508094461",
-        "otherPartyName": "Unidade Local de Saúde do Alto Alentejo, E. P. E.",
+        "otherPartyName": "Unidade Local de Saúde do Alto Alentejo, EPE",
         "object": "PADIS ALTO ALENTEJO 2025 - Programa Alta Direção de Instituições de Saúde para a ULSAALE EPE – Ano 2025"
+      },
+      {
+        "id": 15916597,
+        "date": "2026-10-14",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 112280,
+        "otherPartyNif": "508878462",
+        "otherPartyName": "Unidade Local de Saúde de Entre O Douro e Vouga, E.P.E",
+        "object": "1103458.622026_Ação formativa PADIS 2026"
       },
       {
         "id": 11618473,
@@ -316,8 +366,17 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 98790,
         "otherPartyNif": "516726862",
-        "otherPartyName": "Unidade Local de Saúde de Loures-Odivelas, E. P. E.",
+        "otherPartyName": "Unidade Local de Saúde de Loures-Odivelas, EPE",
         "object": "Programa de Gestão e Liderança em Organizações de Saúde"
+      },
+      {
+        "id": 15373768,
+        "date": "2026-07-03",
+        "procedureType": "Contratação excluída II",
+        "valueEUR": 82669,
+        "otherPartyNif": "510103448",
+        "otherPartyName": "CENTRO HOSPITALAR E UNIVERSITÁRIO DE COIMBRA, EPE",
+        "object": "Programa de Formação AESE – ULS Coimbra (PADIS e Short Programs) 2026"
       },
       {
         "id": 15193362,
@@ -343,8 +402,17 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 36700,
         "otherPartyNif": "516726862",
-        "otherPartyName": "Unidade Local de Saúde de Loures-Odivelas, E. P. E.",
+        "otherPartyName": "Unidade Local de Saúde de Loures-Odivelas, EPE",
         "object": "Programa de Gestão e Liderança  em Organizações de Saúde"
+      },
+      {
+        "id": 15787907,
+        "date": "2026-10-15",
+        "procedureType": "Contratação excluída II",
+        "valueEUR": 34500,
+        "otherPartyNif": "507606787",
+        "otherPartyName": "Unidade Local de Saúde da Arrábida, EPE",
+        "object": "Formação Executiva -  Gestão e Liderança em  organizações de saúde"
       },
       {
         "id": 4359707,
@@ -352,7 +420,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 33700,
         "otherPartyNif": "500792887",
-        "otherPartyName": "Imprensa Nacional - Casa da Moeda, S. A.",
+        "otherPartyName": "INCM - Imprensa Nacional - Casa da Moeda, S.A.",
         "object": "Aquisição de serviços de formalção para executivos"
       },
       {
@@ -370,7 +438,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 29999,
         "otherPartyNif": "503311332",
-        "otherPartyName": "EMEL - Empresa Pública Municipal de Mobilidade e Estacionamento de Lisboa, E. E. M.",
+        "otherPartyName": "EMEL - Empresa Municipal de Mobilidade e Estacionamento de Lisboa, EM, SA",
         "object": "Aquisição de Curso de Formação em Gestão e Liderança para executivos da EMEL"
       },
       {
@@ -379,7 +447,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 29400,
         "otherPartyNif": "503311332",
-        "otherPartyName": "EMEL - Empresa Pública Municipal de Mobilidade e Estacionamento de Lisboa, E. E. M.",
+        "otherPartyName": "EMEL - Empresa Municipal de Mobilidade e Estacionamento de Lisboa, EM, SA",
         "object": "Aquisição de Curso de Formação em Gestão e Liderança para executivos da EMEL"
       },
       {
@@ -388,7 +456,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 29000,
         "otherPartyNif": "506084361",
-        "otherPartyName": "Entidade Nacional para o Setor Energético, E. P. E.",
+        "otherPartyName": "Entidade Nacional para o Setor Energético, EPE",
         "object": "Aquisição de Serviços de Formação em Introdução ao Setor Energético"
       },
       {
@@ -415,7 +483,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 24968.07,
         "otherPartyNif": "512105030",
-        "otherPartyName": "Hospital de Santo Espírito da Ilha Terceira, E. P. E. R.",
+        "otherPartyName": "Hospital de Santo Espírito da Ilha Terceira, EPER",
         "object": "Aquisição de Serviços de Formação - Programa de Alta Direção de Instituições de Saúde (PADIS) ao Hospital de Santo Espírito da Ilha Terceira"
       },
       {
@@ -424,7 +492,7 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 24300,
         "otherPartyNif": "510103448",
-        "otherPartyName": "Unidade Local de Saúde de Coimbra, EPE",
+        "otherPartyName": "CENTRO HOSPITALAR E UNIVERSITÁRIO DE COIMBRA, EPE",
         "object": "Participação de cinco (5) profissionais da ULS Coimbra na 49ª Edição do PADIS, no Porto"
       },
       {
@@ -433,7 +501,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 22601.63,
         "otherPartyNif": "517246171",
-        "otherPartyName": "Direção Executiva do Serviço Nacional de Saúde, I. P.",
+        "otherPartyName": "Direção Executiva do Serviço Nacional de Saúde, IP",
         "object": "Aquisição de serviços de formação para executivos (APEX e PADIS)"
       },
       {
@@ -451,7 +519,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 20000,
         "otherPartyNif": "501345361",
-        "otherPartyName": "UNIVERSIDADE DE TRAS-OS-MONTES E ALTO DOURO",
+        "otherPartyName": "Universidade de Trás-os-Montes e Alto Douro",
         "object": "Serviços Relacionados com o Estudo \"Criação de VAlor no Setor da Vinha e do Vinho\". PC 1029/17."
       },
       {
@@ -487,7 +555,7 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 18750,
         "otherPartyNif": "600076610",
-        "otherPartyName": "Direção-Geral de Energia e Geologia",
+        "otherPartyName": "Direção Geral de Energia e Geologia",
         "object": "0/SCP-DCP/DGEG/2025 - Serviços de formação em \"Advanced management in energy\""
       },
       {
@@ -496,7 +564,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 18620,
         "otherPartyNif": "504807692",
-        "otherPartyName": "AGERE – Emp. Águas, Efluentes e Resíduos de Braga",
+        "otherPartyName": "AGERE- Empresa de Águas Efluentes e Resíduos de Braga, EM",
         "object": "Inscrição no PROGRAMA DE DIREÇÃO DE EMPRESAS"
       },
       {
@@ -514,7 +582,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 17520,
         "otherPartyNif": "508331471",
-        "otherPartyName": "Centro Hospitalar Universitário do Porto, E. P. E.",
+        "otherPartyName": "Centro Hospitalar Universitário do Porto, EPE",
         "object": "Aquisição de Serviços de Formação PADIS para 4 (quatro) dirigentes"
       },
       {
@@ -541,7 +609,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 16910,
         "otherPartyNif": "508318262",
-        "otherPartyName": "Unidade Local de Saúde do Tâmega e Sousa, EPE",
+        "otherPartyName": "Unidade Local de Saúde Tâmega e Sousa, E.P.E.",
         "object": "PS Ecossistema ULS – Arquitetura Organizacional e Liderança Estratégica"
       },
       {
@@ -550,7 +618,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 16850,
         "otherPartyNif": "504807692",
-        "otherPartyName": "AGERE- Empresa de Águas Efluentes e Resíduos de Braga, E. M.",
+        "otherPartyName": "AGERE- Empresa de Águas Efluentes e Resíduos de Braga, EM",
         "object": "Inscrição no PROGRAMA DE DIREÇÃO DE EMPRESAS"
       },
       {
@@ -568,7 +636,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 15595,
         "otherPartyNif": "504807692",
-        "otherPartyName": "AGERE- Empresa de Águas Efluentes e Resíduos de Braga, E. M.",
+        "otherPartyName": "AGERE- Empresa de Águas Efluentes e Resíduos de Braga, EM",
         "object": "Inscrição no PROGRAMA DE DIREÇÃO DE EMPRESAS"
       },
       {
@@ -577,7 +645,7 @@
         "procedureType": "Setores especiais – isenção parte II",
         "valueEUR": 14800,
         "otherPartyNif": "504448064",
-        "otherPartyName": "Navegação Aérea de Portugal - NAV Portugal, E.P.E.",
+        "otherPartyName": "Navegação Aérea de Portugal - Nav Portugal, EPE",
         "object": "Pº 104/25 - Formação Programa de Direções de Empresas"
       },
       {
@@ -586,7 +654,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 14600,
         "otherPartyNif": "506362299",
-        "otherPartyName": "Instituto Português de Oncologia do Porto Francisco Gentil, E. P. E.",
+        "otherPartyName": "Instituto Português de Oncologia do Porto Francisco Gentil, EPE",
         "object": "4 PARTICIPANTES IPOPORTO NO 31º PADIS"
       },
       {
@@ -595,7 +663,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 14600,
         "otherPartyNif": "506362299",
-        "otherPartyName": "Instituto Português de Oncologia do Porto Francisco Gentil, E. P. E.",
+        "otherPartyName": "Instituto Português de Oncologia do Porto Francisco Gentil, EPE",
         "object": "Participação de 4 colaboradores no programa de alta direcção de instituições de saúde (PADIS)"
       },
       {
@@ -604,7 +672,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 14600,
         "otherPartyNif": "600010180",
-        "otherPartyName": "Estado-Maior-General das Forças Armadas (EMGFA)",
+        "otherPartyName": "ESTADO-MAIOR-GENERAL DAS FORÇAS ARMADAS",
         "object": "2022005508 - SEFT - PROGRAMA DE ALTA DIREÇÃO DE INSTITUIÇÕES DE SAÚDE"
       },
       {
@@ -622,7 +690,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 14000,
         "otherPartyNif": "600056120",
-        "otherPartyName": "Gabinete Nacional de Segurança (GNS)",
+        "otherPartyName": "Gabinete Nacional de Segurança",
         "object": "Participação no Programa de Gestão e Liderança (PGL) da AESE Business School, dos colaboradores, Nuno Fernandes e João Alves"
       },
       {
@@ -631,7 +699,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 13140,
         "otherPartyNif": "508741823",
-        "otherPartyName": "Centro Hospitalar Póvoa de Varzim - Vila do Conde, E. P. E.",
+        "otherPartyName": "Unidade Local de Saúde da Póvoa de Varzim\\/Vila do Conde, EPE",
         "object": "PADIS 2022"
       },
       {
@@ -640,7 +708,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 12700,
         "otherPartyNif": "500792887",
-        "otherPartyName": "Imprensa Nacional - Casa da Moeda, S. A.",
+        "otherPartyName": "INCM - Imprensa Nacional - Casa da Moeda, S.A.",
         "object": "Aquisição de serviços de formação para executivos"
       },
       {
@@ -649,7 +717,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 11280,
         "otherPartyNif": "503157562",
-        "otherPartyName": "MARL - Mercado Abastecedor da Região de Lisboa, S. A.",
+        "otherPartyName": "MARL - Mercado Abastecedor da Região de Lisboa, SA",
         "object": "Formacao - Programa de Gestão e Liderança"
       },
       {
@@ -667,8 +735,35 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 10950,
         "otherPartyNif": "510103448",
-        "otherPartyName": "Centro Hospitalar e Universitário de Coimbra, E. P. E.",
+        "otherPartyName": "CENTRO HOSPITALAR E UNIVERSITÁRIO DE COIMBRA, EPE",
         "object": "Participação no curso PADIS, 26ª edição (27/09/2016), DrPedro Roldão-DrªDiana Breda-EnfºAntonio Marques"
+      },
+      {
+        "id": 15679671,
+        "date": "2026-06-01",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 10400,
+        "otherPartyNif": "509822932",
+        "otherPartyName": "Unidade Local de Saúde da Região de Leiria, EPE",
+        "object": "J0/1836/2026-Programa de Formação PADIS 2026"
+      },
+      {
+        "id": 15679675,
+        "date": "2026-06-01",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 10400,
+        "otherPartyNif": "509822932",
+        "otherPartyName": "Unidade Local de Saúde da Região de Leiria, EPE",
+        "object": "Jo0/1842/2026-Programa de Formação PADIS 2026"
+      },
+      {
+        "id": 15807183,
+        "date": "2026-10-15",
+        "procedureType": "Contratação excluída II",
+        "valueEUR": 10287.5,
+        "otherPartyNif": "516150359",
+        "otherPartyName": "TML - Transportes Metropolitanos de Lisboa, EMT, SA",
+        "object": "CE19/2026 Formação em Gestão Sustentável da Mobilidade e taxa de inscrição em PADE – Programa de Alta Direção de Empresas"
       },
       {
         "id": 13754235,
@@ -685,7 +780,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 10000,
         "otherPartyNif": "500792887",
-        "otherPartyName": "Imprensa Nacional - Casa da Moeda, S. A.",
+        "otherPartyName": "INCM - Imprensa Nacional - Casa da Moeda, S.A.",
         "object": "serviços  de consultoria na área técnica de finanças em regime de bolsa de horas"
       },
       {
@@ -694,7 +789,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 10000,
         "otherPartyNif": "500792887",
-        "otherPartyName": "Imprensa Nacional - Casa da Moeda, S. A.",
+        "otherPartyName": "INCM - Imprensa Nacional - Casa da Moeda, S.A.",
         "object": "Contratação de serviços de consultoria na área técnica de finanças"
       },
       {
@@ -703,7 +798,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 9995,
         "otherPartyNif": "508136644",
-        "otherPartyName": "Instituto de Financiamento da Agricultura e Pescas - IFAP, I. P.",
+        "otherPartyName": "Instituto de Financiamento da Agricultura e Pescas, IP",
         "object": "Formação: Liderança e Gestão de Equipas"
       },
       {
@@ -712,7 +807,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 9995,
         "otherPartyNif": "508136644",
-        "otherPartyName": "Instituto de Financiamento da Agricultura e Pescas - IFAP, I. P.",
+        "otherPartyName": "Instituto de Financiamento da Agricultura e Pescas, IP",
         "object": "formação para dirigentes - Motivação das Equipas/Como gerir a minha motivação e a dos outros"
       },
       {
@@ -721,7 +816,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 9720,
         "otherPartyNif": "509822932",
-        "otherPartyName": "Unidade Local de Saúde da Região de Leiria, E. P. E.",
+        "otherPartyName": "Unidade Local de Saúde da Região de Leiria, EPE",
         "object": "J0/0920/2024 - Programa de Alta Direção de Instituições de Saúde"
       },
       {
@@ -730,7 +825,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 9720,
         "otherPartyNif": "501356126",
-        "otherPartyName": "Instituto Nacional de Emergência Médica, I. P.",
+        "otherPartyName": "Instituto Nacional de Emergência Médica, IP",
         "object": "PAM 2024/032 - FORMAÇÃO - PADIS"
       },
       {
@@ -739,7 +834,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 9720,
         "otherPartyNif": "508094461",
-        "otherPartyName": "Unidade Local de Saúde do Alto Alentejo, E. P. E.",
+        "otherPartyName": "Unidade Local de Saúde do Alto Alentejo, EPE",
         "object": "PADIS 2024- Programa de Alta Direção de Instituições de Saúde para a ULSAALE, EPE"
       },
       {
@@ -748,7 +843,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 9720,
         "otherPartyNif": "508786193",
-        "otherPartyName": "Unidade Local de Saúde do Alto Minho, E. P. E.",
+        "otherPartyName": "Unidade Local de Saúde do Alto Minho, EPE (ULSAM)",
         "object": "Inscrição PADIS"
       },
       {
@@ -757,7 +852,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 9720,
         "otherPartyNif": "501356126",
-        "otherPartyName": "Instituto Nacional de Emergência Médica, I. P.",
+        "otherPartyName": "Instituto Nacional de Emergência Médica, IP",
         "object": "Formação Programa de Alta Direção e Instituições de Saúde - PADIS Lisboa 2025"
       },
       {
@@ -766,7 +861,7 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 9720,
         "otherPartyNif": "509822940",
-        "otherPartyName": "Unidade Local de Saúde de Viseu Dão-Lafões, E.P.E.",
+        "otherPartyName": "Unidade Local de Saúde de Viseu Dão-Lafões, EPE",
         "object": "INSCRIÇÃO NO  PROGRAMA DE ALTA DIREÇÃO DE INSTITUIÇÕES DE SAÚDE  - \" PADIS\""
       },
       {
@@ -775,7 +870,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 9400,
         "otherPartyNif": "503045446",
-        "otherPartyName": "SIMAB - Sociedade Instaladora de Mercados Abastecedores, S. A.",
+        "otherPartyName": "SIMAB - Sociedade Instaladora de Mercados Abastecedores, SA",
         "object": "Formação Gestão e Liderança"
       },
       {
@@ -784,8 +879,17 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 9100,
         "otherPartyNif": "502857145",
-        "otherPartyName": "Fundação Centro Cultural de Belém",
+        "otherPartyName": "FUNDAÇÃO CENTRO CULTURAL DE BELÉM",
         "object": "Prestação de serviços de formação no Programa Direção de Empresas"
+      },
+      {
+        "id": 15903594,
+        "date": "2026-11-02",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 9100,
+        "otherPartyNif": "500122237",
+        "otherPartyName": "Fundação INATEL",
+        "object": "Aquisição de serviços de formação no âmbito do PADE - Programa de Alta Direção de Empresas para a Fundação Inatel"
       },
       {
         "id": 9980922,
@@ -793,7 +897,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 9000,
         "otherPartyNif": "508094461",
-        "otherPartyName": "Unidade Local de Saúde do Norte Alentejano, E. P. E.",
+        "otherPartyName": "Unidade Local de Saúde do Alto Alentejo, EPE",
         "object": "PADIS 2023_ Programas alta direção de instituições de sáude"
       },
       {
@@ -820,7 +924,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 8100,
         "otherPartyNif": "517246171",
-        "otherPartyName": "Direção Executiva do Serviço Nacional de Saúde, I. P.",
+        "otherPartyName": "Direção Executiva do Serviço Nacional de Saúde, IP",
         "object": "Aquisição de serviços de formação para executivos"
       },
       {
@@ -829,7 +933,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 8075,
         "otherPartyNif": "508881048",
-        "otherPartyName": "Arsenal do Alfeite, S. A.",
+        "otherPartyName": "Arsenal do Alfeite, S.A.",
         "object": "AD 38/2016 - SEMINÁRIO"
       },
       {
@@ -838,7 +942,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 7800,
         "otherPartyNif": "501394192",
-        "otherPartyName": "Associação de Municípios para a Gestão Sustentável de Resíduos do Grande Porto - LIPOR",
+        "otherPartyName": "LIPOR - Associação de Municípios para a Gestão Sustentável de Resíduos do Grande Porto",
         "object": "1023000460 - AJUSTE DIRETO PARA A PRESTAÇÃO DE SERVIÇOS DE FORMAÇÃO EXECUTIVA AO ABRIGO DO PROTOCOLO APEX"
       },
       {
@@ -847,7 +951,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 7700,
         "otherPartyNif": "507718666",
-        "otherPartyName": "CMPEA - Empresa de Águas do Município do Porto, E. M.",
+        "otherPartyName": "Águas e Energia do Porto E.M",
         "object": "Formação - Programa Direção Empresas"
       },
       {
@@ -856,7 +960,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 7700,
         "otherPartyNif": "507718666",
-        "otherPartyName": "CMPEA - Empresa de Águas do Município do Porto, E. M.",
+        "otherPartyName": "Águas e Energia do Porto E.M",
         "object": "Formação para o Programa de Direcção de Empresas"
       },
       {
@@ -865,7 +969,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 7600,
         "otherPartyNif": "501394192",
-        "otherPartyName": "Lipor - Serviço Intermunicipalizado de Gestão de Resíduos do Grande Porto",
+        "otherPartyName": "LIPOR - Associação de Municípios para a Gestão Sustentável de Resíduos do Grande Porto",
         "object": "Inscrição da Eng.ª Isabel Nogueira no PADE (Programa de Alta Direção de Empresas)"
       },
       {
@@ -874,7 +978,7 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 7590,
         "otherPartyNif": "600012662",
-        "otherPartyName": "Ministério da Defesa Nacional - Marinha",
+        "otherPartyName": "Superintendência do Material - Direção de Infraestruturas",
         "object": "3025012145/Curso Programa de Direção de Empresas"
       },
       {
@@ -883,7 +987,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 7500,
         "otherPartyNif": "509822932",
-        "otherPartyName": "Centro Hospitalar de Leiria, E. P. E.",
+        "otherPartyName": "Unidade Local de Saúde da Região de Leiria, EPE",
         "object": "E0/1339/2023 Inscrição no PADIS-Lisboa"
       },
       {
@@ -892,7 +996,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 7500,
         "otherPartyNif": "504719670",
-        "otherPartyName": "Parques Tejo, EM",
+        "otherPartyName": "PARQUES TEJO, E.M.",
         "object": "Aquisição de serviços de Formação PDE 85.º - Programa de Direção de Empresas"
       },
       {
@@ -901,7 +1005,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 7300,
         "otherPartyNif": "508094461",
-        "otherPartyName": "Unidade Local de Saúde do Norte Alentejano, E.P.E.",
+        "otherPartyName": "Unidade Local de Saúde do Alto Alentejo, EPE",
         "object": "17º PADIS - PROGRAMA ALTA DIRECÇÃO DE INSTUIÇÕES DE SAÚDE"
       },
       {
@@ -910,7 +1014,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 7300,
         "otherPartyNif": "508085888",
-        "otherPartyName": "Hospital do Espírito Santo de Évora, E. P. E.",
+        "otherPartyName": "Unidade Local de Saúde do Alentejo Central, EPE",
         "object": "Formação"
       },
       {
@@ -919,7 +1023,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 7300,
         "otherPartyNif": "509822932",
-        "otherPartyName": "Centro Hospitalar de Leiria, E. P. E.",
+        "otherPartyName": "Unidade Local de Saúde da Região de Leiria, EPE",
         "object": "0297E16 -PARTICIPAÇÃO NO XXV PADIS"
       },
       {
@@ -928,7 +1032,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 7300,
         "otherPartyNif": "503148768",
-        "otherPartyName": "Administração Regional de Saúde do Alentejo (ARSA)",
+        "otherPartyName": "Administração Regional de Saúde do Alentejo, IP",
         "object": "Duas inscrições na formação PADIS - Programa de Alta direção de Instituições de Saúde 2015, para a Vogal do Conselho Diretivo e Diretora exe"
       },
       {
@@ -937,7 +1041,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 7300,
         "otherPartyNif": "510103448",
-        "otherPartyName": "Centro Hospitalar e Universitário de Coimbra, E. P. E.",
+        "otherPartyName": "CENTRO HOSPITALAR E UNIVERSITÁRIO DE COIMBRA, EPE",
         "object": "Inscrição no 27º curso PADIS-Enfª Manuela Pereira(28Mar-27Jun)"
       },
       {
@@ -946,7 +1050,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 7300,
         "otherPartyNif": "510103448",
-        "otherPartyName": "Centro Hospitalar e Universitário de Coimbra, E. P. E.",
+        "otherPartyName": "CENTRO HOSPITALAR E UNIVERSITÁRIO DE COIMBRA, EPE",
         "object": "Participação no 27º curso PADIS-Dr Martins Nunes(28Mar-27Jun)"
       },
       {
@@ -955,7 +1059,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 7300,
         "otherPartyNif": "508094461",
-        "otherPartyName": "Unidade Local de Saúde do Norte Alentejano, E. P. E.",
+        "otherPartyName": "Unidade Local de Saúde do Alto Alentejo, EPE",
         "object": "FORMAÇÃO OBRIGATORIA PARA ALTA DIRECÇÃO DE INSTITUIÇÕES DE SAUDE"
       },
       {
@@ -964,7 +1068,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 7300,
         "otherPartyNif": "510103448",
-        "otherPartyName": "Centro Hospitalar e Universitário de Coimbra, E. P. E.",
+        "otherPartyName": "CENTRO HOSPITALAR E UNIVERSITÁRIO DE COIMBRA, EPE",
         "object": "32º PADIS- Programa Alta Direção de Instituições de Saúde"
       },
       {
@@ -973,7 +1077,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 7300,
         "otherPartyNif": "508094461",
-        "otherPartyName": "Unidade Local de Saúde do Norte Alentejano, E. P. E.",
+        "otherPartyName": "Unidade Local de Saúde do Alto Alentejo, EPE",
         "object": "33º Padis - Enf Artur Lopes e Dr Vasco Carvalho"
       },
       {
@@ -991,7 +1095,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 7300,
         "otherPartyNif": "506362299",
-        "otherPartyName": "Instituto Português de Oncologia do Porto Francisco Gentil, E. P. E.",
+        "otherPartyName": "Instituto Português de Oncologia do Porto Francisco Gentil, EPE",
         "object": "PARTICIPAÇÃO  DE 2 ELEMENTOS DO IPO-PORTO NO 34º PADIS"
       },
       {
@@ -1000,7 +1104,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 7300,
         "otherPartyNif": "514993871",
-        "otherPartyName": "Centro Hospitalar do Oeste, E. P. E.",
+        "otherPartyName": "Unidade Local de Saúde do Oeste, EPE",
         "object": "Proc.º 48116519 - Participação de dois colaboradores do CHO na 33.ª Edição do PADIS"
       },
       {
@@ -1009,7 +1113,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 7300,
         "otherPartyNif": "501356126",
-        "otherPartyName": "Instituto Nacional de Emergência Médica, I. P.",
+        "otherPartyName": "Instituto Nacional de Emergência Médica, IP",
         "object": "Inscrições no curso PADIS - Dra. Teresa Augusto e Dra. Fátima Rato"
       },
       {
@@ -1018,7 +1122,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 7300,
         "otherPartyNif": "514993871",
-        "otherPartyName": "Centro Hospitalar do Oeste, E. P. E.",
+        "otherPartyName": "Unidade Local de Saúde do Oeste, EPE",
         "object": "Proc.º 48217920 - Participação de dois colaboradores do CHO na 35.ª Edição do PADIS"
       },
       {
@@ -1027,7 +1131,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 7300,
         "otherPartyNif": "506362299",
-        "otherPartyName": "Instituto Português de Oncologia do Porto Francisco Gentil, E. P. E.",
+        "otherPartyName": "Instituto Português de Oncologia do Porto Francisco Gentil, EPE",
         "object": "PC N.º 3392/20 - Participação no PADIS 2020 - Dr.ª Lina Miranda e Enf. Fernando Monteiro"
       },
       {
@@ -1036,7 +1140,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 7300,
         "otherPartyNif": "508094461",
-        "otherPartyName": "Unidade Local de Saúde do Norte Alentejano, E. P. E.",
+        "otherPartyName": "Unidade Local de Saúde do Alto Alentejo, EPE",
         "object": "37º PADIS - PROGRAMA ALTA DIREÇÃO DE INSTITUIÇÕES DE SAUDE"
       },
       {
@@ -1045,7 +1149,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 7300,
         "otherPartyNif": "506362299",
-        "otherPartyName": "Instituto Português de Oncologia do Porto Francisco Gentil, E. P. E.",
+        "otherPartyName": "Instituto Português de Oncologia do Porto Francisco Gentil, EPE",
         "object": "ADCM1183/21 - PARTICIPAÇÃO DO 38º PADIS DA AESE"
       },
       {
@@ -1054,7 +1158,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 7300,
         "otherPartyNif": "508094461",
-        "otherPartyName": "Unidade Local de Saúde do Norte Alentejano, E. P. E.",
+        "otherPartyName": "Unidade Local de Saúde do Alto Alentejo, EPE",
         "object": "Ajuste Direto N.º 48030522- 40.º PADIS- Programa Alta Direção de Instituições de Saúde"
       },
       {
@@ -1063,7 +1167,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 7201,
         "otherPartyNif": "507718666",
-        "otherPartyName": "CMPEA - Empresa de Águas do Município do Porto, E. M.",
+        "otherPartyName": "Águas e Energia do Porto E.M",
         "object": "Formação – Programa de Alta Direção de Empresas"
       },
       {
@@ -1072,7 +1176,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 7200,
         "otherPartyNif": "504807692",
-        "otherPartyName": "AGERE- Empresa de Águas Efluentes e Resíduos de Braga, E. M.",
+        "otherPartyName": "AGERE- Empresa de Águas Efluentes e Resíduos de Braga, EM",
         "object": "Inscrição no Programa de Alta Direção de Empresas"
       },
       {
@@ -1081,7 +1185,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 6840,
         "otherPartyNif": "508142156",
-        "otherPartyName": "Centro Hospitalar Vila Nova de Gaia - Espinho, E. P. E.",
+        "otherPartyName": "Unidade Local de Saúde de Gaia\\/Espinho, EPE",
         "object": "SERVIÇOS DE FORMAÇÃO NO 51º PADE"
       },
       {
@@ -1099,7 +1203,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 6660,
         "otherPartyNif": "501394192",
-        "otherPartyName": "Associação de Municípios para a Gestão Sustentável de Resíduos do Grande Porto - LIPOR",
+        "otherPartyName": "LIPOR - Associação de Municípios para a Gestão Sustentável de Resíduos do Grande Porto",
         "object": "1023000083 - AJUSTE DIRETO PARA A INSCRIÇÃO DE UM TÉCNICO DA LIPOR NO PROGRAMA DE GESTÃO E LIDERANÇA"
       },
       {
@@ -1108,96 +1212,15 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 6570,
         "otherPartyNif": "508338476",
-        "otherPartyName": "Centro Hospitalar Psiquiatrico de Lisboa",
+        "otherPartyName": "Centro Hospitalar Psiquiátrico de Lisboa",
         "object": "PROGRAMA ALTA DIRECÇÃO DE INSTITUIÇÕES DE SAUDE"
-      },
-      {
-        "id": 11167097,
-        "date": "2025-01-16",
-        "procedureType": "Ajuste Direto Regime Geral",
-        "valueEUR": 6100,
-        "otherPartyNif": "507396081",
-        "otherPartyName": "EMAC - Empresa Municipal de Ambiente de Cascais, E. M., S. A.",
-        "object": "AD003DRH2024 - Aquisição de Serviços de Formação - Programa em Direção de Empresas"
-      },
-      {
-        "id": 3486602,
-        "date": "2017-07-05",
-        "procedureType": "Ajuste Direto Regime Geral",
-        "valueEUR": 6000,
-        "otherPartyNif": "680015019",
-        "otherPartyName": "Serviços Intermunicipalizados de Água e Saneamento dos Municípios de Oeiras e Amadora",
-        "object": "Prestação de serviços destinada ao seminário \"Desenhando Serviços Eficientes e Competitivos\"."
-      },
-      {
-        "id": 2642023,
-        "date": "2016-11-07",
-        "procedureType": "Ajuste Direto Regime Geral",
-        "valueEUR": 5600,
-        "otherPartyNif": "500792887",
-        "otherPartyName": "Imprensa Nacional - Casa da Moeda, S. A.",
-        "object": "229/2016 - Aquisição de Serviços de formação PGL"
-      },
-      {
-        "id": 10569644,
-        "date": "2024-01-15",
-        "procedureType": "Contratação excluída II",
-        "valueEUR": 5470,
-        "otherPartyNif": "504791834",
-        "otherPartyName": "CRPG - Centro de Reabilitação Profissional",
-        "object": "PO.005.2024_2 - Aquisição de serviços de formação especifica colaboradora"
-      },
-      {
-        "id": 11095581,
-        "date": "2024-11-25",
-        "procedureType": "Ajuste Direto Regime Geral",
-        "valueEUR": 4860,
-        "otherPartyNif": "506362299",
-        "otherPartyName": "Instituto Português de Oncologia do Porto Francisco Gentil, E. P. E.",
-        "object": "PARTICIPAÇÃO DA DR.ª DONZILA BRITO NO PADIS 2024"
-      },
-      {
-        "id": 2665219,
-        "date": "2016-11-11",
-        "procedureType": "Ajuste Direto Regime Geral",
-        "valueEUR": 1800,
-        "otherPartyNif": "501328599",
-        "otherPartyName": "Autoridade de Supervisão de Seguros e Fundos de Pensões (ASF)",
-        "object": "Formação em Finanças e Controlo. - NRO 2016/00788"
-      },
-      {
-        "id": 2954765,
-        "date": "2017-01-26",
-        "procedureType": "Ajuste Direto Regime Geral",
-        "valueEUR": 1203.25,
-        "otherPartyNif": "501328599",
-        "otherPartyName": "Autoridade de Supervisão de Seguros e Fundos de Pensões (ASF)",
-        "object": "Participação do Dr. Gil Salema no Seminário \"Digital Business Transformation\". - NRO 2017/00100"
-      },
-      {
-        "id": 2954771,
-        "date": "2017-01-25",
-        "procedureType": "Ajuste Direto Regime Geral",
-        "valueEUR": 1203.25,
-        "otherPartyNif": "501328599",
-        "otherPartyName": "Autoridade de Supervisão de Seguros e Fundos de Pensões (ASF)",
-        "object": "Participação do Dr. Filipe Serrano no Seminário \"Digital Business Transformation\". - NRO 2017/00099"
-      },
-      {
-        "id": 4116713,
-        "date": "2018-01-11",
-        "procedureType": "Ajuste Direto Regime Geral",
-        "valueEUR": 920,
-        "otherPartyNif": "501328599",
-        "otherPartyName": "Autoridade de Supervisão de Seguros e Fundos de Pensões (ASF)",
-        "object": "Seminário Rev. Dig. Indústria Seguradora NRO.2018/00033"
       }
     ],
     "buyerTop": [],
     "competitorTop": [],
     "supplierNotShown": {
-      "count": 0,
-      "valueEUR": 0
+      "count": 11,
+      "valueEUR": 43556.7
     },
     "buyerNotShown": {
       "count": 0,
@@ -1211,26 +1234,38 @@
       "withAnuncioCount": 0,
       "meanDiscountPct": null
     },
-    "distinctBuyers": 55,
+    "distinctBuyers": 59,
     "distinctSuppliers": 0,
     "topBuyers": [
       {
+        "nif": "511284349",
+        "name": "Instituto de Administração da Saúde, IP-RAM",
+        "count": 2,
+        "valueEUR": 370100
+      },
+      {
         "nif": "508094461",
-        "name": "Unidade Local de Saúde do Norte Alentejano, E.P.E.",
+        "name": "Unidade Local de Saúde do Alto Alentejo, EPE",
         "count": 8,
         "valueEUR": 169720
       },
       {
+        "nif": "510103448",
+        "name": "CENTRO HOSPITALAR E UNIVERSITÁRIO DE COIMBRA, EPE",
+        "count": 6,
+        "valueEUR": 139819
+      },
+      {
         "nif": "516726862",
-        "name": "Unidade Local de Saúde de Loures-Odivelas, E. P. E.",
+        "name": "Unidade Local de Saúde de Loures-Odivelas, EPE",
         "count": 2,
         "valueEUR": 135490
       },
       {
-        "nif": "511284349",
-        "name": "Instituto de Administração da Saúde, IP-RAM",
-        "count": 1,
-        "valueEUR": 135000
+        "nif": "508085888",
+        "name": "Unidade Local de Saúde do Alentejo Central, EPE",
+        "count": 2,
+        "valueEUR": 132300
       },
       {
         "nif": "501618392",
@@ -1239,8 +1274,14 @@
         "valueEUR": 114480
       },
       {
+        "nif": "508878462",
+        "name": "Unidade Local de Saúde de Entre O Douro e Vouga, E.P.E",
+        "count": 1,
+        "valueEUR": 112280
+      },
+      {
         "nif": "500792887",
-        "name": "Imprensa Nacional - Casa da Moeda, S. A.",
+        "name": "INCM - Imprensa Nacional - Casa da Moeda, S.A.",
         "count": 5,
         "valueEUR": 72000
       },
@@ -1255,24 +1296,6 @@
         "name": "Direção Regional da Saúde",
         "count": 1,
         "valueEUR": 66581.52
-      },
-      {
-        "nif": "503311332",
-        "name": "EMEL - Empresa Pública Municipal de Mobilidade e Estacionamento de Lisboa, E. E. M.",
-        "count": 2,
-        "valueEUR": 59399
-      },
-      {
-        "nif": "504807692",
-        "name": "AGERE- Empresa de Águas Efluentes e Resíduos de Braga, E. M.",
-        "count": 4,
-        "valueEUR": 58265
-      },
-      {
-        "nif": "510103448",
-        "name": "Centro Hospitalar e Universitário de Coimbra, E. P. E.",
-        "count": 5,
-        "valueEUR": 57150
       }
     ],
     "topSuppliers": []

@@ -7,12 +7,12 @@
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 6,
-    "supplierCount": 6,
-    "supplierTotalEUR": 656712.4,
+    "totalContracts": 7,
+    "supplierCount": 7,
+    "supplierTotalEUR": 804712.4,
     "buyerCount": 0,
     "buyerTotalEUR": 0
   },
@@ -29,8 +29,8 @@
       ],
       "ongoing": false,
       "exposure": {
-        "contractCount": 6,
-        "totalValueEUR": 656712.4,
+        "contractCount": 7,
+        "totalValueEUR": 804712.4,
         "ajusteDiretoCount": 1,
         "ajusteDiretoValueEUR": 19934,
         "distinctBuyers": 6,
@@ -106,20 +106,20 @@
       {
         "year": 2026,
         "supplier": {
-          "count": 1,
-          "valueEUR": 149500
+          "count": 2,
+          "valueEUR": 297500
         },
         "buyer": {
           "count": 0,
           "valueEUR": 0
         },
-        "competitorCount": 1
+        "competitorCount": 2
       }
     ],
     "byProcedureType": {
       "Concurso público": {
-        "count": 2,
-        "valueEUR": 324500
+        "count": 3,
+        "valueEUR": 472500
       },
       "Consulta Prévia Simplificada": {
         "count": 1,
@@ -141,7 +141,7 @@
         "procedureType": "Consulta Prévia Simplificada",
         "valueEUR": 213972,
         "otherPartyNif": "504322915",
-        "otherPartyName": "Instituto de Informática, I. P.",
+        "otherPartyName": "Instituto de Informática, I.P.",
         "object": "TD-AP-C17-i03, “Transição Digital na Segurança Social” - Aquisição de serviços de consultoria para definição e conceção da visão estratégica"
       },
       {
@@ -165,12 +165,22 @@
         "object": "Aquisição de serviços para a realização da Avaliação de Fundos Europeus: Contratos Locais de Desenvolvimento Social (CLDS)"
       },
       {
+        "id": 15652507,
+        "date": "2026-09-22",
+        "procedureType": "Concurso público",
+        "valueEUR": 148000,
+        "discountPct": 0.103,
+        "otherPartyNif": "510928374",
+        "otherPartyName": "Agência para o Desenvolvimento e Coesão, IP",
+        "object": "Aquisição de serviços para a realização da Avaliação de Fundos Europeus: Qualificações e Desempenho das Empresas"
+      },
+      {
         "id": 10800518,
         "date": "2024-07-02",
         "procedureType": "Consulta Prévia",
         "valueEUR": 68306.4,
         "otherPartyNif": "600087557",
-        "otherPartyName": "Centro de Competências de Planeamento, de Políticas e de Prospetiva da Administração Pública",
+        "otherPartyName": "Centro de Planeamento e de Avaliação de Políticas Públicas",
         "object": "Aquisição de serviços com vista à construção participativa da Teoria da Mudança da Estratégia Nacional de Combate à Pobreza 2021-2030"
       },
       {
@@ -179,7 +189,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 30000,
         "otherPartyNif": "600087450",
-        "otherPartyName": "Comissão para a Igualdade no Trabalho e no Emprego (CITE)",
+        "otherPartyName": "Comissão para a Igualdade no Trabalho e no Emprego",
         "object": "Aquisição de prestação de serviços de preparação e elaboração de um estudo avaliativo sobre a extensão, as características e o impacto do tr"
       },
       {
@@ -188,7 +198,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 19934,
         "otherPartyNif": "508198534",
-        "otherPartyName": "Alto Comissariado para as Migrações, I. P.",
+        "otherPartyName": "Alto Comissariado para as Migrações, IP",
         "object": "Serviços de Avaliação Externa da 8.ª Geração do Programa Escolhas"
       }
     ],
@@ -205,12 +215,22 @@
         "object": "Aquisição de serviços para a Avaliação das Qualificações de Nível Intermédio para o Programa Temático Demografia, Qualificações e Inclusão ("
       },
       {
+        "id": 15739757,
+        "date": "2026-10-06",
+        "procedureType": "Concurso público",
+        "valueEUR": 122500,
+        "discountPct": 0.125,
+        "otherPartyNif": "600081966",
+        "otherPartyName": "Secretaria-Geral do Ministério do Trabalho, Solidariedade e Segurança Social",
+        "object": "Aquisição de prestação de serviços para a Avaliação da Inserção de Cidadãos Estrangeiros e Minorias Éticas, para o Programa Temático Demogra"
+      },
+      {
         "id": 7400106,
         "date": "2020-12-29",
         "procedureType": "Consulta Prévia",
         "valueEUR": 49500,
         "otherPartyNif": "501442600",
-        "otherPartyName": "Instituto do Emprego e da Formação Profissional, I. P.",
+        "otherPartyName": "Centro de Formação e Reabilitação Profissional de Alcoitão",
         "object": "Consulta Prévia n.º 20202100442 - Prestação se serviços para realização de Estudo de requalificação e identificação de oportunidade de empre"
       }
     ],
@@ -227,14 +247,14 @@
       "amendmentDeltaEUR": 0
     },
     "discounts": {
-      "withAnuncioCount": 2,
-      "meanDiscountPct": 0.0959,
+      "withAnuncioCount": 3,
+      "meanDiscountPct": 0.0983,
       "histogram": [
         0,
         0,
         0,
         2,
-        0,
+        1,
         0,
         0
       ]
@@ -243,8 +263,14 @@
     "distinctSuppliers": 0,
     "topBuyers": [
       {
+        "nif": "510928374",
+        "name": "Agência para o Desenvolvimento e Coesão, IP",
+        "count": 2,
+        "valueEUR": 297500
+      },
+      {
         "nif": "504322915",
-        "name": "Instituto de Informática, I. P.",
+        "name": "Instituto de Informática, I.P.",
         "count": 1,
         "valueEUR": 213972
       },
@@ -255,26 +281,20 @@
         "valueEUR": 175000
       },
       {
-        "nif": "510928374",
-        "name": "Agência para o Desenvolvimento e Coesão, IP",
-        "count": 1,
-        "valueEUR": 149500
-      },
-      {
         "nif": "600087557",
-        "name": "Centro de Competências de Planeamento, de Políticas e de Prospetiva da Administração Pública",
+        "name": "Centro de Planeamento e de Avaliação de Políticas Públicas",
         "count": 1,
         "valueEUR": 68306.4
       },
       {
         "nif": "600087450",
-        "name": "Comissão para a Igualdade no Trabalho e no Emprego (CITE)",
+        "name": "Comissão para a Igualdade no Trabalho e no Emprego",
         "count": 1,
         "valueEUR": 30000
       },
       {
         "nif": "508198534",
-        "name": "Alto Comissariado para as Migrações, I. P.",
+        "name": "Alto Comissariado para as Migrações, IP",
         "count": 1,
         "valueEUR": 19934
       }

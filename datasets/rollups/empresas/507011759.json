@@ -1,11 +1,21 @@
 {
   "schemaVersion": 1,
   "nif": "507011759",
-  "canonicalName": null,
+  "canonicalName": "Freguesia de Porches",
   "declaredNames": [
     "Freguesia de Porches"
   ],
-  "lifetime": null,
+  "country": {
+    "name": "Portugal",
+    "code": "PRT"
+  },
+  "lifetime": {
+    "totalContracts": 5,
+    "supplierCount": 0,
+    "supplierTotalEUR": 0,
+    "buyerCount": 5,
+    "buyerTotalEUR": 112578.88
+  },
   "politicians": [
     {
       "holderId": 4536,
@@ -22,10 +32,67 @@
     }
   ],
   "activity": {
-    "perYear": [],
+    "perYear": [
+      {
+        "year": 2026,
+        "supplier": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "buyer": {
+          "count": 5,
+          "valueEUR": 112578.88
+        },
+        "competitorCount": 0
+      }
+    ],
     "byProcedureType": {},
     "supplierTop": [],
-    "buyerTop": [],
+    "buyerTop": [
+      {
+        "id": 15704026,
+        "date": "2026-06-15",
+        "procedureType": "Consulta Prévia",
+        "valueEUR": 35530.69,
+        "otherPartyNif": "513134204",
+        "otherPartyName": "ELVIS SANTOS CONSTRUCOES, UNIPESSOAL LDA",
+        "object": "Empreitada de Renovação das Novas Instalações da Junta de Freguesia de Porches"
+      },
+      {
+        "id": 15845130,
+        "date": "2026-10-24",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 32300,
+        "object": "Empreitada de Requalificação do Centro Cultural D. Dinis"
+      },
+      {
+        "id": 16053811,
+        "date": "2026-11-25",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 17168,
+        "otherPartyNif": "517446278",
+        "otherPartyName": "Nature Lovers Investments, Lda",
+        "object": "Aquisição de secretária e balcões de atendimento"
+      },
+      {
+        "id": 15454566,
+        "date": "2026-07-24",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 16500,
+        "otherPartyNif": "505810727",
+        "otherPartyName": "Tó varela Produções de Espectáculos Unipessoal, Lda",
+        "object": "Aquisição de serviços de animação  musical"
+      },
+      {
+        "id": 15454385,
+        "date": "2026-07-30",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 11080.19,
+        "otherPartyNif": "509211208",
+        "otherPartyName": "Stannah Mobilidade, SA.",
+        "object": "Aquisição de um elevador de escada curvo"
+      }
+    ],
     "competitorTop": [],
     "supplierNotShown": {
       "count": 0,
@@ -44,8 +111,33 @@
       "meanDiscountPct": null
     },
     "distinctBuyers": 0,
-    "distinctSuppliers": 0,
+    "distinctSuppliers": 4,
     "topBuyers": [],
-    "topSuppliers": []
+    "topSuppliers": [
+      {
+        "nif": "513134204",
+        "name": "ELVIS SANTOS CONSTRUCOES, UNIPESSOAL LDA",
+        "count": 1,
+        "valueEUR": 35530.69
+      },
+      {
+        "nif": "517446278",
+        "name": "Nature Lovers Investments, Lda",
+        "count": 1,
+        "valueEUR": 17168
+      },
+      {
+        "nif": "505810727",
+        "name": "Tó varela Produções de Espectáculos Unipessoal, Lda",
+        "count": 1,
+        "valueEUR": 16500
+      },
+      {
+        "nif": "509211208",
+        "name": "Stannah Mobilidade, SA.",
+        "count": 1,
+        "valueEUR": 11080.19
+      }
+    ]
   }
 }

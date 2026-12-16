@@ -1,11 +1,22 @@
 {
   "schemaVersion": 1,
   "nif": "506956750",
-  "canonicalName": null,
+  "canonicalName": "Freguesia de Casal Comba",
   "declaredNames": [
-    "Freguesia de Casal Comba"
+    "Freguesia de Casal Comba",
+    "Junta de Freguesia de Casal Comba"
   ],
-  "lifetime": null,
+  "country": {
+    "name": "Portugal",
+    "code": "PRT"
+  },
+  "lifetime": {
+    "totalContracts": 1,
+    "supplierCount": 0,
+    "supplierTotalEUR": 0,
+    "buyerCount": 1,
+    "buyerTotalEUR": 19990
+  },
   "politicians": [
     {
       "holderId": 1671,
@@ -19,13 +30,50 @@
       ],
       "ongoing": false,
       "exposure": null
+    },
+    {
+      "holderId": 9020,
+      "name": "Marina Gomes Ferreira Gregório",
+      "tier": "B",
+      "kinds": [
+        "activity"
+      ],
+      "roles": [
+        "Presidente",
+        "Tesoureira"
+      ],
+      "ongoing": true,
+      "exposure": null
     }
   ],
   "activity": {
-    "perYear": [],
+    "perYear": [
+      {
+        "year": 2026,
+        "supplier": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "buyer": {
+          "count": 1,
+          "valueEUR": 19990
+        },
+        "competitorCount": 0
+      }
+    ],
     "byProcedureType": {},
     "supplierTop": [],
-    "buyerTop": [],
+    "buyerTop": [
+      {
+        "id": 15948376,
+        "date": "2026-02-16",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 19990,
+        "otherPartyNif": "509295525",
+        "otherPartyName": "Arranquexemplar - Comércio de Automóveis Unipessoal, Lda",
+        "object": "Aquisição de Viatura Do tipo Ligeira de Mercadorias com Uso Prévio"
+      }
+    ],
     "competitorTop": [],
     "supplierNotShown": {
       "count": 0,
@@ -44,8 +92,15 @@
       "meanDiscountPct": null
     },
     "distinctBuyers": 0,
-    "distinctSuppliers": 0,
+    "distinctSuppliers": 1,
     "topBuyers": [],
-    "topSuppliers": []
+    "topSuppliers": [
+      {
+        "nif": "509295525",
+        "name": "Arranquexemplar - Comércio de Automóveis Unipessoal, Lda",
+        "count": 1,
+        "valueEUR": 19990
+      }
+    ]
   }
 }

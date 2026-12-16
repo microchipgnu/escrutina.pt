@@ -2,9 +2,57 @@
   "schemaVersion": 1,
   "holderId": 23,
   "name": "Anabela Barreira Antunes Serrão",
-  "nif": "205159168",
+  "nif": null,
   "oppositionKeys": [],
   "declarations": [
+    {
+      "declarationId": 15099,
+      "natureType": 4,
+      "natureTypeLabel": "Cessação",
+      "year": 2026,
+      "startDate": "2025-10-30T00:00:00.000Z",
+      "endDate": "2026-10-31T00:00:00.000Z",
+      "entity": "Instituto de Educação, Qualidade e Avaliação, I. P. (EduQA, I. P.)",
+      "board": "Conselho Diretivo",
+      "role": "Vogal",
+      "deliveryDate": "2026-11-05T17:11:01.207Z"
+    },
+    {
+      "declarationId": 15098,
+      "natureType": 4,
+      "natureTypeLabel": "Cessação",
+      "year": 2026,
+      "startDate": "2024-02-08T17:17:00.000Z",
+      "endDate": "2025-03-16T00:00:00.000Z",
+      "entity": "Instituto de Avaliação Educativa, I.P.",
+      "board": "Conselho Diretivo",
+      "role": "Vogal",
+      "deliveryDate": "2026-11-05T17:04:42.073Z"
+    },
+    {
+      "declarationId": 15097,
+      "natureType": 1,
+      "natureTypeLabel": "Inicial",
+      "year": 2026,
+      "startDate": "2025-10-30T17:17:00.000Z",
+      "endDate": null,
+      "entity": "Instituto de Educação, Qualidade e Avaliação, I. P. (EduQA, I. P.)",
+      "board": "Conselho Diretivo",
+      "role": "Vogal",
+      "deliveryDate": "2026-11-05T16:59:45.253Z"
+    },
+    {
+      "declarationId": 15096,
+      "natureType": 2,
+      "natureTypeLabel": "Substituição",
+      "year": 2026,
+      "startDate": "2024-02-08T17:17:00.000Z",
+      "endDate": "2026-03-16T16:49:00.000Z",
+      "entity": "Instituto de Avaliação Educativa, I.P.",
+      "board": "Conselho Diretivo",
+      "role": "Vogal",
+      "deliveryDate": "2026-11-05T16:59:19.493Z"
+    },
     {
       "declarationId": 4202,
       "natureType": 2,
@@ -42,8 +90,303 @@
       "deliveryDate": "2024-05-06T17:54:52.000Z"
     }
   ],
-  "mostRecentDeclarationId": 4202,
+  "mostRecentDeclarationId": 15099,
   "content": [
+    {
+      "declarationId": 15099,
+      "fields": [
+        {
+          "uuid": "b8de313d-cc0d-445d-b211-368794d7a2df",
+          "label": "Exercício de funções em regime de exclusividade",
+          "type": "RadioBtn",
+          "value": "1"
+        },
+        {
+          "uuid": "54854c64-5845-40bb-a536-8c03da55420a",
+          "label": "Sexo",
+          "type": "RadioBtn",
+          "value": "F"
+        },
+        {
+          "uuid": "a5bf96eb-8af0-4c05-bb76-a15f57f8490d",
+          "label": "Naturalidade",
+          "type": "Text",
+          "value": "Lapa"
+        },
+        {
+          "uuid": "25fa81a1-70d2-4fca-8292-4717ba2e8cdb",
+          "label": "Data nascimento",
+          "type": "DatePicker",
+          "value": "1979-03-14T00:00:00"
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826211",
+          "label": "Estado Civil",
+          "type": "Multiselect",
+          "value": 4
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826213",
+          "label": "Nome do cônjuge ou unido/a de facto",
+          "type": "Text",
+          "value": "Tiago Miguel Morgado Santos"
+        },
+        {
+          "uuid": "2b75bfd8-392e-49d7-866f-1353a5e765c3",
+          "label": "Concelho",
+          "type": "Text",
+          "value": "Lisboa"
+        }
+      ],
+      "lists": [
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 0,
+          "cells": {
+            "col1": "Vogal Conselho Diretivo",
+            "col2": "Instituto de Avaliação Educativa I.P.",
+            "col3": "Educação",
+            "col4": "Lisboa",
+            "col5": "1",
+            "col6": "2019-02-08T00:00:00Z",
+            "col7": "2025-03-16T00:00:00Z",
+            "col8": "false",
+            "col9": "510786839"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 1,
+          "cells": {
+            "col1": "Vogal Conselho Diretivo",
+            "col2": "Instituto de Educação, Qualidade e Avaliação, I.P.",
+            "col3": "Educação",
+            "col4": "Lisboa",
+            "col5": "1",
+            "col6": "2025-10-30T00:00:00Z",
+            "col7": "2026-10-31T00:00:00Z",
+            "col8": null,
+            "col9": "519102622"
+          }
+        }
+      ],
+      "hiddenByReason": {
+        "0": 200,
+        "1": 82,
+        "4": 10,
+        "5": 1
+      }
+    },
+    {
+      "declarationId": 15098,
+      "fields": [
+        {
+          "uuid": "b8de313d-cc0d-445d-b211-368794d7a2df",
+          "label": "Exercício de funções em regime de exclusividade",
+          "type": "RadioBtn",
+          "value": "1"
+        },
+        {
+          "uuid": "54854c64-5845-40bb-a536-8c03da55420a",
+          "label": "Sexo",
+          "type": "RadioBtn",
+          "value": "F"
+        },
+        {
+          "uuid": "a5bf96eb-8af0-4c05-bb76-a15f57f8490d",
+          "label": "Naturalidade",
+          "type": "Text",
+          "value": "Lapa"
+        },
+        {
+          "uuid": "25fa81a1-70d2-4fca-8292-4717ba2e8cdb",
+          "label": "Data nascimento",
+          "type": "DatePicker",
+          "value": "1979-03-14T00:00:00"
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826211",
+          "label": "Estado Civil",
+          "type": "Multiselect",
+          "value": 4
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826213",
+          "label": "Nome do cônjuge ou unido/a de facto",
+          "type": "Text",
+          "value": "Tiago Miguel Morgado Santos"
+        },
+        {
+          "uuid": "2b75bfd8-392e-49d7-866f-1353a5e765c3",
+          "label": "Concelho",
+          "type": "Text",
+          "value": "Lisboa"
+        }
+      ],
+      "lists": [
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 0,
+          "cells": {
+            "col1": "Vogal Conselho Diretivo",
+            "col2": "Instituto de Avaliação Educativa I.P.",
+            "col3": "Educação",
+            "col4": "Lisboa",
+            "col5": "1",
+            "col6": "2019-02-08T00:00:00Z",
+            "col7": null,
+            "col8": "false",
+            "col9": "510786839"
+          }
+        }
+      ],
+      "hiddenByReason": {
+        "0": 200,
+        "1": 82,
+        "4": 10,
+        "5": 1
+      }
+    },
+    {
+      "declarationId": 15097,
+      "fields": [
+        {
+          "uuid": "b8de313d-cc0d-445d-b211-368794d7a2df",
+          "label": "Exercício de funções em regime de exclusividade",
+          "type": "RadioBtn",
+          "value": "1"
+        },
+        {
+          "uuid": "54854c64-5845-40bb-a536-8c03da55420a",
+          "label": "Sexo",
+          "type": "RadioBtn",
+          "value": "F"
+        },
+        {
+          "uuid": "a5bf96eb-8af0-4c05-bb76-a15f57f8490d",
+          "label": "Naturalidade",
+          "type": "Text",
+          "value": "Lapa"
+        },
+        {
+          "uuid": "25fa81a1-70d2-4fca-8292-4717ba2e8cdb",
+          "label": "Data nascimento",
+          "type": "DatePicker",
+          "value": "1979-03-14T00:00:00"
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826211",
+          "label": "Estado Civil",
+          "type": "Multiselect",
+          "value": 4
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826213",
+          "label": "Nome do cônjuge ou unido/a de facto",
+          "type": "Text",
+          "value": "Tiago Miguel Morgado Santos"
+        },
+        {
+          "uuid": "2b75bfd8-392e-49d7-866f-1353a5e765c3",
+          "label": "Concelho",
+          "type": "Text",
+          "value": "Lisboa"
+        }
+      ],
+      "lists": [
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 0,
+          "cells": {
+            "col1": "Vogal Conselho Diretivo",
+            "col2": "Instituto de Avaliação Educativa I.P.",
+            "col3": "Educação",
+            "col4": "Lisboa",
+            "col5": "1",
+            "col6": "2019-02-08T00:00:00Z",
+            "col7": null,
+            "col8": "false",
+            "col9": "510786839"
+          }
+        }
+      ],
+      "hiddenByReason": {
+        "0": 200,
+        "1": 82,
+        "4": 10,
+        "5": 1
+      }
+    },
+    {
+      "declarationId": 15096,
+      "fields": [
+        {
+          "uuid": "b8de313d-cc0d-445d-b211-368794d7a2df",
+          "label": "Exercício de funções em regime de exclusividade",
+          "type": "RadioBtn",
+          "value": "1"
+        },
+        {
+          "uuid": "54854c64-5845-40bb-a536-8c03da55420a",
+          "label": "Sexo",
+          "type": "RadioBtn",
+          "value": "F"
+        },
+        {
+          "uuid": "a5bf96eb-8af0-4c05-bb76-a15f57f8490d",
+          "label": "Naturalidade",
+          "type": "Text",
+          "value": "Lapa"
+        },
+        {
+          "uuid": "25fa81a1-70d2-4fca-8292-4717ba2e8cdb",
+          "label": "Data nascimento",
+          "type": "DatePicker",
+          "value": "1979-03-14T00:00:00"
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826211",
+          "label": "Estado Civil",
+          "type": "Multiselect",
+          "value": 4
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826213",
+          "label": "Nome do cônjuge ou unido/a de facto",
+          "type": "Text",
+          "value": "Tiago Miguel Morgado Santos"
+        },
+        {
+          "uuid": "2b75bfd8-392e-49d7-866f-1353a5e765c3",
+          "label": "Concelho",
+          "type": "Text",
+          "value": "Lisboa"
+        }
+      ],
+      "lists": [
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 0,
+          "cells": {
+            "col1": "Vogal Conselho Diretivo",
+            "col2": "Instituto de Avaliação Educativa I.P.",
+            "col3": "Educação",
+            "col4": "Lisboa",
+            "col5": "1",
+            "col6": "2019-02-08T00:00:00Z",
+            "col7": "2025-03-16T00:00:00Z",
+            "col8": "false",
+            "col9": "510786839"
+          }
+        }
+      ],
+      "hiddenByReason": {
+        "0": 200,
+        "1": 82,
+        "4": 10,
+        "5": 1
+      }
+    },
     {
       "declarationId": 4202,
       "fields": [
@@ -258,7 +601,7 @@
   "provenance": {
     "sourceId": "entidade_transparencia",
     "sourceUrl": "https://entidadetransparencia.pt/titularidades/holder-23/declaracoes",
-    "fetchedAt": "2026-04-22T16:31:20.725Z",
+    "fetchedAt": "2026-12-16T15:47:13.268Z",
     "extractorVersion": "ept-declarations@0.2.0"
   }
 }

@@ -7,14 +7,14 @@
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 27,
+    "totalContracts": 28,
     "supplierCount": 0,
     "supplierTotalEUR": 0,
-    "buyerCount": 27,
-    "buyerTotalEUR": 795190
+    "buyerCount": 28,
+    "buyerTotalEUR": 814690.73
   },
   "politicians": [
     {
@@ -102,6 +102,18 @@
         "buyer": {
           "count": 4,
           "valueEUR": 71000
+        },
+        "competitorCount": 0
+      },
+      {
+        "year": 2026,
+        "supplier": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "buyer": {
+          "count": 1,
+          "valueEUR": 19500.73
         },
         "competitorCount": 0
       }
@@ -286,6 +298,15 @@
         "object": "Lote - 1 Peixe, Congelados, Enlatados, Derivados e Produtos Lácteos"
       },
       {
+        "id": 15800734,
+        "date": "2026-10-13",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 19500.73,
+        "otherPartyNif": "500271518",
+        "otherPartyName": "SOGENAVE-SOCIEDADE GERAL DE ABASTECIMENTOS A NAVEGAÇÃO E INDUSTRIA HOTELEIRA, S.A.",
+        "object": "Aquisição de bens alimentares pra cantina do Externato Vila Meã"
+      },
+      {
         "id": 1708844,
         "date": "2015-10-09",
         "procedureType": "Concurso público",
@@ -380,6 +401,12 @@
         "valueEUR": 243000
       },
       {
+        "nif": "500271518",
+        "name": "Sogenave, SA",
+        "count": 5,
+        "valueEUR": 117500.73
+      },
+      {
         "nif": "509336981",
         "name": "Fieldia - Supermercados, Lda.",
         "count": 3,
@@ -390,12 +417,6 @@
         "name": "Negocios Terra Sociedade Agricola Ldª",
         "count": 4,
         "valueEUR": 102500
-      },
-      {
-        "nif": "500271518",
-        "name": "Sogenave, SA",
-        "count": 4,
-        "valueEUR": 98000
       },
       {
         "nif": "506218589",

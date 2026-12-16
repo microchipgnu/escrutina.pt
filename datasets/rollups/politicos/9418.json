@@ -35,13 +35,13 @@
       ],
       "tier": "B",
       "exposure": {
-        "contractCount": 1,
-        "totalValueEUR": 12355,
-        "ajusteDiretoCount": 1,
-        "ajusteDiretoValueEUR": 12355,
-        "distinctBuyers": 1,
+        "contractCount": 5,
+        "totalValueEUR": 349805,
+        "ajusteDiretoCount": 3,
+        "ajusteDiretoValueEUR": 34805,
+        "distinctBuyers": 3,
         "firstYear": 2021,
-        "lastYear": 2021,
+        "lastYear": 2026,
         "duringLinkCount": 1,
         "duringLinkValueEUR": 12355,
         "byYear": [
@@ -49,6 +49,46 @@
             2021,
             1,
             12355
+          ],
+          [
+            2026,
+            4,
+            337450
+          ]
+        ]
+      }
+    },
+    {
+      "nif": "501385169",
+      "displayName": "Santa Casa da Misericórdia de Idanha-a-Nova",
+      "canonicalName": "Santa Casa da Misericórdia de Idanha-a-Nova",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 9246,
+          "ongoing": false,
+          "declaredRole": "Professora de Música",
+          "declaredStartDate": "2008-09-14T23:00:00Z",
+          "declaredEndDate": "2025-06-12T18:58:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "C",
+      "exposure": {
+        "contractCount": 1,
+        "totalValueEUR": 18000,
+        "ajusteDiretoCount": 1,
+        "ajusteDiretoValueEUR": 18000,
+        "distinctBuyers": 1,
+        "firstYear": 2026,
+        "lastYear": 2026,
+        "duringLinkCount": 0,
+        "duringLinkValueEUR": 0,
+        "byYear": [
+          [
+            2026,
+            1,
+            18000
           ]
         ]
       }
@@ -63,24 +103,6 @@
           "ongoing": true,
           "declaredRole": "ENI",
           "declaredStartDate": "2023-10-12T23:00:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "C",
-      "exposure": null
-    },
-    {
-      "nif": "501385169",
-      "displayName": "Santa Casa da Misericórdia de Idanha-a-Nova",
-      "canonicalName": "Santa Casa da Misericórdia de Idanha-a-Nova",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 9246,
-          "ongoing": false,
-          "declaredRole": "Professora de Música",
-          "declaredStartDate": "2008-09-14T23:00:00Z",
-          "declaredEndDate": "2025-06-12T18:58:00Z",
           "declarationYear": 2025
         }
       ],
@@ -108,7 +130,7 @@
   "selfContracting": null,
   "totals": {
     "linkedCompanies": 4,
-    "companiesWithContracts": 1,
-    "totalExposureEUR": 12355
+    "companiesWithContracts": 2,
+    "totalExposureEUR": 367805
   }
 }

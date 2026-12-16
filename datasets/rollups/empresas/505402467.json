@@ -7,14 +7,14 @@
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 7,
+    "totalContracts": 8,
     "supplierCount": 0,
     "supplierTotalEUR": 0,
-    "buyerCount": 7,
-    "buyerTotalEUR": 106984.58
+    "buyerCount": 8,
+    "buyerTotalEUR": 264959.04
   },
   "politicians": [
     {
@@ -56,11 +56,32 @@
           "valueEUR": 29006.27
         },
         "competitorCount": 0
+      },
+      {
+        "year": 2026,
+        "supplier": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "buyer": {
+          "count": 1,
+          "valueEUR": 157974.46
+        },
+        "competitorCount": 0
       }
     ],
     "byProcedureType": {},
     "supplierTop": [],
     "buyerTop": [
+      {
+        "id": 15386888,
+        "date": "2026-01-09",
+        "procedureType": "Consulta Prévia Simplificada",
+        "valueEUR": 157974.46,
+        "otherPartyNif": "508454760",
+        "otherPartyName": "Jaime Azevedo Construções Lda",
+        "object": "Ampliação da Creche"
+      },
       {
         "id": 9508772,
         "date": "2022-09-28",
@@ -126,9 +147,15 @@
       "meanDiscountPct": null
     },
     "distinctBuyers": 0,
-    "distinctSuppliers": 3,
+    "distinctSuppliers": 4,
     "topBuyers": [],
     "topSuppliers": [
+      {
+        "nif": "508454760",
+        "name": "Jaime Azevedo Construções Lda",
+        "count": 1,
+        "valueEUR": 157974.46
+      },
       {
         "nif": "507625455",
         "name": "MOJOMARTI, Unipessoal Lda",

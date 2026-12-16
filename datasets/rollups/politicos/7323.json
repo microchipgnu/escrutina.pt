@@ -6,7 +6,25 @@
   "offices": [
     {
       "role": "Secretário de Estado da Proteção Civil",
-      "entity": "Governo",
+      "entity": "XXV Governo Constitucional",
+      "board": "Governo da República",
+      "startDate": "2025-06-06T14:59:00.000Z",
+      "endDate": null,
+      "natureTypeLabel": "Substituição",
+      "year": 2026
+    },
+    {
+      "role": "Vice-Presidente",
+      "entity": "Partido Social Democrata",
+      "board": "Comissão Política Nacional",
+      "startDate": "2024-10-20T14:59:00.000Z",
+      "endDate": "2026-06-20T23:00:00.000Z",
+      "natureTypeLabel": "Cessação",
+      "year": 2026
+    },
+    {
+      "role": "Secretário de Estado da Proteção Civil",
+      "entity": "XXV Governo Constitucional",
       "board": "Governo da República",
       "startDate": "2025-06-06T14:59:00.000Z",
       "endDate": null,
@@ -23,15 +41,31 @@
       "year": 2024
     }
   ],
-  "declarationCount": 2,
-  "mostRecentDeclarationId": 6904,
+  "declarationCount": 4,
+  "mostRecentDeclarationId": 14775,
   "parliamentary": null,
   "companies": [
     {
       "nif": "502416726",
       "displayName": "Serras de Ansião - Notícias e Publicidade",
-      "canonicalName": "Jornal Serras de Ansião",
+      "canonicalName": "Serras de Ansião - Notícias e Publicidade, Lda.",
       "links": [
+        {
+          "kind": "shareholding",
+          "declarationId": 14775,
+          "ongoing": true,
+          "declaredSharePercent": 0.17,
+          "declaredSocialValueEUR": 850000,
+          "declarationYear": 2026
+        },
+        {
+          "kind": "shareholding",
+          "declarationId": 14626,
+          "ongoing": true,
+          "declaredSharePercent": 0.17,
+          "declaredSocialValueEUR": 850000,
+          "declarationYear": 2026
+        },
         {
           "kind": "shareholding",
           "declarationId": 6904,
@@ -73,6 +107,15 @@
       "nif": "500835012",
       "displayName": "PSD",
       "links": [
+        {
+          "kind": "activity",
+          "declarationId": 14775,
+          "ongoing": false,
+          "declaredRole": "Vice-Presidente",
+          "declaredStartDate": "2024-10-20T15:25:00Z",
+          "declaredEndDate": "2026-06-21T10:25:00Z",
+          "declarationYear": 2026
+        },
         {
           "kind": "activity",
           "declarationId": 6904,

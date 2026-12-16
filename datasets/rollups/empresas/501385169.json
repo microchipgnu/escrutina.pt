@@ -8,14 +8,14 @@
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 22,
-    "supplierCount": 0,
-    "supplierTotalEUR": 0,
-    "buyerCount": 22,
-    "buyerTotalEUR": 6104011.47
+    "totalContracts": 27,
+    "supplierCount": 1,
+    "supplierTotalEUR": 18000,
+    "buyerCount": 26,
+    "buyerTotalEUR": 6812385.17
   },
   "politicians": [
     {
@@ -29,7 +29,17 @@
         "mesa admistrativa"
       ],
       "ongoing": true,
-      "exposure": null
+      "exposure": {
+        "contractCount": 1,
+        "totalValueEUR": 18000,
+        "ajusteDiretoCount": 1,
+        "ajusteDiretoValueEUR": 18000,
+        "distinctBuyers": 1,
+        "firstYear": 2026,
+        "lastYear": 2026,
+        "duringLinkCount": 1,
+        "duringLinkValueEUR": 18000
+      }
     },
     {
       "holderId": 9418,
@@ -42,7 +52,17 @@
         "Professora de Música"
       ],
       "ongoing": false,
-      "exposure": null
+      "exposure": {
+        "contractCount": 1,
+        "totalValueEUR": 18000,
+        "ajusteDiretoCount": 1,
+        "ajusteDiretoValueEUR": 18000,
+        "distinctBuyers": 1,
+        "firstYear": 2026,
+        "lastYear": 2026,
+        "duringLinkCount": 0,
+        "duringLinkValueEUR": 0
+      }
     }
   ],
   "activity": {
@@ -170,18 +190,33 @@
       {
         "year": 2026,
         "supplier": {
-          "count": 0,
-          "valueEUR": 0
+          "count": 1,
+          "valueEUR": 18000
         },
         "buyer": {
-          "count": 2,
-          "valueEUR": 69800
+          "count": 6,
+          "valueEUR": 778173.7
         },
         "competitorCount": 0
       }
     ],
-    "byProcedureType": {},
-    "supplierTop": [],
+    "byProcedureType": {
+      "Ajuste Direto Regime Geral": {
+        "count": 1,
+        "valueEUR": 18000
+      }
+    },
+    "supplierTop": [
+      {
+        "id": 15733978,
+        "date": "2026-10-06",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 18000,
+        "otherPartyNif": "506836860",
+        "otherPartyName": "Naturtejo Empresa de Turismo, EIM",
+        "object": "Pretende-se assegurar a disponibilização e utilização temporária da Praça de Touros de Idanha-a-Nova e de um espaço destinado a escritório s"
+      }
+    ],
     "buyerTop": [
       {
         "id": 3909681,
@@ -224,6 +259,15 @@
         "object": "Reabilitação do Edifício da Praça da República"
       },
       {
+        "id": 15514245,
+        "date": "2026-07-31",
+        "procedureType": "Consulta Prévia Simplificada",
+        "valueEUR": 261241.99,
+        "otherPartyNif": "513097759",
+        "otherPartyName": "EFIMA – Eficiência, Instalações e Manutenção,  S.A.",
+        "object": "Empreitada de requalificação do sistema de climatização da Unidade de Cuidados Continuados Integrados (UCCI) da Santa Casa da Misericórdia d"
+      },
+      {
         "id": 3006683,
         "date": "2017-01-16",
         "procedureType": "Concurso público",
@@ -244,6 +288,15 @@
         "object": "Santa Casa da Misericórdia de Idanha-a-Nova – Construção de edifício de habitação coletiva, lote 72"
       },
       {
+        "id": 15514253,
+        "date": "2026-08-04",
+        "procedureType": "Consulta Prévia Simplificada",
+        "valueEUR": 179701.09,
+        "otherPartyNif": "505257467",
+        "otherPartyName": "Piscinas do Centro - Construção de Piscinas, Lda.",
+        "object": "Empreitada de Requalificação da Cobertura da Unidade de Cuidados Continuados Integrados (UCCI) da Santa Casa da Misericórdia de Idanha-a-Nov"
+      },
+      {
         "id": 917715,
         "date": "2013-12-06",
         "procedureType": "Ajuste Direto Regime Geral",
@@ -251,6 +304,24 @@
         "otherPartyNif": "509618740",
         "otherPartyName": "Construções Manuel Martins Leitão, Lda",
         "object": "LAR DA 3ª IDADE - VALORIZAÇÃO E REQUALIFICAÇÃO DOS EDIFÍCIOS EXISTENTES"
+      },
+      {
+        "id": 15514249,
+        "date": "2026-07-31",
+        "procedureType": "Consulta Prévia",
+        "valueEUR": 146800,
+        "otherPartyNif": "508595584",
+        "otherPartyName": "Construções Prata Morais, Lda.",
+        "object": "Empreitada de Requalificação da Cobertura da ULDM e UMDR da Santa Casa da Misericórdia de Idanha-a-Nova"
+      },
+      {
+        "id": 15514241,
+        "date": "2026-07-31",
+        "procedureType": "Consulta Prévia Simplificada",
+        "valueEUR": 120630.62,
+        "otherPartyNif": "513097759",
+        "otherPartyName": "EFIMA – Eficiência, Instalações e Manutenção,  S.A.",
+        "object": "Empreitada de requalificação do sistema de climatização da ULDM e UMDR da Santa Casa da Misericórdia de Idanha-a-Nova"
       },
       {
         "id": 3006906,
@@ -396,9 +467,16 @@
       "withAnuncioCount": 0,
       "meanDiscountPct": null
     },
-    "distinctBuyers": 0,
-    "distinctSuppliers": 14,
-    "topBuyers": [],
+    "distinctBuyers": 1,
+    "distinctSuppliers": 17,
+    "topBuyers": [
+      {
+        "nif": "506836860",
+        "name": "Naturtejo Empresa de Turismo, EIM",
+        "count": 1,
+        "valueEUR": 18000
+      }
+    ],
     "topSuppliers": [
       {
         "nif": "501355510",
@@ -419,16 +497,34 @@
         "valueEUR": 448868.05
       },
       {
+        "nif": "513097759",
+        "name": "EFIMA – Eficiência, Instalações e Manutenção,  S.A.",
+        "count": 2,
+        "valueEUR": 381872.61
+      },
+      {
         "nif": "500563993",
         "name": "António Saraiva & Filhos, Lda",
         "count": 1,
         "valueEUR": 250000
       },
       {
+        "nif": "505257467",
+        "name": "Piscinas do Centro - Construção de Piscinas, Lda.",
+        "count": 1,
+        "valueEUR": 179701.09
+      },
+      {
         "nif": "509618740",
         "name": "Construções Manuel Martins Leitão, Lda",
         "count": 1,
         "valueEUR": 147077
+      },
+      {
+        "nif": "508595584",
+        "name": "Construções Prata Morais, Lda.",
+        "count": 1,
+        "valueEUR": 146800
       },
       {
         "nif": "504531042",
@@ -441,24 +537,6 @@
         "name": "ALBIFERRAGENS, COMÉRCIO DE MATERIAIS PARA A CONSTRUÇÃO, LDA",
         "count": 1,
         "valueEUR": 106735
-      },
-      {
-        "nif": "505658542",
-        "name": "ENFORCE - Engenharia da Energia, S.A.",
-        "count": 2,
-        "valueEUR": 100858
-      },
-      {
-        "nif": "501196986",
-        "name": "Strualbi - Estruturas de Alumínio, Lda",
-        "count": 2,
-        "valueEUR": 73754.08
-      },
-      {
-        "nif": "507976886",
-        "name": "Paulo Pires da Gama - Arquitectos Associados, Lda",
-        "count": 1,
-        "valueEUR": 70000
       }
     ]
   }

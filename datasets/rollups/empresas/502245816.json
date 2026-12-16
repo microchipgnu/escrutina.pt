@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
   "nif": "502245816",
-  "canonicalName": "MAPFRE SEGUROS GERAIS, S.A.",
+  "canonicalName": "Companhia de Seguros Mapfre",
   "declaredNames": [
     "mapfre seguros gerais"
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 138,
-    "supplierCount": 138,
-    "supplierTotalEUR": 9749663.05,
+    "totalContracts": 144,
+    "supplierCount": 144,
+    "supplierTotalEUR": 9812457.88,
     "buyerCount": 0,
     "buyerTotalEUR": 0
   },
@@ -29,15 +29,15 @@
       ],
       "ongoing": true,
       "exposure": {
-        "contractCount": 136,
-        "totalValueEUR": 9658491.03,
-        "ajusteDiretoCount": 87,
-        "ajusteDiretoValueEUR": 4033278.98,
+        "contractCount": 141,
+        "totalValueEUR": 9721194.26,
+        "ajusteDiretoCount": 90,
+        "ajusteDiretoValueEUR": 4051635.09,
         "distinctBuyers": 51,
         "firstYear": 2012,
         "lastYear": 2026,
-        "duringLinkCount": 136,
-        "duringLinkValueEUR": 9658491.03
+        "duringLinkCount": 141,
+        "duringLinkValueEUR": 9721194.26
       }
     }
   ],
@@ -178,8 +178,8 @@
       {
         "year": 2023,
         "supplier": {
-          "count": 12,
-          "valueEUR": 203618.64
+          "count": 11,
+          "valueEUR": 166877
         },
         "buyer": {
           "count": 0,
@@ -209,19 +209,19 @@
           "count": 0,
           "valueEUR": 0
         },
-        "competitorCount": 3
+        "competitorCount": 4
       },
       {
         "year": 2026,
         "supplier": {
-          "count": 5,
-          "valueEUR": 123370.72
+          "count": 10,
+          "valueEUR": 186073.95
         },
         "buyer": {
           "count": 0,
           "valueEUR": 0
         },
-        "competitorCount": 4
+        "competitorCount": 5
       }
     ],
     "byProcedureType": {
@@ -230,12 +230,12 @@
         "valueEUR": 4944154.4
       },
       "Ajuste Direto Regime Geral": {
-        "count": 87,
-        "valueEUR": 4033278.98
+        "count": 90,
+        "valueEUR": 4051635.09
       },
       "Consulta Prévia": {
-        "count": 25,
-        "valueEUR": 714189.33
+        "count": 26,
+        "valueEUR": 721794.81
       },
       "Ao abrigo de acordo-quadro (art.º 259.º)": {
         "count": 1,
@@ -249,7 +249,7 @@
         "procedureType": "Concurso público",
         "valueEUR": 3929225.85,
         "otherPartyNif": "500498601",
-        "otherPartyName": "CP - Comboios de Portugal EPE",
+        "otherPartyName": "CP - Comboios de Portugal, E.P.E.",
         "object": "Seguro de Acidentes de Trabalho para a CP e EMEF (Grupo CP)"
       },
       {
@@ -258,7 +258,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 2128201.5,
         "otherPartyNif": "500498601",
-        "otherPartyName": "C.P. Caminhos de Ferro Portugueses, E.P",
+        "otherPartyName": "CP - Comboios de Portugal, E.P.E.",
         "object": "Prestação de serviços de seguro de acidentes de trabalho"
       },
       {
@@ -267,7 +267,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 873222,
         "otherPartyNif": "500498601",
-        "otherPartyName": "C.P. Caminhos de Ferro Portugueses, E.P",
+        "otherPartyName": "CP - Comboios de Portugal, E.P.E.",
         "object": "Prestação de serviços de seguro de acidentes de trabalho para a EMEF"
       },
       {
@@ -277,7 +277,7 @@
         "valueEUR": 370000,
         "discountPct": 0.8597,
         "otherPartyNif": "505296950",
-        "otherPartyName": "AdP - Águas de Portugal Serviços Ambientais, S.A.",
+        "otherPartyName": "AdP Valor - Serviços Ambientais, SA",
         "object": "Contrato de Seguros Patrimoniais e de Responsabilidades e Aquisição de Serviços de Corretagem para as empresas do Grupo Águas de Portugal"
       },
       {
@@ -287,7 +287,7 @@
         "valueEUR": 94267.18,
         "discountPct": 0.6349,
         "otherPartyNif": "504853635",
-        "otherPartyName": "Cascais Próxima - E. M., S. A.",
+        "otherPartyName": "Cascais Próxima - Gestão de Mobilidade, Espaços Urbanos e Energias, E.M., S.A.",
         "object": "Aquisição de serviços de seguros."
       },
       {
@@ -296,7 +296,7 @@
         "procedureType": "Concurso público",
         "valueEUR": 83266.53,
         "otherPartyNif": "500498601",
-        "otherPartyName": "Caminhos de Ferro Portugueses,EP",
+        "otherPartyName": "CP - Comboios de Portugal, E.P.E.",
         "object": "Seguro de Acidentes de Trabalho das empresas do Grupo CP"
       },
       {
@@ -332,8 +332,9 @@
         "date": "2026-01-27",
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 76631.87,
+        "valueAmendedEUR": 79191.21,
         "otherPartyNif": "506566307",
-        "otherPartyName": "AC, Águas de Coimbra, EM",
+        "otherPartyName": "AC - Águas de Coimbra, EM",
         "object": "Aquisição de seguro saúde colaboradores (CIT e CIP) AC, Águas de Coimbra, E.M."
       },
       {
@@ -342,7 +343,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 73500,
         "otherPartyNif": "508666236",
-        "otherPartyName": "Instituto do Turismo de Portugal, I. P.",
+        "otherPartyName": "Instituto do Turismo de Portugal, IP",
         "object": "Aquisição de um seguro de grupo de acidentes pessoais, de tipo não contributivo, sem franquia, para os alunos das escolas de hotelaria e tur"
       },
       {
@@ -378,7 +379,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 55611.08,
         "otherPartyNif": "504853635",
-        "otherPartyName": "Cascais Próxima - Gestão de Mobilidade, Espaços Urbanos e Energias, E. M. - S. A.",
+        "otherPartyName": "Cascais Próxima - Gestão de Mobilidade, Espaços Urbanos e Energias, E.M., S.A.",
         "object": "Prestação dos serviços de seguros de acidentes de trabalho, responsabilidade civil relativo à atividade de obras públicas e de engenharia, d"
       },
       {
@@ -415,7 +416,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 48681.81,
         "otherPartyNif": "500498601",
-        "otherPartyName": "CP - COMBOIOS DE PORTUGAL, EPE",
+        "otherPartyName": "CP - Comboios de Portugal, E.P.E.",
         "object": "Prestação de serviços de Seguro de Responsabilidade Ambiental"
       },
       {
@@ -451,7 +452,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 41473.25,
         "otherPartyNif": "506024717",
-        "otherPartyName": "Centro Formação Profissional Para o Sector Alimentar",
+        "otherPartyName": "Centro de Formação Profissional para o Sector Alimentar",
         "object": "AQS/CP/001/19 - Serviço de Seguros Obrigatórios para 2019, Multiriscos, Responsabilidade Civil, Acidentes de Trabalho, Acidentes Pessoais e "
       },
       {
@@ -461,7 +462,7 @@
         "valueEUR": 41005.19,
         "discountPct": 0.0352,
         "otherPartyNif": "506024717",
-        "otherPartyName": "Centro Formação Profissional Para o Sector Alimentar",
+        "otherPartyName": "Centro de Formação Profissional para o Sector Alimentar",
         "object": "AQS/CPU/038/19 Prestação de Serviços de Seguros Obrigatórios para 2020"
       },
       {
@@ -470,7 +471,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 40504.07,
         "otherPartyNif": "506024717",
-        "otherPartyName": "Centro Formação Profissional Para o Sector Alimentar",
+        "otherPartyName": "Centro de Formação Profissional para o Sector Alimentar",
         "object": "Serviço de seguros de Acidentes de Trabalho, Multiriscos, Responsabilidade Civil, Auto e Acidentes Pessoais"
       },
       {
@@ -480,7 +481,7 @@
         "valueEUR": 39993.83,
         "discountPct": 0.0002,
         "otherPartyNif": "506024717",
-        "otherPartyName": "Centro Formação Profissional Para o Sector Alimentar",
+        "otherPartyName": "Centro de Formação Profissional para o Sector Alimentar",
         "object": "AQS/CPU/065/22 Prestação de serviços de seguros obrigatórios para 2023"
       },
       {
@@ -490,7 +491,7 @@
         "valueEUR": 39976.04,
         "discountPct": 0.0006,
         "otherPartyNif": "506024717",
-        "otherPartyName": "Centro Formação Profissional Para o Sector Alimentar",
+        "otherPartyName": "Centro de Formação Profissional para o Sector Alimentar",
         "object": "AQS/CPU/049/21 Prestação de Serviços de Seguros Obrigatórios para o ano de 2022"
       },
       {
@@ -500,7 +501,7 @@
         "valueEUR": 39905.98,
         "discountPct": 0.0024,
         "otherPartyNif": "506024717",
-        "otherPartyName": "CFPSA",
+        "otherPartyName": "Centro de Formação Profissional para o Sector Alimentar",
         "object": "AQS/CPU/070/23 Prestação de serviços de seguros obrigatórios para 2024"
       },
       {
@@ -509,17 +510,17 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 37969.59,
         "otherPartyNif": "506024717",
-        "otherPartyName": "Centro Formação Profissional Para o Sector Alimentar",
+        "otherPartyName": "Centro de Formação Profissional para o Sector Alimentar",
         "object": "AQS/AD/041/17 - Serviços de seguros obrigatórios"
       },
       {
-        "id": 10411326,
-        "date": "2023-12-26",
+        "id": 15961604,
+        "date": "2026-11-18",
         "procedureType": "Consulta Prévia",
-        "valueEUR": 36741.64,
+        "valueEUR": 37506.86,
         "otherPartyNif": "504863797",
-        "otherPartyName": "Instituto de Gestão de Fundos de Capitalização da Segurança Social, I.P.",
-        "object": "Contratação do serviço de seguro, cujas especificações constam no caderno de encargos em anexo, destinando-se aos seguintes imóveis localiza"
+        "otherPartyName": "Instituto de Gestão de Fundos de Capitalização da Segurança Social, IP",
+        "object": "Contratação do serviço de seguro destinados aos imóveis situados na Avenida Prof. Dr. Cavaco Silva, n.º 17 Taguspark, Lote 28/29  em Oeiras "
       },
       {
         "id": 10411326,
@@ -527,7 +528,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 36741.64,
         "otherPartyNif": "504863797",
-        "otherPartyName": "Instituto de Gestão de Fundos de Capitalização da Segurança Social, I.P.",
+        "otherPartyName": "Instituto de Gestão de Fundos de Capitalização da Segurança Social, IP",
         "object": "Contratação do serviço de seguro, cujas especificações constam no caderno de encargos em anexo, destinando-se aos seguintes imóveis localiza"
       },
       {
@@ -536,7 +537,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 36741.64,
         "otherPartyNif": "504863797",
-        "otherPartyName": "Instituto de Gestão de Fundos de Capitalização da Segurança Social, I. P.",
+        "otherPartyName": "Instituto de Gestão de Fundos de Capitalização da Segurança Social, IP",
         "object": "Contratação do serviço de seguro, cujas especificações constam no caderno de encargos em anexo, destinando-se aos seguintes imóveis localiza"
       },
       {
@@ -546,7 +547,7 @@
         "valueEUR": 36301.22,
         "discountPct": 0.0925,
         "otherPartyNif": "506024717",
-        "otherPartyName": "Centro Formação Profissional Para o Sector Alimentar",
+        "otherPartyName": "Centro de Formação Profissional para o Sector Alimentar",
         "object": "AQS/CPU/053/20 Seguros Obrigatórios para o ano 2021"
       },
       {
@@ -555,7 +556,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 35007.77,
         "otherPartyNif": "506566307",
-        "otherPartyName": "AC, Águas de Coimbra, EM",
+        "otherPartyName": "AC - Águas de Coimbra, EM",
         "object": "Contratação seguro saúde colaboradores (CIT) AC, Águas de Coimbra, E.M"
       },
       {
@@ -574,7 +575,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 31088.16,
         "otherPartyNif": "504853635",
-        "otherPartyName": "Cascais Próxima - Gestão de Mobilidade, Espaços Urbanos e Energias, E. M. - S. A.",
+        "otherPartyName": "Cascais Próxima - Gestão de Mobilidade, Espaços Urbanos e Energias, E.M., S.A.",
         "object": "Prestação dos serviços de seguros"
       },
       {
@@ -584,7 +585,7 @@
         "valueEUR": 30948.35,
         "discountPct": 0.0017,
         "otherPartyNif": "506024717",
-        "otherPartyName": "Centro Formação Profissional Para o Sector Alimentar",
+        "otherPartyName": "Centro de Formação Profissional para o Sector Alimentar",
         "object": "Prestação de serviços de seguros obrigatórios para o ano de 2025"
       },
       {
@@ -593,7 +594,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 30263.47,
         "otherPartyNif": "504863797",
-        "otherPartyName": "Instituto de Gestão de Fundos de Capitalização da Segurança Social, I. P.",
+        "otherPartyName": "Instituto de Gestão de Fundos de Capitalização da Segurança Social, IP",
         "object": "Contratação do serviço de seguro, cujas especificações constam no caderno de encargos em anexo, destinando-se aos seguintes imóveis localiza"
       },
       {
@@ -602,7 +603,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 30256.79,
         "otherPartyNif": "504853635",
-        "otherPartyName": "Cascais Próxima - Gestão de Mobilidade, Espaços Urbanos e Energias, E. M. - S. A.",
+        "otherPartyName": "Cascais Próxima - Gestão de Mobilidade, Espaços Urbanos e Energias, E.M., S.A.",
         "object": "Aquisição de serviços de seguros"
       },
       {
@@ -611,7 +612,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 28740,
         "otherPartyNif": "504863797",
-        "otherPartyName": "Instituto Gestão de Fundos de Capitalização da Segurança Social, I. P.",
+        "otherPartyName": "Instituto de Gestão de Fundos de Capitalização da Segurança Social, IP",
         "object": "Contratação do serviço de seguro, cujas especificações constam no caderno de encargos em anexo, destinando-se aos seguintes imóveis localiza"
       },
       {
@@ -620,7 +621,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 28144.43,
         "otherPartyNif": "504863797",
-        "otherPartyName": "Instituto de Gestão de Fundos de Capitalização da Segurança Social, I. P.",
+        "otherPartyName": "Instituto de Gestão de Fundos de Capitalização da Segurança Social, IP",
         "object": "Contratação do serviço de seguro, cujas especificações constam no caderno de encargos em anexo, destinando-se aos seguintes imóveis localiza"
       },
       {
@@ -629,7 +630,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 27246.99,
         "otherPartyNif": "504863797",
-        "otherPartyName": "Instituto Gestão de Fundos de Capitalização da Segurança Social, I. P.",
+        "otherPartyName": "Instituto de Gestão de Fundos de Capitalização da Segurança Social, IP",
         "object": "Contratação do serviço de seguro, destinados aos imóveis localizados em:\n1.1\t- Na Avenida Prof. Dr. Cavaco Silva, n.º 17 Taguspark, Lote 28/"
       },
       {
@@ -638,7 +639,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 27246.99,
         "otherPartyNif": "504863797",
-        "otherPartyName": "Instituto de Gestão de Fundos de Capitalização da Segurança Social, I. P.",
+        "otherPartyName": "Instituto de Gestão de Fundos de Capitalização da Segurança Social, IP",
         "object": "Contratação do serviço de seguro, cujas especificações constam no caderno de encargos em anexo, destinando-se aos seguintes imóveis localiza"
       },
       {
@@ -647,7 +648,7 @@
         "procedureType": "Concurso público",
         "valueEUR": 25222,
         "otherPartyNif": "680001069",
-        "otherPartyName": "Serviços Municipalizados Água e Saneamento Câmara Municipal Caldas Rainha",
+        "otherPartyName": "Serviços Municipalizados de Água e Saneamento da Câmara Municipal das Caldas da Rainha",
         "object": "O contrato destina-se à adjudicação de um seguro por danos ambientais, pelo que a Seguradora indemnizará os SMASCR por todos os danos involu"
       },
       {
@@ -656,7 +657,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 21675,
         "otherPartyNif": "500498601",
-        "otherPartyName": "CP - CAMINHOS DE FERRO PORTUGUESES",
+        "otherPartyName": "CP - Comboios de Portugal, E.P.E.",
         "object": "Prestação de serviços de seguro de responsabilidade ambiental"
       },
       {
@@ -665,7 +666,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 21536.48,
         "otherPartyNif": "506566307",
-        "otherPartyName": "AC, Águas de Coimbra, E. M.",
+        "otherPartyName": "AC - Águas de Coimbra, EM",
         "object": "SCA-AD-19-2023-AQUISIÇÃO DE SEGURO DE SAÚDE COLABORADORES CIT AC"
       },
       {
@@ -674,7 +675,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 21128.75,
         "otherPartyNif": "504853635",
-        "otherPartyName": "Cascais Próxima - Gestão de Mobilidade, Espaços Urbanos e Energias, E. M. - S. A.",
+        "otherPartyName": "Cascais Próxima - Gestão de Mobilidade, Espaços Urbanos e Energias, E.M., S.A.",
         "object": "Aquisição de serviços de seguros"
       },
       {
@@ -684,7 +685,7 @@
         "valueEUR": 19998.16,
         "discountPct": 0.0011,
         "otherPartyNif": "506566307",
-        "otherPartyName": "AC, Águas de Coimbra, E. M.",
+        "otherPartyName": "AC - Águas de Coimbra, EM",
         "object": "SCA-CPúblico 10/2022-Aquisição de Serviços de Seguro de Saúde para os Colaboradores (CIT) da Águas de Coimbra"
       },
       {
@@ -702,7 +703,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 19900,
         "otherPartyNif": "508881048",
-        "otherPartyName": "Arsenal do Alfeite, S. A.",
+        "otherPartyName": "Arsenal do Alfeite, S.A.",
         "object": "AD 06/2018 - Aquisição de Seguro de Matrimonio; Seguro Marítimo responsabilidades e de Acidentes Pessoais"
       },
       {
@@ -711,7 +712,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 18106.62,
         "otherPartyNif": "504853635",
-        "otherPartyName": "Cascais Próxima - E. M., S. A.",
+        "otherPartyName": "Cascais Próxima - Gestão de Mobilidade, Espaços Urbanos e Energias, E.M., S.A.",
         "object": "Prestação de serviços de seguros de frota automóvel."
       },
       {
@@ -721,7 +722,7 @@
         "valueEUR": 15831.84,
         "valueAmendedEUR": 17190.42,
         "otherPartyNif": "517686260",
-        "otherPartyName": "Agência para a Integração, Migrações e Asilo, I. P.",
+        "otherPartyName": "Agência para a Integração Migrações e Asilo",
         "object": "Aquisição de serviços de seguro Auto para frota automóvel da AIMA"
       },
       {
@@ -739,7 +740,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 15084.9,
         "otherPartyNif": "508881048",
-        "otherPartyName": "Arsenal do Alfeite, S. A.",
+        "otherPartyName": "Arsenal do Alfeite, S.A.",
         "object": "Aquisição de Seguro de Património para a AA,S.A de Outubro a Dezembro de 2012"
       },
       {
@@ -748,7 +749,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 14705.2,
         "otherPartyNif": "600086330",
-        "otherPartyName": "Secretaria-Geral do Ministério do Ambiente, Ordenamento do Território e Energia",
+        "otherPartyName": "Secretaria-Geral do Ministério do Ambiente e Energia",
         "object": "Aquisição de serviços de seguro obrigatório de responsabilidade civil automóvel, para os veículos dos contraentes públicos do MAOTE."
       },
       {
@@ -756,8 +757,9 @@
         "date": "2025-12-05",
         "procedureType": "Consulta Prévia",
         "valueEUR": 14147.56,
+        "valueAmendedEUR": 19550.96,
         "otherPartyNif": "517686260",
-        "otherPartyName": "Agência para a Integração, Migrações e Asilo, IP",
+        "otherPartyName": "Agência para a Integração Migrações e Asilo",
         "object": "CPR29/25 - Aquisição de Seguro Auto para a frota automóvel da AIMA, IP."
       },
       {
@@ -777,6 +779,15 @@
         "otherPartyNif": "503455580",
         "otherPartyName": "Associação Comercial e Industrial do Concelho de Esposende",
         "object": "Contratação de serviços para o fornecimento de seguro de Acidentes Pessoais em Formação Profissional e Acidentes de Trabalho"
+      },
+      {
+        "id": 15986305,
+        "date": "2026-11-20",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 13264.51,
+        "otherPartyNif": "510833454",
+        "otherPartyName": "Freguesia da Penha de França",
+        "object": "Procedimento contratual por ajuste direto, adotado com base na alínea d) do n.º 1 do artigo 20.º do Código dos Contratos Públicos, com vista"
       },
       {
         "id": 693056,
@@ -821,7 +832,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 9933.92,
         "otherPartyNif": "504863797",
-        "otherPartyName": "Instituto Gestão de Fundos de Capitalização da Segurança Social, I. P.",
+        "otherPartyName": "Instituto de Gestão de Fundos de Capitalização da Segurança Social, IP",
         "object": "Seguro do Imóvel sito na Avenida Cinco de Outubro, n.ºs 175, 175-a e 175-B em Lisboa"
       },
       {
@@ -861,6 +872,15 @@
         "object": "AQUISIÇÃO DE APÓLICES DE SEGURO para Janeiro de 2023"
       },
       {
+        "id": 15961794,
+        "date": "2026-11-18",
+        "procedureType": "Consulta Prévia",
+        "valueEUR": 6840.26,
+        "otherPartyNif": "504863797",
+        "otherPartyName": "Instituto de Gestão de Fundos de Capitalização da Segurança Social, IP",
+        "object": "Contratação do serviço de seguro destinados aos imóveis situados na Avenida Prof. Dr. Cavaco Silva, n.º 17 Taguspark, Lote 28/29  em Oeiras "
+      },
+      {
         "id": 2516569,
         "date": "2016-10-10",
         "procedureType": "Ajuste Direto Regime Geral",
@@ -884,7 +904,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 6500,
         "otherPartyNif": "504175300",
-        "otherPartyName": "Educata Informátiva, L.da",
+        "otherPartyName": "Educata Informátiva, Lda.",
         "object": "Aquisição de Seguros para formandos em sala"
       },
       {
@@ -920,7 +940,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 5623.51,
         "otherPartyNif": "504863797",
-        "otherPartyName": "Instituto Gestão de Fundos de Capitalização da Segurança Social, I.P.",
+        "otherPartyName": "Instituto de Gestão de Fundos de Capitalização da Segurança Social, IP",
         "object": "Seguro do Edifício Ciência I localizado na Avenida Prof. Dr. Cavaco Silva n.º 17 Taguspark em Porto Salvo (Oeiras)."
       },
       {
@@ -929,7 +949,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 5623.5,
         "otherPartyNif": "504863797",
-        "otherPartyName": "Instituto Gestão de Fundos de Capitalização da Segurança Social, I. P.",
+        "otherPartyName": "Instituto de Gestão de Fundos de Capitalização da Segurança Social, IP",
         "object": "Serviço de Seguro do Edifício Ciência I localizado na Avenida Prof. Dr. Cavaco e Silva, n.º 17 - Taguspark - Porto Salvo que integra a carte"
       },
       {
@@ -938,7 +958,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 5311.25,
         "otherPartyNif": "508424780",
-        "otherPartyName": "LNEG - Laboratório Nacional de Energia e Geologia, I. P.",
+        "otherPartyName": "Laboratório Nacional de Energia e Geologia, IP",
         "object": "seguro obrigatório de responsabilidade civil"
       },
       {
@@ -947,7 +967,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 5280,
         "otherPartyNif": "505814803",
-        "otherPartyName": "Lopes Garcia, Consultores, L.da",
+        "otherPartyName": "Lopes Garcia, Consultores, Lda",
         "object": "Aquisição de seguros para as atividades formativas a desenvolver em horário pós-laboral, entre novembro de 2024 e agosto de 2027, no âmbito "
       },
       {
@@ -956,8 +976,17 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 5000,
         "otherPartyNif": "504175300",
-        "otherPartyName": "Educata Informátiva, L.da",
+        "otherPartyName": "Educata Informátiva, Lda.",
         "object": "Seguros_1"
+      },
+      {
+        "id": 15927226,
+        "date": "2026-01-27",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 5000,
+        "otherPartyNif": "504175300",
+        "otherPartyName": "Educata Informátiva, Lda.",
+        "object": "Aquisição de seguros acidentes pessoais 2026"
       },
       {
         "id": 1429582,
@@ -965,7 +994,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 4999,
         "otherPartyNif": "510265006",
-        "otherPartyName": "Agência Nacional para a Qualificação e o Ensino Profissional, I. P.",
+        "otherPartyName": "Agência Nacional para a Qualificação e o Ensino Profissional, IP",
         "object": "Aquisição de seguros de responsabilidade civil para mostras integradas na edição de 2015 do Roadshow do Ensino Profissional – Projeta o teu "
       },
       {
@@ -974,7 +1003,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 4398.57,
         "otherPartyNif": "508519713",
-        "otherPartyName": "Instituto Politécnico de Lisboa",
+        "otherPartyName": "Universidade Politécnica de Lisboa",
         "object": "Aquisição de seguros de acidentes pessoais para bolseiros de investigação (AD n.º 88/2017/IPL)"
       },
       {
@@ -1012,7 +1041,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 3500,
         "otherPartyNif": "504175300",
-        "otherPartyName": "Educata Informátiva, L.da",
+        "otherPartyName": "Educata Informátiva, Lda.",
         "object": "CP1_2023_Seguros"
       },
       {
@@ -1039,7 +1068,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 2741.65,
         "otherPartyNif": "504863797",
-        "otherPartyName": "Instituto Gestão de Fundos de Capitalização da Segurança Social, I. P.",
+        "otherPartyName": "Instituto de Gestão de Fundos de Capitalização da Segurança Social, IP",
         "object": "Seguro do Edif´cio Hospital de Cascais, localizado na Rua Padre José Maria Loureiro, 1 em Cascais"
       },
       {
@@ -1048,7 +1077,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 2650,
         "otherPartyNif": "506566307",
-        "otherPartyName": "AC, Águas de Coimbra, E. M.",
+        "otherPartyName": "AC - Águas de Coimbra, EM",
         "object": "Seguro saúde Médis | Reforço valor pagamento Outubro e Novembro 2025"
       },
       {
@@ -1057,7 +1086,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 2462.16,
         "otherPartyNif": "503244295",
-        "otherPartyName": "Despertar - Formação e Psicologia, Unipessoal, L.da",
+        "otherPartyName": "Despertar - Formação e Psicologia, Unipessoal, Lda",
         "object": "Procedimento que tem por objeto principal o “fornecimento de serviços de seguros”."
       },
       {
@@ -1066,7 +1095,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 2262.71,
         "otherPartyNif": "501460888",
-        "otherPartyName": "Instituto da Habitação e da Reabilitação Urbana, I. P.",
+        "otherPartyName": "Instituto da Habitação e da Reabilitação Urbana, IP",
         "object": "PC10620150001832 - Procedimento-316/UMC/MAOTE/2015 - Serviços de Seguro Automóvel"
       },
       {
@@ -1084,7 +1113,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 1886.65,
         "otherPartyNif": "504863797",
-        "otherPartyName": "Instituto Gestão de Fundos de Capitalização da Segurança Social, I.P.",
+        "otherPartyName": "Instituto de Gestão de Fundos de Capitalização da Segurança Social, IP",
         "object": "Seguro do Edifício Hospital de Cascais localizado na Rua Padre José Maria Loureiro, 1 em Cascais."
       },
       {
@@ -1093,7 +1122,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 1871.23,
         "otherPartyNif": "504853635",
-        "otherPartyName": "Cascais Próxima - Gestão de Mobilidade, Espaços Urbanos e Energias, E. M. - S. A.",
+        "otherPartyName": "Cascais Próxima - Gestão de Mobilidade, Espaços Urbanos e Energias, E.M., S.A.",
         "object": "Aquisição de serviços de seguros de multirriscos e de responsabilidade civil exploração relativos ao parque de estacionamento do Tribunal."
       },
       {
@@ -1131,45 +1160,27 @@
         "otherPartyNif": "501064508",
         "otherPartyName": "ACICB - Associação Comercial e Empresarial da Beira Baixa",
         "object": "Procedimento de Ajuste Direto em Regime Geral para aquisição de serviços – seguros de acidentes pessoais, no âmbito do desenvolvimento da at"
-      },
-      {
-        "id": 9635538,
-        "date": "2022-12-22",
-        "procedureType": "Consulta Prévia",
-        "valueEUR": 1212.73,
-        "otherPartyNif": "505305500",
-        "otherPartyName": "Instituto da Segurança Social, I. P.",
-        "object": "Aquisição de Seguro de Incêndio para 18 Frações no Edifício Santiago em Sesimbra, Distrito de Setúbal"
-      },
-      {
-        "id": 2675762,
-        "date": "2016-11-17",
-        "procedureType": "Ajuste Direto Regime Geral",
-        "valueEUR": 1176,
-        "otherPartyNif": "502173653",
-        "otherPartyName": "Município de Torres Vedras",
-        "object": "Aquisição de serviços para seguro anual de acidentes pessoais para utilizadores da Pista Municipal de Atletismo, por três anos"
-      },
-      {
-        "id": 10759419,
-        "date": "2024-03-28",
-        "procedureType": "Concurso público",
-        "valueEUR": 1150,
-        "discountPct": 0.991,
-        "otherPartyNif": "502011378",
-        "otherPartyName": "Universidade do Minho",
-        "object": "Aquisição de serviços de seguros diversos para a Universidade do Minho."
       }
     ],
     "buyerTop": [],
     "competitorTop": [
+      {
+        "id": 13905612,
+        "date": "2026-02-26",
+        "procedureType": "Concurso público",
+        "valueEUR": 3711470.3,
+        "discountPct": 0.0483,
+        "otherPartyNif": "504448064",
+        "otherPartyName": "Navegação Aérea de Portugal - Nav Portugal, EPE",
+        "object": "Pº 852/25 AQUISIÇÃO DE SERVIÇOS DE SEGUROS PARA A NAV PORTUGAL, E.P.E. - 2026/2027"
+      },
       {
         "id": 1350313,
         "date": "2014-12-29",
         "procedureType": "Concurso público",
         "valueEUR": 2999385.74,
         "otherPartyNif": "500077568",
-        "otherPartyName": "CTT - Correios de Portugal, S.A.",
+        "otherPartyName": "CTT CORREIOS DE PORTUGAL SA",
         "object": "Prestação de Serviços de Seguros"
       },
       {
@@ -1189,7 +1200,7 @@
         "valueEUR": 1545495.74,
         "discountPct": 0.1414,
         "otherPartyNif": "503933813",
-        "otherPartyName": "Rede Ferroviária Nacional - REFER, E. P. E.",
+        "otherPartyName": "Infraestruturas de Portugal",
         "object": "Adquirir seguro de responsabilidade Civil para os anos 2015/2017."
       },
       {
@@ -1199,7 +1210,7 @@
         "valueEUR": 1195707.6,
         "discountPct": 0.1754,
         "otherPartyNif": "500965099",
-        "otherPartyName": "ORDEM DOS ADVOGADOS",
+        "otherPartyName": "Ordem dos Advogados",
         "object": "Seguro Global de Responsabilidade Civil Profissional para os Advogados com inscrição em vigor na Ordem dos Advogados"
       },
       {
@@ -1219,7 +1230,7 @@
         "valueEUR": 674725.37,
         "discountPct": 0.0828,
         "otherPartyNif": "508069645",
-        "otherPartyName": "Parque Escolar E.P.E",
+        "otherPartyName": "Construção Pública, EPE",
         "object": "PE_13062_CIS - CONCURSO PÚBLICO INTERNACIONAL PARA PRESTAÇÃO DE SERVIÇOS DE SEGURO MULTIRRISCOS (ÂMBITO TODOS OS RISCOS) PARA O PATRIMÓNIO D"
       },
       {
@@ -1229,7 +1240,7 @@
         "valueEUR": 646578.15,
         "discountPct": 0.005,
         "otherPartyNif": "500498601",
-        "otherPartyName": "CP COMBOIOS DE PORTUGAL, EPE",
+        "otherPartyName": "CP - Comboios de Portugal, E.P.E.",
         "object": "Prestação de serviços de seguro obrigatório de responsabilidade civil para a exploração da atividade de transporte ferroviário e atividades "
       },
       {
@@ -1238,7 +1249,7 @@
         "procedureType": "Concurso público",
         "valueEUR": 545028.54,
         "otherPartyNif": "501328599",
-        "otherPartyName": "Instituto de Seguros de Portugal",
+        "otherPartyName": "Autoridade de Supervisão de Seguros e Fundos de Pensões",
         "object": "Aquisição de um pacote de seguros pessoais."
       },
       {
@@ -1257,7 +1268,7 @@
         "procedureType": "Concurso público",
         "valueEUR": 520196.53,
         "otherPartyNif": "501328599",
-        "otherPartyName": "Autoridade de Supervisão de Seguros e Fundos de Pensões (ASF)",
+        "otherPartyName": "Autoridade de Supervisão de Seguros e Fundos de Pensões",
         "object": "Aquisição de um pacote de seguros pessoais"
       },
       {
@@ -1307,7 +1318,7 @@
         "valueEUR": 216825,
         "discountPct": 0.2773,
         "otherPartyNif": "500498601",
-        "otherPartyName": "CP - Caminhos de Ferro Portugueses",
+        "otherPartyName": "CP - Comboios de Portugal, E.P.E.",
         "object": "Prestação de serviços de Seguro de Responsabilidade Civil"
       },
       {
@@ -1325,10 +1336,10 @@
         "date": "2023-12-22",
         "procedureType": "Concurso público",
         "valueEUR": 145961.65,
-        "valueAmendedEUR": 153028.53,
+        "valueAmendedEUR": 153485.61,
         "discountPct": 0.3067,
         "otherPartyNif": "501072080",
-        "otherPartyName": "Centro de Educação Especial Rainha D. Leonor, C. R. L.",
+        "otherPartyName": "Centro de Educação Especial Rainha D. Leonor, CRL",
         "object": "Prestação de serviços de seguros"
       },
       {
@@ -1400,29 +1411,19 @@
         "otherPartyNif": "506800580",
         "otherPartyName": "Município do Bombarral",
         "object": "FORNECIMENTO DE SEGUROS AO ABRIGO DO ACORDO QUADRO Nº 03/2013 CENTRAL DE COMPRAS DO OESTE"
-      },
-      {
-        "id": 7248858,
-        "date": "2020-10-14",
-        "procedureType": "Concurso público",
-        "valueEUR": 91097.4,
-        "discountPct": 0.3099,
-        "otherPartyNif": "500224200",
-        "otherPartyName": "Província Portuguesa da Congregação dos Missionários do Coração de Maria",
-        "object": "Aquisição de apólice de seguros escolar"
       }
     ],
     "supplierNotShown": {
-      "count": 37,
-      "valueEUR": 8890.35
+      "count": 41,
+      "valueEUR": 12520.68
     },
     "buyerNotShown": {
       "count": 0,
       "valueEUR": 0
     },
     "amendments": {
-      "amendedContractCount": 2,
-      "amendmentDeltaEUR": 1358.58
+      "amendedContractCount": 4,
+      "amendmentDeltaEUR": 9321.32
     },
     "discounts": {
       "withAnuncioCount": 16,
@@ -1442,7 +1443,7 @@
     "topBuyers": [
       {
         "nif": "500498601",
-        "name": "C.P. Caminhos de Ferro Portugueses, E.P",
+        "name": "CP - Comboios de Portugal, E.P.E.",
         "count": 6,
         "valueEUR": 7084272.69
       },
@@ -1454,25 +1455,25 @@
       },
       {
         "nif": "506024717",
-        "name": "Centro Formação Profissional Para o Sector Alimentar",
+        "name": "Centro de Formação Profissional para o Sector Alimentar",
         "count": 10,
         "valueEUR": 379761.18
       },
       {
         "nif": "505296950",
-        "name": "AdP - Águas de Portugal Serviços Ambientais, S.A.",
+        "name": "AdP Valor - Serviços Ambientais, SA",
         "count": 1,
         "valueEUR": 370000
       },
       {
         "nif": "504863797",
-        "name": "Instituto Gestão de Fundos de Capitalização da Segurança Social, I.P.",
-        "count": 14,
-        "valueEUR": 322023.15
+        "name": "Instituto de Gestão de Fundos de Capitalização da Segurança Social, IP",
+        "count": 15,
+        "valueEUR": 329628.63
       },
       {
         "nif": "504853635",
-        "name": "Cascais Próxima - E. M., S. A.",
+        "name": "Cascais Próxima - Gestão de Mobilidade, Espaços Urbanos e Energias, E.M., S.A.",
         "count": 7,
         "valueEUR": 252329.81
       },
@@ -1484,19 +1485,19 @@
       },
       {
         "nif": "506566307",
-        "name": "AC, Águas de Coimbra, E. M.",
+        "name": "AC - Águas de Coimbra, EM",
         "count": 5,
         "valueEUR": 155824.28
       },
       {
         "nif": "510833454",
         "name": "Freguesia da Penha de França",
-        "count": 4,
-        "valueEUR": 115382.01
+        "count": 5,
+        "valueEUR": 128646.52
       },
       {
         "nif": "508666236",
-        "name": "Instituto do Turismo de Portugal, I. P.",
+        "name": "Instituto do Turismo de Portugal, IP",
         "count": 1,
         "valueEUR": 73500
       }

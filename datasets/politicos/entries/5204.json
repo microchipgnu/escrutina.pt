@@ -2,9 +2,21 @@
   "schemaVersion": 1,
   "holderId": 5204,
   "name": "Pedro Filipe Mota Delgado Simões Alves",
-  "nif": "223043028",
+  "nif": null,
   "oppositionKeys": [],
   "declarations": [
+    {
+      "declarationId": 14525,
+      "natureType": 2,
+      "natureTypeLabel": "Substituição",
+      "year": 2026,
+      "startDate": "2025-06-02T23:00:00.000Z",
+      "endDate": null,
+      "entity": "Assembleia da República - XVII Legislatura",
+      "board": "Assembleia da República",
+      "role": "Deputado",
+      "deliveryDate": "2026-08-05T18:36:55.397Z"
+    },
     {
       "declarationId": 6560,
       "natureType": 4,
@@ -66,8 +78,492 @@
       "deliveryDate": "2024-05-23T09:37:57.077Z"
     }
   ],
-  "mostRecentDeclarationId": 6560,
+  "mostRecentDeclarationId": 14525,
   "content": [
+    {
+      "declarationId": 14525,
+      "fields": [
+        {
+          "uuid": "b8de313d-cc0d-445d-b211-368794d7a2df",
+          "label": "Exercício de funções em regime de exclusividade",
+          "type": "RadioBtn",
+          "value": "0"
+        },
+        {
+          "uuid": "54854c64-5845-40bb-a536-8c03da55420a",
+          "label": "Sexo",
+          "type": "RadioBtn",
+          "value": "M"
+        },
+        {
+          "uuid": "a5bf96eb-8af0-4c05-bb76-a15f57f8490d",
+          "label": "Naturalidade",
+          "type": "Text",
+          "value": "Lisboa"
+        },
+        {
+          "uuid": "25fa81a1-70d2-4fca-8292-4717ba2e8cdb",
+          "label": "Data nascimento",
+          "type": "DatePicker",
+          "value": "1980-12-12T00:00:00"
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826211",
+          "label": "Estado Civil",
+          "type": "Multiselect",
+          "value": 1
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826212",
+          "label": "Regime de Bens",
+          "type": "Multiselect",
+          "value": 1
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826213",
+          "label": "Nome do cônjuge ou unido/a de facto",
+          "type": "Text",
+          "value": "Inês Margarida Ferreira de Matos Mota "
+        },
+        {
+          "uuid": "2b75bfd8-392e-49d7-866f-1353a5e765c3",
+          "label": "Concelho",
+          "type": "Text",
+          "value": "Lisboa"
+        }
+      ],
+      "lists": [
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 0,
+          "cells": {
+            "col1": "Deputado (XV Legislatura)",
+            "col2": "Assembleia da República",
+            "col3": "Órgão de soberania",
+            "col4": "Lisboa",
+            "col5": "1",
+            "col6": "2022-03-27T23:00:00Z",
+            "col7": "2024-03-26T00:00:00Z",
+            "col8": "false",
+            "col9": "600054128"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 1,
+          "cells": {
+            "col1": "Assistente Convidado",
+            "col2": "Faculdade de Direito da Universidade de Lisboa",
+            "col3": "Instituição de ensino superior pública",
+            "col4": "Lisboa",
+            "col5": "0",
+            "col6": "2011-06-19T23:00:00Z",
+            "col7": null,
+            "col8": "false",
+            "col9": "502736208"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 2,
+          "cells": {
+            "col1": "Investigador Integrado Assistente ",
+            "col2": "Lisbon Public Law - Centro de Investig. Dto. Público FDUL",
+            "col3": "Unidade de Investigação (Ens. Sup.) - Ass. s/fins lucrativos",
+            "col4": "Lisboa",
+            "col5": "0",
+            "col6": "2012-03-31T23:00:00Z",
+            "col7": null,
+            "col8": "false",
+            "col9": "506512495"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 3,
+          "cells": {
+            "col1": "Lecionação pontual em cursos de pós-graduação e similares",
+            "col2": "Instituto de Ciências Jurídico-Políticas da Fac. Direito UL",
+            "col3": "Unidade de Investigação (Ens. Sup.) - Ass. s/fins lucrativos",
+            "col4": "Lisboa",
+            "col5": "1",
+            "col6": "2017-01-01T00:00:00Z",
+            "col7": null,
+            "col8": "false",
+            "col9": "506512495"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 4,
+          "cells": {
+            "col1": "Lecionação pontual em cursos de pós-graduação e similares",
+            "col2": "Instituto de Direito Privado da Fac. Direito UL",
+            "col3": "Unidade de Investigação (Ens. Sup.) - Ass. s/fins lucrativos",
+            "col4": "Lisboa",
+            "col5": "1",
+            "col6": "2017-01-01T00:00:00Z",
+            "col7": null,
+            "col8": "false",
+            "col9": "513319425"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 5,
+          "cells": {
+            "col1": "Lecionação pontual em cursos de pós-graduação e similares",
+            "col2": "Instituto Direito Económico, Financeiro e Fiscal",
+            "col3": "Unidade de Investigação (Ens. Sup.) - Ass. s/fins lucrativos",
+            "col4": "Lisboa",
+            "col5": "1",
+            "col6": "2017-01-01T00:00:00Z",
+            "col7": null,
+            "col8": "false",
+            "col9": "506764877"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 6,
+          "cells": {
+            "col1": "Programa comentário/debate \"Sem Moderação\" (Canal Q e SIC-N)",
+            "col2": "Produções Fictícias ",
+            "col3": "Com. social / Produção conteúdos (Socied. respons. limitada)",
+            "col4": "Lisboa",
+            "col5": "1",
+            "col6": "2020-01-08T00:00:00Z",
+            "col7": "2023-10-02T23:00:00Z",
+            "col8": "false",
+            "col9": "503793736"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 7,
+          "cells": {
+            "col1": "Programa comentário/debate \"Linhas Vermelhas\" (SIC Notícias)",
+            "col2": "SIC",
+            "col3": "Comunicação Social (sociedade anónima)",
+            "col4": "Paço de Arcos",
+            "col5": "1",
+            "col6": "2021-09-28T23:00:00Z",
+            "col7": "2023-10-03T23:00:00Z",
+            "col8": "false",
+            "col9": "501940626"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 8,
+          "cells": {
+            "col1": "Membro da Entidade (eleição pela AR)",
+            "col2": "Entidade Fiscalizadora do Segredo de Estado",
+            "col3": "Entidade independente junto da Assembleia da República",
+            "col4": "Lisboa",
+            "col5": "0",
+            "col6": "2022-06-21T23:00:00Z",
+            "col7": null,
+            "col8": "false",
+            "col9": "600054128 (Assembleia da República)"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 9,
+          "cells": {
+            "col1": "Observador permanente em representação da Assembl. República",
+            "col2": "Comissão Nacional para os Direitos Humaos",
+            "col3": "Organismo de coordenação inter-ministerial ",
+            "col4": "Lisboa",
+            "col5": "0",
+            "col6": "2022-11-04T00:00:00Z",
+            "col7": "2024-03-23T00:00:00Z",
+            "col8": "false",
+            "col9": "600 014 576 (Secretaria-Geral do MNE)"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 10,
+          "cells": {
+            "col1": "Programa comentário/debate \"Antes pelo contrário\" (SIC-N)",
+            "col2": "SIC",
+            "col3": "Comunicação social (sociedade anónima)",
+            "col4": "Paço de Arcos",
+            "col5": "1",
+            "col6": "2023-10-10T23:00:00Z",
+            "col7": null,
+            "col8": "false",
+            "col9": "501940626"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 11,
+          "cells": {
+            "col1": "Lecionação pontual em cursos e seminários de formação",
+            "col2": "ValorGLocal CRL",
+            "col3": "Cooperativa na área da formação",
+            "col4": "Coimbra",
+            "col5": "1",
+            "col6": "2023-12-07T00:00:00Z",
+            "col7": null,
+            "col8": "false",
+            "col9": "516185349"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 12,
+          "cells": {
+            "col1": "Conferências e seminários pontuais no \"Âmbito Cultural\"",
+            "col2": "El Corte Inglés, Grandes Armazéns, S.A.",
+            "col3": "Sociedade anónima (comércio)",
+            "col4": "Lisboa",
+            "col5": "1",
+            "col6": "2024-05-16T23:00:00Z",
+            "col7": null,
+            "col8": "false",
+            "col9": "501810285"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 13,
+          "cells": {
+            "col1": "Membro da direção",
+            "col2": "The English Speaking Union - Portugal",
+            "col3": "Associação sem fins lucrativos (educação e cultura)",
+            "col4": "Lisboa",
+            "col5": "0",
+            "col6": "2000-05-01T15:18:00Z",
+            "col7": null,
+            "col8": "false",
+            "col9": "503291595"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 14,
+          "cells": {
+            "col1": "Presidente da Mesa da Assembleia Geral",
+            "col2": "Legística - Associação para a Qualidade da Legislação",
+            "col3": "Associação sem fins lucrativos (investigação e formação)",
+            "col4": "Lisboa",
+            "col5": "0",
+            "col6": "2013-05-21T23:00:00Z",
+            "col7": null,
+            "col8": "false",
+            "col9": "510648169"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 15,
+          "cells": {
+            "col1": "Membro do Secretariado Nacional",
+            "col2": "Partido Socialista",
+            "col3": "Partido político",
+            "col4": "Lisboa",
+            "col5": "0",
+            "col6": "2024-01-13T00:00:00Z",
+            "col7": "2025-07-04T23:00:00Z",
+            "col8": "false",
+            "col9": "501312188"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 16,
+          "cells": {
+            "col1": "Membro do Conselho Estratégico",
+            "col2": "Associação Causa Pública",
+            "col3": "Associação sem fins lucrativos (investigação e divulgação)",
+            "col4": "Lisboa",
+            "col5": "0",
+            "col6": "2023-09-29T23:00:00Z",
+            "col7": "2026-04-17T23:00:00Z",
+            "col8": "false",
+            "col9": "517465434"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 17,
+          "cells": {
+            "col1": "Membro (indicado pela Assembleia da República)",
+            "col2": "Conselho Nacional para as Migrações e Asilo",
+            "col3": "Órgão consultivo",
+            "col4": "Lisboa",
+            "col5": "0",
+            "col6": "2024-10-28T00:00:00Z",
+            "col7": "2025-06-02T23:00:00Z",
+            "col8": "false",
+            "col9": "600014690 (SG da PCM)"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 18,
+          "cells": {
+            "col1": "Membro do Conselho de Redação da Revista Finisterra",
+            "col2": "Fundação Res Publica",
+            "col3": "Fundação na área das políticas públicas",
+            "col4": "Lisboa",
+            "col5": "0",
+            "col6": "2009-06-30T23:00:00Z",
+            "col7": null,
+            "col8": "false",
+            "col9": "508519420"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 19,
+          "cells": {
+            "col1": "Membro (indicado pela Ent. Fiscalizadora Segredo de Estado)",
+            "col2": "Secção de Arquivos do Conselho Nacional de Cultura",
+            "col3": "Órgão consultivo",
+            "col4": "Lisboa",
+            "col5": "0",
+            "col6": "2025-02-11T00:00:00Z",
+            "col7": null,
+            "col8": "false",
+            "col9": "600043037"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 20,
+          "cells": {
+            "col1": "Deputado (XVI Legislatura)",
+            "col2": "Assembleia da República ",
+            "col3": "Órgão de soberania",
+            "col4": "Lisboa",
+            "col5": "1",
+            "col6": "2024-03-27T00:00:00Z",
+            "col7": "2025-06-01T23:00:00Z",
+            "col8": null,
+            "col9": "600054128"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 21,
+          "cells": {
+            "col1": "Deputado (XVII Legislatura)",
+            "col2": "Assembleia da República",
+            "col3": "Órgão de soberania",
+            "col4": "Lisboa",
+            "col5": "1",
+            "col6": "2025-06-02T23:00:00Z",
+            "col7": null,
+            "col8": null,
+            "col9": "600054128"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 22,
+          "cells": {
+            "col1": "Membro Conselho Cultural (órgão consultivo)",
+            "col2": "Associação Orquestra Clássica do Centro",
+            "col3": "Associação sem fins lucrativas no domínio musical",
+            "col4": "Coimbra",
+            "col5": "0",
+            "col6": "2026-03-02T18:20:00Z",
+            "col7": null,
+            "col8": null,
+            "col9": "505732980"
+          }
+        },
+        {
+          "templateUuid": "b1f8c095-fe0c-4bb3-b493-902dc0c31232",
+          "rowIndex": 0,
+          "cells": {
+            "col1": "Lecionação pontual em cursos de pós-graduação e similares",
+            "col2": "Instituto Ciências Jurídico-Políticas FDUL (referido supra)",
+            "col3": "Ensino superior (associação sem fins lucrativos)",
+            "col4": "Lisboa",
+            "col5": "2017-01-01T00:00:00Z",
+            "col6": "506512495",
+            "col7": null
+          }
+        },
+        {
+          "templateUuid": "b1f8c095-fe0c-4bb3-b493-902dc0c31232",
+          "rowIndex": 1,
+          "cells": {
+            "col1": "Lecionação pontual em cursos de pós-graduação e similares",
+            "col2": "Instituto de Direito Privado da FDUL (referido supra)",
+            "col3": "Ensino superior (associação sem fins lucrativos)",
+            "col4": "Lisboa",
+            "col5": "2017-01-01T00:00:00Z",
+            "col6": "513319425",
+            "col7": null
+          }
+        },
+        {
+          "templateUuid": "b1f8c095-fe0c-4bb3-b493-902dc0c31232",
+          "rowIndex": 2,
+          "cells": {
+            "col1": "Lecionação pontual em cursos de pós-graduação e similares",
+            "col2": "Instit. Dto. Econom., Financ. e Fiscal FDUL (referido supra)",
+            "col3": "Ensino superior (associação sem fins lucrativos)",
+            "col4": "Lisboa",
+            "col5": "2017-01-01T00:00:00Z",
+            "col6": "506764877",
+            "col7": null
+          }
+        },
+        {
+          "templateUuid": "b1f8c095-fe0c-4bb3-b493-902dc0c31232",
+          "rowIndex": 3,
+          "cells": {
+            "col1": "Programa comentário/debate \"Antes pelo contrário\" (SIC-N)",
+            "col2": "SIC (referida supra)",
+            "col3": "Comunicação social (sociedade anónima)",
+            "col4": "Paço de Arcos",
+            "col5": "2023-10-10T23:00:00Z",
+            "col6": "501940626",
+            "col7": null
+          }
+        },
+        {
+          "templateUuid": "b1f8c095-fe0c-4bb3-b493-902dc0c31232",
+          "rowIndex": 4,
+          "cells": {
+            "col1": "Lecionação pontual em cursos e seminários de formação",
+            "col2": "ValorGLocal (referido supra)",
+            "col3": "Cooperativa na área da formação ",
+            "col4": "Coimbra",
+            "col5": "2023-12-07T00:00:00Z",
+            "col6": "516185349",
+            "col7": null
+          }
+        },
+        {
+          "templateUuid": "b1f8c095-fe0c-4bb3-b493-902dc0c31232",
+          "rowIndex": 5,
+          "cells": {
+            "col1": "Conferências e seminários pontuais no \"Âmbito Cultural\"",
+            "col2": "El Corte Inglés, Grandes Armazéns, S.A.",
+            "col3": "Sociedade anónima (comércio)",
+            "col4": "Lisboa",
+            "col5": "2024-05-16T23:00:00Z",
+            "col6": "501810285",
+            "col7": null
+          }
+        }
+      ],
+      "hiddenByReason": {
+        "0": 215,
+        "1": 216,
+        "4": 10,
+        "5": 1
+      }
+    },
     {
       "declarationId": 6560,
       "fields": [
@@ -2438,7 +2934,7 @@
   "provenance": {
     "sourceId": "entidade_transparencia",
     "sourceUrl": "https://entidadetransparencia.pt/titularidades/holder-5204/declaracoes",
-    "fetchedAt": "2026-04-22T16:14:48.175Z",
+    "fetchedAt": "2026-12-16T16:09:21.563Z",
     "extractorVersion": "ept-declarations@0.2.0"
   }
 }

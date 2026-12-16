@@ -7,12 +7,12 @@
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 4,
-    "supplierCount": 4,
-    "supplierTotalEUR": 86381.12,
+    "totalContracts": 5,
+    "supplierCount": 5,
+    "supplierTotalEUR": 100381.12,
     "buyerCount": 0,
     "buyerTotalEUR": 0
   },
@@ -29,13 +29,13 @@
       ],
       "ongoing": false,
       "exposure": {
-        "contractCount": 3,
-        "totalValueEUR": 66500,
-        "ajusteDiretoCount": 2,
-        "ajusteDiretoValueEUR": 20500,
+        "contractCount": 4,
+        "totalValueEUR": 80500,
+        "ajusteDiretoCount": 3,
+        "ajusteDiretoValueEUR": 34500,
         "distinctBuyers": 1,
         "firstYear": 2018,
-        "lastYear": 2023,
+        "lastYear": 2026,
         "duringLinkCount": 2,
         "duringLinkValueEUR": 58000
       }
@@ -78,6 +78,18 @@
           "valueEUR": 0
         },
         "competitorCount": 0
+      },
+      {
+        "year": 2026,
+        "supplier": {
+          "count": 1,
+          "valueEUR": 14000
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
       }
     ],
     "byProcedureType": {
@@ -86,8 +98,8 @@
         "valueEUR": 46000
       },
       "Ajuste Direto Regime Geral": {
-        "count": 2,
-        "valueEUR": 20500
+        "count": 3,
+        "valueEUR": 34500
       }
     },
     "supplierTop": [
@@ -99,6 +111,15 @@
         "otherPartyNif": "501143718",
         "otherPartyName": "Município de Portalegre",
         "object": "Prestação de serviços - Realização de Oficinas de música - Clube de Cordas"
+      },
+      {
+        "id": 15591264,
+        "date": "2026-09-07",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 14000,
+        "otherPartyNif": "501143718",
+        "otherPartyName": "Município de Portalegre",
+        "object": "Prestação de serviços no âmbito da candidatura Programa Municipal de Promoção do sucesso escolar - Realização de oficinas de música \"Clube d"
       },
       {
         "id": 7579688,
@@ -143,8 +164,8 @@
       {
         "nif": "501143718",
         "name": "Município de Portalegre",
-        "count": 3,
-        "valueEUR": 66500
+        "count": 4,
+        "valueEUR": 80500
       }
     ],
     "topSuppliers": []

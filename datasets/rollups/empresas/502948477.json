@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
   "nif": "502948477",
-  "canonicalName": "EIA - Ensino, Investigação e Administração, S.A.",
+  "canonicalName": "E.I.A. - Ensino, Investigação e Administração SA",
   "declaredNames": [
     "Atlântica Instituto Universitário"
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 4,
-    "supplierCount": 4,
-    "supplierTotalEUR": 56500,
+    "totalContracts": 5,
+    "supplierCount": 5,
+    "supplierTotalEUR": 69900,
     "buyerCount": 0,
     "buyerTotalEUR": 0
   },
@@ -29,15 +29,15 @@
       ],
       "ongoing": true,
       "exposure": {
-        "contractCount": 4,
-        "totalValueEUR": 56500,
-        "ajusteDiretoCount": 3,
-        "ajusteDiretoValueEUR": 43650,
+        "contractCount": 5,
+        "totalValueEUR": 69900,
+        "ajusteDiretoCount": 4,
+        "ajusteDiretoValueEUR": 57050,
         "distinctBuyers": 3,
         "firstYear": 2020,
         "lastYear": 2026,
-        "duringLinkCount": 4,
-        "duringLinkValueEUR": 56500
+        "duringLinkCount": 5,
+        "duringLinkValueEUR": 69900
       }
     }
   ],
@@ -82,8 +82,8 @@
       {
         "year": 2026,
         "supplier": {
-          "count": 1,
-          "valueEUR": 12900
+          "count": 2,
+          "valueEUR": 26300
         },
         "buyer": {
           "count": 0,
@@ -94,8 +94,8 @@
     ],
     "byProcedureType": {
       "Ajuste Direto Regime Geral": {
-        "count": 3,
-        "valueEUR": 43650
+        "count": 4,
+        "valueEUR": 57050
       },
       "Consulta Prévia": {
         "count": 1,
@@ -109,8 +109,17 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 19750,
         "otherPartyNif": "500086826",
-        "otherPartyName": "Docapesca - Portos e Lotas, S. A.",
+        "otherPartyName": "DOCAPESCA - Portos e Lotas, SA",
         "object": "Estudo Inicial de Riscos e Vulnerabilidades das Infraestruturas da Docapesca"
+      },
+      {
+        "id": 15878376,
+        "date": "2026-10-29",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 13400,
+        "otherPartyNif": "500745943",
+        "otherPartyName": "Município de Oeiras",
+        "object": "Aquisição de serviços de elaboração do Programa Municipal de Execução (PME)"
       },
       {
         "id": 14410167,
@@ -162,6 +171,12 @@
     "distinctSuppliers": 0,
     "topBuyers": [
       {
+        "nif": "500745943",
+        "name": "Município de Oeiras",
+        "count": 2,
+        "valueEUR": 26300
+      },
+      {
         "nif": "500051070",
         "name": "Município de Lisboa",
         "count": 2,
@@ -169,15 +184,9 @@
       },
       {
         "nif": "500086826",
-        "name": "Docapesca - Portos e Lotas, S. A.",
+        "name": "DOCAPESCA - Portos e Lotas, SA",
         "count": 1,
         "valueEUR": 19750
-      },
-      {
-        "nif": "500745943",
-        "name": "Município de Oeiras",
-        "count": 1,
-        "valueEUR": 12900
       }
     ],
     "topSuppliers": []

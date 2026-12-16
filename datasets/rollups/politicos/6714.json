@@ -5,6 +5,15 @@
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-6714/declaracoes",
   "offices": [
     {
+      "role": "Secretário Nacional",
+      "entity": "Partido Socialista",
+      "board": "Secretariado Nacional",
+      "startDate": "2026-06-29T12:44:00.000Z",
+      "endDate": null,
+      "natureTypeLabel": "Inicial",
+      "year": 2026
+    },
+    {
       "role": "Deputado(a) ao Parlamento Europeu",
       "entity": "Parlamento Europeu",
       "board": "Parlamento Europeu",
@@ -14,14 +23,120 @@
       "year": 2024
     }
   ],
-  "declarationCount": 1,
-  "mostRecentDeclarationId": 2442,
+  "declarationCount": 2,
+  "mostRecentDeclarationId": 14501,
   "parliamentary": null,
-  "companies": [],
+  "companies": [
+    {
+      "nif": "500225680",
+      "displayName": "RTP",
+      "canonicalName": "Rádio e Televisão de Portugal, SA",
+      "links": [
+        {
+          "kind": "other_activity",
+          "declarationId": 14501,
+          "ongoing": false,
+          "declaredRole": "Comentário",
+          "declaredStartDate": "2025-12-01T13:51:00Z",
+          "declaredEndDate": "2026-11-30T13:57:00Z",
+          "declarationYear": 2026
+        }
+      ],
+      "tier": "C",
+      "exposure": {
+        "contractCount": 115,
+        "totalValueEUR": 7316738.29,
+        "ajusteDiretoCount": 102,
+        "ajusteDiretoValueEUR": 1875918.16,
+        "distinctBuyers": 54,
+        "firstYear": 2012,
+        "lastYear": 2026,
+        "duringLinkCount": 6,
+        "duringLinkValueEUR": 2643004.86,
+        "byYear": [
+          [
+            2012,
+            9,
+            168058.83
+          ],
+          [
+            2013,
+            3,
+            30587.27
+          ],
+          [
+            2014,
+            4,
+            55547.16
+          ],
+          [
+            2015,
+            3,
+            53567.4
+          ],
+          [
+            2016,
+            8,
+            133198.37
+          ],
+          [
+            2017,
+            11,
+            226136.93
+          ],
+          [
+            2018,
+            9,
+            55838.11
+          ],
+          [
+            2019,
+            12,
+            133262.42
+          ],
+          [
+            2020,
+            16,
+            509571.12
+          ],
+          [
+            2021,
+            5,
+            90362.7
+          ],
+          [
+            2022,
+            5,
+            45833.59
+          ],
+          [
+            2023,
+            7,
+            125124.82
+          ],
+          [
+            2024,
+            7,
+            1140982.06
+          ],
+          [
+            2025,
+            10,
+            1905662.65
+          ],
+          [
+            2026,
+            6,
+            2643004.86
+          ]
+        ]
+      }
+    }
+  ],
   "selfContracting": null,
   "totals": {
-    "linkedCompanies": 0,
-    "companiesWithContracts": 0,
-    "totalExposureEUR": 0
+    "linkedCompanies": 1,
+    "companiesWithContracts": 1,
+    "totalExposureEUR": 7316738.29
   }
 }

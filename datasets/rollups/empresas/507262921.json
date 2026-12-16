@@ -7,14 +7,14 @@
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 6,
-    "supplierCount": 1,
-    "supplierTotalEUR": 2060,
-    "buyerCount": 5,
-    "buyerTotalEUR": 173306.83
+    "totalContracts": 13,
+    "supplierCount": 3,
+    "supplierTotalEUR": 12560,
+    "buyerCount": 10,
+    "buyerTotalEUR": 234855.15
   },
   "politicians": [
     {
@@ -28,7 +28,17 @@
         "Vogal"
       ],
       "ongoing": false,
-      "exposure": null
+      "exposure": {
+        "contractCount": 2,
+        "totalValueEUR": 10500,
+        "ajusteDiretoCount": 0,
+        "ajusteDiretoValueEUR": 0,
+        "distinctBuyers": 1,
+        "firstYear": 2026,
+        "lastYear": 2026,
+        "duringLinkCount": 0,
+        "duringLinkValueEUR": 0
+      }
     }
   ],
   "activity": {
@@ -48,18 +58,42 @@
       {
         "year": 2026,
         "supplier": {
-          "count": 0,
-          "valueEUR": 0
+          "count": 2,
+          "valueEUR": 10500
         },
         "buyer": {
-          "count": 4,
-          "valueEUR": 73046.76
+          "count": 9,
+          "valueEUR": 134595.08
         },
-        "competitorCount": 0
+        "competitorCount": 6
       }
     ],
-    "byProcedureType": {},
-    "supplierTop": [],
+    "byProcedureType": {
+      "Contratação excluída II": {
+        "count": 2,
+        "valueEUR": 10500
+      }
+    },
+    "supplierTop": [
+      {
+        "id": 15458660,
+        "date": "2026-07-14",
+        "procedureType": "Contratação excluída II",
+        "valueEUR": 5500,
+        "otherPartyNif": "507718640",
+        "otherPartyName": "Ágora - Cultura e Desporto do Porto, E.M., S.A.",
+        "object": "Rugas de São João 2026"
+      },
+      {
+        "id": 15752848,
+        "date": "2026-05-08",
+        "procedureType": "Contratação excluída II",
+        "valueEUR": 5000,
+        "otherPartyNif": "507718640",
+        "otherPartyName": "Ágora - Cultura e Desporto do Porto, E.M., S.A.",
+        "object": "R_844/2025UOE - Rusgas de São João 2025 - Regulamento e Contratação - Bonfim"
+      }
+    ],
     "buyerTop": [
       {
         "id": 2177261,
@@ -87,11 +121,52 @@
         "object": "02_2026_CPA_BS para a Aquisição de Serviços de Consultoria Jurídica em Matéria de Contratação Pública"
       },
       {
+        "id": 15887973,
+        "date": "2026-11-03",
+        "procedureType": "Consulta Prévia",
+        "valueEUR": 16000,
+        "otherPartyNif": "504790854",
+        "otherPartyName": "Roma Tours, Lda.",
+        "object": "06_2026_CPA_BS para a Aquisição de Serviços de Organização de Passeio Convívio"
+      },
+      {
+        "id": 15761480,
+        "date": "2026-10-13",
+        "procedureType": "Consulta Prévia",
+        "valueEUR": 13520,
+        "object": "05_2026_CPA_BS para a Aquisição de Serviços de Apoio Logístico e Limpeza"
+      },
+      {
+        "id": 15761580,
+        "date": "2026-10-13",
+        "procedureType": "Consulta Prévia",
+        "valueEUR": 13520,
+        "object": "05_2026_CPA_BS para a Aquisição de Serviços de Apoio Logístico e Limpeza"
+      },
+      {
         "id": 14482324,
         "date": "2026-04-08",
         "procedureType": "Consulta Prévia",
         "valueEUR": 12000,
         "object": "03_2026_CPA_BS para a Aquisição de Serviços de Contabilidade e Apoio à Gestão"
+      },
+      {
+        "id": 15680492,
+        "date": "2026-09-28",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 9450,
+        "otherPartyNif": "509859895",
+        "otherPartyName": "Advanced Way, Lda",
+        "object": "07_2026_AD_BS para a Aquisição de Serviços de Apoio à formalização de Concurso Público de Pessoal para a Junta"
+      },
+      {
+        "id": 15888659,
+        "date": "2026-11-03",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 9058.32,
+        "otherPartyNif": "500654972",
+        "otherPartyName": "Nortecópia",
+        "object": "09_2026_AD_BS para o Aluguer e Assistência de Equipamento de Gestão Documental e Impressão"
       },
       {
         "id": 14611716,
@@ -103,7 +178,62 @@
         "object": "04_2026_CPA_BS para a Aquisição de Serviços de Apoio Informático, no âmbito do software de Gestão Autárquica - Medidata"
       }
     ],
-    "competitorTop": [],
+    "competitorTop": [
+      {
+        "id": 15458606,
+        "date": "2026-07-14",
+        "procedureType": "Contratação excluída II",
+        "valueEUR": 5500,
+        "otherPartyNif": "507718640",
+        "otherPartyName": "Ágora - Cultura e Desporto do Porto, E.M., S.A.",
+        "object": "Rugas de São João 2026"
+      },
+      {
+        "id": 15458678,
+        "date": "2026-07-14",
+        "procedureType": "Contratação excluída II",
+        "valueEUR": 5500,
+        "otherPartyNif": "507718640",
+        "otherPartyName": "Ágora - Cultura e Desporto do Porto, E.M., S.A.",
+        "object": "Rugas de São João 2026"
+      },
+      {
+        "id": 15458687,
+        "date": "2026-07-14",
+        "procedureType": "Contratação excluída II",
+        "valueEUR": 5500,
+        "otherPartyNif": "507718640",
+        "otherPartyName": "Ágora - Cultura e Desporto do Porto, E.M., S.A.",
+        "object": "Rugas de São João 2026"
+      },
+      {
+        "id": 15458704,
+        "date": "2026-07-14",
+        "procedureType": "Contratação excluída II",
+        "valueEUR": 5500,
+        "otherPartyNif": "507718640",
+        "otherPartyName": "Ágora - Cultura e Desporto do Porto, E.M., S.A.",
+        "object": "Rugas de São João 2026"
+      },
+      {
+        "id": 15458715,
+        "date": "2026-07-14",
+        "procedureType": "Contratação excluída II",
+        "valueEUR": 5500,
+        "otherPartyNif": "507718640",
+        "otherPartyName": "Ágora - Cultura e Desporto do Porto, E.M., S.A.",
+        "object": "Rugas de São João 2026"
+      },
+      {
+        "id": 15458738,
+        "date": "2026-07-14",
+        "procedureType": "Contratação excluída II",
+        "valueEUR": 5500,
+        "otherPartyNif": "507718640",
+        "otherPartyName": "Ágora - Cultura e Desporto do Porto, E.M., S.A.",
+        "object": "Rugas de São João 2026"
+      }
+    ],
     "supplierNotShown": {
       "count": 0,
       "valueEUR": 0
@@ -120,9 +250,16 @@
       "withAnuncioCount": 0,
       "meanDiscountPct": null
     },
-    "distinctBuyers": 0,
-    "distinctSuppliers": 3,
-    "topBuyers": [],
+    "distinctBuyers": 1,
+    "distinctSuppliers": 6,
+    "topBuyers": [
+      {
+        "nif": "507718640",
+        "name": "Ágora - Cultura e Desporto do Porto, E.M., S.A.",
+        "count": 2,
+        "valueEUR": 10500
+      }
+    ],
     "topSuppliers": [
       {
         "nif": "501673580",
@@ -135,6 +272,24 @@
         "name": "Caetano Gamobar Motors S.A.",
         "count": 1,
         "valueEUR": 36446.76
+      },
+      {
+        "nif": "504790854",
+        "name": "Roma Tours, Lda.",
+        "count": 1,
+        "valueEUR": 16000
+      },
+      {
+        "nif": "509859895",
+        "name": "Advanced Way, Lda",
+        "count": 1,
+        "valueEUR": 9450
+      },
+      {
+        "nif": "500654972",
+        "name": "Nortecópia",
+        "count": 1,
+        "valueEUR": 9058.32
       },
       {
         "nif": "504872168",

@@ -2,9 +2,21 @@
   "schemaVersion": 1,
   "holderId": 5852,
   "name": "Carlos Nuno Gomes e Simões de Melo",
-  "nif": "159291941",
+  "nif": null,
   "oppositionKeys": [],
   "declarations": [
+    {
+      "declarationId": 14765,
+      "natureType": 2,
+      "natureTypeLabel": "Substituição",
+      "year": 2026,
+      "startDate": "2025-06-03T17:50:00.000Z",
+      "endDate": null,
+      "entity": "Assembleia da República - XVII Legislatura",
+      "board": "Assembleia da República",
+      "role": "Deputado",
+      "deliveryDate": "2026-09-08T11:48:38.767Z"
+    },
     {
       "declarationId": 13770,
       "natureType": 2,
@@ -78,8 +90,150 @@
       "deliveryDate": "2024-05-23T18:53:06.737Z"
     }
   ],
-  "mostRecentDeclarationId": 13770,
+  "mostRecentDeclarationId": 14765,
   "content": [
+    {
+      "declarationId": 14765,
+      "fields": [
+        {
+          "uuid": "d34723dc-dc8f-4515-abc3-eb2a16d58ed1",
+          "label": "Outro Titular",
+          "type": "Text",
+          "value": "CARLOS NUNO GOMES E SIMÕES DE MELO"
+        },
+        {
+          "uuid": "b8de313d-cc0d-445d-b211-368794d7a2df",
+          "label": "Exercício de funções em regime de exclusividade",
+          "type": "RadioBtn",
+          "value": "1"
+        },
+        {
+          "uuid": "54854c64-5845-40bb-a536-8c03da55420a",
+          "label": "Sexo",
+          "type": "RadioBtn",
+          "value": "M"
+        },
+        {
+          "uuid": "a5bf96eb-8af0-4c05-bb76-a15f57f8490d",
+          "label": "Naturalidade",
+          "type": "Text",
+          "value": "Moçambique"
+        },
+        {
+          "uuid": "25fa81a1-70d2-4fca-8292-4717ba2e8cdb",
+          "label": "Data nascimento",
+          "type": "DatePicker",
+          "value": "1964-10-02T00:00:00"
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826211",
+          "label": "Estado Civil",
+          "type": "Multiselect",
+          "value": 1
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826212",
+          "label": "Regime de Bens",
+          "type": "Multiselect",
+          "value": 0
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826213",
+          "label": "Nome do cônjuge ou unido/a de facto",
+          "type": "Text",
+          "value": "Maria Leonor Freire Damásio Afonso de Melo"
+        },
+        {
+          "uuid": "2b75bfd8-392e-49d7-866f-1353a5e765c3",
+          "label": "Concelho",
+          "type": "Text",
+          "value": "Alcochete"
+        }
+      ],
+      "lists": [
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 0,
+          "cells": {
+            "col1": "Deputado Municipal",
+            "col2": "Assembleia Municipal de Mafra",
+            "col3": "Poder Autárquico",
+            "col4": "Mafra",
+            "col5": "0",
+            "col6": "2021-10-02T17:42:00Z",
+            "col7": "2023-02-10T18:43:00Z",
+            "col8": "false",
+            "col9": "502177080"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 1,
+          "cells": {
+            "col1": "Militar",
+            "col2": "Exército Português",
+            "col3": "Forças Armadas",
+            "col4": "Lisboa",
+            "col5": "1",
+            "col6": "1981-09-28T18:45:00Z",
+            "col7": "2024-03-25T19:51:00Z",
+            "col8": "false",
+            "col9": "600021610"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 2,
+          "cells": {
+            "col1": "Deputado",
+            "col2": "Assembleia da República",
+            "col3": "Órgão de Soberania",
+            "col4": "Palácio de S. Bento",
+            "col5": "1",
+            "col6": "2024-03-26T00:00:00Z",
+            "col7": null,
+            "col8": "false",
+            "col9": "500379327"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 3,
+          "cells": {
+            "col1": "Deputado Municipal",
+            "col2": "Assembleia Municipal Sabugal",
+            "col3": "Administração Local",
+            "col4": "Sabugal",
+            "col5": "0",
+            "col6": "2025-10-31T12:35:00Z",
+            "col7": null,
+            "col8": null,
+            "col9": "506811662"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 4,
+          "cells": {
+            "col1": "Deputado Intermunicipal",
+            "col2": "ACIMRBSE",
+            "col3": "Poder Autárquico Intermunicipal",
+            "col4": "Guarda",
+            "col5": "0",
+            "col6": "2026-01-27T12:10:00Z",
+            "col7": null,
+            "col8": null,
+            "col9": "513025766"
+          }
+        }
+      ],
+      "hiddenByReason": {
+        "0": 304,
+        "1": 127,
+        "4": 14,
+        "5": 1
+      }
+    },
     {
       "declarationId": 13770,
       "fields": [
@@ -742,7 +896,7 @@
   "provenance": {
     "sourceId": "entidade_transparencia",
     "sourceUrl": "https://entidadetransparencia.pt/titularidades/holder-5852/declaracoes",
-    "fetchedAt": "2026-07-27T06:18:43.033Z",
+    "fetchedAt": "2026-12-16T15:51:03.205Z",
     "extractorVersion": "ept-declarations@0.2.0"
   }
 }

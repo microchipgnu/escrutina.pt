@@ -3,18 +3,20 @@
   "nif": "600084540",
   "canonicalName": "Gabinete do Secretário de Estado Adjunto e da Energia",
   "declaredNames": [
+    "Gabinete do Secretário de Estado Adjunto e da Energia",
+    "Gabinete do Secretário de Estado da Energia",
     "Gabinete do Secretário de Estado do Ambiente e da Energia"
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 98,
+    "totalContracts": 99,
     "supplierCount": 0,
     "supplierTotalEUR": 0,
-    "buyerCount": 98,
-    "buyerTotalEUR": 9676214.93
+    "buyerCount": 99,
+    "buyerTotalEUR": 9696204.93
   },
   "politicians": [
     {
@@ -26,6 +28,19 @@
       ],
       "roles": [
         "Técnico Especialista"
+      ],
+      "ongoing": false,
+      "exposure": null
+    },
+    {
+      "holderId": 12293,
+      "name": "Maria Margarida Soares Pisco",
+      "tier": "C",
+      "kinds": [
+        "activity"
+      ],
+      "roles": [
+        "Adjunta"
       ],
       "ongoing": false,
       "exposure": null
@@ -64,8 +79,8 @@
           "valueEUR": 0
         },
         "buyer": {
-          "count": 6,
-          "valueEUR": 159992.21
+          "count": 5,
+          "valueEUR": 109992.85
         },
         "competitorCount": 0
       },
@@ -184,8 +199,8 @@
           "valueEUR": 0
         },
         "buyer": {
-          "count": 2,
-          "valueEUR": 62881
+          "count": 3,
+          "valueEUR": 82871
         },
         "competitorCount": 0
       }
@@ -256,15 +271,6 @@
         "otherPartyNif": "518196852",
         "otherPartyName": "Motionmiles - Viagens e Turismo Unipessoal, Lda",
         "object": "CP/1394/2025- Serviço de viagens, transporte aéreo, ferroviário e rodoviário e alojamento"
-      },
-      {
-        "id": 2125074,
-        "date": "2016-04-01",
-        "procedureType": "Ao abrigo de acordo-quadro (art.º 259.º)",
-        "valueEUR": 49999.36,
-        "otherPartyNif": "503789372",
-        "otherPartyName": "STAPLES PORTUGAL - Equipamento de Escritório, SA",
-        "object": "Aquisição de Papel para fotocópia e Impressão ano 2016"
       },
       {
         "id": 9668151,
@@ -356,6 +362,15 @@
         "otherPartyNif": "508813522",
         "otherPartyName": "Homem Bala, Lda",
         "object": "Aquisição de serviços de comunicação estratégica, branding e produção audiovisual"
+      },
+      {
+        "id": 15520306,
+        "date": "2026-08-19",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 19990,
+        "otherPartyNif": "518196852",
+        "otherPartyName": "Motionmiles - Viagens e Turismo Unipessoal, Lda",
+        "object": "Aquisição de serviços de viagens, transportes aéreos e alojamento"
       },
       {
         "id": 5687332,
@@ -664,7 +679,7 @@
       "meanDiscountPct": null
     },
     "distinctBuyers": 0,
-    "distinctSuppliers": 33,
+    "distinctSuppliers": 32,
     "topBuyers": [],
     "topSuppliers": [
       {
@@ -698,22 +713,16 @@
         "valueEUR": 74950
       },
       {
+        "nif": "518196852",
+        "name": "Motionmiles - Viagens e Turismo Unipessoal, Lda",
+        "count": 2,
+        "valueEUR": 70983
+      },
+      {
         "nif": "501061126",
         "name": "TOP ATLANTICO",
         "count": 1,
         "valueEUR": 70000
-      },
-      {
-        "nif": "518196852",
-        "name": "Motionmiles - Viagens e Turismo Unipessoal, Lda",
-        "count": 1,
-        "valueEUR": 50993
-      },
-      {
-        "nif": "503789372",
-        "name": "STAPLES PORTUGAL - Equipamento de Escritório, SA",
-        "count": 1,
-        "valueEUR": 49999.36
       },
       {
         "nif": "514718960",
@@ -726,6 +735,12 @@
         "name": "Lase Plan Portugal - Comércio e Aluguer de Automóveis e Equipamentos Unipessoal, Lda.",
         "count": 2,
         "valueEUR": 29799
+      },
+      {
+        "nif": "505259397",
+        "name": "OSIRIS - Viagens e Turismo, Lda",
+        "count": 1,
+        "valueEUR": 29097.56
       }
     ]
   }

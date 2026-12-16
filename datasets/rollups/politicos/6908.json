@@ -19,6 +19,41 @@
   "parliamentary": null,
   "companies": [
     {
+      "nif": "505715449",
+      "displayName": "Albigec, EM",
+      "canonicalName": "Albigec - Gestão de Equipamentos Culturais, Desportivos e de Lazer, E.M.S.A",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 8336,
+          "ongoing": false,
+          "declaredRole": "Vogal",
+          "declaredStartDate": "2021-10-14T23:00:00Z",
+          "declaredEndDate": "2023-10-22T23:00:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "B",
+      "exposure": {
+        "contractCount": 1,
+        "totalValueEUR": 15100,
+        "ajusteDiretoCount": 1,
+        "ajusteDiretoValueEUR": 15100,
+        "distinctBuyers": 1,
+        "firstYear": 2026,
+        "lastYear": 2026,
+        "duringLinkCount": 0,
+        "duringLinkValueEUR": 0,
+        "byYear": [
+          [
+            2026,
+            1,
+            15100
+          ]
+        ]
+      }
+    },
+    {
       "nif": "680017640",
       "displayName": "Serviços Municipalizados de Castelo Branco",
       "canonicalName": "Serviços Municipalizados de Castelo Branco",
@@ -111,30 +146,12 @@
           ]
         ]
       }
-    },
-    {
-      "nif": "505715449",
-      "displayName": "Albigec, EM",
-      "canonicalName": "Albigec - Gestão de Equipamentos Culturais, Desportivos e de Lazer, E.M.S.A",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 8336,
-          "ongoing": false,
-          "declaredRole": "Vogal",
-          "declaredStartDate": "2021-10-14T23:00:00Z",
-          "declaredEndDate": "2023-10-22T23:00:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "B",
-      "exposure": null
     }
   ],
   "selfContracting": null,
   "totals": {
     "linkedCompanies": 3,
-    "companiesWithContracts": 2,
-    "totalExposureEUR": 2240.18
+    "companiesWithContracts": 3,
+    "totalExposureEUR": 17340.18
   }
 }

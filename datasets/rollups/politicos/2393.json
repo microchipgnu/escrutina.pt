@@ -10,17 +10,43 @@
       "board": "Junta de Freguesia",
       "startDate": "2025-10-27T00:00:00.000Z",
       "endDate": null,
+      "natureTypeLabel": "Substituição",
+      "year": 2026
+    },
+    {
+      "role": "Presidente",
+      "entity": "Junta de Freguesia de Casal de Cambra",
+      "board": "Junta de Freguesia",
+      "startDate": "2025-10-27T00:00:00.000Z",
+      "endDate": null,
       "natureTypeLabel": "ReElection",
       "year": 2025
     }
   ],
-  "declarationCount": 1,
-  "mostRecentDeclarationId": 7509,
+  "declarationCount": 2,
+  "mostRecentDeclarationId": 15118,
   "parliamentary": null,
-  "companies": [],
+  "companies": [
+    {
+      "nif": "519374819",
+      "displayName": "Perladomus-unipessoal, lda",
+      "links": [
+        {
+          "kind": "shareholding",
+          "declarationId": 15118,
+          "ongoing": true,
+          "declaredSharePercent": 1,
+          "declaredSocialValueEUR": 500000,
+          "declarationYear": 2026
+        }
+      ],
+      "tier": "A",
+      "exposure": null
+    }
+  ],
   "selfContracting": null,
   "totals": {
-    "linkedCompanies": 0,
+    "linkedCompanies": 1,
     "companiesWithContracts": 0,
     "totalExposureEUR": 0
   }

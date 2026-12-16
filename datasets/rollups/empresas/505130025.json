@@ -1,0 +1,167 @@
+{
+  "schemaVersion": 1,
+  "nif": "505130025",
+  "canonicalName": "FARMÁCIA BEM SAÚDE",
+  "declaredNames": [
+    "FARMACIA BEM SAAUDE SA"
+  ],
+  "country": {
+    "name": "Portugal",
+    "code": "PRT"
+  },
+  "lifetime": {
+    "totalContracts": 5,
+    "supplierCount": 5,
+    "supplierTotalEUR": 25138.57,
+    "buyerCount": 0,
+    "buyerTotalEUR": 0
+  },
+  "politicians": [
+    {
+      "holderId": 10806,
+      "name": "Jorge Manuel Nogueiro Gomes",
+      "tier": "B",
+      "kinds": [
+        "activity"
+      ],
+      "roles": [
+        "ADMINISTRADOR"
+      ],
+      "ongoing": true,
+      "exposure": {
+        "contractCount": 2,
+        "totalValueEUR": 18624.21,
+        "ajusteDiretoCount": 0,
+        "ajusteDiretoValueEUR": 0,
+        "distinctBuyers": 2,
+        "firstYear": 2024,
+        "lastYear": 2024,
+        "duringLinkCount": 0,
+        "duringLinkValueEUR": 0
+      }
+    }
+  ],
+  "activity": {
+    "perYear": [
+      {
+        "year": 2020,
+        "supplier": {
+          "count": 1,
+          "valueEUR": 624.21
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 1
+      },
+      {
+        "year": 2021,
+        "supplier": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 1
+      },
+      {
+        "year": 2024,
+        "supplier": {
+          "count": 1,
+          "valueEUR": 18000
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
+      }
+    ],
+    "byProcedureType": {
+      "Consulta Prévia": {
+        "count": 1,
+        "valueEUR": 18000
+      },
+      "Ajuste direto simplificado": {
+        "count": 1,
+        "valueEUR": 624.21
+      }
+    },
+    "supplierTop": [
+      {
+        "id": 10737433,
+        "date": "2024-03-21",
+        "procedureType": "Consulta Prévia",
+        "valueEUR": 18000,
+        "otherPartyNif": "600085171",
+        "otherPartyName": "Direção-Geral de Reinserção e Serviços Prisionais",
+        "object": "Aquisição de medicamentos"
+      },
+      {
+        "id": 7596989,
+        "procedureType": "Ajuste direto simplificado",
+        "valueEUR": 624.21,
+        "otherPartyNif": "502707720",
+        "otherPartyName": "Centro Social e Paroquial de Babe",
+        "object": "Aquisição de equipamentos de proteção individual (máscaras, luvas, viseiras e outros), de produtos de higienização e desinfectantes e de equ"
+      }
+    ],
+    "buyerTop": [],
+    "competitorTop": [
+      {
+        "id": 7741591,
+        "date": "2021-04-05",
+        "procedureType": "Consulta Prévia",
+        "valueEUR": 6535,
+        "otherPartyNif": "600084264",
+        "otherPartyName": "Agrupamento de Escolas Abade de Baçal, Bragança",
+        "object": "AEAB - CP n.º 112/2021  Aquisição de Material de Proteção Individual no Âmbito da COVID-19"
+      },
+      {
+        "id": 7742141,
+        "date": "2020-12-15",
+        "procedureType": "Consulta Prévia",
+        "valueEUR": 5153,
+        "otherPartyNif": "600084264",
+        "otherPartyName": "Agrupamento de Escolas Abade de Baçal, Bragança",
+        "object": "AEAB-CP n.º 98/2020 AQUISIÇÂO DE MATERIAL DE PROTEÇÃO INDIVIDUAL NO ÂMBITO DA COVID-19"
+      }
+    ],
+    "supplierNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "buyerNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "amendments": {
+      "amendedContractCount": 0,
+      "amendmentDeltaEUR": 0
+    },
+    "discounts": {
+      "withAnuncioCount": 0,
+      "meanDiscountPct": null
+    },
+    "distinctBuyers": 2,
+    "distinctSuppliers": 0,
+    "topBuyers": [
+      {
+        "nif": "600085171",
+        "name": "Direção-Geral de Reinserção e Serviços Prisionais",
+        "count": 1,
+        "valueEUR": 18000
+      },
+      {
+        "nif": "502707720",
+        "name": "Centro Social e Paroquial de Babe",
+        "count": 1,
+        "valueEUR": 624.21
+      }
+    ],
+    "topSuppliers": []
+  }
+}

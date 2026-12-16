@@ -7,14 +7,14 @@
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 8,
+    "totalContracts": 11,
     "supplierCount": 0,
     "supplierTotalEUR": 0,
-    "buyerCount": 8,
-    "buyerTotalEUR": 261760.5
+    "buyerCount": 11,
+    "buyerTotalEUR": 461685.98
   },
   "politicians": [
     {
@@ -104,17 +104,47 @@
           "valueEUR": 27885
         },
         "competitorCount": 0
+      },
+      {
+        "year": 2026,
+        "supplier": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "buyer": {
+          "count": 3,
+          "valueEUR": 199925.48
+        },
+        "competitorCount": 0
       }
     ],
     "byProcedureType": {},
     "supplierTop": [],
     "buyerTop": [
       {
+        "id": 15949747,
+        "date": "2026-11-13",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 109604.48,
+        "otherPartyNif": "505796295",
+        "otherPartyName": "Gumervias, S.A.",
+        "object": "Reposição e reparação de infraestruturas e equipamentos públicos municipais de suporte às populações destruídos pelos incêndios rurais de se"
+      },
+      {
         "id": 9604242,
         "date": "2022-11-25",
         "procedureType": "Consulta Prévia",
         "valueEUR": 80014.9,
         "object": "Sede da Junta de Freguesia de Sezures - Beneficiação / Ampliação"
+      },
+      {
+        "id": 15949617,
+        "date": "2026-06-22",
+        "procedureType": "Consulta Prévia",
+        "valueEUR": 73041,
+        "otherPartyNif": "505796295",
+        "otherPartyName": "Gumervias, S.A.",
+        "object": "Reposição e reparação de infraestruturas e equipamentos públicos municipais de suporte às populações destruídos pelos incêndios rurais de se"
       },
       {
         "id": 7353168,
@@ -162,6 +192,15 @@
         "object": "Rua da Tinhosa - Calcetamentos - 2ª. fase  e arranjo urbanístico do Largo do Edifício Sede da Freguesia"
       },
       {
+        "id": 15986471,
+        "date": "2026-08-04",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 17280,
+        "otherPartyNif": "500298025",
+        "otherPartyName": "Videira Martins Lda.",
+        "object": "AD F 2026//01 - Execução e fornecimento de um painel de azulejos pintado à mão conforme projeto apresentado."
+      },
+      {
         "id": 8046839,
         "date": "2021-09-24",
         "procedureType": "Ajuste Direto Regime Geral",
@@ -187,9 +226,15 @@
       "meanDiscountPct": null
     },
     "distinctBuyers": 0,
-    "distinctSuppliers": 2,
+    "distinctSuppliers": 4,
     "topBuyers": [],
     "topSuppliers": [
+      {
+        "nif": "505796295",
+        "name": "Gumervias, S.A.",
+        "count": 2,
+        "valueEUR": 182645.48
+      },
       {
         "nif": "505276135",
         "name": "A. L. & A. J. Construção Civil Unipessoal, Lda",
@@ -201,6 +246,12 @@
         "name": "Armindo Almeida Sousa Unipessoal, Lda.",
         "count": 1,
         "valueEUR": 27885
+      },
+      {
+        "nif": "500298025",
+        "name": "Videira Martins Lda.",
+        "count": 1,
+        "valueEUR": 17280
       }
     ]
   }

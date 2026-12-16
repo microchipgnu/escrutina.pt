@@ -68,8 +68,8 @@
       "year": 2025
     }
   ],
-  "declarationCount": 8,
-  "mostRecentDeclarationId": 13939,
+  "declarationCount": 9,
+  "mostRecentDeclarationId": 14210,
   "parliamentary": {
     "matched": true,
     "ambiguous": false,
@@ -82,16 +82,25 @@
       "XVI",
       "XVII"
     ],
-    "initiativeCount": 15,
-    "interventionCount": 3,
-    "committeeCount": 2
+    "initiativeCount": 21,
+    "interventionCount": 10,
+    "committeeCount": 3
   },
   "companies": [
     {
       "nif": "507065743",
-      "displayName": "Moveltex",
+      "displayName": "Moveltex- Centro de Competencias e Incubaçao de Empresas",
       "canonicalName": "Moveltex - Centro de Competências e de Incubação de Empresas, Associação",
       "links": [
+        {
+          "kind": "activity",
+          "declarationId": 14210,
+          "ongoing": false,
+          "declaredRole": "Vogal",
+          "declaredStartDate": "2023-02-02T00:00:00Z",
+          "declaredEndDate": "2025-01-26T00:00:00Z",
+          "declarationYear": 2026
+        },
         {
           "kind": "activity",
           "declarationId": 13939,
@@ -165,9 +174,27 @@
     },
     {
       "nif": "502599189",
-      "displayName": "Associação de Municípios do vale Sousa",
+      "displayName": "Associaçao de Municípios do Vale Sousa",
       "canonicalName": "Associação de Municípios do Vale do Sousa",
       "links": [
+        {
+          "kind": "activity",
+          "declarationId": 14210,
+          "ongoing": false,
+          "declaredRole": "Membro Conselho Diretivo",
+          "declaredStartDate": "2013-11-15T00:00:00Z",
+          "declaredEndDate": "2025-04-06T23:00:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "activity",
+          "declarationId": 14210,
+          "ongoing": false,
+          "declaredRole": "Membro da Assembleia Intermunicipal",
+          "declaredStartDate": "2021-12-02T00:00:00Z",
+          "declaredEndDate": "2025-04-03T23:00:00Z",
+          "declarationYear": 2026
+        },
         {
           "kind": "activity",
           "declarationId": 13939,
@@ -259,9 +286,18 @@
     },
     {
       "nif": "504616129",
-      "displayName": "Profisusa - Associação de Ensino Profissional do Vale Sousa",
+      "displayName": "Profisousa - Associação de Ensino Profissional Vale do Sousa",
       "canonicalName": "Academia Profissional Professor Albino de Matos - Associação",
       "links": [
+        {
+          "kind": "activity",
+          "declarationId": 14210,
+          "ongoing": false,
+          "declaredRole": "Presidente",
+          "declaredStartDate": "2021-03-31T23:00:00Z",
+          "declaredEndDate": "2025-03-27T00:00:00Z",
+          "declarationYear": 2026
+        },
         {
           "kind": "activity",
           "declarationId": 13939,
@@ -333,8 +369,17 @@
     {
       "nif": "501627413",
       "displayName": "ANMP",
-      "canonicalName": "Associação Nacional de Municipios Portugueses",
+      "canonicalName": "ANMP - Associação Nacional de Municípios Portugueses",
       "links": [
+        {
+          "kind": "activity",
+          "declarationId": 14210,
+          "ongoing": false,
+          "declaredRole": "Membro da Mesa da Assembleia Geral da ANMP",
+          "declaredStartDate": "2017-12-09T00:00:00Z",
+          "declaredEndDate": "2025-04-06T23:00:00Z",
+          "declarationYear": 2026
+        },
         {
           "kind": "activity",
           "declarationId": 13939,
@@ -397,6 +442,24 @@
       }
     },
     {
+      "nif": "502173297",
+      "displayName": "Câmara Municipal de Paços de Ferreira",
+      "canonicalName": "Município de Paços de Ferreira",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 14210,
+          "ongoing": false,
+          "declaredRole": "Presidente",
+          "declaredStartDate": "2013-10-22T23:00:00Z",
+          "declaredEndDate": "2025-06-01T23:00:00Z",
+          "declarationYear": 2026
+        }
+      ],
+      "tier": "B",
+      "exposure": null
+    },
+    {
       "nif": "502299189",
       "displayName": "Associação de Municípios Vale Sousa",
       "links": [
@@ -449,9 +512,18 @@
     },
     {
       "nif": "508889910",
-      "displayName": "CIM Tâmega e Sousa",
+      "displayName": "CIM - Tâmega e Sousa",
       "canonicalName": "Comunidade Intermunicipal do Tâmega e Sousa",
       "links": [
+        {
+          "kind": "activity",
+          "declarationId": 14210,
+          "ongoing": false,
+          "declaredRole": "Membro do Conselho Intermunicipal",
+          "declaredStartDate": "2013-11-14T00:00:00Z",
+          "declaredEndDate": "2025-05-02T23:00:00Z",
+          "declarationYear": 2026
+        },
         {
           "kind": "activity",
           "declarationId": 13939,
@@ -498,6 +570,14 @@
       "links": [
         {
           "kind": "shareholding",
+          "declarationId": 14210,
+          "ongoing": true,
+          "declaredSharePercent": 1,
+          "declaredSocialValueEUR": 500000,
+          "declarationYear": 2026
+        },
+        {
+          "kind": "shareholding",
           "declarationId": 13913,
           "ongoing": true,
           "declaredSharePercent": 1,
@@ -519,7 +599,7 @@
   ],
   "selfContracting": null,
   "totals": {
-    "linkedCompanies": 9,
+    "linkedCompanies": 10,
     "companiesWithContracts": 4,
     "totalExposureEUR": 269550.88
   }

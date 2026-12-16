@@ -10,12 +10,21 @@
       "board": "Assembleia da República",
       "startDate": "2025-06-02T23:00:00.000Z",
       "endDate": null,
+      "natureTypeLabel": "Substituição",
+      "year": 2026
+    },
+    {
+      "role": "Deputada",
+      "entity": "Assembleia da República - XVII Legislatura",
+      "board": "Assembleia da República",
+      "startDate": "2025-06-02T23:00:00.000Z",
+      "endDate": null,
       "natureTypeLabel": "Inicial",
       "year": 2025
     }
   ],
-  "declarationCount": 1,
-  "mostRecentDeclarationId": 6771,
+  "declarationCount": 2,
+  "mostRecentDeclarationId": 14736,
   "parliamentary": {
     "matched": true,
     "ambiguous": false,
@@ -28,9 +37,9 @@
       "XVI",
       "XVII"
     ],
-    "initiativeCount": 21,
-    "interventionCount": 4,
-    "committeeCount": 3
+    "initiativeCount": 33,
+    "interventionCount": 6,
+    "committeeCount": 4
   },
   "companies": [
     {
@@ -38,6 +47,15 @@
       "displayName": "Sandra Lopes Consultoria, Lda",
       "canonicalName": "Sandra Lopes Consultoria, Lda.",
       "links": [
+        {
+          "kind": "activity",
+          "declarationId": 14736,
+          "ongoing": false,
+          "declaredRole": "Sócia Gerente",
+          "declaredStartDate": "2002-12-05T00:00:00Z",
+          "declaredEndDate": "2025-05-11T23:00:00Z",
+          "declarationYear": 2026
+        },
         {
           "kind": "activity",
           "declarationId": 6771,
@@ -75,6 +93,15 @@
       "links": [
         {
           "kind": "activity",
+          "declarationId": 14736,
+          "ongoing": false,
+          "declaredRole": "Secretária da Mesa da Assembleia",
+          "declaredStartDate": "2022-07-11T23:00:00Z",
+          "declaredEndDate": "2027-09-29T23:00:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "activity",
           "declarationId": 6771,
           "ongoing": false,
           "declaredRole": "Secretária da Mesa da Assembleia",
@@ -85,15 +112,15 @@
       ],
       "tier": "C",
       "exposure": {
-        "contractCount": 31,
-        "totalValueEUR": 173270.92,
+        "contractCount": 44,
+        "totalValueEUR": 227639.31,
         "ajusteDiretoCount": 2,
         "ajusteDiretoValueEUR": 31003.6,
         "distinctBuyers": 5,
         "firstYear": 2018,
         "lastYear": 2026,
-        "duringLinkCount": 20,
-        "duringLinkValueEUR": 141707.82,
+        "duringLinkCount": 43,
+        "duringLinkValueEUR": 216625.71,
         "byYear": [
           [
             2018,
@@ -122,8 +149,8 @@
           ],
           [
             2026,
-            8,
-            20091.76
+            21,
+            74460.15
           ]
         ]
       }
@@ -133,6 +160,6 @@
   "totals": {
     "linkedCompanies": 2,
     "companiesWithContracts": 2,
-    "totalExposureEUR": 428270.92
+    "totalExposureEUR": 482639.31
   }
 }

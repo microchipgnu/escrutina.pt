@@ -10,14 +10,14 @@
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 743,
+    "totalContracts": 761,
     "supplierCount": 6,
     "supplierTotalEUR": 238320,
-    "buyerCount": 737,
-    "buyerTotalEUR": 16778284.35
+    "buyerCount": 755,
+    "buyerTotalEUR": 46830587.89
   },
   "politicians": [
     {
@@ -362,8 +362,8 @@
           "valueEUR": 0
         },
         "buyer": {
-          "count": 30,
-          "valueEUR": 1923865.06
+          "count": 45,
+          "valueEUR": 31895188.6
         },
         "competitorCount": 0
       }
@@ -410,10 +410,21 @@
     ],
     "buyerTop": [
       {
+        "id": 16034715,
+        "date": "2026-11-04",
+        "procedureType": "Concurso público",
+        "valueEUR": 29678743.84,
+        "discountPct": 0.0408,
+        "otherPartyNif": "500038520",
+        "otherPartyName": "Auto Viação Feirense, Lda.",
+        "object": "CONCURSO PÚBLICO DO SERVIÇO PÚBLICO DE TRANSPORTE RODOVIÁRIO DE PASSAGEIROS NA COMUNIDADE INTERMUNICIPAL DO ALTO MINHO"
+      },
+      {
         "id": 14035351,
         "date": "2026-03-11",
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 1383815.9,
+        "valueAmendedEUR": 1383815.9,
         "otherPartyNif": "500097755",
         "otherPartyName": "Empresa de Transportes Courense, L.da",
         "object": "O presente Caderno de Encargos compreende as cláusulas a incluir no contrato a celebrar na sequência do procedimento pré-contratual que tem "
@@ -446,6 +457,16 @@
         "otherPartyNif": "500147647",
         "otherPartyName": "Jacinto Marques Oliveira Sucessores, Lda",
         "object": "Sistemas e infraestruturas de gestão de catástrofes | Reforço da capacidade de intervenção"
+      },
+      {
+        "id": 15634207,
+        "date": "2026-09-11",
+        "procedureType": "Concurso público",
+        "valueEUR": 78792.6,
+        "discountPct": 0.5661,
+        "otherPartyNif": "501745068",
+        "otherPartyName": "VIANAS, S.A .",
+        "object": "AQUISIÇÃO DE EQUIPAMENTOS PARA REFORÇO DA CAPACIDADE DE INTERVENÇÃO DA PROTEÇÃO CIVIL DO ALTO MINHO"
       },
       {
         "id": 9704336,
@@ -835,24 +856,6 @@
         "otherPartyNif": "508779472",
         "otherPartyName": "Comunidade Intermunicipal do Cávado",
         "object": "Serviços de assessoria institucional à coordenação e gestão no âmbito do PROVERE MINHO-IN"
-      },
-      {
-        "id": 517281,
-        "date": "2012-06-28",
-        "procedureType": "Ajuste Direto Regime Geral",
-        "valueEUR": 56940,
-        "otherPartyNif": "508887780",
-        "otherPartyName": "Comunidade Intermunicipal do AVE",
-        "object": "Aquisição de serviços de assessoria institucional à coordenação e gestão no âmbito do PROVERE MINHO IN"
-      },
-      {
-        "id": 1379269,
-        "date": "2014-11-24",
-        "procedureType": "Ajuste Direto Regime Geral",
-        "valueEUR": 55000,
-        "otherPartyNif": "507957547",
-        "otherPartyName": "saphety level,sa",
-        "object": "Apoio, montagem técnica e aquisição de solução global de suporte à atividade da Central de Compras da CIM Alto Minho"
       }
     ],
     "competitorTop": [],
@@ -861,8 +864,8 @@
       "valueEUR": 0
     },
     "buyerNotShown": {
-      "count": 640,
-      "valueEUR": 10361639.2
+      "count": 655,
+      "valueEUR": 10687366.3
     },
     "amendments": {
       "amendedContractCount": 0,
@@ -882,7 +885,7 @@
       ]
     },
     "distinctBuyers": 1,
-    "distinctSuppliers": 296,
+    "distinctSuppliers": 303,
     "topBuyers": [
       {
         "nif": "505584760",
@@ -892,6 +895,12 @@
       }
     ],
     "topSuppliers": [
+      {
+        "nif": "500038520",
+        "name": "Auto Viação Feirense, Lda.",
+        "count": 1,
+        "valueEUR": 29678743.84
+      },
       {
         "nif": "500097755",
         "name": "Empresa de Transportes Courense, L.da",
@@ -905,16 +914,16 @@
         "valueEUR": 473109.58
       },
       {
+        "nif": "501745068",
+        "name": "VIANAS, S.A.",
+        "count": 6,
+        "valueEUR": 370767.2
+      },
+      {
         "nif": "508667216",
         "name": "JPQ Consultores, Sociedade Unipessoal, Lda",
         "count": 8,
         "valueEUR": 298858.26
-      },
-      {
-        "nif": "501745068",
-        "name": "VIANAS, S.A.",
-        "count": 5,
-        "valueEUR": 291974.6
       },
       {
         "nif": "504471350",
@@ -945,12 +954,6 @@
         "name": "TISPT - CONSULTORES EM TRANSPORTES, INOVAÇÃO E SISTEMAS S.A.",
         "count": 6,
         "valueEUR": 215210
-      },
-      {
-        "nif": "508248116",
-        "name": "Eventos David Martins, Unipessoal, Lda",
-        "count": 6,
-        "valueEUR": 209345.93
       }
     ]
   }

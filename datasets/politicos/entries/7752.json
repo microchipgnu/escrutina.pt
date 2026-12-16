@@ -1,0 +1,130 @@
+{
+  "schemaVersion": 1,
+  "holderId": 7752,
+  "name": "Maria Helena Costa de Carvalho e Sousa",
+  "nif": null,
+  "oppositionKeys": [],
+  "declarations": [
+    {
+      "declarationId": 14780,
+      "natureType": 2,
+      "natureTypeLabel": "Substituição",
+      "year": 2026,
+      "startDate": "2023-11-07T18:18:00.000Z",
+      "endDate": null,
+      "entity": "Entidade Reguladora para a Comunicação Social",
+      "board": "Conselho Regulador",
+      "role": "Presidente",
+      "deliveryDate": "2026-09-09T18:59:20.360Z"
+    }
+  ],
+  "mostRecentDeclarationId": 14780,
+  "content": [
+    {
+      "declarationId": 14780,
+      "fields": [
+        {
+          "uuid": "b8de313d-cc0d-445d-b211-368794d7a2df",
+          "label": "Exercício de funções em regime de exclusividade",
+          "type": "RadioBtn",
+          "value": "1"
+        },
+        {
+          "uuid": "54854c64-5845-40bb-a536-8c03da55420a",
+          "label": "Sexo",
+          "type": "RadioBtn",
+          "value": "F"
+        },
+        {
+          "uuid": "a5bf96eb-8af0-4c05-bb76-a15f57f8490d",
+          "label": "Naturalidade",
+          "type": "Text",
+          "value": "Portuguesa"
+        },
+        {
+          "uuid": "25fa81a1-70d2-4fca-8292-4717ba2e8cdb",
+          "label": "Data nascimento",
+          "type": "DatePicker",
+          "value": "1967-10-03T00:00:00"
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826211",
+          "label": "Estado Civil",
+          "type": "Multiselect",
+          "value": 1
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826212",
+          "label": "Regime de Bens",
+          "type": "Multiselect",
+          "value": 0
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826213",
+          "label": "Nome do cônjuge ou unido/a de facto",
+          "type": "Text",
+          "value": "Luis António Martins dos Santos"
+        },
+        {
+          "uuid": "2b75bfd8-392e-49d7-866f-1353a5e765c3",
+          "label": "Concelho",
+          "type": "Text",
+          "value": "Braga"
+        }
+      ],
+      "lists": [
+        {
+          "templateUuid": "70fdd906-58d5-4682-967d-90ae90805436",
+          "rowIndex": 0,
+          "cells": {
+            "col4": 0.25,
+            "col17": null,
+            "col18": null,
+            "col19": null
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 0,
+          "cells": {
+            "col1": "Gerente",
+            "col2": "Alfena, Lda",
+            "col3": "Ourivesaria, turismo, museologia",
+            "col4": "Rua Padre Alberto, 182, Travassos",
+            "col5": "0",
+            "col6": "1992-07-20T23:00:00Z",
+            "col7": "2025-11-17T00:00:00Z",
+            "col8": null,
+            "col9": "502806397"
+          }
+        },
+        {
+          "templateUuid": "9b58c917-b14c-4eed-9b3c-40c3d99d45da",
+          "rowIndex": 0,
+          "cells": {
+            "col1": "Alfena, Lda",
+            "col2": "Comércio, Turismo, atividades ambientais",
+            "col3": "Rua Padre Alberto, 182, 4830-779 PVL",
+            "col4": 3856309,
+            "col5": 0.25,
+            "col6": 2,
+            "col7": "502806397",
+            "col8": 1
+          }
+        }
+      ],
+      "hiddenByReason": {
+        "0": 274,
+        "1": 163,
+        "4": 11,
+        "5": 1
+      }
+    }
+  ],
+  "provenance": {
+    "sourceId": "entidade_transparencia",
+    "sourceUrl": "https://entidadetransparencia.pt/titularidades/holder-7752/declaracoes",
+    "fetchedAt": "2026-12-16T16:05:00.716Z",
+    "extractorVersion": "ept-declarations@0.2.0"
+  }
+}

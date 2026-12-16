@@ -6,6 +6,15 @@
   "offices": [
     {
       "role": "Deputado",
+      "entity": "Assembleia da República",
+      "board": "Assembleia da República",
+      "startDate": "2025-06-02T23:00:00.000Z",
+      "endDate": null,
+      "natureTypeLabel": "Substituição",
+      "year": 2026
+    },
+    {
+      "role": "Deputado",
       "entity": "Assembleia da República - XVII Legislatura",
       "board": "Assembleia da República",
       "startDate": "2025-06-02T23:00:00.000Z",
@@ -32,8 +41,8 @@
       "year": 2024
     }
   ],
-  "declarationCount": 3,
-  "mostRecentDeclarationId": 6810,
+  "declarationCount": 4,
+  "mostRecentDeclarationId": 14260,
   "parliamentary": {
     "matched": true,
     "ambiguous": false,
@@ -46,9 +55,9 @@
       "XVI",
       "XVII"
     ],
-    "initiativeCount": 1105,
-    "interventionCount": 741,
-    "committeeCount": 37
+    "initiativeCount": 1204,
+    "interventionCount": 913,
+    "committeeCount": 40
   },
   "companies": [
     {
@@ -56,6 +65,40 @@
       "displayName": "Assembleia Municipal do Seixal",
       "canonicalName": "Município do Seixal",
       "links": [
+        {
+          "kind": "activity",
+          "declarationId": 14260,
+          "ongoing": false,
+          "declaredRole": "Eleita",
+          "declaredStartDate": "2021-10-18T23:00:00Z",
+          "declaredEndDate": "2025-11-03T00:00:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "activity",
+          "declarationId": 14260,
+          "ongoing": false,
+          "declaredRole": "Eleita",
+          "declaredStartDate": "2017-10-22T23:00:00Z",
+          "declaredEndDate": "2021-10-18T23:00:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "activity",
+          "declarationId": 14260,
+          "ongoing": true,
+          "declaredRole": "Eleita",
+          "declaredStartDate": "2025-11-03T00:00:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "support",
+          "declarationId": 14260,
+          "ongoing": true,
+          "declaredRole": "senha de presença",
+          "declaredStartDate": "2021-10-18T23:00:00Z",
+          "declarationYear": 2026
+        },
         {
           "kind": "activity",
           "declarationId": 6810,
@@ -125,15 +168,15 @@
       ],
       "tier": "C",
       "exposure": {
-        "contractCount": 8,
-        "totalValueEUR": 172512.33,
+        "contractCount": 9,
+        "totalValueEUR": 188512.33,
         "ajusteDiretoCount": 6,
         "ajusteDiretoValueEUR": 140512.33,
         "distinctBuyers": 2,
         "firstYear": 2013,
         "lastYear": 2026,
-        "duringLinkCount": 2,
-        "duringLinkValueEUR": 32000,
+        "duringLinkCount": 3,
+        "duringLinkValueEUR": 48000,
         "byYear": [
           [
             2013,
@@ -162,8 +205,8 @@
           ],
           [
             2026,
-            1,
-            16000
+            2,
+            32000
           ]
         ]
       }
@@ -173,6 +216,24 @@
       "displayName": "Assembleia da República",
       "canonicalName": "Assembleia da República",
       "links": [
+        {
+          "kind": "activity",
+          "declarationId": 14260,
+          "ongoing": false,
+          "declaredRole": "Deputada",
+          "declaredStartDate": "2024-03-26T00:00:00Z",
+          "declaredEndDate": "2025-06-02T23:00:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "activity",
+          "declarationId": 14260,
+          "ongoing": false,
+          "declaredRole": "Deputada",
+          "declaredStartDate": "2022-03-28T23:00:00Z",
+          "declaredEndDate": "2024-03-26T18:03:00Z",
+          "declarationYear": 2026
+        },
         {
           "kind": "activity",
           "declarationId": 6810,
@@ -233,6 +294,6 @@
   "totals": {
     "linkedCompanies": 2,
     "companiesWithContracts": 1,
-    "totalExposureEUR": 172512.33
+    "totalExposureEUR": 188512.33
   }
 }

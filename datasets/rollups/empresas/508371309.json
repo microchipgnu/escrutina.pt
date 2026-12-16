@@ -1,19 +1,19 @@
 {
   "schemaVersion": 1,
   "nif": "508371309",
-  "canonicalName": "LEYA, S.A.",
+  "canonicalName": "Leya, S.A",
   "declaredNames": [
     "Leya Editora",
     "Leya, S.A."
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 130,
-    "supplierCount": 130,
-    "supplierTotalEUR": 2429677.7,
+    "totalContracts": 142,
+    "supplierCount": 142,
+    "supplierTotalEUR": 2731888.14,
     "buyerCount": 0,
     "buyerTotalEUR": 0
   },
@@ -30,15 +30,15 @@
       ],
       "ongoing": true,
       "exposure": {
-        "contractCount": 97,
-        "totalValueEUR": 1199675.71,
-        "ajusteDiretoCount": 87,
-        "ajusteDiretoValueEUR": 926753.08,
-        "distinctBuyers": 53,
+        "contractCount": 109,
+        "totalValueEUR": 1501886.15,
+        "ajusteDiretoCount": 95,
+        "ajusteDiretoValueEUR": 1024814.18,
+        "distinctBuyers": 62,
         "firstYear": 2012,
         "lastYear": 2026,
-        "duringLinkCount": 36,
-        "duringLinkValueEUR": 573407.75
+        "duringLinkCount": 48,
+        "duringLinkValueEUR": 875618.19
       }
     },
     {
@@ -53,15 +53,15 @@
       ],
       "ongoing": true,
       "exposure": {
-        "contractCount": 97,
-        "totalValueEUR": 1199675.71,
-        "ajusteDiretoCount": 87,
-        "ajusteDiretoValueEUR": 926753.08,
-        "distinctBuyers": 53,
+        "contractCount": 109,
+        "totalValueEUR": 1501886.15,
+        "ajusteDiretoCount": 95,
+        "ajusteDiretoValueEUR": 1024814.18,
+        "distinctBuyers": 62,
         "firstYear": 2012,
         "lastYear": 2026,
-        "duringLinkCount": 61,
-        "duringLinkValueEUR": 797931.12
+        "duringLinkCount": 73,
+        "duringLinkValueEUR": 1100141.56
       }
     }
   ],
@@ -214,8 +214,8 @@
       {
         "year": 2024,
         "supplier": {
-          "count": 10,
-          "valueEUR": 170721.55
+          "count": 9,
+          "valueEUR": 153750.55
         },
         "buyer": {
           "count": 0,
@@ -238,38 +238,48 @@
       {
         "year": 2026,
         "supplier": {
-          "count": 3,
-          "valueEUR": 41703.77
+          "count": 15,
+          "valueEUR": 343914.21
         },
         "buyer": {
           "count": 0,
           "valueEUR": 0
         },
-        "competitorCount": 0
+        "competitorCount": 6
       }
     ],
     "byProcedureType": {
       "Ajuste Direto Regime Geral": {
-        "count": 88,
-        "valueEUR": 943724.08
+        "count": 95,
+        "valueEUR": 1024814.18
       },
       "Consulta Prévia": {
-        "count": 8,
-        "valueEUR": 226077.14
+        "count": 9,
+        "valueEUR": 263423.27
       },
       "Concurso público": {
-        "count": 2,
-        "valueEUR": 46845.49
+        "count": 5,
+        "valueEUR": 213648.7
       }
     },
     "supplierTop": [
+      {
+        "id": 15719352,
+        "date": "2026-09-30",
+        "procedureType": "Concurso público",
+        "valueEUR": 104786.06,
+        "discountPct": 0.0749,
+        "otherPartyNif": "506791220",
+        "otherPartyName": "Município da Moita",
+        "object": "Aquisição de Cadernos de Atividades para os alunos do 1.º ciclo"
+      },
       {
         "id": 1359730,
         "date": "2014-12-30",
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 59605.19,
         "otherPartyNif": "510322506",
-        "otherPartyName": "Camões - Instituto da Cooperação e da Lingua, I. P.",
+        "otherPartyName": "Camões - Instituto da Cooperação e da Língua, IP",
         "object": "Aquisição de exemplares bibliograficos para constituição de bibliotecas Rede de Ensino Português no Estrangeiro."
       },
       {
@@ -301,6 +311,25 @@
         "object": "Celebração de contrato de aquisição de serviços de formação em competências digitais de acordo com a Parte II  Especificações técnicas do c"
       },
       {
+        "id": 15481888,
+        "date": "2026-08-12",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 43344,
+        "valueAmendedEUR": 47519.26,
+        "otherPartyNif": "505586401",
+        "otherPartyName": "Municipio de Porto de Mós",
+        "object": "Aquisição de Livros de Fichas - Ano letivo 2026-2027"
+      },
+      {
+        "id": 15602856,
+        "date": "2026-07-15",
+        "procedureType": "Consulta Prévia",
+        "valueEUR": 37346.13,
+        "otherPartyNif": "600086097",
+        "otherPartyName": "Agrupamento de Escolas Pinheiro e Rosa",
+        "object": "Aquisição de Cadernos de Fichas e Atividades"
+      },
+      {
         "id": 5076526,
         "date": "2018-12-28",
         "procedureType": "Consulta Prévia",
@@ -319,12 +348,32 @@
         "object": "CONSULTA PRÉVIA PARA AQUISIÇÃO DE LIVROS"
       },
       {
+        "id": 15787066,
+        "date": "2026-10-14",
+        "procedureType": "Concurso público",
+        "valueEUR": 32309.63,
+        "discountPct": 0.7315,
+        "otherPartyNif": "506804240",
+        "otherPartyName": "Município de Lagoa",
+        "object": "Aquisição de kits de material escolar para crianças e estudantes e aquisição de cadernos/livros de fichas  para alunos dos agrupamentos de e"
+      },
+      {
+        "id": 15787391,
+        "date": "2026-10-14",
+        "procedureType": "Concurso público",
+        "valueEUR": 29707.52,
+        "discountPct": 0.7532,
+        "otherPartyNif": "506804240",
+        "otherPartyName": "Município de Lagoa",
+        "object": "Aquisição de kits de material escolar para crianças e estudantes e aquisição de cadernos/livros de fichas  para alunos dos agrupamentos de e"
+      },
+      {
         "id": 1623726,
         "date": "2015-09-30",
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 25887.22,
         "otherPartyNif": "671000454",
-        "otherPartyName": "Escola Secundária Francisco Franco",
+        "otherPartyName": "Escola Secundária de Francisco Franco",
         "object": "manuais escolares"
       },
       {
@@ -397,7 +446,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 18000,
         "otherPartyNif": "500745943",
-        "otherPartyName": "Municipio de Oeiras",
+        "otherPartyName": "Município de Oeiras",
         "object": "Aquisição de serviços de edição relativo à publicação do Projeto 10 Luzes num Século Ilustrado"
       },
       {
@@ -415,7 +464,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 17266.23,
         "otherPartyNif": "506187543",
-        "otherPartyName": "Município de Palmela",
+        "otherPartyName": "MUNICÍPIO DE PALMELA",
         "object": "Aquisição de cadernos de atividades à Leya para os alunos do 1º ciclo do Ensino Básico do Agrupamento de Escolas José Maria dos Santos, ano "
       },
       {
@@ -455,15 +504,6 @@
         "object": "Aquisição de fundo documental (monográficas) para as Bibliotecas Municipais."
       },
       {
-        "id": 10474847,
-        "date": "2024-01-16",
-        "procedureType": "Ajuste Direto Regime Geral",
-        "valueEUR": 16971,
-        "otherPartyNif": "501294996",
-        "otherPartyName": "Município de Loures",
-        "object": "Aquisição de fundo documental (monográficas) para as Bibliotecas Municipais."
-      },
-      {
         "id": 11770002,
         "date": "2025-10-06",
         "procedureType": "Ajuste Direto Regime Geral",
@@ -478,7 +518,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 15600,
         "otherPartyNif": "600010180",
-        "otherPartyName": "Estado-Maior-General das Forças Armadas (EMGFA)",
+        "otherPartyName": "ESTADO-MAIOR-GENERAL DAS FORÇAS ARMADAS",
         "object": "Edição, impressão e encadernação de 5.000 exemplares do livro \"Alista-te por um dia\" - 2ª. edição."
       },
       {
@@ -527,6 +567,15 @@
         "object": "CT-25/01212 – Aquisição de manuais escolares para EPRPS para o ano letivo 2025/2026"
       },
       {
+        "id": 15872266,
+        "date": "2026-10-26",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 12735.85,
+        "otherPartyNif": "510835791",
+        "otherPartyName": "União das Freguesias de Cascais e Estoril",
+        "object": "Edição e Impressão do livro \"Histórias de Cascais\" de João Aníbal Henriques"
+      },
+      {
         "id": 561645,
         "date": "2012-09-03",
         "procedureType": "Ajuste Direto Regime Geral",
@@ -568,7 +617,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 12195,
         "otherPartyNif": "503888729",
-        "otherPartyName": "Fundação Cultursintra, FP",
+        "otherPartyName": "Fundação CulturSintra FP",
         "object": "2022-022 Aqusição de exemplares Obra \"Uma aventura na Quinta dos Enigmas\""
       },
       {
@@ -586,7 +635,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 11715.29,
         "otherPartyNif": "600079007",
-        "otherPartyName": "Agrupamento de Escolas de Santa Iria de Azoia",
+        "otherPartyName": "Agrupamento de Escolas de Sta Iria de Azóia",
         "object": "Aquisição de Manuais Escolares para os alunos beneficiários dos Auxílios Económicos no Ano Letivo 2014/2015"
       },
       {
@@ -604,7 +653,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 11316,
         "otherPartyNif": "500225680",
-        "otherPartyName": "Rádio e Televisão de Portugal, S. A.",
+        "otherPartyName": "Rádio e Televisão de Portugal, SA",
         "object": "RTP-AD98/16-AS - Aquisição de livros"
       },
       {
@@ -613,7 +662,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 11024.4,
         "otherPartyNif": "504617656",
-        "otherPartyName": "EPRM - Escola Profissional de Rio Maior, L.da, E. M.",
+        "otherPartyName": "EPRM - Escola Profissional de Rio Maior, Lda",
         "object": "Aquisição de manuais escolares para o ano letivo 2016/2017: Português e Matemática"
       },
       {
@@ -631,7 +680,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 10123.62,
         "otherPartyNif": "600079104",
-        "otherPartyName": "Agrupamento de Escolas Vale de S. Torcato",
+        "otherPartyName": "Agrupamento de Escolas do Vale de São Torcato, Guimarães",
         "object": "FORNECIMENTO DE CADERNOS DE ATIVIDADES PARA O 1º, 2º, 3º E 4º ANO DO 1º CICLO PARA O ANO LETIVO 2025/2026"
       },
       {
@@ -658,7 +707,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 9808.51,
         "otherPartyNif": "504443127",
-        "otherPartyName": "Coopetape - Cooperativa de Ensino, C. R. L.",
+        "otherPartyName": "Coopetape - Cooperativa de Ensino, CRL",
         "object": "Aquisição de manuais escolares"
       },
       {
@@ -667,7 +716,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 9805.16,
         "otherPartyNif": "504617656",
-        "otherPartyName": "EPRM - Escola Profissional de Rio Maior, L.da, E. M.",
+        "otherPartyName": "EPRM - Escola Profissional de Rio Maior, Lda",
         "object": "Proc. nº 05-AD/2021 - Aquisição de Manuais Escolares: Inglês (1ª3), (4ª6) e (7ª9), Português-Mensagens 10 e 11, Matemática A1/2/3/4/5/6/7/8/"
       },
       {
@@ -694,7 +743,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 9646.09,
         "otherPartyNif": "504617656",
-        "otherPartyName": "EPRM - Escola Profissional de Rio Maior, L.da, E. M.",
+        "otherPartyName": "EPRM - Escola Profissional de Rio Maior, Lda",
         "object": "Proc. nº 11-AD/2019 - Fornecimento de Manuais Escolares: FQ - Química, Matemática e Inglês"
       },
       {
@@ -703,7 +752,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 9359.64,
         "otherPartyNif": "501305580",
-        "otherPartyName": "Municipio da Figueira da Foz",
+        "otherPartyName": "Município da Figueira da Foz",
         "object": "Livros Escolares 1º CEB 2012/2013"
       },
       {
@@ -712,7 +761,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 9228.68,
         "otherPartyNif": "504443127",
-        "otherPartyName": "Coopetape - Cooperativa de Ensino, C. R. L.",
+        "otherPartyName": "Coopetape - Cooperativa de Ensino, CRL",
         "object": "Aquisição de manuais escolares"
       },
       {
@@ -739,7 +788,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 9154.32,
         "otherPartyNif": "505987449",
-        "otherPartyName": "Município de Figueira de Castelo Rodrigo",
+        "otherPartyName": "Municipio de Figueira de Castelo Rodrigo",
         "object": "Aquisição de Livros de Fichas de Atividades para os alunos do 1.º e 2.º CEB do Agrupamento de Escolas de Figueira de Castelo Rodrigo"
       },
       {
@@ -775,7 +824,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 8974.42,
         "otherPartyNif": "600085449",
-        "otherPartyName": "Agrupamento de Escolas Alcaides de Faria",
+        "otherPartyName": "Agrupamento de Escolas Alcaides de Faria, Barcelos",
         "object": "Aquisição de manuais escolares para os Cursos Profissionais"
       },
       {
@@ -830,8 +879,26 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 8330,
         "otherPartyNif": "671000497",
-        "otherPartyName": "Secretaria Regional de Educação",
+        "otherPartyName": "Secretaria Regional de Educação, Ciência e Tecnologia",
         "object": "Celebração de contrato de fornecimento de livros para as bibliotecas escolares de acordo com a Parte II – especificações técnicas do caderno"
+      },
+      {
+        "id": 15989970,
+        "date": "2026-11-24",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 8264.15,
+        "otherPartyNif": "506788490",
+        "otherPartyName": "Município de Alcochete",
+        "object": "AQUISIÇÃO DE LIVROS"
+      },
+      {
+        "id": 15632718,
+        "date": "2026-09-17",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 8207.55,
+        "otherPartyNif": "506579425",
+        "otherPartyName": "Município de Faro",
+        "object": "Aquisição de serviços para edição de 500 exemplares do Livro de Homenagem a António Ramos Rosa - Sol para Lá do Sol"
       },
       {
         "id": 1258940,
@@ -857,7 +924,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 7612.16,
         "otherPartyNif": "504617656",
-        "otherPartyName": "EPRM - Escola Profissional de Rio Maior, L.da, E. M.",
+        "otherPartyName": "EPRM - Escola Profissional de Rio Maior, Lda",
         "object": "Proc. nº 12-AD/2018 - Manuais escolares: Matemática e Português"
       },
       {
@@ -866,8 +933,17 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 7558.95,
         "otherPartyNif": "506187543",
-        "otherPartyName": "Camara Municipal de Palmela",
+        "otherPartyName": "MUNICÍPIO DE PALMELA",
         "object": "Aquisição de cadernos de atividades (Leya) para os alunos do 1º ciclo do ensino básico do Agrupamento José Maria dos Santos, para o ano esco"
+      },
+      {
+        "id": 15385355,
+        "date": "2026-07-21",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 7519.04,
+        "otherPartyNif": "600085589",
+        "otherPartyName": "Agrupamento de Escolas de Vendas Novas",
+        "object": "Aquisição, por ajuste direto, de um fundo documental constituído por livros, a fornecer pela entidade adjudicatária às escolas indicadas (Es"
       },
       {
         "id": 10942877,
@@ -884,7 +960,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 7472.61,
         "otherPartyNif": "504617656",
-        "otherPartyName": "EPRM - Escola Profissional de Rio Maior, L.da, E. M.",
+        "otherPartyName": "EPRM - Escola Profissional de Rio Maior, Lda",
         "object": "Proc. nº 02-AD/2020 - Aquisição de Manuais Escolares 2020/2021: Matemática; Inglês; FQ - Química"
       },
       {
@@ -893,7 +969,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 7409.83,
         "otherPartyNif": "506730573",
-        "otherPartyName": "Municipio de Vila do Bispo",
+        "otherPartyName": "Município de Vila do Bispo",
         "object": "Aquisição de manuais escolares para alunos do 1º ciclo do ensino básico do concelho de Vila do Bispo"
       },
       {
@@ -911,7 +987,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 7155.56,
         "otherPartyNif": "510322506",
-        "otherPartyName": "Camões - Instituto da Cooperação e da Lingua, I. P.",
+        "otherPartyName": "Camões - Instituto da Cooperação e da Língua, IP",
         "object": "Aquisição de material bibliográfico para a rede EPE"
       },
       {
@@ -920,7 +996,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 7124.48,
         "otherPartyNif": "506187543",
-        "otherPartyName": "Município de Palmela",
+        "otherPartyName": "MUNICÍPIO DE PALMELA",
         "object": "Aquisição cadernos atividades de Estudo do Meio, Português e Matemática do 2º Ano"
       },
       {
@@ -960,6 +1036,24 @@
         "object": "Aquisição do Livro As Razões da História - Crónicas romanceadas de uma terra nova."
       },
       {
+        "id": 15798229,
+        "date": "2026-10-15",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 6536.43,
+        "otherPartyNif": "511010362",
+        "otherPartyName": "Associação Promotora do Ensino Livre",
+        "object": "Aquisição de Manuais Escolares para o Ensino Profissional 2026-2027"
+      },
+      {
+        "id": 15918982,
+        "date": "2026-11-10",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 6483.28,
+        "otherPartyNif": "600085279",
+        "otherPartyName": "Agrupamento de Escolas Linda-a-Velha e Queijas",
+        "object": "AQUISIÇÃO DE LIVROS"
+      },
+      {
         "id": 7478000,
         "date": "2021-02-18",
         "procedureType": "Ajuste Direto Regime Geral",
@@ -974,7 +1068,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 6402.14,
         "otherPartyNif": "510322506",
-        "otherPartyName": "Camões - Instituto da Cooperação e da Lingua, I. P.",
+        "otherPartyName": "Camões - Instituto da Cooperação e da Língua, IP",
         "object": "Aquisição de exemplares bibliográficos para apetrechamento das redes dos Centros Culturais e Língua Portuguesa."
       },
       {
@@ -992,7 +1086,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 6279.84,
         "otherPartyNif": "504617656",
-        "otherPartyName": "EPRM - Escola Profissional de Rio Maior, L.da, E. M.",
+        "otherPartyName": "EPRM - Escola Profissional de Rio Maior, Lda",
         "object": "Aquisição de Manuais Escolares para o Ano Letivo 2017/18 - Matemática"
       },
       {
@@ -1010,7 +1104,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 6000,
         "otherPartyNif": "501176080",
-        "otherPartyName": "Instituto dos Vinhos do Douro e do Porto, I. P.",
+        "otherPartyName": "Instituto dos Vinhos do Douro e do Porto, IP",
         "object": "Aquisição de 600 livros \"Guia dos Vinhos do Douro, 2020\" de autoria de João Paulo Martins"
       },
       {
@@ -1041,12 +1135,21 @@
         "object": "AJUSTE DIRETO AQUISIÇÃO DE LIVROS DE FICHAS DIGITAIS (critérios materiais) - Procº 143/DAP/23 - MP/668/AD/B - 2023"
       },
       {
+        "id": 15603879,
+        "date": "2026-09-10",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 4970.8,
+        "otherPartyNif": "671001280",
+        "otherPartyName": "Conservatório - Escola das Artes da Madeira, Engenheiro Luíz Peter Clode",
+        "object": "Aquisição de manuais escolares para o ano letivo de 2026/2027, financiada pelo Fundo Social Europeu - Operação M2030-FSE+-03392200 e Operaçã"
+      },
+      {
         "id": 3676640,
         "date": "2017-08-28",
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 3934.22,
         "otherPartyNif": "504617656",
-        "otherPartyName": "EPRM - Escola Profissional de Rio Maior, L.da, E. M.",
+        "otherPartyName": "EPRM - Escola Profissional de Rio Maior, Lda",
         "object": "Aquisição de Manuais Escolares de Português"
       },
       {
@@ -1056,7 +1159,7 @@
         "valueEUR": 3245.49,
         "discountPct": 0.2539,
         "otherPartyNif": "501390642",
-        "otherPartyName": "Casa Pia de Lisboa, I. P.",
+        "otherPartyName": "Casa Pia de Lisboa, IP",
         "object": "5001/19/0000786 - Aquisição de dicionários, manuais e cadernos de atividades para 2019/2020"
       },
       {
@@ -1067,87 +1170,6 @@
         "otherPartyNif": "501132872",
         "otherPartyName": "Município de Alter do Chão",
         "object": "Aquisição de Livros para a Biblioteca Municipal"
-      },
-      {
-        "id": 1425578,
-        "date": "2015-04-08",
-        "procedureType": "Ajuste Direto Regime Geral",
-        "valueEUR": 1884.77,
-        "otherPartyNif": "501132872",
-        "otherPartyName": "Município de Alter do Chão",
-        "object": "Aquisição de Livros para a Biblioteca Municipal para a Realização da Prova Nacional de Leitura"
-      },
-      {
-        "id": 4087089,
-        "date": "2017-12-12",
-        "procedureType": "Ajuste Direto Regime Geral",
-        "valueEUR": 1505.92,
-        "otherPartyNif": "600078108",
-        "otherPartyName": "Agrupamento de Escolas da Batalha",
-        "object": "Proc.29/2017 - Material Didático (Manuais Escolares) - Aquisição de Manuais Escolares para os alunos do Ensino Profissional do Agrupamento d"
-      },
-      {
-        "id": 10930886,
-        "date": "2024-09-17",
-        "procedureType": "Consulta Prévia",
-        "valueEUR": 1460.76,
-        "otherPartyNif": "501305580",
-        "otherPartyName": "Município da Figueira da Foz",
-        "object": "CPG150 - aquisição de Caderno de Atividades / Livros do Plano Nacional de Leitura - 1º, 2.º, 3.º CEB e Ensino Secundário - Ação Social Escol"
-      },
-      {
-        "id": 940544,
-        "date": "2013-12-06",
-        "procedureType": "Ajuste Direto Regime Geral",
-        "valueEUR": 926.16,
-        "otherPartyNif": "600081591",
-        "otherPartyName": "Agrupamento Vertical de Escolas da Junqueira",
-        "object": "Fornecimento de fundo documental"
-      },
-      {
-        "id": 5189844,
-        "date": "2018-10-01",
-        "procedureType": "Ajuste Direto Regime Geral",
-        "valueEUR": 754.61,
-        "otherPartyNif": "600078132",
-        "otherPartyName": "Agrupamento de Escolas Rosa Ramalho, Barcelos",
-        "object": "Aquisição de livros para a biblioteca"
-      },
-      {
-        "id": 5165077,
-        "date": "2018-10-08",
-        "procedureType": "Ajuste Direto Regime Geral",
-        "valueEUR": 643.99,
-        "otherPartyNif": "600075559",
-        "otherPartyName": "Agrupamento de Escolas Nuno Álvares, Castelo Branco",
-        "object": "Manuais Escolares de Português para os Alunos do Ensino Profissional"
-      },
-      {
-        "id": 1141812,
-        "date": "2014-07-14",
-        "procedureType": "Ajuste Direto Regime Geral",
-        "valueEUR": 383.55,
-        "otherPartyNif": "510322506",
-        "otherPartyName": "Camões - Instituto da Cooperação e da Lingua, I. P.",
-        "object": "Aquisição de manuais escolares \"Portugal para Miúdos\" para a rede de Ensino Português no Estrangeiro - ano letivo 2014/2015."
-      },
-      {
-        "id": 2833455,
-        "date": "2016-12-23",
-        "procedureType": "Ajuste Direto Regime Geral",
-        "valueEUR": 147.63,
-        "otherPartyNif": "510322506",
-        "otherPartyName": "Camões - Instituto da Cooperação e da Lingua, I. P.",
-        "object": "Aquisição de manuais escolares para a Rede EPE em Nova Deli"
-      },
-      {
-        "id": 5194652,
-        "date": "2018-10-08",
-        "procedureType": "Ajuste Direto Regime Geral",
-        "valueEUR": 38.26,
-        "otherPartyNif": "600078132",
-        "otherPartyName": "Agrupamento de Escolas Rosa Ramalho, Barcelos",
-        "object": "Aquisição de livros para a Biblioteca Escolar"
       }
     ],
     "buyerTop": [],
@@ -1173,14 +1195,34 @@
         "object": "Fornecimento dos manuais escolares para os alunos do 1.º ciclo do ensino básico - ano letivo 2014-2015"
       },
       {
+        "id": 15656868,
+        "date": "2026-09-22",
+        "procedureType": "Concurso público",
+        "valueEUR": 141788.44,
+        "discountPct": 0.1535,
+        "otherPartyNif": "502130040",
+        "otherPartyName": "Município de Santiago do Cacém",
+        "object": "Cadernos de fichas de atividades para os alunos do 1º, 2º, 3º ciclos do Ensino Básico e do Ensino Secundário do Município, para o ano letivo"
+      },
+      {
         "id": 1527338,
         "date": "2015-08-13",
         "procedureType": "Concurso público",
         "valueEUR": 133939.25,
         "discountPct": 0.2041,
         "otherPartyNif": "502098139",
-        "otherPartyName": "MUNICÍPIO DE LOULÉ",
+        "otherPartyName": "Município de Loulé",
         "object": "CONTRATAÇÃO DA AQUISIÇÃO DE LIVROS ESCOLARES PARA O 1º CICLO DAS ESCOLAS DO CONCELHO – ANO LETIVO 2015/2016."
+      },
+      {
+        "id": 15568155,
+        "date": "2026-08-28",
+        "procedureType": "Concurso público",
+        "valueEUR": 130000,
+        "discountPct": 0,
+        "otherPartyNif": "506818837",
+        "otherPartyName": "Município de Silves",
+        "object": "Fornecimento de livros de fichas para os alunos dos 1.º e 2.º ciclos dos Agrupamentos de Escolas do concelho de Silves - Ano letivo 2026/202"
       },
       {
         "id": 1163332,
@@ -1189,8 +1231,18 @@
         "valueEUR": 60038.9,
         "discountPct": 0.1514,
         "otherPartyNif": "500051054",
-        "otherPartyName": "Câmara Municipal de Almada",
+        "otherPartyName": "Município de Almada",
         "object": "CPN02998B2014 - Aquisição de manuais e fichas escolares"
+      },
+      {
+        "id": 15615052,
+        "date": "2026-09-11",
+        "procedureType": "Concurso público",
+        "valueEUR": 58005.18,
+        "discountPct": 0.0821,
+        "otherPartyNif": "506187543",
+        "otherPartyName": "MUNICÍPIO DE PALMELA",
+        "object": "Aquisição de Cadernos de Atividades para os alunos do 1º e 2º ciclo do ensino básico, do agrupamento de escolas José Maria dos Santos - ano "
       },
       {
         "id": 1208413,
@@ -1199,7 +1251,7 @@
         "valueEUR": 56003.68,
         "discountPct": 0.5907,
         "otherPartyNif": "501390642",
-        "otherPartyName": "Casa Pia de Lisboa, I.P.",
+        "otherPartyName": "Casa Pia de Lisboa, IP",
         "object": "5001/13/0000448-Aquisição de Livros, Manuais Escolares e Dicionários para os Centros de Educação e Desenvolvimento da CPL,I.P., para o  ano "
       },
       {
@@ -1219,7 +1271,7 @@
         "valueEUR": 51991.82,
         "discountPct": 0.62,
         "otherPartyNif": "501390642",
-        "otherPartyName": "Casa Pia de Lisboa, I.P.",
+        "otherPartyName": "Casa Pia de Lisboa, IP",
         "object": "5001/13/0000448-Aquisição de Livros, Manuais Escolares e Dicionários para os Centros de Educação e Desenvolvimento da CPL,I.P., para o  ano "
       },
       {
@@ -1238,8 +1290,18 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 48518.26,
         "otherPartyNif": "506187543",
-        "otherPartyName": "Município de Palmela",
+        "otherPartyName": "MUNICÍPIO DE PALMELA",
         "object": "Aquisição de cadernos de atividades para alunos do 1º e 2º ciclo do ensino básico, do agrupamento de escolas José Maria dos Santos - 2023/20"
+      },
+      {
+        "id": 15621169,
+        "date": "2026-08-25",
+        "procedureType": "Concurso público",
+        "valueEUR": 45745.87,
+        "discountPct": 0.1901,
+        "otherPartyNif": "506656128",
+        "otherPartyName": "Município de Paredes",
+        "object": "CONCURSO PÚBLICO PARA AQUISIÇÃO DE LIVROS DE LEITURA (ANO LETIVO 2026/2027)129DAP26 MP/513/CPN/B/26"
       },
       {
         "id": 1369924,
@@ -1284,7 +1346,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 21121.66,
         "otherPartyNif": "671000454",
-        "otherPartyName": "Escola Secundária Francisco Franco",
+        "otherPartyName": "Escola Secundária de Francisco Franco",
         "object": "Aquisição de manuais escolares"
       },
       {
@@ -1298,13 +1360,23 @@
         "object": "4025019662/DA/E0001/2025-Aquisição de Manuais Escolares para Colégio Militar e Instituto Pupilos do Exército 25-26"
       },
       {
+        "id": 15786759,
+        "date": "2026-10-08",
+        "procedureType": "Concurso público",
+        "valueEUR": 20117,
+        "discountPct": 0.8328,
+        "otherPartyNif": "506804240",
+        "otherPartyName": "Município de Lagoa",
+        "object": "Aquisição de kits de material escolar para crianças e estudantes e aquisição de cadernos/livros de fichas  para alunos dos agrupamentos de e"
+      },
+      {
         "id": 1527309,
         "date": "2015-08-11",
         "procedureType": "Concurso público",
         "valueEUR": 20085.89,
         "discountPct": 0.8806,
         "otherPartyNif": "502098139",
-        "otherPartyName": "MUNICÍPIO DE LOULÉ",
+        "otherPartyName": "Município de Loulé",
         "object": "CONTRATAÇÃO DA AQUISIÇÃO DE LIVROS ESCOLARES PARA O 1º CICLO DAS ESCOLAS DO CONCELHO – ANO LETIVO 2015/2016."
       },
       {
@@ -1335,95 +1407,55 @@
         "object": "Celebração de contrato de aquisição de serviços de formação de recursos em competências digitais de acordo com a Parte II – Especificações t"
       },
       {
-        "id": 2116223,
-        "date": "2015-09-21",
-        "procedureType": "Ajuste Direto Regime Geral",
-        "valueEUR": 18144.71,
-        "otherPartyNif": "600084213",
-        "otherPartyName": "Agrupamento de Escolas António Nobre, Porto",
-        "object": "Aquisição de Manuais Escolares – Ano letivo 2015/2016"
-      },
-      {
-        "id": 1598922,
-        "date": "2015-07-31",
-        "procedureType": "Ajuste Direto Regime Geral",
-        "valueEUR": 16189.55,
-        "otherPartyNif": "672000440",
-        "otherPartyName": "Escola Secundária Jaime Moniz",
-        "object": "Aquisição de Manuais Escolares no Âmbito da Ação Social Escolar  - 2015/2016"
-      },
-      {
-        "id": 10930884,
-        "date": "2024-09-17",
-        "procedureType": "Consulta Prévia",
-        "valueEUR": 15657.74,
-        "otherPartyNif": "501305580",
-        "otherPartyName": "Município da Figueira da Foz",
-        "object": "CPG150 - aquisição de Caderno de Atividades / Livros do Plano Nacional de Leitura - 1º, 2.º, 3.º CEB e Ensino Secundário - Ação Social Escol"
-      },
-      {
-        "id": 1169795,
-        "date": "2014-08-13",
-        "procedureType": "Ajuste Direto Regime Geral",
-        "valueEUR": 14197.19,
-        "otherPartyNif": "672000440",
-        "otherPartyName": "Escola Secundária Jaime Moniz",
-        "object": "Concurso para a celebração do contrato de “Aquisição de Manuais Escolares no Âmbito da Ação Social Escolar Para o Ano Letivo de 2014/2015”, "
-      },
-      {
-        "id": 11523601,
-        "date": "2025-05-22",
+        "id": 15785802,
+        "date": "2026-10-08",
         "procedureType": "Concurso público",
-        "valueEUR": 12600,
-        "discountPct": 0.8528,
-        "otherPartyNif": "671000497",
-        "otherPartyName": "Secretaria Regional de Educação, Ciência e Tecnologia",
-        "object": "Celebração de contrato de aquisição de serviços de formação em competências digitais de acordo com a Parte II  Especificações técnicas do c"
-      },
-      {
-        "id": 11809961,
-        "date": "2025-10-08",
-        "procedureType": "Concurso público",
-        "valueEUR": 11934.2,
-        "discountPct": 0.7216,
-        "otherPartyNif": "600021610",
-        "otherPartyName": "Estado-Maior do Exército",
-        "object": "4025019662/DA/E0001/2025-Aquisição de Manuais Escolares para Colégio Militar e Instituto Pupilos do Exército 25-26"
+        "valueEUR": 18748.05,
+        "discountPct": 0.8442,
+        "otherPartyNif": "506804240",
+        "otherPartyName": "Município de Lagoa",
+        "object": "Aquisição de kits de material escolar para crianças e estudantes e aquisição de cadernos/livros de fichas  para alunos dos agrupamentos de e"
       }
     ],
     "supplierNotShown": {
-      "count": 0,
-      "valueEUR": 0
+      "count": 9,
+      "valueEUR": 7745.65
     },
     "buyerNotShown": {
       "count": 0,
       "valueEUR": 0
     },
     "amendments": {
-      "amendedContractCount": 2,
-      "amendmentDeltaEUR": 89.6
+      "amendedContractCount": 3,
+      "amendmentDeltaEUR": 4264.86
     },
     "discounts": {
-      "withAnuncioCount": 2,
-      "meanDiscountPct": 0.3723,
+      "withAnuncioCount": 5,
+      "meanDiscountPct": 0.4608,
       "histogram": [
         0,
         0,
         0,
-        0,
+        1,
         0,
         1,
-        1
+        3
       ]
     },
-    "distinctBuyers": 53,
+    "distinctBuyers": 62,
     "distinctSuppliers": 0,
     "topBuyers": [
       {
         "nif": "671000497",
-        "name": "Secretaria Regional de Educação",
+        "name": "Secretaria Regional de Educação, Ciência e Tecnologia",
         "count": 5,
         "valueEUR": 180930
+      },
+      {
+        "nif": "506791220",
+        "name": "Município da Moita",
+        "count": 1,
+        "valueEUR": 104786.06
       },
       {
         "nif": "505187531",
@@ -1433,51 +1465,45 @@
       },
       {
         "nif": "504617656",
-        "name": "EPRM - Escola Profissional de Rio Maior, L.da, E. M.",
+        "name": "EPRM - Escola Profissional de Rio Maior, Lda",
         "count": 10,
         "valueEUR": 91109.6
       },
       {
         "nif": "510322506",
-        "name": "Camões - Instituto da Cooperação e da Lingua, I. P.",
+        "name": "Camões - Instituto da Cooperação e da Língua, IP",
         "count": 5,
         "valueEUR": 73694.07
       },
       {
+        "nif": "506804240",
+        "name": "Município de Lagoa",
+        "count": 2,
+        "valueEUR": 62017.15
+      },
+      {
         "nif": "671000454",
-        "name": "Escola Secundária Francisco Franco",
+        "name": "Escola Secundária de Francisco Franco",
         "count": 2,
         "valueEUR": 49065.42
+      },
+      {
+        "nif": "505586401",
+        "name": "Municipio de Porto de Mós",
+        "count": 1,
+        "valueEUR": 43344
+      },
+      {
+        "nif": "600086097",
+        "name": "Agrupamento de Escolas Pinheiro e Rosa",
+        "count": 1,
+        "valueEUR": 37346.13
       },
       {
         "nif": "506874249",
         "name": "Município de Alcobaça",
         "count": 1,
         "valueEUR": 36560
-      },
-      {
-        "nif": "504566210",
-        "name": "ASDOURO - Associação de Desenvolvimento do Ensino e Formação Profissional do Alto Douro",
-        "count": 1,
-        "valueEUR": 35258.83
-      },
-      {
-        "nif": "501294996",
-        "name": "Município de Loures",
-        "count": 2,
-        "valueEUR": 33942
-      },
-      {
-        "nif": "500051062",
-        "name": "Município de Sintra",
-        "count": 3,
-        "valueEUR": 32802.92
-      },
-      {
-        "nif": "506780902",
-        "name": "Município do Cartaxo",
-        "count": 2,
-        "valueEUR": 32063.72
       }
     ],
     "topSuppliers": []

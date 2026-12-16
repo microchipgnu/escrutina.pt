@@ -6,7 +6,7 @@
   "offices": [
     {
       "role": "Ministra do Trabalho, Solidariedade e Segurança Social",
-      "entity": "Governo",
+      "entity": "XXV Governo Constitucional",
       "board": "Governo da República",
       "startDate": "2025-06-05T11:37:00.000Z",
       "endDate": null,
@@ -50,8 +50,8 @@
       "year": 2024
     }
   ],
-  "declarationCount": 5,
-  "mostRecentDeclarationId": 12849,
+  "declarationCount": 7,
+  "mostRecentDeclarationId": 15143,
   "parliamentary": null,
   "companies": [
     {
@@ -59,6 +59,22 @@
       "displayName": "Edições Almedina, S.A.",
       "canonicalName": "Edições Almedina, S.A.",
       "links": [
+        {
+          "kind": "activity",
+          "declarationId": 15143,
+          "ongoing": true,
+          "declaredRole": "Autora",
+          "declaredStartDate": "1993-05-01T16:05:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "activity",
+          "declarationId": 14870,
+          "ongoing": true,
+          "declaredRole": "Autora",
+          "declaredStartDate": "1993-05-01T16:05:00Z",
+          "declarationYear": 2026
+        },
         {
           "kind": "activity",
           "declarationId": 12849,
@@ -102,15 +118,15 @@
       ],
       "tier": "C",
       "exposure": {
-        "contractCount": 42,
-        "totalValueEUR": 294465.34,
-        "ajusteDiretoCount": 39,
-        "ajusteDiretoValueEUR": 237041.59,
-        "distinctBuyers": 22,
+        "contractCount": 46,
+        "totalValueEUR": 374874.64,
+        "ajusteDiretoCount": 42,
+        "ajusteDiretoValueEUR": 262940.89,
+        "distinctBuyers": 23,
         "firstYear": 2012,
-        "lastYear": 2025,
-        "duringLinkCount": 42,
-        "duringLinkValueEUR": 294465.34,
+        "lastYear": 2026,
+        "duringLinkCount": 46,
+        "duringLinkValueEUR": 374874.64,
         "byYear": [
           [
             2012,
@@ -176,6 +192,11 @@
             2025,
             3,
             23553.2
+          ],
+          [
+            2026,
+            4,
+            80409.3
           ]
         ]
       }
@@ -183,8 +204,24 @@
     {
       "nif": "500920869",
       "displayName": "Editora da Associação Académica da FDL",
-      "canonicalName": "AAFDL Editora",
+      "canonicalName": "Associação Académica da Faculdade de Direito da Universidade Lis",
       "links": [
+        {
+          "kind": "activity",
+          "declarationId": 15143,
+          "ongoing": true,
+          "declaredRole": "Autora",
+          "declaredStartDate": "2002-03-01T18:14:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "activity",
+          "declarationId": 14870,
+          "ongoing": true,
+          "declaredRole": "Autora",
+          "declaredStartDate": "2002-03-01T18:14:00Z",
+          "declarationYear": 2026
+        },
         {
           "kind": "activity",
           "declarationId": 12849,
@@ -263,6 +300,22 @@
       "links": [
         {
           "kind": "activity",
+          "declarationId": 15143,
+          "ongoing": true,
+          "declaredRole": "Professora catedrática",
+          "declaredStartDate": "1985-03-01T17:51:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "activity",
+          "declarationId": 14870,
+          "ongoing": true,
+          "declaredRole": "Professora catedrática",
+          "declaredStartDate": "1985-03-01T17:51:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "activity",
           "declarationId": 12849,
           "ongoing": true,
           "declaredRole": "Professora catedrática",
@@ -330,6 +383,40 @@
       "nif": "515158119",
       "displayName": "Palma Ramalho Lda",
       "links": [
+        {
+          "kind": "activity",
+          "declarationId": 15143,
+          "ongoing": false,
+          "declaredRole": "gerente comercial",
+          "declaredStartDate": "2018-12-01T17:59:00Z",
+          "declaredEndDate": "2024-03-31T23:00:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "shareholding",
+          "declarationId": 15143,
+          "ongoing": true,
+          "declaredSharePercent": 0.95,
+          "declaredSocialValueEUR": 475000,
+          "declarationYear": 2026
+        },
+        {
+          "kind": "activity",
+          "declarationId": 14870,
+          "ongoing": false,
+          "declaredRole": "gerente comercial",
+          "declaredStartDate": "2018-12-01T17:59:00Z",
+          "declaredEndDate": "2024-03-31T23:00:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "shareholding",
+          "declarationId": 14870,
+          "ongoing": true,
+          "declaredSharePercent": 0.95,
+          "declaredSocialValueEUR": 475000,
+          "declarationYear": 2026
+        },
         {
           "kind": "activity",
           "declarationId": 12849,
@@ -400,12 +487,36 @@
       ],
       "tier": "A",
       "exposure": null
+    },
+    {
+      "nif": "519495357",
+      "displayName": "Trevialto",
+      "links": [
+        {
+          "kind": "shareholding",
+          "declarationId": 15143,
+          "ongoing": true,
+          "declaredSharePercent": 0.8,
+          "declaredSocialValueEUR": 1600000,
+          "declarationYear": 2026
+        },
+        {
+          "kind": "shareholding",
+          "declarationId": 14870,
+          "ongoing": true,
+          "declaredSharePercent": 0.8,
+          "declaredSocialValueEUR": 1600000,
+          "declarationYear": 2026
+        }
+      ],
+      "tier": "A",
+      "exposure": null
     }
   ],
   "selfContracting": null,
   "totals": {
-    "linkedCompanies": 4,
+    "linkedCompanies": 5,
     "companiesWithContracts": 3,
-    "totalExposureEUR": 471174.62
+    "totalExposureEUR": 551583.92
   }
 }

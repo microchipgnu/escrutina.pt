@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
   "nif": "501464301",
-  "canonicalName": "Caixa Central de Crédito Agrícola Mútuo, CRL",
+  "canonicalName": "Caixa Central de Crédito Agrí­cola Mútuo, CRL",
   "declaredNames": [
     "Caixa central de crédito agrícola mútuo (grupo cooperativo)"
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 67,
-    "supplierCount": 67,
-    "supplierTotalEUR": 15475528.51,
+    "totalContracts": 69,
+    "supplierCount": 69,
+    "supplierTotalEUR": 16193528.51,
     "buyerCount": 0,
     "buyerTotalEUR": 0
   },
@@ -29,15 +29,15 @@
       ],
       "ongoing": false,
       "exposure": {
-        "contractCount": 52,
-        "totalValueEUR": 14699592.23,
-        "ajusteDiretoCount": 25,
-        "ajusteDiretoValueEUR": 1097193.55,
-        "distinctBuyers": 40,
+        "contractCount": 54,
+        "totalValueEUR": 15417592.23,
+        "ajusteDiretoCount": 26,
+        "ajusteDiretoValueEUR": 1115193.55,
+        "distinctBuyers": 42,
         "firstYear": 2012,
         "lastYear": 2026,
-        "duringLinkCount": 2,
-        "duringLinkValueEUR": 12686715.52
+        "duringLinkCount": 4,
+        "duringLinkValueEUR": 13404715.52
       }
     }
   ],
@@ -197,7 +197,7 @@
           "count": 0,
           "valueEUR": 0
         },
-        "competitorCount": 4
+        "competitorCount": 5
       },
       {
         "year": 2025,
@@ -209,13 +209,13 @@
           "count": 0,
           "valueEUR": 0
         },
-        "competitorCount": 0
+        "competitorCount": 1
       },
       {
         "year": 2026,
         "supplier": {
-          "count": 1,
-          "valueEUR": 42715.52
+          "count": 3,
+          "valueEUR": 760715.52
         },
         "buyer": {
           "count": 0,
@@ -226,12 +226,12 @@
     ],
     "byProcedureType": {
       "Concurso público": {
-        "count": 2,
-        "valueEUR": 12772878.8
+        "count": 3,
+        "valueEUR": 13472878.8
       },
       "Ajuste Direto Regime Geral": {
-        "count": 25,
-        "valueEUR": 1097193.55
+        "count": 26,
+        "valueEUR": 1115193.55
       },
       "Consulta Prévia": {
         "count": 25,
@@ -246,8 +246,18 @@
         "valueEUR": 12644000,
         "discountPct": 0,
         "otherPartyNif": "504807684",
-        "otherPartyName": "TUB - Empresa Transportes Urbanos de Braga",
+        "otherPartyName": "TUB - Transportes Urbanos de Braga, EM",
         "object": "Aquisição de serviços de financiamento verde e sustentável, configurando um empréstimo de médio e longo prazo para financiamento dos projeto"
+      },
+      {
+        "id": 16002642,
+        "date": "2026-11-25",
+        "procedureType": "Concurso público",
+        "valueEUR": 700000,
+        "discountPct": 0,
+        "otherPartyNif": "680009671",
+        "otherPartyName": "Serviços Intermunicipalizados de Águas e Resíduos dos Municípios de Loures e Odivelas",
+        "object": "Prestação de Serviços Bancários"
       },
       {
         "id": 1892361,
@@ -283,7 +293,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 69500,
         "otherPartyNif": "600006441",
-        "otherPartyName": "Direcção-Geral do Tesouro e Finanças",
+        "otherPartyName": "Entidade do Tesouro e Finanças",
         "object": "Prestação de serviços de assessoria financeira ao Estado, através da Direção-Geral do Tesouro e Finanças, para avaliação da participação do "
       },
       {
@@ -490,7 +500,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 27001.3,
         "otherPartyNif": "504505890",
-        "otherPartyName": "Petroensino- Ensino e Formação Profissional, L.da",
+        "otherPartyName": "Petroensino- Ensino e Formação Profissional, Lda",
         "object": "Locação financeira (leasing) para aquisição de 1 veículo ligeiro de passageiros nas seguintes condições:\n•\tPrazo: 48 meses\n•\tEntrada inicial"
       },
       {
@@ -625,7 +635,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 20055.6,
         "otherPartyNif": "508754496",
-        "otherPartyName": "Comunidade Intermunicipal Alto Minho - CIM Alto Minho",
+        "otherPartyName": "Comunidade Intermunicipal do Alto Minho",
         "object": "Aquisição de veículo automóvel em regime de locação financeira"
       },
       {
@@ -652,7 +662,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 19100.76,
         "otherPartyNif": "502303760",
-        "otherPartyName": "Irmandade de Santa Casa da Misericórdia de Aguiar da Beira",
+        "otherPartyName": "IRMANDADE DA SANTA CASA DA MISERICÓRDIA DE AGUIAR DA BEIRA",
         "object": "Aluguer de viatura destinada à RLIS - Rede Local de Intervenção Social de Aguiar da Beira e Trancoso do Programa POISE - Programa Operaciona"
       },
       {
@@ -671,6 +681,15 @@
         "otherPartyNif": "508565340",
         "otherPartyName": "AGA - Associação Geoparque Arouca",
         "object": "O objecto do contrato consiste numa operação de locação financeira para financiamento e aquisição de uma viatura ligeira de passageiros de 5"
+      },
+      {
+        "id": 15990567,
+        "date": "2026-09-05",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 18000,
+        "otherPartyNif": "501094768",
+        "otherPartyName": "Freguesia de Santa Catarina da Fonte do Bispo",
+        "object": "Locação financeira mobiliária"
       },
       {
         "id": 5073313,
@@ -837,6 +856,15 @@
         "object": "Aquisição de serviços de locação financeira de duas viaturas elétricas"
       },
       {
+        "id": 15745176,
+        "date": "2025-01-23",
+        "procedureType": "Consulta Prévia",
+        "valueEUR": 53300.4,
+        "otherPartyNif": "510833985",
+        "otherPartyName": "União das Freguesias de Albernoa e Trindade",
+        "object": "Aquisição de um trator com carregador frontal e braço escavador traseiro ( Locação Financeira )"
+      },
+      {
         "id": 9010065,
         "date": "2022-02-14",
         "procedureType": "Consulta Prévia",
@@ -921,6 +949,15 @@
         "object": "Procedimento de locação financeira para financiamento, pelo sistema de leasing por lotes, da aquisição de várias viaturas"
       },
       {
+        "id": 15763578,
+        "date": "2024-11-29",
+        "procedureType": "Consulta Prévia",
+        "valueEUR": 27600.83,
+        "otherPartyNif": "506871924",
+        "otherPartyName": "Freguesia de São Matias",
+        "object": "Locação Financeira para a Aquisição de uma Viatura Ligeira de Passageiros, 5 lugares incluindo condutor"
+      },
+      {
         "id": 1440746,
         "date": "2015-04-06",
         "procedureType": "Ajuste Direto Regime Geral",
@@ -943,11 +980,11 @@
       "amendmentDeltaEUR": 669.77
     },
     "discounts": {
-      "withAnuncioCount": 2,
-      "meanDiscountPct": 0.0293,
+      "withAnuncioCount": 3,
+      "meanDiscountPct": 0.0196,
       "histogram": [
         0,
-        1,
+        2,
         0,
         1,
         0,
@@ -955,14 +992,20 @@
         0
       ]
     },
-    "distinctBuyers": 40,
+    "distinctBuyers": 42,
     "distinctSuppliers": 0,
     "topBuyers": [
       {
         "nif": "504807684",
-        "name": "TUB - Empresa Transportes Urbanos de Braga",
+        "name": "TUB - Transportes Urbanos de Braga, EM",
         "count": 1,
         "valueEUR": 12644000
+      },
+      {
+        "nif": "680009671",
+        "name": "Serviços Intermunicipalizados de Águas e Resíduos dos Municípios de Loures e Odivelas",
+        "count": 1,
+        "valueEUR": 700000
       },
       {
         "nif": "506787249",
@@ -1002,7 +1045,7 @@
       },
       {
         "nif": "600006441",
-        "name": "Direcção-Geral do Tesouro e Finanças",
+        "name": "Entidade do Tesouro e Finanças",
         "count": 1,
         "valueEUR": 69500
       },
@@ -1011,12 +1054,6 @@
         "name": "Município da Sertã",
         "count": 1,
         "valueEUR": 67397.18
-      },
-      {
-        "nif": "501206051",
-        "name": "Freguesia de Alcanede",
-        "count": 2,
-        "valueEUR": 64588.21
       }
     ],
     "topSuppliers": []

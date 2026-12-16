@@ -9,14 +9,14 @@
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 30,
+    "totalContracts": 34,
     "supplierCount": 0,
     "supplierTotalEUR": 0,
-    "buyerCount": 30,
-    "buyerTotalEUR": 948273.66
+    "buyerCount": 34,
+    "buyerTotalEUR": 1283250.05
   },
   "politicians": [
     {
@@ -80,8 +80,8 @@
           "valueEUR": 0
         },
         "buyer": {
-          "count": 10,
-          "valueEUR": 262764.29
+          "count": 13,
+          "valueEUR": 462553.39
         },
         "competitorCount": 0
       }
@@ -89,6 +89,15 @@
     "byProcedureType": {},
     "supplierTop": [],
     "buyerTop": [
+      {
+        "id": 15463042,
+        "date": "2026-08-06",
+        "procedureType": "Consulta Prévia",
+        "valueEUR": 149983,
+        "otherPartyNif": "504213709",
+        "otherPartyName": "M. Couto Alves, S.A.",
+        "object": "Execução da rede de drenagem de águas residuais na Rua Principal – EM505 - Chorente"
+      },
       {
         "id": 15133733,
         "date": "2026-06-11",
@@ -162,6 +171,15 @@
         "otherPartyNif": "502154250",
         "otherPartyName": "Benjamim Araújo Lda.",
         "object": "Aquisição de Viatura"
+      },
+      {
+        "id": 15974999,
+        "date": "2026-11-19",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 33700,
+        "otherPartyNif": "517954907",
+        "otherPartyName": "Tiago Lemos Azevedo Unipessoal Lda",
+        "object": "Serviços de limpeza de bermas da União das Freguesias para o ano de 2027"
       },
       {
         "id": 13756846,
@@ -242,6 +260,15 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 19000,
         "object": "Aquisição de serviços de arquitetura"
+      },
+      {
+        "id": 15955245,
+        "date": "2026-11-18",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 16106.1,
+        "otherPartyNif": "504547763",
+        "otherPartyName": "CAFÉ PORTELA LDA.",
+        "object": "Aquisição de serviços de fornecimento de refeições para o Almoço de Natal 2026"
       },
       {
         "id": 11969491,
@@ -386,7 +413,7 @@
       "meanDiscountPct": null
     },
     "distinctBuyers": 0,
-    "distinctSuppliers": 24,
+    "distinctSuppliers": 25,
     "topBuyers": [],
     "topSuppliers": [
       {
@@ -394,6 +421,12 @@
         "name": "Habicourel, Lda.",
         "count": 3,
         "valueEUR": 206595.31
+      },
+      {
+        "nif": "504213709",
+        "name": "M. Couto Alves, S.A.",
+        "count": 1,
+        "valueEUR": 149983
       },
       {
         "nif": "510164420",
@@ -420,34 +453,28 @@
         "valueEUR": 82750
       },
       {
+        "nif": "517954907",
+        "name": "Tiago Lemos Azevedo Unipessoal Lda",
+        "count": 2,
+        "valueEUR": 66200
+      },
+      {
         "nif": "516952978",
         "name": "DANIEL FILIPE DA COSTA CARVALHO - UNIPESSOAL, LDA",
         "count": 1,
         "valueEUR": 40000
       },
       {
+        "nif": "504547763",
+        "name": "CAFÉ PORTELA LDA.",
+        "count": 3,
+        "valueEUR": 39844.1
+      },
+      {
         "nif": "502154250",
         "name": "Benjamim Araújo Lda.",
         "count": 1,
         "valueEUR": 38211.38
-      },
-      {
-        "nif": "506119734",
-        "name": "Antoterras - Terraplanagens, Unipessoal",
-        "count": 2,
-        "valueEUR": 37518
-      },
-      {
-        "nif": "517954907",
-        "name": "Tiago Lemos Azevedo Unipessoal Lda",
-        "count": 1,
-        "valueEUR": 32500
-      },
-      {
-        "nif": "505535572",
-        "name": "Manuel Silva Pereira & Filhos, Lda.",
-        "count": 1,
-        "valueEUR": 29878
       }
     ]
   }

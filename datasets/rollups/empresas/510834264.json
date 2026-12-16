@@ -8,14 +8,14 @@
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 176,
+    "totalContracts": 183,
     "supplierCount": 0,
     "supplierTotalEUR": 0,
-    "buyerCount": 176,
-    "buyerTotalEUR": 2604829.1
+    "buyerCount": 183,
+    "buyerTotalEUR": 2886676.62
   },
   "politicians": [
     {
@@ -174,8 +174,8 @@
           "valueEUR": 0
         },
         "buyer": {
-          "count": 27,
-          "valueEUR": 371125.6
+          "count": 26,
+          "valueEUR": 354075.6
         },
         "competitorCount": 0
       },
@@ -210,8 +210,8 @@
           "valueEUR": 0
         },
         "buyer": {
-          "count": 14,
-          "valueEUR": 303972.56
+          "count": 19,
+          "valueEUR": 574362.68
         },
         "competitorCount": 0
       }
@@ -219,6 +219,16 @@
     "byProcedureType": {},
     "supplierTop": [],
     "buyerTop": [
+      {
+        "id": 15509859,
+        "date": "2026-07-22",
+        "procedureType": "Concurso público",
+        "valueEUR": 199990,
+        "discountPct": 0,
+        "otherPartyNif": "501777407",
+        "otherPartyName": "Certoma Comercio Tecnico de Maquinas Lda",
+        "object": "Aquisição de Varredora Urbana Elétrica até 3.500 Kg"
+      },
       {
         "id": 14105406,
         "date": "2026-01-14",
@@ -330,6 +340,15 @@
         "otherPartyNif": "500246963",
         "otherPartyName": "REPSOL PORTUGUESA, LDA",
         "object": "Fornecimento de combustíveis rodoviários em postos de abastecimento públicos, designadamente gasolinas e gasóleo para fornecimento em postos"
+      },
+      {
+        "id": 15404019,
+        "date": "2026-07-28",
+        "procedureType": "Consulta Prévia",
+        "valueEUR": 43100,
+        "otherPartyNif": "506822044",
+        "otherPartyName": "Hidromaster - Conservação de Superfícies, Lda.",
+        "object": "Aquisição de Veículo Ligeiro de Caixa Aberta Elétrico até 3.500 Kg"
       },
       {
         "id": 9540133,
@@ -618,13 +637,13 @@
         "object": "Aprovação da adjudicação e minuta de contrato para Empreitada de Obras Publicas para remodelação de sala na sede da UFASSAV"
       },
       {
-        "id": 10430838,
-        "date": "2023-12-21",
-        "procedureType": "Ao abrigo de acordo-quadro (art.º 259.º)",
-        "valueEUR": 17050,
-        "otherPartyNif": "980245974",
-        "otherPartyName": "Endesa Energia, S.A. – Sucursal Portugal",
-        "object": "Fornecimento de eletricidade em regime de mercado livre para Portugal Continental"
+        "id": 15763343,
+        "date": "2026-10-08",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 17455,
+        "otherPartyNif": "509741940",
+        "otherPartyName": "PrediExcelência - Gestão e Manutenção de Edificios Lda",
+        "object": "AQUISIÇÃO DE SERVIÇOS DE LIMPEZA"
       },
       {
         "id": 10430838,
@@ -652,24 +671,6 @@
         "otherPartyNif": "506822044",
         "otherPartyName": "HIDROMASTER-CONSERVAÇÃO DE SUPERFICIES, LDA.",
         "object": "Aquisição de Aspirador"
-      },
-      {
-        "id": 10841613,
-        "date": "2024-07-18",
-        "procedureType": "Ajuste Direto Regime Geral",
-        "valueEUR": 16898.69,
-        "otherPartyNif": "507556690",
-        "otherPartyName": "Sports Partner - Distribuição e Fabrico de Equipamentos Desportivos, Lda",
-        "object": "Aquisição de serviços para pavimento do polidesportivo e equipamentos desportivos - Polidesportivo da Escola Básica Nº 5"
-      },
-      {
-        "id": 5645548,
-        "date": "2019-06-17",
-        "procedureType": "Ajuste Direto Regime Geral",
-        "valueEUR": 16600,
-        "otherPartyNif": "503825433",
-        "otherPartyName": "Nucafe - Produtora de Som e Imagem, Lda",
-        "object": "Aquisição de serviços de Músicos para as Festas da União das Freguesias de Alto do Seixalinho, Santo André e Verderena (UFASSAV)"
       }
     ],
     "competitorTop": [],
@@ -678,8 +679,8 @@
       "valueEUR": 0
     },
     "buyerNotShown": {
-      "count": 129,
-      "valueEUR": 926180.61
+      "count": 133,
+      "valueEUR": 969524.42
     },
     "amendments": {
       "amendedContractCount": 0,
@@ -690,9 +691,15 @@
       "meanDiscountPct": null
     },
     "distinctBuyers": 0,
-    "distinctSuppliers": 77,
+    "distinctSuppliers": 78,
     "topBuyers": [],
     "topSuppliers": [
+      {
+        "nif": "501777407",
+        "name": "Certoma - Comércio Técnico de Maquinas, Lda",
+        "count": 3,
+        "valueEUR": 231332.5
+      },
       {
         "nif": "500918880",
         "name": "FIDELIDADE LDA",
@@ -746,12 +753,6 @@
         "name": "Traço Mestre - Construções e Serralharia, Lda",
         "count": 4,
         "valueEUR": 82978
-      },
-      {
-        "nif": "509153976",
-        "name": "ESPAÇO GENIAL – CONSTRUÇÃO CIVIL E OBRAS PÚBLICAS",
-        "count": 1,
-        "valueEUR": 74998
       }
     ]
   }

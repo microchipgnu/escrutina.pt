@@ -42,15 +42,15 @@
       ],
       "tier": "C",
       "exposure": {
-        "contractCount": 20,
-        "totalValueEUR": 14207924.03,
-        "ajusteDiretoCount": 3,
-        "ajusteDiretoValueEUR": 1474500,
+        "contractCount": 25,
+        "totalValueEUR": 17719350.03,
+        "ajusteDiretoCount": 4,
+        "ajusteDiretoValueEUR": 1623000,
         "distinctBuyers": 6,
         "firstYear": 2023,
         "lastYear": 2026,
-        "duringLinkCount": 20,
-        "duringLinkValueEUR": 14207924.03,
+        "duringLinkCount": 25,
+        "duringLinkValueEUR": 17719350.03,
         "byYear": [
           [
             2023,
@@ -69,8 +69,8 @@
           ],
           [
             2026,
-            3,
-            1437810.57
+            8,
+            4949236.57
           ]
         ]
       }
@@ -115,22 +115,6 @@
       }
     },
     {
-      "nif": "501154752",
-      "displayName": "Orfeão de Seia",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 418,
-          "ongoing": true,
-          "declaredRole": "Presidente da Assembleia Geral",
-          "declaredStartDate": "2019-03-26T00:00:00Z",
-          "declarationYear": 2024
-        }
-      ],
-      "tier": "B",
-      "exposure": null
-    },
-    {
       "nif": "506676170",
       "displayName": "Município de Seia",
       "canonicalName": "Município de Seia",
@@ -145,13 +129,46 @@
         }
       ],
       "tier": "C",
+      "exposure": {
+        "contractCount": 1,
+        "totalValueEUR": 10,
+        "ajusteDiretoCount": 0,
+        "ajusteDiretoValueEUR": 0,
+        "distinctBuyers": 1,
+        "firstYear": null,
+        "lastYear": null,
+        "duringLinkCount": 0,
+        "duringLinkValueEUR": 0,
+        "byYear": [
+          [
+            2026,
+            1,
+            10
+          ]
+        ]
+      }
+    },
+    {
+      "nif": "501154752",
+      "displayName": "Orfeão de Seia",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 418,
+          "ongoing": true,
+          "declaredRole": "Presidente da Assembleia Geral",
+          "declaredStartDate": "2019-03-26T00:00:00Z",
+          "declarationYear": 2024
+        }
+      ],
+      "tier": "B",
       "exposure": null
     }
   ],
   "selfContracting": null,
   "totals": {
     "linkedCompanies": 4,
-    "companiesWithContracts": 2,
-    "totalExposureEUR": 14245724.03
+    "companiesWithContracts": 3,
+    "totalExposureEUR": 17757160.03
   }
 }

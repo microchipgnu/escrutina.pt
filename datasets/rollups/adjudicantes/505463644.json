@@ -7,13 +7,23 @@
     "buyerTotalEUR": 177808.23
   },
   "tracked": {
-    "contractCount": 3,
-    "totalValueEUR": 1769.56,
+    "contractCount": 5,
+    "totalValueEUR": 25716.48,
     "perYear": [
       [
         2014,
         1,
         70.64
+      ],
+      [
+        2019,
+        1,
+        19070.72
+      ],
+      [
+        2021,
+        1,
+        4876.2
       ],
       [
         2025,
@@ -22,6 +32,19 @@
       ]
     ],
     "companies": [
+      {
+        "nif": "503640549",
+        "name": "Caravela Companhia de Seguros SA",
+        "tier": "C",
+        "politicians": [
+          {
+            "holderId": 12223,
+            "name": "Nuno Miguel Novais Grangeon Cárcomo Lobo"
+          }
+        ],
+        "contractCount": 2,
+        "totalValueEUR": 23946.92
+      },
       {
         "nif": "500069514",
         "name": "Companhia de Seguros Allianz Portugal, S.A",
@@ -53,7 +76,7 @@
       },
       {
         "nif": "500918880",
-        "name": "Fidelidade Companhia de Seguros, S.A.",
+        "name": "Companhia de Seguros Fidelidade SA",
         "tier": "B",
         "politicians": [
           {

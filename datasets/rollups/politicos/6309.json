@@ -5,6 +5,15 @@
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-6309/declaracoes",
   "offices": [
     {
+      "role": "Membro",
+      "entity": "CDS - Partido Popular",
+      "board": "Comissão Executiva",
+      "startDate": "2026-05-16T23:00:00.000Z",
+      "endDate": null,
+      "natureTypeLabel": "ReElection",
+      "year": 2026
+    },
+    {
       "role": "Vogal da Executiva",
       "entity": "CDS - Partido Popular",
       "board": "Comissão Executiva",
@@ -23,10 +32,27 @@
       "year": 2024
     }
   ],
-  "declarationCount": 2,
-  "mostRecentDeclarationId": 4404,
+  "declarationCount": 3,
+  "mostRecentDeclarationId": 14353,
   "parliamentary": null,
   "companies": [
+    {
+      "nif": "600088154",
+      "displayName": "Governo Regional da Madeira",
+      "canonicalName": "Secretaria Regional de Economia",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 14353,
+          "ongoing": true,
+          "declaredRole": "Secretário Regional da Economia",
+          "declaredStartDate": "2025-04-14T23:00:00Z",
+          "declarationYear": 2026
+        }
+      ],
+      "tier": "C",
+      "exposure": null
+    },
     {
       "nif": "671000624",
       "displayName": "Assembleia Legislativa Madeira",
@@ -55,7 +81,7 @@
   ],
   "selfContracting": null,
   "totals": {
-    "linkedCompanies": 1,
+    "linkedCompanies": 2,
     "companiesWithContracts": 0,
     "totalExposureEUR": 0
   }

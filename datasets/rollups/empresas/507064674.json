@@ -1,11 +1,21 @@
 {
   "schemaVersion": 1,
   "nif": "507064674",
-  "canonicalName": null,
+  "canonicalName": "Freguesia de Santo Estêvão",
   "declaredNames": [
     "Junta de Freguesia de Santo Estêvão"
   ],
-  "lifetime": null,
+  "country": {
+    "name": "Portugal",
+    "code": "PRT"
+  },
+  "lifetime": {
+    "totalContracts": 4,
+    "supplierCount": 0,
+    "supplierTotalEUR": 0,
+    "buyerCount": 4,
+    "buyerTotalEUR": 45900
+  },
   "politicians": [
     {
       "holderId": 6825,
@@ -44,8 +54,8 @@
           "valueEUR": 0
         },
         "buyer": {
-          "count": 2,
-          "valueEUR": 24000
+          "count": 3,
+          "valueEUR": 33900
         },
         "competitorCount": 0
       }
@@ -73,6 +83,13 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 12000,
         "object": "Apoiar a população sénior nas deslocações a consultas, hospitais e repartições públicas."
+      },
+      {
+        "id": 15499604,
+        "date": "2026-08-01",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 9900,
+        "object": "Apoiar população Sénior com transporte a consultas médicas e a outras instituições públicas."
       }
     ],
     "competitorTop": [],

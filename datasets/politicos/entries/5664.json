@@ -2,9 +2,21 @@
   "schemaVersion": 1,
   "holderId": 5664,
   "name": "Nuno Ricardo Ribeiro de Carvalho de Azevedo Sampaio",
-  "nif": "201261294",
+  "nif": null,
   "oppositionKeys": [],
   "declarations": [
+    {
+      "declarationId": 14386,
+      "natureType": 1,
+      "natureTypeLabel": "Inicial",
+      "year": 2026,
+      "startDate": "2026-06-01T17:01:00.000Z",
+      "endDate": null,
+      "entity": "Imprensa Nacional-Casa da Moeda, S.A.",
+      "board": "Conselho de Administração",
+      "role": "Presidente",
+      "deliveryDate": "2026-07-21T19:10:09.703Z"
+    },
     {
       "declarationId": 6907,
       "natureType": 4,
@@ -42,8 +54,121 @@
       "deliveryDate": "2024-06-03T15:33:52.840Z"
     }
   ],
-  "mostRecentDeclarationId": 6907,
+  "mostRecentDeclarationId": 14386,
   "content": [
+    {
+      "declarationId": 14386,
+      "fields": [
+        {
+          "uuid": "d34723dc-dc8f-4515-abc3-eb2a16d58ed1",
+          "label": "Outro Titular",
+          "type": "Text",
+          "value": "Nuno Ricardo Ribeiro de Carvalho de Azevedo Sampaio"
+        },
+        {
+          "uuid": "b8de313d-cc0d-445d-b211-368794d7a2df",
+          "label": "Exercício de funções em regime de exclusividade",
+          "type": "RadioBtn",
+          "value": "0"
+        },
+        {
+          "uuid": "54854c64-5845-40bb-a536-8c03da55420a",
+          "label": "Sexo",
+          "type": "RadioBtn",
+          "value": "M"
+        },
+        {
+          "uuid": "a5bf96eb-8af0-4c05-bb76-a15f57f8490d",
+          "label": "Naturalidade",
+          "type": "Text",
+          "value": "Parede"
+        },
+        {
+          "uuid": "25fa81a1-70d2-4fca-8292-4717ba2e8cdb",
+          "label": "Data nascimento",
+          "type": "DatePicker",
+          "value": "1972-12-09T00:00:00"
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826211",
+          "label": "Estado Civil",
+          "type": "Multiselect",
+          "value": 2
+        },
+        {
+          "uuid": "2b75bfd8-392e-49d7-866f-1353a5e765c3",
+          "label": "Concelho",
+          "type": "Text",
+          "value": "Lourinhã"
+        }
+      ],
+      "lists": [
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 0,
+          "cells": {
+            "col1": "Consultor ",
+            "col2": "Presidência da República",
+            "col3": "Orgão de Soberania",
+            "col4": "Palácio de Belém, Lisboa",
+            "col5": "1",
+            "col6": "2025-07-01T16:05:00Z",
+            "col7": "2026-03-08T18:49:00Z",
+            "col8": "false",
+            "col9": "600000869"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 1,
+          "cells": {
+            "col1": "Professor Auxiliar ",
+            "col2": "Universidade Católica Portuguesa",
+            "col3": "Ensino Superior",
+            "col4": "Palma de Cima, Lisboa",
+            "col5": "1",
+            "col6": "2025-06-06T16:16:00Z",
+            "col7": null,
+            "col8": "false",
+            "col9": "501082522"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 2,
+          "cells": {
+            "col1": "Secretário de Estado dos Negócios Estrangeiros e Cooperação",
+            "col2": "Ministério dos Negócios Estrangeiros",
+            "col3": "Governo",
+            "col4": "Palácio das Necessidades, Lisboa",
+            "col5": "1",
+            "col6": "2024-04-05T17:57:00Z",
+            "col7": "2025-06-05T17:58:00Z",
+            "col8": null,
+            "col9": "600014576"
+          }
+        },
+        {
+          "templateUuid": "b1f8c095-fe0c-4bb3-b493-902dc0c31232",
+          "rowIndex": 0,
+          "cells": {
+            "col1": "Docência ",
+            "col2": "Universidade Catóiica Portuguesa",
+            "col3": "Ensino Superior",
+            "col4": "Lisboa",
+            "col5": "2009-08-31T23:00:00Z",
+            "col6": "501082522",
+            "col7": "2022-02-28T00:00:00Z"
+          }
+        }
+      ],
+      "hiddenByReason": {
+        "0": 231,
+        "1": 97,
+        "4": 12,
+        "5": 1
+      }
+    },
     {
       "declarationId": 6907,
       "fields": [
@@ -339,7 +464,7 @@
   "provenance": {
     "sourceId": "entidade_transparencia",
     "sourceUrl": "https://entidadetransparencia.pt/titularidades/holder-5664/declaracoes",
-    "fetchedAt": "2026-04-22T17:07:35.491Z",
+    "fetchedAt": "2026-12-16T16:07:46.547Z",
     "extractorVersion": "ept-declarations@0.2.0"
   }
 }

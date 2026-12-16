@@ -7,14 +7,14 @@
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 6,
+    "totalContracts": 7,
     "supplierCount": 0,
     "supplierTotalEUR": 0,
-    "buyerCount": 6,
-    "buyerTotalEUR": 101065.73
+    "buyerCount": 7,
+    "buyerTotalEUR": 122240.73
   },
   "politicians": [
     {
@@ -80,6 +80,18 @@
           "valueEUR": 33610.95
         },
         "competitorCount": 0
+      },
+      {
+        "year": 2026,
+        "supplier": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "buyer": {
+          "count": 1,
+          "valueEUR": 21175
+        },
+        "competitorCount": 0
       }
     ],
     "byProcedureType": {},
@@ -93,6 +105,15 @@
         "otherPartyNif": "508610230",
         "otherPartyName": "Pedra & Ponteiro, Construções, Lda.",
         "object": "Adequação dos lavadouros da freguesia a cozinha, bar e lavadouro reduzido"
+      },
+      {
+        "id": 15702619,
+        "date": "2026-09-17",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 21175,
+        "otherPartyNif": "506186911",
+        "otherPartyName": "Aziedifica - Edificações e Restauro, Lda",
+        "object": "Fornecimento e montagem de Campo de PADEL - Azinhaga"
       },
       {
         "id": 11591103,
@@ -149,6 +170,12 @@
     "topBuyers": [],
     "topSuppliers": [
       {
+        "nif": "506186911",
+        "name": "Aziedifica-edificações e restauro lda",
+        "count": 2,
+        "valueEUR": 37754.1
+      },
+      {
         "nif": "508610230",
         "name": "Pedra & Ponteiro, Construções, Lda.",
         "count": 1,
@@ -159,12 +186,6 @@
         "name": "Carlos Nobre - Construções Unipessoal, Lda.",
         "count": 1,
         "valueEUR": 17031.85
-      },
-      {
-        "nif": "506186911",
-        "name": "Aziedifica-edificações e restauro lda",
-        "count": 1,
-        "valueEUR": 16579.1
       }
     ]
   }

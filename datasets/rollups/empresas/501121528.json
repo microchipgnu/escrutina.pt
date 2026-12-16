@@ -8,14 +8,14 @@
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 2475,
-    "supplierCount": 5,
-    "supplierTotalEUR": 25700,
-    "buyerCount": 2470,
-    "buyerTotalEUR": 84935337.34
+    "totalContracts": 2562,
+    "supplierCount": 6,
+    "supplierTotalEUR": 1520518.08,
+    "buyerCount": 2556,
+    "buyerTotalEUR": 89056633.98
   },
   "politicians": [
     {
@@ -30,13 +30,13 @@
       ],
       "ongoing": false,
       "exposure": {
-        "contractCount": 5,
-        "totalValueEUR": 25700,
+        "contractCount": 6,
+        "totalValueEUR": 1520518.08,
         "ajusteDiretoCount": 5,
         "ajusteDiretoValueEUR": 25700,
-        "distinctBuyers": 1,
+        "distinctBuyers": 2,
         "firstYear": 2016,
-        "lastYear": 2018,
+        "lastYear": 2025,
         "duringLinkCount": 0,
         "duringLinkValueEUR": 0
       }
@@ -53,13 +53,13 @@
       ],
       "ongoing": false,
       "exposure": {
-        "contractCount": 5,
-        "totalValueEUR": 25700,
+        "contractCount": 6,
+        "totalValueEUR": 1520518.08,
         "ajusteDiretoCount": 5,
         "ajusteDiretoValueEUR": 25700,
-        "distinctBuyers": 1,
+        "distinctBuyers": 2,
         "firstYear": 2016,
-        "lastYear": 2018,
+        "lastYear": 2025,
         "duringLinkCount": 0,
         "duringLinkValueEUR": 0
       }
@@ -226,8 +226,8 @@
       {
         "year": 2025,
         "supplier": {
-          "count": 0,
-          "valueEUR": 0
+          "count": 1,
+          "valueEUR": 1494818.08
         },
         "buyer": {
           "count": 176,
@@ -242,13 +242,17 @@
           "valueEUR": 0
         },
         "buyer": {
-          "count": 106,
-          "valueEUR": 2310495.61
+          "count": 163,
+          "valueEUR": 5785015.31
         },
         "competitorCount": 0
       }
     ],
     "byProcedureType": {
+      "Contratação excluída II": {
+        "count": 1,
+        "valueEUR": 1494818.08
+      },
       "Ajuste Direto Regime Geral": {
         "count": 5,
         "valueEUR": 25700
@@ -256,12 +260,22 @@
     },
     "supplierTop": [
       {
+        "id": 15430350,
+        "date": "2025-12-21",
+        "procedureType": "Contratação excluída II",
+        "valueEUR": 1494818.08,
+        "valueAmendedEUR": 1494818.08,
+        "otherPartyNif": "508184509",
+        "otherPartyName": "ARTE - Agência para a Reforma Tecnológica do Estado",
+        "object": "tem por objeto o desenvolvimento de um gémeo digital da Floresta, FOREST DIGITAL TWIN, com capacidade para ser, em fase posterior, reutiliza"
+      },
+      {
         "id": 4946513,
         "date": "2018-08-20",
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 10200,
         "otherPartyNif": "501442600",
-        "otherPartyName": "Instituto do Emprego e da Formação Profissional, I. P.",
+        "otherPartyName": "Centro de Formação e Reabilitação Profissional de Alcoitão",
         "object": "C-EFPI - AJUSTE DIRETO Nº20184420354 - Aquisição de serviços de cedência temporária de instalações e serviços conexos para o desenvolvimento"
       },
       {
@@ -270,7 +284,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 6400,
         "otherPartyNif": "501442600",
-        "otherPartyName": "Instituto do Emprego e da Formação Profissional, I. P.",
+        "otherPartyName": "Centro de Formação e Reabilitação Profissional de Alcoitão",
         "object": "C-EFPI - PROCESSO Nº20154420458 - Aquisição de Serviços que incluem a Cedência Temporária de espaço formativo, água gás, energia elétrica e "
       },
       {
@@ -279,7 +293,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 5500,
         "otherPartyNif": "501442600",
-        "otherPartyName": "Instituto do Emprego e da Formação Profissional, I. P.",
+        "otherPartyName": "Centro de Formação e Reabilitação Profissional de Alcoitão",
         "object": "AJUSTE DIRETO Nº20174420181 - Aquisição de serviços de cedência temporária de instalações para o desenvolvimento das ações de formação: 8111"
       },
       {
@@ -288,7 +302,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 2000,
         "otherPartyNif": "501442600",
-        "otherPartyName": "Instituto do Emprego e da Formação Profissional, I. P.",
+        "otherPartyName": "Centro de Formação e Reabilitação Profissional de Alcoitão",
         "object": "Ajuste direto N.º20164420546 – Aquisição de Serviços de Cedência de espaço formativo para a realização das ações: 811184 Técnico/a de Restau"
       },
       {
@@ -297,7 +311,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 1600,
         "otherPartyNif": "501442600",
-        "otherPartyName": "Instituto do Emprego e da Formação Profissional, I. P.",
+        "otherPartyName": "Centro de Formação e Reabilitação Profissional de Alcoitão",
         "object": "C-EFPI - AJUSTE DIRETO Nº20174420457 - Aquisição de serviços de cedência temporária de instalações para o desenvolvimento da ação de formaçã"
       }
     ],
@@ -307,7 +321,7 @@
         "date": "2024-09-30",
         "procedureType": "Concurso público",
         "valueEUR": 7099780.77,
-        "valueAmendedEUR": 7278148.93,
+        "valueAmendedEUR": 7652119.46,
         "discountPct": 0.0593,
         "otherPartyNif": "506112209",
         "otherPartyName": "Isidovias - Investimentos Lda",
@@ -358,7 +372,7 @@
         "date": "2024-11-25",
         "procedureType": "Concurso público",
         "valueEUR": 1843509.69,
-        "valueAmendedEUR": 1971802.47,
+        "valueAmendedEUR": 2008493.45,
         "discountPct": 0.0319,
         "otherPartyNif": "506112209",
         "otherPartyName": "Isidovias - Investimentos, Lda",
@@ -373,6 +387,15 @@
         "otherPartyNif": "501436162",
         "otherPartyName": "CONTEC - Construção e Engenharia, S.A.",
         "object": "Construção da Rede de Águas Residuais da Lousã - 3ª fase"
+      },
+      {
+        "id": 15476771,
+        "date": "2026-08-10",
+        "procedureType": "Ao abrigo de acordo-quadro (art.º 259.º)",
+        "valueEUR": 1141983,
+        "otherPartyNif": "500126623",
+        "otherPartyName": "Gertal - Companhia Geral de Restaurantes e Alimentação, S.A.",
+        "object": "Contratação de serviços para fornecimento diário de refeições dos Jardins de Infância, Escolas do 1º, 2º e 3.º Ciclo e Secundária, no local "
       },
       {
         "id": 11652295,
@@ -541,7 +564,7 @@
         "date": "2025-06-26",
         "procedureType": "Concurso público",
         "valueEUR": 434365,
-        "valueAmendedEUR": 465714.66,
+        "valueAmendedEUR": 536643.12,
         "discountPct": 0.0847,
         "otherPartyNif": "508247594",
         "otherPartyName": "Sétima Geração Unipessoal, Lda.",
@@ -632,6 +655,7 @@
         "date": "2025-02-07",
         "procedureType": "Concurso público",
         "valueEUR": 340713.56,
+        "valueAmendedEUR": 340713.56,
         "discountPct": 0.5585,
         "otherPartyNif": "516669885",
         "otherPartyName": "MODULAR SYSTEMS RUDE LDA",
@@ -661,7 +685,7 @@
         "date": "2025-02-07",
         "procedureType": "Concurso público",
         "valueEUR": 328765.82,
-        "valueAmendedEUR": 338030.99,
+        "valueAmendedEUR": 385220.24,
         "discountPct": 0.5739,
         "otherPartyNif": "516669885",
         "otherPartyName": "MODULAR SYSTEMS RUDE LDA",
@@ -706,6 +730,15 @@
         "object": "Ligação Gravítica da elevatória de águas residuais do ribeiro Branco ao emissário de águas residuais da ETAR da Lousã - Póvoa - Águas do cen"
       },
       {
+        "id": 15655185,
+        "date": "2026-09-23",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 291403.1,
+        "otherPartyNif": "507609182",
+        "otherPartyName": "Mariano Ramos - Madeiras, Lda",
+        "object": "AD n.º 110/26 - Prestação de serviços de execução de Operações de Gestão Florestal OIGP 2.0 da Lousã"
+      },
+      {
         "id": 10550579,
         "date": "2024-02-08",
         "procedureType": "Ao abrigo de acordo-quadro (art.º 259.º)",
@@ -730,7 +763,7 @@
         "date": "2026-01-13",
         "procedureType": "Concurso público",
         "valueEUR": 263442.16,
-        "valueAmendedEUR": 263588.53,
+        "valueAmendedEUR": 266371.37,
         "discountPct": 0.1219,
         "otherPartyNif": "500918880",
         "otherPartyName": "Fidelidade Companhia de Seguros, S.A.",
@@ -772,26 +805,6 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 252925.67,
         "object": "Contratação de serviços para o fornecimento diário de refeições a escolas do 1.º ciclo (St.ª Rita, Casal St.º António) e Jardins de Infância"
-      },
-      {
-        "id": 11686793,
-        "date": "2025-09-03",
-        "procedureType": "Concurso público",
-        "valueEUR": 251976,
-        "discountPct": 0.0237,
-        "otherPartyNif": "513217444",
-        "otherPartyName": "ALN - ASSOCIAÇÃO LOUZAN NATAÇÃO",
-        "object": "Concurso Público 6/25 - Prestação de serviços para coordenação técnica, lecionação de aulas de natação, vigilância aquática, dinamização de "
-      },
-      {
-        "id": 698098,
-        "date": "2012-09-06",
-        "procedureType": "Concurso público",
-        "valueEUR": 251400.78,
-        "discountPct": 0.0513,
-        "otherPartyNif": "500126623",
-        "otherPartyName": "GERTAL - Comp. Geral Rest. Alimentar, S.A.",
-        "object": "Contrato de prestação de serviços de fornecimento de refeições em refeitórios escolares - Ano letivo 2012/2013"
       }
     ],
     "competitorTop": [],
@@ -800,23 +813,29 @@
       "valueEUR": 0
     },
     "buyerNotShown": {
-      "count": 1705,
-      "valueEUR": 35022128.03
+      "count": 1762,
+      "valueEUR": 37566638.41
     },
     "amendments": {
-      "amendedContractCount": 0,
+      "amendedContractCount": 1,
       "amendmentDeltaEUR": 0
     },
     "discounts": {
       "withAnuncioCount": 0,
       "meanDiscountPct": null
     },
-    "distinctBuyers": 1,
-    "distinctSuppliers": 505,
+    "distinctBuyers": 2,
+    "distinctSuppliers": 519,
     "topBuyers": [
       {
+        "nif": "508184509",
+        "name": "ARTE - Agência para a Reforma Tecnológica do Estado",
+        "count": 1,
+        "valueEUR": 1494818.08
+      },
+      {
         "nif": "501442600",
-        "name": "Instituto do Emprego e da Formação Profissional, I. P.",
+        "name": "Centro de Formação e Reabilitação Profissional de Alcoitão",
         "count": 5,
         "valueEUR": 25700
       }
@@ -825,14 +844,14 @@
       {
         "nif": "506112209",
         "name": "Isidovias - Sinalização Rodoviária, Lda.",
-        "count": 22,
-        "valueEUR": 9828605.77
+        "count": 23,
+        "valueEUR": 9855312.44
       },
       {
         "nif": "500126623",
         "name": "GERTAL - Comp. Geral Rest. Alimentar, S.A.",
-        "count": 15,
-        "valueEUR": 5398190.77
+        "count": 17,
+        "valueEUR": 6643990.41
       },
       {
         "nif": "503504564",
@@ -879,8 +898,8 @@
       {
         "nif": "500142459",
         "name": "Isidoro Correia da Silva, Lda.",
-        "count": 46,
-        "valueEUR": 1597350.4
+        "count": 47,
+        "valueEUR": 1621310.4
       }
     ]
   }

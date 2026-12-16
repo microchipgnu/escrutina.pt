@@ -7,14 +7,14 @@
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 36,
+    "totalContracts": 42,
     "supplierCount": 0,
     "supplierTotalEUR": 0,
-    "buyerCount": 36,
-    "buyerTotalEUR": 814591.58
+    "buyerCount": 42,
+    "buyerTotalEUR": 1231041.58
   },
   "politicians": [
     {
@@ -40,8 +40,8 @@
           "valueEUR": 0
         },
         "buyer": {
-          "count": 30,
-          "valueEUR": 625459.22
+          "count": 32,
+          "valueEUR": 770459.22
         },
         "competitorCount": 0
       },
@@ -52,8 +52,8 @@
           "valueEUR": 0
         },
         "buyer": {
-          "count": 9,
-          "valueEUR": 340582.36
+          "count": 10,
+          "valueEUR": 460582.36
         },
         "competitorCount": 0
       }
@@ -62,6 +62,16 @@
     "supplierTop": [],
     "buyerTop": [
       {
+        "id": 15999116,
+        "date": "2026-11-24",
+        "procedureType": "Concurso público",
+        "valueEUR": 120000,
+        "discountPct": 0,
+        "otherPartyNif": "508773911",
+        "otherPartyName": "Wide Travel - Viagens e Turismo, Lda",
+        "object": "Aquisição de serviços de agência de viagens"
+      },
+      {
         "id": 15279118,
         "date": "2026-07-09",
         "procedureType": "Ajuste Direto Regime Geral",
@@ -69,6 +79,17 @@
         "otherPartyNif": "503057703",
         "otherPartyName": "PASSEPARTOUT Viagens e Turismo Lda",
         "object": "AD/08/2026 - Aquisição de serviços de agência de viagens"
+      },
+      {
+        "id": 15774353,
+        "date": "2025-09-22",
+        "procedureType": "Concurso público",
+        "valueEUR": 75000,
+        "valueAmendedEUR": 112000,
+        "discountPct": 0,
+        "otherPartyNif": "501313915",
+        "otherPartyName": "TQ Travel Quality - Viagens e Turismo, S.A.",
+        "object": "Aquisição de serviços de agência de viagens"
       },
       {
         "id": 11259140,
@@ -114,6 +135,17 @@
         "otherPartyNif": "510213898",
         "otherPartyName": "Gomo Digital, Lda.",
         "object": "Plano de Comunicação 2025"
+      },
+      {
+        "id": 15780778,
+        "date": "2025-09-17",
+        "procedureType": "Concurso público",
+        "valueEUR": 70000,
+        "valueAmendedEUR": 105000,
+        "discountPct": 0,
+        "otherPartyNif": "503057703",
+        "otherPartyName": "Passepartout Viagens e Turismo, Lda",
+        "object": "Concurso Público Urgente - Aquisição de Serviços de Agência de Viagens"
       },
       {
         "id": 13847836,
@@ -415,14 +447,26 @@
       "meanDiscountPct": null
     },
     "distinctBuyers": 0,
-    "distinctSuppliers": 24,
+    "distinctSuppliers": 26,
     "topBuyers": [],
     "topSuppliers": [
+      {
+        "nif": "503057703",
+        "name": "Passepartout Viagens e Turismo, Lda",
+        "count": 2,
+        "valueEUR": 154000
+      },
       {
         "nif": "515609889",
         "name": "Bees - Branding, Events Exibitions Unipessoal, Lda.",
         "count": 2,
         "valueEUR": 149600
+      },
+      {
+        "nif": "508773911",
+        "name": "Wide Travel - Viagens e Turismo, Lda",
+        "count": 1,
+        "valueEUR": 120000
       },
       {
         "nif": "502832738",
@@ -431,10 +475,10 @@
         "valueEUR": 91116.35
       },
       {
-        "nif": "503057703",
-        "name": "PASSEPARTOUT Viagens e Turismo Lda",
+        "nif": "501313915",
+        "name": "TQ Travel Quality - Viagens e Turismo, S.A.",
         "count": 1,
-        "valueEUR": 84000
+        "valueEUR": 75000
       },
       {
         "nif": "518245187",
@@ -465,18 +509,6 @@
         "name": "PÚBLICO - COMUNICAÇÃO SOCIAL, SA",
         "count": 1,
         "valueEUR": 39000
-      },
-      {
-        "nif": "502167610",
-        "name": "Leaseplan Portugal, Lda.",
-        "count": 1,
-        "valueEUR": 30891.36
-      },
-      {
-        "nif": "513400494",
-        "name": "Door Travel, Lda.",
-        "count": 3,
-        "valueEUR": 29508.16
       }
     ]
   }

@@ -7,14 +7,14 @@
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 4,
+    "totalContracts": 5,
     "supplierCount": 0,
     "supplierTotalEUR": 0,
-    "buyerCount": 4,
-    "buyerTotalEUR": 1559123.89
+    "buyerCount": 5,
+    "buyerTotalEUR": 1584928.89
   },
   "politicians": [
     {
@@ -64,8 +64,8 @@
           "valueEUR": 0
         },
         "buyer": {
-          "count": 1,
-          "valueEUR": 612231.89
+          "count": 2,
+          "valueEUR": 638036.89
         },
         "competitorCount": 0
       }
@@ -89,6 +89,7 @@
         "date": "2026-02-27",
         "procedureType": "Consulta Prévia Simplificada",
         "valueEUR": 612231.89,
+        "valueAmendedEUR": 640231.89,
         "otherPartyNif": "517672383",
         "otherPartyName": "Gracinda Augusta da silva santos unipessoal lda",
         "object": "Empreitada \"Pensapassos - Fase 2\""
@@ -101,6 +102,15 @@
         "otherPartyNif": "504020587",
         "otherPartyName": "JIMO - Mobiliário de Frio, S.A.",
         "object": "Aquisição de Equipamento de Cozinha e Lavandaria destinados ao Centro de Dia e Serviço de Apoio Domicilário"
+      },
+      {
+        "id": 15357534,
+        "date": "2026-07-22",
+        "procedureType": "Consulta Prévia",
+        "valueEUR": 25805,
+        "otherPartyNif": "501054006",
+        "otherPartyName": "Vasconcelos e Freitas Lda.",
+        "object": "Aquisição de mobiliário"
       },
       {
         "id": 10688418,
@@ -130,7 +140,7 @@
       "meanDiscountPct": null
     },
     "distinctBuyers": 0,
-    "distinctSuppliers": 4,
+    "distinctSuppliers": 5,
     "topBuyers": [],
     "topSuppliers": [
       {
@@ -150,6 +160,12 @@
         "name": "JIMO - Mobiliário de Frio, S.A.",
         "count": 1,
         "valueEUR": 61972
+      },
+      {
+        "nif": "501054006",
+        "name": "Vasconcelos e Freitas Lda.",
+        "count": 1,
+        "valueEUR": 25805
       },
       {
         "nif": "514223626",

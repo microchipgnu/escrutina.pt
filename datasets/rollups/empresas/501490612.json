@@ -3,18 +3,20 @@
   "nif": "501490612",
   "canonicalName": "Centro de Estudos Judiciários",
   "declaredNames": [
+    "CEJ",
+    "CEJ, Ordem dos Advogados, entre outras",
     "Centro de Estudos Judiciários"
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 165,
+    "totalContracts": 171,
     "supplierCount": 0,
     "supplierTotalEUR": 0,
-    "buyerCount": 165,
-    "buyerTotalEUR": 11343809.1
+    "buyerCount": 171,
+    "buyerTotalEUR": 11489696.83
   },
   "politicians": [
     {
@@ -107,6 +109,20 @@
       ],
       "ongoing": false,
       "exposure": null
+    },
+    {
+      "holderId": 12375,
+      "name": "Maria Paula Bonifácio Ribeiro de Faria",
+      "tier": "B",
+      "kinds": [
+        "activity"
+      ],
+      "roles": [
+        "Conferências, formação e cursos de curta duração",
+        "Vogal dos Júris de Acesso ao CEJ"
+      ],
+      "ongoing": true,
+      "exposure": null
     }
   ],
   "activity": {
@@ -142,8 +158,8 @@
           "valueEUR": 0
         },
         "buyer": {
-          "count": 8,
-          "valueEUR": 1932764.65
+          "count": 7,
+          "valueEUR": 3304762.09
         },
         "competitorCount": 0
       },
@@ -286,8 +302,8 @@
           "valueEUR": 0
         },
         "buyer": {
-          "count": 1,
-          "valueEUR": 33200
+          "count": 6,
+          "valueEUR": 145887.73
         },
         "competitorCount": 0
       }
@@ -296,13 +312,13 @@
     "supplierTop": [],
     "buyerTop": [
       {
-        "id": 1285026,
-        "date": "2014-05-19",
+        "id": 3847780,
+        "date": "2014-04-01",
         "procedureType": "Ao abrigo de acordo-quadro (art.º 259.º)",
-        "valueEUR": 1867669.98,
-        "otherPartyNif": "980079659",
-        "otherPartyName": "Inetum España, S.A. - Sucursal em Portugal",
-        "object": "Aquisição de equipamento informático para diversos organismos do Ministério da Justiça"
+        "valueEUR": 3256794.51,
+        "otherPartyNif": "501058400",
+        "otherPartyName": "TUI Portugal - Agência de Viagens e Turismo, SA",
+        "object": "Contrato de aquisição de serviços de viagens e alojamento (AQ-VA)"
       },
       {
         "id": 7540419,
@@ -364,6 +380,7 @@
         "date": "2019-12-23",
         "procedureType": "Concurso público",
         "valueEUR": 116916.32,
+        "discountPct": 0.9936,
         "otherPartyNif": "509418627",
         "otherPartyName": "Fine Facility Services, Lda.",
         "object": "Procedimento de aquisição centralizada de serviços de limpeza para 24 meses (2020 e 2021)"
@@ -428,6 +445,15 @@
         "otherPartyNif": "509418627",
         "otherPartyName": "Fine Facility Services, Lda",
         "object": "Prestação de Serviços de Limpeza"
+      },
+      {
+        "id": 15668425,
+        "date": "2026-03-24",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 62716.05,
+        "otherPartyNif": "509418627",
+        "otherPartyName": "Fine Facility Services, Lda",
+        "object": "Aquisição de serviços de higiene e limpeza para as instalações do Centro de Estudos Judiciários (Lisboa e Coimbra), no período de 01 de abri"
       },
       {
         "id": 8448218,
@@ -617,6 +643,15 @@
         "object": "Aq. serviços de Higiene e Limpeza (Lisboa e Coimbra) para os meses de Fevereiro a Abril de 2025."
       },
       {
+        "id": 15668428,
+        "date": "2026-04-01",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 18114.18,
+        "otherPartyNif": "503257567",
+        "otherPartyName": "Strong Charon - Soluções de Segurança, S.A.",
+        "object": "aquisição de serviços de segurança e vigilância para o Núcleo do Centro de Estudos Judiciários em Vila do Conde, para o período de abril a j"
+      },
+      {
         "id": 990173,
         "date": "2014-01-01",
         "procedureType": "Ajuste Direto Regime Geral",
@@ -633,15 +668,6 @@
         "otherPartyNif": "514046066",
         "otherPartyName": "FTW - PROJECTWOOD, UNIPESSOAL, LDA",
         "object": "Aquisição de equipamentos de mobiliário de refeitório para o Bar/Refeitório do Centro de Estudos Judiciários"
-      },
-      {
-        "id": 1638623,
-        "date": "2014-12-30",
-        "procedureType": "Ao abrigo de acordo-quadro (art.º 259.º)",
-        "valueEUR": 17127.09,
-        "otherPartyNif": "501267255",
-        "otherPartyName": "CPCIS-COMPANHIA PORTUGUESA DE COMPUTADORES,INFORMATICA E SISTEMAS, S. A",
-        "object": "Aquisição de Equipamento Informático"
       },
       {
         "id": 1600870,
@@ -723,22 +749,13 @@
         "object": "Aquisição de 18 (dezoito) computadores portáteis e respetivos leitores de cartões"
       },
       {
-        "id": 2845273,
-        "date": "2016-12-13",
+        "id": 15668426,
+        "date": "2026-04-01",
         "procedureType": "Ajuste Direto Regime Geral",
-        "valueEUR": 13300,
-        "otherPartyNif": "513560491",
-        "otherPartyName": "S317 Consulting, Lda",
-        "object": "Aquisição de serviços especializados em energia"
-      },
-      {
-        "id": 6300927,
-        "date": "2019-11-26",
-        "procedureType": "Ajuste Direto Regime Geral",
-        "valueEUR": 11960,
-        "otherPartyNif": "501263888",
-        "otherPartyName": "Edições Almedina SA",
-        "object": "Aquisição de serviços de produção editorial, distribuição e promoção do Prontuário de Direito de Trabalho"
+        "valueEUR": 14121,
+        "otherPartyNif": "504654748",
+        "otherPartyName": "Beltrão Coelho, Lda",
+        "object": "Aquisição de serviços de assistência técnica para fotocopiadoras e impressoras Xerox"
       }
     ],
     "competitorTop": [],
@@ -747,8 +764,8 @@
       "valueEUR": 0
     },
     "buyerNotShown": {
-      "count": 107,
-      "valueEUR": 403816.91
+      "count": 111,
+      "valueEUR": 446813.41
     },
     "amendments": {
       "amendedContractCount": 0,
@@ -759,14 +776,14 @@
       "meanDiscountPct": null
     },
     "distinctBuyers": 0,
-    "distinctSuppliers": 65,
+    "distinctSuppliers": 66,
     "topBuyers": [],
     "topSuppliers": [
       {
-        "nif": "980079659",
-        "name": "Inetum España, S.A. - Sucursal em Portugal",
-        "count": 2,
-        "valueEUR": 1876939.98
+        "nif": "501058400",
+        "name": "TUI Portugal - Agência de Viagens e Turismo, SA",
+        "count": 1,
+        "valueEUR": 3256794.51
       },
       {
         "nif": "513698817",
@@ -775,16 +792,16 @@
         "valueEUR": 297553.63
       },
       {
+        "nif": "509418627",
+        "name": "Fine Facility Services, Lda",
+        "count": 7,
+        "valueEUR": 274893.48
+      },
+      {
         "nif": "503586579",
         "name": "Comansegur -  Segurança Privada SA",
         "count": 2,
         "valueEUR": 256703.43
-      },
-      {
-        "nif": "509418627",
-        "name": "Fine Facility Services, Lda",
-        "count": 6,
-        "valueEUR": 212177.43
       },
       {
         "nif": "508569974",

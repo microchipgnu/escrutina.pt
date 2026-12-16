@@ -7,12 +7,12 @@
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 4,
-    "supplierCount": 4,
-    "supplierTotalEUR": 16500,
+    "totalContracts": 5,
+    "supplierCount": 5,
+    "supplierTotalEUR": 21500,
     "buyerCount": 0,
     "buyerTotalEUR": 0
   },
@@ -29,15 +29,15 @@
       ],
       "ongoing": true,
       "exposure": {
-        "contractCount": 4,
-        "totalValueEUR": 16500,
-        "ajusteDiretoCount": 4,
-        "ajusteDiretoValueEUR": 16500,
+        "contractCount": 5,
+        "totalValueEUR": 21500,
+        "ajusteDiretoCount": 5,
+        "ajusteDiretoValueEUR": 21500,
         "distinctBuyers": 1,
         "firstYear": 2014,
         "lastYear": 2026,
-        "duringLinkCount": 3,
-        "duringLinkValueEUR": 15000
+        "duringLinkCount": 4,
+        "duringLinkValueEUR": 20000
       }
     }
   ],
@@ -58,8 +58,8 @@
       {
         "year": 2024,
         "supplier": {
-          "count": 2,
-          "valueEUR": 10000
+          "count": 1,
+          "valueEUR": 5000
         },
         "buyer": {
           "count": 0,
@@ -82,8 +82,8 @@
       {
         "year": 2026,
         "supplier": {
-          "count": 1,
-          "valueEUR": 5000
+          "count": 2,
+          "valueEUR": 10000
         },
         "buyer": {
           "count": 0,
@@ -99,15 +99,6 @@
       }
     },
     "supplierTop": [
-      {
-        "id": 10485830,
-        "date": "2024-01-18",
-        "procedureType": "Ajuste Direto Regime Geral",
-        "valueEUR": 5000,
-        "otherPartyNif": "600072428",
-        "otherPartyName": "Agrupamento de Escolas Dr. Ramiro Salgado, Torre de Moncorvo",
-        "object": "CP3_AERS_2024_AZEITE"
-      },
       {
         "id": 10485830,
         "date": "2024-01-18",
@@ -136,12 +127,21 @@
         "object": "AD03_AEDC_2026_AZEITE"
       },
       {
+        "id": 16007980,
+        "date": "2026-11-25",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 5000,
+        "otherPartyNif": "600072428",
+        "otherPartyName": "Agrupamento de Escolas Dr. Ramiro Salgado, Torre de Moncorvo",
+        "object": "AD01_ AERS_2027_AZEITE"
+      },
+      {
         "id": 1667418,
         "date": "2014-01-21",
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 1500,
         "otherPartyNif": "600072428",
-        "otherPartyName": "Agrupamento Vertical Escolas de Torre de Moncorvo",
+        "otherPartyName": "Agrupamento de Escolas Dr. Ramiro Salgado, Torre de Moncorvo",
         "object": "Refeitório Agrupamento"
       }
     ],
@@ -168,7 +168,7 @@
     "topBuyers": [
       {
         "nif": "600072428",
-        "name": "Agrupamento Vertical Escolas de Torre de Moncorvo",
+        "name": "Agrupamento de Escolas Dr. Ramiro Salgado, Torre de Moncorvo",
         "count": 5,
         "valueEUR": 21500
       }

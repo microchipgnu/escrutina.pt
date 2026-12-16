@@ -3,19 +3,20 @@
   "nif": "507700651",
   "canonicalName": "Penafiel Verde, EM",
   "declaredNames": [
+    "Camara  Municipal de Penafiel",
     "Penafiel Verde E.M",
     "Penafiel Verde E.M."
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 677,
-    "supplierCount": 0,
-    "supplierTotalEUR": 0,
-    "buyerCount": 677,
-    "buyerTotalEUR": 56702889.53
+    "totalContracts": 734,
+    "supplierCount": 1,
+    "supplierTotalEUR": 278301.89,
+    "buyerCount": 733,
+    "buyerTotalEUR": 65449757.15
   },
   "politicians": [
     {
@@ -29,7 +30,17 @@
         "Presidente do Conselho de Administração"
       ],
       "ongoing": true,
-      "exposure": null
+      "exposure": {
+        "contractCount": 1,
+        "totalValueEUR": 278301.89,
+        "ajusteDiretoCount": 0,
+        "ajusteDiretoValueEUR": 0,
+        "distinctBuyers": 1,
+        "firstYear": 2026,
+        "lastYear": 2026,
+        "duringLinkCount": 1,
+        "duringLinkValueEUR": 278301.89
+      }
     },
     {
       "holderId": 3614,
@@ -39,10 +50,21 @@
         "activity"
       ],
       "roles": [
-        "Presidente do Conselho de Administração"
+        "Presidente do Conselho de Administração",
+        "Vereadora CM Penafiel"
       ],
       "ongoing": true,
-      "exposure": null
+      "exposure": {
+        "contractCount": 1,
+        "totalValueEUR": 278301.89,
+        "ajusteDiretoCount": 0,
+        "ajusteDiretoValueEUR": 0,
+        "distinctBuyers": 1,
+        "firstYear": 2026,
+        "lastYear": 2026,
+        "duringLinkCount": 1,
+        "duringLinkValueEUR": 278301.89
+      }
     }
   ],
   "activity": {
@@ -218,19 +240,43 @@
       {
         "year": 2026,
         "supplier": {
-          "count": 0,
-          "valueEUR": 0
+          "count": 1,
+          "valueEUR": 278301.89
         },
         "buyer": {
-          "count": 54,
-          "valueEUR": 4101570.74
+          "count": 100,
+          "valueEUR": 11987868.33
         },
-        "competitorCount": 0
+        "competitorCount": 1
       }
     ],
-    "byProcedureType": {},
-    "supplierTop": [],
+    "byProcedureType": {
+      "Contratação excluída II": {
+        "count": 1,
+        "valueEUR": 278301.89
+      }
+    },
+    "supplierTop": [
+      {
+        "id": 15642213,
+        "date": "2026-05-07",
+        "procedureType": "Contratação excluída II",
+        "valueEUR": 278301.89,
+        "otherPartyNif": "508318262",
+        "otherPartyName": "Unidade Local de Saúde Tâmega e Sousa, E.P.E.",
+        "object": "08/CE.26.0857 PS para Abastecimento Público de Água"
+      }
+    ],
     "buyerTop": [
+      {
+        "id": 15727534,
+        "date": "2026-08-13",
+        "procedureType": "Ao abrigo de acordo-quadro (art.º 259.º)",
+        "valueEUR": 2797071.48,
+        "otherPartyNif": "503504564",
+        "otherPartyName": "EDP Comercial - Comercialização de Energia, S.A.",
+        "object": "FORNECIMENTO DE ENERGIA ELÉTRICA MÉDIA TENSÃO – MT 2026 A 2029 A QUE CORRESPONDE O LOTE 3, AO ABRIGO DO ACORDO-QUADRO DE FORNECIMENTO DE ELE"
+      },
       {
         "id": 9380613,
         "date": "2022-06-30",
@@ -270,6 +316,26 @@
         "otherPartyNif": "500007365",
         "otherPartyName": "ACÁCIO DA CARIDADE FERREIRA & IRMÃO, S.A.",
         "object": "SISTEMA DE RECOLHA E TRATAMENTO DE ÁGUAS RESIDUAIS NA BACIA DO RIO TÂMEGA - REDE DE DRENAGEM DAS FREGUESIAS DE LUZIM E VILA COVA"
+      },
+      {
+        "id": 15422083,
+        "date": "2026-07-31",
+        "procedureType": "Concurso público",
+        "valueEUR": 817217.62,
+        "discountPct": 0.1202,
+        "otherPartyNif": "514086335",
+        "otherPartyName": "LÁLLIO ENGENHARIA, S.A.",
+        "object": "EXECUÇÃO DE CONDUTA ADUTORA DE ABASTECIMENTO DE ÁGUA PENAFIEL - MARCO DE CANAVESES"
+      },
+      {
+        "id": 15778345,
+        "date": "2026-10-06",
+        "procedureType": "Concurso público",
+        "valueEUR": 755795.13,
+        "discountPct": 0.0056,
+        "otherPartyNif": "508595002",
+        "otherPartyName": "BRISAFOZ LDA.",
+        "object": "CONSTRUÇÃO DE BALNEÁRIOS E AMPLIAÇÃO DO EDIFÍCIO DA PENAFIEL VERDE E.M"
       },
       {
         "id": 329697,
@@ -472,6 +538,15 @@
         "object": "FORNECIMENTO CONTÍNUO DE MATERIAIS PARA MANUTENÇÃO E EXPANSÃO DAS REDES DE ABASTECIMENTO DE ÁGUA E DRENAGEM DE ÁGUAS RESIDUAIS – ACESSÓRIOS "
       },
       {
+        "id": 15949542,
+        "date": "2026-10-29",
+        "procedureType": "Ao abrigo de acordo-quadro (art.º 259.º)",
+        "valueEUR": 358840.9,
+        "otherPartyNif": "508306000",
+        "otherPartyName": "LUBRIFUEL COMBUSTÍVEIS E LUBRIFICANTES UNIPESSOAL, LDA.,",
+        "object": "AQUISIÇÃO DE COMBUSTÍVEL ATRAVÉS DE CARTÃO FROTA A QUE CORRESPONDE AO LOTE 1 DE AQUISIÇÃO DE COMBUSTIVEIS RODOVIÁRIOS EM POSTOS DE ABASTECIM"
+      },
+      {
         "id": 1558838,
         "date": "2015-08-24",
         "procedureType": "Concurso público",
@@ -610,6 +685,16 @@
         "object": "“EXECUÇÃO DA REDE DE DRENAGEM DE ÁGUAS RESIDUAIS EM LUGAR DE RANDE, FREGUESIA DE PENAFIEL”"
       },
       {
+        "id": 15518685,
+        "date": "2026-08-20",
+        "procedureType": "Concurso público",
+        "valueEUR": 237976,
+        "discountPct": 0.0878,
+        "otherPartyNif": "507828496",
+        "otherPartyName": "Ots-unipessoal Lda",
+        "object": "Execução de Ramais de Saneamento nas Várias Freguesias do Concelho de Penafiel 2026.1"
+      },
+      {
         "id": 11816046,
         "date": "2025-10-21",
         "procedureType": "Concurso público",
@@ -640,6 +725,16 @@
         "object": "EXECUÇÃO DE REDE DE DRENAGEM DE ÁGUAS RESIDUAIS NO LUGAR DE PORTELA DO MONTE - FREGUESIA DE PENAFIEL"
       },
       {
+        "id": 15925475,
+        "date": "2026-11-10",
+        "procedureType": "Concurso público",
+        "valueEUR": 227184,
+        "discountPct": 0.2411,
+        "otherPartyNif": "503188620",
+        "otherPartyName": "Leasys Mobility Portugal, S.A.",
+        "object": "ALUGUER OPERACIONAL DE VIATURAS"
+      },
+      {
         "id": 11777085,
         "date": "2025-09-29",
         "procedureType": "Concurso público",
@@ -668,74 +763,26 @@
         "otherPartyNif": "514362650",
         "otherPartyName": "Alfa Energia, Lda",
         "object": "AQUISIÇÃO DE FORNECIMENTO DE ENERGIA ELÉTRICA BAIXA TENSÃO NORMAL - BTN A QUE CORRESPONDE O LOTE 1 - BAIXA TENSÃO NORMAL (BTN) CELEBRADO PEL"
-      },
-      {
-        "id": 9299912,
-        "date": "2022-05-24",
-        "procedureType": "Concurso público",
-        "valueEUR": 211920,
-        "valueAmendedEUR": 211920,
-        "discountPct": 0.1477,
-        "object": "RENTING DE VIATURAS"
-      },
-      {
-        "id": 14148389,
-        "date": "2026-03-09",
-        "procedureType": "Concurso público",
-        "valueEUR": 209102.87,
-        "discountPct": 0.22,
-        "otherPartyNif": "516458370",
-        "otherPartyName": "Mérito Principal Construções Unipessoal, Lda",
-        "object": "RENOVAÇÃO DA REDE DE DISTRIBUIÇÃO DE ÁGUA NAS FREGUESIAS DE LAGARES E SEBOLIDO, CONCELHO DE PENAFIEL"
-      },
-      {
-        "id": 11543941,
-        "date": "2025-06-06",
-        "procedureType": "Setores especiais – isenção parte II",
-        "valueEUR": 208188,
-        "otherPartyNif": "508291798",
-        "otherPartyName": "Segurlight, Lda",
-        "object": "PRESTAÇÃO DE SERVIÇOS DE LEITURAS DE CONTADORES DE ÁGUA NAS VÁRIAS FREGUESIAS DE PENAFIEL E DETEÇÃO COMPLEMENTAR DE ANOMALIAS"
-      },
-      {
-        "id": 15339658,
-        "date": "2026-07-16",
-        "procedureType": "Concurso público",
-        "valueEUR": 199713.8,
-        "discountPct": 0.692,
-        "otherPartyNif": "507701348",
-        "otherPartyName": "Joaquim Coelho da Silva, S.A.",
-        "object": "EXECUÇÃO DE RAMAIS DE LIGAÇÃO DE ÁGUA NAS VÁRIAS FREGUESIAS DO CONCELHO DE PENAFIEL 2026.1"
-      },
-      {
-        "id": 7734099,
-        "date": "2021-03-08",
-        "procedureType": "Concurso público",
-        "valueEUR": 198555.6,
-        "discountPct": 0.1707,
-        "otherPartyNif": "509106307",
-        "otherPartyName": "Revicalçadas Unipessoal, Lda",
-        "object": "EXECUÇÃO DA REDE DE DRENAGEM DE ÁGUAS RESIDUAIS NO LUGAR DE SILVARES, FREGUESIA DE GUILHUFE E URRÔ"
-      },
-      {
-        "id": 11388924,
-        "date": "2024-09-11",
-        "procedureType": "Concurso público",
-        "valueEUR": 197797.12,
-        "discountPct": 0.3697,
-        "otherPartyNif": "508559871",
-        "otherPartyName": "Edilages, S.A.",
-        "object": "RENOVAÇÃO DA REDE DE ABASTECIMENTO DE ÁGUA NA RUA DE SARNADA, RANS E RUA DE ARREIGADA, MARECOS"
       }
     ],
-    "competitorTop": [],
+    "competitorTop": [
+      {
+        "id": 15642215,
+        "date": "2026-05-07",
+        "procedureType": "Contratação excluída II",
+        "valueEUR": 86792.5,
+        "otherPartyNif": "508318262",
+        "otherPartyName": "Unidade Local de Saúde Tâmega e Sousa, E.P.E.",
+        "object": "08/CE.26.0857 PS para Abastecimento Público de Água"
+      }
+    ],
     "supplierNotShown": {
       "count": 0,
       "valueEUR": 0
     },
     "buyerNotShown": {
-      "count": 581,
-      "valueEUR": 27029793.97
+      "count": 627,
+      "valueEUR": 30947283.82
     },
     "amendments": {
       "amendedContractCount": 0,
@@ -745,27 +792,34 @@
       "withAnuncioCount": 0,
       "meanDiscountPct": null
     },
-    "distinctBuyers": 0,
-    "distinctSuppliers": 219,
-    "topBuyers": [],
+    "distinctBuyers": 1,
+    "distinctSuppliers": 238,
+    "topBuyers": [
+      {
+        "nif": "508318262",
+        "name": "Unidade Local de Saúde Tâmega e Sousa, E.P.E.",
+        "count": 1,
+        "valueEUR": 278301.89
+      }
+    ],
     "topSuppliers": [
+      {
+        "nif": "503504564",
+        "name": "EDP COMERCIAL - COMERCIALIZAÇÃO DE ENERGIA, S.A.",
+        "count": 4,
+        "valueEUR": 4661309.42
+      },
       {
         "nif": "503451541",
         "name": "RESTRADAS - REVITALIZAÇÃO DE ESTRADAS DO NORTE, LDA",
-        "count": 19,
-        "valueEUR": 2376040.4
+        "count": 20,
+        "valueEUR": 2572629.06
       },
       {
         "nif": "508559871",
         "name": "EDILAGES, LDA",
         "count": 13,
         "valueEUR": 2028393.68
-      },
-      {
-        "nif": "503504564",
-        "name": "EDP COMERCIAL - COMERCIALIZAÇÃO DE ENERGIA, S.A.",
-        "count": 3,
-        "valueEUR": 1864237.94
       },
       {
         "nif": "980245974",
@@ -792,22 +846,22 @@
         "valueEUR": 1599728.8
       },
       {
+        "nif": "500173532",
+        "name": "M. DOS SANTOS & CA, S.A.",
+        "count": 15,
+        "valueEUR": 1532611.17
+      },
+      {
         "nif": "502597720",
         "name": "LOPES, AZEVEDO & FILHOS, LDA",
         "count": 10,
         "valueEUR": 1486799.98
       },
       {
-        "nif": "500173532",
-        "name": "M. DOS SANTOS & CA, S.A.",
-        "count": 14,
-        "valueEUR": 1411401.85
-      },
-      {
-        "nif": "502664886",
-        "name": "SOCIEDADE DE CONSTRUÇÕES ALBINO DE SOUSA, LDA",
-        "count": 19,
-        "valueEUR": 1411019.4
+        "nif": "509106307",
+        "name": "REVICALÇADAS, UNIPESSOAL LDA",
+        "count": 12,
+        "valueEUR": 1419670.91
       }
     ]
   }

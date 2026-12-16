@@ -1,19 +1,19 @@
 {
   "schemaVersion": 1,
   "nif": "504085840",
-  "canonicalName": "A.Logos-Assoc.para o Desenvolvimento de Assessoria e Ensaios Técnicos",
+  "canonicalName": "A.LOGOS - ASSOCIAÇÃO PARA O DESENVOLVIMENTO DE ASSESSORIA E ENSAIOS TÉCNICOS",
   "declaredNames": [
     "A-Logos",
     "A.Logos"
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 119,
-    "supplierCount": 119,
-    "supplierTotalEUR": 2703497.17,
+    "totalContracts": 123,
+    "supplierCount": 123,
+    "supplierTotalEUR": 3027419.22,
     "buyerCount": 0,
     "buyerTotalEUR": 0
   },
@@ -30,8 +30,8 @@
       ],
       "ongoing": false,
       "exposure": {
-        "contractCount": 101,
-        "totalValueEUR": 2453608.57,
+        "contractCount": 104,
+        "totalValueEUR": 2770530.62,
         "ajusteDiretoCount": 57,
         "ajusteDiretoValueEUR": 759941.94,
         "distinctBuyers": 27,
@@ -53,15 +53,15 @@
       ],
       "ongoing": true,
       "exposure": {
-        "contractCount": 101,
-        "totalValueEUR": 2453608.57,
+        "contractCount": 104,
+        "totalValueEUR": 2770530.62,
         "ajusteDiretoCount": 57,
         "ajusteDiretoValueEUR": 759941.94,
         "distinctBuyers": 27,
         "firstYear": 2012,
         "lastYear": 2026,
-        "duringLinkCount": 10,
-        "duringLinkValueEUR": 278683.52
+        "duringLinkCount": 13,
+        "duringLinkValueEUR": 595605.57
       }
     }
   ],
@@ -238,8 +238,8 @@
       {
         "year": 2026,
         "supplier": {
-          "count": 10,
-          "valueEUR": 278683.52
+          "count": 13,
+          "valueEUR": 595605.57
         },
         "buyer": {
           "count": 0,
@@ -250,16 +250,16 @@
     ],
     "byProcedureType": {
       "Concurso público": {
-        "count": 15,
-        "valueEUR": 921951.47
+        "count": 17,
+        "valueEUR": 1177528.52
+      },
+      "Consulta Prévia": {
+        "count": 25,
+        "valueEUR": 818464.66
       },
       "Ajuste Direto Regime Geral": {
         "count": 57,
         "valueEUR": 759941.94
-      },
-      "Consulta Prévia": {
-        "count": 24,
-        "valueEUR": 757119.66
       },
       "Ao abrigo de acordo-quadro (art.º 258.º)": {
         "count": 3,
@@ -272,13 +272,23 @@
     },
     "supplierTop": [
       {
+        "id": 15470725,
+        "date": "2026-07-15",
+        "procedureType": "Concurso público",
+        "valueEUR": 209000,
+        "discountPct": 0,
+        "otherPartyNif": "508345464",
+        "otherPartyName": "AR - Águas do Ribatejo, EIM, SA",
+        "object": "Monitorização da Qualidade dos Subsistemas de Abastecimento de Água da AR - Implementação do PVC SAA"
+      },
+      {
         "id": 11131989,
         "date": "2024-12-27",
         "procedureType": "Concurso público",
         "valueEUR": 97893.45,
         "discountPct": 0.1011,
         "otherPartyNif": "515545236",
-        "otherPartyName": "Tejo Ambiente - Empresa Intermunicipal de Ambiente do Médio Tejo, E. I. M., S. A.",
+        "otherPartyName": "Tejo Ambiente - Empresa Intermunicipal de Ambiente do Médio Tejo, EIM, SA",
         "object": "Aquisição de Serviços de Amostragem e Análises dos Planos de Controlo Analítico da Água de Abastecimento e da Água Residual da Tejo Ambiente"
       },
       {
@@ -288,7 +298,7 @@
         "valueEUR": 95000,
         "discountPct": 0,
         "otherPartyNif": "508345464",
-        "otherPartyName": "AR - Águas do Ribatejo, E. I. M., S. A.",
+        "otherPartyName": "AR - Águas do Ribatejo, EIM, SA",
         "object": "Controlo da Qualidade dos Subsistemas de Abastecimento de Água da AR - Implementação do PVC SAA"
       },
       {
@@ -297,7 +307,7 @@
         "procedureType": "Concurso público",
         "valueEUR": 90000,
         "otherPartyNif": "508345464",
-        "otherPartyName": "AR - Águas do Ribatejo, E. M., S. A.",
+        "otherPartyName": "AR - Águas do Ribatejo, EIM, SA",
         "object": "Controlo de Qualidade de Água para Consumo Humano"
       },
       {
@@ -307,7 +317,7 @@
         "valueEUR": 90000,
         "discountPct": 0,
         "otherPartyNif": "508345464",
-        "otherPartyName": "AR - Águas do Ribatejo, E. I. M., S. A.",
+        "otherPartyName": "AR - Águas do Ribatejo, EIM, SA",
         "object": "Controlo da Qualidade dos Subsistemas de Saneamento"
       },
       {
@@ -317,7 +327,7 @@
         "valueEUR": 90000,
         "discountPct": 0,
         "otherPartyNif": "508345464",
-        "otherPartyName": "AR - Águas do Ribatejo, E. I. M., S. A.",
+        "otherPartyName": "AR - Águas do Ribatejo, EIM, SA",
         "object": "Controlo da Qualidade dos Subsistemas de Saneamento"
       },
       {
@@ -345,7 +355,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 70000,
         "otherPartyNif": "508345464",
-        "otherPartyName": "AR - Águas do Ribatejo, E. M., S. A.",
+        "otherPartyName": "AR - Águas do Ribatejo, EIM, SA",
         "object": "Controlo Operacional de Subsistemas de Abastecimento de Água"
       },
       {
@@ -354,7 +364,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 68118.8,
         "otherPartyNif": "680017542",
-        "otherPartyName": "Serviços Municipalizados de Abrantes",
+        "otherPartyName": "Serviços Municipalizados da Câmara Municipal de Abrantes",
         "object": "Controlo Analítico de  Aguas para Consumo Humano"
       },
       {
@@ -364,7 +374,7 @@
         "valueEUR": 65000,
         "discountPct": 0,
         "otherPartyNif": "508345464",
-        "otherPartyName": "AR - Águas do Ribatejo, E. I. M., S. A.",
+        "otherPartyName": "AR - Águas do Ribatejo, EIM, SA",
         "object": "Controlo da Qualidade dos Subsistemas de Abastecimento de Água da AR - Implementação do PVC SAA"
       },
       {
@@ -384,6 +394,15 @@
         "otherPartyNif": "680017542",
         "otherPartyName": "Serviços Municipalizados da Câmara Municipal de Abrantes",
         "object": "Controlo Analítico de Águas Para Consumo Humano - 2023"
+      },
+      {
+        "id": 15806301,
+        "date": "2026-10-21",
+        "procedureType": "Consulta Prévia",
+        "valueEUR": 61345,
+        "otherPartyNif": "502661038",
+        "otherPartyName": "Município de Abrantes",
+        "object": "Aquisição de serviços de Controlo Laboratorial da Bactéria Legionella, em cumprimento do estabelecido nos Planos de Prevenção e Controlo, em"
       },
       {
         "id": 11080612,
@@ -431,7 +450,7 @@
         "valueEUR": 50000,
         "discountPct": 0,
         "otherPartyNif": "508345464",
-        "otherPartyName": "AR - Águas do Ribatejo, E. I. M., S. A.",
+        "otherPartyName": "AR - Águas do Ribatejo, EIM, SA",
         "object": "Contratação de serviços de laboratório para execução do Plano de Controlo Operacional de ETAR 2023"
       },
       {
@@ -441,7 +460,7 @@
         "valueEUR": 50000,
         "discountPct": 0,
         "otherPartyNif": "508345464",
-        "otherPartyName": "AR - Águas do Ribatejo, E. I. M., S. A.",
+        "otherPartyName": "AR - Águas do Ribatejo, EIM, SA",
         "object": "Aquisição de serviços de laboratório para execução do Plano de Controlo Operacional de ETAR 2024"
       },
       {
@@ -463,12 +482,22 @@
         "object": "Controlo Analitico de Aguas_2020"
       },
       {
+        "id": 15569098,
+        "date": "2026-09-01",
+        "procedureType": "Concurso público",
+        "valueEUR": 46577.05,
+        "discountPct": 0.004,
+        "otherPartyNif": "680017542",
+        "otherPartyName": "Serviços Municipalizados da Câmara Municipal de Abrantes",
+        "object": "Aquisição de serviços para assegurar o controlo analítico de água para consumo humano"
+      },
+      {
         "id": 5690689,
         "date": "2019-07-02",
         "procedureType": "Consulta Prévia",
         "valueEUR": 44572.5,
         "otherPartyNif": "680017542",
-        "otherPartyName": "SMA - Serviços Municipalizados de Abrantes",
+        "otherPartyName": "Serviços Municipalizados da Câmara Municipal de Abrantes",
         "object": "Controlo Analitico Agua 2019"
       },
       {
@@ -496,7 +525,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 42280.4,
         "otherPartyNif": "680017542",
-        "otherPartyName": "SMA - Serviços Municipalizados de Abrantes",
+        "otherPartyName": "Serviços Municipalizados da Câmara Municipal de Abrantes",
         "object": "Controlo Analítico de Águas Para Consumo Humano e Águas Residuais Domésticas"
       },
       {
@@ -505,7 +534,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 41238.3,
         "otherPartyNif": "680017542",
-        "otherPartyName": "SMA - Serviços Municipalizados de Abrantes",
+        "otherPartyName": "Serviços Municipalizados da Câmara Municipal de Abrantes",
         "object": "Controlo Analítico de Águas Para Consumo Humano e Águas Residuais Domésticas"
       },
       {
@@ -532,7 +561,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 33292.5,
         "otherPartyNif": "680017542",
-        "otherPartyName": "SMA - Serviços Municipalizados de Abrantes",
+        "otherPartyName": "Serviços Municipalizados da Câmara Municipal de Abrantes",
         "object": "Controlo Analítico de Águas para Consumo Humano e Águas Residuais Domésticas"
       },
       {
@@ -550,7 +579,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 30607,
         "otherPartyNif": "680017542",
-        "otherPartyName": "SMA - Serviços Municipalizados de Abrantes",
+        "otherPartyName": "Serviços Municipalizados da Câmara Municipal de Abrantes",
         "object": "Serviços de Controlo Analítico das Águas Para Consumo Humano e Águas Residuais Domésticas"
       },
       {
@@ -577,7 +606,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 25000,
         "otherPartyNif": "508345464",
-        "otherPartyName": "AR - Águas do Ribatejo, E. M., S. A.",
+        "otherPartyName": "AR - Águas do Ribatejo, EIM, SA",
         "object": "Controlo de qualidade da água para consumo humano"
       },
       {
@@ -667,7 +696,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 16608.4,
         "otherPartyNif": "504871650",
-        "otherPartyName": "Ecolezíria - Empresa Intermunicipal para o Tratamento de Resíduos Sólidos, E. I. M.",
+        "otherPartyName": "Ecolezíria - Empresa Intermunicipal para o Tratamento de Resíduos Sólidos, EIM",
         "object": "19/CPREVIA/ECO/2023 - Prestação de serviços de Monitorização Ambiental da Ecolezíria"
       },
       {
@@ -713,7 +742,7 @@
         "valueEUR": 14574.1,
         "valueAmendedEUR": 15312.5,
         "otherPartyNif": "504871650",
-        "otherPartyName": "Ecolezíria - Empresa Intermunicipal para o Tratamento de Resíduos Sólidos, E. I. M.",
+        "otherPartyName": "Ecolezíria - Empresa Intermunicipal para o Tratamento de Resíduos Sólidos, EIM",
         "object": "01/AD/ECO/2022 - Prestação de serviços de monitorização ambiental da Ecolezíria 2022-2023"
       },
       {
@@ -722,7 +751,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 13865.95,
         "otherPartyNif": "515545236",
-        "otherPartyName": "Tejo Ambiente - Empresa Intermunicipal de Ambiente do Médio Tejo, E. I. M., S. A.",
+        "otherPartyName": "Tejo Ambiente - Empresa Intermunicipal de Ambiente do Médio Tejo, EIM, SA",
         "object": "SERVIÇOS DE AMOSTRAGEM E DE ANÁLISES DOS PROGRAMAS DE CONTROLO DE QUALIDADE DA ÁGUA (PCQA) E do CONTROLO ANALÍTICO DAS ÁGUAS RESIDUAIS"
       },
       {
@@ -749,7 +778,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 11506.6,
         "otherPartyNif": "504871650",
-        "otherPartyName": "Ecolezíria - Empresa Intermunicipal para o Tratamento de Resíduos Sólidos, E. I. M.",
+        "otherPartyName": "Ecolezíria - Empresa Intermunicipal para o Tratamento de Resíduos Sólidos, EIM",
         "object": "05/AD/ECO/2020 - Prestação de serviços de Monitorização Ambiental da ECOLEZÍRIA 2020-2021"
       },
       {
@@ -794,7 +823,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 9922,
         "otherPartyNif": "506563774",
-        "otherPartyName": "Município de Golegã",
+        "otherPartyName": "Município da Golegã",
         "object": "PRESTAÇÃO DE SERVIÇOS ¿ ANÁLISES DE ABASTECIMENTO, ÁGUAS RESIDUAIS E SIMILARES"
       },
       {
@@ -803,7 +832,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 9448,
         "otherPartyNif": "504871650",
-        "otherPartyName": "Ecolezíria - Empresa Intermunicipal para o Tratamento de Resíduos Sólidos, E. I. M.",
+        "otherPartyName": "Ecolezíria - Empresa Intermunicipal para o Tratamento de Resíduos Sólidos, EIM",
         "object": "Prestação de serviços de monitorização ambiental para o Aterro Sanitário da Raposa."
       },
       {
@@ -830,7 +859,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 9079.4,
         "otherPartyNif": "506563774",
-        "otherPartyName": "Município de Golegã",
+        "otherPartyName": "Município da Golegã",
         "object": "Realização de análises de águas residuais e Similares e aguas consumo humano"
       },
       {
@@ -866,7 +895,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 8086.25,
         "otherPartyNif": "506642798",
-        "otherPartyName": "MUNICÍPIO DE VILA VELHA DE RODÃO",
+        "otherPartyName": "Município de Vila Velha de Ródão",
         "object": "Monitorização das Águas Residuais"
       },
       {
@@ -884,7 +913,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 7894.2,
         "otherPartyNif": "506642798",
-        "otherPartyName": "Câmara Municipal de Vila Velha de Ródão",
+        "otherPartyName": "Município de Vila Velha de Ródão",
         "object": "Prestação de serviços de recolha e análises para águas residuais"
       },
       {
@@ -893,7 +922,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 7766.5,
         "otherPartyNif": "506563774",
-        "otherPartyName": "Município de Golegã",
+        "otherPartyName": "Município da Golegã",
         "object": "Prestação de Serviços - Análises de Abastecimento, águas residuais e similares"
       },
       {
@@ -947,7 +976,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 6411,
         "otherPartyNif": "506642798",
-        "otherPartyName": "MUNICÍPIO DE VILA VELHA DE RODÃO",
+        "otherPartyName": "Município de Vila Velha de Ródão",
         "object": "Prestação de serviços no âmbito da Monitorização das Águas Residuais"
       },
       {
@@ -1138,7 +1167,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 1863.2,
         "otherPartyNif": "510345271",
-        "otherPartyName": "Instituto Nacional de Investigação Agrária e Veterinária, I. P.",
+        "otherPartyName": "Instituto Nacional de Investigação Agrária e Veterinária, IP",
         "object": "Análises de controlo à água do furo, do Pólo da Fonte Boa"
       },
       {
@@ -1158,33 +1187,6 @@
         "otherPartyNif": "501170162",
         "otherPartyName": "Município de Marvão",
         "object": "Controlo Analítico da Qualidade da Água e Efluentes para o Município de Marvão"
-      },
-      {
-        "id": 9880431,
-        "date": "2023-03-23",
-        "procedureType": "Ajuste Direto Regime Geral",
-        "valueEUR": 943.4,
-        "otherPartyNif": "510345271",
-        "otherPartyName": "Instituto Nacional de Investigação Agrária e Veterinária, I. P.",
-        "object": "Análises de controle à água do furo do Pólo da Fonte Boa"
-      },
-      {
-        "id": 10785997,
-        "date": "2024-06-24",
-        "procedureType": "Ajuste Direto Regime Geral",
-        "valueEUR": 943.4,
-        "otherPartyNif": "510345271",
-        "otherPartyName": "Instituto Nacional de Investigação Agrária e Veterinária, I. P.",
-        "object": "Análises de controlo à água do furo, do Pólo da Fonte Boa"
-      },
-      {
-        "id": 1143577,
-        "date": "2014-08-07",
-        "procedureType": "Ajuste Direto Regime Geral",
-        "valueEUR": 543,
-        "otherPartyNif": "506612287",
-        "otherPartyName": "Município de Nisa",
-        "object": "Realização de análises da qualidade da água e efluentes do Município de Nisa."
       }
     ],
     "buyerTop": [],
@@ -1196,7 +1198,7 @@
         "valueEUR": 280000,
         "discountPct": 0,
         "otherPartyNif": "508345464",
-        "otherPartyName": "AR - Águas do Ribatejo, E. I. M., S. A.",
+        "otherPartyName": "AR - Águas do Ribatejo, EIM, SA",
         "object": "Controlo da Qualidade dos Subsistemas de Abastecimento de Água da AR"
       },
       {
@@ -1216,7 +1218,7 @@
         "valueEUR": 85278.5,
         "discountPct": 0,
         "otherPartyNif": "508345464",
-        "otherPartyName": "AR - Águas do Ribatejo EIM",
+        "otherPartyName": "AR - Águas do Ribatejo, EIM, SA",
         "object": "Aquisição de serviços para o controlo operacional dos Subsistemas de Abastecimento de Água"
       },
       {
@@ -1236,7 +1238,7 @@
         "valueEUR": 81283,
         "discountPct": 0,
         "otherPartyNif": "508345464",
-        "otherPartyName": "AR - Águas do Ribatejo, E. M., S. A.",
+        "otherPartyName": "AR - Águas do Ribatejo, EIM, SA",
         "object": "Controlo de Qualidade da Água para Consumo Humano"
       },
       {
@@ -1246,7 +1248,7 @@
         "valueEUR": 75000,
         "discountPct": 0,
         "otherPartyNif": "508345464",
-        "otherPartyName": "AR - Águas do Ribatejo, EM, SA",
+        "otherPartyName": "AR - Águas do Ribatejo, EIM, SA",
         "object": "Controlo da Qualidade da Água para Consumo Humano"
       },
       {
@@ -1256,7 +1258,7 @@
         "valueEUR": 61436.43,
         "discountPct": 0.0198,
         "otherPartyNif": "515545236",
-        "otherPartyName": "Tejo Ambiente - Empresa Intermunicipal de Ambiente do Médio Tejo, E. I. M., S. A.",
+        "otherPartyName": "Tejo Ambiente - Empresa Intermunicipal de Ambiente do Médio Tejo, EIM, SA",
         "object": "Aquisição de Serviços de Amostragem e Análises dos Planos de Controlo Analítico da Água de Abastecimento e da Água Residual da Tejo Ambiente"
       },
       {
@@ -1266,7 +1268,7 @@
         "valueEUR": 61276.21,
         "discountPct": 0.0412,
         "otherPartyNif": "515545236",
-        "otherPartyName": "Tejo Ambiente - Empresa Intermunicipal de Ambiente do Médio Tejo, E. I. M., S. A.",
+        "otherPartyName": "Tejo Ambiente - Empresa Intermunicipal de Ambiente do Médio Tejo, EIM, SA",
         "object": "Serviços de amostragem e de análises do Plano Anual do Controlo Analítico das Estações de Tratamento de Águas Residuais, do Programa de Cont"
       },
       {
@@ -1275,7 +1277,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 51921.54,
         "otherPartyNif": "515545236",
-        "otherPartyName": "Tejo Ambiente - Empresa Intermunicipal de Ambiente do Médio Tejo EIM, S.A.",
+        "otherPartyName": "Tejo Ambiente - Empresa Intermunicipal de Ambiente do Médio Tejo, EIM, SA",
         "object": "SERVIÇOS DE AMOSTRAGEM E DE ANÁLISES DO PLANO ANUAL DO CONTROLO ANALÍTICO DAS ESTAÇÕES DE TRATAMENTO DE ÁGUAS RESIDUAIS (ETAR), DO PROGRAMA "
       },
       {
@@ -1285,7 +1287,7 @@
         "valueEUR": 51877,
         "discountPct": 0.299,
         "otherPartyNif": "515515507",
-        "otherPartyName": "APIN - Empresa Intermunicipal de Ambiente do Pinhal Interior, E. I. M., S. A.",
+        "otherPartyName": "APIN - Empresa Intermunicipal de Ambiente do Pinhal Interior, EIM, SA",
         "object": "Prestação de Serviços para o Controlo Analítico da Qualidade da Água para Consumo Humano – PCQA2021"
       },
       {
@@ -1294,7 +1296,7 @@
         "procedureType": "Concurso público",
         "valueEUR": 38921.6,
         "otherPartyNif": "505309947",
-        "otherPartyName": "Águas do Norte Alentejano, S.A.",
+        "otherPartyName": "Águas do Norte Alentejano, SA",
         "object": "Contrato de Prestação de Serviços Laboratoriais para Controlo da Qualidade das Águas Residuais Rejeitadas no Meio Receptor"
       },
       {
@@ -1303,7 +1305,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 33798.6,
         "otherPartyNif": "503166936",
-        "otherPartyName": "AMCAL - Associação de Municípios do Alentejo Central\n506346773 - Gesamb - Gestão Ambiental e de Resíduos, EIM.",
+        "otherPartyName": "GESAMB - Gestão Ambiental e de Resíduos, EIM",
         "object": "Prestação de serviços de recolha e análise de amostras com vista ao cumprimento do plano de monitorização anual da AMCAL e GESAMB por um per"
       },
       {
@@ -1312,7 +1314,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 30929.5,
         "otherPartyNif": "515545236",
-        "otherPartyName": "Tejo Ambiente - Empresa Intermunicipal de Ambiente do Médio Tejo, E. I. M., S. A.",
+        "otherPartyName": "Tejo Ambiente - Empresa Intermunicipal de Ambiente do Médio Tejo, EIM, SA",
         "object": "SERVIÇOS DE AMOSTRAGEM E DE ANÁLISES DOS PROGRAMAS DE CONTROLO DE QUALIDADE DA ÁGUA (PCQA) E DO PROGRAMA DE CONTROLO OPERACIONAL (PCO) DA TE"
       },
       {
@@ -1321,7 +1323,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 29283,
         "otherPartyNif": "505309947",
-        "otherPartyName": "Águas do Norte Alentejano, S.A.",
+        "otherPartyName": "Águas do Norte Alentejano, SA",
         "object": "Contrato de Prestação de Serviços para realização das análises de PCO e PCQA do Sistema Apartadura e Sistemas Autonomos da Póvoa"
       },
       {
@@ -1375,7 +1377,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 14673.87,
         "otherPartyNif": "508282322",
-        "otherPartyName": "ICOVI - Infraestruturas e Concessões da Covilhã, E. E. M.",
+        "otherPartyName": "ICOVI - Infraestruturas e Concessões da Covilhã, EM",
         "object": "O objeto do procedimento consiste na aquisição de serviços para controlo analítico da qualidade da água no concelho da Covilhã no ano de 202"
       },
       {
@@ -1384,7 +1386,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 14618.36,
         "otherPartyNif": "508282322",
-        "otherPartyName": "ICOVI - Infraestruturas e Concessões da Covilhã, E. E. M.",
+        "otherPartyName": "ICOVI - Infraestruturas e Concessões da Covilhã, EM",
         "object": "Aquisição de serviços para controlo analítico da qualidade da água no concelho da Covilhã no ano de 2021, nomeadamente ao nível do cumprimen"
       },
       {
@@ -1402,7 +1404,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 11950.8,
         "otherPartyNif": "515545236",
-        "otherPartyName": "Tejo Ambiente - Empresa Intermunicipal de Ambiente do Médio Tejo, E. I. M., S. A.",
+        "otherPartyName": "Tejo Ambiente - Empresa Intermunicipal de Ambiente do Médio Tejo, EIM, SA",
         "object": "SERVIÇO DE ANÁLISE REFERENTE AO PLANO ANUAL DO CONTROLO ANALÍTICO DAS ESTAÇÕES DE TRATAMENTO DE ÁGUAS RESIDUAIS (ETAR) NOS MUNICÍPIOS DE MAÇ"
       },
       {
@@ -1411,7 +1413,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 8800,
         "otherPartyNif": "680021892",
-        "otherPartyName": "Serviços Municipalizados de Água e Saneamento da Câmara Municipal Vila Franca de Xira",
+        "otherPartyName": "Serviços Municipalizados de Água e Saneamento de Vila Franca de Xira",
         "object": "Realização de Análises Laboratoriais a Águas do Concelho de Vila Franca de Xira, para o Ano 2024"
       },
       {
@@ -1425,8 +1427,8 @@
       }
     ],
     "supplierNotShown": {
-      "count": 1,
-      "valueEUR": 0
+      "count": 4,
+      "valueEUR": 2429.8
     },
     "buyerNotShown": {
       "count": 0,
@@ -1437,11 +1439,11 @@
       "amendmentDeltaEUR": 1453.4
     },
     "discounts": {
-      "withAnuncioCount": 13,
-      "meanDiscountPct": 0.1659,
+      "withAnuncioCount": 15,
+      "meanDiscountPct": 0.144,
       "histogram": [
         0,
-        8,
+        10,
         0,
         0,
         2,
@@ -1454,21 +1456,21 @@
     "topBuyers": [
       {
         "nif": "508345464",
-        "name": "AR - Águas do Ribatejo, E. M., S. A.",
-        "count": 11,
-        "valueEUR": 768656.32
+        "name": "AR - Águas do Ribatejo, EIM, SA",
+        "count": 12,
+        "valueEUR": 977656.32
       },
       {
         "nif": "680017542",
         "name": "Serviços Municipalizados da Câmara Municipal de Abrantes",
-        "count": 14,
-        "valueEUR": 618827.68
+        "count": 15,
+        "valueEUR": 665404.73
       },
       {
         "nif": "502661038",
         "name": "Município de Abrantes",
-        "count": 9,
-        "valueEUR": 239935.73
+        "count": 10,
+        "valueEUR": 301280.73
       },
       {
         "nif": "506814343",
@@ -1478,7 +1480,7 @@
       },
       {
         "nif": "515545236",
-        "name": "Tejo Ambiente - Empresa Intermunicipal de Ambiente do Médio Tejo, E. I. M., S. A.",
+        "name": "Tejo Ambiente - Empresa Intermunicipal de Ambiente do Médio Tejo, EIM, SA",
         "count": 2,
         "valueEUR": 111759.4
       },
@@ -1490,7 +1492,7 @@
       },
       {
         "nif": "504871650",
-        "name": "Ecolezíria - Empresa Intermunicipal para o Tratamento de Resíduos Sólidos, E. I. M.",
+        "name": "Ecolezíria - Empresa Intermunicipal para o Tratamento de Resíduos Sólidos, EIM",
         "count": 5,
         "valueEUR": 72111.9
       },
@@ -1508,7 +1510,7 @@
       },
       {
         "nif": "506642798",
-        "name": "MUNICÍPIO DE VILA VELHA DE RODÃO",
+        "name": "Município de Vila Velha de Ródão",
         "count": 6,
         "valueEUR": 44793.85
       }

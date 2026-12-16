@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
   "nif": "500923957",
-  "canonicalName": "CRIPS Centro de Recuperação Infantil de Ponte de Sor",
+  "canonicalName": "CRIPS – Centro de Reabilitação e Inclusão de Ponte de Sor",
   "declaredNames": [
     "CRIPS"
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 34,
-    "supplierCount": 0,
-    "supplierTotalEUR": 0,
+    "totalContracts": 35,
+    "supplierCount": 1,
+    "supplierTotalEUR": 65000,
     "buyerCount": 34,
     "buyerTotalEUR": 1119322.47
   },
@@ -28,7 +28,17 @@
         "Presidente Conselho Fiscal"
       ],
       "ongoing": false,
-      "exposure": null
+      "exposure": {
+        "contractCount": 1,
+        "totalValueEUR": 65000,
+        "ajusteDiretoCount": 0,
+        "ajusteDiretoValueEUR": 0,
+        "distinctBuyers": 1,
+        "firstYear": 2026,
+        "lastYear": 2026,
+        "duringLinkCount": 0,
+        "duringLinkValueEUR": 0
+      }
     }
   ],
   "activity": {
@@ -120,8 +130,8 @@
       {
         "year": 2026,
         "supplier": {
-          "count": 0,
-          "valueEUR": 0
+          "count": 1,
+          "valueEUR": 65000
         },
         "buyer": {
           "count": 1,
@@ -130,8 +140,23 @@
         "competitorCount": 0
       }
     ],
-    "byProcedureType": {},
-    "supplierTop": [],
+    "byProcedureType": {
+      "Consulta Prévia": {
+        "count": 1,
+        "valueEUR": 65000
+      }
+    },
+    "supplierTop": [
+      {
+        "id": 15674505,
+        "date": "2026-09-24",
+        "procedureType": "Consulta Prévia",
+        "valueEUR": 65000,
+        "otherPartyNif": "509020690",
+        "otherPartyName": "Comunidade Intermunicipal do Alto Alentejo",
+        "object": "Aquisição de Serviços no âmbito do Plano Intermunicipal de Promoção do Sucesso Escolar do Alto Alentejo – “Alter Aprende+ | Atividade 1”."
+      }
+    ],
     "buyerTop": [
       {
         "id": 14541497,
@@ -396,9 +421,16 @@
       "withAnuncioCount": 0,
       "meanDiscountPct": null
     },
-    "distinctBuyers": 0,
+    "distinctBuyers": 1,
     "distinctSuppliers": 22,
-    "topBuyers": [],
+    "topBuyers": [
+      {
+        "nif": "509020690",
+        "name": "Comunidade Intermunicipal do Alto Alentejo",
+        "count": 1,
+        "valueEUR": 65000
+      }
+    ],
     "topSuppliers": [
       {
         "nif": "514521503",

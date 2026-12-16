@@ -7,12 +7,12 @@
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 10,
-    "supplierCount": 10,
-    "supplierTotalEUR": 61833.45,
+    "totalContracts": 17,
+    "supplierCount": 17,
+    "supplierTotalEUR": 141946.97,
     "buyerCount": 0,
     "buyerTotalEUR": 0
   },
@@ -29,15 +29,15 @@
       ],
       "ongoing": true,
       "exposure": {
-        "contractCount": 14,
-        "totalValueEUR": 90205.85,
+        "contractCount": 17,
+        "totalValueEUR": 141946.97,
         "ajusteDiretoCount": 0,
         "ajusteDiretoValueEUR": 0,
         "distinctBuyers": 2,
         "firstYear": 2024,
-        "lastYear": 2025,
-        "duringLinkCount": 0,
-        "duringLinkValueEUR": 0
+        "lastYear": 2026,
+        "duringLinkCount": 1,
+        "duringLinkValueEUR": 5812.94
       }
     }
   ],
@@ -66,15 +66,45 @@
           "valueEUR": 0
         },
         "competitorCount": 31
+      },
+      {
+        "year": 2026,
+        "supplier": {
+          "count": 3,
+          "valueEUR": 51741.12
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
       }
     ],
     "byProcedureType": {
       "Contratação excluída II": {
-        "count": 14,
-        "valueEUR": 90205.85
+        "count": 17,
+        "valueEUR": 141946.97
       }
     },
     "supplierTop": [
+      {
+        "id": 15890452,
+        "date": "2026-01-29",
+        "procedureType": "Contratação excluída II",
+        "valueEUR": 25573.91,
+        "otherPartyNif": "514993871",
+        "otherPartyName": "Unidade Local de Saúde do Oeste, EPE",
+        "object": "Transporte de doentes em Ambulância de Janeiro a Junho - Primários"
+      },
+      {
+        "id": 15893609,
+        "date": "2026-01-29",
+        "procedureType": "Contratação excluída II",
+        "valueEUR": 20354.27,
+        "otherPartyNif": "514993871",
+        "otherPartyName": "Unidade Local de Saúde do Oeste, EPE",
+        "object": "Transporte de doentes em Ambulância de Janeiro a Junho - Primários"
+      },
       {
         "id": 15283145,
         "date": "2025-01-30",
@@ -108,7 +138,7 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 6810.77,
         "otherPartyNif": "508481287",
-        "otherPartyName": "Unidade Local de Saúde de Santa Maria, EPE",
+        "otherPartyName": "Unidade Local de Saúde de Santa Maria, E. P. E.",
         "object": "Prestação de serviços de transporte em ambulância"
       },
       {
@@ -135,7 +165,7 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 6144.36,
         "otherPartyNif": "514993871",
-        "otherPartyName": "Unidade Local de Saúde do Oeste, E. P. E.",
+        "otherPartyName": "Unidade Local de Saúde do Oeste, EPE",
         "object": "Transporte de doentes em ambulância no mês de Março"
       },
       {
@@ -148,12 +178,21 @@
         "object": "Transporte de doentes em ambulância no mês de Agosto"
       },
       {
+        "id": 15904244,
+        "date": "2026-10-29",
+        "procedureType": "Contratação excluída II",
+        "valueEUR": 5812.94,
+        "otherPartyNif": "514993871",
+        "otherPartyName": "Unidade Local de Saúde do Oeste, EPE",
+        "object": "Transporte de doentes em ambulância no mes de Setembro"
+      },
+      {
         "id": 13221882,
         "date": "2025-07-18",
         "procedureType": "Contratação excluída II",
         "valueEUR": 5629.74,
         "otherPartyNif": "514993871",
-        "otherPartyName": "Unidade Local de Saúde do Oeste, E.P.E.",
+        "otherPartyName": "Unidade Local de Saúde do Oeste, EPE",
         "object": "Transporte de doentes em ambulâncias no mês de Maio"
       },
       {
@@ -210,7 +249,7 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 109771.13,
         "otherPartyNif": "508481287",
-        "otherPartyName": "Unidade Local de Saúde de Santa Maria, EPE",
+        "otherPartyName": "Unidade Local de Saúde de Santa Maria, E. P. E.",
         "object": "Prestação de serviços de transporte em ambulância"
       },
       {
@@ -219,7 +258,7 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 70398.52,
         "otherPartyNif": "508481287",
-        "otherPartyName": "Unidade Local de Saúde de Santa Maria, EPE",
+        "otherPartyName": "Unidade Local de Saúde de Santa Maria, E. P. E.",
         "object": "Prestação de serviços de transporte em ambulância"
       },
       {
@@ -228,7 +267,7 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 52612.22,
         "otherPartyNif": "508481287",
-        "otherPartyName": "Unidade Local de Saúde de Santa Maria, EPE",
+        "otherPartyName": "Unidade Local de Saúde de Santa Maria, E. P. E.",
         "object": "Prestação de serviços de transporte em ambulância"
       },
       {
@@ -237,7 +276,7 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 51681.95,
         "otherPartyNif": "508481287",
-        "otherPartyName": "Unidade Local de Saúde de Santa Maria, EPE",
+        "otherPartyName": "Unidade Local de Saúde de Santa Maria, E. P. E.",
         "object": "Prestação de serviços de transporte em ambulância"
       },
       {
@@ -246,7 +285,7 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 41372.85,
         "otherPartyNif": "508481287",
-        "otherPartyName": "Unidade Local de Saúde de Santa Maria, EPE",
+        "otherPartyName": "Unidade Local de Saúde de Santa Maria, E. P. E.",
         "object": "Prestação de serviços de transporte em ambulância"
       },
       {
@@ -255,7 +294,7 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 29271.76,
         "otherPartyNif": "508481287",
-        "otherPartyName": "Unidade Local de Saúde de Santa Maria, EPE",
+        "otherPartyName": "Unidade Local de Saúde de Santa Maria, E. P. E.",
         "object": "Prestação de serviços de transporte em ambulância"
       },
       {
@@ -264,7 +303,7 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 24337.81,
         "otherPartyNif": "508481287",
-        "otherPartyName": "Unidade Local de Saúde de Santa Maria, EPE",
+        "otherPartyName": "Unidade Local de Saúde de Santa Maria, E. P. E.",
         "object": "Prestação de serviços de transporte em ambulância"
       },
       {
@@ -273,7 +312,7 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 17506.4,
         "otherPartyNif": "508481287",
-        "otherPartyName": "Unidade Local de Saúde de Santa Maria, EPE",
+        "otherPartyName": "Unidade Local de Saúde de Santa Maria, E. P. E.",
         "object": "Prestação de serviços de transporte em ambulância"
       },
       {
@@ -282,7 +321,7 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 16712.54,
         "otherPartyNif": "508481287",
-        "otherPartyName": "Unidade Local de Saúde de Santa Maria, EPE",
+        "otherPartyName": "Unidade Local de Saúde de Santa Maria, E. P. E.",
         "object": "Prestação de serviços de transporte em ambulância"
       },
       {
@@ -291,7 +330,7 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 13454.37,
         "otherPartyNif": "508481287",
-        "otherPartyName": "Unidade Local de Saúde de Santa Maria, EPE",
+        "otherPartyName": "Unidade Local de Saúde de Santa Maria, E. P. E.",
         "object": "Prestação de serviços de transporte em ambulância"
       },
       {
@@ -300,7 +339,7 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 11555.25,
         "otherPartyNif": "508481287",
-        "otherPartyName": "Unidade Local de Saúde de Santa Maria, EPE",
+        "otherPartyName": "Unidade Local de Saúde de Santa Maria, E. P. E.",
         "object": "Prestação de serviços de transporte em ambulância"
       },
       {
@@ -309,7 +348,7 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 10830.94,
         "otherPartyNif": "508481287",
-        "otherPartyName": "Unidade Local de Saúde de Santa Maria, EPE",
+        "otherPartyName": "Unidade Local de Saúde de Santa Maria, E. P. E.",
         "object": "Prestação de serviços de transporte em ambulância"
       },
       {
@@ -318,7 +357,7 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 10491.75,
         "otherPartyNif": "508481287",
-        "otherPartyName": "Unidade Local de Saúde de Santa Maria, EPE",
+        "otherPartyName": "Unidade Local de Saúde de Santa Maria, E. P. E.",
         "object": "Prestação de serviços de transporte em ambulância"
       },
       {
@@ -327,7 +366,7 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 10272.11,
         "otherPartyNif": "508481287",
-        "otherPartyName": "Unidade Local de Saúde de Santa Maria, EPE",
+        "otherPartyName": "Unidade Local de Saúde de Santa Maria, E. P. E.",
         "object": "Prestação de serviços de transporte em ambulância"
       },
       {
@@ -336,7 +375,7 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 9868.45,
         "otherPartyNif": "508481287",
-        "otherPartyName": "Unidade Local de Saúde de Santa Maria, EPE",
+        "otherPartyName": "Unidade Local de Saúde de Santa Maria, E. P. E.",
         "object": "Prestação de serviços de transporte em ambulância"
       },
       {
@@ -345,7 +384,7 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 9312.87,
         "otherPartyNif": "508481287",
-        "otherPartyName": "Unidade Local de Saúde de Santa Maria, EPE",
+        "otherPartyName": "Unidade Local de Saúde de Santa Maria, E. P. E.",
         "object": "Prestação de serviços de transporte em ambulância"
       },
       {
@@ -354,7 +393,7 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 8616.68,
         "otherPartyNif": "508481287",
-        "otherPartyName": "Unidade Local de Saúde de Santa Maria, EPE",
+        "otherPartyName": "Unidade Local de Saúde de Santa Maria, E. P. E.",
         "object": "Prestação de serviços de transporte em ambulância"
       },
       {
@@ -363,7 +402,7 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 8395.14,
         "otherPartyNif": "508481287",
-        "otherPartyName": "Unidade Local de Saúde de Santa Maria, EPE",
+        "otherPartyName": "Unidade Local de Saúde de Santa Maria, E. P. E.",
         "object": "Prestação de serviços de transporte em ambulância"
       },
       {
@@ -372,7 +411,7 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 7855.86,
         "otherPartyNif": "508481287",
-        "otherPartyName": "Unidade Local de Saúde de Santa Maria, EPE",
+        "otherPartyName": "Unidade Local de Saúde de Santa Maria, E. P. E.",
         "object": "Prestação de serviços de transporte em ambulância"
       },
       {
@@ -381,7 +420,7 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 7121.79,
         "otherPartyNif": "508481287",
-        "otherPartyName": "Unidade Local de Saúde de Santa Maria, EPE",
+        "otherPartyName": "Unidade Local de Saúde de Santa Maria, E. P. E.",
         "object": "Prestação de serviços de transporte em ambulância"
       },
       {
@@ -390,7 +429,7 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 6945.09,
         "otherPartyNif": "508481287",
-        "otherPartyName": "Unidade Local de Saúde de Santa Maria, EPE",
+        "otherPartyName": "Unidade Local de Saúde de Santa Maria, E. P. E.",
         "object": "Prestação de serviços de transporte em ambulância"
       },
       {
@@ -399,7 +438,7 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 6911.35,
         "otherPartyNif": "508481287",
-        "otherPartyName": "Unidade Local de Saúde de Santa Maria, EPE",
+        "otherPartyName": "Unidade Local de Saúde de Santa Maria, E. P. E.",
         "object": "Prestação de serviços de transporte em ambulância"
       },
       {
@@ -408,7 +447,7 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 6610.14,
         "otherPartyNif": "508481287",
-        "otherPartyName": "Unidade Local de Saúde de Santa Maria, EPE",
+        "otherPartyName": "Unidade Local de Saúde de Santa Maria, E. P. E.",
         "object": "Prestação de serviços de transporte em ambulância"
       },
       {
@@ -417,7 +456,7 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 6575.4,
         "otherPartyNif": "508481287",
-        "otherPartyName": "Unidade Local de Saúde de Santa Maria, EPE",
+        "otherPartyName": "Unidade Local de Saúde de Santa Maria, E. P. E.",
         "object": "Prestação de serviços de transporte em ambulância"
       },
       {
@@ -426,7 +465,7 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 6420.58,
         "otherPartyNif": "508481287",
-        "otherPartyName": "Unidade Local de Saúde de Santa Maria, EPE",
+        "otherPartyName": "Unidade Local de Saúde de Santa Maria, E. P. E.",
         "object": "Prestação de serviços de transporte em ambulância"
       }
     ],
@@ -452,12 +491,12 @@
       {
         "nif": "514993871",
         "name": "Unidade Local de Saúde do Oeste, EPE",
-        "count": 13,
-        "valueEUR": 83395.08
+        "count": 16,
+        "valueEUR": 135136.2
       },
       {
         "nif": "508481287",
-        "name": "Unidade Local de Saúde de Santa Maria, EPE",
+        "name": "Unidade Local de Saúde de Santa Maria, E. P. E.",
         "count": 1,
         "valueEUR": 6810.77
       }

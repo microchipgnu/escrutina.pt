@@ -2,9 +2,21 @@
   "schemaVersion": 1,
   "holderId": 5208,
   "name": "Abílio Pinto Vieira",
-  "nif": "182864910",
+  "nif": null,
   "oppositionKeys": [],
   "declarations": [
+    {
+      "declarationId": 14941,
+      "natureType": 8,
+      "natureTypeLabel": "Final",
+      "year": 2026,
+      "startDate": "2019-02-11T19:39:00.000Z",
+      "endDate": "2023-09-21T18:07:00.000Z",
+      "entity": "Polícia de Segurança Pública",
+      "board": "Direção Nacional",
+      "role": "Diretor Nacional Adjunto",
+      "deliveryDate": "2026-10-09T18:19:05.810Z"
+    },
     {
       "declarationId": 839,
       "natureType": 16,
@@ -30,8 +42,93 @@
       "deliveryDate": "2024-03-18T19:47:27.223Z"
     }
   ],
-  "mostRecentDeclarationId": 839,
+  "mostRecentDeclarationId": 14941,
   "content": [
+    {
+      "declarationId": 14941,
+      "fields": [
+        {
+          "uuid": "22cdd43f-aebd-43c1-8b47-0eafedb644c8",
+          "label": "Outro Órgão",
+          "type": "Text",
+          "value": "Direção Nacional"
+        },
+        {
+          "uuid": "c83b94a9-5d7a-4061-a001-0c3522d2e533",
+          "label": "Outra Entidade",
+          "type": "Text",
+          "value": "Polícia de Segurança Pública"
+        },
+        {
+          "uuid": "6a4b3e2d-c82c-49f8-a1c0-5ad86ddb0d67",
+          "label": "Outro Cargo/Função",
+          "type": "Text",
+          "value": "Diretor Nacional Adjunto"
+        },
+        {
+          "uuid": "d34723dc-dc8f-4515-abc3-eb2a16d58ed1",
+          "label": "Outro Titular",
+          "type": "Text",
+          "value": "Abílio Pinto Vieira"
+        },
+        {
+          "uuid": "b8de313d-cc0d-445d-b211-368794d7a2df",
+          "label": "Exercício de funções em regime de exclusividade",
+          "type": "RadioBtn",
+          "value": "1"
+        },
+        {
+          "uuid": "54854c64-5845-40bb-a536-8c03da55420a",
+          "label": "Sexo",
+          "type": "RadioBtn",
+          "value": "M"
+        },
+        {
+          "uuid": "a5bf96eb-8af0-4c05-bb76-a15f57f8490d",
+          "label": "Naturalidade",
+          "type": "Text",
+          "value": "Angola"
+        },
+        {
+          "uuid": "25fa81a1-70d2-4fca-8292-4717ba2e8cdb",
+          "label": "Data nascimento",
+          "type": "DatePicker",
+          "value": "1965-06-09T00:00:00"
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826211",
+          "label": "Estado Civil",
+          "type": "Multiselect",
+          "value": 1
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826212",
+          "label": "Regime de Bens",
+          "type": "Multiselect",
+          "value": 0
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826213",
+          "label": "Nome do cônjuge ou unido/a de facto",
+          "type": "Text",
+          "value": "Paula Marina Oliveira Calado Almeida Lopes"
+        },
+        {
+          "uuid": "2b75bfd8-392e-49d7-866f-1353a5e765c3",
+          "label": "Concelho",
+          "type": "Text",
+          "value": "Coimbra"
+        }
+      ],
+      "lists": [],
+      "hiddenByReason": {
+        "0": 241,
+        "1": 102,
+        "3": 9,
+        "4": 12,
+        "5": 1
+      }
+    },
     {
       "declarationId": 839,
       "fields": [
@@ -205,7 +302,7 @@
   "provenance": {
     "sourceId": "entidade_transparencia",
     "sourceUrl": "https://entidadetransparencia.pt/titularidades/holder-5208/declaracoes",
-    "fetchedAt": "2026-04-22T16:26:39.730Z",
+    "fetchedAt": "2026-12-16T15:44:44.877Z",
     "extractorVersion": "ept-declarations@0.2.0"
   }
 }

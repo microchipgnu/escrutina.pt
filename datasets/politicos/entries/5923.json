@@ -2,9 +2,33 @@
   "schemaVersion": 1,
   "holderId": 5923,
   "name": "José Pedro Correia de Aguiar Branco",
-  "nif": "146505662",
+  "nif": null,
   "oppositionKeys": [],
   "declarations": [
+    {
+      "declarationId": 14985,
+      "natureType": 16,
+      "natureTypeLabel": "Replace",
+      "year": 2026,
+      "startDate": "2024-03-27T17:48:00.000Z",
+      "endDate": null,
+      "entity": "Assembleia da República",
+      "board": "Assembleia da República",
+      "role": "Presidente da Assembleia da República",
+      "deliveryDate": "2026-10-15T22:44:59.277Z"
+    },
+    {
+      "declarationId": 14982,
+      "natureType": 16,
+      "natureTypeLabel": "Replace",
+      "year": 2026,
+      "startDate": "2024-03-27T17:48:00.000Z",
+      "endDate": null,
+      "entity": "Assembleia da República",
+      "board": "Assembleia da República",
+      "role": "Presidente da Assembleia da República",
+      "deliveryDate": "2026-10-15T18:41:29.827Z"
+    },
     {
       "declarationId": 13925,
       "natureType": 16,
@@ -150,8 +174,1386 @@
       "deliveryDate": "2024-05-24T23:41:56.710Z"
     }
   ],
-  "mostRecentDeclarationId": 13925,
+  "mostRecentDeclarationId": 14985,
   "content": [
+    {
+      "declarationId": 14985,
+      "fields": [
+        {
+          "uuid": "d34723dc-dc8f-4515-abc3-eb2a16d58ed1",
+          "label": "Outro Titular",
+          "type": "Text",
+          "value": "josé pedro correia de aguiar branco"
+        },
+        {
+          "uuid": "b8de313d-cc0d-445d-b211-368794d7a2df",
+          "label": "Exercício de funções em regime de exclusividade",
+          "type": "RadioBtn",
+          "value": "1"
+        },
+        {
+          "uuid": "54854c64-5845-40bb-a536-8c03da55420a",
+          "label": "Sexo",
+          "type": "RadioBtn",
+          "value": "M"
+        },
+        {
+          "uuid": "a5bf96eb-8af0-4c05-bb76-a15f57f8490d",
+          "label": "Naturalidade",
+          "type": "Text",
+          "value": "Lordelo do Ouro"
+        },
+        {
+          "uuid": "25fa81a1-70d2-4fca-8292-4717ba2e8cdb",
+          "label": "Data nascimento",
+          "type": "DatePicker",
+          "value": "1957-07-18T00:00:00"
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826211",
+          "label": "Estado Civil",
+          "type": "Multiselect",
+          "value": 1
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826212",
+          "label": "Regime de Bens",
+          "type": "Multiselect",
+          "value": 0
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826213",
+          "label": "Nome do cônjuge ou unido/a de facto",
+          "type": "Text",
+          "value": "Maria Helena Moura Soares de Aguiar Branco"
+        },
+        {
+          "uuid": "2b75bfd8-392e-49d7-866f-1353a5e765c3",
+          "label": "Concelho",
+          "type": "Text",
+          "value": "Porto"
+        }
+      ],
+      "lists": [
+        {
+          "templateUuid": "70fdd906-58d5-4682-967d-90ae90805436",
+          "rowIndex": 0,
+          "cells": {
+            "col4": 0.1243,
+            "col17": null
+          }
+        },
+        {
+          "templateUuid": "70fdd906-58d5-4682-967d-90ae90805436",
+          "rowIndex": 1,
+          "cells": {
+            "col4": 0.9,
+            "col17": null
+          }
+        },
+        {
+          "templateUuid": "70fdd906-58d5-4682-967d-90ae90805436",
+          "rowIndex": 2,
+          "cells": {
+            "col4": 0.39,
+            "col17": null
+          }
+        },
+        {
+          "templateUuid": "70fdd906-58d5-4682-967d-90ae90805436",
+          "rowIndex": 3,
+          "cells": {
+            "col4": 0.3448,
+            "col17": null
+          }
+        },
+        {
+          "templateUuid": "70fdd906-58d5-4682-967d-90ae90805436",
+          "rowIndex": 4,
+          "cells": {
+            "col4": 0.5,
+            "col17": null
+          }
+        },
+        {
+          "templateUuid": "70fdd906-58d5-4682-967d-90ae90805436",
+          "rowIndex": 5,
+          "cells": {
+            "col4": 0.5,
+            "col17": null
+          }
+        },
+        {
+          "templateUuid": "70fdd906-58d5-4682-967d-90ae90805436",
+          "rowIndex": 6,
+          "cells": {
+            "col4": null,
+            "col17": 0.1666
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 0,
+          "cells": {
+            "col1": "Administrador e Presidente da Mesa da Assembleia Geral",
+            "col2": "José Pedro Aguiar Branco & Associados, Sociedade de Advogado",
+            "col3": "sociedade civil de profissionais - advocacia",
+            "col4": "Porto",
+            "col5": "0",
+            "col6": "2020-05-30T23:00:00Z",
+            "col7": "2021-07-25T23:00:00Z",
+            "col8": null,
+            "col9": "506584020"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 1,
+          "cells": {
+            "col1": "Presidente do Conselho Superior",
+            "col2": "José Pedro Aguiar Branco & Associados, Sociedade de Advogado",
+            "col3": "sociedade civil de profissionais - advocacia",
+            "col4": "Porto",
+            "col5": "0",
+            "col6": "2021-07-25T23:00:00Z",
+            "col7": "2024-03-25T00:00:00Z",
+            "col8": null,
+            "col9": "506584020"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 2,
+          "cells": {
+            "col1": "Gerente",
+            "col2": "One Impact - Sports International, Lda.",
+            "col3": "sociedade por quotas - intermediação desportiva",
+            "col4": "Lisboa",
+            "col5": "0",
+            "col6": "2018-09-11T23:00:00Z",
+            "col7": "2024-03-25T00:00:00Z",
+            "col8": null,
+            "col9": "515067393"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 3,
+          "cells": {
+            "col1": "Presidente da Mesa da Assembleia Geral",
+            "col2": "I-Charging, Mobilidade Eléctrica, S.A.",
+            "col3": "sociedade anónima - desenvolvimento, projeto, produção, come",
+            "col4": "Porto",
+            "col5": "0",
+            "col6": "2019-03-15T00:00:00Z",
+            "col7": "2023-11-13T00:00:00Z",
+            "col8": null,
+            "col9": "515337919"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 4,
+          "cells": {
+            "col1": "Presidente da Mesa da Assembleia Geral",
+            "col2": "Áreas Portugal - Restauração e Distribuição, S.A.",
+            "col3": "sociedade anónima - exploração de áreas de serviço",
+            "col4": "Lisboa",
+            "col5": "0",
+            "col6": "2021-05-24T23:00:00Z",
+            "col7": "2024-03-22T00:00:00Z",
+            "col8": null,
+            "col9": "502604794"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 5,
+          "cells": {
+            "col1": "Presidente da Mesa da Assembleia Geral",
+            "col2": "Feito de Portugal, S.A.",
+            "col3": "sociedade anónima - exploração de lojas",
+            "col4": "Lisboa",
+            "col5": "0",
+            "col6": "2021-05-27T23:00:00Z",
+            "col7": "2024-03-22T00:00:00Z",
+            "col8": null,
+            "col9": "509817823"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 6,
+          "cells": {
+            "col1": "Presidente da Mesa da Assembleia Geral",
+            "col2": "Barcelodis - Sociedade de Distribuição, S.A.",
+            "col3": "sociedade anónima - comércio a retalho alimentar",
+            "col4": "Barcelos",
+            "col5": "0",
+            "col6": "2021-04-26T23:00:00Z",
+            "col7": "2024-03-22T00:00:00Z",
+            "col8": null,
+            "col9": "507578422"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 7,
+          "cells": {
+            "col1": "Presidente da Mesa da Assembleia Geral",
+            "col2": "Louresidis - Sociedade de Distribuição, S.A.",
+            "col3": "sociedade anónima - comércio a retalho alimentar",
+            "col4": "Loures",
+            "col5": "0",
+            "col6": "2020-10-28T00:00:00Z",
+            "col7": "2024-03-22T00:00:00Z",
+            "col8": null,
+            "col9": "504366033"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 8,
+          "cells": {
+            "col1": "Presidente da Mesa da Assembleia Geral",
+            "col2": "Bragadis - Sociedade de Distribuição, S.A.",
+            "col3": "sociedade anónima - comércio a retalho alimentar",
+            "col4": "Braga",
+            "col5": "0",
+            "col6": "2021-06-17T23:00:00Z",
+            "col7": "2024-03-22T00:00:00Z",
+            "col8": null,
+            "col9": "506993264"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 9,
+          "cells": {
+            "col1": "Presidente da Mesa da Assembleia Geral",
+            "col2": "Rainhadis - Sociedade de Distribuição, S.A.",
+            "col3": "sociedade anónima - comércio a retalho alimentar",
+            "col4": "Caldas da Rainha",
+            "col5": "0",
+            "col6": "2021-06-06T23:00:00Z",
+            "col7": "2024-03-22T00:00:00Z",
+            "col8": null,
+            "col9": "505276712"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 10,
+          "cells": {
+            "col1": "Presidente da Mesa da Assembleia Geral",
+            "col2": "Caisdis - Sociedade de Distribuição, S.A.",
+            "col3": "sociedade anónima - comércio a retalho alimentar",
+            "col4": "Cascais",
+            "col5": "0",
+            "col6": "2020-09-28T23:00:00Z",
+            "col7": "2024-03-22T00:00:00Z",
+            "col8": null,
+            "col9": "507280237"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 11,
+          "cells": {
+            "col1": "Presidente da Mesa da Assembleia Geral",
+            "col2": "Chavesidis - Sociedade de Distribuição, S.A.",
+            "col3": "sociedade anónima - comércio a retalho alimentar",
+            "col4": "Chaves",
+            "col5": "0",
+            "col6": "2021-07-18T23:00:00Z",
+            "col7": "2024-03-22T00:00:00Z",
+            "col8": null,
+            "col9": "503513695"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 12,
+          "cells": {
+            "col1": "Presidente da Mesa da Assembleia Geral",
+            "col2": "Troncadis - Sociedade de Distribuição, S.A.",
+            "col3": "sociedade anónima - comércio a retalho alimentar",
+            "col4": "Entroncamento",
+            "col5": "0",
+            "col6": "2021-06-16T23:00:00Z",
+            "col7": "2024-03-22T00:00:00Z",
+            "col8": null,
+            "col9": "504576232"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 13,
+          "cells": {
+            "col1": "Presidente da Mesa da Assembleia Geral",
+            "col2": "Fafedis - Sociedade de Distribuição, S.A.",
+            "col3": "sociedade anónima - comércio a retalho alimentar",
+            "col4": "Fafe",
+            "col5": "0",
+            "col6": "2021-06-07T23:00:00Z",
+            "col7": "2024-03-22T00:00:00Z",
+            "col8": null,
+            "col9": "507019792"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 14,
+          "cells": {
+            "col1": "Presidente da Mesa da Assembleia Geral",
+            "col2": "Figueiradis - Sociedade de Distribuição, S.A.",
+            "col3": "sociedade anónima - comércio a retalho alimentar",
+            "col4": "Figueira da Foz",
+            "col5": "0",
+            "col6": "2021-06-27T23:00:00Z",
+            "col7": "2024-03-22T00:00:00Z",
+            "col8": null,
+            "col9": "504366041"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 15,
+          "cells": {
+            "col1": "Presidente da Mesa da Assembleia Geral",
+            "col2": "Nova Figueiradis - Sociedade de Distribuição, S.A.",
+            "col3": "sociedade anónima - comércio a retalho alimentar",
+            "col4": "Figueira da Foz",
+            "col5": "0",
+            "col6": "2021-06-27T23:00:00Z",
+            "col7": "2024-03-22T00:00:00Z",
+            "col8": null,
+            "col9": "509316999"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 16,
+          "cells": {
+            "col1": "Presidente da Mesa da Assembleia Geral",
+            "col2": "Lameguiper - Sociedade de Distribuição, S.A.",
+            "col3": "sociedade anónima - comércio a retalho alimentar",
+            "col4": "Lamego",
+            "col5": "0",
+            "col6": "2021-07-28T23:00:00Z",
+            "col7": "2024-03-22T00:00:00Z",
+            "col8": null,
+            "col9": "504708171"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 17,
+          "cells": {
+            "col1": "Presidente da Mesa da Assembleia Geral",
+            "col2": "Lordelodis - Sociedade de Distribuição, S.A.",
+            "col3": "sociedade anónima - comércio a retalho alimentar",
+            "col4": "Lordelo, Guimarães",
+            "col5": "0",
+            "col6": "2021-04-07T23:00:00Z",
+            "col7": "2024-03-22T00:00:00Z",
+            "col8": null,
+            "col9": "505182106"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 18,
+          "cells": {
+            "col1": "Presidente da Mesa da Assembleia Geral",
+            "col2": "Lousadadis - Sociedade de Distribuição, S.A.",
+            "col3": "sociedade anónima - comércio a retalho alimentar",
+            "col4": "Lousada",
+            "col5": "0",
+            "col6": "2020-09-24T23:00:00Z",
+            "col7": "2024-03-22T00:00:00Z",
+            "col8": null,
+            "col9": "507222814"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 19,
+          "cells": {
+            "col1": "Presidente da Mesa da Assembleia Geral",
+            "col2": "Montijodis - Sociedade de Distribuição, S.A.",
+            "col3": "sociedade anónima - comércio a retalho alimentar",
+            "col4": "Montijo",
+            "col5": "0",
+            "col6": "2021-06-22T23:00:00Z",
+            "col7": "2024-03-22T00:00:00Z",
+            "col8": null,
+            "col9": "504473620"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 20,
+          "cells": {
+            "col1": "Presidente da Mesa da Assembleia Geral",
+            "col2": "Portalegredis - Sociedade de Distribuição, S.A.",
+            "col3": "sociedade anónima - comércio a retalho alimentar",
+            "col4": "Portalegre",
+            "col5": "0",
+            "col6": "2021-06-28T23:00:00Z",
+            "col7": "2024-03-22T00:00:00Z",
+            "col8": null,
+            "col9": "507019172"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 21,
+          "cells": {
+            "col1": "Presidente da Mesa da Assembleia Geral",
+            "col2": "Feiriper - Sociedade de Distribuição, S.A.",
+            "col3": "sociedade anónima - comércio a retalho alimentar",
+            "col4": "Santa Maria da Feira",
+            "col5": "0",
+            "col6": "2021-06-14T23:00:00Z",
+            "col7": "2024-03-22T00:00:00Z",
+            "col8": null,
+            "col9": "504566296"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 22,
+          "cells": {
+            "col1": "Presidente da Mesa da Assembleia Geral",
+            "col2": "Santarendis - Sociedade de Distribuição, S.A.",
+            "col3": "sociedade anónima - comércio a retalho alimentar",
+            "col4": "Santarém",
+            "col5": "0",
+            "col6": "2021-06-21T23:00:00Z",
+            "col7": "2024-03-22T00:00:00Z",
+            "col8": null,
+            "col9": "506967387"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 23,
+          "cells": {
+            "col1": "Presidente da Mesa da Assembleia Geral",
+            "col2": "Seixadis - Sociedade de Distribuição, S.A.",
+            "col3": "sociedade anónima - comércio a retalho alimentar",
+            "col4": "Seixal",
+            "col5": "0",
+            "col6": "2021-04-18T23:00:00Z",
+            "col7": "2024-03-22T00:00:00Z",
+            "col8": null,
+            "col9": "506967360"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 24,
+          "cells": {
+            "col1": "Presidente da Mesa da Assembleia Geral",
+            "col2": "Valongodis - Sociedade de Distribuição, S.A.",
+            "col3": "sociedade anónima - comércio a retalho alimentar",
+            "col4": "Valongo",
+            "col5": "0",
+            "col6": "2021-05-13T23:00:00Z",
+            "col7": "2024-03-22T00:00:00Z",
+            "col8": null,
+            "col9": "503571067"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 25,
+          "cells": {
+            "col1": "Presidente da Mesa da Assembleia Geral",
+            "col2": "Vianadis - Sociedade de Distribuição, S.A.",
+            "col3": "sociedade anónima - comércio a retalho alimentar",
+            "col4": "Viana do Castelo, Darque",
+            "col5": "0",
+            "col6": "2020-12-17T00:00:00Z",
+            "col7": "2024-03-22T00:00:00Z",
+            "col8": null,
+            "col9": "504632067"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 26,
+          "cells": {
+            "col1": "Presidente da Mesa da Assembleia Geral",
+            "col2": "Nova Vianadis - Sociedade de Distribuição, S.A.",
+            "col3": "sociedade anónima - comércio a retalho alimentar",
+            "col4": "Viana do Castelo, Darque",
+            "col5": "0",
+            "col6": "2020-12-17T00:00:00Z",
+            "col7": "2024-03-22T00:00:00Z",
+            "col8": null,
+            "col9": "509436270"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 27,
+          "cells": {
+            "col1": "Presidente da Mesa da Assembleia Geral",
+            "col2": "Famalimar - Sociedade de Distribuição, S.A.",
+            "col3": "sociedade anónima - comércio a retalho alimentar",
+            "col4": "Vila Nova de Famalicão",
+            "col5": "0",
+            "col6": "2021-05-20T23:00:00Z",
+            "col7": "2024-03-22T00:00:00Z",
+            "col8": null,
+            "col9": "506442020"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 28,
+          "cells": {
+            "col1": "Presidente da Mesa da Assembleia Geral",
+            "col2": "Pedine - Investimentos e Gestão Imobiliária, S.A.",
+            "col3": "sociedade anónima - compra e venda de imóveis, arrendamento",
+            "col4": "Porto",
+            "col5": "0",
+            "col6": "2021-06-24T23:00:00Z",
+            "col7": "2024-03-22T00:00:00Z",
+            "col8": null,
+            "col9": "504184652"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 29,
+          "cells": {
+            "col1": "Presidente da Mesa da Assembleia Geral",
+            "col2": "Lordelosimo - Gestão e Administração de Bens, S.A.",
+            "col3": "sociedade anónima - compra e venda de imóveis, arrendamento",
+            "col4": "Porto",
+            "col5": "0",
+            "col6": "2021-06-24T23:00:00Z",
+            "col7": "2024-03-22T00:00:00Z",
+            "col8": null,
+            "col9": "505182092"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 30,
+          "cells": {
+            "col1": "Presidente da Mesa da Assembleia Geral",
+            "col2": "Valpai, SGPS, S.A.",
+            "col3": "sociedade anónima - sociedade de gestão de participações soc",
+            "col4": "Lousada",
+            "col5": "0",
+            "col6": "2020-09-24T23:00:00Z",
+            "col7": "2024-03-22T00:00:00Z",
+            "col8": null,
+            "col9": "506836550"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 31,
+          "cells": {
+            "col1": "Presidente da Mesa da Assembleia Geral",
+            "col2": "Genesis - Sociedade Imobiliária, S.A.",
+            "col3": "sociedade anónima - compra e venda de imóveis, arrendamento",
+            "col4": "Porto",
+            "col5": "0",
+            "col6": "2021-06-24T23:00:00Z",
+            "col7": "2024-03-22T00:00:00Z",
+            "col8": null,
+            "col9": "504615815"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 32,
+          "cells": {
+            "col1": "Presidente da Mesa da Assembleia Geral",
+            "col2": "Timãosimo - Gestão e Administração de Bens, S.A.",
+            "col3": "sociedade anónima - compra e venda de imóveis, arrendamento",
+            "col4": "Porto",
+            "col5": "0",
+            "col6": "2021-06-24T23:00:00Z",
+            "col7": "2024-03-22T00:00:00Z",
+            "col8": null,
+            "col9": "504511599"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 33,
+          "cells": {
+            "col1": "Presidente da Mesa da Assembleia Geral",
+            "col2": "Feiriveira - SGPS, S.A.",
+            "col3": "sociedade anónima - sociedade de gestão de participações soc",
+            "col4": "Santa Maria da Feira",
+            "col5": "0",
+            "col6": "2021-07-29T23:00:00Z",
+            "col7": "2023-03-22T00:00:00Z",
+            "col8": null,
+            "col9": "506441962"
+          }
+        },
+        {
+          "templateUuid": "9b58c917-b14c-4eed-9b3c-40c3d99d45da",
+          "rowIndex": 0,
+          "cells": {
+            "col1": "MAF E GSS - ORGANIZAÇÃO E GESTÃO DE ESCRITÓRIOS, LDA",
+            "col2": "Consultoria e assessoria ",
+            "col3": "Porto",
+            "col4": 450000,
+            "col5": 0.9,
+            "col6": 2,
+            "col7": "506561119",
+            "col8": 2
+          }
+        },
+        {
+          "templateUuid": "9b58c917-b14c-4eed-9b3c-40c3d99d45da",
+          "rowIndex": 1,
+          "cells": {
+            "col1": "PORTOCOVI – GESTÃO E ADMINISTRAÇÃO DE BENS, LDA.",
+            "col2": "Assessoria, consultoria, gestão e administração",
+            "col3": "Lisboa",
+            "col4": 2131000,
+            "col5": 0.7348,
+            "col6": 2,
+            "col7": "503348845",
+            "col8": 2
+          }
+        },
+        {
+          "templateUuid": "9b58c917-b14c-4eed-9b3c-40c3d99d45da",
+          "rowIndex": 2,
+          "cells": {
+            "col1": "VISIVA – Consultadoria e Gestão de Empreendimentos, LDA.",
+            "col2": "Consultoria, gestão e administração de bens",
+            "col3": "Porto",
+            "col4": 500000,
+            "col5": 1,
+            "col6": 2,
+            "col7": "506417220",
+            "col8": 2
+          }
+        },
+        {
+          "templateUuid": "9b58c917-b14c-4eed-9b3c-40c3d99d45da",
+          "rowIndex": 3,
+          "cells": {
+            "col1": "VILACAMILO – GESTÃO E ADMINISTRAÇÃO DE BENS S.A.",
+            "col2": "Gestão e administração de bens",
+            "col3": "Porto",
+            "col4": 2500000,
+            "col5": 0.1666,
+            "col6": 2,
+            "col7": "505052300",
+            "col8": 3
+          }
+        }
+      ],
+      "hiddenByReason": {
+        "0": 385,
+        "1": 285,
+        "4": 22,
+        "5": 7
+      }
+    },
+    {
+      "declarationId": 14982,
+      "fields": [
+        {
+          "uuid": "d34723dc-dc8f-4515-abc3-eb2a16d58ed1",
+          "label": "Outro Titular",
+          "type": "Text",
+          "value": "josé pedro correia de aguiar branco"
+        },
+        {
+          "uuid": "b8de313d-cc0d-445d-b211-368794d7a2df",
+          "label": "Exercício de funções em regime de exclusividade",
+          "type": "RadioBtn",
+          "value": "1"
+        },
+        {
+          "uuid": "54854c64-5845-40bb-a536-8c03da55420a",
+          "label": "Sexo",
+          "type": "RadioBtn",
+          "value": "M"
+        },
+        {
+          "uuid": "a5bf96eb-8af0-4c05-bb76-a15f57f8490d",
+          "label": "Naturalidade",
+          "type": "Text",
+          "value": "Lordelo do Ouro"
+        },
+        {
+          "uuid": "25fa81a1-70d2-4fca-8292-4717ba2e8cdb",
+          "label": "Data nascimento",
+          "type": "DatePicker",
+          "value": "1957-07-18T00:00:00"
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826211",
+          "label": "Estado Civil",
+          "type": "Multiselect",
+          "value": 1
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826212",
+          "label": "Regime de Bens",
+          "type": "Multiselect",
+          "value": 0
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826213",
+          "label": "Nome do cônjuge ou unido/a de facto",
+          "type": "Text",
+          "value": "Maria Helena Moura Soares de Aguiar Branco"
+        },
+        {
+          "uuid": "2b75bfd8-392e-49d7-866f-1353a5e765c3",
+          "label": "Concelho",
+          "type": "Text",
+          "value": "Porto"
+        }
+      ],
+      "lists": [
+        {
+          "templateUuid": "70fdd906-58d5-4682-967d-90ae90805436",
+          "rowIndex": 0,
+          "cells": {
+            "col4": 0.1243,
+            "col17": null
+          }
+        },
+        {
+          "templateUuid": "70fdd906-58d5-4682-967d-90ae90805436",
+          "rowIndex": 1,
+          "cells": {
+            "col4": 0.9,
+            "col17": null
+          }
+        },
+        {
+          "templateUuid": "70fdd906-58d5-4682-967d-90ae90805436",
+          "rowIndex": 2,
+          "cells": {
+            "col4": 0.39,
+            "col17": null
+          }
+        },
+        {
+          "templateUuid": "70fdd906-58d5-4682-967d-90ae90805436",
+          "rowIndex": 3,
+          "cells": {
+            "col4": 0.3448,
+            "col17": null
+          }
+        },
+        {
+          "templateUuid": "70fdd906-58d5-4682-967d-90ae90805436",
+          "rowIndex": 4,
+          "cells": {
+            "col4": 0.5,
+            "col17": null
+          }
+        },
+        {
+          "templateUuid": "70fdd906-58d5-4682-967d-90ae90805436",
+          "rowIndex": 5,
+          "cells": {
+            "col4": 0.5,
+            "col17": null
+          }
+        },
+        {
+          "templateUuid": "70fdd906-58d5-4682-967d-90ae90805436",
+          "rowIndex": 6,
+          "cells": {
+            "col4": null,
+            "col17": 0.1666
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 0,
+          "cells": {
+            "col1": "Administrador e Presidente da Mesa da Assembleia Geral",
+            "col2": "José Pedro Aguiar Branco & Associados, Sociedade de Advogado",
+            "col3": "sociedade civil de profissionais - advocacia",
+            "col4": "Porto",
+            "col5": "0",
+            "col6": "2020-05-31T10:46:00Z",
+            "col7": "2021-07-26T10:46:00Z",
+            "col8": null,
+            "col9": "506584020"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 1,
+          "cells": {
+            "col1": "Presidente do Conselho Superior",
+            "col2": "José Pedro Aguiar Branco & Associados, Sociedade de Advogado",
+            "col3": "sociedade civil de profissionais - advocacia",
+            "col4": "Porto",
+            "col5": "0",
+            "col6": "2021-07-26T10:48:00Z",
+            "col7": "2024-03-25T11:48:00Z",
+            "col8": null,
+            "col9": "506584020"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 2,
+          "cells": {
+            "col1": "Gerente",
+            "col2": "One - Impact Sports International, Lda.",
+            "col3": "sociedade por quotas - intermediação desportiva",
+            "col4": "Lisboa",
+            "col5": "0",
+            "col6": "2018-09-12T10:49:00Z",
+            "col7": "2024-03-25T11:50:00Z",
+            "col8": null,
+            "col9": "515067393"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 3,
+          "cells": {
+            "col1": "Presidente da Mesa da Assembleia Geral",
+            "col2": "I-Charging, Mobilidade Elétrica, S.A.",
+            "col3": "sociedade anónima - desenvolvimento, projeto, produção, come",
+            "col4": "Porto",
+            "col5": "0",
+            "col6": "2019-03-15T11:55:00Z",
+            "col7": "2023-11-13T11:57:00Z",
+            "col8": null,
+            "col9": "515337919"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 4,
+          "cells": {
+            "col1": "Presidente da Mesa da Assembleia Geral",
+            "col2": "Áreas Portugal - Restauração e Distribuição, S.A.",
+            "col3": "sociedade anónima - exploração de áreas de servio",
+            "col4": "Lisboa",
+            "col5": "0",
+            "col6": "2021-05-28T10:59:00Z",
+            "col7": "2024-03-22T11:59:00Z",
+            "col8": null,
+            "col9": "502604794"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 5,
+          "cells": {
+            "col1": "Presidente da Mesa da Assembleia Geral",
+            "col2": "Feito de Portugal, S.A.",
+            "col3": "sociedade anónima - exploração de lojas",
+            "col4": "Lisboa",
+            "col5": "0",
+            "col6": "2021-05-28T11:01:00Z",
+            "col7": "2024-03-22T12:01:00Z",
+            "col8": null,
+            "col9": "509817823"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 6,
+          "cells": {
+            "col1": "Presidente da Mesa da Assembleia Geral",
+            "col2": "Barcelodis - Sociedade de Distribuição, S.A.",
+            "col3": "sociedade anónima - comércio a retalho alimentar",
+            "col4": "Barcelos",
+            "col5": "0",
+            "col6": "2021-04-27T11:02:00Z",
+            "col7": "2024-03-22T12:03:00Z",
+            "col8": null,
+            "col9": "507578422"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 7,
+          "cells": {
+            "col1": "Presidente da Mesa da Assembleia Geral",
+            "col2": "Louresidis - Sociedade de Distribuição, S.A.",
+            "col3": "sociedade anónima - comércio a retalho alimentar",
+            "col4": "Loures",
+            "col5": "0",
+            "col6": "2020-10-28T12:04:00Z",
+            "col7": "2024-03-22T12:05:00Z",
+            "col8": null,
+            "col9": "504366033"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 8,
+          "cells": {
+            "col1": "Presidente da Mesa da Assembleia Geral",
+            "col2": "Bragadis - Sociedade de Distribuição, S.A.",
+            "col3": "sociedade anónima - comércio a retalho alimentar",
+            "col4": "Braga",
+            "col5": "0",
+            "col6": "2021-06-18T11:18:00Z",
+            "col7": "2024-03-22T12:18:00Z",
+            "col8": null,
+            "col9": "506993264"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 9,
+          "cells": {
+            "col1": "Presidente da Mesa da Assembleia Geral",
+            "col2": "Rainhadis - Sociedade de Distribuição, S.A.",
+            "col3": "sociedade anónima - comércio a retalho alimentar ",
+            "col4": "Caldas da Rainha",
+            "col5": "0",
+            "col6": "2021-06-07T11:19:00Z",
+            "col7": "2024-03-22T12:19:00Z",
+            "col8": null,
+            "col9": "505276712"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 10,
+          "cells": {
+            "col1": "Presidente da Mesa da Assembleia Geral",
+            "col2": "Caisdis - Sociedade de Distribuição, S.A.",
+            "col3": "sociedade anónima - comércio a retalho alimentar",
+            "col4": "Cascais",
+            "col5": "0",
+            "col6": "2020-09-22T11:21:00Z",
+            "col7": "2024-03-22T12:21:00Z",
+            "col8": null,
+            "col9": "507280237"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 11,
+          "cells": {
+            "col1": "Presidente da Mesa da Assembleia Geral",
+            "col2": "Chavesidis - Sociedade de Distribuição, S.A.",
+            "col3": "sociedade anónima - comércio a retalho alimentar",
+            "col4": "Chaves",
+            "col5": "0",
+            "col6": "2021-07-19T11:22:00Z",
+            "col7": "2024-03-22T12:22:00Z",
+            "col8": null,
+            "col9": "503513695"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 12,
+          "cells": {
+            "col1": "Presidente da Mesa da Assembleia Geral",
+            "col2": "Troncadis - Sociedade de Distribuição, S.A.",
+            "col3": "sociedade anónima - comércio a retalho alimentar",
+            "col4": "Entroncamento",
+            "col5": "0",
+            "col6": "2021-06-17T11:23:00Z",
+            "col7": "2024-03-22T12:24:00Z",
+            "col8": null,
+            "col9": "504576232"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 13,
+          "cells": {
+            "col1": "Presidente da Mesa da Assembleia Geral",
+            "col2": "Fafedis - Sociedade de Distribuição, S.A.",
+            "col3": "sociedade anónima - comércio a retalho alimentar",
+            "col4": "Fafe",
+            "col5": "0",
+            "col6": "2021-06-08T11:25:00Z",
+            "col7": "2024-03-22T12:25:00Z",
+            "col8": null,
+            "col9": "507019792"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 14,
+          "cells": {
+            "col1": "Presidente da Mesa da Assembleia Geral",
+            "col2": "Figueiradis - Sociedade de Distribuição, S.A.",
+            "col3": "sociedade anónima - comércio a retalho alimentar",
+            "col4": "Figueira da Foz",
+            "col5": "0",
+            "col6": "2021-06-28T11:26:00Z",
+            "col7": "2024-03-22T12:26:00Z",
+            "col8": null,
+            "col9": "504366041"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 15,
+          "cells": {
+            "col1": "Presidente da Mesa da Assembleia Geral",
+            "col2": "Nova Figueiradis - Sociedade de Distribuição, S.A.",
+            "col3": "sociedade anónima - comércio a retalho alimentar",
+            "col4": "Figueira da Foz",
+            "col5": "0",
+            "col6": "2021-06-28T11:28:00Z",
+            "col7": "2024-03-22T12:28:00Z",
+            "col8": null,
+            "col9": "509316999"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 16,
+          "cells": {
+            "col1": "Presidente da Mesa da Assembleia Geral",
+            "col2": "Lameguiper - Sociedade de Distribuição, S.A.",
+            "col3": "sociedade anónima - comércio a retalho alimentar",
+            "col4": "Lamego",
+            "col5": "0",
+            "col6": "2021-07-29T11:29:00Z",
+            "col7": "2024-03-22T12:30:00Z",
+            "col8": null,
+            "col9": "504708171"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 17,
+          "cells": {
+            "col1": "Presidente da Mesa da Assembleia Geral",
+            "col2": "Lordelodis - Sociedade de Distribuição, S.A.",
+            "col3": "sociedade anónima - comércio a retalho alimentar",
+            "col4": "Lordelo, Guimarães",
+            "col5": "0",
+            "col6": "2021-04-08T11:31:00Z",
+            "col7": "2024-03-22T12:31:00Z",
+            "col8": null,
+            "col9": "505182106"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 18,
+          "cells": {
+            "col1": "Presidente da Mesa da Assembleia Geral",
+            "col2": "Lousadadis - Sociedade de Distribuição, S.A.",
+            "col3": "sociedade anónima - comércio a retalho alimentar",
+            "col4": "Lousada",
+            "col5": "0",
+            "col6": "2020-09-25T11:32:00Z",
+            "col7": "2024-03-22T12:32:00Z",
+            "col8": null,
+            "col9": "507222814"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 19,
+          "cells": {
+            "col1": "Presidente da Mesa da Assembleia Geral",
+            "col2": "Montijodis - Sociedade de Distribuição, S.A.",
+            "col3": "sociedade anónima - comércio a retalho alimentar",
+            "col4": "Montijo",
+            "col5": "0",
+            "col6": "2021-06-23T11:34:00Z",
+            "col7": "2024-03-22T12:34:00Z",
+            "col8": null,
+            "col9": "504473620"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 20,
+          "cells": {
+            "col1": "Presidente da Mesa da Assembleia Geral",
+            "col2": "Portalegredis - Sociedade de Distribuição, S.A.",
+            "col3": "sociedade anónima - comercio a retalho alimentar",
+            "col4": "Portalegre",
+            "col5": "0",
+            "col6": "2021-06-29T11:35:00Z",
+            "col7": "2024-03-22T12:35:00Z",
+            "col8": null,
+            "col9": "507019172"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 21,
+          "cells": {
+            "col1": "Presidente da Mesa da Assembleia Geral",
+            "col2": "Feiriper - Sociedade de Distribuição, S.A.",
+            "col3": "sociedade anónima - comércio a retalho alimentar",
+            "col4": "Santa Maria da Feira",
+            "col5": "0",
+            "col6": "2021-06-15T11:36:00Z",
+            "col7": "2024-03-22T12:37:00Z",
+            "col8": null,
+            "col9": "504566296"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 22,
+          "cells": {
+            "col1": "Presidente da Mesa da Assembleia Geral",
+            "col2": "Santarendis - Sociedade de Distribuição, S.A.",
+            "col3": "sociedade anónima - comércio a retalho alimentar",
+            "col4": "Santarém",
+            "col5": "0",
+            "col6": "2021-06-22T11:38:00Z",
+            "col7": "2024-03-22T12:38:00Z",
+            "col8": null,
+            "col9": "506967387"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 23,
+          "cells": {
+            "col1": "Presidente da Mesa da Assembleia Geral",
+            "col2": "Seixadis - Sociedade de Distribuição, S.A.",
+            "col3": "sociedade anónima - comércio a retalho alimentar",
+            "col4": "Seixal",
+            "col5": "0",
+            "col6": "2021-04-19T11:40:00Z",
+            "col7": "2024-03-22T12:40:00Z",
+            "col8": null,
+            "col9": "506967360"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 24,
+          "cells": {
+            "col1": "Presidente da Mesa da Assembleia Geral",
+            "col2": "Valongodis - Sociedade de Distribuição, S.A.",
+            "col3": "sociedade anónima - comércio a retalho alimentar",
+            "col4": "Valongo",
+            "col5": "0",
+            "col6": "2021-05-14T11:41:00Z",
+            "col7": "2024-03-22T12:41:00Z",
+            "col8": null,
+            "col9": "503571067"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 25,
+          "cells": {
+            "col1": "Presidente da Mesa da Assembleia Geral",
+            "col2": "Vianadis - Sociedade de Distribuição, S.A.",
+            "col3": "sociedade anónima - comércio a retalho alimentar",
+            "col4": "Viana do Castelo. Darque",
+            "col5": "0",
+            "col6": "2020-12-17T12:43:00Z",
+            "col7": "2024-03-22T12:43:00Z",
+            "col8": null,
+            "col9": "504632493"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 26,
+          "cells": {
+            "col1": "Presidente da Mesa da Assembleia Geral",
+            "col2": "Nova Vianadis - Sociedade de Distribuição, S.A.",
+            "col3": "sociedade anónima - comércio a retalho alimentar",
+            "col4": "Viana do Castelo, Darque",
+            "col5": "0",
+            "col6": "2020-12-17T00:00:00Z",
+            "col7": "2024-03-22T18:25:00Z",
+            "col8": null,
+            "col9": "509436270"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 27,
+          "cells": {
+            "col1": "Presidente da Mesa da Assembleia Geral",
+            "col2": "Famalimar - Sociedade de Distribuição, S.A.",
+            "col3": "sociedade anónima - comércio a retalho alimentar",
+            "col4": "Vila Nova de Famalicão",
+            "col5": "0",
+            "col6": "2021-05-21T17:27:00Z",
+            "col7": "2024-03-22T18:27:00Z",
+            "col8": null,
+            "col9": "506442020"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 28,
+          "cells": {
+            "col1": "Presidente da Mesa da Assembleia Geral",
+            "col2": "Pedine - Investimentos e Gestão Imobiliária, S.A.",
+            "col3": "sociedade anónima - compra e venda de imóveis, arrendamento",
+            "col4": "Porto",
+            "col5": "0",
+            "col6": "2021-06-25T17:28:00Z",
+            "col7": "2024-03-22T18:29:00Z",
+            "col8": null,
+            "col9": "504184652"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 29,
+          "cells": {
+            "col1": "Presidente da Mesa da Assembleia Geral",
+            "col2": "Lordelosimo - Gestão e Administração de Bens, S.A.",
+            "col3": "sociedade anónima - compra e venda de imóveis, arrendamento",
+            "col4": "Porto",
+            "col5": "0",
+            "col6": "2021-06-25T17:30:00Z",
+            "col7": "2024-03-22T18:30:00Z",
+            "col8": null,
+            "col9": "505182092"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 30,
+          "cells": {
+            "col1": "Presidente da Mesa da Assembleia Geral",
+            "col2": "Valpai, SGPS, S.A.",
+            "col3": "sociedade anónima - sociedade de gestão de participações soc",
+            "col4": "Lousada",
+            "col5": "0",
+            "col6": "2020-09-25T17:34:00Z",
+            "col7": "2024-03-22T18:34:00Z",
+            "col8": null,
+            "col9": "506836550"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 31,
+          "cells": {
+            "col1": "Presidente da Mesa da Assembleia Geral",
+            "col2": "Genesis - Sociedade Imobiliária, S.A.",
+            "col3": "sociedade anónima - compra e venda de imóveis, arrendamento",
+            "col4": "Porto",
+            "col5": "0",
+            "col6": "2021-06-25T17:35:00Z",
+            "col7": "2024-03-22T18:35:00Z",
+            "col8": null,
+            "col9": "504615815"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 32,
+          "cells": {
+            "col1": "Presidente da Mesa da Assembleia Geral",
+            "col2": "Timãosimo - Gestão e Administração de Bens, S.A.",
+            "col3": "sociedade anónima - compra e venda de imóveis, arrendamento",
+            "col4": "Porto",
+            "col5": "0",
+            "col6": "2021-06-25T17:37:00Z",
+            "col7": "2024-03-22T18:37:00Z",
+            "col8": null,
+            "col9": "504511599"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 33,
+          "cells": {
+            "col1": "Presidente da Mesa da Assembleia Geral",
+            "col2": "Feiriveira - SGPS, S.A.",
+            "col3": "sociedade anónima - sociedade de gestão de participações soc",
+            "col4": "Santa Maria da Feira",
+            "col5": "0",
+            "col6": "2021-07-30T17:40:00Z",
+            "col7": "2023-03-22T18:40:00Z",
+            "col8": null,
+            "col9": "506441962"
+          }
+        },
+        {
+          "templateUuid": "9b58c917-b14c-4eed-9b3c-40c3d99d45da",
+          "rowIndex": 0,
+          "cells": {
+            "col1": "MAF E GSS - ORGANIZAÇÃO E GESTÃO DE ESCRITÓRIOS, LDA",
+            "col2": "Consultoria e assessoria ",
+            "col3": "Porto",
+            "col4": 450000,
+            "col5": 0.9,
+            "col6": 2,
+            "col7": "506561119",
+            "col8": 2
+          }
+        },
+        {
+          "templateUuid": "9b58c917-b14c-4eed-9b3c-40c3d99d45da",
+          "rowIndex": 1,
+          "cells": {
+            "col1": "PORTOCOVI – GESTÃO E ADMINISTRAÇÃO DE BENS, LDA.",
+            "col2": "Assessoria, consultoria, gestão e administração",
+            "col3": "Lisboa",
+            "col4": 2131000,
+            "col5": 0.7348,
+            "col6": 2,
+            "col7": "503348845",
+            "col8": 2
+          }
+        },
+        {
+          "templateUuid": "9b58c917-b14c-4eed-9b3c-40c3d99d45da",
+          "rowIndex": 2,
+          "cells": {
+            "col1": "VISIVA – Consultadoria e Gestão de Empreendimentos, LDA.",
+            "col2": "Consultoria, gestão e administração de bens",
+            "col3": "Porto",
+            "col4": 500000,
+            "col5": 1,
+            "col6": 2,
+            "col7": "506417220",
+            "col8": 2
+          }
+        },
+        {
+          "templateUuid": "9b58c917-b14c-4eed-9b3c-40c3d99d45da",
+          "rowIndex": 3,
+          "cells": {
+            "col1": "VILACAMILO – GESTÃO E ADMINISTRAÇÃO DE BENS S.A.",
+            "col2": "Gestão e administração de bens",
+            "col3": "Porto",
+            "col4": 2500000,
+            "col5": 0.1666,
+            "col6": 2,
+            "col7": "505052300",
+            "col8": 3
+          }
+        }
+      ],
+      "hiddenByReason": {
+        "0": 385,
+        "1": 285,
+        "4": 22,
+        "5": 7
+      }
+    },
     {
       "declarationId": 13925,
       "fields": [
@@ -3262,7 +4664,7 @@
   "provenance": {
     "sourceId": "entidade_transparencia",
     "sourceUrl": "https://entidadetransparencia.pt/titularidades/holder-5923/declaracoes",
-    "fetchedAt": "2026-07-27T06:26:03.291Z",
+    "fetchedAt": "2026-12-16T16:01:10.241Z",
     "extractorVersion": "ept-declarations@0.2.0"
   }
 }

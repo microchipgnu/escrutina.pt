@@ -1,20 +1,20 @@
 {
   "schemaVersion": 1,
   "nif": "600025500",
-  "canonicalName": "Escola Secundária de Pinhal Novo, Palmela",
+  "canonicalName": "Escola Secundária de Pinhal Novo",
   "declaredNames": [
     "Escola Secundaria de Pinhal Novo"
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 3,
+    "totalContracts": 4,
     "supplierCount": 0,
     "supplierTotalEUR": 0,
-    "buyerCount": 3,
-    "buyerTotalEUR": 304684.4
+    "buyerCount": 4,
+    "buyerTotalEUR": 899710.51
   },
   "politicians": [
     {
@@ -44,11 +44,33 @@
           "valueEUR": 304684.4
         },
         "competitorCount": 0
+      },
+      {
+        "year": 2026,
+        "supplier": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "buyer": {
+          "count": 1,
+          "valueEUR": 595026.11
+        },
+        "competitorCount": 0
       }
     ],
     "byProcedureType": {},
     "supplierTop": [],
     "buyerTop": [
+      {
+        "id": 15461941,
+        "date": "2026-02-06",
+        "procedureType": "Concurso público",
+        "valueEUR": 595026.11,
+        "discountPct": 0.0005,
+        "otherPartyNif": "503670693",
+        "otherPartyName": "Bravantic Evolving Technology S.A.",
+        "object": "contrato a celebrar na sequência do procedimento Concurso Público, que tem por objeto principal a aquisição de Equipamentos Informática para"
+      },
       {
         "id": 11593634,
         "date": "2025-07-17",
@@ -95,9 +117,15 @@
       "meanDiscountPct": null
     },
     "distinctBuyers": 0,
-    "distinctSuppliers": 3,
+    "distinctSuppliers": 4,
     "topBuyers": [],
     "topSuppliers": [
+      {
+        "nif": "503670693",
+        "name": "Bravantic Evolving Technology S.A.",
+        "count": 1,
+        "valueEUR": 595026.11
+      },
       {
         "nif": "503536717",
         "name": "Visualforma - Tecnologias de Informação, S.A",

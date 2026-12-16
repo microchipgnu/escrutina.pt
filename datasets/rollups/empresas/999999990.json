@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
   "nif": "999999990",
-  "canonicalName": "Fornecedor Genérico - Estrangeiro",
+  "canonicalName": "Stichting Green Destinations",
   "declaredNames": [
     "DIVERSAS"
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 24,
-    "supplierCount": 24,
-    "supplierTotalEUR": 2384822.3,
+    "totalContracts": 25,
+    "supplierCount": 25,
+    "supplierTotalEUR": 2506272.3,
     "buyerCount": 0,
     "buyerTotalEUR": 0
   },
@@ -29,15 +29,15 @@
       ],
       "ongoing": true,
       "exposure": {
-        "contractCount": 24,
-        "totalValueEUR": 2384822.3,
+        "contractCount": 25,
+        "totalValueEUR": 2506272.3,
         "ajusteDiretoCount": 1,
         "ajusteDiretoValueEUR": 18765.18,
-        "distinctBuyers": 2,
+        "distinctBuyers": 3,
         "firstYear": 2013,
         "lastYear": 2026,
-        "duringLinkCount": 24,
-        "duringLinkValueEUR": 2384822.3
+        "duringLinkCount": 25,
+        "duringLinkValueEUR": 2506272.3
       }
     }
   ],
@@ -130,20 +130,24 @@
       {
         "year": 2026,
         "supplier": {
-          "count": 1,
-          "valueEUR": 18765.18
+          "count": 2,
+          "valueEUR": 140215.18
         },
         "buyer": {
           "count": 0,
           "valueEUR": 0
         },
-        "competitorCount": 2
+        "competitorCount": 3
       }
     ],
     "byProcedureType": {
       "Concurso público": {
         "count": 23,
         "valueEUR": 2366057.12
+      },
+      "Contratação excluída II": {
+        "count": 1,
+        "valueEUR": 121450
       },
       "Ajuste Direto Regime Geral": {
         "count": 1,
@@ -241,6 +245,15 @@
         "otherPartyNif": "680047360",
         "otherPartyName": "Serviços de Acção Social da Universidade do Minho",
         "object": "O caderno de encargos compreende as cláusulas a incluir no contrato a celebrar na sequência do procedimento pré-contratual que tem por objet"
+      },
+      {
+        "id": 15429809,
+        "date": "2026-05-08",
+        "procedureType": "Contratação excluída II",
+        "valueEUR": 121450,
+        "otherPartyNif": "506101347",
+        "otherPartyName": "Instituto de Ciências Sociais (ICSULisboa)",
+        "object": "Aquisição de software de plataforma web de tratamento de dados que permita o acesso, exploração e comunicação de dados (“Data Playground”)."
       },
       {
         "id": 1351196,
@@ -422,6 +435,15 @@
         "object": "Aquisição de serviços de gestor de projeto no âmbito do Projeto Human Power Hub"
       },
       {
+        "id": 15459460,
+        "date": "2026-06-29",
+        "procedureType": "Contratação excluída II",
+        "valueEUR": 26301.96,
+        "otherPartyNif": "506101347",
+        "otherPartyName": "Instituto de Ciências Sociais (ICSULisboa)",
+        "object": "Aquisição de licenças de software específPlataforma completa de pesquisa – análise de dadosico para atividades de investigação e desenvolvim"
+      },
+      {
         "id": 15219916,
         "date": "2026-02-17",
         "procedureType": "Consulta Prévia",
@@ -445,7 +467,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 19980,
         "otherPartyNif": "508180457",
-        "otherPartyName": "OPART - Organismo de Produção Artística, E. P. E.",
+        "otherPartyName": "OPART - Organismo de Produção Artística, EPE",
         "object": "Aquisição de serviços de Osteopata Especializado"
       },
       {
@@ -483,7 +505,7 @@
         2
       ]
     },
-    "distinctBuyers": 2,
+    "distinctBuyers": 3,
     "distinctSuppliers": 0,
     "topBuyers": [
       {
@@ -491,6 +513,12 @@
         "name": "Serviços de Acção Social da Universidade do Minho",
         "count": 23,
         "valueEUR": 2366057.12
+      },
+      {
+        "nif": "506101347",
+        "name": "Instituto de Ciências Sociais (ICSULisboa)",
+        "count": 1,
+        "valueEUR": 121450
       },
       {
         "nif": "501510184",

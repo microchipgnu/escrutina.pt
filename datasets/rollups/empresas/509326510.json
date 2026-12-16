@@ -1,0 +1,121 @@
+{
+  "schemaVersion": 1,
+  "nif": "509326510",
+  "canonicalName": "Accountis Unipessoal, Lda.",
+  "declaredNames": [
+    "ACCOUNTIS UNIPESSOAL LDA"
+  ],
+  "country": {
+    "name": "Portugal",
+    "code": "PRT"
+  },
+  "lifetime": {
+    "totalContracts": 3,
+    "supplierCount": 3,
+    "supplierTotalEUR": 12855,
+    "buyerCount": 0,
+    "buyerTotalEUR": 0
+  },
+  "politicians": [
+    {
+      "holderId": 12283,
+      "name": "Ricardo Jorge Correia de Matos",
+      "tier": "B",
+      "kinds": [
+        "activity"
+      ],
+      "roles": [
+        "SOCIO GERENTE"
+      ],
+      "ongoing": false,
+      "exposure": {
+        "contractCount": 3,
+        "totalValueEUR": 12855,
+        "ajusteDiretoCount": 0,
+        "ajusteDiretoValueEUR": 0,
+        "distinctBuyers": 1,
+        "firstYear": null,
+        "lastYear": null,
+        "duringLinkCount": 0,
+        "duringLinkValueEUR": 0
+      }
+    }
+  ],
+  "activity": {
+    "perYear": [
+      {
+        "year": 2020,
+        "supplier": {
+          "count": 3,
+          "valueEUR": 12855
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
+      }
+    ],
+    "byProcedureType": {
+      "Ajuste direto simplificado": {
+        "count": 3,
+        "valueEUR": 12855
+      }
+    },
+    "supplierTop": [
+      {
+        "id": 7721211,
+        "procedureType": "Ajuste direto simplificado",
+        "valueEUR": 7855,
+        "otherPartyNif": "501306269",
+        "otherPartyName": "Município de Ovar",
+        "object": "Aquisição de equipamentos de proteção individual para auxiliares dos estabelecimentos de ensino pré-escolar - Lote 2"
+      },
+      {
+        "id": 7504645,
+        "procedureType": "Ajuste direto simplificado",
+        "valueEUR": 3500,
+        "otherPartyNif": "501306269",
+        "otherPartyName": "Município de Ovar",
+        "object": "Fatura n.º 2020/17"
+      },
+      {
+        "id": 7504748,
+        "procedureType": "Ajuste direto simplificado",
+        "valueEUR": 1500,
+        "otherPartyNif": "501306269",
+        "otherPartyName": "Município de Ovar",
+        "object": "Fatura n.º 2020/16"
+      }
+    ],
+    "buyerTop": [],
+    "competitorTop": [],
+    "supplierNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "buyerNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "amendments": {
+      "amendedContractCount": 0,
+      "amendmentDeltaEUR": 0
+    },
+    "discounts": {
+      "withAnuncioCount": 0,
+      "meanDiscountPct": null
+    },
+    "distinctBuyers": 1,
+    "distinctSuppliers": 0,
+    "topBuyers": [
+      {
+        "nif": "501306269",
+        "name": "Município de Ovar",
+        "count": 3,
+        "valueEUR": 12855
+      }
+    ],
+    "topSuppliers": []
+  }
+}

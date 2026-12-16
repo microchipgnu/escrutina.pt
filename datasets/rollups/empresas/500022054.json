@@ -7,12 +7,12 @@
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 3,
-    "supplierCount": 3,
-    "supplierTotalEUR": 56762.11,
+    "totalContracts": 4,
+    "supplierCount": 4,
+    "supplierTotalEUR": 66125.64,
     "buyerCount": 0,
     "buyerTotalEUR": 0
   },
@@ -27,15 +27,15 @@
       "roles": [],
       "ongoing": true,
       "exposure": {
-        "contractCount": 3,
-        "totalValueEUR": 56762.11,
-        "ajusteDiretoCount": 2,
-        "ajusteDiretoValueEUR": 22527.21,
-        "distinctBuyers": 3,
+        "contractCount": 4,
+        "totalValueEUR": 66125.64,
+        "ajusteDiretoCount": 3,
+        "ajusteDiretoValueEUR": 31890.74,
+        "distinctBuyers": 4,
         "firstYear": 2014,
         "lastYear": 2026,
-        "duringLinkCount": 3,
-        "duringLinkValueEUR": 56762.11
+        "duringLinkCount": 4,
+        "duringLinkValueEUR": 66125.64
       }
     }
   ],
@@ -68,8 +68,8 @@
       {
         "year": 2026,
         "supplier": {
-          "count": 1,
-          "valueEUR": 34234.9
+          "count": 2,
+          "valueEUR": 43598.43
         },
         "buyer": {
           "count": 0,
@@ -84,8 +84,8 @@
         "valueEUR": 34234.9
       },
       "Ajuste Direto Regime Geral": {
-        "count": 2,
-        "valueEUR": 22527.21
+        "count": 3,
+        "valueEUR": 31890.74
       }
     },
     "supplierTop": [
@@ -104,8 +104,17 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 15129.6,
         "otherPartyNif": "508881048",
-        "otherPartyName": "Arsenal do Alfeite, S. A.",
+        "otherPartyName": "Arsenal do Alfeite, S.A.",
         "object": "aquisição de chapa de construção naval para a NRP Sagres"
+      },
+      {
+        "id": 15986277,
+        "date": "2026-11-23",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 9363.53,
+        "otherPartyNif": "502173297",
+        "otherPartyName": "Município de Paços de Ferreira",
+        "object": "Aquisição de ferro para reposição de stock"
       },
       {
         "id": 1030191,
@@ -135,7 +144,7 @@
       "withAnuncioCount": 0,
       "meanDiscountPct": null
     },
-    "distinctBuyers": 3,
+    "distinctBuyers": 4,
     "distinctSuppliers": 0,
     "topBuyers": [
       {
@@ -146,9 +155,15 @@
       },
       {
         "nif": "508881048",
-        "name": "Arsenal do Alfeite, S. A.",
+        "name": "Arsenal do Alfeite, S.A.",
         "count": 1,
         "valueEUR": 15129.6
+      },
+      {
+        "nif": "502173297",
+        "name": "Município de Paços de Ferreira",
+        "count": 1,
+        "valueEUR": 9363.53
       },
       {
         "nif": "502678917",

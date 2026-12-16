@@ -1,0 +1,151 @@
+{
+  "schemaVersion": 1,
+  "holderId": 12494,
+  "name": "José Macário Custódio Correia",
+  "nif": null,
+  "oppositionKeys": [],
+  "declarations": [
+    {
+      "declarationId": 14770,
+      "natureType": 1,
+      "natureTypeLabel": "Inicial",
+      "year": 2026,
+      "startDate": "2026-07-12T23:00:00.000Z",
+      "endDate": "2028-12-31T18:11:00.000Z",
+      "entity": "AdP AQUA - Gestão Ambiental de Recursos Hídricos, S.A.",
+      "board": "Conselho de Administração",
+      "role": "Presidente",
+      "deliveryDate": "2026-09-08T19:19:50.060Z"
+    }
+  ],
+  "mostRecentDeclarationId": 14770,
+  "content": [
+    {
+      "declarationId": 14770,
+      "fields": [
+        {
+          "uuid": "6a4b3e2d-c82c-49f8-a1c0-5ad86ddb0d67",
+          "label": "Outro Cargo/Função",
+          "type": "Text",
+          "value": "Presidente"
+        },
+        {
+          "uuid": "d34723dc-dc8f-4515-abc3-eb2a16d58ed1",
+          "label": "Outro Titular",
+          "type": "Text",
+          "value": "José Macário Custódio Correia"
+        },
+        {
+          "uuid": "b8de313d-cc0d-445d-b211-368794d7a2df",
+          "label": "Exercício de funções em regime de exclusividade",
+          "type": "RadioBtn",
+          "value": "1"
+        },
+        {
+          "uuid": "54854c64-5845-40bb-a536-8c03da55420a",
+          "label": "Sexo",
+          "type": "RadioBtn",
+          "value": "M"
+        },
+        {
+          "uuid": "a5bf96eb-8af0-4c05-bb76-a15f57f8490d",
+          "label": "Naturalidade",
+          "type": "Text",
+          "value": "Tavira"
+        },
+        {
+          "uuid": "25fa81a1-70d2-4fca-8292-4717ba2e8cdb",
+          "label": "Data nascimento",
+          "type": "DatePicker",
+          "value": "1957-04-01T00:00:00"
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826211",
+          "label": "Estado Civil",
+          "type": "Multiselect",
+          "value": 2
+        },
+        {
+          "uuid": "2b75bfd8-392e-49d7-866f-1353a5e765c3",
+          "label": "Concelho",
+          "type": "Text",
+          "value": "Tavira"
+        }
+      ],
+      "lists": [
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 0,
+          "cells": {
+            "col1": "PRESIDENTE",
+            "col2": "ASSOCIAÇÃO REGANTES SOTAVENTO ALGARVIO",
+            "col3": "Associação sem fins lucrativos",
+            "col4": "TAVIRA",
+            "col5": "1",
+            "col6": "2022-12-12T19:16:00Z",
+            "col7": null,
+            "col8": null,
+            "col9": "502936010"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 1,
+          "cells": {
+            "col1": "Presidente da Mesa AG",
+            "col2": "FEDAGRI",
+            "col3": "ENTIDADE SEM FINS LUCRATIVOS",
+            "col4": "LOULÉ",
+            "col5": "0",
+            "col6": "2023-08-02T18:17:00Z",
+            "col7": null,
+            "col8": null,
+            "col9": "518293858"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 2,
+          "cells": {
+            "col1": "Gerente",
+            "col2": "AGRIBANORA, LDA",
+            "col3": "COMERCIAL LDA.",
+            "col4": "TAVIRA",
+            "col5": "0",
+            "col6": "2021-09-19T18:18:00Z",
+            "col7": "2026-07-12T23:00:00Z",
+            "col8": null,
+            "col9": "502707038"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 3,
+          "cells": {
+            "col1": "Presidente",
+            "col2": "Assembleia Municipal Faro",
+            "col3": "autarquia local",
+            "col4": "Faro",
+            "col5": "0",
+            "col6": "2025-10-27T00:00:00Z",
+            "col7": null,
+            "col8": null,
+            "col9": "506579425"
+          }
+        }
+      ],
+      "hiddenByReason": {
+        "0": 225,
+        "1": 111,
+        "4": 11,
+        "5": 1
+      }
+    }
+  ],
+  "provenance": {
+    "sourceId": "entidade_transparencia",
+    "sourceUrl": "https://entidadetransparencia.pt/titularidades/holder-12494/declaracoes",
+    "fetchedAt": "2026-12-16T16:00:32.443Z",
+    "extractorVersion": "ept-declarations@0.2.0"
+  }
+}

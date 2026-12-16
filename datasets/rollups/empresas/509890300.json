@@ -1,11 +1,21 @@
 {
   "schemaVersion": 1,
   "nif": "509890300",
-  "canonicalName": null,
+  "canonicalName": "Federação dos Bombeiros do Algarve",
   "declaredNames": [
     "Federação Bombeiros do Algarve"
   ],
-  "lifetime": null,
+  "country": {
+    "name": "Portugal",
+    "code": "PRT"
+  },
+  "lifetime": {
+    "totalContracts": 3,
+    "supplierCount": 3,
+    "supplierTotalEUR": 169433,
+    "buyerCount": 0,
+    "buyerTotalEUR": 0
+  },
   "politicians": [
     {
       "holderId": 6895,
@@ -18,13 +28,93 @@
         "Presidente AG"
       ],
       "ongoing": true,
-      "exposure": null
+      "exposure": {
+        "contractCount": 3,
+        "totalValueEUR": 169433,
+        "ajusteDiretoCount": 0,
+        "ajusteDiretoValueEUR": 0,
+        "distinctBuyers": 1,
+        "firstYear": 2024,
+        "lastYear": 2026,
+        "duringLinkCount": 3,
+        "duringLinkValueEUR": 169433
+      }
     }
   ],
   "activity": {
-    "perYear": [],
-    "byProcedureType": {},
-    "supplierTop": [],
+    "perYear": [
+      {
+        "year": 2024,
+        "supplier": {
+          "count": 1,
+          "valueEUR": 47874
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
+      },
+      {
+        "year": 2025,
+        "supplier": {
+          "count": 1,
+          "valueEUR": 55245
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
+      },
+      {
+        "year": 2026,
+        "supplier": {
+          "count": 1,
+          "valueEUR": 66314
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
+      }
+    ],
+    "byProcedureType": {
+      "Contratação excluída II": {
+        "count": 3,
+        "valueEUR": 169433
+      }
+    },
+    "supplierTop": [
+      {
+        "id": 15650457,
+        "date": "2026-09-21",
+        "procedureType": "Contratação excluída II",
+        "valueEUR": 66314,
+        "otherPartyNif": "506833224",
+        "otherPartyName": "Municipio de Vila Real de Santo António",
+        "object": "Protocolo de Colaboração com a Federação de Bombeiros do Algarve"
+      },
+      {
+        "id": 15662193,
+        "date": "2025-06-25",
+        "procedureType": "Contratação excluída II",
+        "valueEUR": 55245,
+        "otherPartyNif": "506833224",
+        "otherPartyName": "Municipio de Vila Real de Santo António",
+        "object": "Protocolo de cooperação para constituição do dispositivo especial de combate a Incêndios rurais no ano de 2025"
+      },
+      {
+        "id": 15602311,
+        "date": "2024-06-27",
+        "procedureType": "Contratação excluída II",
+        "valueEUR": 47874,
+        "otherPartyNif": "506833224",
+        "otherPartyName": "Municipio de Vila Real de Santo António",
+        "object": "PROTOCOLO - DECIR ALGARVE 2024"
+      }
+    ],
     "buyerTop": [],
     "competitorTop": [],
     "supplierNotShown": {
@@ -43,9 +133,16 @@
       "withAnuncioCount": 0,
       "meanDiscountPct": null
     },
-    "distinctBuyers": 0,
+    "distinctBuyers": 1,
     "distinctSuppliers": 0,
-    "topBuyers": [],
+    "topBuyers": [
+      {
+        "nif": "506833224",
+        "name": "Municipio de Vila Real de Santo António",
+        "count": 3,
+        "valueEUR": 169433
+      }
+    ],
     "topSuppliers": []
   }
 }

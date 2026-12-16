@@ -1,21 +1,21 @@
 {
   "schemaVersion": 1,
   "nif": "508085888",
-  "canonicalName": "Unidade Local de Saúde do Alentejo Central, E.P.E",
+  "canonicalName": "Unidade Local de Saúde do Alentejo Central, EPE",
   "declaredNames": [
     "Hospital do Espírito Santo de Évora, E.P.E.",
     "Unidade Local de Saúde do Alentejo Central, E.P.E."
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 11232,
-    "supplierCount": 6,
-    "supplierTotalEUR": 41141,
-    "buyerCount": 11226,
-    "buyerTotalEUR": 705430790.02
+    "totalContracts": 11770,
+    "supplierCount": 7,
+    "supplierTotalEUR": 49140.2,
+    "buyerCount": 11763,
+    "buyerTotalEUR": 736188283.09
   },
   "politicians": [
     {
@@ -36,15 +36,15 @@
       ],
       "ongoing": true,
       "exposure": {
-        "contractCount": 3,
-        "totalValueEUR": 40358,
+        "contractCount": 4,
+        "totalValueEUR": 48357.2,
         "ajusteDiretoCount": 1,
         "ajusteDiretoValueEUR": 11500,
         "distinctBuyers": 3,
         "firstYear": 2016,
-        "lastYear": 2025,
-        "duringLinkCount": 3,
-        "duringLinkValueEUR": 40358
+        "lastYear": 2026,
+        "duringLinkCount": 4,
+        "duringLinkValueEUR": 48357.2
       }
     }
   ],
@@ -141,8 +141,8 @@
           "valueEUR": 0
         },
         "buyer": {
-          "count": 570,
-          "valueEUR": 34168379.52
+          "count": 569,
+          "valueEUR": 34166174.52
         },
         "competitorCount": 0
       },
@@ -189,8 +189,8 @@
           "valueEUR": 0
         },
         "buyer": {
-          "count": 1117,
-          "valueEUR": 56882016.18
+          "count": 1114,
+          "valueEUR": 56916137.39
         },
         "competitorCount": 0
       },
@@ -201,8 +201,8 @@
           "valueEUR": 25000
         },
         "buyer": {
-          "count": 1312,
-          "valueEUR": 91631307.91
+          "count": 1315,
+          "valueEUR": 92215935.99
         },
         "competitorCount": 0
       },
@@ -213,28 +213,28 @@
           "valueEUR": 3858
         },
         "buyer": {
-          "count": 1287,
-          "valueEUR": 101382486.82
+          "count": 1398,
+          "valueEUR": 106455056.46
         },
         "competitorCount": 4
       },
       {
         "year": 2026,
         "supplier": {
-          "count": 0,
-          "valueEUR": 0
+          "count": 1,
+          "valueEUR": 7999.2
         },
         "buyer": {
-          "count": 796,
-          "valueEUR": 76631375.21
+          "count": 1142,
+          "valueEUR": 94267147.44
         },
-        "competitorCount": 0
+        "competitorCount": 3
       }
     ],
     "byProcedureType": {
       "Contratação excluída II": {
-        "count": 2,
-        "valueEUR": 28858
+        "count": 3,
+        "valueEUR": 36857.2
       },
       "Ajuste Direto Regime Geral": {
         "count": 1,
@@ -248,7 +248,7 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 25000,
         "otherPartyNif": "516726862",
-        "otherPartyName": "Unidade Local de Saúde de Loures-Odivelas, E. P. E.",
+        "otherPartyName": "Unidade Local de Saúde de Loures-Odivelas, EPE",
         "object": "14000028812024-ANÁLISES CLÍNICAS DE ANATOMIA PATOLÓGICA"
       },
       {
@@ -257,8 +257,17 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 11500,
         "otherPartyNif": "510745997",
-        "otherPartyName": "Centro Hospitalar do Algarve, E. P. E.",
+        "otherPartyName": "Unidade Local de Saúde do Algarve, E.P.E",
         "object": "Procedimento n.º 1.210/2016 - Realização de Exames no Hospital do Espírito Santo de Évora, EPE"
+      },
+      {
+        "id": 15711600,
+        "date": "2026-09-18",
+        "procedureType": "Contratação excluída II",
+        "valueEUR": 7999.2,
+        "otherPartyNif": "508481287",
+        "otherPartyName": "Unidade Local de Saúde de Santa Maria, E. P. E.",
+        "object": "Prestação de serviços referente ao envio de unidades terapêuticas de sangue para a Unidade Local de Saúde de Santa Maria, E.P.E"
       },
       {
         "id": 11899233,
@@ -326,8 +335,8 @@
         "date": "2014-01-29",
         "procedureType": "Ao abrigo de acordo-quadro (art.º 259.º)",
         "valueEUR": 4443674.34,
-        "otherPartyNif": "500139962",
-        "otherPartyName": "GLAXOSMITHKLINE-PROD FARMAC LD",
+        "otherPartyNif": "502440163",
+        "otherPartyName": "RES MEDICAL",
         "object": "Aquisição de Medicamentos Oncologicos"
       },
       {
@@ -381,6 +390,8 @@
         "procedureType": "Concurso público",
         "valueEUR": 3094240.5,
         "discountPct": 0,
+        "otherPartyNif": "502117281",
+        "otherPartyName": "Nova Serviços. Lda",
         "object": "Prestação de serviços de limpeza"
       },
       {
@@ -407,8 +418,8 @@
         "date": "2017-12-28",
         "procedureType": "Ao abrigo de acordo-quadro (art.º 259.º)",
         "valueEUR": 2636007.33,
-        "otherPartyNif": "500191360",
-        "otherPartyName": "MERCK SHARP & DOHME, LDA",
+        "otherPartyNif": "506415740",
+        "otherPartyName": "BIOGEN IDEC PORTUGAL",
         "object": "Aquisição de medicamentos do foro oncológico"
       },
       {
@@ -425,8 +436,8 @@
         "date": "2013-04-24",
         "procedureType": "Ao abrigo de acordo-quadro (art.º 259.º)",
         "valueEUR": 2333105.08,
-        "otherPartyNif": "500162166",
-        "otherPartyName": "LAB PFIZER LDA",
+        "otherPartyNif": "500139962",
+        "otherPartyName": "GLAXOSMITHKLINE-PROD FARMAC LD",
         "object": "Medicamentos do Foro Oncológico"
       },
       {
@@ -525,6 +536,8 @@
         "procedureType": "Concurso público",
         "valueEUR": 1802220,
         "discountPct": 0.4068,
+        "otherPartyNif": "501086110",
+        "otherPartyName": "WERFEN PORTUGAL LDA",
         "object": "110048/22 - Reagentes SARS-COV-2"
       },
       {
@@ -741,6 +754,15 @@
         "object": "Prestação de serviços referente ao envio de unidades terapêuticas de sangue para a Unidade Local de Saúde de Santa Maria, E.P.E."
       },
       {
+        "id": 15710224,
+        "date": "2026-09-18",
+        "procedureType": "Contratação excluída II",
+        "valueEUR": 44422,
+        "otherPartyNif": "508481287",
+        "otherPartyName": "Unidade Local de Saúde de Santa Maria, E. P. E.",
+        "object": "Prestação de serviços referente ao envio de unidades terapêuticas de sangue para a Unidade Local de Saúde de Santa Maria, E.P.E"
+      },
+      {
         "id": 11899193,
         "date": "2025-10-30",
         "procedureType": "Contratação excluída II",
@@ -750,6 +772,15 @@
         "object": "Prestação de serviços referente ao envio de unidades terapêuticas de sangue para a Unidade Local de Saúde de Santa Maria, E.P.E."
       },
       {
+        "id": 15710227,
+        "date": "2026-09-18",
+        "procedureType": "Contratação excluída II",
+        "valueEUR": 13740,
+        "otherPartyNif": "508481287",
+        "otherPartyName": "Unidade Local de Saúde de Santa Maria, E. P. E.",
+        "object": "Prestação de serviços referente ao envio de unidades terapêuticas de sangue para a Unidade Local de Saúde de Santa Maria, E.P.E"
+      },
+      {
         "id": 11899209,
         "date": "2025-10-30",
         "procedureType": "Contratação excluída II",
@@ -757,6 +788,15 @@
         "otherPartyNif": "508481287",
         "otherPartyName": "Unidade Local de Saúde de Santa Maria, E. P. E.",
         "object": "Prestação de serviços referente ao envio de unidades terapêuticas de sangue para a Unidade Local de Saúde de Santa Maria, E.P.E."
+      },
+      {
+        "id": 15711593,
+        "date": "2026-09-18",
+        "procedureType": "Contratação excluída II",
+        "valueEUR": 4168,
+        "otherPartyNif": "508481287",
+        "otherPartyName": "Unidade Local de Saúde de Santa Maria, E. P. E.",
+        "object": "Prestação de serviços referente ao envio de unidades terapêuticas de sangue para a Unidade Local de Saúde de Santa Maria, E.P.E"
       },
       {
         "id": 11899223,
@@ -773,8 +813,8 @@
       "valueEUR": 0
     },
     "buyerNotShown": {
-      "count": 11199,
-      "valueEUR": 538645655.22
+      "count": 11655,
+      "valueEUR": 561970541.38
     },
     "amendments": {
       "amendedContractCount": 0,
@@ -785,87 +825,87 @@
       "meanDiscountPct": null
     },
     "distinctBuyers": 3,
-    "distinctSuppliers": 891,
+    "distinctSuppliers": 954,
     "topBuyers": [
       {
         "nif": "516726862",
-        "name": "Unidade Local de Saúde de Loures-Odivelas, E. P. E.",
+        "name": "Unidade Local de Saúde de Loures-Odivelas, EPE",
         "count": 1,
         "valueEUR": 25000
       },
       {
-        "nif": "510745997",
-        "name": "Centro Hospitalar do Algarve, E. P. E.",
-        "count": 1,
-        "valueEUR": 11500
-      },
-      {
         "nif": "508481287",
         "name": "Unidade Local de Saúde de Santa Maria, E. P. E.",
+        "count": 2,
+        "valueEUR": 11857.2
+      },
+      {
+        "nif": "510745997",
+        "name": "Unidade Local de Saúde do Algarve, E.P.E",
         "count": 1,
-        "valueEUR": 3858
+        "valueEUR": 11500
       }
     ],
     "topSuppliers": [
       {
         "nif": "500189412",
         "name": "JANSSEN CILAG FARMACEUTICA LDA",
-        "count": 230,
-        "valueEUR": 50147450.23
+        "count": 249,
+        "valueEUR": 52182465.09
       },
       {
         "nif": "500191360",
         "name": "MERCK SHARP & DOME LDA",
-        "count": 221,
-        "valueEUR": 49450644.31
+        "count": 222,
+        "valueEUR": 49458755.71
       },
       {
         "nif": "500233810",
         "name": "ROCHE FARMACEUTICA QUIMICA LDA",
-        "count": 370,
-        "valueEUR": 44260666.32
+        "count": 371,
+        "valueEUR": 44391601.32
       },
       {
         "nif": "500063524",
         "name": "NOVARTIS FARMA-PROD FARMACEUT",
-        "count": 238,
-        "valueEUR": 34893082.46
-      },
-      {
-        "nif": "510229050",
-        "name": "ABBVIE LDA",
-        "count": 164,
-        "valueEUR": 27357625.42
-      },
-      {
-        "nif": "502942240",
-        "name": "ASTRAZENECA PROD FARM LDA",
-        "count": 135,
-        "valueEUR": 27351225.43
+        "count": 252,
+        "valueEUR": 39699923.78
       },
       {
         "nif": "500048193",
         "name": "BRISTOL-MYERS SQUIB FARMAC PORTUGUESA SA",
-        "count": 132,
-        "valueEUR": 27340682.76
+        "count": 150,
+        "valueEUR": 30495237.41
       },
       {
-        "nif": "500162166",
-        "name": "LAB PFIZER LDA",
-        "count": 232,
-        "valueEUR": 24934425.87
+        "nif": "510229050",
+        "name": "ABBVIE LDA",
+        "count": 168,
+        "valueEUR": 27723170.26
+      },
+      {
+        "nif": "502942240",
+        "name": "ASTRAZENECA PROD FARM LDA",
+        "count": 137,
+        "valueEUR": 27487626.55
       },
       {
         "nif": "504223933",
         "name": "MEDTRONIC PORTUGAL LDA",
-        "count": 232,
-        "valueEUR": 24014833.89
+        "count": 259,
+        "valueEUR": 26354074.69
+      },
+      {
+        "nif": "500162166",
+        "name": "LAB PFIZER LDA",
+        "count": 236,
+        "valueEUR": 25246858.33
       },
       {
         "nif": "500043256",
         "name": "BAYER PORTUGAL S A",
-        "count": 126,
-        "valueEUR": 23865661.52
+        "count": 131,
+        "valueEUR": 24310654.76
       }
     ]
   }

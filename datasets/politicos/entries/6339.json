@@ -2,9 +2,21 @@
   "schemaVersion": 1,
   "holderId": 6339,
   "name": "Isabel Maria Duarte de Almeida Rodrigues",
-  "nif": "175264520",
+  "nif": null,
   "oppositionKeys": [],
   "declarations": [
+    {
+      "declarationId": 15121,
+      "natureType": 1,
+      "natureTypeLabel": "Inicial",
+      "year": 2026,
+      "startDate": "2024-12-03T18:46:00.000Z",
+      "endDate": "2027-12-02T11:09:00.000Z",
+      "entity": "Comissão para a Igualdade e Contra a Discriminação Racial",
+      "board": "Presidente",
+      "role": "Presidente",
+      "deliveryDate": "2026-11-11T11:27:17.027Z"
+    },
     {
       "declarationId": 991,
       "natureType": 4,
@@ -18,8 +30,92 @@
       "deliveryDate": "2024-06-24T19:34:46.657Z"
     }
   ],
-  "mostRecentDeclarationId": 991,
+  "mostRecentDeclarationId": 15121,
   "content": [
+    {
+      "declarationId": 15121,
+      "fields": [
+        {
+          "uuid": "b8de313d-cc0d-445d-b211-368794d7a2df",
+          "label": "Exercício de funções em regime de exclusividade",
+          "type": "RadioBtn",
+          "value": "1"
+        },
+        {
+          "uuid": "54854c64-5845-40bb-a536-8c03da55420a",
+          "label": "Sexo",
+          "type": "RadioBtn",
+          "value": "F"
+        },
+        {
+          "uuid": "a5bf96eb-8af0-4c05-bb76-a15f57f8490d",
+          "label": "Naturalidade",
+          "type": "Text",
+          "value": "Matriz Horta"
+        },
+        {
+          "uuid": "25fa81a1-70d2-4fca-8292-4717ba2e8cdb",
+          "label": "Data nascimento",
+          "type": "DatePicker",
+          "value": "1965-02-03T00:00:00"
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826211",
+          "label": "Estado Civil",
+          "type": "Multiselect",
+          "value": 1
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826212",
+          "label": "Regime de Bens",
+          "type": "Multiselect",
+          "value": 0
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826213",
+          "label": "Nome do cônjuge ou unido/a de facto",
+          "type": "Text",
+          "value": "José António Cardoso Rodrigues"
+        },
+        {
+          "uuid": "2b75bfd8-392e-49d7-866f-1353a5e765c3",
+          "label": "Concelho",
+          "type": "Text",
+          "value": "Lisboa"
+        }
+      ],
+      "lists": [
+        {
+          "templateUuid": "70fdd906-58d5-4682-967d-90ae90805436",
+          "rowIndex": 0,
+          "cells": {
+            "col4": 0.25,
+            "col17": null
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 0,
+          "cells": {
+            "col1": "membro do Conselho de Administração",
+            "col2": "Fundação Res Publica",
+            "col3": "fundação",
+            "col4": "Avenida da República, 34, 8.º, 1050-193 Lisboa",
+            "col5": "0",
+            "col6": "2024-07-01T10:14:00Z",
+            "col7": "2027-07-01T10:16:00Z",
+            "col8": null,
+            "col9": "508519420"
+          }
+        }
+      ],
+      "hiddenByReason": {
+        "0": 223,
+        "1": 93,
+        "4": 11,
+        "5": 1
+      }
+    },
     {
       "declarationId": 991,
       "fields": [
@@ -99,7 +195,7 @@
   "provenance": {
     "sourceId": "entidade_transparencia",
     "sourceUrl": "https://entidadetransparencia.pt/titularidades/holder-6339/declaracoes",
-    "fetchedAt": "2026-04-22T16:48:16.977Z",
+    "fetchedAt": "2026-12-16T15:56:43.431Z",
     "extractorVersion": "ept-declarations@0.2.0"
   }
 }

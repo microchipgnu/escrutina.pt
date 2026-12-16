@@ -5,6 +5,24 @@
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-4898/declaracoes",
   "offices": [
     {
+      "role": "Vice-Presidente",
+      "entity": "AdP AQUA - Gestão Ambiental de Recursos Hídricos, S.A.",
+      "board": "Conselho de Administração",
+      "startDate": "2026-07-12T23:00:00.000Z",
+      "endDate": "2028-12-31T00:00:00.000Z",
+      "natureTypeLabel": "Inicial",
+      "year": 2026
+    },
+    {
+      "role": "Presidente",
+      "entity": "Estrutura de Missão para a Gestão do Plano Estratégico da Política Agrícola Comum no Continente",
+      "board": "Comissão Diretiva",
+      "startDate": "2026-05-18T15:40:00.000Z",
+      "endDate": "2026-07-11T23:00:00.000Z",
+      "natureTypeLabel": "Cessação",
+      "year": 2026
+    },
+    {
       "role": "Presidente",
       "entity": "Estrutura de Missão para a Gestão do Plano Estratégico da Política Agrícola Comum no Continente",
       "board": "Comissão Diretiva",
@@ -12,10 +30,19 @@
       "endDate": null,
       "natureTypeLabel": "Inicial",
       "year": 2026
+    },
+    {
+      "role": "Diretor-Geral",
+      "entity": "Direção-Geral da Agricultura e Desenvolvimento Rural",
+      "board": "Diretor-Geral",
+      "startDate": "2021-07-22T23:00:00.000Z",
+      "endDate": "2026-05-16T23:00:00.000Z",
+      "natureTypeLabel": "Cessação",
+      "year": 2026
     }
   ],
-  "declarationCount": 1,
-  "mostRecentDeclarationId": 14126,
+  "declarationCount": 4,
+  "mostRecentDeclarationId": 14434,
   "parliamentary": null,
   "companies": [
     {
@@ -23,6 +50,33 @@
       "displayName": "Diretor Geral Agricultura e Desenvolvimento Rural",
       "canonicalName": "Direção-Geral de Agricultura e Desenvolvimento Rural",
       "links": [
+        {
+          "kind": "activity",
+          "declarationId": 14434,
+          "ongoing": false,
+          "declaredRole": "Diretor Geral",
+          "declaredStartDate": "2021-07-22T23:00:00Z",
+          "declaredEndDate": "2026-05-16T23:00:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "activity",
+          "declarationId": 14433,
+          "ongoing": false,
+          "declaredRole": "Diretor Geral",
+          "declaredStartDate": "2021-07-22T23:00:00Z",
+          "declaredEndDate": "2026-05-16T23:00:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "activity",
+          "declarationId": 14339,
+          "ongoing": false,
+          "declaredRole": "Diretor Geral",
+          "declaredStartDate": "2021-07-22T23:00:00Z",
+          "declaredEndDate": "2026-05-16T23:00:00Z",
+          "declarationYear": 2026
+        },
         {
           "kind": "activity",
           "declarationId": 14126,
@@ -35,11 +89,38 @@
       ],
       "tier": "B",
       "exposure": null
+    },
+    {
+      "nif": "600087891",
+      "displayName": "Estrutura de Missão para a Gestão do PEPAC no Continente",
+      "canonicalName": "Estrutura de Missão para a Gestão do Plano Estratégico da Política Agrícola Comum no Continente",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 14434,
+          "ongoing": false,
+          "declaredRole": "Presidente",
+          "declaredStartDate": "2026-05-17T23:00:00Z",
+          "declaredEndDate": "2026-07-11T23:00:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "activity",
+          "declarationId": 14339,
+          "ongoing": false,
+          "declaredRole": "Presidente",
+          "declaredStartDate": "2023-02-27T00:00:00Z",
+          "declaredEndDate": "2026-07-11T23:00:00Z",
+          "declarationYear": 2026
+        }
+      ],
+      "tier": "B",
+      "exposure": null
     }
   ],
   "selfContracting": null,
   "totals": {
-    "linkedCompanies": 1,
+    "linkedCompanies": 2,
     "companiesWithContracts": 0,
     "totalExposureEUR": 0
   }

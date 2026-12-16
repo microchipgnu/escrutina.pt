@@ -7,14 +7,14 @@
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 1,
+    "totalContracts": 2,
     "supplierCount": 0,
     "supplierTotalEUR": 0,
-    "buyerCount": 1,
-    "buyerTotalEUR": 10658.24
+    "buyerCount": 2,
+    "buyerTotalEUR": 35658.24
   },
   "politicians": [
     {
@@ -44,11 +44,32 @@
           "valueEUR": 10658.24
         },
         "competitorCount": 0
+      },
+      {
+        "year": 2026,
+        "supplier": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "buyer": {
+          "count": 1,
+          "valueEUR": 25000
+        },
+        "competitorCount": 0
       }
     ],
     "byProcedureType": {},
     "supplierTop": [],
     "buyerTop": [
+      {
+        "id": 15998066,
+        "date": "2026-10-09",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 25000,
+        "otherPartyNif": "508920760",
+        "otherPartyName": "DIASDEMANOBRA - Unipessoal, Ld.ª",
+        "object": "Renovação do Telhado da Sede da Junta de Freguesia"
+      },
       {
         "id": 11558242,
         "date": "2025-06-26",
@@ -83,8 +104,8 @@
       {
         "nif": "508920760",
         "name": "DIASDEMANOBRA - Unipessoal, Ld.ª",
-        "count": 1,
-        "valueEUR": 10658.24
+        "count": 2,
+        "valueEUR": 35658.24
       }
     ]
   }

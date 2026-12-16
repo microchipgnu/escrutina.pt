@@ -10,6 +10,15 @@
       "board": "Junta de Freguesia",
       "startDate": "2025-10-22T23:00:00.000Z",
       "endDate": "2029-10-22T23:00:00.000Z",
+      "natureTypeLabel": "Replace",
+      "year": 2026
+    },
+    {
+      "role": "Presidente",
+      "entity": "Junta de Freguesia de Torre de Moncorvo",
+      "board": "Junta de Freguesia",
+      "startDate": "2025-10-22T23:00:00.000Z",
+      "endDate": "2029-10-22T23:00:00.000Z",
       "natureTypeLabel": "Substituição",
       "year": 2025
     },
@@ -23,15 +32,23 @@
       "year": 2025
     }
   ],
-  "declarationCount": 2,
-  "mostRecentDeclarationId": 9880,
+  "declarationCount": 3,
+  "mostRecentDeclarationId": 14516,
   "parliamentary": null,
   "companies": [
     {
       "nif": "505559188",
       "displayName": "Securitel Lda",
-      "canonicalName": "Securitel, Lda.",
+      "canonicalName": "Securitel, lda",
       "links": [
+        {
+          "kind": "shareholding",
+          "declarationId": 14516,
+          "ongoing": true,
+          "declaredSharePercent": 0.95,
+          "declaredSocialValueEUR": 570000,
+          "declarationYear": 2026
+        },
         {
           "kind": "shareholding",
           "declarationId": 9880,
@@ -118,6 +135,15 @@
       "links": [
         {
           "kind": "activity",
+          "declarationId": 14516,
+          "ongoing": false,
+          "declaredRole": "Secretario Mesa da Assembleia Geral",
+          "declaredStartDate": "2023-12-11T00:00:00Z",
+          "declaredEndDate": "2026-12-31T00:00:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "activity",
           "declarationId": 9880,
           "ongoing": false,
           "declaredRole": "Secretario Mesa da Assembleia Geral",
@@ -128,15 +154,15 @@
       ],
       "tier": "C",
       "exposure": {
-        "contractCount": 4,
-        "totalValueEUR": 51901.47,
+        "contractCount": 5,
+        "totalValueEUR": 71259.27,
         "ajusteDiretoCount": 2,
         "ajusteDiretoValueEUR": 19901.47,
         "distinctBuyers": 3,
         "firstYear": 2016,
         "lastYear": 2026,
-        "duringLinkCount": 3,
-        "duringLinkValueEUR": 51362.97,
+        "duringLinkCount": 4,
+        "duringLinkValueEUR": 70720.77,
         "byYear": [
           [
             2016,
@@ -150,8 +176,8 @@
           ],
           [
             2026,
-            1,
-            17000
+            2,
+            36357.8
           ]
         ]
       }
@@ -195,6 +221,6 @@
   "totals": {
     "linkedCompanies": 4,
     "companiesWithContracts": 2,
-    "totalExposureEUR": 605680.71
+    "totalExposureEUR": 625038.51
   }
 }

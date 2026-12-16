@@ -7,12 +7,12 @@
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 31,
-    "supplierCount": 31,
-    "supplierTotalEUR": 510385.4,
+    "totalContracts": 36,
+    "supplierCount": 36,
+    "supplierTotalEUR": 597585.4,
     "buyerCount": 0,
     "buyerTotalEUR": 0
   },
@@ -29,15 +29,15 @@
       ],
       "ongoing": true,
       "exposure": {
-        "contractCount": 32,
-        "totalValueEUR": 529035.4,
-        "ajusteDiretoCount": 25,
-        "ajusteDiretoValueEUR": 376740,
+        "contractCount": 36,
+        "totalValueEUR": 597585.4,
+        "ajusteDiretoCount": 27,
+        "ajusteDiretoValueEUR": 400260,
         "distinctBuyers": 18,
         "firstYear": 2020,
         "lastYear": 2026,
-        "duringLinkCount": 4,
-        "duringLinkValueEUR": 54660
+        "duringLinkCount": 8,
+        "duringLinkValueEUR": 123210
       }
     }
   ],
@@ -118,8 +118,8 @@
       {
         "year": 2026,
         "supplier": {
-          "count": 2,
-          "valueEUR": 29375
+          "count": 6,
+          "valueEUR": 97925
         },
         "buyer": {
           "count": 0,
@@ -130,16 +130,20 @@
     ],
     "byProcedureType": {
       "Ajuste Direto Regime Geral": {
-        "count": 25,
-        "valueEUR": 376740
+        "count": 27,
+        "valueEUR": 400260
       },
       "Consulta Prévia": {
-        "count": 5,
-        "valueEUR": 126142
+        "count": 6,
+        "valueEUR": 145042
       },
       "Contratação excluída II": {
         "count": 2,
         "valueEUR": 26153.4
+      },
+      "Concurso público": {
+        "count": 1,
+        "valueEUR": 26130
       }
     },
     "supplierTop": [
@@ -149,7 +153,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 39585,
         "otherPartyNif": "502971096",
-        "otherPartyName": "CI-AMAL - Comunidade Intermunicipal do Algarve",
+        "otherPartyName": "CI-AMAL-Comunidade Intermunicipal do Algarve",
         "object": "Aquisição de Serviços de Consultoria para Implementação e Dinamização de Programas e Sistemas de Indicadores do PDS"
       },
       {
@@ -161,6 +165,16 @@
         "otherPartyNif": "501190082",
         "otherPartyName": "Município de Estarreja",
         "object": "Serviço de facilitação e mediação de processo participativo - TRANS-Lighthouses"
+      },
+      {
+        "id": 15495121,
+        "date": "2026-08-13",
+        "procedureType": "Concurso público",
+        "valueEUR": 26130,
+        "discountPct": 0.129,
+        "otherPartyNif": "502971096",
+        "otherPartyName": "CI-AMAL-Comunidade Intermunicipal do Algarve",
+        "object": "O presente procedimento tem como objeto operacionalizar as atividades previstas para os Grupos de Trabalho 2 e 3 (GT2 e GT3), no âmbito do p"
       },
       {
         "id": 11003147,
@@ -177,7 +191,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 19990,
         "otherPartyNif": "505170876",
-        "otherPartyName": "Município de Lagos",
+        "otherPartyName": "MUNICIPIO DE LAGOS",
         "object": "Aquisição de serviços para apoio à elaboração , gestão e monitorização de instrumentos municipais de habitação de Lagos"
       },
       {
@@ -186,7 +200,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 19985,
         "otherPartyNif": "502971096",
-        "otherPartyName": "CI-AMAL - Comunidade Intermunicipal do Algarve",
+        "otherPartyName": "CI-AMAL-Comunidade Intermunicipal do Algarve",
         "object": "Serviços de Comunicação para o Observatório Transfronteiriço de Indústrias Culturais e criativas no âmbito do projeto Magalhães - Indústriai"
       },
       {
@@ -204,7 +218,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 19985,
         "otherPartyNif": "505170876",
-        "otherPartyName": "Município de Lagos",
+        "otherPartyName": "MUNICIPIO DE LAGOS",
         "object": "Aquisição de serviços de consultoria para elaboração do Diagnóstico Social, do Plano de Desenvolvimento Social e do Sistema de Informação no"
       },
       {
@@ -242,7 +256,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 19200,
         "otherPartyNif": "505170876",
-        "otherPartyName": "Município de Lagos",
+        "otherPartyName": "MUNICIPIO DE LAGOS",
         "object": "Aquisição de serviços de apoio na implementação da Estratégia Local de Habitação do Município de Lagos"
       },
       {
@@ -260,8 +274,17 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 19000,
         "otherPartyNif": "505170876",
-        "otherPartyName": "Município de Lagos",
+        "otherPartyName": "MUNICIPIO DE LAGOS",
         "object": "Aquisição de serviços para elaboração da estratégia local de habitação do Município de Lagos"
+      },
+      {
+        "id": 15763723,
+        "date": "2026-10-13",
+        "procedureType": "Consulta Prévia",
+        "valueEUR": 18900,
+        "otherPartyNif": "505187531",
+        "otherPartyName": "Município de Cascais",
+        "object": "Aquisição de serviços para revisão e redefinição do modelo do Orçamento Participativo Jovem"
       },
       {
         "id": 7630498,
@@ -288,7 +311,7 @@
         "valueEUR": 17787,
         "valueAmendedEUR": 17787,
         "otherPartyNif": "510089224",
-        "otherPartyName": "Instituto Português do Desporto e Juventude, I. P.",
+        "otherPartyName": "Instituto Português do Desporto e Juventude, I.P.",
         "object": "DAP 2021.0193 – Aquisição de serviços de consultoria para a elaboração do documento “Linhas Estratégicas para a Promoção da Participação Jov"
       },
       {
@@ -306,7 +329,7 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 16275,
         "otherPartyNif": "501305912",
-        "otherPartyName": "Município de Matosinhos",
+        "otherPartyName": "Câmara Municipal de Matosinhos",
         "object": "Aquisição de Assessoria Técnica no âmbito do Orçamento Participativo de Matosinhos 2026"
       },
       {
@@ -342,8 +365,17 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 14000,
         "otherPartyNif": "502971096",
-        "otherPartyName": "CI-AMAL - Comunidade Intermunicipal do Algarve",
+        "otherPartyName": "CI-AMAL-Comunidade Intermunicipal do Algarve",
         "object": "Aquisição de serviços de consultadoria para capacitação de empreendedores e elaboração do guia de apoio ao empreendedor no âmbito do projeto"
+      },
+      {
+        "id": 15731776,
+        "date": "2026-09-21",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 13920,
+        "otherPartyNif": "501138960",
+        "otherPartyName": "Município de Valongo",
+        "object": "Aquisição de serviços de assessoria técnica especializada para Elaboração Plano Municipal para a Igualdade e Não Discriminação de Valongo 20"
       },
       {
         "id": 7763280,
@@ -387,8 +419,17 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 9878.4,
         "otherPartyNif": "501305912",
-        "otherPartyName": "Município de Matosinhos",
+        "otherPartyName": "Câmara Municipal de Matosinhos",
         "object": "Aquisição de serviços com vista à assessoria técnica na conceção, desenvolvimento e avaliação dos Conselhos de Cidadãos previstos no Orçamen"
+      },
+      {
+        "id": 15886539,
+        "date": "2026-01-30",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 9600,
+        "otherPartyNif": "505170876",
+        "otherPartyName": "MUNICIPIO DE LAGOS",
+        "object": "Serviços de apoio na implementação da Estratégia Local de Habitação do Município"
       },
       {
         "id": 12032743,
@@ -396,7 +437,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 9010,
         "otherPartyNif": "502971096",
-        "otherPartyName": "CI-AMAL - Comunidade Intermunicipal do Algarve",
+        "otherPartyName": "CI-AMAL-Comunidade Intermunicipal do Algarve",
         "object": "Serviços de Apoio Técnico ao Projeto de Cooperação Europeia RuralSilverHubs (eSudoe 2021-2027)"
       },
       {
@@ -433,7 +474,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 5400,
         "otherPartyNif": "516480430",
-        "otherPartyName": "Instituto Nacional de Administração, I. P.",
+        "otherPartyName": "INA - INSTITUTO NACIONAL DE ADMINISTRAÇÃO, I.P.",
         "object": "Produção de conteúdos de formação MOOC sobre o tema Participação Cívica"
       }
     ],
@@ -473,23 +514,32 @@
       "amendmentDeltaEUR": 0
     },
     "discounts": {
-      "withAnuncioCount": 0,
-      "meanDiscountPct": null
+      "withAnuncioCount": 1,
+      "meanDiscountPct": 0.129,
+      "histogram": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ]
     },
     "distinctBuyers": 18,
     "distinctSuppliers": 0,
     "topBuyers": [
       {
         "nif": "502971096",
-        "name": "CI-AMAL - Comunidade Intermunicipal do Algarve",
-        "count": 4,
-        "valueEUR": 82580
+        "name": "CI-AMAL-Comunidade Intermunicipal do Algarve",
+        "count": 5,
+        "valueEUR": 108710
       },
       {
         "nif": "505170876",
-        "name": "Município de Lagos",
-        "count": 4,
-        "valueEUR": 78175
+        "name": "MUNICIPIO DE LAGOS",
+        "count": 5,
+        "valueEUR": 87775
       },
       {
         "nif": "506321894",
@@ -502,6 +552,12 @@
         "name": "Município de São Brás de Alportel",
         "count": 2,
         "valueEUR": 37980
+      },
+      {
+        "nif": "505187531",
+        "name": "Município de Cascais",
+        "count": 3,
+        "valueEUR": 36824
       },
       {
         "nif": "500745943",
@@ -523,21 +579,15 @@
       },
       {
         "nif": "501305912",
-        "name": "Município de Matosinhos",
+        "name": "Câmara Municipal de Matosinhos",
         "count": 2,
         "valueEUR": 26153.4
       },
       {
-        "nif": "506804240",
-        "name": "Município de Lagoa",
-        "count": 1,
-        "valueEUR": 23800
-      },
-      {
-        "nif": "504293125",
-        "name": "Município de Odivelas",
+        "nif": "501138960",
+        "name": "Município de Valongo",
         "count": 2,
-        "valueEUR": 22195
+        "valueEUR": 25830
       }
     ],
     "topSuppliers": []

@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
   "nif": "501136517",
-  "canonicalName": "Federação Portuguesa de Atletismo (FPA)",
+  "canonicalName": "FEDERAÇÃO PORTUGUESA DE ATLETISMO",
   "declaredNames": [
     "Federação Portuguesa de Atletismo"
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 7,
-    "supplierCount": 7,
-    "supplierTotalEUR": 58769.09,
+    "totalContracts": 8,
+    "supplierCount": 8,
+    "supplierTotalEUR": 78769.09,
     "buyerCount": 0,
     "buyerTotalEUR": 0
   },
@@ -29,15 +29,15 @@
       ],
       "ongoing": true,
       "exposure": {
-        "contractCount": 2,
-        "totalValueEUR": 39020,
+        "contractCount": 3,
+        "totalValueEUR": 59020,
         "ajusteDiretoCount": 2,
         "ajusteDiretoValueEUR": 39020,
-        "distinctBuyers": 2,
+        "distinctBuyers": 3,
         "firstYear": 2016,
-        "lastYear": 2025,
-        "duringLinkCount": 1,
-        "duringLinkValueEUR": 23000
+        "lastYear": 2026,
+        "duringLinkCount": 2,
+        "duringLinkValueEUR": 43000
       }
     },
     {
@@ -52,15 +52,38 @@
       ],
       "ongoing": false,
       "exposure": {
-        "contractCount": 2,
-        "totalValueEUR": 39020,
+        "contractCount": 3,
+        "totalValueEUR": 59020,
         "ajusteDiretoCount": 2,
         "ajusteDiretoValueEUR": 39020,
-        "distinctBuyers": 2,
+        "distinctBuyers": 3,
         "firstYear": 2016,
-        "lastYear": 2025,
+        "lastYear": 2026,
         "duringLinkCount": 1,
         "duringLinkValueEUR": 23000
+      }
+    },
+    {
+      "holderId": 12488,
+      "name": "Rui Manuel Duarte Vieira",
+      "tier": "B",
+      "kinds": [
+        "activity"
+      ],
+      "roles": [
+        "Vice-Presidente"
+      ],
+      "ongoing": false,
+      "exposure": {
+        "contractCount": 3,
+        "totalValueEUR": 59020,
+        "ajusteDiretoCount": 2,
+        "ajusteDiretoValueEUR": 39020,
+        "distinctBuyers": 3,
+        "firstYear": 2016,
+        "lastYear": 2026,
+        "duringLinkCount": 0,
+        "duringLinkValueEUR": 0
       }
     }
   ],
@@ -89,12 +112,28 @@
           "valueEUR": 0
         },
         "competitorCount": 0
+      },
+      {
+        "year": 2026,
+        "supplier": {
+          "count": 1,
+          "valueEUR": 20000
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
       }
     ],
     "byProcedureType": {
       "Ajuste Direto Regime Geral": {
         "count": 2,
         "valueEUR": 39020
+      },
+      "Contratação excluída II": {
+        "count": 1,
+        "valueEUR": 20000
       }
     },
     "supplierTop": [
@@ -108,12 +147,21 @@
         "object": "Promoção e Organização dos Campeonatos Nacionais de Montanha (Up-Hill) e Trail"
       },
       {
+        "id": 15678961,
+        "date": "2026-02-18",
+        "procedureType": "Contratação excluída II",
+        "valueEUR": 20000,
+        "otherPartyNif": "506833224",
+        "otherPartyName": "Municipio de Vila Real de Santo António",
+        "object": "Atribuição apoio financeiro - Campeonatos Nacionais 5km Estrada"
+      },
+      {
         "id": 2692019,
         "date": "2016-11-18",
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 16020,
         "otherPartyNif": "672002515",
-        "otherPartyName": "Secretaria Regional da Educação e Cultura",
+        "otherPartyName": "Secretaria Regional da Educação, Cultura e Desporto",
         "object": "AQUISIÇÃO DE SISTEMA DE CRONOMETRAGEM ELETRÓNICA EM VÍDEO FINISH PARA APETRECHAMENTO DA PISTA DE ATLETISMO DO ESTÁDIO JOÃO PAULO II"
       }
     ],
@@ -135,7 +183,7 @@
       "withAnuncioCount": 0,
       "meanDiscountPct": null
     },
-    "distinctBuyers": 2,
+    "distinctBuyers": 3,
     "distinctSuppliers": 0,
     "topBuyers": [
       {
@@ -145,8 +193,14 @@
         "valueEUR": 23000
       },
       {
+        "nif": "506833224",
+        "name": "Municipio de Vila Real de Santo António",
+        "count": 1,
+        "valueEUR": 20000
+      },
+      {
         "nif": "672002515",
-        "name": "Secretaria Regional da Educação e Cultura",
+        "name": "Secretaria Regional da Educação, Cultura e Desporto",
         "count": 1,
         "valueEUR": 16020
       }

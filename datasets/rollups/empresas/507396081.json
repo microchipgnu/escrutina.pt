@@ -1,21 +1,21 @@
 {
   "schemaVersion": 1,
   "nif": "507396081",
-  "canonicalName": "EMAC - Empresa Municipal de Ambiente de Cascais, E. M., S. A.",
+  "canonicalName": "EMAC - Empresa de Ambiente de Cascais, EM, SA",
   "declaredNames": [
     "EMAC-Empresa Municipal de Ambiente de Cascais",
     "emac"
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 2091,
-    "supplierCount": 16,
-    "supplierTotalEUR": 239161.69,
-    "buyerCount": 2075,
-    "buyerTotalEUR": 216296992.6
+    "totalContracts": 2164,
+    "supplierCount": 17,
+    "supplierTotalEUR": 241186.08,
+    "buyerCount": 2147,
+    "buyerTotalEUR": 228715474.78
   },
   "politicians": [
     {
@@ -30,13 +30,13 @@
       ],
       "ongoing": false,
       "exposure": {
-        "contractCount": 13,
-        "totalValueEUR": 202974.77,
-        "ajusteDiretoCount": 12,
-        "ajusteDiretoValueEUR": 144145.01,
+        "contractCount": 14,
+        "totalValueEUR": 204999.16,
+        "ajusteDiretoCount": 13,
+        "ajusteDiretoValueEUR": 146169.4,
         "distinctBuyers": 6,
         "firstYear": 2013,
-        "lastYear": 2024,
+        "lastYear": 2026,
         "duringLinkCount": 2,
         "duringLinkValueEUR": 69405.21
       }
@@ -53,15 +53,15 @@
       ],
       "ongoing": true,
       "exposure": {
-        "contractCount": 13,
-        "totalValueEUR": 202974.77,
-        "ajusteDiretoCount": 12,
-        "ajusteDiretoValueEUR": 144145.01,
+        "contractCount": 14,
+        "totalValueEUR": 204999.16,
+        "ajusteDiretoCount": 13,
+        "ajusteDiretoValueEUR": 146169.4,
         "distinctBuyers": 6,
         "firstYear": 2013,
-        "lastYear": 2024,
-        "duringLinkCount": 0,
-        "duringLinkValueEUR": 0
+        "lastYear": 2026,
+        "duringLinkCount": 1,
+        "duringLinkValueEUR": 2024.39
       }
     }
   ],
@@ -238,20 +238,20 @@
       {
         "year": 2026,
         "supplier": {
-          "count": 0,
-          "valueEUR": 0
+          "count": 1,
+          "valueEUR": 2024.39
         },
         "buyer": {
-          "count": 128,
-          "valueEUR": 13674552.61
+          "count": 176,
+          "valueEUR": 23570560.76
         },
         "competitorCount": 0
       }
     ],
     "byProcedureType": {
       "Ajuste Direto Regime Geral": {
-        "count": 12,
-        "valueEUR": 144145.01
+        "count": 13,
+        "valueEUR": 146169.4
       },
       "Concurso público": {
         "count": 1,
@@ -302,7 +302,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 11142.84,
         "otherPartyNif": "600083942",
-        "otherPartyName": "Direção-Geral de Armamento e Infraestruturas de Defesa",
+        "otherPartyName": "DIREÇÃO-GERAL DE ARMAMENTO E INFRAESTRUTURAS DE DEFESA",
         "object": "Limpeza dos terrenos militares do Paiol de São Gonçalo"
       },
       {
@@ -338,7 +338,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 8634.5,
         "otherPartyNif": "502444010",
-        "otherPartyName": "Tratolixo - Tratamento de Residuos Sólidos, E. I. M. - Empresa Intermunicipal, S. A.",
+        "otherPartyName": "Tratolixo - Tratamento de Residuos Sólidos, EIM - Empresa Intermunicipal, SA",
         "object": "Team Building"
       },
       {
@@ -367,6 +367,15 @@
         "otherPartyNif": "510835791",
         "otherPartyName": "União das Freguesias de Cascais e Estoril",
         "object": "Aquisição de serviços de reparação e manutenção dos parques infantis"
+      },
+      {
+        "id": 15770738,
+        "date": "2026-07-15",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 2024.39,
+        "otherPartyNif": "510835635",
+        "otherPartyName": "União das Freguesias de Carcavelos e Parede",
+        "object": "Aquisição de serviços para realização de atividades ao ar livre no Pedra Amarela Campo Base, no âmbito das férias escolares das CAFs"
       },
       {
         "id": 11063381,
@@ -418,6 +427,16 @@
         "object": "AD010.FIE.2020 - Fornecimento de Combustíveis Rodoviários"
       },
       {
+        "id": 15496392,
+        "date": "2026-08-12",
+        "procedureType": "Concurso público",
+        "valueEUR": 2728301.91,
+        "discountPct": 0.5824,
+        "otherPartyNif": "500940231",
+        "otherPartyName": "Generali Seguros, S.A",
+        "object": "CPUB003DGF2026 - Aquisição de serviços de seguros"
+      },
+      {
         "id": 7621059,
         "date": "2021-04-19",
         "procedureType": "Concurso público",
@@ -426,6 +445,16 @@
         "otherPartyNif": "501689168",
         "otherPartyName": "LUSITÂNIA COMPANHIA DE SEGUROS, S.A.",
         "object": "CPUB001.DFR.2021 - Aquisição de serviços de seguros"
+      },
+      {
+        "id": 15511612,
+        "date": "2026-08-18",
+        "procedureType": "Concurso público",
+        "valueEUR": 2077857.85,
+        "discountPct": 0.682,
+        "otherPartyNif": "501689168",
+        "otherPartyName": "Lusitania - Companhia de Seguros, S.A.",
+        "object": "CPUB003DGF2026 - Aquisição de serviços de seguros"
       },
       {
         "id": 10761312,
@@ -751,6 +780,7 @@
         "date": "2026-07-21",
         "procedureType": "Concurso público",
         "valueEUR": 575000,
+        "valueAmendedEUR": 562846.97,
         "discountPct": 0.2323,
         "otherPartyNif": "504229753",
         "otherPartyName": "UNIKONSTRÓI, Lda.",
@@ -793,6 +823,16 @@
         "otherPartyNif": "500594120",
         "otherPartyName": "CERCICA - Cooperativa de Educação, Reabilitação e Capacitação para a Inclusão em Cascais, C. R. L.",
         "object": "Aquisição de serviços de manutenção de jardins e espaços verdes realizada por equipas de jardinagem da CERCICA"
+      },
+      {
+        "id": 15959825,
+        "date": "2026-11-19",
+        "procedureType": "Concurso público",
+        "valueEUR": 549999.84,
+        "discountPct": 0,
+        "otherPartyNif": "500249725",
+        "otherPartyName": "SILVEX - Indústria de Plásticos e Papeis, S.A.",
+        "object": "CPUB002DEC2026 - Aquisição de Sacos Verdes - Projeto \"Separação de Biorresíduos\""
       },
       {
         "id": 10839132,
@@ -844,35 +884,6 @@
         "otherPartyNif": "500249725",
         "otherPartyName": "Silvex, Indústria de Plásticos e Papeis, S.A",
         "object": "CPUB004.DTO.2022 - Aquisição de Sacos Verdes Operação POSEUR-03-1911-FC-000296 - Recolha de Resíduos Urbanos Biodegradáveis no Concelho de C"
-      },
-      {
-        "id": 8708802,
-        "date": "2017-08-14",
-        "procedureType": "Concurso público",
-        "valueEUR": 511756.35,
-        "discountPct": 0.0063,
-        "otherPartyNif": "502050942",
-        "otherPartyName": "Vibeiras - Sociedade Comercial de Plantas, S.A.",
-        "object": "PROC. Nº CP 001.DMT.2017 - Empreitada para a Execução do Parque Urbano do Penedo"
-      },
-      {
-        "id": 11320387,
-        "date": "2025-02-28",
-        "procedureType": "Concurso público",
-        "valueEUR": 509028.7,
-        "discountPct": 0.7158,
-        "otherPartyNif": "501525882",
-        "otherPartyName": "BANCO COMERCIAL PORTUGUÊS, S.A.",
-        "object": "CPUB009DFJ2024 - Locação financeira mobiliária para aquisição de viaturas"
-      },
-      {
-        "id": 3041994,
-        "date": "2017-02-14",
-        "procedureType": "Ajuste Direto Regime Geral",
-        "valueEUR": 505668.64,
-        "otherPartyNif": "503505390",
-        "otherPartyName": "RECOLTE SERVIÇOS E MEIO AMBIENTE SA",
-        "object": "PROC.º N.º 001.DTO.2017 - (“Prestação de Serviços de Recolha de Resíduos Sólidos Urbanos Indiferenciados, Lavagem, Desinfeção e Desodorizaçã"
       }
     ],
     "competitorTop": [],
@@ -881,8 +892,8 @@
       "valueEUR": 0
     },
     "buyerNotShown": {
-      "count": 1820,
-      "valueEUR": 142019803.05
+      "count": 1868,
+      "valueEUR": 148086105.29
     },
     "amendments": {
       "amendedContractCount": 0,
@@ -902,7 +913,7 @@
       ]
     },
     "distinctBuyers": 6,
-    "distinctSuppliers": 520,
+    "distinctSuppliers": 531,
     "topBuyers": [
       {
         "nif": "500745471",
@@ -919,12 +930,12 @@
       {
         "nif": "510835635",
         "name": "União das Freguesias de Carcavelos e Parede",
-        "count": 3,
-        "valueEUR": 32975.45
+        "count": 4,
+        "valueEUR": 34999.84
       },
       {
         "nif": "600083942",
-        "name": "Direção-Geral de Armamento e Infraestruturas de Defesa",
+        "name": "DIREÇÃO-GERAL DE ARMAMENTO E INFRAESTRUTURAS DE DEFESA",
         "count": 1,
         "valueEUR": 11142.84
       },
@@ -936,7 +947,7 @@
       },
       {
         "nif": "502444010",
-        "name": "Tratolixo - Tratamento de Residuos Sólidos, E. I. M. - Empresa Intermunicipal, S. A.",
+        "name": "Tratolixo - Tratamento de Residuos Sólidos, EIM - Empresa Intermunicipal, SA",
         "count": 1,
         "valueEUR": 8634.5
       }
@@ -945,8 +956,8 @@
       {
         "nif": "500697370",
         "name": "PETRÓLEOS DE PORTUGAL- PETROGAL S.A.",
-        "count": 8,
-        "valueEUR": 20323028.38
+        "count": 10,
+        "valueEUR": 20867696.38
       },
       {
         "nif": "500960046",
@@ -957,20 +968,20 @@
       {
         "nif": "505051931",
         "name": "AUTO-SUECO PORTUGAL – VEÍCULOS PESADOS, SA.",
-        "count": 26,
-        "valueEUR": 10337600
-      },
-      {
-        "nif": "501777407",
-        "name": "Certoma - Comércio Técnico de Máquinas, Lda.",
-        "count": 37,
-        "valueEUR": 8151635.03
+        "count": 27,
+        "valueEUR": 10387600
       },
       {
         "nif": "501689168",
         "name": "Lusitânia, Companhia de Seguros, SA",
-        "count": 6,
-        "valueEUR": 7824245.31
+        "count": 8,
+        "valueEUR": 10313216.81
+      },
+      {
+        "nif": "501777407",
+        "name": "Certoma - Comércio Técnico de Máquinas, Lda.",
+        "count": 38,
+        "valueEUR": 8345409.03
       },
       {
         "nif": "502929995",

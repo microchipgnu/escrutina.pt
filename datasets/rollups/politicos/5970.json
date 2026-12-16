@@ -10,6 +10,15 @@
       "board": "Assembleia da República",
       "startDate": "2025-06-02T23:00:00.000Z",
       "endDate": null,
+      "natureTypeLabel": "Substituição",
+      "year": 2026
+    },
+    {
+      "role": "Deputado",
+      "entity": "Assembleia da República",
+      "board": "Assembleia da República",
+      "startDate": "2025-06-02T23:00:00.000Z",
+      "endDate": null,
       "natureTypeLabel": "ReElection",
       "year": 2025
     },
@@ -59,8 +68,8 @@
       "year": 2024
     }
   ],
-  "declarationCount": 7,
-  "mostRecentDeclarationId": 7155,
+  "declarationCount": 8,
+  "mostRecentDeclarationId": 14935,
   "parliamentary": {
     "matched": true,
     "ambiguous": false,
@@ -73,8 +82,8 @@
       "XVI",
       "XVII"
     ],
-    "initiativeCount": 344,
-    "interventionCount": 68,
+    "initiativeCount": 443,
+    "interventionCount": 118,
     "committeeCount": 0
   },
   "companies": [
@@ -82,6 +91,23 @@
       "nif": "500940673",
       "displayName": "PCP",
       "links": [
+        {
+          "kind": "activity",
+          "declarationId": 14935,
+          "ongoing": false,
+          "declaredRole": "Secretario Geral",
+          "declaredStartDate": "2022-11-12T14:55:00Z",
+          "declaredEndDate": "2024-12-14T14:56:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "activity",
+          "declarationId": 14935,
+          "ongoing": true,
+          "declaredRole": "Secretário Geral",
+          "declaredStartDate": "2024-12-14T14:57:00Z",
+          "declarationYear": 2026
+        },
         {
           "kind": "activity",
           "declarationId": 7155,
@@ -142,6 +168,23 @@
       "displayName": "Assembleia da Republica",
       "canonicalName": "Assembleia da República",
       "links": [
+        {
+          "kind": "activity",
+          "declarationId": 14935,
+          "ongoing": false,
+          "declaredRole": "Deputado",
+          "declaredStartDate": "2024-03-26T14:59:00Z",
+          "declaredEndDate": "2025-06-02T16:06:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "activity",
+          "declarationId": 14935,
+          "ongoing": true,
+          "declaredRole": "Deputado",
+          "declaredStartDate": "2025-06-03T16:09:00Z",
+          "declarationYear": 2026
+        },
         {
           "kind": "activity",
           "declarationId": 7155,

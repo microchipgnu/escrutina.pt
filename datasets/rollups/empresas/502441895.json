@@ -7,12 +7,12 @@
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 29,
-    "supplierCount": 3,
-    "supplierTotalEUR": 41436,
+    "totalContracts": 30,
+    "supplierCount": 4,
+    "supplierTotalEUR": 46036,
     "buyerCount": 26,
     "buyerTotalEUR": 480218.09
   },
@@ -29,13 +29,13 @@
       ],
       "ongoing": false,
       "exposure": {
-        "contractCount": 1,
-        "totalValueEUR": 11336,
-        "ajusteDiretoCount": 1,
-        "ajusteDiretoValueEUR": 11336,
-        "distinctBuyers": 1,
+        "contractCount": 2,
+        "totalValueEUR": 15936,
+        "ajusteDiretoCount": 2,
+        "ajusteDiretoValueEUR": 15936,
+        "distinctBuyers": 2,
         "firstYear": 2013,
-        "lastYear": 2013,
+        "lastYear": 2026,
         "duringLinkCount": 0,
         "duringLinkValueEUR": 0
       }
@@ -162,12 +162,24 @@
           "valueEUR": 48630
         },
         "competitorCount": 0
+      },
+      {
+        "year": 2026,
+        "supplier": {
+          "count": 1,
+          "valueEUR": 4600
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
       }
     ],
     "byProcedureType": {
       "Ajuste Direto Regime Geral": {
-        "count": 1,
-        "valueEUR": 11336
+        "count": 2,
+        "valueEUR": 15936
       }
     },
     "supplierTop": [
@@ -177,8 +189,17 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 11336,
         "otherPartyNif": "510342647",
-        "otherPartyName": "Instituto da Conservação da Natureza e das Florestas, I. P.",
+        "otherPartyName": "Instituto da Conservação da Natureza e das Florestas, IP",
         "object": "Análise de amostras para despiste do nemátodo da madeira do pinheiro"
+      },
+      {
+        "id": 16031830,
+        "date": "2026-11-30",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 4600,
+        "otherPartyNif": "510345271",
+        "otherPartyName": "Instituto Nacional de Investigação Agrária e Veterinária, IP",
+        "object": "AQUISIÇÃO DE SERVIÇOS ESPECIALIZADOS DE APOIO TERRITORIAL À INSTALAÇÃO, OPERAÇÃO E MANUTENÇÃO DE ARMADILHAS NO ÂMBITO DO PROJETO OHVENET: SA"
       }
     ],
     "buyerTop": [
@@ -446,14 +467,20 @@
       "withAnuncioCount": 0,
       "meanDiscountPct": null
     },
-    "distinctBuyers": 1,
+    "distinctBuyers": 2,
     "distinctSuppliers": 15,
     "topBuyers": [
       {
         "nif": "510342647",
-        "name": "Instituto da Conservação da Natureza e das Florestas, I. P.",
+        "name": "Instituto da Conservação da Natureza e das Florestas, IP",
         "count": 1,
         "valueEUR": 11336
+      },
+      {
+        "nif": "510345271",
+        "name": "Instituto Nacional de Investigação Agrária e Veterinária, IP",
+        "count": 1,
+        "valueEUR": 4600
       }
     ],
     "topSuppliers": [

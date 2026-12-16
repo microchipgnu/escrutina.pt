@@ -7,12 +7,12 @@
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 11,
-    "supplierCount": 6,
-    "supplierTotalEUR": 550745.39,
+    "totalContracts": 12,
+    "supplierCount": 7,
+    "supplierTotalEUR": 760905.59,
     "buyerCount": 5,
     "buyerTotalEUR": 640936.64
   },
@@ -29,15 +29,15 @@
       ],
       "ongoing": false,
       "exposure": {
-        "contractCount": 6,
-        "totalValueEUR": 550745.39,
-        "ajusteDiretoCount": 6,
-        "ajusteDiretoValueEUR": 550745.39,
+        "contractCount": 7,
+        "totalValueEUR": 760905.59,
+        "ajusteDiretoCount": 7,
+        "ajusteDiretoValueEUR": 760905.59,
         "distinctBuyers": 1,
         "firstYear": 2020,
-        "lastYear": 2025,
-        "duringLinkCount": 0,
-        "duringLinkValueEUR": 0
+        "lastYear": 2026,
+        "duringLinkCount": 1,
+        "duringLinkValueEUR": 210160.2
       }
     }
   ],
@@ -126,15 +126,36 @@
           "valueEUR": 382688.21
         },
         "competitorCount": 0
+      },
+      {
+        "year": 2026,
+        "supplier": {
+          "count": 1,
+          "valueEUR": 210160.2
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
       }
     ],
     "byProcedureType": {
       "Ajuste Direto Regime Geral": {
-        "count": 6,
-        "valueEUR": 550745.39
+        "count": 7,
+        "valueEUR": 760905.59
       }
     },
     "supplierTop": [
+      {
+        "id": 15535506,
+        "date": "2026-08-26",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 210160.2,
+        "otherPartyNif": "505330768",
+        "otherPartyName": "Município da Covilhã",
+        "object": "AQUISIÇÃO DE SERVIÇOS DE CONFEÇÃO E FORNECIMENTO DE REFEIÇÕES ESCOLARES - JARDIM DE INFÂNCIA E ESCOLA BÁSICA DO CANHOSO E TEIXOSO"
+      },
       {
         "id": 11635733,
         "date": "2025-08-08",
@@ -263,8 +284,8 @@
       {
         "nif": "505330768",
         "name": "Município da Covilhã",
-        "count": 6,
-        "valueEUR": 550745.39
+        "count": 7,
+        "valueEUR": 760905.59
       }
     ],
     "topSuppliers": [

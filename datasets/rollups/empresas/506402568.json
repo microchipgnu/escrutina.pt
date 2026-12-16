@@ -7,12 +7,12 @@
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 161,
-    "supplierCount": 161,
-    "supplierTotalEUR": 3239623.23,
+    "totalContracts": 170,
+    "supplierCount": 170,
+    "supplierTotalEUR": 3387135.91,
     "buyerCount": 0,
     "buyerTotalEUR": 0
   },
@@ -29,15 +29,15 @@
       ],
       "ongoing": true,
       "exposure": {
-        "contractCount": 150,
-        "totalValueEUR": 2961458.43,
-        "ajusteDiretoCount": 147,
-        "ajusteDiretoValueEUR": 2563132.5,
+        "contractCount": 159,
+        "totalValueEUR": 3108971.11,
+        "ajusteDiretoCount": 155,
+        "ajusteDiretoValueEUR": 2693593.71,
         "distinctBuyers": 23,
         "firstYear": 2012,
         "lastYear": 2026,
-        "duringLinkCount": 141,
-        "duringLinkValueEUR": 2681430.97
+        "duringLinkCount": 150,
+        "duringLinkValueEUR": 2828943.65
       }
     }
   ],
@@ -214,8 +214,8 @@
       {
         "year": 2026,
         "supplier": {
-          "count": 3,
-          "valueEUR": 17205.17
+          "count": 12,
+          "valueEUR": 164717.85
         },
         "buyer": {
           "count": 0,
@@ -226,12 +226,16 @@
     ],
     "byProcedureType": {
       "Ajuste Direto Regime Geral": {
-        "count": 147,
-        "valueEUR": 2563132.5
+        "count": 155,
+        "valueEUR": 2693593.71
       },
       "Concurso público": {
         "count": 3,
         "valueEUR": 398325.93
+      },
+      "Consulta Prévia": {
+        "count": 1,
+        "valueEUR": 17051.47
       }
     },
     "supplierTop": [
@@ -242,7 +246,7 @@
         "valueEUR": 327326.07,
         "discountPct": 0.1735,
         "otherPartyNif": "510928897",
-        "otherPartyName": "Instituto da Segurança Social dos Açores, I. P. R. A.",
+        "otherPartyName": "Instituto da Segurança Social dos Açores, IPRA",
         "object": "Fornecimento  \"Leite Meio Gordo Vaca UHT - 1L\" e \"Manteiga com Sal - 250 GR\" para  Arquipélago dos Açores"
       },
       {
@@ -251,7 +255,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 149772.18,
         "otherPartyNif": "510928897",
-        "otherPartyName": "Instituto da Segurança Social dos Açores, I. P. R. A.",
+        "otherPartyName": "Instituto da Segurança Social dos Açores, IPRA",
         "object": "FEAC - Aquisição de “Leite Meio Gordo”, para as ilhas de São Miguel, Santa Maria, Terceira, Graciosa, São Jorge, Pico e Faial (5 meses)"
       },
       {
@@ -270,7 +274,7 @@
         "valueEUR": 68708.76,
         "discountPct": 0.8265,
         "otherPartyNif": "510928897",
-        "otherPartyName": "Instituto da Segurança Social dos Açores, I. P. R. A.",
+        "otherPartyName": "Instituto da Segurança Social dos Açores, IPRA",
         "object": "Fornecimento  \"Leite Meio Gordo Vaca UHT - 1L\" e \"Manteiga com Sal - 250 GR\" para  Arquipélago dos Açores"
       },
       {
@@ -315,7 +319,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 37859,
         "otherPartyNif": "672002639",
-        "otherPartyName": "Escola Básica Integrada da Maia, Ribeira Grande",
+        "otherPartyName": "Escola Básica Integrada de Ribeira Grande",
         "object": "Aquisição de Leite Escolar para o Ano 2025/2026 do ensino Pré-Escolar e 1º Ciclo do Ensino Básico"
       },
       {
@@ -428,6 +432,15 @@
         "object": "Fornecimento de Leite escolar à EBI de Roberto Ivens para o ano escolar  2012/2013<br/>Aquisição de 165.645 embalagens de 0,20l de lete esco"
       },
       {
+        "id": 15594752,
+        "date": "2026-09-01",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 32801.5,
+        "otherPartyNif": "672002639",
+        "otherPartyName": "Escola Básica Integrada de Ribeira Grande",
+        "object": "Aquisição de Leite Escolar para o Ano 2026/2027 do ensino Pré-Escolar e 1º Ciclo do Ensino Básico"
+      },
+      {
         "id": 956560,
         "date": "2013-12-04",
         "procedureType": "Ajuste Direto Regime Geral",
@@ -478,7 +491,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 30516.86,
         "otherPartyNif": "672002612",
-        "otherPartyName": "Escola Básica Integrada de Lagoa",
+        "otherPartyName": "Escola Básica Integrada da Lagoa",
         "object": "aquisição de leite escolar"
       },
       {
@@ -523,7 +536,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 29296.08,
         "otherPartyNif": "672002663",
-        "otherPartyName": "Escola Básica Integrada de Capelas",
+        "otherPartyName": "Escola Básica Integrada de Capelas, Ponta Delgada",
         "object": "Fornecimento de Leite Escolar a Escola Básica Integrada de Capelas para o ano lectivo 2013/2014"
       },
       {
@@ -541,7 +554,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 28864,
         "otherPartyNif": "672002612",
-        "otherPartyName": "Escola Básica Integrada de Lagoa",
+        "otherPartyName": "Escola Básica Integrada da Lagoa",
         "object": "Fornecimento de leite escolar á EBILagoa para o ano letivo de 2012/2013, nas escolas do 1º ciclo que integram a EBIL de Lagoa"
       },
       {
@@ -550,7 +563,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 28851.2,
         "otherPartyNif": "672002663",
-        "otherPartyName": "Escola Básica Integrada de Capelas",
+        "otherPartyName": "Escola Básica Integrada de Capelas, Ponta Delgada",
         "object": "Fornecimento de Leite Escolar para os alunos da EBI de Capelas para o ano letivo 2012/2013."
       },
       {
@@ -559,7 +572,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 28746.09,
         "otherPartyNif": "672002663",
-        "otherPartyName": "Escola Básica Integrada de Capelas",
+        "otherPartyName": "Escola Básica Integrada de Capelas, Ponta Delgada",
         "object": "Fornecimento de leite meio gordo UHT em embalagens de 0.20L com palhinha acoplada."
       },
       {
@@ -595,7 +608,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 27655.2,
         "otherPartyNif": "672002612",
-        "otherPartyName": "Escola Básica Integrada de Lagoa",
+        "otherPartyName": "Escola Básica Integrada da Lagoa",
         "object": "Leite escolar para os alunos do 1º ciclo"
       },
       {
@@ -604,7 +617,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 27417.15,
         "otherPartyNif": "672002663",
-        "otherPartyName": "Escola Básica Integrada de Capelas",
+        "otherPartyName": "Escola Básica Integrada de Capelas, Ponta Delgada",
         "object": "Fornecimento de Leite Meio Gordo em embalagens UHT Escolar à Escola Básica"
       },
       {
@@ -613,7 +626,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 26783.46,
         "otherPartyNif": "672002612",
-        "otherPartyName": "Escola Básica Integrada de Lagoa",
+        "otherPartyName": "Escola Básica Integrada da Lagoa",
         "object": "Distribuição de leite no 1º ciclo a todos os alunos"
       },
       {
@@ -622,8 +635,17 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 26450,
         "otherPartyNif": "672002663",
-        "otherPartyName": "Escola Básica Integrada de Capelas",
+        "otherPartyName": "Escola Básica Integrada de Capelas, Ponta Delgada",
         "object": "Fornecimento de leite escolar para a Escola Básica Integrada de Capelas para o ano letivo 2018/2019."
+      },
+      {
+        "id": 15772171,
+        "date": "2026-10-13",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 26340.63,
+        "otherPartyNif": "672002710",
+        "otherPartyName": "Escola Básica Integrada de Canto da Maia",
+        "object": "aquisição prevista de 88 944 (oitenta e oito mil, novecentos e quarenta e quatro) embalagens de 200 ml de leite meio-gordo, não concentrado "
       },
       {
         "id": 2472292,
@@ -649,7 +671,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 25300,
         "otherPartyNif": "672002663",
-        "otherPartyName": "Escola Básica Integrada de Capelas",
+        "otherPartyName": "Escola Básica Integrada de Capelas, Ponta Delgada",
         "object": "Fornecimento de leite escolar à Escola Básica Integrada de Capelas"
       },
       {
@@ -658,7 +680,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 25300,
         "otherPartyNif": "672002663",
-        "otherPartyName": "Escola Básica Integrada de Capelas",
+        "otherPartyName": "Escola Básica Integrada de Capelas, Ponta Delgada",
         "object": "Fornecimento de leite escolar, em embalagens de 200 ml, à Escola Básica Integrada de Capelas, para o ano letivo 2019/2020."
       },
       {
@@ -667,7 +689,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 25300,
         "otherPartyNif": "672002663",
-        "otherPartyName": "Escola Básica Integrada de Capelas",
+        "otherPartyName": "Escola Básica Integrada de Capelas, Ponta Delgada",
         "object": "Fornecimento de Leite Escolar à Escola Básica Integrada de Capelas, para o ano letivo 2020/2021, em embalagens de 200 ml."
       },
       {
@@ -676,7 +698,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 25237.4,
         "otherPartyNif": "672002663",
-        "otherPartyName": "Escola Básica Integrada de Capelas",
+        "otherPartyName": "Escola Básica Integrada de Capelas, Ponta Delgada",
         "object": "FORNECIMENTO DE “LEITE ESCOLAR” À ESCOLA BÁSICA INTEGRADA DE CAPELAS"
       },
       {
@@ -712,7 +734,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 24724.8,
         "otherPartyNif": "510928897",
-        "otherPartyName": "Instituto da Segurança Social dos Açores, I. P. R. A.",
+        "otherPartyName": "Instituto da Segurança Social dos Açores, IPRA",
         "object": "FEAC - Aquisição de Leite Meio Gordo - Ilhas S. Miguel, Santa Maria, Terceira, Faial, Pico, São Jorge e Graciosa"
       },
       {
@@ -723,6 +745,15 @@
         "otherPartyNif": "672002760",
         "otherPartyName": "Escola Básica e Secundária Tomás de Borba",
         "object": "AJUSTE DIRETO COM CONVITE A VÁRIAS ENTIDADES N.º 3/2025 – FORNECIMENTO DE EMBALAGENS DE LEITE PARA O ANO LETIVO 2025/2026. O contrato tem po"
+      },
+      {
+        "id": 15546205,
+        "date": "2026-08-24",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 24077.56,
+        "otherPartyNif": "672002760",
+        "otherPartyName": "Escola Básica e Secundária Tomás de Borba",
+        "object": "AJUSTE DIRETO COM CONVITE A VÁRIAS ENTIDADES N.º 3/2026 – FORNECIMENTO DE EMBALAGENS DE LEITE PARA O ANO LETIVO 2026/2027. O contrato tem po"
       },
       {
         "id": 5488781,
@@ -776,7 +807,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 22692,
         "otherPartyNif": "510928897",
-        "otherPartyName": "Instituto da Segurança Social dos Açores, I. P. R. A.",
+        "otherPartyName": "Instituto da Segurança Social dos Açores, IPRA",
         "object": "FEAC - Aquisição de Leite Meio Gordo - Ilhas S. Miguel, Santa Maria, Terceira, Faial, Pico, São Jorge e Graciosa"
       },
       {
@@ -816,12 +847,21 @@
         "object": "AD 8 - Fornecimento de embalagens de leite escolar para 2022-2023"
       },
       {
+        "id": 15706686,
+        "date": "2026-09-29",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 19998.9,
+        "otherPartyNif": "672000741",
+        "otherPartyName": "Escola Básica Integrada de Roberto Ivens",
+        "object": "Ajuste Direto n.º 3/2026/RI - Leite Escolar"
+      },
+      {
         "id": 9441125,
         "date": "2022-08-25",
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 19538.4,
         "otherPartyNif": "672002612",
-        "otherPartyName": "Escola Básica Integrada de Lagoa",
+        "otherPartyName": "Escola Básica Integrada da Lagoa",
         "object": "Ajuste Direto"
       },
       {
@@ -848,7 +888,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 19037.38,
         "otherPartyNif": "672002612",
-        "otherPartyName": "Escola Básica Integrada de Lagoa",
+        "otherPartyName": "Escola Básica Integrada da Lagoa",
         "object": "Contrato N.º 1 - Fornecimento de Embalagens de Leite para a EBI Lagoa 2024/2025"
       },
       {
@@ -915,6 +955,24 @@
         "object": "Fornecimento de Leite Escolar para setembro e junho de 2026 - EBI de Arrifes - Ilha S. Miguel"
       },
       {
+        "id": 15792605,
+        "date": "2026-10-09",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 17101.75,
+        "otherPartyNif": "672002655",
+        "otherPartyName": "Escola Básica Integrada de Arrifes",
+        "object": "Ajuste Direto n.º 04/2026 – Fornecimento de Embalagens de Leite para a Escola Básica Integrada de Arrifes – Ano Letivo de 2026/2027"
+      },
+      {
+        "id": 15992400,
+        "date": "2026-11-04",
+        "procedureType": "Consulta Prévia",
+        "valueEUR": 17051.47,
+        "otherPartyNif": "672002647",
+        "otherPartyName": "Escola Básica Integrada de Rabo de Peixe",
+        "object": "Fornecimento de leite meio gordo UHT e leite meio gordo sem lactose, distribuído em embalagens com capacidade de 0,20 l, com palhinha acopla"
+      },
+      {
         "id": 9678891,
         "date": "2022-09-08",
         "procedureType": "Ajuste Direto Regime Geral",
@@ -956,7 +1014,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 15137.43,
         "otherPartyNif": "672002612",
-        "otherPartyName": "Escola Básica Integrada de Lagoa",
+        "otherPartyName": "Escola Básica Integrada da Lagoa",
         "object": "Contrato N.º 5 - Fornecimento de Embalagens de Leite"
       },
       {
@@ -965,7 +1023,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 13151.16,
         "otherPartyNif": "510928897",
-        "otherPartyName": "Instituto da Segurança Social dos Açores, I. P. R. A.",
+        "otherPartyName": "Instituto da Segurança Social dos Açores, IPRA",
         "object": "FEAC - Aquisição de “Leite Meio Gordo”, para as ilhas de São Miguel, Santa Maria, Terceira, Graciosa, São Jorge, Pico e Faial"
       },
       {
@@ -1084,60 +1142,6 @@
         "otherPartyNif": "672002280",
         "otherPartyName": "Escola Básica Integrada do Nordeste",
         "object": "Aquisição de leite escolar para o ano letivo de 2020/2021"
-      },
-      {
-        "id": 11810388,
-        "date": "2025-10-06",
-        "procedureType": "Ajuste Direto Regime Geral",
-        "valueEUR": 8620.26,
-        "otherPartyNif": "672002256",
-        "otherPartyName": "Escola Básica Integrada da Maia, Ribeira Grande",
-        "object": "Fornecimento de leite escolar na Escola Básica Integrada de Maia 2025-2026"
-      },
-      {
-        "id": 6208481,
-        "date": "2019-09-16",
-        "procedureType": "Ajuste Direto Regime Geral",
-        "valueEUR": 8327.88,
-        "otherPartyNif": "672002280",
-        "otherPartyName": "Escola Básica Integrada do Nordeste",
-        "object": "Ajuste direto 1/2019 - Leite escolar para 2019/2020"
-      },
-      {
-        "id": 10288369,
-        "date": "2023-09-21",
-        "procedureType": "Ajuste Direto Regime Geral",
-        "valueEUR": 8198.4,
-        "otherPartyNif": "672002434",
-        "otherPartyName": "Escola Básica e Secundária de Velas",
-        "object": "Fornecimento previsto de 25.620 (vinte e cinco mil seiscentos e vinte) embalagens de 200 ml de leite meio-gordo, com 1,5% de matéria gorda, "
-      },
-      {
-        "id": 10890037,
-        "date": "2024-08-09",
-        "procedureType": "Ajuste Direto Regime Geral",
-        "valueEUR": 8189.25,
-        "otherPartyNif": "672002280",
-        "otherPartyName": "Escola Básica Integrada do Nordeste",
-        "object": "AJUSTE DIRETO Nº 3/2024 - LEITE ESCOLAR PARA 2024/2025"
-      },
-      {
-        "id": 9450370,
-        "date": "2022-08-16",
-        "procedureType": "Ajuste Direto Regime Geral",
-        "valueEUR": 8005.5,
-        "otherPartyNif": "672002280",
-        "otherPartyName": "Escola Básica Integrada do Nordeste",
-        "object": "Fornecimento de Leite Escolar para 2022/2023"
-      },
-      {
-        "id": 11347868,
-        "date": "2025-04-15",
-        "procedureType": "Ajuste Direto Regime Geral",
-        "valueEUR": 7056,
-        "otherPartyNif": "512096481",
-        "otherPartyName": "Musami - Operações Municipais do Ambiente, E.I.M.S.A.",
-        "object": "Aquisição de leite para entrega ao Banco Alimentar"
       }
     ],
     "buyerTop": [],
@@ -1149,7 +1153,7 @@
         "valueEUR": 1799969.99,
         "discountPct": 0.0426,
         "otherPartyNif": "505305500",
-        "otherPartyName": "Instituto da Segurança Social, I. P.",
+        "otherPartyName": "Instituto da Segurança Social, IP",
         "object": "Fornecimento de Género Alimentar no âmbito do Fundo de Auxílio Europeu às Pessoas mais Carenciadas (FEAC): Leite de Vaca Ultrapasteurizado U"
       },
       {
@@ -1208,8 +1212,8 @@
       }
     ],
     "supplierNotShown": {
-      "count": 50,
-      "valueEUR": 105495.52
+      "count": 59,
+      "valueEUR": 164033.68
     },
     "buyerNotShown": {
       "count": 0,
@@ -1237,63 +1241,63 @@
     "topBuyers": [
       {
         "nif": "510928897",
-        "name": "Instituto da Segurança Social dos Açores, I. P. R. A.",
+        "name": "Instituto da Segurança Social dos Açores, IPRA",
         "count": 6,
         "valueEUR": 606374.97
       },
       {
         "nif": "672002639",
         "name": "Escola Básica Integrada de Ribeira Grande",
-        "count": 14,
-        "valueEUR": 440392.7
+        "count": 15,
+        "valueEUR": 473194.2
       },
       {
         "nif": "672002647",
         "name": "Escola Básica Integrada de Rabo de Peixe",
-        "count": 17,
-        "valueEUR": 377814.24
+        "count": 18,
+        "valueEUR": 394865.71
       },
       {
         "nif": "672000741",
         "name": "Escola Básica Integrada de Roberto Ivens",
-        "count": 19,
-        "valueEUR": 342835.07
+        "count": 21,
+        "valueEUR": 363925.97
       },
       {
         "nif": "672002663",
-        "name": "Escola Básica Integrada de Capelas",
+        "name": "Escola Básica Integrada de Capelas, Ponta Delgada",
         "count": 10,
         "valueEUR": 259406.67
       },
       {
         "nif": "672002655",
         "name": "Escola Básica Integrada de Arrifes",
-        "count": 19,
-        "valueEUR": 175233.73
+        "count": 21,
+        "valueEUR": 195195.68
       },
       {
         "nif": "672002612",
-        "name": "Escola Básica Integrada de Lagoa",
+        "name": "Escola Básica Integrada da Lagoa",
         "count": 7,
         "valueEUR": 167532.73
       },
       {
         "nif": "672002710",
         "name": "Escola Básica Integrada de Canto da Maia",
-        "count": 3,
-        "valueEUR": 131750.49
+        "count": 4,
+        "valueEUR": 158091.12
       },
       {
         "nif": "672002280",
         "name": "Escola Básica Integrada do Nordeste",
-        "count": 10,
-        "valueEUR": 91295.76
+        "count": 11,
+        "valueEUR": 97484.43
       },
       {
-        "nif": "672001985",
-        "name": "Escola Básica Integrada da Horta",
-        "count": 8,
-        "valueEUR": 65012.4
+        "nif": "672002760",
+        "name": "Escola Básica e Secundária Tomás de Borba",
+        "count": 3,
+        "valueEUR": 70292.01
       }
     ],
     "topSuppliers": []

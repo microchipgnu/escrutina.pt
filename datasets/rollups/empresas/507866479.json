@@ -7,14 +7,14 @@
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 10,
+    "totalContracts": 12,
     "supplierCount": 0,
     "supplierTotalEUR": 0,
-    "buyerCount": 10,
-    "buyerTotalEUR": 367774.9
+    "buyerCount": 12,
+    "buyerTotalEUR": 384274.9
   },
   "politicians": [
     {
@@ -140,6 +140,18 @@
           "valueEUR": 18480
         },
         "competitorCount": 0
+      },
+      {
+        "year": 2026,
+        "supplier": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "buyer": {
+          "count": 2,
+          "valueEUR": 16500
+        },
+        "competitorCount": 0
       }
     ],
     "byProcedureType": {},
@@ -225,6 +237,22 @@
         "object": "Aquisição de Serviços de Limpeza de vias, sarjetas e sumidouros para a Freguesia de Almendra - AD.01.2023"
       },
       {
+        "id": 15744374,
+        "date": "2026-09-24",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 9750,
+        "object": "Aquisição de serviços de elaboração de projeto paisagístico para a Freguesia de Almendra"
+      },
+      {
+        "id": 15744383,
+        "date": "2026-09-24",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 6750,
+        "otherPartyNif": "509578330",
+        "otherPartyName": "Pedro Darei Unipessoal, Lda",
+        "object": "Empreitada de construção de muro na Freguesia de Almendra"
+      },
+      {
         "id": 10088515,
         "date": "2023-06-15",
         "procedureType": "Ajuste Direto Regime Geral",
@@ -278,6 +306,12 @@
         "valueEUR": 30869.55
       },
       {
+        "nif": "509578330",
+        "name": "Pedro Darei Unipessoal, Lda",
+        "count": 2,
+        "valueEUR": 26250
+      },
+      {
         "nif": "502888539",
         "name": "Bricantel, Comércio de Material Electrico de Bragança, S.A.",
         "count": 1,
@@ -288,12 +322,6 @@
         "name": "Xerocar - Comércio  de Veículos Automóveis, SA",
         "count": 1,
         "valueEUR": 23500
-      },
-      {
-        "nif": "509578330",
-        "name": "Pedro Darei Unipessoal, Lda",
-        "count": 1,
-        "valueEUR": 19500
       }
     ]
   }

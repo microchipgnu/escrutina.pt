@@ -7,12 +7,12 @@
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 2,
-    "supplierCount": 2,
-    "supplierTotalEUR": 20746,
+    "totalContracts": 3,
+    "supplierCount": 3,
+    "supplierTotalEUR": 45746,
     "buyerCount": 0,
     "buyerTotalEUR": 0
   },
@@ -30,15 +30,15 @@
       ],
       "ongoing": true,
       "exposure": {
-        "contractCount": 2,
-        "totalValueEUR": 20746,
-        "ajusteDiretoCount": 2,
-        "ajusteDiretoValueEUR": 20746,
-        "distinctBuyers": 2,
+        "contractCount": 3,
+        "totalValueEUR": 45746,
+        "ajusteDiretoCount": 3,
+        "ajusteDiretoValueEUR": 45746,
+        "distinctBuyers": 3,
         "firstYear": 2018,
-        "lastYear": 2024,
-        "duringLinkCount": 2,
-        "duringLinkValueEUR": 20746
+        "lastYear": 2026,
+        "duringLinkCount": 3,
+        "duringLinkValueEUR": 45746
       }
     }
   ],
@@ -67,15 +67,36 @@
           "valueEUR": 0
         },
         "competitorCount": 0
+      },
+      {
+        "year": 2026,
+        "supplier": {
+          "count": 1,
+          "valueEUR": 25000
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
       }
     ],
     "byProcedureType": {
       "Ajuste Direto Regime Geral": {
-        "count": 2,
-        "valueEUR": 20746
+        "count": 3,
+        "valueEUR": 45746
       }
     },
     "supplierTop": [
+      {
+        "id": 16014509,
+        "date": "2026-11-30",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 25000,
+        "otherPartyNif": "501272976",
+        "otherPartyName": "Município de Montemor-o-Velho",
+        "object": "Aquisição de Serviços com Pista de Gelo para a realização do Castelo Mágico 2026"
+      },
       {
         "id": 4958911,
         "date": "2018-11-19",
@@ -113,9 +134,15 @@
       "withAnuncioCount": 0,
       "meanDiscountPct": null
     },
-    "distinctBuyers": 2,
+    "distinctBuyers": 3,
     "distinctSuppliers": 0,
     "topBuyers": [
+      {
+        "nif": "501272976",
+        "name": "Município de Montemor-o-Velho",
+        "count": 1,
+        "valueEUR": 25000
+      },
       {
         "nif": "501190082",
         "name": "Município de Estarreja",

@@ -2,9 +2,21 @@
   "schemaVersion": 1,
   "holderId": 8224,
   "name": "Luísa Marta Santos Soares da Silva Amaro de Matos",
-  "nif": "187432562",
+  "nif": null,
   "oppositionKeys": [],
   "declarations": [
+    {
+      "declarationId": 14852,
+      "natureType": 2,
+      "natureTypeLabel": "Substituição",
+      "year": 2026,
+      "startDate": "2025-07-19T17:15:00.000Z",
+      "endDate": "2028-12-31T00:00:00.000Z",
+      "entity": "Caixa Geral de Depósitos, S.A.",
+      "board": "Conselho de Administração",
+      "role": "Administradora não Executiva",
+      "deliveryDate": "2026-09-23T22:31:43.570Z"
+    },
     {
       "declarationId": 13282,
       "natureType": 16,
@@ -42,8 +54,97 @@
       "deliveryDate": "2025-08-13T17:47:01.417Z"
     }
   ],
-  "mostRecentDeclarationId": 13282,
+  "mostRecentDeclarationId": 14852,
   "content": [
+    {
+      "declarationId": 14852,
+      "fields": [
+        {
+          "uuid": "d34723dc-dc8f-4515-abc3-eb2a16d58ed1",
+          "label": "Outro Titular",
+          "type": "Text",
+          "value": "Luísa Marta Santos Soares da Silva Amaro de Matos"
+        },
+        {
+          "uuid": "b8de313d-cc0d-445d-b211-368794d7a2df",
+          "label": "Exercício de funções em regime de exclusividade",
+          "type": "RadioBtn",
+          "value": "0"
+        },
+        {
+          "uuid": "54854c64-5845-40bb-a536-8c03da55420a",
+          "label": "Sexo",
+          "type": "RadioBtn",
+          "value": "F"
+        },
+        {
+          "uuid": "a5bf96eb-8af0-4c05-bb76-a15f57f8490d",
+          "label": "Naturalidade",
+          "type": "Text",
+          "value": "Portuguesa"
+        },
+        {
+          "uuid": "25fa81a1-70d2-4fca-8292-4717ba2e8cdb",
+          "label": "Data nascimento",
+          "type": "DatePicker",
+          "value": "1967-09-27T00:00:00"
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826211",
+          "label": "Estado Civil",
+          "type": "Multiselect",
+          "value": 1
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826212",
+          "label": "Regime de Bens",
+          "type": "Multiselect",
+          "value": 0
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826213",
+          "label": "Nome do cônjuge ou unido/a de facto",
+          "type": "Text",
+          "value": "Pedro Manuel Gonçalves Amaro de Matos"
+        },
+        {
+          "uuid": "2b75bfd8-392e-49d7-866f-1353a5e765c3",
+          "label": "Concelho",
+          "type": "Text",
+          "value": "Lisboa"
+        }
+      ],
+      "lists": [
+        {
+          "templateUuid": "70fdd906-58d5-4682-967d-90ae90805436",
+          "rowIndex": 0,
+          "cells": {
+            "col4": null,
+            "col17": 0.0001,
+            "col18": null,
+            "col19": null
+          }
+        },
+        {
+          "templateUuid": "fd85f91f-2803-41bc-b315-ede3a4a66d4e",
+          "rowIndex": 0,
+          "cells": {
+            "col1": 6,
+            "col2": "2018-10-01T15:45:00Z",
+            "col3": 6775017,
+            "col4": "Conforme constou nos Rel&Contas do Novo Banco, adquiri em 2018 participação, sem direito de voto, numa estrutura de investimento indireto no Novo Banco, S.A. que foi constituída (e é controlada) pela LSF Nani GP, LLP (entidade que detém indiretamente uma participação de 75% do capital do Novo Banco, S.A.). Este investimento feito com o meu próprio dinheiro representa um montante que - comparado com os meus recursos financeiros individuais globais - não representa um investimento material e não pode pôr em causa a minha capacidade financeira, e representará uma participação indireta diminuta, significativamente inferior a 1%, no Novo Banco, S.A., não tendo impacto na minha independência nem constituindo, assim, um conflito de interesses relevante. Este investimento foi comunicado ao Banco de Portugal e ao Banco Central Europeu no âmbito dos processos de avaliação de supervisão dos mandatos como administradora executiva do Novo Banco S.A, bem como do mandato atual na Caixa Geral de Depósitos, S.A. Prevê-se que dê direito a valor futuro, contingente e não determinado. Recebi em 10.12.2025 uma quantia de  67.750,17 euros",
+            "col5": "Outra situação",
+            "col6": "false"
+          }
+        }
+      ],
+      "hiddenByReason": {
+        "0": 562,
+        "1": 228,
+        "4": 13,
+        "5": 1
+      }
+    },
     {
       "declarationId": 13282,
       "fields": [
@@ -345,7 +446,7 @@
   "provenance": {
     "sourceId": "entidade_transparencia",
     "sourceUrl": "https://entidadetransparencia.pt/titularidades/holder-8224/declaracoes",
-    "fetchedAt": "2026-04-22T16:59:01.273Z",
+    "fetchedAt": "2026-12-16T16:03:08.110Z",
     "extractorVersion": "ept-declarations@0.2.0"
   }
 }

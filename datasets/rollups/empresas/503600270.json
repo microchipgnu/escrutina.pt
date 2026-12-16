@@ -8,14 +8,14 @@
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 437,
-    "supplierCount": 4,
-    "supplierTotalEUR": 923317.17,
-    "buyerCount": 433,
-    "buyerTotalEUR": 95609462.43
+    "totalContracts": 440,
+    "supplierCount": 5,
+    "supplierTotalEUR": 3924727.07,
+    "buyerCount": 435,
+    "buyerTotalEUR": 99322461.8
   },
   "politicians": [
     {
@@ -30,15 +30,15 @@
       ],
       "ongoing": false,
       "exposure": {
-        "contractCount": 3,
-        "totalValueEUR": 923275.5,
+        "contractCount": 4,
+        "totalValueEUR": 3924685.4,
         "ajusteDiretoCount": 1,
         "ajusteDiretoValueEUR": 7772.29,
         "distinctBuyers": 3,
         "firstYear": 2016,
         "lastYear": 2025,
-        "duringLinkCount": 3,
-        "duringLinkValueEUR": 923275.5
+        "duringLinkCount": 4,
+        "duringLinkValueEUR": 3924685.4
       }
     },
     {
@@ -53,15 +53,15 @@
       ],
       "ongoing": true,
       "exposure": {
-        "contractCount": 3,
-        "totalValueEUR": 923275.5,
+        "contractCount": 4,
+        "totalValueEUR": 3924685.4,
         "ajusteDiretoCount": 1,
         "ajusteDiretoValueEUR": 7772.29,
         "distinctBuyers": 3,
         "firstYear": 2016,
         "lastYear": 2025,
-        "duringLinkCount": 2,
-        "duringLinkValueEUR": 915503.21
+        "duringLinkCount": 3,
+        "duringLinkValueEUR": 3916913.11
       }
     }
   ],
@@ -190,20 +190,32 @@
       {
         "year": 2025,
         "supplier": {
-          "count": 2,
-          "valueEUR": 915503.21
+          "count": 3,
+          "valueEUR": 3916913.11
         },
         "buyer": {
           "count": 7,
           "valueEUR": 5180310.43
         },
         "competitorCount": 0
+      },
+      {
+        "year": 2026,
+        "supplier": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "buyer": {
+          "count": 2,
+          "valueEUR": 3712999.37
+        },
+        "competitorCount": 0
       }
     ],
     "byProcedureType": {
       "Contratação excluída II": {
-        "count": 2,
-        "valueEUR": 915503.21
+        "count": 3,
+        "valueEUR": 3916913.11
       },
       "Ajuste Direto Regime Geral": {
         "count": 1,
@@ -212,12 +224,21 @@
     },
     "supplierTop": [
       {
+        "id": 16057001,
+        "date": "2025-02-19",
+        "procedureType": "Contratação excluída II",
+        "valueEUR": 3001409.9,
+        "otherPartyNif": "505170876",
+        "otherPartyName": "MUNICIPIO DE LAGOS",
+        "object": "Tratamento de Resíduos Sólidos para valorização e Destino Final (Entulho, Outros Resíduos, Monstros e Verdes)"
+      },
+      {
         "id": 13679315,
         "date": "2025-02-19",
         "procedureType": "Contratação excluída II",
         "valueEUR": 884596.52,
         "otherPartyNif": "505170876",
-        "otherPartyName": "Município de Lagos",
+        "otherPartyName": "MUNICIPIO DE LAGOS",
         "object": "Tratamento de resíduos sólidos para valorização e destino final (entulho, outros resíduos, monstros e verdes). Taxa de gestão de resíduos."
       },
       {
@@ -226,7 +247,7 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 30906.69,
         "otherPartyNif": "500086826",
-        "otherPartyName": "Docapesca - Portos e Lotas, S. A.",
+        "otherPartyName": "DOCAPESCA - Portos e Lotas, SA",
         "object": "Prestação de Serviços de Encaminhamento de Resíduos para Aterro Sanitário"
       },
       {
@@ -236,19 +257,29 @@
         "valueEUR": 7772.29,
         "valueAmendedEUR": 9873.84,
         "otherPartyNif": "505176300",
-        "otherPartyName": "Águas do Algarve, S. A.",
+        "otherPartyName": "Águas do Algarve, SA",
         "object": "O presente contrato tem por objeto a aquisição de serviços de carga e transporte para Destino final de resíduos decorrentes da limpeza da li"
       }
     ],
     "buyerTop": [
+      {
+        "id": 16030150,
+        "date": "2026-10-07",
+        "procedureType": "Concurso público",
+        "valueEUR": 3358999.37,
+        "discountPct": 0.0003,
+        "otherPartyNif": "505126311",
+        "otherPartyName": "MTC Construções Alcário, Lda.",
+        "object": "A designação do procedimento é “Unidade de Tratamento Mecânico e Biológico do Barlavento: Otimização na Gestão de Refugos e Produtos”"
+      },
       {
         "id": 12137382,
         "date": "2025-12-05",
         "procedureType": "Concurso público",
         "valueEUR": 3205261.11,
         "discountPct": 0.0661,
-        "otherPartyNif": "500974357",
-        "otherPartyName": "Painhas, S.A.",
+        "otherPartyNif": "507479220",
+        "otherPartyName": "Pa Residel - Optimização Energética de Resíduos, S.A",
         "object": "CONCEÇÃO, CONSTRUÇÃO, FORNECIMENTO E INSTALAÇÃO DE SEPARADORES ÓTICOS COM SUBSTITUIÇÃO DOS EXISTENTES NOS CENTROS DE TRIAGEM DO BARLAVENTO E"
       },
       {
@@ -354,6 +385,16 @@
         "object": "Concurso Público para Conceção, Construção, Fornecimento e Montagem do equipamento de otimização das linhas de triagem automáticas da Algar"
       },
       {
+        "id": 16038019,
+        "date": "2026-11-27",
+        "procedureType": "Concurso público",
+        "valueEUR": 354000,
+        "discountPct": 0.0223,
+        "otherPartyNif": "507366867",
+        "otherPartyName": "BIANNA RECYCLING PORTUGAL",
+        "object": "FORNECIMENTO DE TRITURADOR DE VERDES"
+      },
+      {
         "id": 1084980,
         "date": "2014-04-24",
         "procedureType": "Concurso público",
@@ -411,8 +452,8 @@
         "procedureType": "Concurso público",
         "valueEUR": 208000,
         "discountPct": 0.1333,
-        "otherPartyNif": "509014763",
-        "otherPartyName": "DST Solar SA",
+        "otherPartyNif": "501489126",
+        "otherPartyName": "Domingos da silva Teixeira, SA",
         "object": "Construção, Fornecimento e Montagem da Central Fotovoltaica para Produção de Energia Elétrica para Autoconsumo da Algar - Eficiência Energét"
       },
       {
@@ -710,27 +751,6 @@
         "otherPartyNif": "510253512",
         "otherPartyName": "Mofil, Lda.",
         "object": "Ref.100/CP/2011 - Aquisição de Autocompactadores e contentores para as atividades de valorização orgânica e da recolha seletiva - 2011  Lote"
-      },
-      {
-        "id": 1497092,
-        "date": "2015-05-25",
-        "procedureType": "Concurso público",
-        "valueEUR": 83100,
-        "discountPct": 0.0767,
-        "otherPartyNif": "500276218",
-        "otherPartyName": "Sopinal - Indústria de Equipamentos e Contentores, S.A.",
-        "object": "119/CP/2015 - Aquisição de Contentores de Recolha Seletiva de Grande Capacidade - Reforço"
-      },
-      {
-        "id": 11980290,
-        "date": "2025-11-13",
-        "procedureType": "Concurso público",
-        "valueEUR": 77200,
-        "valueAmendedEUR": 77200,
-        "discountPct": 0.0771,
-        "otherPartyNif": "514497513",
-        "otherPartyName": "LOISEAU PORTUGAL, LDª.",
-        "object": "fornecimento de 12 contentores metálicos abertos com 30 m3 - (4 com porta basculante + 8 com porta traseira de 2 folhas)"
       }
     ],
     "competitorTop": [],
@@ -739,8 +759,8 @@
       "valueEUR": 0
     },
     "buyerNotShown": {
-      "count": 192,
-      "valueEUR": 5258276.61
+      "count": 194,
+      "valueEUR": 5418576.61
     },
     "amendments": {
       "amendedContractCount": 1,
@@ -751,28 +771,40 @@
       "meanDiscountPct": null
     },
     "distinctBuyers": 3,
-    "distinctSuppliers": 108,
+    "distinctSuppliers": 111,
     "topBuyers": [
       {
         "nif": "505170876",
-        "name": "Município de Lagos",
-        "count": 1,
-        "valueEUR": 884596.52
+        "name": "MUNICIPIO DE LAGOS",
+        "count": 2,
+        "valueEUR": 3886006.42
       },
       {
         "nif": "500086826",
-        "name": "Docapesca - Portos e Lotas, S. A.",
+        "name": "DOCAPESCA - Portos e Lotas, SA",
         "count": 1,
         "valueEUR": 30906.69
       },
       {
         "nif": "505176300",
-        "name": "Águas do Algarve, S. A.",
+        "name": "Águas do Algarve, SA",
         "count": 1,
         "valueEUR": 7772.29
       }
     ],
     "topSuppliers": [
+      {
+        "nif": "504471694",
+        "name": "Domosinal Engenharia Lda",
+        "count": 1,
+        "valueEUR": 3358999.37
+      },
+      {
+        "nif": "505126311",
+        "name": "MTC Construções Alcário, Lda.",
+        "count": 1,
+        "valueEUR": 3358999.37
+      },
       {
         "nif": "507479220",
         "name": "PA Residel- Optimização En.de Resíduos, SA.",
@@ -820,18 +852,6 @@
         "name": "Sopinal - fábrica de equipamentos urbanos e metalurgia Lda",
         "count": 10,
         "valueEUR": 1413080.6
-      },
-      {
-        "nif": "500285608",
-        "name": "Tomás de Oliveira Empreiteiros SA",
-        "count": 1,
-        "valueEUR": 1029943.77
-      },
-      {
-        "nif": "502121998",
-        "name": "MOVITER-EQUIPAMENTOS, SA",
-        "count": 1,
-        "valueEUR": 1014500
       }
     ]
   }

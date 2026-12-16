@@ -3,11 +3,14 @@
   "nif": "502454563",
   "canonicalName": "Caixagest",
   "declaredNames": [
+    "Caixa Gestão de Ativos",
+    "Caixa Gestão de Ativos, SGOIC, S.A.",
+    "Caixa Gestão de Ativos, SGOIC, SA",
     "Caixa Gestão de ativos SGOIC SA"
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
     "totalContracts": 5,
@@ -17,6 +20,75 @@
     "buyerTotalEUR": 0
   },
   "politicians": [
+    {
+      "holderId": 4355,
+      "name": "Ana Cristina do Vale Brízido",
+      "tier": "B",
+      "kinds": [
+        "activity"
+      ],
+      "roles": [
+        "Presidente Conselho de Administração"
+      ],
+      "ongoing": false,
+      "exposure": {
+        "contractCount": 5,
+        "totalValueEUR": 150000,
+        "ajusteDiretoCount": 5,
+        "ajusteDiretoValueEUR": 150000,
+        "distinctBuyers": 1,
+        "firstYear": 2013,
+        "lastYear": 2017,
+        "duringLinkCount": 0,
+        "duringLinkValueEUR": 0
+      }
+    },
+    {
+      "holderId": 4356,
+      "name": "José Pedro Gomes Rodrigues",
+      "tier": "B",
+      "kinds": [
+        "activity"
+      ],
+      "roles": [
+        "Vogal do Conselho de Administração"
+      ],
+      "ongoing": false,
+      "exposure": {
+        "contractCount": 5,
+        "totalValueEUR": 150000,
+        "ajusteDiretoCount": 5,
+        "ajusteDiretoValueEUR": 150000,
+        "distinctBuyers": 1,
+        "firstYear": 2013,
+        "lastYear": 2017,
+        "duringLinkCount": 0,
+        "duringLinkValueEUR": 0
+      }
+    },
+    {
+      "holderId": 4357,
+      "name": "Paulo Jorge dos Santos Ribeiro",
+      "tier": "B",
+      "kinds": [
+        "activity"
+      ],
+      "roles": [
+        "Vogal"
+      ],
+      "ongoing": true,
+      "exposure": {
+        "contractCount": 5,
+        "totalValueEUR": 150000,
+        "ajusteDiretoCount": 5,
+        "ajusteDiretoValueEUR": 150000,
+        "distinctBuyers": 1,
+        "firstYear": 2013,
+        "lastYear": 2017,
+        "duringLinkCount": 0,
+        "duringLinkValueEUR": 0
+      }
+    },
     {
       "holderId": 4359,
       "name": "Paula Cristina Cândido Geada",
@@ -105,7 +177,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 30000,
         "otherPartyNif": "501328599",
-        "otherPartyName": "Autoridade de Supervisão de Seguros e Fundos de Pensões (ASF)",
+        "otherPartyName": "Autoridade de Supervisão de Seguros e Fundos de Pensões",
         "object": "Aquisição de serviços de consultoria em matéria de investimentos  durante o ano de 2014"
       },
       {
@@ -114,7 +186,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 30000,
         "otherPartyNif": "501328599",
-        "otherPartyName": "Autoridade de Supervisão de Seguros e Fundos de Pensões (ASF)",
+        "otherPartyName": "Autoridade de Supervisão de Seguros e Fundos de Pensões",
         "object": "Serviços de consultoria financeira NRO2016/169"
       },
       {
@@ -123,7 +195,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 30000,
         "otherPartyNif": "501328599",
-        "otherPartyName": "Autoridade de Supervisão de Seguros e Fundos de Pensões (ASF)",
+        "otherPartyName": "Autoridade de Supervisão de Seguros e Fundos de Pensões",
         "object": "Aquisição de serviços de consultoria em matéria de investimentos em 2015"
       },
       {
@@ -132,7 +204,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 30000,
         "otherPartyNif": "501328599",
-        "otherPartyName": "Autoridade de Supervisão de Seguros e Fundos de Pensões (ASF)",
+        "otherPartyName": "Autoridade de Supervisão de Seguros e Fundos de Pensões",
         "object": "Serviços de consultoria - NRO 2017/164"
       },
       {
@@ -141,7 +213,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 30000,
         "otherPartyNif": "501328599",
-        "otherPartyName": "Autoridade de Supervisão de Seguros e Fundos de Pensões (ASF)",
+        "otherPartyName": "Autoridade de Supervisão de Seguros e Fundos de Pensões",
         "object": "Serviços de consultoria"
       }
     ],
@@ -168,7 +240,7 @@
     "topBuyers": [
       {
         "nif": "501328599",
-        "name": "Autoridade de Supervisão de Seguros e Fundos de Pensões (ASF)",
+        "name": "Autoridade de Supervisão de Seguros e Fundos de Pensões",
         "count": 5,
         "valueEUR": 150000
       }

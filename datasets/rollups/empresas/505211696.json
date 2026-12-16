@@ -10,14 +10,14 @@
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 1928,
-    "supplierCount": 1,
-    "supplierTotalEUR": 15000,
-    "buyerCount": 1927,
-    "buyerTotalEUR": 143326412.15
+    "totalContracts": 2015,
+    "supplierCount": 2,
+    "supplierTotalEUR": 23000,
+    "buyerCount": 2013,
+    "buyerTotalEUR": 148942004.03
   },
   "politicians": [
     {
@@ -34,15 +34,15 @@
       ],
       "ongoing": true,
       "exposure": {
-        "contractCount": 1,
-        "totalValueEUR": 15000,
+        "contractCount": 2,
+        "totalValueEUR": 23000,
         "ajusteDiretoCount": 0,
         "ajusteDiretoValueEUR": 0,
-        "distinctBuyers": 1,
+        "distinctBuyers": 2,
         "firstYear": 2025,
-        "lastYear": 2025,
-        "duringLinkCount": 1,
-        "duringLinkValueEUR": 15000
+        "lastYear": 2026,
+        "duringLinkCount": 2,
+        "duringLinkValueEUR": 23000
       }
     },
     {
@@ -57,13 +57,13 @@
       ],
       "ongoing": false,
       "exposure": {
-        "contractCount": 1,
-        "totalValueEUR": 15000,
+        "contractCount": 2,
+        "totalValueEUR": 23000,
         "ajusteDiretoCount": 0,
         "ajusteDiretoValueEUR": 0,
-        "distinctBuyers": 1,
+        "distinctBuyers": 2,
         "firstYear": 2025,
-        "lastYear": 2025,
+        "lastYear": 2026,
         "duringLinkCount": 1,
         "duringLinkValueEUR": 15000
       }
@@ -80,15 +80,15 @@
       ],
       "ongoing": true,
       "exposure": {
-        "contractCount": 1,
-        "totalValueEUR": 15000,
+        "contractCount": 2,
+        "totalValueEUR": 23000,
         "ajusteDiretoCount": 0,
         "ajusteDiretoValueEUR": 0,
-        "distinctBuyers": 1,
+        "distinctBuyers": 2,
         "firstYear": 2025,
-        "lastYear": 2025,
-        "duringLinkCount": 1,
-        "duringLinkValueEUR": 15000
+        "lastYear": 2026,
+        "duringLinkCount": 2,
+        "duringLinkValueEUR": 23000
       }
     }
   ],
@@ -233,8 +233,8 @@
           "valueEUR": 0
         },
         "buyer": {
-          "count": 124,
-          "valueEUR": 8135384.55
+          "count": 123,
+          "valueEUR": 8108738.26
         },
         "competitorCount": 0
       },
@@ -265,20 +265,20 @@
       {
         "year": 2026,
         "supplier": {
-          "count": 0,
-          "valueEUR": 0
+          "count": 1,
+          "valueEUR": 8000
         },
         "buyer": {
-          "count": 80,
-          "valueEUR": 7844899.34
+          "count": 149,
+          "valueEUR": 12791571.13
         },
         "competitorCount": 0
       }
     ],
     "byProcedureType": {
       "Contratação excluída II": {
-        "count": 1,
-        "valueEUR": 15000
+        "count": 2,
+        "valueEUR": 23000
       }
     },
     "supplierTop": [
@@ -288,8 +288,17 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 15000,
         "otherPartyNif": "515486159",
-        "otherPartyName": "A. D. A. M. - Águas do Alto Minho, S. A.",
+        "otherPartyName": "A. D. A. M. - Águas do Alto Minho, SA",
         "object": "Contrato de comodato de uma máquina retroescavadora JCB 2CX"
+      },
+      {
+        "id": 15715304,
+        "date": "2026-09-25",
+        "procedureType": "Contratação excluída II",
+        "valueEUR": 8000,
+        "otherPartyNif": "504300156",
+        "otherPartyName": "Ciência Viva - Agência Nacional para a Cultura Científica e Tecnológica",
+        "object": "Aquisição de Serviços de Divulgação Científica e Tecnológica ao Centro Ciência Viva dos Arcos, Oficinas de Criatividade Himalaya"
       }
     ],
     "buyerTop": [
@@ -298,6 +307,7 @@
         "date": "2025-10-16",
         "procedureType": "Concurso público",
         "valueEUR": 2998139.93,
+        "valueAmendedEUR": 3435974.86,
         "discountPct": 0.0616,
         "otherPartyNif": "508432430",
         "otherPartyName": "Baltor - Engenharia e Construção, Lda.",
@@ -318,6 +328,7 @@
         "date": "2026-03-24",
         "procedureType": "Concurso público",
         "valueEUR": 2312056.98,
+        "valueAmendedEUR": 2548445.58,
         "discountPct": 0.0983,
         "otherPartyNif": "508432430",
         "otherPartyName": "Baltor - Engenharia e Construção, Lda",
@@ -363,6 +374,16 @@
         "otherPartyNif": "502205962",
         "otherPartyName": "SEBASTIÃO DA ROCHA BARBOSA, LDA",
         "object": "PO 567/2025 - Expansão da rede de saneamento a sudoeste do concelho – Lote 1 (Zona 2)"
+      },
+      {
+        "id": 15419634,
+        "date": "2026-07-30",
+        "procedureType": "Concurso público",
+        "valueEUR": 1515272.27,
+        "discountPct": 0.0173,
+        "otherPartyNif": "509335616",
+        "otherPartyName": "Oliveiros Group, Lda.",
+        "object": "PO 582/2025 - Criação da Galeria Cultural Alameda"
       },
       {
         "id": 7542050,
@@ -413,6 +434,7 @@
         "date": "2024-07-09",
         "procedureType": "Concurso público",
         "valueEUR": 1094596.97,
+        "valueAmendedEUR": 1432785.14,
         "discountPct": 0.0366,
         "otherPartyNif": "505154870",
         "otherPartyName": "Predilethes-Construções Lda",
@@ -455,7 +477,7 @@
         "date": "2025-02-14",
         "procedureType": "Concurso público",
         "valueEUR": 1013322.85,
-        "valueAmendedEUR": 1115458.87,
+        "valueAmendedEUR": 1173510.85,
         "discountPct": 0.0159,
         "otherPartyNif": "510255817",
         "otherPartyName": "PRODIGIPADRÃO, CONSTRUÇÃO, LDA",
@@ -528,6 +550,7 @@
         "date": "2024-11-14",
         "procedureType": "Concurso público",
         "valueEUR": 782320.75,
+        "valueAmendedEUR": 828261.37,
         "discountPct": 0.086,
         "otherPartyNif": "510799981",
         "otherPartyName": "Onworks - Construções, Lda",
@@ -741,6 +764,7 @@
         "date": "2024-10-30",
         "procedureType": "Concurso público",
         "valueEUR": 469819.85,
+        "valueAmendedEUR": 514319.85,
         "discountPct": 0.0028,
         "otherPartyNif": "502205962",
         "otherPartyName": "SEBASTIÃO DA ROCHA BARBOSA, LDA",
@@ -761,6 +785,7 @@
         "date": "2025-09-24",
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 452920.66,
+        "valueAmendedEUR": 458170.66,
         "otherPartyNif": "505154870",
         "otherPartyName": "Predilethes - Construções, L.da",
         "object": "PO 591/2025 - Branda Científica de S. Bento do Cando - Edifício B1 - Residência de Estudantes"
@@ -795,16 +820,6 @@
         "otherPartyNif": "515608106",
         "otherPartyName": "RESCATER, PRESTAÇÃO DE SERVIÇOS, LDA",
         "object": "PF 1101/2025 – Fornecimento de refeições para os alunos/crianças do Agrupamento de Escolas de Valdevez – 2025/2026"
-      },
-      {
-        "id": 14987340,
-        "date": "2026-05-25",
-        "procedureType": "Concurso público",
-        "valueEUR": 429391.63,
-        "discountPct": 0.0195,
-        "otherPartyNif": "509335616",
-        "otherPartyName": "Oliveiros Group, Lda.",
-        "object": "PO 571/2025 - Edifício para Plataforma Criatividade de Arcos de Valdevez"
       }
     ],
     "competitorTop": [],
@@ -813,8 +828,8 @@
       "valueEUR": 0
     },
     "buyerNotShown": {
-      "count": 1654,
-      "valueEUR": 82419161.2
+      "count": 1722,
+      "valueEUR": 86253306.06
     },
     "amendments": {
       "amendedContractCount": 0,
@@ -824,22 +839,28 @@
       "withAnuncioCount": 0,
       "meanDiscountPct": null
     },
-    "distinctBuyers": 1,
-    "distinctSuppliers": 527,
+    "distinctBuyers": 2,
+    "distinctSuppliers": 541,
     "topBuyers": [
       {
         "nif": "515486159",
-        "name": "A. D. A. M. - Águas do Alto Minho, S. A.",
+        "name": "A. D. A. M. - Águas do Alto Minho, SA",
         "count": 1,
         "valueEUR": 15000
+      },
+      {
+        "nif": "504300156",
+        "name": "Ciência Viva - Agência Nacional para a Cultura Científica e Tecnológica",
+        "count": 1,
+        "valueEUR": 8000
       }
     ],
     "topSuppliers": [
       {
         "nif": "500968764",
         "name": "Martins & Filhos, SA",
-        "count": 59,
-        "valueEUR": 15285743.15
+        "count": 60,
+        "valueEUR": 15552350.34
       },
       {
         "nif": "508432430",
@@ -856,20 +877,26 @@
       {
         "nif": "505154870",
         "name": "Predilethes Construções Lda.",
-        "count": 22,
-        "valueEUR": 7441047.42
+        "count": 23,
+        "valueEUR": 7463202.42
       },
       {
         "nif": "502294698",
         "name": "J.S.GOMES, LDA",
-        "count": 26,
-        "valueEUR": 4587981.3
+        "count": 27,
+        "valueEUR": 4656974.61
       },
       {
         "nif": "501710221",
         "name": "Habimonção-Construções, Lda.",
         "count": 26,
         "valueEUR": 3715713.41
+      },
+      {
+        "nif": "509335616",
+        "name": "Oliveiros - Sociedade Unipessoal, Lda",
+        "count": 18,
+        "valueEUR": 3329940.09
       },
       {
         "nif": "514978287",
@@ -886,14 +913,8 @@
       {
         "nif": "513979611",
         "name": "Grandalvo Serviços, Lda.",
-        "count": 21,
-        "valueEUR": 2055257.32
-      },
-      {
-        "nif": "500432066",
-        "name": "Lúcio da Silva Azevedo & Filhos, SA",
-        "count": 3,
-        "valueEUR": 1975941.25
+        "count": 23,
+        "valueEUR": 2242767.32
       }
     ]
   }

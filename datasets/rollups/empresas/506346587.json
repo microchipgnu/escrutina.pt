@@ -10,12 +10,12 @@
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 14,
-    "supplierCount": 12,
-    "supplierTotalEUR": 271083.07,
+    "totalContracts": 16,
+    "supplierCount": 14,
+    "supplierTotalEUR": 325703.07,
     "buyerCount": 2,
     "buyerTotalEUR": 1771479.9
   },
@@ -32,15 +32,15 @@
       ],
       "ongoing": true,
       "exposure": {
-        "contractCount": 12,
-        "totalValueEUR": 271083.07,
-        "ajusteDiretoCount": 12,
-        "ajusteDiretoValueEUR": 271083.07,
-        "distinctBuyers": 9,
+        "contractCount": 14,
+        "totalValueEUR": 325703.07,
+        "ajusteDiretoCount": 13,
+        "ajusteDiretoValueEUR": 290703.07,
+        "distinctBuyers": 10,
         "firstYear": 2012,
         "lastYear": 2026,
-        "duringLinkCount": 3,
-        "duringLinkValueEUR": 46940
+        "duringLinkCount": 5,
+        "duringLinkValueEUR": 101560
       }
     },
     {
@@ -57,11 +57,11 @@
       ],
       "ongoing": false,
       "exposure": {
-        "contractCount": 12,
-        "totalValueEUR": 271083.07,
-        "ajusteDiretoCount": 12,
-        "ajusteDiretoValueEUR": 271083.07,
-        "distinctBuyers": 9,
+        "contractCount": 14,
+        "totalValueEUR": 325703.07,
+        "ajusteDiretoCount": 13,
+        "ajusteDiretoValueEUR": 290703.07,
+        "distinctBuyers": 10,
         "firstYear": 2012,
         "lastYear": 2026,
         "duringLinkCount": 2,
@@ -80,15 +80,15 @@
       ],
       "ongoing": true,
       "exposure": {
-        "contractCount": 12,
-        "totalValueEUR": 271083.07,
-        "ajusteDiretoCount": 12,
-        "ajusteDiretoValueEUR": 271083.07,
-        "distinctBuyers": 9,
+        "contractCount": 14,
+        "totalValueEUR": 325703.07,
+        "ajusteDiretoCount": 13,
+        "ajusteDiretoValueEUR": 290703.07,
+        "distinctBuyers": 10,
         "firstYear": 2012,
         "lastYear": 2026,
-        "duringLinkCount": 12,
-        "duringLinkValueEUR": 271083.07
+        "duringLinkCount": 14,
+        "duringLinkValueEUR": 325703.07
       }
     },
     {
@@ -103,15 +103,15 @@
       ],
       "ongoing": true,
       "exposure": {
-        "contractCount": 12,
-        "totalValueEUR": 271083.07,
-        "ajusteDiretoCount": 12,
-        "ajusteDiretoValueEUR": 271083.07,
-        "distinctBuyers": 9,
+        "contractCount": 14,
+        "totalValueEUR": 325703.07,
+        "ajusteDiretoCount": 13,
+        "ajusteDiretoValueEUR": 290703.07,
+        "distinctBuyers": 10,
         "firstYear": 2012,
         "lastYear": 2026,
-        "duringLinkCount": 3,
-        "duringLinkValueEUR": 46940
+        "duringLinkCount": 5,
+        "duringLinkValueEUR": 101560
       }
     }
   ],
@@ -216,8 +216,8 @@
       {
         "year": 2026,
         "supplier": {
-          "count": 2,
-          "valueEUR": 27320
+          "count": 4,
+          "valueEUR": 81940
         },
         "buyer": {
           "count": 0,
@@ -228,8 +228,12 @@
     ],
     "byProcedureType": {
       "Ajuste Direto Regime Geral": {
-        "count": 12,
-        "valueEUR": 271083.07
+        "count": 13,
+        "valueEUR": 290703.07
+      },
+      "Contratação excluída II": {
+        "count": 1,
+        "valueEUR": 35000
       }
     },
     "supplierTop": [
@@ -239,7 +243,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 50000,
         "otherPartyNif": "500792771",
-        "otherPartyName": "Banco de Portugal",
+        "otherPartyName": "BANCO DE PORTUGAL",
         "object": "Serviços de formação de quadros - DRH035412ADR"
       },
       {
@@ -248,8 +252,17 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 50000,
         "otherPartyNif": "500792771",
-        "otherPartyName": "Banco de Portugal",
+        "otherPartyName": "BANCO DE PORTUGAL",
         "object": "Serviços de Formação em Produtos Financeiros Complexos"
+      },
+      {
+        "id": 15985960,
+        "date": "2026-11-23",
+        "procedureType": "Contratação excluída II",
+        "valueEUR": 35000,
+        "otherPartyNif": "501394192",
+        "otherPartyName": "LIPOR - Associação de Municípios para a Gestão Sustentável de Resíduos do Grande Porto",
+        "object": "Aquisição de Serviços de Desenvolvimento de um Programa de Formação Avançada em Gestão de Resíduos"
       },
       {
         "id": 7756956,
@@ -266,7 +279,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 19620,
         "otherPartyNif": "508142156",
-        "otherPartyName": "Unidade Local de Saúde de Gaia/Espinho, E. P. E.",
+        "otherPartyName": "Unidade Local de Saúde de Gaia\\/Espinho, EPE",
         "object": "Formação Graduada \"Gestão e Liderança na Saúde\""
       },
       {
@@ -275,8 +288,17 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 19620,
         "otherPartyNif": "508142156",
-        "otherPartyName": "Unidade Local de Saúde de Gaia/Espinho, EPE",
+        "otherPartyName": "Unidade Local de Saúde de Gaia\\/Espinho, EPE",
         "object": "Aquisição de Formação Graduada \"Gestão e Liderança na Saúde\""
+      },
+      {
+        "id": 15880807,
+        "date": "2026-10-26",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 19620,
+        "otherPartyNif": "508142156",
+        "otherPartyName": "Unidade Local de Saúde de Gaia\\/Espinho, EPE",
+        "object": "Aquisição de Serviços de Formação Graduada \"Gestão e Liderança na Saúde\" 3ª Edição"
       },
       {
         "id": 9285306,
@@ -302,7 +324,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 18743.07,
         "otherPartyNif": "502701676",
-        "otherPartyName": "Escola Superior de Hotelaria e Turismo do Estoril",
+        "otherPartyName": "Escola Superior de hotelaria e Turismo do Estoril",
         "object": "Protocolo com a EGE - Realização da 2ª Edição do Master EMGH"
       },
       {
@@ -320,7 +342,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 14950,
         "otherPartyNif": "501449752",
-        "otherPartyName": "APDL - Administração dos Portos do Douro e Leixões, S. A.",
+        "otherPartyName": "APDL - Administração dos Portos do Douro, Leixões e Viana do Castelo, SA",
         "object": "Pagamento propinas"
       },
       {
@@ -380,26 +402,32 @@
       "withAnuncioCount": 0,
       "meanDiscountPct": null
     },
-    "distinctBuyers": 9,
+    "distinctBuyers": 10,
     "distinctSuppliers": 2,
     "topBuyers": [
       {
         "nif": "500792771",
-        "name": "Banco de Portugal",
+        "name": "BANCO DE PORTUGAL",
         "count": 2,
         "valueEUR": 100000
       },
       {
         "nif": "508142156",
-        "name": "Unidade Local de Saúde de Gaia/Espinho, E. P. E.",
-        "count": 2,
-        "valueEUR": 39240
+        "name": "Unidade Local de Saúde de Gaia\\/Espinho, EPE",
+        "count": 3,
+        "valueEUR": 58860
       },
       {
         "nif": "501306099",
         "name": "Município do Porto",
         "count": 2,
         "valueEUR": 37000
+      },
+      {
+        "nif": "501394192",
+        "name": "LIPOR - Associação de Municípios para a Gestão Sustentável de Resíduos do Grande Porto",
+        "count": 1,
+        "valueEUR": 35000
       },
       {
         "nif": "506494926",
@@ -415,13 +443,13 @@
       },
       {
         "nif": "502701676",
-        "name": "Escola Superior de Hotelaria e Turismo do Estoril",
+        "name": "Escola Superior de hotelaria e Turismo do Estoril",
         "count": 1,
         "valueEUR": 18743.07
       },
       {
         "nif": "501449752",
-        "name": "APDL - Administração dos Portos do Douro e Leixões, S. A.",
+        "name": "APDL - Administração dos Portos do Douro, Leixões e Viana do Castelo, SA",
         "count": 1,
         "valueEUR": 14950
       },

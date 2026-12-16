@@ -3,11 +3,12 @@
   "nif": "500842639",
   "canonicalName": "SBC - SINDICATO NACIONAL DOS TRABALHADORES DA BANCA SEGUROS E TECNOLOGIAS",
   "declaredNames": [
+    "SBC - Sindicato Nacional dos Trabalhadores da Banca, Seguros",
     "sbc sindicato nacional trab da banca seguros e tecnologias"
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
     "totalContracts": 2,
@@ -28,6 +29,29 @@
         "diretor"
       ],
       "ongoing": false,
+      "exposure": {
+        "contractCount": 2,
+        "totalValueEUR": 16255.5,
+        "ajusteDiretoCount": 2,
+        "ajusteDiretoValueEUR": 16255.5,
+        "distinctBuyers": 1,
+        "firstYear": 2024,
+        "lastYear": 2026,
+        "duringLinkCount": 2,
+        "duringLinkValueEUR": 16255.5
+      }
+    },
+    {
+      "holderId": 12648,
+      "name": "Catarina Manuel Batista Vilhena de Carvalho",
+      "tier": "C",
+      "kinds": [
+        "activity"
+      ],
+      "roles": [
+        "Médica Dentista"
+      ],
+      "ongoing": true,
       "exposure": {
         "contractCount": 2,
         "totalValueEUR": 16255.5,
@@ -81,7 +105,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 10255.5,
         "otherPartyNif": "501442600",
-        "otherPartyName": "Centro de Emprego e Formação Profissional de Évora",
+        "otherPartyName": "Centro de Formação e Reabilitação Profissional de Alcoitão",
         "object": "PR2024426/296 - Cedência de espaços equipados, destinados ao desenvolvimento da ação de formação - Técnico/a Assistente Dentário - Aprendiza"
       },
       {
@@ -90,7 +114,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 6000,
         "otherPartyNif": "501442600",
-        "otherPartyName": "Instituto do Emprego e da Formação Profissional, IP",
+        "otherPartyName": "Centro de Formação e Reabilitação Profissional de Alcoitão",
         "object": "PR2026426/109 - Aquisição de serviços para cedência de espaços formativos equipados e fornecimento de serviços associados, destinados ao des"
       }
     ],
@@ -117,7 +141,7 @@
     "topBuyers": [
       {
         "nif": "501442600",
-        "name": "Centro de Emprego e Formação Profissional de Évora",
+        "name": "Centro de Formação e Reabilitação Profissional de Alcoitão",
         "count": 2,
         "valueEUR": 16255.5
       }

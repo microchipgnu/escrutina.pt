@@ -7,7 +7,7 @@
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
     "totalContracts": 13,
@@ -17,6 +17,29 @@
     "buyerTotalEUR": 219750
   },
   "politicians": [
+    {
+      "holderId": 5605,
+      "name": "Vítor Manuel Alvares Escária",
+      "tier": "C",
+      "kinds": [
+        "other_activity"
+      ],
+      "roles": [
+        "Participação em projetos"
+      ],
+      "ongoing": true,
+      "exposure": {
+        "contractCount": 7,
+        "totalValueEUR": 206000,
+        "ajusteDiretoCount": 5,
+        "ajusteDiretoValueEUR": 98000,
+        "distinctBuyers": 6,
+        "firstYear": 2015,
+        "lastYear": 2021,
+        "duringLinkCount": 0,
+        "duringLinkValueEUR": 0
+      }
+    },
     {
       "holderId": 6557,
       "name": "João Manuel Varejão de Oliveira Faria",
@@ -121,7 +144,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 55000,
         "otherPartyNif": "508188423",
-        "otherPartyName": "Administração Central do Sistema de Saúde, I. P.",
+        "otherPartyName": "Administração Central Sistema de Saúde, IP",
         "object": "Consultoria para apoio técnico à elaboração do plano estratégico e de investimentos do Ministério da Saúde no Horizonte 2021-2030"
       },
       {
@@ -130,7 +153,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 53000,
         "otherPartyNif": "600086763",
-        "otherPartyName": "Autoridade de Gestão do Mar 2020",
+        "otherPartyName": "Autoridade de Gestão do Programa Mar 2030",
         "object": "Aquisição de serviços de consultadoria técnico-científica à Autoridade de Gestão do Mar 2020 no âmbito da monitorização e avaliação do Progr"
       },
       {
@@ -148,7 +171,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 25000,
         "otherPartyNif": "600086763",
-        "otherPartyName": "Autoridade de Gestão do Mar 2020",
+        "otherPartyName": "Autoridade de Gestão do Programa Mar 2030",
         "object": "Assessoria Técnico-cientifica à AG MAR2020"
       },
       {
@@ -230,13 +253,13 @@
     "topBuyers": [
       {
         "nif": "600086763",
-        "name": "Autoridade de Gestão do Mar 2020",
+        "name": "Autoridade de Gestão do Programa Mar 2030",
         "count": 2,
         "valueEUR": 78000
       },
       {
         "nif": "508188423",
-        "name": "Administração Central do Sistema de Saúde, I. P.",
+        "name": "Administração Central Sistema de Saúde, IP",
         "count": 1,
         "valueEUR": 55000
       },

@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
   "nif": "504739506",
-  "name": "IMPIC - Instituto dos Mercados Públicos, do Imobiliário e da Construção, I.P.",
+  "name": "Instituto dos Mercados Públicos, do Imobiliário e da Construção, IP",
   "lifetime": {
-    "buyerCount": 480,
-    "buyerTotalEUR": 19107429.18
+    "buyerCount": 495,
+    "buyerTotalEUR": 20060276.2
   },
   "tracked": {
-    "contractCount": 31,
-    "totalValueEUR": 986785.65,
+    "contractCount": 40,
+    "totalValueEUR": 1467138.17,
     "perYear": [
       [
         2012,
@@ -26,19 +26,24 @@
         82409.12
       ],
       [
+        2015,
+        2,
+        90000.02
+      ],
+      [
         2016,
-        1,
-        34000
+        2,
+        104000
       ],
       [
         2017,
-        2,
-        30517.13
+        3,
+        110383.13
       ],
       [
         2018,
-        3,
-        73900
+        5,
+        200611.39
       ],
       [
         2019,
@@ -47,8 +52,8 @@
       ],
       [
         2020,
-        2,
-        3700
+        4,
+        98575.11
       ],
       [
         2021,
@@ -72,14 +77,27 @@
       ],
       [
         2026,
-        2,
-        207542
+        3,
+        226442
       ]
     ],
     "companies": [
       {
+        "nif": "504272179",
+        "name": "Capgemini Portugal, S.A.",
+        "tier": "C",
+        "politicians": [
+          {
+            "holderId": 12505,
+            "name": "Luís Alexandre Botelheiro Moreno Amado da Silva"
+          }
+        ],
+        "contractCount": 8,
+        "totalValueEUR": 461452.52
+      },
+      {
         "nif": "504615947",
-        "name": "MEO - Serviços de Comunicações e Multimédia, S.A.",
+        "name": "1 - MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A.",
         "tier": "C",
         "politicians": [
           {
@@ -131,12 +149,16 @@
       },
       {
         "nif": "505065630",
-        "name": "IP Telecom - Serviços Telecomunicações SA",
+        "name": "IP Telecom - Serviços de Telecomunicações, SA",
         "tier": "B",
         "politicians": [
           {
             "holderId": 2182,
             "name": "Gina Maria dos Santos Pimentel"
+          },
+          {
+            "holderId": 12290,
+            "name": "Rui Miguel Alves de Oliveira Coutinho"
           }
         ],
         "contractCount": 4,
@@ -157,7 +179,7 @@
       },
       {
         "nif": "500697370",
-        "name": "Petrogal, S.A.",
+        "name": "Petrogal S.A.",
         "tier": "C",
         "politicians": [
           {
@@ -176,6 +198,10 @@
           {
             "holderId": 5662,
             "name": "Hélder Manuel Gomes dos Reis"
+          },
+          {
+            "holderId": 12495,
+            "name": "João Carlos Pires Mateus"
           }
         ],
         "contractCount": 1,
@@ -183,7 +209,7 @@
       },
       {
         "nif": "509744036",
-        "name": "IPPS-ISCTE",
+        "name": "IPPS-IUL - Instituto para as Políticas Públicas e Sociais",
         "tier": "B",
         "politicians": [
           {
@@ -238,6 +264,27 @@
         ],
         "contractCount": 1,
         "totalValueEUR": 25000
+      },
+      {
+        "nif": "515943703",
+        "name": "Deloitte Business Consulting, S.A.",
+        "tier": "C",
+        "politicians": [
+          {
+            "holderId": 5654,
+            "name": "Ana Margarida Balseiro de Sousa Lopes"
+          },
+          {
+            "holderId": 6665,
+            "name": "Carolina Marques da Silva Leite"
+          },
+          {
+            "holderId": 12293,
+            "name": "Maria Margarida Soares Pisco"
+          }
+        ],
+        "contractCount": 1,
+        "totalValueEUR": 18900
       }
     ]
   }

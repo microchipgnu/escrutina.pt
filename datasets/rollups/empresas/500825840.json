@@ -1,21 +1,21 @@
 {
   "schemaVersion": 1,
   "nif": "500825840",
-  "canonicalName": "CENTRO DE ESTUDOS SOCIAIS",
+  "canonicalName": "Centro de Estudos Sociais",
   "declaredNames": [
     "Centro de Estudos Sociais",
     "Centro de Estudos Sociais da Universidade de Coimbra"
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 64,
-    "supplierCount": 51,
-    "supplierTotalEUR": 1617304.91,
-    "buyerCount": 13,
-    "buyerTotalEUR": 963507.06
+    "totalContracts": 95,
+    "supplierCount": 55,
+    "supplierTotalEUR": 1729974.91,
+    "buyerCount": 40,
+    "buyerTotalEUR": 1203553.6
   },
   "politicians": [
     {
@@ -30,11 +30,11 @@
       ],
       "ongoing": false,
       "exposure": {
-        "contractCount": 38,
-        "totalValueEUR": 1134154.57,
-        "ajusteDiretoCount": 33,
-        "ajusteDiretoValueEUR": 981243.21,
-        "distinctBuyers": 30,
+        "contractCount": 40,
+        "totalValueEUR": 1219154.57,
+        "ajusteDiretoCount": 34,
+        "ajusteDiretoValueEUR": 996243.21,
+        "distinctBuyers": 31,
         "firstYear": 2012,
         "lastYear": 2026,
         "duringLinkCount": 0,
@@ -53,15 +53,15 @@
       ],
       "ongoing": true,
       "exposure": {
-        "contractCount": 38,
-        "totalValueEUR": 1134154.57,
-        "ajusteDiretoCount": 33,
-        "ajusteDiretoValueEUR": 981243.21,
-        "distinctBuyers": 30,
+        "contractCount": 40,
+        "totalValueEUR": 1219154.57,
+        "ajusteDiretoCount": 34,
+        "ajusteDiretoValueEUR": 996243.21,
+        "distinctBuyers": 31,
         "firstYear": 2012,
         "lastYear": 2026,
-        "duringLinkCount": 28,
-        "duringLinkValueEUR": 855516.57
+        "duringLinkCount": 30,
+        "duringLinkValueEUR": 940516.57
       }
     },
     {
@@ -76,15 +76,15 @@
       ],
       "ongoing": true,
       "exposure": {
-        "contractCount": 38,
-        "totalValueEUR": 1134154.57,
-        "ajusteDiretoCount": 33,
-        "ajusteDiretoValueEUR": 981243.21,
-        "distinctBuyers": 30,
+        "contractCount": 40,
+        "totalValueEUR": 1219154.57,
+        "ajusteDiretoCount": 34,
+        "ajusteDiretoValueEUR": 996243.21,
+        "distinctBuyers": 31,
         "firstYear": 2012,
         "lastYear": 2026,
-        "duringLinkCount": 5,
-        "duringLinkValueEUR": 107688
+        "duringLinkCount": 7,
+        "duringLinkValueEUR": 192688
       }
     }
   ],
@@ -261,28 +261,28 @@
       {
         "year": 2026,
         "supplier": {
-          "count": 3,
-          "valueEUR": 37832
+          "count": 5,
+          "valueEUR": 122832
         },
         "buyer": {
-          "count": 24,
-          "valueEUR": 234718.33
+          "count": 25,
+          "valueEUR": 236907.13
         },
-        "competitorCount": 1
+        "competitorCount": 2
       }
     ],
     "byProcedureType": {
       "Ajuste Direto Regime Geral": {
-        "count": 33,
-        "valueEUR": 981243.21
+        "count": 34,
+        "valueEUR": 996243.21
+      },
+      "Consulta Prévia": {
+        "count": 3,
+        "valueEUR": 123300
       },
       "Contratação excluída II": {
         "count": 3,
         "valueEUR": 99611.36
-      },
-      "Consulta Prévia": {
-        "count": 2,
-        "valueEUR": 53300
       }
     },
     "supplierTop": [
@@ -301,8 +301,17 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 112195.12,
         "otherPartyNif": "510322506",
-        "otherPartyName": "Camões - Instituto da Cooperação e da Lingua, I. P.",
+        "otherPartyName": "Camões - Instituto da Cooperação e da Língua, IP",
         "object": "Aquisição de serviços para realização da subatividade 2.1.1 do Projeto de Apoio à Consolidação do Estado de Direito nos PALOP e TL."
+      },
+      {
+        "id": 15990502,
+        "date": "2026-07-02",
+        "procedureType": "Consulta Prévia",
+        "valueEUR": 70000,
+        "otherPartyNif": "518013588",
+        "otherPartyName": "Associação Évora 2027",
+        "object": "Serviços especializados para a execução de um Estudo sobre participação, bem-estar e vagar"
       },
       {
         "id": 505070,
@@ -346,7 +355,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 56900,
         "otherPartyNif": "508354617",
-        "otherPartyName": "CIMRC - Comunidade Intermunicipal da Região de Coimbra",
+        "otherPartyName": "Comunidade Intermunicipal da Região de Coimbra",
         "object": "Aquisição de serviços de consultoria técnica especializada para elaboração de Plano intermunicipal de Gestão de Riscos da CIM-RC"
       },
       {
@@ -365,7 +374,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 41000,
         "otherPartyNif": "600082598",
-        "otherPartyName": "Comissão para a Cidadania e Igualdade de Género",
+        "otherPartyName": "Comissão para a Cidadania e a Igualdade de Género",
         "object": "Estudo avaliativo das decisões judiciais em matéria de violência doméstica"
       },
       {
@@ -392,7 +401,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 31600,
         "otherPartyNif": "506662306",
-        "otherPartyName": "Associação de Paralisia Cerebral de Coimbra",
+        "otherPartyName": "APCC - Associação de Paralisia Cerebral de Coimbra",
         "object": "Aquisição de Serviços para a elaboração de Estudo de Impacto no âmbito do projeto CAVI junto dos destinatários, dos assistentes pessoais, e "
       },
       {
@@ -401,7 +410,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 26000,
         "otherPartyNif": "508198534",
-        "otherPartyName": "Alto Comissariado para a Imigração e Diálogo Intercultural, I.P.",
+        "otherPartyName": "Alto Comissariado para as Migrações, IP",
         "object": "Aquisição de serviços de uma equipa de investigação para desenvolvimento de um estudo acerca da integração de pessoas altamente qualificadas"
       },
       {
@@ -428,7 +437,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 22500,
         "otherPartyNif": "600015955",
-        "otherPartyName": "Serviços de Estrangeiros e Fronteiras (SEF)",
+        "otherPartyName": "Agência para a Integração, Migrações e Asilo, IP",
         "object": "Serviços de avaliação final do Projeto Europeu - Reforço das Capacidades de Cabo Verde na Gestão das Migrações"
       },
       {
@@ -455,7 +464,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 19900,
         "otherPartyNif": "510322506",
-        "otherPartyName": "Camões - Instituto da Cooperação e da Língua, I. P.",
+        "otherPartyName": "Camões - Instituto da Cooperação e da Língua, IP",
         "object": "Aquisição de serviços de consultoria para a redação da descrição da Ação do projeto REDJA"
       },
       {
@@ -474,7 +483,7 @@
         "valueEUR": 19000,
         "valueAmendedEUR": 19000,
         "otherPartyNif": "510322506",
-        "otherPartyName": "Camões - Instituto da Cooperação e da Língua, I. P.",
+        "otherPartyName": "Camões - Instituto da Cooperação e da Língua, IP",
         "object": "Aquisição de serviços para elaboração da nova Estratégia Nacional para o Desenvolvimento"
       },
       {
@@ -493,8 +502,17 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 15776.95,
         "otherPartyNif": "501460888",
-        "otherPartyName": "Instituto da Habitação e da Reabilitação Urbana, I. P.",
+        "otherPartyName": "Instituto da Habitação e da Reabilitação Urbana, IP",
         "object": "PC.132.2017.0000498 - Projeto \"Habitação: Cem anos de políticas públicas em Portugal, 1918/2018\". Serviços de investigação - Núcleo 4 (1969/"
+      },
+      {
+        "id": 15673714,
+        "date": "2026-09-24",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 15000,
+        "otherPartyNif": "505187531",
+        "otherPartyName": "Município de Cascais",
+        "object": "Aquisição de ação de formação \"Democracia, Direitos Humanos e Participação: O que são e como entram nas nossas vidas?\""
       },
       {
         "id": 1471970,
@@ -502,7 +520,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 14000,
         "otherPartyNif": "600082598",
-        "otherPartyName": "Comissão para a Cidadania e Igualdade de Género",
+        "otherPartyName": "Comissão para a Cidadania e a Igualdade de Género",
         "object": "Concepção e elaboração de 1 guião de bases práticas para a prevenção e combate à violência doméstica e de género, destinado a empresas"
       },
       {
@@ -520,7 +538,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 12195,
         "otherPartyNif": "505187531",
-        "otherPartyName": "Câmara Municipal de Cascais",
+        "otherPartyName": "Município de Cascais",
         "object": "AQUISIÇÃO DE SERVIÇOS PARA AVALIAÇÃO DA VULNERABILIDADE SOCIAL NO CONCELHO DE CASCAIS"
       },
       {
@@ -556,7 +574,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 9349,
         "otherPartyNif": "508198534",
-        "otherPartyName": "Alto Comissariado para a Imigração e Diálogo Intercultural, I.P.",
+        "otherPartyName": "Alto Comissariado para as Migrações, IP",
         "object": "O objeto do presente contrato consiste na aquisição de serviços de uma equipa de investigação para desenvolvimento de um estudo acerca do im"
       },
       {
@@ -592,7 +610,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 6400,
         "otherPartyNif": "501058834",
-        "otherPartyName": "Teatro Nacional D. Maria II, E. P. E.",
+        "otherPartyName": "Teatro Nacional D. Maria II, EPE",
         "object": "Realização de Estudo de Público do TNDMII - 2ª fase -"
       },
       {
@@ -610,7 +628,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 5970,
         "otherPartyNif": "510089224",
-        "otherPartyName": "Instituto Português do Desporto e Juventude, IP",
+        "otherPartyName": "Instituto Português do Desporto e Juventude, I.P.",
         "object": "DAP 2026.0082 - Aquisição de Serviços de Formação UNIFOJ"
       },
       {
@@ -628,7 +646,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 3500,
         "otherPartyNif": "508184258",
-        "otherPartyName": "Instituto dos Registos e do Notariado, I. P.",
+        "otherPartyName": "iRN - Instituto dos Registos e Notariado",
         "object": "Elaboração de Mapas de Percurso de Utentes (\"Costumer Journey Maps\" no âmbito do Projeto Espaço Óbito"
       }
     ],
@@ -862,6 +880,15 @@
         "object": "Aquisição 1 Apple Macbook Pro 14"
       },
       {
+        "id": 15418229,
+        "date": "2026-03-26",
+        "procedureType": "Contratação excluída II",
+        "valueEUR": 2188.8,
+        "otherPartyNif": "503115231",
+        "otherPartyName": "Espectro - Sistemas de Informação, Lda.",
+        "object": "Aquisição de 3 Portáteis DellPro 15 essential Pv 15250"
+      },
+      {
         "id": 15249579,
         "date": "2026-03-05",
         "procedureType": "Contratação excluída II",
@@ -1015,7 +1042,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 49860,
         "otherPartyNif": "600082598",
-        "otherPartyName": "CIG - Comissão para a Cidadania e Igualdade de Género",
+        "otherPartyName": "Comissão para a Cidadania e a Igualdade de Género",
         "object": "Serviços para elaboração de Estudo Nacional"
       },
       {
@@ -1034,7 +1061,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 38646.19,
         "otherPartyNif": "600082598",
-        "otherPartyName": "Comissão para a Cidadania e Igualdade de Género",
+        "otherPartyName": "Comissão para a Cidadania e a Igualdade de Género",
         "object": "Aquisição de Estudo relativo aos custos sociais, económicos e dimensão do trafico de seres humanos em Portugal"
       },
       {
@@ -1043,7 +1070,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 34990,
         "otherPartyNif": "510089224",
-        "otherPartyName": "Instituto Português do Desporto e Juventude, IP",
+        "otherPartyName": "Instituto Português do Desporto e Juventude, I.P.",
         "object": "DAP 2025.103 - Aquisição de serviços de Avaliação Externa do Programa Escolhas – E9G"
       },
       {
@@ -1052,7 +1079,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 34950,
         "otherPartyNif": "501460888",
-        "otherPartyName": "Instituto da Habitação e da Reabilitação Urbana, I. P.",
+        "otherPartyName": "Instituto da Habitação e da Reabilitação Urbana, IP",
         "object": "Relatório de Avaliação PAA"
       },
       {
@@ -1061,7 +1088,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 32681.25,
         "otherPartyNif": "510928374",
-        "otherPartyName": "Agência para o Desenvolvimento e Coesão, I.P.",
+        "otherPartyName": "Agência para o Desenvolvimento e Coesão, IP",
         "object": "Aquisição de serviços de consultoria para avaliação final do projeto PANORAMED"
       },
       {
@@ -1079,8 +1106,17 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 21000,
         "otherPartyNif": "600082598",
-        "otherPartyName": "Comissão para a Cidadania e Igualdade de Género",
+        "otherPartyName": "Comissão para a Cidadania e a Igualdade de Género",
         "object": "Aquisição de um estudo avaliativo para a Teleassistência a Vítimas de Violência Doméstica"
+      },
+      {
+        "id": 15573515,
+        "date": "2026-06-19",
+        "procedureType": "Consulta Prévia",
+        "valueEUR": 15885,
+        "otherPartyNif": "503169030",
+        "otherPartyName": "ANIMAR - Associação Portuguesa para o Desenvolvimento Local",
+        "object": "O presente procedimento tem por objeto a contratação de serviços de avaliação para a realização de avaliação externa da operação de forma in"
       },
       {
         "id": 1459924,
@@ -1108,12 +1144,12 @@
       "withAnuncioCount": 0,
       "meanDiscountPct": null
     },
-    "distinctBuyers": 30,
+    "distinctBuyers": 31,
     "distinctSuppliers": 14,
     "topBuyers": [
       {
         "nif": "510322506",
-        "name": "Camões - Instituto da Cooperação e da Lingua, I. P.",
+        "name": "Camões - Instituto da Cooperação e da Língua, IP",
         "count": 4,
         "valueEUR": 172795.12
       },
@@ -1122,6 +1158,12 @@
         "name": "Direção-Geral de Reinserção e Serviços Prisionais",
         "count": 1,
         "valueEUR": 138000
+      },
+      {
+        "nif": "518013588",
+        "name": "Associação Évora 2027",
+        "count": 1,
+        "valueEUR": 70000
       },
       {
         "nif": "504987682",
@@ -1155,21 +1197,15 @@
       },
       {
         "nif": "508354617",
-        "name": "CIMRC - Comunidade Intermunicipal da Região de Coimbra",
+        "name": "Comunidade Intermunicipal da Região de Coimbra",
         "count": 1,
         "valueEUR": 56900
       },
       {
         "nif": "600082598",
-        "name": "Comissão para a Cidadania e Igualdade de Género",
+        "name": "Comissão para a Cidadania e a Igualdade de Género",
         "count": 2,
         "valueEUR": 55000
-      },
-      {
-        "nif": "600087557",
-        "name": "Centro de Planeamento e de Avaliação de Políticas Públicas",
-        "count": 1,
-        "valueEUR": 49956
       }
     ],
     "topSuppliers": [
@@ -1182,12 +1218,12 @@
       {
         "nif": "503115231",
         "name": "Espectro, Sistemas de Informação SA",
-        "count": 7,
-        "valueEUR": 103783.3
+        "count": 8,
+        "valueEUR": 105972.1
       },
       {
         "nif": "504100327",
-        "name": "P.R.N. - INFORMÁTICA, LDA.",
+        "name": "PRN - Informática Ld.ª",
         "count": 3,
         "valueEUR": 84070
       },

@@ -1,0 +1,183 @@
+{
+  "schemaVersion": 1,
+  "nif": "600027554",
+  "canonicalName": "Faculdade de economia da Universidade do Porto",
+  "declaredNames": [
+    "Faculdade de Economia - Universidade do Porto"
+  ],
+  "country": {
+    "name": "Portugal",
+    "code": "PRT"
+  },
+  "lifetime": {
+    "totalContracts": 8,
+    "supplierCount": 7,
+    "supplierTotalEUR": 185638,
+    "buyerCount": 1,
+    "buyerTotalEUR": 7495.6
+  },
+  "politicians": [
+    {
+      "holderId": 4996,
+      "name": "Pedro Nuno de Freitas Lopes Teixeira",
+      "tier": "C",
+      "kinds": [
+        "activity"
+      ],
+      "roles": [
+        "Professor Catedrático"
+      ],
+      "ongoing": false,
+      "exposure": {
+        "contractCount": 3,
+        "totalValueEUR": 43200,
+        "ajusteDiretoCount": 3,
+        "ajusteDiretoValueEUR": 43200,
+        "distinctBuyers": 3,
+        "firstYear": 2020,
+        "lastYear": 2022,
+        "duringLinkCount": 0,
+        "duringLinkValueEUR": 0
+      }
+    }
+  ],
+  "activity": {
+    "perYear": [
+      {
+        "year": 2018,
+        "supplier": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 1
+      },
+      {
+        "year": 2020,
+        "supplier": {
+          "count": 1,
+          "valueEUR": 17500
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
+      },
+      {
+        "year": 2021,
+        "supplier": {
+          "count": 1,
+          "valueEUR": 19400
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
+      },
+      {
+        "year": 2022,
+        "supplier": {
+          "count": 1,
+          "valueEUR": 6300
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
+      }
+    ],
+    "byProcedureType": {
+      "Ajuste Direto Regime Geral": {
+        "count": 3,
+        "valueEUR": 43200
+      }
+    },
+    "supplierTop": [
+      {
+        "id": 7596892,
+        "date": "2021-03-29",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 19400,
+        "otherPartyNif": "506697320",
+        "otherPartyName": "Municipio de Viseu",
+        "object": "PAQ 53/2021 - Estudo Económico relativo ao uso privativo do domínio público para a instalação, manutenção e exploração publicitária de mobil"
+      },
+      {
+        "id": 6305365,
+        "date": "2020-01-31",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 17500,
+        "otherPartyNif": "513606084",
+        "otherPartyName": "Águas do Norte, SA",
+        "object": "PRC_0505/2019_EXP - AQUISIÇÃO DE SERVIÇOS DE ASSESSORIA ECONÓMICO-FINANCEIRA"
+      },
+      {
+        "id": 9578786,
+        "date": "2022-11-23",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 6300,
+        "otherPartyNif": "503024260",
+        "otherPartyName": "Agência para a Investigação e Inovação - AI², EPE",
+        "object": "Aquisição de serviços de análise e avaliação de candidaturas às Agendas Mobilizadoras para a Inovação Empresarial"
+      }
+    ],
+    "buyerTop": [],
+    "competitorTop": [
+      {
+        "id": 4812677,
+        "date": "2018-08-27",
+        "procedureType": "Concurso público",
+        "valueEUR": 420000,
+        "discountPct": 0.2213,
+        "otherPartyNif": "506494926",
+        "otherPartyName": "COTEC Portugal - Associação Empresarial para a Inovação",
+        "object": "Concurso Público para a Prestação de Serviços de Consultoria no âmbito do PROJETO PLATAFORMA PORTUGAL INDUSTRIA 4.0."
+      }
+    ],
+    "supplierNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "buyerNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "amendments": {
+      "amendedContractCount": 0,
+      "amendmentDeltaEUR": 0
+    },
+    "discounts": {
+      "withAnuncioCount": 0,
+      "meanDiscountPct": null
+    },
+    "distinctBuyers": 3,
+    "distinctSuppliers": 0,
+    "topBuyers": [
+      {
+        "nif": "506697320",
+        "name": "Municipio de Viseu",
+        "count": 1,
+        "valueEUR": 19400
+      },
+      {
+        "nif": "513606084",
+        "name": "Águas do Norte, SA",
+        "count": 1,
+        "valueEUR": 17500
+      },
+      {
+        "nif": "503024260",
+        "name": "Agência para a Investigação e Inovação - AI², EPE",
+        "count": 1,
+        "valueEUR": 6300
+      }
+    ],
+    "topSuppliers": []
+  }
+}

@@ -1,19 +1,19 @@
 {
   "schemaVersion": 1,
   "nif": "504193279",
-  "canonicalName": "PricewaterhouseCoopers/ AG - Assessoria de Gestão, Lda",
+  "canonicalName": "PricewaterhouseCoopers - Assessoria de Gestão, Lda.",
   "declaredNames": [
     "PricewaterhouseCoopers /AG – Assessoria de Gestão, Lda.",
     "PwC - AG, Lda"
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 403,
-    "supplierCount": 403,
-    "supplierTotalEUR": 19781496.39,
+    "totalContracts": 423,
+    "supplierCount": 423,
+    "supplierTotalEUR": 22634678.42,
     "buyerCount": 0,
     "buyerTotalEUR": 0
   },
@@ -30,11 +30,11 @@
       ],
       "ongoing": false,
       "exposure": {
-        "contractCount": 346,
-        "totalValueEUR": 17593386.35,
-        "ajusteDiretoCount": 223,
-        "ajusteDiretoValueEUR": 8321903.83,
-        "distinctBuyers": 155,
+        "contractCount": 362,
+        "totalValueEUR": 20195068.38,
+        "ajusteDiretoCount": 230,
+        "ajusteDiretoValueEUR": 10058553.83,
+        "distinctBuyers": 160,
         "firstYear": 2012,
         "lastYear": 2026,
         "duringLinkCount": 101,
@@ -51,15 +51,15 @@
       "roles": [],
       "ongoing": true,
       "exposure": {
-        "contractCount": 346,
-        "totalValueEUR": 17593386.35,
-        "ajusteDiretoCount": 223,
-        "ajusteDiretoValueEUR": 8321903.83,
-        "distinctBuyers": 155,
+        "contractCount": 362,
+        "totalValueEUR": 20195068.38,
+        "ajusteDiretoCount": 230,
+        "ajusteDiretoValueEUR": 10058553.83,
+        "distinctBuyers": 160,
         "firstYear": 2012,
         "lastYear": 2026,
-        "duringLinkCount": 345,
-        "duringLinkValueEUR": 17587386.35
+        "duringLinkCount": 361,
+        "duringLinkValueEUR": 20189068.38
       }
     }
   ],
@@ -236,46 +236,56 @@
       {
         "year": 2026,
         "supplier": {
-          "count": 12,
-          "valueEUR": 529040
+          "count": 28,
+          "valueEUR": 3130722.03
         },
         "buyer": {
           "count": 0,
           "valueEUR": 0
         },
-        "competitorCount": 14
+        "competitorCount": 22
       }
     ],
     "byProcedureType": {
       "Ajuste Direto Regime Geral": {
-        "count": 223,
-        "valueEUR": 8321903.83
+        "count": 230,
+        "valueEUR": 10058553.83
       },
       "Consulta Prévia": {
-        "count": 90,
-        "valueEUR": 4077199.21
+        "count": 96,
+        "valueEUR": 4391599.21
       },
       "Concurso público": {
-        "count": 24,
-        "valueEUR": 2679744.98
+        "count": 25,
+        "valueEUR": 3126699.98
       },
       "Concurso limitado por prévia qualificação": {
         "count": 5,
         "valueEUR": 2386348.33
       },
       "Setores especiais – isenção parte II": {
-        "count": 4,
-        "valueEUR": 128190
+        "count": 6,
+        "valueEUR": 231867.03
       }
     },
     "supplierTop": [
+      {
+        "id": 15668203,
+        "date": "2026-09-24",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 1575000,
+        "valueAmendedEUR": 1575000,
+        "otherPartyNif": "600088103",
+        "otherPartyName": "Secretaria-Geral do Governo",
+        "object": "Serviços de desenvolvimento da PERT, incluindo os serviços de manutenção preventiva, corretiva e evolutiva, bem como de suporte técnico"
+      },
       {
         "id": 2142675,
         "date": "2016-04-01",
         "procedureType": "Concurso limitado por prévia qualificação",
         "valueEUR": 1505248.33,
         "otherPartyNif": "500077568",
-        "otherPartyName": "CTT - Correios de Portugal, S. A.",
+        "otherPartyName": "CTT CORREIOS DE PORTUGAL SA",
         "object": "Serviços de implementação de um sistema de medição dos indicadores de qualidade do serviço postal"
       },
       {
@@ -284,7 +294,7 @@
         "procedureType": "Concurso limitado por prévia qualificação",
         "valueEUR": 750000,
         "otherPartyNif": "504598686",
-        "otherPartyName": "EP - Estradas de Portugal, S. A.",
+        "otherPartyName": "EP - Estradas de Portugal, S.A.",
         "object": "Aquisição de Serviços de Consultoria Financeira à EP - Estradas de Portugal S.A."
       },
       {
@@ -297,6 +307,16 @@
         "object": "Subscrição de serviços de feeds comerciais de suporte ao PANORAMA."
       },
       {
+        "id": 15970070,
+        "date": "2026-06-16",
+        "procedureType": "Concurso público",
+        "valueEUR": 446955,
+        "discountPct": 0,
+        "otherPartyNif": "508188423",
+        "otherPartyName": "Administração Central Sistema de Saúde, IP",
+        "object": "Aquisição de serviços de assessoria no âmbito da gestão, acompanhamento e fiscalização da execução dos Contratos de Gestão em regime de Parc"
+      },
+      {
         "id": 9211089,
         "date": "2022-05-02",
         "procedureType": "Concurso público",
@@ -304,7 +324,7 @@
         "valueAmendedEUR": 310000,
         "discountPct": 0.5651,
         "otherPartyNif": "510342191",
-        "otherPartyName": "Entidade de Serviços Partilhados da Administração Pública, I. P.",
+        "otherPartyName": "Entidade de Serviços Partilhados da Administração Pública, IP",
         "object": "Procedimento para aquisição de serviços de apoio à Gestão Estratégica e de Projetos no âmbito do Plano de Recuperação e Resiliência (PRR), p"
       },
       {
@@ -313,7 +333,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 250000,
         "otherPartyNif": "503933813",
-        "otherPartyName": "Infraestruturas de Portugal, S. A.",
+        "otherPartyName": "Infraestruturas de Portugal",
         "object": "Aquisição de Serviços relativos a Assessoria Financeira da IP - Processos Arbitrais"
       },
       {
@@ -334,7 +354,7 @@
         "valueEUR": 191725,
         "discountPct": 0.1245,
         "otherPartyNif": "502549254",
-        "otherPartyName": "COMISSÃO DO MERCADO DE VALORES MOBILIARIOS",
+        "otherPartyName": "Comissão do Mercado de Valores Mobiliários",
         "object": "Implementação de um Módulo de Conformidade de Documentos e serviços de assistência técnica"
       },
       {
@@ -391,7 +411,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 161053,
         "otherPartyNif": "500906840",
-        "otherPartyName": "EPAL - Empresa Portuguesa das Águas Livres, S.A.",
+        "otherPartyName": "EPAL, Empresa Portuguesa das Águas Livres S.A.",
         "object": "Aquisição de serviços de consultoria para elaboração de candidaturas no âmbito do Sistema de Incentivos Fiscais à Investigação e Desenvolvim"
       },
       {
@@ -438,7 +458,7 @@
         "valueEUR": 144000,
         "discountPct": 0.2,
         "otherPartyNif": "510089224",
-        "otherPartyName": "Instituto Português do Desporto e Juventude, I. P.",
+        "otherPartyName": "Instituto Português do Desporto e Juventude, I.P.",
         "object": "DAP 2024.0171 – Aquisição de serviços especializados com vista à conceção e desenvolvimento de um Plano de Desenvolvimento para o Desporto e"
       },
       {
@@ -447,7 +467,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 140000,
         "otherPartyNif": "503271055",
-        "otherPartyName": "Banco Português de Fomento, S. A.",
+        "otherPartyName": "Banco Português de Fomento, SA",
         "object": "Serviços de consultoria para apoio aos órgãos sociais do Banco Português de Fomento, S.A. (BPF), no âmbito dos requisitos aplicáveis ao grup"
       },
       {
@@ -457,7 +477,7 @@
         "valueEUR": 131100,
         "discountPct": 0.5479,
         "otherPartyNif": "503933813",
-        "otherPartyName": "Infraestruturas de Portugal, S. A.",
+        "otherPartyName": "Infraestruturas de Portugal",
         "object": "Aquisição de Serviços de Assessoria Técnica"
       },
       {
@@ -478,7 +498,7 @@
         "valueAmendedEUR": 127000,
         "discountPct": 0.0929,
         "otherPartyNif": "503271055",
-        "otherPartyName": "Banco Português de Fomento, S. A.",
+        "otherPartyName": "Banco Português de Fomento, SA",
         "object": "CONSULTORIA DESENHO E IMPLEMENTAÇÃO PROCESSOS DIREÇÃO DE OPERAÇÕES"
       },
       {
@@ -525,7 +545,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 95800,
         "otherPartyNif": "501460888",
-        "otherPartyName": "IHRU Instituto da Habitação e da Reabilitação Urbana",
+        "otherPartyName": "Instituto da Habitação e da Reabilitação Urbana, IP",
         "object": "PC.107.2025.0000010 - Serviços de Investigação Forense e Auditoria de Segurança ao SI e Gestão de Dados"
       },
       {
@@ -534,7 +554,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 95000.01,
         "otherPartyNif": "504598686",
-        "otherPartyName": "EP Estradas de Portugal, S.A.",
+        "otherPartyName": "EP - Estradas de Portugal, S.A.",
         "object": "AQUISIÇÃO SERVIÇOS DE CONSULTORIA ECONÓMICA E FINANCEIRA NO ÂMBITO DA RENEGOCIAÇÃO DOS CONTRATOS DE SUBCONCESSÃO"
       },
       {
@@ -543,7 +563,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 95000,
         "otherPartyNif": "500906475",
-        "otherPartyName": "Empresa Pública de Urbanização de Lisboa, E.P.",
+        "otherPartyName": "Empresa Pública de Urbanização de Lisboa, E. P.",
         "object": "Serviços de Auditoria Externa no Âmbito do Sistema de Gestão da Empresa"
       },
       {
@@ -552,7 +572,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 93616.5,
         "otherPartyNif": "503135593",
-        "otherPartyName": "Administração Regional de Saúde do Norte, I. P.",
+        "otherPartyName": "ARS Norte - Administração Regional de Saúde do Norte, I.P.",
         "object": "Aquisição de serviços de Assessoria Económica-Financeira no âmbito da PPP Hospital de Braga. Processo nº17000242"
       },
       {
@@ -562,7 +582,7 @@
         "valueEUR": 89502,
         "discountPct": 0.105,
         "otherPartyNif": "503271055",
-        "otherPartyName": "Banco Português de Fomento, S. A.",
+        "otherPartyName": "Banco Português de Fomento, SA",
         "object": "Consultoria para a Avaliação Ex Ante do défice de financiamento das empresas portuguesas, nomeadamente no acesso em condições apropriadas a "
       },
       {
@@ -572,7 +592,7 @@
         "valueEUR": 88925.25,
         "discountPct": 0.0501,
         "otherPartyNif": "503135593",
-        "otherPartyName": "Administração Regional de Saúde do Norte,IP (ARSN)",
+        "otherPartyName": "ARS Norte - Administração Regional de Saúde do Norte, I.P.",
         "object": "Serviços de Assessoria Económico-Financeira 2019"
       },
       {
@@ -581,7 +601,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 88000,
         "otherPartyNif": "600083942",
-        "otherPartyName": "Direção-Geral de Armamento e Infraestruturas de Defesa",
+        "otherPartyName": "DIREÇÃO-GERAL DE ARMAMENTO E INFRAESTRUTURAS DE DEFESA",
         "object": "SERV.ARBITRAGEM/PERITAGEM VIATURAS BLINDADAS DE RODAS-8x8"
       },
       {
@@ -591,7 +611,7 @@
         "valueEUR": 85500,
         "discountPct": 0.2227,
         "otherPartyNif": "508188423",
-        "otherPartyName": "Administração Central do Sistema de Saúde, I. P.",
+        "otherPartyName": "Administração Central Sistema de Saúde, IP",
         "object": "Aquisição de serviços para a realização de um Estudo do modelo de financiamento do novo Hospital/ULS do Oeste"
       },
       {
@@ -600,7 +620,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 85000,
         "otherPartyNif": "504598686",
-        "otherPartyName": "EP Estradas de Portugal, S.A.",
+        "otherPartyName": "EP - Estradas de Portugal, S.A.",
         "object": "ASSESSORIA ECONÓMICO-FINANCEIRA NO ÂMBITO DA RENEGOCIAÇÃO DOS CONTRATOS DE SUBCONCESSÃO"
       },
       {
@@ -619,7 +639,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 74999,
         "otherPartyNif": "504598686",
-        "otherPartyName": "EP - Estradas de Portugal, S. A.",
+        "otherPartyName": "EP - Estradas de Portugal, S.A.",
         "object": "CONSULTORIA PARA ELABORAÇÃO DE CANDIDATURAS NO ÂMBITO DO SISTEMA DE INCENTIVOS FISCAIS À INVESTIGAÇÃO E DESENVOLVIMENTO (SIFIFE)"
       },
       {
@@ -628,7 +648,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 74970,
         "otherPartyNif": "505170876",
-        "otherPartyName": "Município de Lagos",
+        "otherPartyName": "MUNICIPIO DE LAGOS",
         "object": "Aquisição de serviços de monitorização e resposta a incidentes de segurança informática"
       },
       {
@@ -637,7 +657,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 74940,
         "otherPartyNif": "509540716",
-        "otherPartyName": "Serviço Partilhados do Ministério da Saúde, E. P. E.",
+        "otherPartyName": "Serviços Partilhados do Ministério da Saúde, EPE",
         "object": "CONTRATO DE PRESTAÇÃO DE SERVIÇOS DE ASSESSORIA ECONÓMICO-FINANCEIRA DE APOIO AO ACOMPANHAMENTO DA EXECUÇÃO DO CONTRAO DE GESTÃO DO HOSPITAL"
       },
       {
@@ -646,7 +666,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 74900,
         "otherPartyNif": "510089224",
-        "otherPartyName": "Instituto Português do Desporto e Juventude, I. P.",
+        "otherPartyName": "Instituto Português do Desporto e Juventude, I.P.",
         "object": "Aquisição de Serviços de Avaliação do Impacto do Financiamento Público dos Ciclos Olímpicos 2001-2012, de acordo com a Inf_SC_DD_0015/2012."
       },
       {
@@ -655,7 +675,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 74900,
         "otherPartyNif": "509540716",
-        "otherPartyName": "Serviço Partilhados do Ministério da Saúde, E. P. E.",
+        "otherPartyName": "Serviços Partilhados do Ministério da Saúde, EPE",
         "object": "AQUISIÇÃO DE CONSULTORIA ECONÓMICO-FINANCEIRA DE APOIO AO ACOMPANHAMENTO DA EXECUÇÃO DO CONTRATO DE GESTÃO DO HOSPITAL DE CASCAIS EM REGIME "
       },
       {
@@ -664,7 +684,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 74900,
         "otherPartyNif": "600081125",
-        "otherPartyName": "Secretaria-Geral do Ministério da Economia e do Emprego",
+        "otherPartyName": "Secretaria-Geral do Ministério da Economia e Coesão Territorial",
         "object": "verificação técnico-administrativa das operações a transitar dos programas operacionais regionais para o programa operacional valorização do"
       },
       {
@@ -673,7 +693,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 74900,
         "otherPartyNif": "504322915",
-        "otherPartyName": "Instituto de Informática, I. P.  - SNCP",
+        "otherPartyName": "Instituto de Informática, I.P.",
         "object": "Aquisição de serviços de consultoria de apoio externo para a implementação de plataforma de serviços e do novo modelo de suporte aos utiliza"
       },
       {
@@ -682,7 +702,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 74900,
         "otherPartyNif": "503311332",
-        "otherPartyName": "EMEL - Empresa Pública Municipal de Mobilidade e Estacionamento de Lisboa, E. E. M.",
+        "otherPartyName": "EMEL - Empresa Municipal de Mobilidade e Estacionamento de Lisboa, EM, SA",
         "object": "Aquisição de serviços de auditoria e consultoria que auxiliem na definição de um plano de conformidade para endereçar o Regulamento Geral de"
       },
       {
@@ -718,7 +738,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 74500,
         "otherPartyNif": "508666236",
-        "otherPartyName": "Instituto do Turismo de Portugal, I. P.",
+        "otherPartyName": "Instituto do Turismo de Portugal, IP",
         "object": "Aquisição de serviços de consultoria técnica destinados à operacionalização dos processos de homologação de sistemas técnicos de jogo online"
       },
       {
@@ -736,7 +756,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 74500,
         "otherPartyNif": "503271055",
-        "otherPartyName": "Banco Português de Fomento, S. A.",
+        "otherPartyName": "Banco Português de Fomento, SA",
         "object": "Serviços para o desenvolvimento de um modelo de contabilidade analítica e rentabilidade por segmento"
       },
       {
@@ -749,12 +769,21 @@
         "object": "Serviço consultoria - Modelo de financiamento"
       },
       {
+        "id": 15964201,
+        "date": "2026-11-09",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 74500,
+        "otherPartyNif": "600037002",
+        "otherPartyName": "INFARMED - Autoridade Nacional do Medicamento e Produtos de Saúde I.P.",
+        "object": "Aquisição de serviços de Consultoria Especializada para o novo SIATS - NPD n.º 5493009446."
+      },
+      {
         "id": 11575847,
         "date": "2025-07-04",
         "procedureType": "Consulta Prévia",
         "valueEUR": 74492.5,
         "otherPartyNif": "508188423",
-        "otherPartyName": "Administração Central do Sistema de Saúde, I. P.",
+        "otherPartyName": "Administração Central Sistema de Saúde, IP",
         "object": "Aquisição de serviços de assessoria no âmbito do acompanhamento da execução dos Contratos de Gestão PPP dos Hospitais de Cascais de 2008 e 2"
       },
       {
@@ -763,7 +792,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 74492.5,
         "otherPartyNif": "508188423",
-        "otherPartyName": "ACSS-Administração Central do Sistema de Saúde,IP",
+        "otherPartyName": "Administração Central Sistema de Saúde, IP",
         "object": "Serviços de assessoria no âmbito do acompanhamento da execução dos Contratos de Gestão PPP dos Hospitais de Cascais de 2008 e 2022, Loures e"
       },
       {
@@ -772,7 +801,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 74490,
         "otherPartyNif": "500792887",
-        "otherPartyName": "Imprensa Nacional - Casa da Moeda, S. A.",
+        "otherPartyName": "INCM - Imprensa Nacional - Casa da Moeda, S.A.",
         "object": "Aquisição de serviços de apoio ao levantamento, análise e extensão da cadeia de valor da estampilha de produtos tabagísticos"
       },
       {
@@ -781,7 +810,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 74448.89,
         "otherPartyNif": "503756237",
-        "otherPartyName": "Instituto de Gestão da Tesouraria e Créd. Público",
+        "otherPartyName": "Agência de Gestão da Tesouraria e da Dívida Pública - IGCP, EPE",
         "object": "Aquisição de solução de deteção eventos de segurança e resposta a incidentes e respetiva gestão"
       },
       {
@@ -790,7 +819,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 74400,
         "otherPartyNif": "506320120",
-        "otherPartyName": "AICEP - Ag. Invest. e Comércio Externo de Portugal",
+        "otherPartyName": "Agência para o Investimento e Comércio Externo de Portugal, EPE",
         "object": "Aquisição da Prestação de Serviços de Análise de Seiscentos e Vinte Encerramentos de Investimento dos Projetos de Pequenas e Médias Empresas"
       },
       {
@@ -799,7 +828,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 74000,
         "otherPartyNif": "504598686",
-        "otherPartyName": "EP Estradas de Portugal, S.A.",
+        "otherPartyName": "EP - Estradas de Portugal, S.A.",
         "object": "AQUISIÇÃO DE SERVIÇOS DE ASSESSORIA NO ÂMBITO DA RENEGOCIAÇÃO DOS CONTRATOS DE SUBCONCESSÃO À COMISSÃO DE NEGOCIAÇÃO CONSTITUÍDA E NOMEADA P"
       },
       {
@@ -817,7 +846,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 74000,
         "otherPartyNif": "503933813",
-        "otherPartyName": "Infraestruturas de Portugal, S. A.",
+        "otherPartyName": "Infraestruturas de Portugal",
         "object": "AVALIAÇÃO DO IMPACTE POTENCIAL DOS PROJETOS DE ALTA VELOCIDADE PORTO-LISBOA E PORTO-VIGO - SETOR TURISMO EM PORTUGAL"
       },
       {
@@ -830,12 +859,21 @@
         "object": "Prestação de serviços para estudo da eventual transformação dos Serviços Municipalizados de Transportes Urbanos de Coimbra em Empresa Munici"
       },
       {
+        "id": 15641183,
+        "date": "2026-09-18",
+        "procedureType": "Consulta Prévia",
+        "valueEUR": 74000,
+        "otherPartyNif": "600082520",
+        "otherPartyName": "Gabinete de Planeamento, Estratégia, Avaliação e Relações Internacionais",
+        "object": "Aquisição de serviços de consultoria especializada para conceção e elaboração de projeto de desenvolvimento de metodologia e modelo de avali"
+      },
+      {
         "id": 10810590,
         "date": "2024-07-03",
         "procedureType": "Consulta Prévia",
         "valueEUR": 73600,
         "otherPartyNif": "503271055",
-        "otherPartyName": "Banco Português de Fomento, S. A.",
+        "otherPartyName": "Banco Português de Fomento, SA",
         "object": "Serviços de consultadoria em Remediação da Carteira em matéria de PBCFT e Sanções"
       },
       {
@@ -845,7 +883,7 @@
         "valueEUR": 72600,
         "discountPct": 0.6667,
         "otherPartyNif": "509540716",
-        "otherPartyName": "SPMS- Serviços Partilhados do M. da Saúde, E.P.E.",
+        "otherPartyName": "Serviços Partilhados do Ministério da Saúde, EPE",
         "object": "Serviços de apoio especializado à DPDO - Lote 1 - Planeamento e Gestão"
       },
       {
@@ -872,7 +910,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 70428,
         "otherPartyNif": "512044040",
-        "otherPartyName": "Câmara Municipal de Angra do Heroísmo",
+        "otherPartyName": "Município de Angra do Heroísmo",
         "object": "Aquisição de serviços para cumprir com os requisitos de segurança e resposta a incidentes (Decreto-Lei n.º 65/2021) e NIS 2, nos equipamento"
       },
       {
@@ -881,7 +919,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 70000,
         "otherPartyNif": "503449997",
-        "otherPartyName": "CTP - Confederação do Turismo Português",
+        "otherPartyName": "CTP - Confederação do Turismo Portugal",
         "object": "Aquisição de Serviços de Consultadoria para criação e operacionalização de um observatório."
       },
       {
@@ -890,7 +928,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 70000,
         "otherPartyNif": "504322915",
-        "otherPartyName": "Instituto de Informática, I. P.",
+        "otherPartyName": "Instituto de Informática, I.P.",
         "object": "Serviços de Consultoria no âmbito do Plano Estratégico de Sistema de Informação (PESI) do MTSSS e do Plano Estratégico do Instituto de Infor"
       },
       {
@@ -899,7 +937,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 69900,
         "otherPartyNif": "501442600",
-        "otherPartyName": "Instituto do Emprego e da Formação Profissional, I. P.",
+        "otherPartyName": "Centro de Formação e Reabilitação Profissional de Alcoitão",
         "object": "aquisição de serviços de consultadoria especializada no âmbito do Regulamento Geral de Proteção de dados (RGPD)"
       },
       {
@@ -921,12 +959,21 @@
         "object": "Aquisição de serviços especializados de consultoria técnico-financeira no âmbito da atividade da Oeiras Viva E.M."
       },
       {
+        "id": 16013437,
+        "date": "2026-11-30",
+        "procedureType": "Consulta Prévia",
+        "valueEUR": 69000,
+        "otherPartyNif": "505253267",
+        "otherPartyName": "AdP AQUA - Gestão Ambiental de Recursos Hídricos, SA",
+        "object": "2026_094PR - Aquisição de Serviços para Elaboração dos Estudos de Viabilidade Económica e Financeira dos Projetos e do EVEF da\nAdP AQUA"
+      },
+      {
         "id": 11267472,
         "date": "2025-02-20",
         "procedureType": "Consulta Prévia",
         "valueEUR": 66907.3,
         "otherPartyNif": "505170876",
-        "otherPartyName": "Município de Lagos",
+        "otherPartyName": "MUNICIPIO DE LAGOS",
         "object": "Aquisição de serviços para a implementação da Diretiva NIS2.0 e serviços de engenharia de segurança, operação e gestão do Endpoint Security "
       },
       {
@@ -935,7 +982,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 65900,
         "otherPartyNif": "500225680",
-        "otherPartyName": "Rádio e Televisão de Portugal, S. A.",
+        "otherPartyName": "Rádio e Televisão de Portugal, SA",
         "object": "Fornecimento de serviços de consultoria para implementação RPD na RTP"
       },
       {
@@ -944,7 +991,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 65520,
         "otherPartyNif": "506084361",
-        "otherPartyName": "Entidade Nacional para o Setor Energético, E. P. E.",
+        "otherPartyName": "Entidade Nacional para o Setor Energético, EPE",
         "object": "Aquisição e suporte de software SOC-SIEM para Monitorização de Cibersegurança (inclui a instalação, configuração/atualização, fine tunning d"
       },
       {
@@ -962,7 +1009,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 64890,
         "otherPartyNif": "506668339",
-        "otherPartyName": "INOVA-RIA-Ass.Empresas  Rede Inovação em Aveiro",
+        "otherPartyName": "Inova Ria - Associação de Empresas para uma Rede de Inovação em Aveiro",
         "object": "Aquisição de serviços para elaboração de Estudo de Necessidades e Oportunidades de SIC (Sistemas de Informação e Conhecimento) para Setores "
       },
       {
@@ -971,8 +1018,17 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 64800,
         "otherPartyNif": "503148776",
-        "otherPartyName": "Administração Regional de Saúde de Lisboa e Vale do Tejo, I.P.",
+        "otherPartyName": "Administração Regional de Saúde de Lisboa e Vale do Tejo, I. P.",
         "object": "Prestação de serviços de Business Advisor ao acompanhamento da parceria público privada para o hospital de Cascais, em  2011."
+      },
+      {
+        "id": 15600205,
+        "date": "2026-09-07",
+        "procedureType": "Setores especiais – isenção parte II",
+        "valueEUR": 63000,
+        "otherPartyNif": "507718666",
+        "otherPartyName": "Águas e Energia do Porto E.M",
+        "object": "139SEC2E26 Aquisição de Serviços de Consultoria técnica especializada, destinados a acompanhar e apoiar a revisão extraordinária do Contrato"
       },
       {
         "id": 3228853,
@@ -990,7 +1046,7 @@
         "valueEUR": 60000,
         "discountPct": 0.7778,
         "otherPartyNif": "503933813",
-        "otherPartyName": "Infraestruturas de Portugal, S. A.",
+        "otherPartyName": "Infraestruturas de Portugal",
         "object": "5010022342 - Realização de Análise Custo –Benefício de projetos de investimento - Linha do Oeste, ramal de Alfarelos e Linha do Norte"
       },
       {
@@ -1009,7 +1065,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 59000,
         "otherPartyNif": "503681490",
-        "otherPartyName": "Entidade Reguladora dos Serviços Energético (ERSE)",
+        "otherPartyName": "Entidade Reguladora dos Serviços Energéticos",
         "object": "Aquisição de serviços de conceção do Plano Estratégico de Sistemas de Informação ERSE 2022-2024"
       },
       {
@@ -1046,7 +1102,7 @@
         "valueEUR": 57500,
         "valueAmendedEUR": 57500,
         "otherPartyNif": "501394192",
-        "otherPartyName": "Associação de Municípios para a Gestão Sustentável de Resíduos do Grande Porto - LIPOR",
+        "otherPartyName": "LIPOR - Associação de Municípios para a Gestão Sustentável de Resíduos do Grande Porto",
         "object": "1023000011/2023 - Consulta Prévia para a Prestação de Serviços de Elaboração de Estudo de Viabilidade Económico-Financeira no âmbito da Alte"
       },
       {
@@ -1055,7 +1111,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 57000,
         "otherPartyNif": "500792887",
-        "otherPartyName": "Imprensa Nacional - Casa da Moeda, S. A.",
+        "otherPartyName": "INCM - Imprensa Nacional - Casa da Moeda, S.A.",
         "object": "Prestação de serviços de uma \"Due Diligence\""
       },
       {
@@ -1109,7 +1165,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 56000,
         "otherPartyNif": "507718666",
-        "otherPartyName": "CMPEAE - Empresa de Águas e Energia do Município do Porto, E. M.",
+        "otherPartyName": "Águas e Energia do Porto E.M",
         "object": "1624CNS25 Prestação de serviços de reporte, estratégia, formação e divulgação de sustentabilidade e transição para novo quadro regulatório e"
       },
       {
@@ -1118,7 +1174,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 56000,
         "otherPartyNif": "501305580",
-        "otherPartyName": "MUNICÍPIO DA FIGUEIRA DA FOZ",
+        "otherPartyName": "Município da Figueira da Foz",
         "object": "CPG 021/2026 - Aquisição de serviços de monitorização e resposta a incidentes de segurança."
       },
       {
@@ -1136,62 +1192,8 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 55000,
         "otherPartyNif": "511280521",
-        "otherPartyName": "Instituto de Desenvolvimento Regional, IP-RAM",
+        "otherPartyName": "Instituto de Desenvolvimento Regional",
         "object": "Aquisição de serviços para a  Elaboração do Estudo do Impacto Macroeconómico do COVID19 na Região Autónoma da Madeira"
-      },
-      {
-        "id": 14542249,
-        "date": "2026-04-13",
-        "procedureType": "Consulta Prévia",
-        "valueEUR": 55000,
-        "otherPartyNif": "503933813",
-        "otherPartyName": "Infraestruturas de Portugal, SA",
-        "object": "Auditoria ao Processo de Recrutamento de Recursos Humanos"
-      },
-      {
-        "id": 10387683,
-        "date": "2023-12-07",
-        "procedureType": "Consulta Prévia",
-        "valueEUR": 54540,
-        "otherPartyNif": "506684920",
-        "otherPartyName": "Município de Carregal do Sal",
-        "object": "Aquisição de prestação de serviços para o cumprimento dos requisitos de segurança e resposta a incidentes, impostos pelo DL 65/2021, de 30 d"
-      },
-      {
-        "id": 5520429,
-        "date": "2019-04-12",
-        "procedureType": "Consulta Prévia",
-        "valueEUR": 54500,
-        "otherPartyNif": "501306099",
-        "otherPartyName": "Município do Porto",
-        "object": "Serviços de consultoria para criação e operacionalização do Observatório de Talento."
-      },
-      {
-        "id": 9378099,
-        "date": "2022-07-19",
-        "procedureType": "Ajuste Direto Regime Geral",
-        "valueEUR": 54500,
-        "otherPartyNif": "512076278",
-        "otherPartyName": "ASSOCIAÇÃO TURISMO DOS AÇORES - CONVENTION AND VISITORS BUREAU",
-        "object": "Prestação de serviços de auditoria financeira à Associação Turismo dos Açores – Convention and Visitors Bureau relativa aos exercícios econó"
-      },
-      {
-        "id": 10507412,
-        "date": "2024-01-02",
-        "procedureType": "Consulta Prévia",
-        "valueEUR": 54000,
-        "otherPartyNif": "503271055",
-        "otherPartyName": "Banco Português de Fomento, S. A.",
-        "object": "Serviços de consultadoria para apoio na definição de Modelo Operativo (Target Operating Model) e na Avaliação Global de Risco de Prevenção d"
-      },
-      {
-        "id": 10392382,
-        "date": "2023-12-15",
-        "procedureType": "Consulta Prévia",
-        "valueEUR": 52500,
-        "otherPartyNif": "501305912",
-        "otherPartyName": "Câmara Municipal de Matosinhos",
-        "object": "RENOVAÇÃO DE CONSULTORIA DE SEGURANÇA PARA APOIO À CERTIFICAÇÃO NO ÂMBITO DA NORMA ISO27001"
       }
     ],
     "buyerTop": [],
@@ -1215,7 +1217,7 @@
         "valueAmendedEUR": 1978528,
         "discountPct": 0.2505,
         "otherPartyNif": "508184258",
-        "otherPartyName": "Instituto dos Registos e do Notariado, I. P.",
+        "otherPartyName": "iRN - Instituto dos Registos e Notariado",
         "object": "2023-06-27-AS-PRR-3298-CD-Oakland_PMO_Especificação Aquisição de serviços acompanhamento de projetos (PMO) especificação detalhada dos requi"
       },
       {
@@ -1225,8 +1227,18 @@
         "valueEUR": 800000,
         "discountPct": 0.1111,
         "otherPartyNif": "512012032",
-        "otherPartyName": "EDA - Electricidade dos Açores, S. A.",
+        "otherPartyName": "Empresa de Electricidade dos Açores, S.A.",
         "object": "Prestação de Serviços de PMO"
+      },
+      {
+        "id": 15492636,
+        "date": "2026-08-12",
+        "procedureType": "Concurso público",
+        "valueEUR": 730000,
+        "discountPct": 0.0061,
+        "otherPartyNif": "517686260",
+        "otherPartyName": "Agência para a Integração Migrações e Asilo",
+        "object": "Aquisição de serviços de consultoria para levantamento e transformação dos respetivos processos, fluxos e modelos organizacional e de gestão"
       },
       {
         "id": 10242477,
@@ -1235,7 +1247,7 @@
         "valueEUR": 649999,
         "discountPct": 0.1324,
         "otherPartyNif": "508184509",
-        "otherPartyName": "Agência para a Modernização Administrativa, I. P.",
+        "otherPartyName": "ARTE - Agência para a Reforma Tecnológica do Estado",
         "object": "CONCURSO PÚBLICO INTERNACIONAL N.º 109/22/DCP/GACD/GESTÃO DE INICIATIVAS DE IDENTIDADE DIGITAL"
       },
       {
@@ -1245,7 +1257,7 @@
         "valueEUR": 575000,
         "discountPct": 0.1504,
         "otherPartyNif": "510361242",
-        "otherPartyName": "Instituto de Gestão Financeira e Equipamentos da Justiça, I. P.",
+        "otherPartyName": "Instituto de Gestão Financeira e Equipamentos da Justiça, IP",
         "object": "23AS00006448-Aquisição de serviços de Formação em Cibersegurança para Magistrados e Oficiais de Justiça"
       },
       {
@@ -1264,8 +1276,18 @@
         "procedureType": "Concurso público",
         "valueEUR": 498126,
         "otherPartyNif": "512012032",
-        "otherPartyName": "EDA - Electricidade dos Açores, S. A.",
+        "otherPartyName": "Empresa de Electricidade dos Açores, S.A.",
         "object": "Serviços Especializados em Cibersegurança"
+      },
+      {
+        "id": 15479722,
+        "date": "2026-08-11",
+        "procedureType": "Concurso público",
+        "valueEUR": 465882,
+        "discountPct": 0.1998,
+        "otherPartyNif": "508354617",
+        "otherPartyName": "Comunidade Intermunicipal da Região de Coimbra",
+        "object": "CP28/2025 - Aquisição de Serviços de Cibersegurança - 36 meses"
       },
       {
         "id": 4812677,
@@ -1295,8 +1317,18 @@
         "valueEUR": 327500,
         "discountPct": 0.2722,
         "otherPartyNif": "508666236",
-        "otherPartyName": "Instituto do Turismo de Portugal, I. P.",
+        "otherPartyName": "Instituto do Turismo de Portugal, IP",
         "object": "Desenvolvimento de plataforma integrada de gestão de processos e fluxos de trabalho associados à gestão de projetos de investimento acompanh"
+      },
+      {
+        "id": 15769948,
+        "date": "2026-08-18",
+        "procedureType": "Concurso limitado por prévia qualificação",
+        "valueEUR": 283900,
+        "discountPct": 0.6994,
+        "otherPartyNif": "518985024",
+        "otherPartyName": "Agência para a Gestão do Sistema Educativo, IP",
+        "object": "Aquisição do Serviço de Consultoria Estratégica para a Elaboração de um Diagnóstico e de um Modelo Prospetivo, até 2050, da Rede Escolar do "
       },
       {
         "id": 7407310,
@@ -1305,7 +1337,7 @@
         "valueEUR": 278000,
         "discountPct": 0.0001,
         "otherPartyNif": "501141731",
-        "otherPartyName": "Associação Empresarial de Viana do Castelo",
+        "otherPartyName": "AEDVC - Associação Empresarial do Distrito de Viana do Castelo",
         "object": "Aquisição de Serviços de Consultadoria INOV SEA - Inovação e competitividade na economia do mar"
       },
       {
@@ -1325,7 +1357,7 @@
         "valueEUR": 233900,
         "discountPct": 0.6673,
         "otherPartyNif": "510342191",
-        "otherPartyName": "Entidade de Serviços Partilhados da Administração Pública, I. P.",
+        "otherPartyName": "Entidade de Serviços Partilhados da Administração Pública, IP",
         "object": "Aquisição de serviços de consultadoria com vista à melhoria do desempenho e modernização do Sistema Nacional de Compras Públicas (SNCP) e do"
       },
       {
@@ -1335,7 +1367,7 @@
         "valueEUR": 222000,
         "discountPct": 0.2345,
         "otherPartyNif": "508184509",
-        "otherPartyName": "Agência para a Modernização Administrativa, I. P.",
+        "otherPartyName": "ARTE - Agência para a Reforma Tecnológica do Estado",
         "object": "CONCURSO PÚBLICO N.º 45/21/DCP/DTD/AQUISIÇÃO DE SERVIÇOS PARA A DEFINIÇÃO E IMPLEMENTAÇÃO DE UM MODELO DE GOVERNANÇA E GESTÃO DE PROGRAMAS E"
       },
       {
@@ -1365,7 +1397,7 @@
         "valueAmendedEUR": 192950,
         "discountPct": 0.646,
         "otherPartyNif": "505305500",
-        "otherPartyName": "Instituto da Segurança Social, I. P.",
+        "otherPartyName": "Instituto da Segurança Social, IP",
         "object": "Aquisição de Serviços de Consultoria para a Reestruturação da Gestão do Relacionamento e Desenvolvimento Organizacional, do Instituto da Seg"
       },
       {
@@ -1375,7 +1407,7 @@
         "valueEUR": 190000,
         "discountPct": 0.1364,
         "otherPartyNif": "508184509",
-        "otherPartyName": "Agência para a Reforma Tecnológica do Estado, IP",
+        "otherPartyName": "ARTE - Agência para a Reforma Tecnológica do Estado",
         "object": "Aquisição de serviços de gestão estratégica, arquitetura de sistemas de informação, gestão de projeto, e suporte para definição e implementa"
       },
       {
@@ -1396,7 +1428,7 @@
         "valueEUR": 185000,
         "discountPct": 0.119,
         "otherPartyNif": "503271055",
-        "otherPartyName": "Banco Português de Fomento, S. A.",
+        "otherPartyName": "Banco Português de Fomento, SA",
         "object": "Consultoria Reformulação da Função Financeira"
       },
       {
@@ -1414,59 +1446,31 @@
         "date": "2023-10-25",
         "procedureType": "Concurso público",
         "valueEUR": 171430,
+        "valueAmendedEUR": 205439.5,
         "discountPct": 0.4286,
         "otherPartyNif": "600056120",
         "otherPartyName": "Gabinete Nacional de Segurança",
         "object": "Contratação de Serviços de Gestão para a C-Academy"
-      },
-      {
-        "id": 5684748,
-        "date": "2019-06-28",
-        "procedureType": "Concurso público",
-        "valueEUR": 152640,
-        "discountPct": 0.5583,
-        "otherPartyNif": "508184509",
-        "otherPartyName": "Agência para a Modernização Administrativa, I.P.",
-        "object": "Aquisição de serviços para a gestão de projetos TIC, repartidos por três Lotes"
-      },
-      {
-        "id": 5461546,
-        "date": "2019-03-20",
-        "procedureType": "Concurso público",
-        "valueEUR": 151820,
-        "discountPct": 0.2,
-        "otherPartyNif": "506494926",
-        "otherPartyName": "COTEC Portugal - Associação Empresarial para a Inovação",
-        "object": "Concurso Público para a Prestação de Serviços de Elaboração da Matriz de Avaliação de Maturidade Indústria 4.0 no âmbito do Projeto Platafor"
-      },
-      {
-        "id": 1357881,
-        "date": "2015-01-09",
-        "procedureType": "Concurso limitado por prévia qualificação",
-        "valueEUR": 150000,
-        "otherPartyNif": "504598686",
-        "otherPartyName": "EP - Estradas de Portugal, S. A.",
-        "object": "AQUISIÇÃO DE SERVIÇOS DE CONSULTADORIA DE GESTÃO PARA DEFINIÇÃO DO PLANO ESTRATÉGICO 2015/2017 DA EMPRESA INFRAESTRUTURAS DE PORTUGAL"
       }
     ],
     "supplierNotShown": {
-      "count": 246,
-      "valueEUR": 5953192.32
+      "count": 262,
+      "valueEUR": 6577459.35
     },
     "buyerNotShown": {
       "count": 0,
       "valueEUR": 0
     },
     "amendments": {
-      "amendedContractCount": 8,
-      "amendmentDeltaEUR": 39530
+      "amendedContractCount": 10,
+      "amendmentDeltaEUR": 54530
     },
     "discounts": {
-      "withAnuncioCount": 24,
-      "meanDiscountPct": 0.2841,
+      "withAnuncioCount": 25,
+      "meanDiscountPct": 0.2728,
       "histogram": [
         0,
-        1,
+        2,
         1,
         3,
         9,
@@ -1474,24 +1478,30 @@
         6
       ]
     },
-    "distinctBuyers": 155,
+    "distinctBuyers": 160,
     "distinctSuppliers": 0,
     "topBuyers": [
       {
         "nif": "503148776",
-        "name": "Administração Regional de Saúde de Lisboa e Vale do Tejo, I.P.",
+        "name": "Administração Regional de Saúde de Lisboa e Vale do Tejo, I. P.",
         "count": 22,
         "valueEUR": 1657574
       },
       {
+        "nif": "600088103",
+        "name": "Secretaria-Geral do Governo",
+        "count": 3,
+        "valueEUR": 1614495
+      },
+      {
         "nif": "500077568",
-        "name": "CTT - Correios de Portugal, S. A.",
+        "name": "CTT CORREIOS DE PORTUGAL SA",
         "count": 1,
         "valueEUR": 1505248.33
       },
       {
         "nif": "504598686",
-        "name": "EP Estradas de Portugal, S.A.",
+        "name": "EP - Estradas de Portugal, S.A.",
         "count": 7,
         "valueEUR": 1144994.01
       },
@@ -1502,20 +1512,26 @@
         "valueEUR": 739590
       },
       {
+        "nif": "508188423",
+        "name": "Administração Central Sistema de Saúde, IP",
+        "count": 4,
+        "valueEUR": 681440
+      },
+      {
         "nif": "503933813",
-        "name": "Infraestruturas de Portugal, S. A.",
+        "name": "Infraestruturas de Portugal",
         "count": 8,
         "valueEUR": 634850
       },
       {
         "nif": "503271055",
-        "name": "Banco Português de Fomento, S. A.",
+        "name": "Banco Português de Fomento, SA",
         "count": 8,
         "valueEUR": 597592
       },
       {
         "nif": "502549254",
-        "name": "COMISSÃO DO MERCADO DE VALORES MOBILIARIOS",
+        "name": "Comissão do Mercado de Valores Mobiliários",
         "count": 4,
         "valueEUR": 464725
       },
@@ -1524,18 +1540,6 @@
         "name": "Município do Seixal",
         "count": 4,
         "valueEUR": 336120
-      },
-      {
-        "nif": "509540716",
-        "name": "Serviço Partilhados do Ministério da Saúde, E. P. E.",
-        "count": 6,
-        "valueEUR": 318540
-      },
-      {
-        "nif": "510342191",
-        "name": "Entidade de Serviços Partilhados da Administração Pública, I. P.",
-        "count": 1,
-        "valueEUR": 310000
       }
     ],
     "topSuppliers": []

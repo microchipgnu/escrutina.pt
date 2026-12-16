@@ -28,8 +28,8 @@
       "XVI",
       "XVII"
     ],
-    "initiativeCount": 16,
-    "interventionCount": 2,
+    "initiativeCount": 30,
+    "interventionCount": 8,
     "committeeCount": 5
   },
   "companies": [
@@ -93,20 +93,20 @@
       ],
       "tier": "C",
       "exposure": {
-        "contractCount": 16,
-        "totalValueEUR": 128000,
-        "ajusteDiretoCount": 16,
-        "ajusteDiretoValueEUR": 128000,
+        "contractCount": 5,
+        "totalValueEUR": 40000,
+        "ajusteDiretoCount": 5,
+        "ajusteDiretoValueEUR": 40000,
         "distinctBuyers": 1,
         "firstYear": 2025,
         "lastYear": 2025,
-        "duringLinkCount": 16,
-        "duringLinkValueEUR": 128000,
+        "duringLinkCount": 5,
+        "duringLinkValueEUR": 40000,
         "byYear": [
           [
             2025,
-            16,
-            128000
+            5,
+            40000
           ]
         ]
       }
@@ -166,20 +166,25 @@
       ],
       "tier": "C",
       "exposure": {
-        "contractCount": 1,
-        "totalValueEUR": 15000,
+        "contractCount": 2,
+        "totalValueEUR": 23000,
         "ajusteDiretoCount": 0,
         "ajusteDiretoValueEUR": 0,
-        "distinctBuyers": 1,
+        "distinctBuyers": 2,
         "firstYear": 2025,
-        "lastYear": 2025,
-        "duringLinkCount": 1,
-        "duringLinkValueEUR": 15000,
+        "lastYear": 2026,
+        "duringLinkCount": 2,
+        "duringLinkValueEUR": 23000,
         "byYear": [
           [
             2025,
             1,
             15000
+          ],
+          [
+            2026,
+            1,
+            8000
           ]
         ]
       }
@@ -189,6 +194,6 @@
   "totals": {
     "linkedCompanies": 4,
     "companiesWithContracts": 4,
-    "totalExposureEUR": 331135
+    "totalExposureEUR": 251135
   }
 }

@@ -7,12 +7,12 @@
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 5,
-    "supplierCount": 2,
-    "supplierTotalEUR": 12946.7,
+    "totalContracts": 6,
+    "supplierCount": 3,
+    "supplierTotalEUR": 22946.7,
     "buyerCount": 3,
     "buyerTotalEUR": 188788
   },
@@ -29,15 +29,15 @@
       ],
       "ongoing": true,
       "exposure": {
-        "contractCount": 2,
-        "totalValueEUR": 12946.7,
-        "ajusteDiretoCount": 1,
-        "ajusteDiretoValueEUR": 10000,
+        "contractCount": 3,
+        "totalValueEUR": 22946.7,
+        "ajusteDiretoCount": 2,
+        "ajusteDiretoValueEUR": 20000,
         "distinctBuyers": 1,
         "firstYear": 2023,
-        "lastYear": 2025,
-        "duringLinkCount": 2,
-        "duringLinkValueEUR": 12946.7
+        "lastYear": 2026,
+        "duringLinkCount": 3,
+        "duringLinkValueEUR": 22946.7
       }
     }
   ],
@@ -90,12 +90,24 @@
           "valueEUR": 0
         },
         "competitorCount": 0
+      },
+      {
+        "year": 2026,
+        "supplier": {
+          "count": 1,
+          "valueEUR": 10000
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
       }
     ],
     "byProcedureType": {
       "Ajuste Direto Regime Geral": {
-        "count": 1,
-        "valueEUR": 10000
+        "count": 2,
+        "valueEUR": 20000
       },
       "Consulta Prévia": {
         "count": 1,
@@ -113,12 +125,21 @@
         "object": "Aquisição de Serviços de transporte de água Figueiró dos Vinhos"
       },
       {
+        "id": 15739952,
+        "date": "2026-10-08",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 10000,
+        "otherPartyNif": "515515507",
+        "otherPartyName": "APIN - Empresa Intermunicipal de Ambiente do Pinhal Interior, EIM, SA",
+        "object": "Aquisição de Serviços de Transporte de Água - Figueiró dos Vinhos"
+      },
+      {
         "id": 10320023,
         "date": "2023-10-31",
         "procedureType": "Consulta Prévia",
         "valueEUR": 2946.7,
         "otherPartyNif": "515515507",
-        "otherPartyName": "APIN - Empresa Intermunicipal de Ambiente do Pinhal Interior, E. I. M., S. A.",
+        "otherPartyName": "APIN - Empresa Intermunicipal de Ambiente do Pinhal Interior, EIM, SA",
         "object": "Aquisição de serviços de transporte de água – Polo 3 – FVN"
       }
     ],
@@ -165,9 +186,9 @@
     "topBuyers": [
       {
         "nif": "515515507",
-        "name": "APIN - Empresa Intermunicipal de Ambiente do Pinhal Interior, E. I. M., S. A.",
-        "count": 2,
-        "valueEUR": 12946.7
+        "name": "APIN - Empresa Intermunicipal de Ambiente do Pinhal Interior, EIM, SA",
+        "count": 3,
+        "valueEUR": 22946.7
       }
     ],
     "topSuppliers": [

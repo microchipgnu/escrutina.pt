@@ -45,6 +45,7 @@
     {
       "nif": "515941433",
       "displayName": "LegalBlock",
+      "canonicalName": "Dr. João Carlos Pinto Correia",
       "links": [
         {
           "kind": "other_activity",
@@ -66,13 +67,30 @@
         }
       ],
       "tier": "C",
-      "exposure": null
+      "exposure": {
+        "contractCount": 1,
+        "totalValueEUR": 11000,
+        "ajusteDiretoCount": 1,
+        "ajusteDiretoValueEUR": 11000,
+        "distinctBuyers": 1,
+        "firstYear": 2026,
+        "lastYear": 2026,
+        "duringLinkCount": 0,
+        "duringLinkValueEUR": 0,
+        "byYear": [
+          [
+            2026,
+            1,
+            11000
+          ]
+        ]
+      }
     }
   ],
   "selfContracting": null,
   "totals": {
     "linkedCompanies": 1,
-    "companiesWithContracts": 0,
-    "totalExposureEUR": 0
+    "companiesWithContracts": 1,
+    "totalExposureEUR": 11000
   }
 }

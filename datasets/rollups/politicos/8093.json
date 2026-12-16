@@ -10,12 +10,21 @@
       "board": "Governo da República",
       "startDate": "2025-06-05T15:09:00.000Z",
       "endDate": null,
+      "natureTypeLabel": "Replace",
+      "year": 2026
+    },
+    {
+      "role": "Ministro Adjunto e da Reforma do Estado",
+      "entity": "XXV Governo Constitucional",
+      "board": "Governo da República",
+      "startDate": "2025-06-05T15:09:00.000Z",
+      "endDate": null,
       "natureTypeLabel": "Inicial",
       "year": 2025
     }
   ],
-  "declarationCount": 1,
-  "mostRecentDeclarationId": 6727,
+  "declarationCount": 2,
+  "mostRecentDeclarationId": 14302,
   "parliamentary": null,
   "companies": [
     {
@@ -23,6 +32,15 @@
       "displayName": "Universidade Católica Portuguesa",
       "canonicalName": "Universidade Católica Portuguesa",
       "links": [
+        {
+          "kind": "activity",
+          "declarationId": 14302,
+          "ongoing": false,
+          "declaredRole": "Professor Associado",
+          "declaredStartDate": "2002-09-09T15:32:00Z",
+          "declaredEndDate": "2025-06-04T15:33:00Z",
+          "declarationYear": 2026
+        },
         {
           "kind": "activity",
           "declarationId": 6727,
@@ -35,11 +53,11 @@
       ],
       "tier": "C",
       "exposure": {
-        "contractCount": 351,
-        "totalValueEUR": 12523095.93,
-        "ajusteDiretoCount": 271,
-        "ajusteDiretoValueEUR": 7451774.15,
-        "distinctBuyers": 159,
+        "contractCount": 364,
+        "totalValueEUR": 12735136.98,
+        "ajusteDiretoCount": 278,
+        "ajusteDiretoValueEUR": 7526445.49,
+        "distinctBuyers": 164,
         "firstYear": 2012,
         "lastYear": 2026,
         "duringLinkCount": 308,
@@ -113,12 +131,52 @@
           [
             2025,
             35,
-            879527.67
+            882239.05
           ],
           [
             2026,
-            16,
-            433966.12
+            29,
+            643295.79
+          ]
+        ]
+      }
+    },
+    {
+      "nif": "514967137",
+      "displayName": "Saraiva Matias e Associados",
+      "canonicalName": "SARAIVA MATIAS & ASSOCIADOS - SOC. ADVOGADOS, SP, RL",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 14302,
+          "ongoing": false,
+          "declaredRole": "Sócio",
+          "declaredStartDate": "2016-06-06T15:39:00Z",
+          "declaredEndDate": "2025-06-04T15:40:00Z",
+          "declarationYear": 2026
+        }
+      ],
+      "tier": "B",
+      "exposure": {
+        "contractCount": 2,
+        "totalValueEUR": 50800,
+        "ajusteDiretoCount": 2,
+        "ajusteDiretoValueEUR": 50800,
+        "distinctBuyers": 2,
+        "firstYear": 2020,
+        "lastYear": 2023,
+        "duringLinkCount": 2,
+        "duringLinkValueEUR": 50800,
+        "byYear": [
+          [
+            2020,
+            1,
+            39600
+          ],
+          [
+            2023,
+            1,
+            11200
           ]
         ]
       }
@@ -128,6 +186,15 @@
       "displayName": "Presidência da República",
       "canonicalName": "Secretaria-Geral da Presidência da República",
       "links": [
+        {
+          "kind": "activity",
+          "declarationId": 14302,
+          "ongoing": false,
+          "declaredRole": "Consultor",
+          "declaredStartDate": "2021-03-09T16:30:00Z",
+          "declaredEndDate": "2025-06-05T15:31:00Z",
+          "declarationYear": 2026
+        },
         {
           "kind": "activity",
           "declarationId": 6727,
@@ -165,6 +232,15 @@
       "links": [
         {
           "kind": "activity",
+          "declarationId": 14302,
+          "ongoing": false,
+          "declaredRole": "Presidente",
+          "declaredStartDate": "2018-05-10T15:28:00Z",
+          "declaredEndDate": "2025-06-04T15:28:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "activity",
           "declarationId": 6727,
           "ongoing": false,
           "declaredRole": "Presidente",
@@ -199,6 +275,15 @@
       "links": [
         {
           "kind": "activity",
+          "declarationId": 14302,
+          "ongoing": false,
+          "declaredRole": "Sócio gerente",
+          "declaredStartDate": "2021-06-01T15:35:00Z",
+          "declaredEndDate": "2025-06-04T15:36:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "activity",
           "declarationId": 6727,
           "ongoing": false,
           "declaredRole": "Sócio gerente",
@@ -222,8 +307,8 @@
   ],
   "selfContracting": null,
   "totals": {
-    "linkedCompanies": 4,
-    "companiesWithContracts": 3,
-    "totalExposureEUR": 12531107.63
+    "linkedCompanies": 5,
+    "companiesWithContracts": 4,
+    "totalExposureEUR": 12793948.68
   }
 }

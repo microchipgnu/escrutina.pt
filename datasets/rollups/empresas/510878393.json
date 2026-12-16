@@ -9,14 +9,14 @@
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 2391,
+    "totalContracts": 2479,
     "supplierCount": 0,
     "supplierTotalEUR": 0,
-    "buyerCount": 2391,
-    "buyerTotalEUR": 43698945.77
+    "buyerCount": 2479,
+    "buyerTotalEUR": 44853540.71
   },
   "politicians": [
     {
@@ -190,8 +190,8 @@
           "valueEUR": 0
         },
         "buyer": {
-          "count": 323,
-          "valueEUR": 4240341.86
+          "count": 322,
+          "valueEUR": 4239351.86
         },
         "competitorCount": 0
       },
@@ -214,8 +214,8 @@
           "valueEUR": 0
         },
         "buyer": {
-          "count": 230,
-          "valueEUR": 3482748.95
+          "count": 288,
+          "valueEUR": 4245255.14
         },
         "competitorCount": 0
       }
@@ -298,6 +298,7 @@
         "date": "2026-01-01",
         "procedureType": "Concurso público",
         "valueEUR": 250000,
+        "valueAmendedEUR": 261000,
         "discountPct": 0.1835,
         "otherPartyNif": "500271518",
         "otherPartyName": "Sogenave - Sociedade Geral de Abastecimentos à Navegação e Indústria Hoteleira, SA",
@@ -499,6 +500,15 @@
         "object": "UEP - CDC - ID 2087 - \"Reabilitação dos Jardins Garcia d'Orta\" - Empreitada de Reabilitação do Sistema de Rega"
       },
       {
+        "id": 15740246,
+        "date": "2026-09-14",
+        "procedureType": "Consulta Prévia",
+        "valueEUR": 124836.16,
+        "otherPartyNif": "502687819",
+        "otherPartyName": "Soudias - carpintaria e serralharia, Lda.",
+        "object": "2026/2403 UEP - OP - 'Casa Destinada a Mães (Pós-Parto)' Espaço da Delegação Poente"
+      },
+      {
         "id": 3854041,
         "date": "2017-10-09",
         "procedureType": "Ajuste Direto Regime Geral",
@@ -689,16 +699,6 @@
         "otherPartyNif": "500271518",
         "otherPartyName": "Sogenave, SA",
         "object": "AQUISIÇÃO DE BENS PARA REFEITÓRIOS ESCOLARES 2024"
-      },
-      {
-        "id": 10527357,
-        "date": "2024-01-02",
-        "procedureType": "Concurso público",
-        "valueEUR": 90000,
-        "discountPct": 0.0625,
-        "otherPartyNif": "501777407",
-        "otherPartyName": "Certoma Comercio Tecnico de Maquinas Lda",
-        "object": "Aluguer Operacional de Varredora Mecânica para Limpeza Urbana"
       }
     ],
     "competitorTop": [],
@@ -707,8 +707,8 @@
       "valueEUR": 0
     },
     "buyerNotShown": {
-      "count": 2372,
-      "valueEUR": 26591941.42
+      "count": 2429,
+      "valueEUR": 27318621.45
     },
     "amendments": {
       "amendedContractCount": 0,
@@ -719,7 +719,7 @@
       "meanDiscountPct": null
     },
     "distinctBuyers": 0,
-    "distinctSuppliers": 274,
+    "distinctSuppliers": 281,
     "topBuyers": [],
     "topSuppliers": [
       {
@@ -765,8 +765,14 @@
         "valueEUR": 449550.1
       },
       {
+        "nif": "515096105",
+        "name": "Estator Engenharia, Lda",
+        "count": 7,
+        "valueEUR": 442050
+      },
+      {
         "nif": "500479194",
-        "name": "PricewaterhouseCoopers/MFAS, Lda.",
+        "name": "PricewaterhouseCoopers\\/MFAS, Lda.",
         "count": 11,
         "valueEUR": 432067.5
       },
@@ -775,12 +781,6 @@
         "name": "Fitonovo, S.A",
         "count": 8,
         "valueEUR": 385425.35
-      },
-      {
-        "nif": "515096105",
-        "name": "Estator Engenharia, Lda",
-        "count": 6,
-        "valueEUR": 367070
       }
     ]
   }

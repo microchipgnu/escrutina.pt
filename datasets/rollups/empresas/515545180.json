@@ -1,9 +1,10 @@
 {
   "schemaVersion": 1,
   "nif": "515545180",
-  "canonicalName": "Unidade Local de Saúde de Braga, EPE",
+  "canonicalName": "Unidade Local Saúde de Braga, E.P.E.",
   "declaredNames": [
     "Hospital Braga",
+    "ULS BRAGA",
     "Unidade Local Saúde de Braga",
     "Unidade Local de Saúde Braga",
     "Unidade Local de Saúde de Braga, E.P.E.",
@@ -11,14 +12,14 @@
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 9274,
+    "totalContracts": 10208,
     "supplierCount": 4,
     "supplierTotalEUR": 154763.95,
-    "buyerCount": 9270,
-    "buyerTotalEUR": 617770173.97
+    "buyerCount": 10204,
+    "buyerTotalEUR": 731516283.58
   },
   "politicians": [
     {
@@ -135,6 +136,29 @@
         "duringLinkCount": 1,
         "duringLinkValueEUR": 6500
       }
+    },
+    {
+      "holderId": 12483,
+      "name": "Leonel Gonçalves Dias Fernandes",
+      "tier": "C",
+      "kinds": [
+        "activity"
+      ],
+      "roles": [
+        "ENFERMEIRO GESTOR"
+      ],
+      "ongoing": true,
+      "exposure": {
+        "contractCount": 4,
+        "totalValueEUR": 154763.95,
+        "ajusteDiretoCount": 2,
+        "ajusteDiretoValueEUR": 147843.95,
+        "distinctBuyers": 3,
+        "firstYear": 2020,
+        "lastYear": 2026,
+        "duringLinkCount": 1,
+        "duringLinkValueEUR": 6500
+      }
     }
   ],
   "activity": {
@@ -182,8 +206,8 @@
           "valueEUR": 0
         },
         "buyer": {
-          "count": 1835,
-          "valueEUR": 114826374.84
+          "count": 1834,
+          "valueEUR": 114756384.84
         },
         "competitorCount": 0
       },
@@ -194,8 +218,8 @@
           "valueEUR": 0
         },
         "buyer": {
-          "count": 1584,
-          "valueEUR": 131527475.61
+          "count": 1585,
+          "valueEUR": 131711018.3
         },
         "competitorCount": 0
       },
@@ -218,8 +242,8 @@
           "valueEUR": 6500
         },
         "buyer": {
-          "count": 1282,
-          "valueEUR": 151371326.79
+          "count": 1853,
+          "valueEUR": 203327007.12
         },
         "competitorCount": 0
       }
@@ -245,7 +269,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 120227.65,
         "otherPartyNif": "506361381",
-        "otherPartyName": "Hospital de Santa Maria Maior, E. P. E.",
+        "otherPartyName": "Unidade Local de Saúde de Barcelos\\/Esposende, EPE",
         "object": "Análises a Testes Covid"
       },
       {
@@ -254,7 +278,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 27616.3,
         "otherPartyNif": "506361381",
-        "otherPartyName": "Hospital de Santa Maria Maior, E. P. E.",
+        "otherPartyName": "Unidade Local de Saúde de Barcelos\\/Esposende, EPE",
         "object": "Análises Testes Covid"
       },
       {
@@ -271,7 +295,7 @@
         "procedureType": "Ajuste direto simplificado",
         "valueEUR": 420,
         "otherPartyNif": "508203970",
-        "otherPartyName": "Instituto Nacional de Medicina Legal e Ciências Forenses, I. P.",
+        "otherPartyName": "Instituto Nacional de Medicina Legal e Ciências Forenses, IP",
         "object": "DN_6730_Testes COVID-19_GMLF do Cávado"
       }
     ],
@@ -423,6 +447,7 @@
         "date": "2026-06-08",
         "procedureType": "Concurso público",
         "valueEUR": 3200000,
+        "valueAmendedEUR": 3200000,
         "discountPct": 0,
         "otherPartyNif": "500357129",
         "otherPartyName": "General Electric Portuguesa, SA",
@@ -445,6 +470,15 @@
         "otherPartyNif": "500191360",
         "otherPartyName": "Merck Sharp & Dohme, Lda",
         "object": "Aquisição de medicamentos exclusivos - Merck Sharp & Dohme Lda"
+      },
+      {
+        "id": 15870443,
+        "date": "2026-10-15",
+        "procedureType": "Ao abrigo de acordo-quadro (art.º 259.º)",
+        "valueEUR": 2499714,
+        "otherPartyNif": "500189412",
+        "otherPartyName": "JANSSEN CILAG FARMACEUTICA, LDA.",
+        "object": "Aquisição de DARATUMUMAB 1800 MG/15 ML SOL INJ FR S, ao abrigo do acordo quadro 2026/6"
       },
       {
         "id": 15172898,
@@ -494,10 +528,20 @@
         "object": "Aquisição de medicamentos ao Lab. Pfizer para o ano de 2023"
       },
       {
+        "id": 15544909,
+        "date": "2026-07-09",
+        "procedureType": "Ao abrigo de acordo-quadro (art.º 259.º)",
+        "valueEUR": 2092940.56,
+        "otherPartyNif": "503604704",
+        "otherPartyName": "GILEAD SCIENCES LDA.",
+        "object": "2026/0303 - Convite à apresentação de propostas ao abrigo do(s) acordo(s)-quadro 2023/304 - Medicamentos do grupo 4: sangue, 2023/481 - Medi"
+      },
+      {
         "id": 15295405,
         "date": "2026-07-14",
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 2086366.13,
+        "valueAmendedEUR": 2086366.13,
         "otherPartyNif": "500142858",
         "otherPartyName": "ITAU - Instituto Técnico de Alimentação Humana, S.A.",
         "object": "Aquisição de Serviços para Fornecimento de Alimentação a Doentes"
@@ -584,6 +628,15 @@
         "otherPartyNif": "508569974",
         "otherPartyName": "COPS- Companhia Operacional de Segurança, Unipessoal, Lda.",
         "object": "Aquisição de Serviços de Segurança e Vigilância para o Hospital de Braga"
+      },
+      {
+        "id": 15428483,
+        "date": "2026-07-30",
+        "procedureType": "Ao abrigo de acordo-quadro (art.º 259.º)",
+        "valueEUR": 1650000,
+        "otherPartyNif": "504223933",
+        "otherPartyName": "Medtronic Portugal, Lda.",
+        "object": "Aquisição de Válvulas Percutâneas Autoexpansíveis (TAVI), ao abrigo do AQ 475/2023"
       },
       {
         "id": 15151531,
@@ -679,6 +732,16 @@
         "object": "Convite à apresentação de propostas ao abrigo do(s) acordo(s)-quadro 304/2023, 491/2023, 961/2024, 2025/1303 e 2025/1589"
       },
       {
+        "id": 15999089,
+        "date": "2026-11-25",
+        "procedureType": "Concurso público",
+        "valueEUR": 1366000,
+        "discountPct": 0.0534,
+        "otherPartyNif": "500216843",
+        "otherPartyName": "PHILIPS PORTUGUESA, SA",
+        "object": "Fornecimento e instalação de Tomografia Computadorizada 4D para Radioterapia."
+      },
+      {
         "id": 11626121,
         "date": "2025-08-05",
         "procedureType": "Concurso público",
@@ -706,44 +769,6 @@
         "otherPartyNif": "504180746",
         "otherPartyName": "Abbott Medical",
         "object": "Convite à apresentação de propostas ao abrigo do(s) acordo(s)-quadro 1051/2024 - Cardioversores Desfibrilhadores Implantáveis e Pacemakers, "
-      },
-      {
-        "id": 11446266,
-        "date": "2025-02-20",
-        "procedureType": "Concurso público",
-        "valueEUR": 1306756,
-        "discountPct": 0,
-        "otherPartyNif": "500848750",
-        "otherPartyName": "SANTA CASA DA MISERICORDIA DE VILA VERDE",
-        "object": "Aquisição de serviços médicos para a realização de cirurgias da especialidade de cirurgia geral"
-      },
-      {
-        "id": 9977109,
-        "date": "2020-07-29",
-        "procedureType": "Ajuste Direto Regime Geral",
-        "valueEUR": 1296000,
-        "otherPartyNif": "500162166",
-        "otherPartyName": "LAB. PFIZER, LDA.",
-        "object": "Aquisição de Infliximab (inflectra) 100 mg po sol fr IV"
-      },
-      {
-        "id": 11611976,
-        "date": "2025-07-29",
-        "procedureType": "Ajuste Direto Regime Geral",
-        "valueEUR": 1294634.5,
-        "otherPartyNif": "500189412",
-        "otherPartyName": "JANSSEN CILAG FARMACEUTICA, LDA.",
-        "object": "AGREGAÇÃO CENTRALIZADA MEDICAMENTOS DOENTES EM TRATAMENTO 2025 | [1555/2025]"
-      },
-      {
-        "id": 11962896,
-        "date": "2025-11-19",
-        "procedureType": "Concurso público",
-        "valueEUR": 1289000,
-        "discountPct": 0.1842,
-        "otherPartyNif": "500357129",
-        "otherPartyName": "GENERAL ELECTRIC HEALTHCARE PORTUGAL,S.UNIPESSOAL, LDA",
-        "object": "Fornecimento e instalação de Equipamento de Tomografia Computorizada"
       }
     ],
     "competitorTop": [],
@@ -752,8 +777,8 @@
       "valueEUR": 0
     },
     "buyerNotShown": {
-      "count": 9583,
-      "valueEUR": 536487400.79
+      "count": 10154,
+      "valueEUR": 586134369.75
     },
     "amendments": {
       "amendedContractCount": 0,
@@ -764,11 +789,11 @@
       "meanDiscountPct": null
     },
     "distinctBuyers": 3,
-    "distinctSuppliers": 729,
+    "distinctSuppliers": 758,
     "topBuyers": [
       {
         "nif": "506361381",
-        "name": "Hospital de Santa Maria Maior, E. P. E.",
+        "name": "Unidade Local de Saúde de Barcelos\\/Esposende, EPE",
         "count": 2,
         "valueEUR": 147843.95
       },
@@ -780,7 +805,7 @@
       },
       {
         "nif": "508203970",
-        "name": "Instituto Nacional de Medicina Legal e Ciências Forenses, I. P.",
+        "name": "Instituto Nacional de Medicina Legal e Ciências Forenses, IP",
         "count": 1,
         "valueEUR": 420
       }
@@ -788,33 +813,33 @@
     "topSuppliers": [
       {
         "nif": "500189412",
-        "name": "JANSSEN CILAG FARMACEUTICA, LDA",
-        "count": 116,
-        "valueEUR": 45727124.57
-      },
-      {
-        "nif": "500162166",
-        "name": "LAB. PFIZER, LDA.",
-        "count": 151,
-        "valueEUR": 21795248.01
+        "name": "JANSSEN CILAG FARMACEUTICA, LDA.",
+        "count": 130,
+        "valueEUR": 50619350.04
       },
       {
         "nif": "504223933",
         "name": "Medtronic Portugal lda",
-        "count": 272,
-        "valueEUR": 20505514.5
+        "count": 298,
+        "valueEUR": 24726732.45
+      },
+      {
+        "nif": "500162166",
+        "name": "Laboratórios Pfizer, Lda.",
+        "count": 156,
+        "valueEUR": 21860872.75
       },
       {
         "nif": "500233810",
         "name": "ROCHE FARMACÊUTICA QUIMICA, LDA.",
-        "count": 87,
-        "valueEUR": 19628863.98
+        "count": 95,
+        "valueEUR": 20392503.5
       },
       {
         "nif": "502942240",
         "name": "AstraZeneca - Produtos Farmacêuticos, Lda.",
-        "count": 77,
-        "valueEUR": 19390544.66
+        "count": 84,
+        "valueEUR": 20177291.87
       },
       {
         "nif": "502422386",
@@ -825,26 +850,26 @@
       {
         "nif": "500191360",
         "name": "Merck Sharp & Dohme, Lda",
-        "count": 67,
-        "valueEUR": 18039135.56
+        "count": 68,
+        "valueEUR": 18093295.52
       },
       {
         "nif": "500063524",
-        "name": "NOVARTIS FARMA-PROD.FARMACÊUTICOS,SA.",
-        "count": 122,
-        "valueEUR": 15404418.31
+        "name": "NOVARTIS FARMA - Produtos Farmacêuticos, SA.",
+        "count": 133,
+        "valueEUR": 16410144.71
+      },
+      {
+        "nif": "500134960",
+        "name": "Sanofi - Produtos Farmacêuticos, Lda.",
+        "count": 83,
+        "valueEUR": 14896004.25
       },
       {
         "nif": "508235731",
         "name": "Iberoftal- serviços de saúde, Lda",
         "count": 5,
         "valueEUR": 14468606
-      },
-      {
-        "nif": "500134960",
-        "name": "Sanofi - Produtos Farmacêuticos, Lda.",
-        "count": 77,
-        "valueEUR": 13885634.74
       }
     ]
   }

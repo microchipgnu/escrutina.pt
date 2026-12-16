@@ -3,20 +3,68 @@
   "nif": "503157562",
   "canonicalName": "MARL - Mercado Abastecedor da Região de Lisboa, SA",
   "declaredNames": [
-    "MARL - Mercado Abastecedor da Região de Lisboa"
+    "MARL",
+    "MARL - Mercado Abastecedor da Região de Lisboa",
+    "MARL - Mercado Abastecedor da Região de Lisboa, SA"
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 320,
+    "totalContracts": 335,
     "supplierCount": 1,
     "supplierTotalEUR": 6000,
-    "buyerCount": 319,
-    "buyerTotalEUR": 30331259.54
+    "buyerCount": 334,
+    "buyerTotalEUR": 32006011.83
   },
   "politicians": [
+    {
+      "holderId": 5554,
+      "name": "Jorge Proença dos Reis",
+      "tier": "B",
+      "kinds": [
+        "activity"
+      ],
+      "roles": [
+        "Presidente Conselho Administração"
+      ],
+      "ongoing": false,
+      "exposure": {
+        "contractCount": 1,
+        "totalValueEUR": 6000,
+        "ajusteDiretoCount": 1,
+        "ajusteDiretoValueEUR": 6000,
+        "distinctBuyers": 1,
+        "firstYear": 2019,
+        "lastYear": 2019,
+        "duringLinkCount": 0,
+        "duringLinkValueEUR": 0
+      }
+    },
+    {
+      "holderId": 5555,
+      "name": "Rita Margarida Ribeiro e Roda Godinho Saraiva",
+      "tier": "C",
+      "kinds": [
+        "activity"
+      ],
+      "roles": [
+        "Membro da Comissão Executiva"
+      ],
+      "ongoing": false,
+      "exposure": {
+        "contractCount": 1,
+        "totalValueEUR": 6000,
+        "ajusteDiretoCount": 1,
+        "ajusteDiretoValueEUR": 6000,
+        "distinctBuyers": 1,
+        "firstYear": 2019,
+        "lastYear": 2019,
+        "duringLinkCount": 0,
+        "duringLinkValueEUR": 0
+      }
+    },
     {
       "holderId": 6306,
       "name": "João Diogo Santos Moura",
@@ -218,8 +266,8 @@
           "valueEUR": 0
         },
         "buyer": {
-          "count": 12,
-          "valueEUR": 1070333.39
+          "count": 24,
+          "valueEUR": 2619429.28
         },
         "competitorCount": 0
       }
@@ -237,7 +285,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 6000,
         "otherPartyNif": "505098954",
-        "otherPartyName": "EAS - Empresa de Ambiente na Saúde, Tratamento de Resíduos Hospitalar, Unipessoal, L.da",
+        "otherPartyName": "EAS - Empresa de Ambiente na Saúde, Unipessoal, Lda",
         "object": "Aquisição de materiais / consumíveis MARL"
       }
     ],
@@ -368,6 +416,16 @@
         "object": "Serviços de Limpeza Interior"
       },
       {
+        "id": 15636215,
+        "date": "2026-08-28",
+        "procedureType": "Concurso público",
+        "valueEUR": 503909.87,
+        "discountPct": 0.1312,
+        "otherPartyNif": "502124083",
+        "otherPartyName": "Iberdrola Clientes Portugal Unipessoal",
+        "object": "Fornecimento de Energia Elétrica em MT, BTE e BTN"
+      },
+      {
         "id": 7656439,
         "date": "2021-05-11",
         "procedureType": "Concurso público",
@@ -453,6 +511,8 @@
         "procedureType": "Concurso público",
         "valueEUR": 379710,
         "discountPct": 0.4432,
+        "otherPartyNif": "980245974",
+        "otherPartyName": "Endesa Energia, S.A. - Sucursal Portugal",
         "object": "Fornecimento de energia elétrica em Média Tensão (MT), Baixa Tensão Especial (BTE) e Baixa Tensão Normal (BTN)"
       },
       {
@@ -461,8 +521,8 @@
         "procedureType": "Concurso limitado por prévia qualificação",
         "valueEUR": 378200,
         "discountPct": 0.2202,
-        "otherPartyNif": "501072926",
-        "otherPartyName": "Visabeira, S.A.",
+        "otherPartyNif": "506425800",
+        "otherPartyName": "Visacasa, S.A.",
         "object": "Aquisição de serviços de manutenção de equipamentos e instalações do Mercado Abastecedor da Região de Lisboa"
       },
       {
@@ -475,6 +535,16 @@
         "otherPartyNif": "510903010",
         "otherPartyName": "Enviman – Manutenção de Sistemas Ambientais, Lda",
         "object": "PRESTAÇÃO DE SERVIÇOS DE MANUTENÇÃO DE EQUIPAMENTOS E INSTALAÇÕES"
+      },
+      {
+        "id": 15908877,
+        "date": "2026-09-29",
+        "procedureType": "Concurso público",
+        "valueEUR": 348037.72,
+        "discountPct": 0.0719,
+        "otherPartyNif": "503847933",
+        "otherPartyName": "Topbet-Trabalhos de Obras Publicas e Pavimentos Betuminosos S.A.",
+        "object": "Empreitada de Reabilitação do Pavimento Betuminoso"
       },
       {
         "id": 8302695,
@@ -562,6 +632,8 @@
         "date": "2022-08-04",
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 234769.54,
+        "otherPartyNif": "503504564",
+        "otherPartyName": "EDP COMERCIAL - Comercialização de Energia, S.A.",
         "object": "Fornecimento de Energia Elétrica em MT, BTE e BTN"
       },
       {
@@ -598,9 +670,20 @@
         "procedureType": "Concurso limitado por prévia qualificação",
         "valueEUR": 192385,
         "discountPct": 0.1984,
-        "otherPartyNif": "501072926",
-        "otherPartyName": "Visabeira, S.A.",
+        "otherPartyNif": "506425800",
+        "otherPartyName": "Visacasa, S.A.",
         "object": "Contrato de prestação de serviços de manutenção de equipamentos e instalações no Mercado Abastecedor da Região de Lisboa"
+      },
+      {
+        "id": 15666904,
+        "date": "2026-09-21",
+        "procedureType": "Concurso público",
+        "valueEUR": 180000,
+        "valueAmendedEUR": 180000,
+        "discountPct": 0,
+        "otherPartyNif": "514999713",
+        "otherPartyName": "BLUEOTTER Circular, S.A.",
+        "object": "Prestação de Serviços de Receção e Tratamento de Resíduos Sólidos Urbanos do MARL"
       },
       {
         "id": 9695404,
@@ -710,37 +793,6 @@
         "otherPartyNif": "514999713",
         "otherPartyName": "BLUEOTTER -  CIRCULAR, S.A.",
         "object": "Prestação de Serviços de receção e tratamento de resíduos sólidos urbanos do MARL"
-      },
-      {
-        "id": 8499246,
-        "date": "2021-12-06",
-        "procedureType": "Ajuste Direto Regime Geral",
-        "valueEUR": 141778.1,
-        "valueAmendedEUR": 449909.16,
-        "otherPartyNif": "508170710",
-        "otherPartyName": "PSG - Segurança Privada, S.A.",
-        "object": "Prestação de Serviços de Segurança e Vigilância"
-      },
-      {
-        "id": 12475915,
-        "date": "2025-11-14",
-        "procedureType": "Concurso público",
-        "valueEUR": 141108,
-        "discountPct": 0.1983,
-        "otherPartyNif": "502042044",
-        "otherPartyName": "Fernando L. Gaspar, S.A.",
-        "object": "EMPREITADA DE MARCAÇÕES VIÁRIAS"
-      },
-      {
-        "id": 10410507,
-        "date": "2023-12-14",
-        "procedureType": "Concurso público",
-        "valueEUR": 139794.56,
-        "valueAmendedEUR": 144940.56,
-        "discountPct": 0.2234,
-        "otherPartyNif": "513320717",
-        "otherPartyName": "UNNISA-REVESTIMENTOS, MANUTENÇÃO E CONSTRUÇÃO, SA",
-        "object": "Empreitada de Reabilitação das Fachadas do NAC"
       }
     ],
     "competitorTop": [],
@@ -749,8 +801,8 @@
       "valueEUR": 0
     },
     "buyerNotShown": {
-      "count": 271,
-      "valueEUR": 7749721.2
+      "count": 283,
+      "valueEUR": 8689550.16
     },
     "amendments": {
       "amendedContractCount": 0,
@@ -761,11 +813,11 @@
       "meanDiscountPct": null
     },
     "distinctBuyers": 1,
-    "distinctSuppliers": 125,
+    "distinctSuppliers": 128,
     "topBuyers": [
       {
         "nif": "505098954",
-        "name": "EAS - Empresa de Ambiente na Saúde, Tratamento de Resíduos Hospitalar, Unipessoal, L.da",
+        "name": "EAS - Empresa de Ambiente na Saúde, Unipessoal, Lda",
         "count": 1,
         "valueEUR": 6000
       }
@@ -780,8 +832,14 @@
       {
         "nif": "513320717",
         "name": "UNNISA-Revestimentos, Manutenção e Construção, SA",
-        "count": 18,
-        "valueEUR": 2051428.94
+        "count": 21,
+        "valueEUR": 2362459.72
+      },
+      {
+        "nif": "502124083",
+        "name": "Iberdrola Clientes Portugal, Unipessoal, Lda.",
+        "count": 4,
+        "valueEUR": 1542197.71
       },
       {
         "nif": "500207577",
@@ -802,6 +860,12 @@
         "valueEUR": 1270250
       },
       {
+        "nif": "514999713",
+        "name": "BLUEOTTER CIRCULAR, S.A.",
+        "count": 21,
+        "valueEUR": 1154644.33
+      },
+      {
         "nif": "508170710",
         "name": "PSG-Segurança Privada, SA",
         "count": 16,
@@ -814,22 +878,10 @@
         "valueEUR": 1077443.63
       },
       {
-        "nif": "502124083",
-        "name": "Iberdrola Clientes Portugal, Unipessoal, Lda.",
-        "count": 3,
-        "valueEUR": 1038287.84
-      },
-      {
         "nif": "506425800",
         "name": "Visacasa, S.A.",
         "count": 8,
         "valueEUR": 1023729.51
-      },
-      {
-        "nif": "510903010",
-        "name": "ENVIMAN - Manutenção de Sistemas Ambientais, Lda.",
-        "count": 4,
-        "valueEUR": 949229.75
       }
     ]
   }

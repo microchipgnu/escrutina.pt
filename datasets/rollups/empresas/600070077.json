@@ -8,14 +8,14 @@
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 32,
+    "totalContracts": 33,
     "supplierCount": 0,
     "supplierTotalEUR": 0,
-    "buyerCount": 32,
-    "buyerTotalEUR": 6746607.29
+    "buyerCount": 33,
+    "buyerTotalEUR": 6756298.25
   },
   "politicians": [
     {
@@ -57,6 +57,18 @@
         "buyer": {
           "count": 2,
           "valueEUR": 13039
+        },
+        "competitorCount": 0
+      },
+      {
+        "year": 2013,
+        "supplier": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "buyer": {
+          "count": 1,
+          "valueEUR": 593948.16
         },
         "competitorCount": 0
       },
@@ -115,8 +127,8 @@
           "valueEUR": 0
         },
         "buyer": {
-          "count": 6,
-          "valueEUR": 71235.66
+          "count": 5,
+          "valueEUR": 61235.66
         },
         "competitorCount": 0
       },
@@ -143,11 +155,32 @@
           "valueEUR": 72387.83
         },
         "competitorCount": 0
+      },
+      {
+        "year": 2026,
+        "supplier": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "buyer": {
+          "count": 1,
+          "valueEUR": 9690.96
+        },
+        "competitorCount": 0
       }
     ],
     "byProcedureType": {},
     "supplierTop": [],
     "buyerTop": [
+      {
+        "id": 1039412,
+        "date": "2013-05-03",
+        "procedureType": "Ao abrigo de acordo-quadro (art.º 259.º)",
+        "valueEUR": 593948.16,
+        "otherPartyNif": "502600268",
+        "otherPartyName": "MEO - Serviços de Comunicações e Multimédia, SA",
+        "object": "Aquisição de serviços móveis de voz e dados"
+      },
       {
         "id": 11665382,
         "date": "2025-08-20",
@@ -194,20 +227,20 @@
         "object": "Fornecimento de eletricidade em regime de mercado livre para Portugal Continental"
       },
       {
-        "id": 10534397,
-        "date": "2023-12-28",
-        "procedureType": "Ao abrigo de acordo-quadro (art.º 259.º)",
-        "valueEUR": 10000,
-        "otherPartyNif": "980245974",
-        "otherPartyName": "Endesa Energia, S.A. – Sucursal Portugal",
-        "object": "Fornecimento de eletricidade em regime de mercado livre para Portugal Continental"
-      },
-      {
         "id": 11328235,
         "date": "2025-02-19",
         "procedureType": "Ao abrigo de acordo-quadro (art.º 259.º)",
         "valueEUR": 10000,
         "object": "Procedimento agregado ao abrigo do lote 1 do acordo quadro para o fornecimento de eletricidade em regime de mercado livre para Portugal Cont"
+      },
+      {
+        "id": 15949998,
+        "date": "2026-11-18",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 9690.96,
+        "otherPartyNif": "503208426",
+        "otherPartyName": "BRAGAPARQUES - Estacionamentos, SA",
+        "object": "Aquisição de serviços mensais de parqueamento para duas viaturas automóveis ligeiras de passageiros, no Parque de Estacionamento do Largo do"
       },
       {
         "id": 9995632,
@@ -277,6 +310,8 @@
         "date": "2022-12-30",
         "procedureType": "Ao abrigo de acordo-quadro (art.º 259.º)",
         "valueEUR": 7685,
+        "otherPartyNif": "500697370",
+        "otherPartyName": "PETROGAL, S.A.",
         "object": "Fornecimento de combustíveis rodoviários"
       },
       {
@@ -392,6 +427,8 @@
         "date": "2020-06-08",
         "procedureType": "Ao abrigo de acordo-quadro (art.º 259.º)",
         "valueEUR": 146.68,
+        "otherPartyNif": "502544180",
+        "otherPartyName": "Vodafone Portugal - Comunicações Pessoais, S.A.",
         "object": "Serviço Fixo de Comunicações de Voz"
       },
       {
@@ -422,9 +459,15 @@
       "meanDiscountPct": null
     },
     "distinctBuyers": 0,
-    "distinctSuppliers": 14,
+    "distinctSuppliers": 16,
     "topBuyers": [],
     "topSuppliers": [
+      {
+        "nif": "502600268",
+        "name": "MEO - Serviços de Comunicações e Multimédia, SA",
+        "count": 1,
+        "valueEUR": 593948.16
+      },
       {
         "nif": "508170710",
         "name": "PSG - Segurança Privada, S.A",
@@ -434,26 +477,20 @@
       {
         "nif": "500697370",
         "name": "PETROGAL, S.A.",
-        "count": 5,
-        "valueEUR": 34577.74
+        "count": 6,
+        "valueEUR": 42262.74
       },
       {
         "nif": "503208426",
         "name": "Bragaparques - Estacionamentos SA",
-        "count": 3,
-        "valueEUR": 27763.62
+        "count": 4,
+        "valueEUR": 37454.58
       },
       {
         "nif": "504308289",
         "name": "CPCECHO, LDA.",
         "count": 1,
         "valueEUR": 22568.12
-      },
-      {
-        "nif": "980245974",
-        "name": "Endesa Energia, S.A. – Sucursal Portugal",
-        "count": 2,
-        "valueEUR": 20000
       },
       {
         "nif": "503504564",
@@ -468,6 +505,12 @@
         "valueEUR": 13039
       },
       {
+        "nif": "980245974",
+        "name": "Endesa Energia, S.A. – Sucursal Portugal",
+        "count": 1,
+        "valueEUR": 10000
+      },
+      {
         "nif": "504615947",
         "name": "MEO - SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA S.A.",
         "count": 2,
@@ -478,12 +521,6 @@
         "name": "NOS - Comunicações S.A.",
         "count": 2,
         "valueEUR": 4613.8
-      },
-      {
-        "nif": "504723456",
-        "name": "GALP Power, S.A.",
-        "count": 1,
-        "valueEUR": 4509.67
       }
     ]
   }

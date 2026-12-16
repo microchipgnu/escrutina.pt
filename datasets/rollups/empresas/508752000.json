@@ -1,22 +1,23 @@
 {
   "schemaVersion": 1,
   "nif": "508752000",
-  "canonicalName": "UNIDADE LOCAL DE SAÚDE DA GUARDA, E.P.E",
+  "canonicalName": "Unidade Local de Saúde da Guarda, EPE",
   "declaredNames": [
     "U.L.S Guarda",
     "ULS Guarda",
-    "ULS Guarda, EPE"
+    "ULS Guarda, EPE",
+    "UNIDADE LOCAL DE SAÚDE DA GUARDA, E.P.E.."
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 4381,
-    "supplierCount": 17,
-    "supplierTotalEUR": 85400.51,
-    "buyerCount": 4364,
-    "buyerTotalEUR": 280188861.77
+    "totalContracts": 4572,
+    "supplierCount": 18,
+    "supplierTotalEUR": 111909.51,
+    "buyerCount": 4554,
+    "buyerTotalEUR": 289370499.73
   },
   "politicians": [
     {
@@ -31,15 +32,15 @@
       ],
       "ongoing": true,
       "exposure": {
-        "contractCount": 16,
-        "totalValueEUR": 84809.95,
+        "contractCount": 17,
+        "totalValueEUR": 111318.95,
         "ajusteDiretoCount": 13,
         "ajusteDiretoValueEUR": 84137,
-        "distinctBuyers": 6,
+        "distinctBuyers": 7,
         "firstYear": 2012,
         "lastYear": 2026,
-        "duringLinkCount": 11,
-        "duringLinkValueEUR": 78097
+        "duringLinkCount": 12,
+        "duringLinkValueEUR": 104606
       }
     },
     {
@@ -54,11 +55,11 @@
       ],
       "ongoing": false,
       "exposure": {
-        "contractCount": 16,
-        "totalValueEUR": 84809.95,
+        "contractCount": 17,
+        "totalValueEUR": 111318.95,
         "ajusteDiretoCount": 13,
         "ajusteDiretoValueEUR": 84137,
-        "distinctBuyers": 6,
+        "distinctBuyers": 7,
         "firstYear": 2012,
         "lastYear": 2026,
         "duringLinkCount": 1,
@@ -77,15 +78,38 @@
       ],
       "ongoing": true,
       "exposure": {
-        "contractCount": 16,
-        "totalValueEUR": 84809.95,
+        "contractCount": 17,
+        "totalValueEUR": 111318.95,
         "ajusteDiretoCount": 13,
         "ajusteDiretoValueEUR": 84137,
-        "distinctBuyers": 6,
+        "distinctBuyers": 7,
         "firstYear": 2012,
         "lastYear": 2026,
-        "duringLinkCount": 11,
-        "duringLinkValueEUR": 78097
+        "duringLinkCount": 12,
+        "duringLinkValueEUR": 104606
+      }
+    },
+    {
+      "holderId": 12586,
+      "name": "Paulo Alexandre da Costa Pereira Cairrão",
+      "tier": "C",
+      "kinds": [
+        "activity"
+      ],
+      "roles": [
+        "Tecnico auxiliar de saúde"
+      ],
+      "ongoing": true,
+      "exposure": {
+        "contractCount": 17,
+        "totalValueEUR": 111318.95,
+        "ajusteDiretoCount": 13,
+        "ajusteDiretoValueEUR": 84137,
+        "distinctBuyers": 7,
+        "firstYear": 2012,
+        "lastYear": 2026,
+        "duringLinkCount": 3,
+        "duringLinkValueEUR": 44266
       }
     }
   ],
@@ -218,8 +242,8 @@
           "valueEUR": 15115
         },
         "buyer": {
-          "count": 491,
-          "valueEUR": 28335270.59
+          "count": 490,
+          "valueEUR": 28311442.48
         },
         "competitorCount": 0
       },
@@ -230,8 +254,8 @@
           "valueEUR": 0
         },
         "buyer": {
-          "count": 552,
-          "valueEUR": 24979723.02
+          "count": 549,
+          "valueEUR": 24904628.42
         },
         "competitorCount": 0
       },
@@ -242,8 +266,8 @@
           "valueEUR": 0
         },
         "buyer": {
-          "count": 752,
-          "valueEUR": 23221740.3
+          "count": 753,
+          "valueEUR": 23398727.63
         },
         "competitorCount": 0
       },
@@ -254,20 +278,20 @@
           "valueEUR": 6180
         },
         "buyer": {
-          "count": 780,
-          "valueEUR": 36850334.07
+          "count": 790,
+          "valueEUR": 37252137.24
         },
         "competitorCount": 0
       },
       {
         "year": 2026,
         "supplier": {
-          "count": 1,
-          "valueEUR": 11577
+          "count": 2,
+          "valueEUR": 38086
         },
         "buyer": {
-          "count": 534,
-          "valueEUR": 25665095.27
+          "count": 666,
+          "valueEUR": 31039287.93
         },
         "competitorCount": 0
       }
@@ -277,12 +301,25 @@
         "count": 13,
         "valueEUR": 84137
       },
+      "Contratação excluída II": {
+        "count": 1,
+        "valueEUR": 26509
+      },
       "Ajuste direto simplificado": {
         "count": 3,
         "valueEUR": 672.95
       }
     },
     "supplierTop": [
+      {
+        "id": 15988040,
+        "date": "2026-01-02",
+        "procedureType": "Contratação excluída II",
+        "valueEUR": 26509,
+        "otherPartyNif": "509309844",
+        "otherPartyName": "Unidade Local de Saúde de Castelo Branco, EPE",
+        "object": "Programação Anual de Análises_2026_ULSCB, E.P.E."
+      },
       {
         "id": 14427637,
         "date": "2026-04-01",
@@ -334,7 +371,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 6180,
         "otherPartyNif": "506811662",
-        "otherPartyName": "Município de Sabugal",
+        "otherPartyName": "Município do Sabugal",
         "object": "Prestação de Serviços de Controlo da Qualidade da água dos 2 tanques (aprendizagem e competição) nas Piscinas Municipais do Sabugal 2022/202"
       },
       {
@@ -343,7 +380,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 6180,
         "otherPartyNif": "506811662",
-        "otherPartyName": "Município de Sabugal",
+        "otherPartyName": "Município do Sabugal",
         "object": "Realização das análises às amostras de água das Piscinas Municipais em 2025, 2026 e 2027"
       },
       {
@@ -352,7 +389,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 6060,
         "otherPartyNif": "506811662",
-        "otherPartyName": "Município de Sabugal",
+        "otherPartyName": "Município do Sabugal",
         "object": "Serviço de Controlo da Qualidade das Águas dos 2 tanques (competição e aprendizagem) piscinas municipais"
       },
       {
@@ -361,7 +398,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 5980,
         "otherPartyNif": "506811662",
-        "otherPartyName": "Municipio de Sabugal",
+        "otherPartyName": "Município do Sabugal",
         "object": "Controlo da Qualidade da Água das Termas do Cró - Análises Microbiológicas"
       },
       {
@@ -388,7 +425,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 3960,
         "otherPartyNif": "506811662",
-        "otherPartyName": "Município de Sabugal",
+        "otherPartyName": "Município do Sabugal",
         "object": "Controlo da Qualidade da Água das Termas do Cró .- Analises Microbiológicas - 3 anos"
       },
       {
@@ -396,7 +433,7 @@
         "procedureType": "Ajuste direto simplificado",
         "valueEUR": 390,
         "otherPartyNif": "508203970",
-        "otherPartyName": "Instituto Nacional de Medicina Legal e Ciências Forenses, I. P.",
+        "otherPartyName": "Instituto Nacional de Medicina Legal e Ciências Forenses, IP",
         "object": "Sede_5153 - Análises Covid-19"
       },
       {
@@ -404,7 +441,7 @@
         "procedureType": "Ajuste direto simplificado",
         "valueEUR": 195,
         "otherPartyNif": "508203970",
-        "otherPartyName": "Instituto Nacional de Medicina Legal e Ciências Forenses, I. P.",
+        "otherPartyName": "Instituto Nacional de Medicina Legal e Ciências Forenses, IP",
         "object": "DC_5413_Pagamento de faturas Covid-19 Unidade de Saúde da Guarda"
       },
       {
@@ -412,7 +449,7 @@
         "procedureType": "Ajuste direto simplificado",
         "valueEUR": 87.95,
         "otherPartyNif": "508203970",
-        "otherPartyName": "Instituto Nacional de Medicina Legal e Ciências Forenses, I. P.",
+        "otherPartyName": "Instituto Nacional de Medicina Legal e Ciências Forenses, IP",
         "object": "Sede_5000 - Análise Covid-19"
       },
       {
@@ -433,8 +470,8 @@
         "valueEUR": 7877000,
         "valueAmendedEUR": 9208298.3,
         "discountPct": 0.0183,
-        "otherPartyNif": "509045588",
-        "otherPartyName": "IELAC - Instalações Eletricas e Ar Condicionado, Ldª:",
+        "otherPartyNif": "501312412",
+        "otherPartyName": "Alberto Couto Alves, S.A.",
         "object": "Empreitada de Requalificação do Edifício 5 do HSM para Instalação do Departamento da Criança e da Mulher (DCM)"
       },
       {
@@ -442,6 +479,7 @@
         "date": "2023-08-07",
         "procedureType": "Concurso público",
         "valueEUR": 3947404.77,
+        "valueAmendedEUR": 3947404.77,
         "discountPct": 0.0221,
         "otherPartyNif": "500006148",
         "otherPartyName": "Abbott Laboratórios, Lda.",
@@ -481,6 +519,7 @@
         "date": "2025-11-13",
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 2770437.88,
+        "valueAmendedEUR": 3191215.11,
         "otherPartyNif": "502367229",
         "otherPartyName": "Isidro Pires da Silva, Lda.",
         "object": "Empreitada de requalificação e ampliação do edifício do Departamento de Psiquiatria e Saúde Mental do Hospital Sousa Martins - Projeto PRR n"
@@ -509,6 +548,7 @@
         "date": "2025-09-24",
         "procedureType": "Concurso público simplificado",
         "valueEUR": 2243200,
+        "valueAmendedEUR": 3248370.12,
         "discountPct": 0.2452,
         "otherPartyNif": "500563993",
         "otherPartyName": "António Saraiva e Filhos, Lda.",
@@ -545,6 +585,15 @@
         "object": "2026/0278 - Convite à apresentação de propostas ao abrigo do(s) acordo(s)-quadro 2023/0304 (Medicamentos do grupo 4: sangue), 2023/0436 (Med"
       },
       {
+        "id": 16062100,
+        "date": "2026-02-16",
+        "procedureType": "Concurso público",
+        "valueEUR": 1895797.55,
+        "otherPartyNif": "500697370",
+        "otherPartyName": "PETROGAL, S.A.",
+        "object": "CONCURSO PÚBLICO COM PUBLICIDADE INTERNACIONAL PARA AQUISIÇÃO DE GÁS NATURAL PARA AS ENTIDADES DO MINISTÉRIO DA SAÚDE E SERVIÇO NACIONAL DE "
+      },
+      {
         "id": 11320977,
         "date": "2025-03-28",
         "procedureType": "Concurso público",
@@ -558,6 +607,7 @@
         "date": "2024-03-08",
         "procedureType": "Concurso público",
         "valueEUR": 1548222.77,
+        "valueAmendedEUR": 1737949.7,
         "otherPartyNif": "500697370",
         "otherPartyName": "PETROGAL, S.A.",
         "object": "CCS-UCBST 770/2023 - Aquisição de Gás Natural para as Entidades do Ministério da Saúde e Serviço Nacional de Saúde para os meses de março a "
@@ -771,6 +821,7 @@
         "date": "2025-06-04",
         "procedureType": "Concurso público",
         "valueEUR": 679440,
+        "valueAmendedEUR": 774244.11,
         "discountPct": 0.0468,
         "otherPartyNif": "507689127",
         "otherPartyName": "Samuel Augusto, Lda",
@@ -888,15 +939,6 @@
         "otherPartyNif": "500233810",
         "otherPartyName": "ROCHE FARMACÊUTICA QUIMICA, LDA.",
         "object": "Convite à apresentação de propostas ao abrigo do(s) acordo(s)-quadro 2021/61 - Medicamentos diversos, 2023/304 - Medicamentos do grupo 4: sa"
-      },
-      {
-        "id": 11325641,
-        "date": "2025-02-27",
-        "procedureType": "Ao abrigo de acordo-quadro (art.º 259.º)",
-        "valueEUR": 579100.41,
-        "otherPartyNif": "500189412",
-        "otherPartyName": "JANSSEN CILAG FARMACEUTICA, LDA.",
-        "object": "51/797/2025 - CPA 2023/491 - Medicamento DARATUMumab"
       }
     ],
     "competitorTop": [],
@@ -905,8 +947,8 @@
       "valueEUR": 0
     },
     "buyerNotShown": {
-      "count": 4357,
-      "valueEUR": 137819950.46
+      "count": 4496,
+      "valueEUR": 142357313.77
     },
     "amendments": {
       "amendedContractCount": 0,
@@ -916,14 +958,20 @@
       "withAnuncioCount": 0,
       "meanDiscountPct": null
     },
-    "distinctBuyers": 6,
-    "distinctSuppliers": 565,
+    "distinctBuyers": 7,
+    "distinctSuppliers": 581,
     "topBuyers": [
       {
         "nif": "506811662",
-        "name": "Municipio de Sabugal",
+        "name": "Município do Sabugal",
         "count": 5,
         "valueEUR": 28360
+      },
+      {
+        "nif": "509309844",
+        "name": "Unidade Local de Saúde de Castelo Branco, EPE",
+        "count": 1,
+        "valueEUR": 26509
       },
       {
         "nif": "500122237",
@@ -945,7 +993,7 @@
       },
       {
         "nif": "508203970",
-        "name": "Instituto Nacional de Medicina Legal e Ciências Forenses, I. P.",
+        "name": "Instituto Nacional de Medicina Legal e Ciências Forenses, IP",
         "count": 3,
         "valueEUR": 672.95
       },
@@ -959,15 +1007,21 @@
     "topSuppliers": [
       {
         "nif": "500006148",
-        "name": "ABBOTT LABORATORIOS, LDA.",
+        "name": "Abbot Laboratórios Lda",
         "count": 13,
         "valueEUR": 10163774.89
       },
       {
+        "nif": "500697370",
+        "name": "Petróleos de Portugal - Petrogal, S.A",
+        "count": 14,
+        "valueEUR": 9137074.79
+      },
+      {
         "nif": "500189412",
         "name": "Janssen Cilag Farmacêutica, Lda",
-        "count": 33,
-        "valueEUR": 8440165.15
+        "count": 36,
+        "valueEUR": 8612247.91
       },
       {
         "nif": "501312412",
@@ -982,22 +1036,16 @@
         "valueEUR": 7877000
       },
       {
-        "nif": "500697370",
-        "name": "Petróleos de Portugal - Petrogal, S.A",
-        "count": 13,
-        "valueEUR": 7241277.24
-      },
-      {
         "nif": "500191360",
         "name": "Merck Sharp e Dohne",
-        "count": 64,
-        "valueEUR": 6996646.04
+        "count": 65,
+        "valueEUR": 6997031.51
       },
       {
         "nif": "500063524",
         "name": "NOVARTIS FARMA-PRODUT.FARMACEUTICOS, SA",
-        "count": 63,
-        "valueEUR": 6829515.5
+        "count": 65,
+        "valueEUR": 6887569.98
       },
       {
         "nif": "500142858",
@@ -1008,14 +1056,14 @@
       {
         "nif": "502942240",
         "name": "Astra zeneca",
-        "count": 41,
-        "valueEUR": 5821989.76
+        "count": 42,
+        "valueEUR": 5927651.36
       },
       {
         "nif": "500233810",
         "name": "ROCHE FARMACEUTICA QUIMICA, LDA",
-        "count": 41,
-        "valueEUR": 5751259.5
+        "count": 44,
+        "valueEUR": 5899498.48
       }
     ]
   }

@@ -10,6 +10,24 @@
       "board": "Governo da República",
       "startDate": "2025-06-05T23:00:00.000Z",
       "endDate": null,
+      "natureTypeLabel": "Replace",
+      "year": 2026
+    },
+    {
+      "role": "Secretário de Estado Adjunto e do Orçamento",
+      "entity": "Governo",
+      "board": "Governo da República",
+      "startDate": "2024-04-05T11:42:00.000Z",
+      "endDate": null,
+      "natureTypeLabel": "Replace",
+      "year": 2026
+    },
+    {
+      "role": "Secretário de Estado Adjunto e do Orçamento",
+      "entity": "XXV Governo Constitucional",
+      "board": "Governo da República",
+      "startDate": "2025-06-05T23:00:00.000Z",
+      "endDate": null,
       "natureTypeLabel": "ReElection",
       "year": 2025
     },
@@ -23,15 +41,147 @@
       "year": 2024
     }
   ],
-  "declarationCount": 2,
-  "mostRecentDeclarationId": 6930,
+  "declarationCount": 4,
+  "mostRecentDeclarationId": 14359,
   "parliamentary": null,
   "companies": [
+    {
+      "nif": "501525882",
+      "displayName": "Banco Comercial Português",
+      "canonicalName": "Banco Comercial Português S.A.",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 14359,
+          "ongoing": false,
+          "declaredRole": "Economista chefe e de sustentabilidade",
+          "declaredStartDate": "2006-02-01T19:55:00Z",
+          "declaredEndDate": "2024-04-05T18:55:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "activity",
+          "declarationId": 14358,
+          "ongoing": false,
+          "declaredRole": "Economista chefe e de sustentabilidade",
+          "declaredStartDate": "2006-02-01T19:51:00Z",
+          "declaredEndDate": "2024-04-05T18:52:00Z",
+          "declarationYear": 2026
+        }
+      ],
+      "tier": "C",
+      "exposure": {
+        "contractCount": 331,
+        "totalValueEUR": 51710653.49,
+        "ajusteDiretoCount": 89,
+        "ajusteDiretoValueEUR": 4514061.71,
+        "distinctBuyers": 112,
+        "firstYear": 2012,
+        "lastYear": 2026,
+        "duringLinkCount": 250,
+        "duringLinkValueEUR": 36151702.38,
+        "byYear": [
+          [
+            2012,
+            8,
+            1619456.46
+          ],
+          [
+            2013,
+            3,
+            2194140.18
+          ],
+          [
+            2014,
+            10,
+            488840.74
+          ],
+          [
+            2015,
+            11,
+            835972.95
+          ],
+          [
+            2016,
+            8,
+            489971.39
+          ],
+          [
+            2017,
+            16,
+            1855766.44
+          ],
+          [
+            2018,
+            11,
+            1055992.42
+          ],
+          [
+            2019,
+            13,
+            3616831.25
+          ],
+          [
+            2020,
+            15,
+            1147887.64
+          ],
+          [
+            2021,
+            66,
+            13183774.3
+          ],
+          [
+            2022,
+            43,
+            4514491.89
+          ],
+          [
+            2023,
+            34,
+            4466126.04
+          ],
+          [
+            2024,
+            27,
+            8439848.39
+          ],
+          [
+            2025,
+            43,
+            6280753.48
+          ],
+          [
+            2026,
+            23,
+            1520799.92
+          ]
+        ]
+      }
+    },
     {
       "nif": "502488603",
       "displayName": "Instituto Superior de Economia e Gestão da Universidade de L",
       "canonicalName": "Instituto Superior de Economia e Gestão",
       "links": [
+        {
+          "kind": "activity",
+          "declarationId": 14359,
+          "ongoing": false,
+          "declaredRole": "Docente",
+          "declaredStartDate": "2021-10-18T09:40:00Z",
+          "declaredEndDate": "2022-12-19T10:40:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "activity",
+          "declarationId": 14358,
+          "ongoing": false,
+          "declaredRole": "Docente",
+          "declaredStartDate": "2021-10-18T09:40:00Z",
+          "declaredEndDate": "2022-12-19T10:40:00Z",
+          "declarationYear": 2026
+        },
         {
           "kind": "activity",
           "declarationId": 6930,
@@ -148,6 +298,14 @@
       "links": [
         {
           "kind": "activity",
+          "declarationId": 14358,
+          "ongoing": true,
+          "declaredRole": "Secretário de Estado Adjunto e do Orçamento",
+          "declaredStartDate": "2025-06-06T12:50:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "activity",
           "declarationId": 6930,
           "ongoing": true,
           "declaredRole": "Secretário de Estado Adjunto e do Orçamento",
@@ -161,8 +319,8 @@
   ],
   "selfContracting": null,
   "totals": {
-    "linkedCompanies": 2,
-    "companiesWithContracts": 1,
-    "totalExposureEUR": 839844.16
+    "linkedCompanies": 3,
+    "companiesWithContracts": 2,
+    "totalExposureEUR": 52550497.65
   }
 }

@@ -1,22 +1,45 @@
 {
   "schemaVersion": 1,
   "nif": "510658725",
-  "canonicalName": "ADIRAM - Associação de Desenvolvimento Integrado da Rede de Aldeias de Montanha",
+  "canonicalName": "Associação de Desenvolvimento Integrado da Rede das Aldeias de Montanha - ADIRAM",
   "declaredNames": [
     "ADIRAM"
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 27,
+    "totalContracts": 30,
     "supplierCount": 2,
     "supplierTotalEUR": 59500,
-    "buyerCount": 25,
-    "buyerTotalEUR": 490897.69
+    "buyerCount": 28,
+    "buyerTotalEUR": 526277.69
   },
   "politicians": [
+    {
+      "holderId": 1779,
+      "name": "José Francisco Tavares Rolo",
+      "tier": "B",
+      "kinds": [
+        "activity"
+      ],
+      "roles": [
+        "Presidente da Direção"
+      ],
+      "ongoing": false,
+      "exposure": {
+        "contractCount": 2,
+        "totalValueEUR": 59500,
+        "ajusteDiretoCount": 2,
+        "ajusteDiretoValueEUR": 59500,
+        "distinctBuyers": 2,
+        "firstYear": 2017,
+        "lastYear": 2018,
+        "duringLinkCount": 0,
+        "duringLinkValueEUR": 0
+      }
+    },
     {
       "holderId": 9867,
       "name": "Cláudia Isabel Silva de Sá Guedes Ribeiro Reis",
@@ -162,6 +185,18 @@
           "valueEUR": 77903.28
         },
         "competitorCount": 0
+      },
+      {
+        "year": 2026,
+        "supplier": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "buyer": {
+          "count": 2,
+          "valueEUR": 15880
+        },
+        "competitorCount": 0
       }
     ],
     "byProcedureType": {
@@ -196,6 +231,7 @@
         "date": "2024-12-27",
         "procedureType": "Consulta Prévia",
         "valueEUR": 60000,
+        "valueAmendedEUR": 60000,
         "otherPartyNif": "504041266",
         "otherPartyName": "INOVA+, INNOVATION SERVICES, SA",
         "object": "Consultoria para apoiar a equipa técnica da ADIRAM na governação, coordenação e dinamização do consórcio do projeto \"Estratégia de Eficiênci"
@@ -382,6 +418,13 @@
         "object": "Ação prevista no Projeto Aldeias de Montanha, uma rede de conhecimento, visitação\ne co-criação comunitária, enquadrado no Programa Transform"
       },
       {
+        "id": 15807468,
+        "date": "2026-09-21",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 7980,
+        "object": "Contratação de Serviços Especializados em concetualização de branding, design gráfico, artes finais e conceção de suportes digitais e físico"
+      },
+      {
         "id": 10036899,
         "date": "2023-05-11",
         "procedureType": "Ajuste Direto Regime Geral",
@@ -389,6 +432,15 @@
         "otherPartyNif": "514841869",
         "otherPartyName": "Faz & Erra Unipessoal Lda",
         "object": "Intervenção Artistica, sob a forma de arte urbana, no âmbito do Projeto Lãnd Wool Innovation Week- Mural Lãnd para comemoração da 1.ª edição"
+      },
+      {
+        "id": 15952625,
+        "date": "2026-09-30",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 7900,
+        "otherPartyNif": "517012162",
+        "otherPartyName": "Imagem Entusiasta, Lda.",
+        "object": "Aquisição de serviços de fotografia, vídeo e suporte digital, para eventos que consubstanciam o Plano de Ação da EEC PROVERE ALDEIAS DE MONT"
       },
       {
         "id": 3430411,
@@ -436,7 +488,7 @@
       "meanDiscountPct": null
     },
     "distinctBuyers": 2,
-    "distinctSuppliers": 20,
+    "distinctSuppliers": 21,
     "topBuyers": [
       {
         "nif": "513025766",

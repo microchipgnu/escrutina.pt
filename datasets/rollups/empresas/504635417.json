@@ -3,18 +3,19 @@
   "nif": "504635417",
   "canonicalName": "Empresa Municipal de Educação e Cultura de Barcelos, EM",
   "declaredNames": [
-    "EMEC BARCELOS"
+    "EMEC BARCELOS",
+    "Empresa Municipal de Educação e Cultura de Barcelos"
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 227,
+    "totalContracts": 235,
     "supplierCount": 3,
     "supplierTotalEUR": 24851.21,
-    "buyerCount": 224,
-    "buyerTotalEUR": 8960907.62
+    "buyerCount": 232,
+    "buyerTotalEUR": 9431918.28
   },
   "politicians": [
     {
@@ -26,6 +27,29 @@
       ],
       "roles": [
         "Técnico Escola"
+      ],
+      "ongoing": false,
+      "exposure": {
+        "contractCount": 2,
+        "totalValueEUR": 20226.21,
+        "ajusteDiretoCount": 2,
+        "ajusteDiretoValueEUR": 20226.21,
+        "distinctBuyers": 1,
+        "firstYear": 2018,
+        "lastYear": 2019,
+        "duringLinkCount": 0,
+        "duringLinkValueEUR": 0
+      }
+    },
+    {
+      "holderId": 12370,
+      "name": "Jorge Manuel Oliveira da Cruz",
+      "tier": "B",
+      "kinds": [
+        "activity"
+      ],
+      "roles": [
+        "Presidente"
       ],
       "ongoing": false,
       "exposure": {
@@ -218,8 +242,8 @@
           "valueEUR": 0
         },
         "buyer": {
-          "count": 11,
-          "valueEUR": 231948
+          "count": 18,
+          "valueEUR": 683458.66
         },
         "competitorCount": 0
       }
@@ -266,7 +290,7 @@
         "date": "2025-08-11",
         "procedureType": "Consulta Prévia Simplificada",
         "valueEUR": 748907,
-        "valueAmendedEUR": 748907,
+        "valueAmendedEUR": 785947.41,
         "otherPartyNif": "514470062",
         "otherPartyName": "Periciargumento, S.A.",
         "object": "Empreitada de requalificação, ampliação e modernização de espaços escolares com vista à criação de\ncondições para o funcionamento do Centro "
@@ -281,6 +305,13 @@
         "otherPartyNif": "504615947",
         "otherPartyName": "MEO - Serviços de Comunicações e Multimédia, S.A.",
         "object": "Aquisição, A Instalação, A Configuração E A Manutenção Da Infraestrutura Tecnológica, Do Hardware, Do Software E Dos Equipamentos Mobiliário"
+      },
+      {
+        "id": 15607293,
+        "date": "2026-09-02",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 201240,
+        "object": "Arrendamento de habitação para alunos"
       },
       {
         "id": 4512555,
@@ -301,6 +332,16 @@
         "otherPartyNif": "504925687",
         "otherPartyName": "Banquetes António Duarte Unipessoal Lda.",
         "object": "Fornecimento de bens e confeção de refeições para o ano letivo 2015/2016"
+      },
+      {
+        "id": 15601770,
+        "date": "2026-08-18",
+        "procedureType": "Concurso público",
+        "valueEUR": 150118.84,
+        "discountPct": 0.032,
+        "otherPartyNif": "500347506",
+        "otherPartyName": "Eurest (Portugal) - Sociedade Europeia de Restaurantes, Lda",
+        "object": "Aquisição de serviços de confeção e fornecimento de refeições para os alunos da ETG, para o ano letivo de 2026/2027, com prestação do serviç"
       },
       {
         "id": 2717062,
@@ -683,24 +724,6 @@
         "otherPartyNif": "504446592",
         "otherPartyName": "Macedos Pirotecnia, Lda.",
         "object": "Os Espectáculos de Fogo de Artifício serão 4, a realizar nos dias<br/>a)\t28 de Abril de 2012 – Fogo da Ponte Medieval;<br/>b)\t30 de Abril de"
-      },
-      {
-        "id": 750820,
-        "date": "2013-04-24",
-        "procedureType": "Ajuste Direto Regime Geral",
-        "valueEUR": 29980,
-        "otherPartyNif": "504446592",
-        "otherPartyName": "MACEDOS PIROTECNIA LDA",
-        "object": "Os Espectáculos de Fogo de Artifício serão 4, a realizar nos dias:\na)\t30 de Abril de 2013 – Fogo do Ar;\nb)\t02 de Maio de 2013 – Fogo do Rio;"
-      },
-      {
-        "id": 716979,
-        "date": "2013-03-16",
-        "procedureType": "Ajuste Direto Regime Geral",
-        "valueEUR": 26376.8,
-        "otherPartyNif": "500087164",
-        "otherPartyName": "MINHO BUS - Transportes do Minho, Sociedade Unipessoal, Lda.",
-        "object": "A prestação de serviços deverá contemplar o fornecimento de passes escolares que permitam a deslocação dos alunos da sua residência para o c"
       }
     ],
     "competitorTop": [],
@@ -709,8 +732,8 @@
       "valueEUR": 0
     },
     "buyerNotShown": {
-      "count": 129,
-      "valueEUR": 1685601.55
+      "count": 136,
+      "valueEUR": 1842110.17
     },
     "amendments": {
       "amendedContractCount": 0,
@@ -721,7 +744,7 @@
       "meanDiscountPct": null
     },
     "distinctBuyers": 1,
-    "distinctSuppliers": 70,
+    "distinctSuppliers": 71,
     "topBuyers": [
       {
         "nif": "505584760",
@@ -756,6 +779,12 @@
         "valueEUR": 356149.45
       },
       {
+        "nif": "500347506",
+        "name": "Eurest Portugal Lda",
+        "count": 2,
+        "valueEUR": 282354.58
+      },
+      {
         "nif": "502594381",
         "name": "Rodoviária dEntre Douro e Minho, S.A.",
         "count": 5,
@@ -768,10 +797,10 @@
         "valueEUR": 155092
       },
       {
-        "nif": "500347506",
-        "name": "Eurest Portugal Lda",
-        "count": 1,
-        "valueEUR": 132235.74
+        "nif": "503504564",
+        "name": "EDP COMERCIAL - Comercialização de Energia, S.A.",
+        "count": 6,
+        "valueEUR": 122776.26
       },
       {
         "nif": "508649773",
@@ -784,12 +813,6 @@
         "name": "AD-ALIM, Lda.",
         "count": 2,
         "valueEUR": 116203.36
-      },
-      {
-        "nif": "508669685",
-        "name": "Grupo Vendap, S.A.",
-        "count": 7,
-        "valueEUR": 105159
       }
     ]
   }

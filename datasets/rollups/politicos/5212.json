@@ -59,8 +59,8 @@
       "year": 2024
     }
   ],
-  "declarationCount": 6,
-  "mostRecentDeclarationId": 13755,
+  "declarationCount": 7,
+  "mostRecentDeclarationId": 14922,
   "parliamentary": {
     "matched": true,
     "ambiguous": false,
@@ -73,16 +73,33 @@
       "XVI",
       "XVII"
     ],
-    "initiativeCount": 652,
-    "interventionCount": 173,
+    "initiativeCount": 837,
+    "interventionCount": 185,
     "committeeCount": 9
   },
   "companies": [
     {
       "nif": "502529750",
       "displayName": "MEDIA CAPITAL TVI CNN Portugal",
-      "canonicalName": "TVI - Televisão Independente, SA",
+      "canonicalName": "TVI-TELEVISÃO INDEPENDENTE, S.A.",
       "links": [
+        {
+          "kind": "activity",
+          "declarationId": 14922,
+          "ongoing": false,
+          "declaredRole": "Comentador",
+          "declaredStartDate": "2024-06-01T08:27:00Z",
+          "declaredEndDate": "2024-12-31T09:29:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "activity",
+          "declarationId": 14922,
+          "ongoing": true,
+          "declaredRole": "Comentador",
+          "declaredStartDate": "2026-04-01T14:23:00Z",
+          "declarationYear": 2026
+        },
         {
           "kind": "activity",
           "declarationId": 13755,
@@ -147,15 +164,15 @@
       ],
       "tier": "C",
       "exposure": {
-        "contractCount": 159,
-        "totalValueEUR": 14167578.79,
-        "ajusteDiretoCount": 137,
-        "ajusteDiretoValueEUR": 3594203.37,
-        "distinctBuyers": 85,
+        "contractCount": 173,
+        "totalValueEUR": 14947042.69,
+        "ajusteDiretoCount": 147,
+        "ajusteDiretoValueEUR": 4011013.27,
+        "distinctBuyers": 91,
         "firstYear": 2012,
         "lastYear": 2026,
-        "duringLinkCount": 13,
-        "duringLinkValueEUR": 4228377.68,
+        "duringLinkCount": 27,
+        "duringLinkValueEUR": 5007841.58,
         "byYear": [
           [
             2012,
@@ -229,8 +246,8 @@
           ],
           [
             2026,
-            5,
-            3802644
+            19,
+            4582107.9
           ]
         ]
       }
@@ -240,6 +257,24 @@
       "displayName": "Câmara Municipal de Oeiras",
       "canonicalName": "Município de Oeiras",
       "links": [
+        {
+          "kind": "activity",
+          "declarationId": 14922,
+          "ongoing": false,
+          "declaredRole": "Vereador",
+          "declaredStartDate": "2025-10-31T17:09:00Z",
+          "declaredEndDate": "2029-10-31T17:09:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "support",
+          "declarationId": 14922,
+          "ongoing": false,
+          "declaredRole": "Senhas de presença",
+          "declaredStartDate": "2025-10-31T17:10:00Z",
+          "declaredEndDate": "2029-10-31T17:10:00Z",
+          "declarationYear": 2026
+        },
         {
           "kind": "activity",
           "declarationId": 13755,
@@ -351,6 +386,15 @@
       "links": [
         {
           "kind": "activity",
+          "declarationId": 14922,
+          "ongoing": false,
+          "declaredRole": "Docente 3º ciclo",
+          "declaredStartDate": "2007-08-31T23:00:00Z",
+          "declaredEndDate": "2022-03-01T00:00:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "activity",
           "declarationId": 13755,
           "ongoing": false,
           "declaredRole": "Docente 3º ciclo",
@@ -402,6 +446,15 @@
       "nif": "504359851",
       "displayName": "APFN",
       "links": [
+        {
+          "kind": "activity",
+          "declarationId": 14922,
+          "ongoing": false,
+          "declaredRole": "Secretário da AG da APFN",
+          "declaredStartDate": "2012-03-20T00:00:00Z",
+          "declaredEndDate": "2021-03-25T00:00:00Z",
+          "declarationYear": 2026
+        },
         {
           "kind": "activity",
           "declarationId": 13755,
@@ -456,6 +509,24 @@
       "displayName": "CM Santarém",
       "canonicalName": "Município de Santarém",
       "links": [
+        {
+          "kind": "activity",
+          "declarationId": 14922,
+          "ongoing": false,
+          "declaredRole": "Vereador",
+          "declaredStartDate": "2021-10-24T23:00:00Z",
+          "declaredEndDate": "2024-10-18T11:52:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "support",
+          "declarationId": 14922,
+          "ongoing": false,
+          "declaredRole": "Senhas de presença",
+          "declaredStartDate": "2021-10-24T23:00:00Z",
+          "declaredEndDate": "2024-10-17T23:00:00Z",
+          "declarationYear": 2026
+        },
         {
           "kind": "activity",
           "declarationId": 13755,
@@ -557,6 +628,14 @@
       "links": [
         {
           "kind": "activity",
+          "declarationId": 14922,
+          "ongoing": true,
+          "declaredRole": "Deputado da nação",
+          "declaredStartDate": "2022-03-29T11:55:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "activity",
           "declarationId": 13755,
           "ongoing": true,
           "declaredRole": "Deputado da nação",
@@ -604,6 +683,6 @@
   "totals": {
     "linkedCompanies": 6,
     "companiesWithContracts": 2,
-    "totalExposureEUR": 14320210.47
+    "totalExposureEUR": 15099674.37
   }
 }

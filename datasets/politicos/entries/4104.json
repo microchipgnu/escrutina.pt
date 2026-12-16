@@ -2,9 +2,21 @@
   "schemaVersion": 1,
   "holderId": 4104,
   "name": "José Pedro Marinho da Costa",
-  "nif": "203202554",
+  "nif": null,
   "oppositionKeys": [],
   "declarations": [
+    {
+      "declarationId": 14795,
+      "natureType": 1,
+      "natureTypeLabel": "Inicial",
+      "year": 2026,
+      "startDate": "2026-04-08T13:03:00.000Z",
+      "endDate": null,
+      "entity": "Secretaria-Geral do Ministério dos Negócios Estrangeiros",
+      "board": "Embaixador",
+      "role": "Embaixador",
+      "deliveryDate": "2026-09-13T10:50:37.017Z"
+    },
     {
       "declarationId": 7454,
       "natureType": 1,
@@ -18,8 +30,120 @@
       "deliveryDate": "2025-11-03T18:20:33.373Z"
     }
   ],
-  "mostRecentDeclarationId": 7454,
+  "mostRecentDeclarationId": 14795,
   "content": [
+    {
+      "declarationId": 14795,
+      "fields": [
+        {
+          "uuid": "d34723dc-dc8f-4515-abc3-eb2a16d58ed1",
+          "label": "Outro Titular",
+          "type": "Text",
+          "value": "José Pedro Marinho da Costa"
+        },
+        {
+          "uuid": "b8de313d-cc0d-445d-b211-368794d7a2df",
+          "label": "Exercício de funções em regime de exclusividade",
+          "type": "RadioBtn",
+          "value": "1"
+        },
+        {
+          "uuid": "54854c64-5845-40bb-a536-8c03da55420a",
+          "label": "Sexo",
+          "type": "RadioBtn",
+          "value": "M"
+        },
+        {
+          "uuid": "a5bf96eb-8af0-4c05-bb76-a15f57f8490d",
+          "label": "Naturalidade",
+          "type": "Text",
+          "value": "Angola"
+        },
+        {
+          "uuid": "25fa81a1-70d2-4fca-8292-4717ba2e8cdb",
+          "label": "Data nascimento",
+          "type": "DatePicker",
+          "value": "1973-09-16T00:00:00"
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826211",
+          "label": "Estado Civil",
+          "type": "Multiselect",
+          "value": 1
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826212",
+          "label": "Regime de Bens",
+          "type": "Multiselect",
+          "value": 2
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826213",
+          "label": "Nome do cônjuge ou unido/a de facto",
+          "type": "Text",
+          "value": "Ana Luisa da Silva Conceição Marinho da Costa"
+        },
+        {
+          "uuid": "2b75bfd8-392e-49d7-866f-1353a5e765c3",
+          "label": "Concelho",
+          "type": "Text",
+          "value": "Lisboa"
+        }
+      ],
+      "lists": [
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 0,
+          "cells": {
+            "col1": "Conselheiro da Representação Permanente de Portugal junto UE",
+            "col2": "Ministério dos Negócios Estrangeiros",
+            "col3": "Administração Central do Estado",
+            "col4": "Largo do Rilvas, Lisboa",
+            "col5": "1",
+            "col6": "2018-08-13T10:04:00Z",
+            "col7": "2022-08-25T10:05:00Z",
+            "col8": null,
+            "col9": "600014576"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 1,
+          "cells": {
+            "col1": "Diretor de Serviços dos Assuntos Institucionais da DGAE",
+            "col2": "MNE",
+            "col3": "Administração Central do Estado",
+            "col4": "Largo do Rilvas, Lisboa",
+            "col5": "1",
+            "col6": "2022-08-26T10:06:00Z",
+            "col7": "2023-09-10T10:06:00Z",
+            "col8": null,
+            "col9": "600014576"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 2,
+          "cells": {
+            "col1": "Diretor-Geral",
+            "col2": "Serviço de Informações Estratégicas de Defesa",
+            "col3": "Administração Central do Estado",
+            "col4": "Lisboa",
+            "col5": "1",
+            "col6": "2023-09-10T23:00:00Z",
+            "col7": "2025-10-16T23:00:00Z",
+            "col8": null,
+            "col9": "600053903"
+          }
+        }
+      ],
+      "hiddenByReason": {
+        "0": 225,
+        "1": 100,
+        "4": 11,
+        "5": 1
+      }
+    },
     {
       "declarationId": 7454,
       "fields": [
@@ -127,7 +251,7 @@
   "provenance": {
     "sourceId": "entidade_transparencia",
     "sourceUrl": "https://entidadetransparencia.pt/titularidades/holder-4104/declaracoes",
-    "fetchedAt": "2026-04-22T16:56:06.640Z",
+    "fetchedAt": "2026-12-16T16:01:16.128Z",
     "extractorVersion": "ept-declarations@0.2.0"
   }
 }

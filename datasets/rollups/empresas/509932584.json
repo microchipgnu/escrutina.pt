@@ -8,14 +8,14 @@
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 5254,
+    "totalContracts": 5422,
     "supplierCount": 3,
     "supplierTotalEUR": 9809.48,
-    "buyerCount": 5251,
-    "buyerTotalEUR": 235314031.82
+    "buyerCount": 5419,
+    "buyerTotalEUR": 242085732.36
   },
   "politicians": [
     {
@@ -63,6 +63,52 @@
         "duringLinkCount": 1,
         "duringLinkValueEUR": 9509.48
       }
+    },
+    {
+      "holderId": 10803,
+      "name": "João Rafael Costa Moás Murçós",
+      "tier": "C",
+      "kinds": [
+        "activity"
+      ],
+      "roles": [
+        "Enfermeiro"
+      ],
+      "ongoing": true,
+      "exposure": {
+        "contractCount": 3,
+        "totalValueEUR": 9809.48,
+        "ajusteDiretoCount": 1,
+        "ajusteDiretoValueEUR": 9509.48,
+        "distinctBuyers": 2,
+        "firstYear": 2014,
+        "lastYear": 2014,
+        "duringLinkCount": 0,
+        "duringLinkValueEUR": 0
+      }
+    },
+    {
+      "holderId": 10804,
+      "name": "Cristiana Margarida Fernandes Batouxas",
+      "tier": "C",
+      "kinds": [
+        "activity"
+      ],
+      "roles": [
+        "Médica"
+      ],
+      "ongoing": true,
+      "exposure": {
+        "contractCount": 3,
+        "totalValueEUR": 9809.48,
+        "ajusteDiretoCount": 1,
+        "ajusteDiretoValueEUR": 9509.48,
+        "distinctBuyers": 2,
+        "firstYear": 2014,
+        "lastYear": 2014,
+        "duringLinkCount": 0,
+        "duringLinkValueEUR": 0
+      }
     }
   ],
   "activity": {
@@ -98,8 +144,8 @@
           "valueEUR": 0
         },
         "buyer": {
-          "count": 116,
-          "valueEUR": 3777398.79
+          "count": 117,
+          "valueEUR": 4357132.67
         },
         "competitorCount": 0
       },
@@ -182,8 +228,8 @@
           "valueEUR": 300
         },
         "buyer": {
-          "count": 506,
-          "valueEUR": 21081444.29
+          "count": 507,
+          "valueEUR": 21137946.29
         },
         "competitorCount": 0
       },
@@ -194,8 +240,8 @@
           "valueEUR": 0
         },
         "buyer": {
-          "count": 633,
-          "valueEUR": 27855160.94
+          "count": 631,
+          "valueEUR": 27767978.09
         },
         "competitorCount": 0
       },
@@ -206,8 +252,8 @@
           "valueEUR": 0
         },
         "buyer": {
-          "count": 564,
-          "valueEUR": 21753760.5
+          "count": 566,
+          "valueEUR": 21884883.83
         },
         "competitorCount": 0
       },
@@ -218,8 +264,8 @@
           "valueEUR": 0
         },
         "buyer": {
-          "count": 751,
-          "valueEUR": 41892923.59
+          "count": 752,
+          "valueEUR": 41903532.79
         },
         "competitorCount": 0
       },
@@ -230,8 +276,8 @@
           "valueEUR": 0
         },
         "buyer": {
-          "count": 811,
-          "valueEUR": 41036839.83
+          "count": 895,
+          "valueEUR": 43969049.74
         },
         "competitorCount": 0
       }
@@ -261,7 +307,7 @@
         "procedureType": "Ajuste direto simplificado",
         "valueEUR": 270,
         "otherPartyNif": "508203970",
-        "otherPartyName": "Instituto Nacional de Medicina Legal e Ciências Forenses, I. P.",
+        "otherPartyName": "Instituto Nacional de Medicina Legal e Ciências Forenses, IP",
         "object": "DN_6730_Testes_Covid-19_GMLF_Alto_Trás_os_Montes"
       },
       {
@@ -269,7 +315,7 @@
         "procedureType": "Ajuste direto simplificado",
         "valueEUR": 30,
         "otherPartyNif": "508203970",
-        "otherPartyName": "Instituto Nacional de Medicina Legal e Ciências Forenses, I. P.",
+        "otherPartyName": "Instituto Nacional de Medicina Legal e Ciências Forenses, IP",
         "object": "DN_6730_Testes COVID-19_GMLF Mirandela"
       }
     ],
@@ -669,10 +715,20 @@
         "date": "2025-10-08",
         "procedureType": "Concurso público",
         "valueEUR": 585923.09,
+        "valueAmendedEUR": 588705.59,
         "discountPct": 0.0625,
         "otherPartyNif": "500006334",
         "otherPartyName": "Abel Luís Nogueiro & Irmãos Lda",
         "object": "58250007 - Empreitada de Remodelação do Recobro do Novo Bloco Operatório da UH de Bragança"
+      },
+      {
+        "id": 2058111,
+        "date": "2015-01-30",
+        "procedureType": "Concurso público",
+        "valueEUR": 579733.88,
+        "otherPartyNif": "503504564",
+        "otherPartyName": "EDP Comercial - Comercializacao de Energia, S.A",
+        "object": "Aquisição de Gas Natural para o CHPL Ano 2015-(UMC-SG)"
       },
       {
         "id": 10042871,
@@ -740,15 +796,6 @@
         "otherPartyNif": "502801204",
         "otherPartyName": "Takeda - Farmacêuticos Portugal, Lda.",
         "object": "Aquisição ao abrigo dos AQs 2023/438 e 2023/671"
-      },
-      {
-        "id": 9158363,
-        "date": "2022-03-30",
-        "procedureType": "Concurso público",
-        "valueEUR": 513900.4,
-        "otherPartyNif": "502629428",
-        "otherPartyName": "EUROMEX FACILITY SERVICES, LDA",
-        "object": "CCS-UMC 00034_2022 Concurso Público para aquisição de serviços de higiene e limpeza e de consumíveis de casa de banho para os Estabeleciment"
       }
     ],
     "competitorTop": [],
@@ -757,8 +804,8 @@
       "valueEUR": 0
     },
     "buyerNotShown": {
-      "count": 5278,
-      "valueEUR": 164713238.15
+      "count": 5365,
+      "valueEUR": 168270400.14
     },
     "amendments": {
       "amendedContractCount": 0,
@@ -769,7 +816,7 @@
       "meanDiscountPct": null
     },
     "distinctBuyers": 2,
-    "distinctSuppliers": 610,
+    "distinctSuppliers": 620,
     "topBuyers": [
       {
         "nif": "503767336",
@@ -779,7 +826,7 @@
       },
       {
         "nif": "508203970",
-        "name": "Instituto Nacional de Medicina Legal e Ciências Forenses, I. P.",
+        "name": "Instituto Nacional de Medicina Legal e Ciências Forenses, IP",
         "count": 2,
         "valueEUR": 300
       }
@@ -788,8 +835,8 @@
       {
         "nif": "500900469",
         "name": "SUCH",
-        "count": 50,
-        "valueEUR": 10505178.84
+        "count": 54,
+        "valueEUR": 11032948.39
       },
       {
         "nif": "500697370",
@@ -799,21 +846,21 @@
       },
       {
         "nif": "500063524",
-        "name": "NOVARTIS",
-        "count": 88,
-        "valueEUR": 8555330.56
+        "name": "NOVARTIS FARMA",
+        "count": 90,
+        "valueEUR": 8918062.32
+      },
+      {
+        "nif": "502124083",
+        "name": "Iberdrola Clientes Portugal, Unipessoal, Lda.",
+        "count": 16,
+        "valueEUR": 6257306.92
       },
       {
         "nif": "501323325",
         "name": "Uniself - Sociedade de Restaurantes Públicos e Privados, S.A.",
         "count": 9,
         "valueEUR": 6210899.38
-      },
-      {
-        "nif": "502124083",
-        "name": "Iberdrola Clientes Portugal, Unipessoal, Lda.",
-        "count": 14,
-        "valueEUR": 5842121.92
       },
       {
         "nif": "501179259",
@@ -836,14 +883,14 @@
       {
         "nif": "500189412",
         "name": "JANSSEN-CILAG",
-        "count": 51,
-        "valueEUR": 3599099.4
+        "count": 55,
+        "valueEUR": 3774076.2
       },
       {
         "nif": "500162166",
-        "name": "LABORATÓRIOS PFIZER",
-        "count": 135,
-        "valueEUR": 3500872.94
+        "name": "LABORATORIOS PFIZER",
+        "count": 136,
+        "valueEUR": 3502466.54
       }
     ]
   }

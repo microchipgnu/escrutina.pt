@@ -7,12 +7,12 @@
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 18,
-    "supplierCount": 18,
-    "supplierTotalEUR": 1395923.3,
+    "totalContracts": 21,
+    "supplierCount": 21,
+    "supplierTotalEUR": 3126416.81,
     "buyerCount": 0,
     "buyerTotalEUR": 0
   },
@@ -29,15 +29,15 @@
       ],
       "ongoing": true,
       "exposure": {
-        "contractCount": 11,
-        "totalValueEUR": 1255032.5,
+        "contractCount": 13,
+        "totalValueEUR": 2881506.01,
         "ajusteDiretoCount": 8,
         "ajusteDiretoValueEUR": 247075.5,
         "distinctBuyers": 4,
         "firstYear": 2013,
         "lastYear": 2026,
-        "duringLinkCount": 10,
-        "duringLinkValueEUR": 1248032.5
+        "duringLinkCount": 12,
+        "duringLinkValueEUR": 2874506.01
       }
     }
   ],
@@ -142,8 +142,8 @@
       {
         "year": 2026,
         "supplier": {
-          "count": 2,
-          "valueEUR": 161963.5
+          "count": 4,
+          "valueEUR": 1788437.01
         },
         "buyer": {
           "count": 0,
@@ -154,19 +154,29 @@
     ],
     "byProcedureType": {
       "Concurso público": {
+        "count": 3,
+        "valueEUR": 2308285
+      },
+      "Consulta Prévia": {
         "count": 2,
-        "valueEUR": 869132
+        "valueEUR": 326145.51
       },
       "Ajuste Direto Regime Geral": {
         "count": 8,
         "valueEUR": 247075.5
-      },
-      "Consulta Prévia": {
-        "count": 1,
-        "valueEUR": 138825
       }
     },
     "supplierTop": [
+      {
+        "id": 15521867,
+        "date": "2026-08-21",
+        "procedureType": "Concurso público",
+        "valueEUR": 1439153,
+        "discountPct": 0.0406,
+        "otherPartyNif": "501449752",
+        "otherPartyName": "APDL - Administração dos Portos do Douro, Leixões e Viana do Castelo, SA",
+        "object": "Aquisição de Bens e Serviços para Implementação do Novo Assinalamento nas albufeiras da Régua e da Valeira - VND"
+      },
       {
         "id": 10884682,
         "date": "2024-08-09",
@@ -174,7 +184,7 @@
         "valueEUR": 619132,
         "discountPct": 0.0094,
         "otherPartyNif": "501449752",
-        "otherPartyName": "APDL - Administração dos Portos do Douro, Leixões e Viana do Castelo, S. A.",
+        "otherPartyName": "APDL - Administração dos Portos do Douro, Leixões e Viana do Castelo, SA",
         "object": "Aquisição e Implementação do novo assinalamento da Via Navegável do Douro na Albufeira Carrapatelo"
       },
       {
@@ -184,8 +194,17 @@
         "valueEUR": 250000,
         "discountPct": 0,
         "otherPartyNif": "501449752",
-        "otherPartyName": "APDL - Administração dos Portos do Douro, Leixões e Viana do Castelo, S. A.",
+        "otherPartyName": "APDL - Administração dos Portos do Douro, Leixões e Viana do Castelo, SA",
         "object": "Aquisição de Bens e Serviços de Restabelecimento e Manutenção das Condições do Assinalamento do canal nas albufeiras de Carrapatelo, Régua, "
+      },
+      {
+        "id": 15918225,
+        "date": "2026-11-10",
+        "procedureType": "Consulta Prévia",
+        "valueEUR": 187320.51,
+        "otherPartyNif": "501449752",
+        "otherPartyName": "APDL - Administração dos Portos do Douro, Leixões e Viana do Castelo, SA",
+        "object": "Empreitada de desassoreamento do canal de navegação na albufeira de Carrapatelo, entre a Foz do Corgo e a rampa da Junqueira"
       },
       {
         "id": 11265389,
@@ -193,7 +212,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 138825,
         "otherPartyNif": "501449752",
-        "otherPartyName": "APDL - Administração dos Portos do Douro, Leixões e Viana do Castelo",
+        "otherPartyName": "APDL - Administração dos Portos do Douro, Leixões e Viana do Castelo, SA",
         "object": "Empreitada de Reforço das Condições de Amarração no cais de Freixo de Numão - Mós"
       },
       {
@@ -211,7 +230,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 57943.5,
         "otherPartyNif": "501449752",
-        "otherPartyName": "APDL - Administração dos Portos do Douro, Leixões e Viana do Castelo",
+        "otherPartyName": "APDL - Administração dos Portos do Douro, Leixões e Viana do Castelo, SA",
         "object": "Empreitada de Reforço das Fundações do Talude de Jusante Adjacente ao Cais do Pinhão"
       },
       {
@@ -229,7 +248,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 22600,
         "otherPartyNif": "501449752",
-        "otherPartyName": "APDL - Administração dos Portos do Douro, Leixões e Viana do Castelo, S. A.",
+        "otherPartyName": "APDL - Administração dos Portos do Douro, Leixões e Viana do Castelo, SA",
         "object": "Aquisição de serviços para reparação e fixação de quebra-mar junto ao porto comercial de Régua/Lamego."
       },
       {
@@ -238,7 +257,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 14460,
         "otherPartyNif": "501449752",
-        "otherPartyName": "APDL - Administração dos Portos do Douro, Leixões e Viana do Castelo, S. A.",
+        "otherPartyName": "APDL - Administração dos Portos do Douro, Leixões e Viana do Castelo, SA",
         "object": "Aquisição de bens e serviços para a execução de pequenas reparações no Cais da Foz do Távora."
       },
       {
@@ -247,7 +266,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 11000,
         "otherPartyNif": "508195446",
-        "otherPartyName": "Instituto da Mobilidade e dos Transportes, I. P.",
+        "otherPartyName": "Instituto da Mobilidade e dos Transportes",
         "object": "Empreitada de execução de dragagem nas zonas de circulação interior da marina de Caldas de Arêgos"
       },
       {
@@ -265,7 +284,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 5450,
         "otherPartyNif": "501449752",
-        "otherPartyName": "APDL - Administração dos Portos do Douro, Leixões e Viana do Castelo, S. A.",
+        "otherPartyName": "APDL - Administração dos Portos do Douro, Leixões e Viana do Castelo, SA",
         "object": "Aquisição e colocação de flutuadores para reparação do Cais de Freixo de Numão."
       }
     ],
@@ -277,7 +296,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 89441.3,
         "otherPartyNif": "501449752",
-        "otherPartyName": "APDL - Administração dos Portos do Douro, Leixões e Viana do Castelo",
+        "otherPartyName": "APDL - Administração dos Portos do Douro, Leixões e Viana do Castelo, SA",
         "object": "Empreitada de construção de estrutura de ligação a terra do cais de espera de S. Martinho"
       }
     ],
@@ -294,12 +313,12 @@
       "amendmentDeltaEUR": 0
     },
     "discounts": {
-      "withAnuncioCount": 2,
-      "meanDiscountPct": 0.0047,
+      "withAnuncioCount": 3,
+      "meanDiscountPct": 0.0167,
       "histogram": [
         0,
         2,
-        0,
+        1,
         0,
         0,
         0,
@@ -311,9 +330,9 @@
     "topBuyers": [
       {
         "nif": "501449752",
-        "name": "APDL - Administração dos Portos do Douro, Leixões e Viana do Castelo, S. A.",
-        "count": 8,
-        "valueEUR": 1212430.5
+        "name": "APDL - Administração dos Portos do Douro, Leixões e Viana do Castelo, SA",
+        "count": 10,
+        "valueEUR": 2838904.01
       },
       {
         "nif": "506892646",
@@ -323,7 +342,7 @@
       },
       {
         "nif": "508195446",
-        "name": "Instituto da Mobilidade e dos Transportes, I. P.",
+        "name": "Instituto da Mobilidade e dos Transportes",
         "count": 1,
         "valueEUR": 11000
       },

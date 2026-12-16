@@ -8,14 +8,14 @@
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 1487,
-    "supplierCount": 21,
-    "supplierTotalEUR": 4232971.16,
-    "buyerCount": 1466,
-    "buyerTotalEUR": 27836911.71
+    "totalContracts": 1527,
+    "supplierCount": 22,
+    "supplierTotalEUR": 4242971.16,
+    "buyerCount": 1505,
+    "buyerTotalEUR": 28404368.7
   },
   "politicians": [
     {
@@ -30,13 +30,13 @@
       ],
       "ongoing": false,
       "exposure": {
-        "contractCount": 18,
-        "totalValueEUR": 4214466.56,
+        "contractCount": 19,
+        "totalValueEUR": 4224466.56,
         "ajusteDiretoCount": 17,
         "ajusteDiretoValueEUR": 1775466.56,
-        "distinctBuyers": 7,
+        "distinctBuyers": 8,
         "firstYear": 2012,
-        "lastYear": 2024,
+        "lastYear": 2026,
         "duringLinkCount": 5,
         "duringLinkValueEUR": 34650
       }
@@ -53,15 +53,15 @@
       ],
       "ongoing": true,
       "exposure": {
-        "contractCount": 18,
-        "totalValueEUR": 4214466.56,
+        "contractCount": 19,
+        "totalValueEUR": 4224466.56,
         "ajusteDiretoCount": 17,
         "ajusteDiretoValueEUR": 1775466.56,
-        "distinctBuyers": 7,
+        "distinctBuyers": 8,
         "firstYear": 2012,
-        "lastYear": 2024,
-        "duringLinkCount": 0,
-        "duringLinkValueEUR": 0
+        "lastYear": 2026,
+        "duringLinkCount": 1,
+        "duringLinkValueEUR": 10000
       }
     }
   ],
@@ -238,12 +238,12 @@
       {
         "year": 2026,
         "supplier": {
-          "count": 0,
-          "valueEUR": 0
+          "count": 1,
+          "valueEUR": 10000
         },
         "buyer": {
-          "count": 47,
-          "valueEUR": 742476.05
+          "count": 71,
+          "valueEUR": 1103057.18
         },
         "competitorCount": 0
       }
@@ -256,6 +256,10 @@
       "Ajuste Direto Regime Geral": {
         "count": 17,
         "valueEUR": 1775466.56
+      },
+      "Contratação excluída II": {
+        "count": 1,
+        "valueEUR": 10000
       }
     },
     "supplierTop": [
@@ -365,7 +369,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 10700,
         "otherPartyNif": "502585757",
-        "otherPartyName": "Associação Universidade Empresa para Desenvolvimento TecMinho",
+        "otherPartyName": "Associação Universidade - Empresa para o Desenvolvimento - TecMinho",
         "object": "O presente contrato tem por objeto a prestação de serviços de aluguer de espaços para realização do evento \"11th OpenFOAM Workshop\"."
       },
       {
@@ -378,13 +382,22 @@
         "object": "Utilização integral do Centro Cultural de Vila Flor (CCVF), Grande Auditório, Pequeno auditório e 4 salas de reuniões para organização do Co"
       },
       {
+        "id": 15378683,
+        "date": "2026-07-28",
+        "procedureType": "Contratação excluída II",
+        "valueEUR": 10000,
+        "otherPartyNif": "501305912",
+        "otherPartyName": "Câmara Municipal de Matosinhos",
+        "object": "Aquisição de diversas sessões do projeto Seta-Cegonha no Teatro Municipal de Matosinhos Constantino Nery"
+      },
+      {
         "id": 9325837,
         "date": "2022-06-08",
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 8800,
         "valueAmendedEUR": 8800,
         "otherPartyNif": "501442600",
-        "otherPartyName": "Instituto do Emprego e da Formação Profissional, I. P.",
+        "otherPartyName": "Centro de Formação e Reabilitação Profissional de Alcoitão",
         "object": "SERVIÇOS DE CEDÊNCIA DE ESPAÇOS PARA FORMAÇÃO PROFISSIONAL E SERVIÇOS CONEXOS, DESTINADOS AO DESENVOLVIMENTO DE AÇÕES DE FORMAÇÃO DE VIDA AT"
       },
       {
@@ -902,8 +915,8 @@
       "valueEUR": 0
     },
     "buyerNotShown": {
-      "count": 1216,
-      "valueEUR": 18069227.88
+      "count": 1240,
+      "valueEUR": 18429809.01
     },
     "amendments": {
       "amendedContractCount": 1,
@@ -922,8 +935,8 @@
         0
       ]
     },
-    "distinctBuyers": 7,
-    "distinctSuppliers": 427,
+    "distinctBuyers": 8,
+    "distinctSuppliers": 433,
     "topBuyers": [
       {
         "nif": "505948605",
@@ -939,7 +952,7 @@
       },
       {
         "nif": "502585757",
-        "name": "Associação Universidade Empresa para Desenvolvimento TecMinho",
+        "name": "Associação Universidade - Empresa para o Desenvolvimento - TecMinho",
         "count": 2,
         "valueEUR": 21550
       },
@@ -956,8 +969,14 @@
         "valueEUR": 10700
       },
       {
+        "nif": "501305912",
+        "name": "Câmara Municipal de Matosinhos",
+        "count": 1,
+        "valueEUR": 10000
+      },
+      {
         "nif": "501442600",
-        "name": "Instituto do Emprego e da Formação Profissional, I. P.",
+        "name": "Centro de Formação e Reabilitação Profissional de Alcoitão",
         "count": 1,
         "valueEUR": 8800
       },
@@ -1012,16 +1031,16 @@
         "valueEUR": 245422.72
       },
       {
-        "nif": "506734579",
-        "name": "Sons em Trânsito – Espectáculos Culturais, Unipessoal, Lda.",
-        "count": 9,
-        "valueEUR": 206000
-      },
-      {
         "nif": "500230757",
         "name": "Schmitt+Sohn Elevadores, Lda.",
-        "count": 11,
-        "valueEUR": 199850.2
+        "count": 12,
+        "valueEUR": 214358.2
+      },
+      {
+        "nif": "506734579",
+        "name": "Sons em Trânsito – Espectáculos Culturais, Unipessoal, Lda.",
+        "count": 10,
+        "valueEUR": 214000
       },
       {
         "nif": "505229919",

@@ -5,12 +5,39 @@
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-926/declaracoes",
   "offices": [
     {
+      "role": "Presidente da Câmara Municipal",
+      "entity": "Câmara Municipal de Torre de Moncorvo",
+      "board": "Câmara Municipal",
+      "startDate": "2025-10-31T09:54:00.000Z",
+      "endDate": null,
+      "natureTypeLabel": "Substituição",
+      "year": 2026
+    },
+    {
+      "role": "Presidente",
+      "entity": "Junta de Freguesia de Torre de Moncorvo",
+      "board": "Junta de Freguesia",
+      "startDate": "2021-10-25T23:00:00.000Z",
+      "endDate": "2023-12-29T00:00:00.000Z",
+      "natureTypeLabel": "Substituição",
+      "year": 2026
+    },
+    {
       "role": "Presidente",
       "entity": "Junta de Freguesia de Torre de Moncorvo",
       "board": "Junta de Freguesia",
       "startDate": "2021-10-25T23:00:00.000Z",
       "endDate": "2023-12-29T00:00:00.000Z",
       "natureTypeLabel": "ReElection",
+      "year": 2026
+    },
+    {
+      "role": "Presidente",
+      "entity": "Junta de Freguesia de Torre de Moncorvo",
+      "board": "Junta de Freguesia",
+      "startDate": "2013-10-17T23:00:00.000Z",
+      "endDate": "2017-10-26T23:00:00.000Z",
+      "natureTypeLabel": "Inicial",
       "year": 2026
     },
     {
@@ -23,8 +50,8 @@
       "year": 2025
     }
   ],
-  "declarationCount": 2,
-  "mostRecentDeclarationId": 14036,
+  "declarationCount": 5,
+  "mostRecentDeclarationId": 14845,
   "parliamentary": null,
   "companies": [
     {
@@ -32,6 +59,30 @@
       "displayName": "Cooperativa dos Olivicultores de Torre de Moncorvo",
       "canonicalName": "Cooperativa Agrícola dos Olivicultores de Moncorvo",
       "links": [
+        {
+          "kind": "activity",
+          "declarationId": 14845,
+          "ongoing": true,
+          "declaredRole": "Tesoureiro",
+          "declaredStartDate": "2018-04-07T23:00:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "activity",
+          "declarationId": 14844,
+          "ongoing": true,
+          "declaredRole": "Tesoureiro",
+          "declaredStartDate": "2018-04-07T23:00:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "activity",
+          "declarationId": 14638,
+          "ongoing": true,
+          "declaredRole": "Tesoureiro",
+          "declaredStartDate": "2018-04-07T23:00:00Z",
+          "declarationYear": 2026
+        },
         {
           "kind": "activity",
           "declarationId": 14036,
@@ -51,15 +102,15 @@
       ],
       "tier": "C",
       "exposure": {
-        "contractCount": 4,
-        "totalValueEUR": 16500,
-        "ajusteDiretoCount": 4,
-        "ajusteDiretoValueEUR": 16500,
+        "contractCount": 5,
+        "totalValueEUR": 21500,
+        "ajusteDiretoCount": 5,
+        "ajusteDiretoValueEUR": 21500,
         "distinctBuyers": 1,
         "firstYear": 2014,
         "lastYear": 2026,
-        "duringLinkCount": 3,
-        "duringLinkValueEUR": 15000,
+        "duringLinkCount": 4,
+        "duringLinkValueEUR": 20000,
         "byYear": [
           [
             2014,
@@ -68,8 +119,8 @@
           ],
           [
             2024,
-            2,
-            10000
+            1,
+            5000
           ],
           [
             2025,
@@ -78,8 +129,8 @@
           ],
           [
             2026,
-            1,
-            5000
+            2,
+            10000
           ]
         ]
       }
@@ -89,6 +140,22 @@
       "displayName": "Cooperativa Agrícola Produtores Amêndoa Trás dos Montes",
       "canonicalName": "Cooperativa Agrícola de Produtores de Amêndoa de Trás os Montes e Alto Douro",
       "links": [
+        {
+          "kind": "activity",
+          "declarationId": 14845,
+          "ongoing": true,
+          "declaredRole": "Presidente Mesa Assembleia Geral",
+          "declaredStartDate": "2010-01-01T00:00:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "activity",
+          "declarationId": 14638,
+          "ongoing": true,
+          "declaredRole": "Presidente Mesa Assembleia Geral",
+          "declaredStartDate": "2010-01-01T00:00:00Z",
+          "declarationYear": 2026
+        },
         {
           "kind": "activity",
           "declarationId": 14036,
@@ -129,6 +196,22 @@
       "links": [
         {
           "kind": "activity",
+          "declarationId": 14845,
+          "ongoing": true,
+          "declaredRole": "Presidente Mesa Assembleia Geral",
+          "declaredStartDate": "2020-07-10T23:00:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "activity",
+          "declarationId": 14638,
+          "ongoing": true,
+          "declaredRole": "Presidente Mesa Assembleia Geral",
+          "declaredStartDate": "2020-07-10T23:00:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "activity",
           "declarationId": 14036,
           "ongoing": true,
           "declaredRole": "Presidente Mesa Assembleia Geral",
@@ -138,12 +221,36 @@
       ],
       "tier": "B",
       "exposure": null
+    },
+    {
+      "nif": "510330533",
+      "displayName": "Sa Meneses Agroturismo Lda",
+      "links": [
+        {
+          "kind": "shareholding",
+          "declarationId": 14845,
+          "ongoing": true,
+          "declaredSharePercent": 0.5,
+          "declaredSocialValueEUR": 200000,
+          "declarationYear": 2026
+        },
+        {
+          "kind": "shareholding",
+          "declarationId": 14844,
+          "ongoing": true,
+          "declaredSharePercent": 0.5,
+          "declaredSocialValueEUR": 200000,
+          "declarationYear": 2026
+        }
+      ],
+      "tier": "A",
+      "exposure": null
     }
   ],
   "selfContracting": null,
   "totals": {
-    "linkedCompanies": 3,
+    "linkedCompanies": 4,
     "companiesWithContracts": 2,
-    "totalExposureEUR": 30240
+    "totalExposureEUR": 35240
   }
 }

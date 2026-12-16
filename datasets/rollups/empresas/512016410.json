@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
   "nif": "512016410",
-  "canonicalName": "Associação Humanitária Bombeiros Voluntários Ilha Graciosa",
+  "canonicalName": "Associação Humanitária de Bombeiros Voluntários da Ilha Graciosa",
   "declaredNames": [
     "A.H.Bombeiros Voluntários da Ilha Graciosa"
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 2,
-    "supplierCount": 2,
-    "supplierTotalEUR": 92785.8,
+    "totalContracts": 4,
+    "supplierCount": 4,
+    "supplierTotalEUR": 10669305.8,
     "buyerCount": 0,
     "buyerTotalEUR": 0
   },
@@ -29,15 +29,15 @@
       ],
       "ongoing": true,
       "exposure": {
-        "contractCount": 2,
-        "totalValueEUR": 92785.8,
-        "ajusteDiretoCount": 1,
-        "ajusteDiretoValueEUR": 8500.8,
-        "distinctBuyers": 2,
+        "contractCount": 4,
+        "totalValueEUR": 10669305.8,
+        "ajusteDiretoCount": 2,
+        "ajusteDiretoValueEUR": 78320.8,
+        "distinctBuyers": 3,
         "firstYear": 2025,
         "lastYear": 2026,
-        "duringLinkCount": 2,
-        "duringLinkValueEUR": 92785.8
+        "duringLinkCount": 4,
+        "duringLinkValueEUR": 10669305.8
       }
     }
   ],
@@ -58,8 +58,8 @@
       {
         "year": 2026,
         "supplier": {
-          "count": 1,
-          "valueEUR": 84285
+          "count": 3,
+          "valueEUR": 10660805
         },
         "buyer": {
           "count": 0,
@@ -69,16 +69,29 @@
       }
     ],
     "byProcedureType": {
+      "Contratação excluída II": {
+        "count": 1,
+        "valueEUR": 10506700
+      },
       "Concurso público": {
         "count": 1,
         "valueEUR": 84285
       },
       "Ajuste Direto Regime Geral": {
-        "count": 1,
-        "valueEUR": 8500.8
+        "count": 2,
+        "valueEUR": 78320.8
       }
     },
     "supplierTop": [
+      {
+        "id": 15734810,
+        "date": "2026-07-01",
+        "procedureType": "Contratação excluída II",
+        "valueEUR": 10506700,
+        "otherPartyNif": "512087954",
+        "otherPartyName": "SATA - Gestão de Aeródromos, SA",
+        "object": "O Contrato a celebrar aplica-se à Prestação dos Serviços de Prevenção de Acidentes e Incidentes, Salvamento e Luta Contra Incêndios no Aeród"
+      },
       {
         "id": 12712489,
         "date": "2026-01-16",
@@ -88,6 +101,15 @@
         "otherPartyNif": "509871070",
         "otherPartyName": "Unidade de Saúde da Ilha Graciosa",
         "object": "Aquisição de Serviços de Transporte Terrestre de Doentes Não Urgentes na Ilha Graciosa para o ano de 2026"
+      },
+      {
+        "id": 16012797,
+        "date": "2026-11-18",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 69820,
+        "otherPartyNif": "509871070",
+        "otherPartyName": "Unidade de Saúde da Ilha Graciosa",
+        "object": "Aquisição de Serviços de Transporte Terrestre de Doentes Não Urgentes na Ilha Graciosa, para o ano de 2027, para a Unidade de Saúde da Ilha "
       },
       {
         "id": 11770722,
@@ -126,14 +148,20 @@
         0
       ]
     },
-    "distinctBuyers": 2,
+    "distinctBuyers": 3,
     "distinctSuppliers": 0,
     "topBuyers": [
       {
+        "nif": "512087954",
+        "name": "SATA - Gestão de Aeródromos, SA",
+        "count": 1,
+        "valueEUR": 10506700
+      },
+      {
         "nif": "509871070",
         "name": "Unidade de Saúde da Ilha Graciosa",
-        "count": 1,
-        "valueEUR": 84285
+        "count": 2,
+        "valueEUR": 154105
       },
       {
         "nif": "672001110",

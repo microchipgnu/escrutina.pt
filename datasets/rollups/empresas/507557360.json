@@ -8,14 +8,14 @@
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 35,
+    "totalContracts": 36,
     "supplierCount": 0,
     "supplierTotalEUR": 0,
-    "buyerCount": 35,
-    "buyerTotalEUR": 953552.5
+    "buyerCount": 36,
+    "buyerTotalEUR": 994302.5
   },
   "politicians": [
     {
@@ -156,6 +156,18 @@
           "valueEUR": 160738.64
         },
         "competitorCount": 0
+      },
+      {
+        "year": 2026,
+        "supplier": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "buyer": {
+          "count": 1,
+          "valueEUR": 40750
+        },
+        "competitorCount": 0
       }
     ],
     "byProcedureType": {},
@@ -196,6 +208,15 @@
         "otherPartyNif": "507567790",
         "otherPartyName": "EXECUTINTA, LDA",
         "object": "Requalificação e melhorias no Parque de Soutocico"
+      },
+      {
+        "id": 15845337,
+        "date": "2026-06-16",
+        "procedureType": "Consulta Prévia",
+        "valueEUR": 40750,
+        "otherPartyNif": "502513187",
+        "otherPartyName": "ACJP MAQUINAS AGRICOLAS E INDUSTRIAIS LDA",
+        "object": "Aquisição de um trator agrícola e equipamentos"
       },
       {
         "id": 11461655,
@@ -459,7 +480,7 @@
       "meanDiscountPct": null
     },
     "distinctBuyers": 0,
-    "distinctSuppliers": 15,
+    "distinctSuppliers": 16,
     "topBuyers": [],
     "topSuppliers": [
       {
@@ -517,10 +538,10 @@
         "valueEUR": 42823
       },
       {
-        "nif": "500434980",
-        "name": "Auto Ribeiro, Lda.",
+        "nif": "502513187",
+        "name": "ACJP MAQUINAS AGRICOLAS E INDUSTRIAIS LDA",
         "count": 1,
-        "valueEUR": 35600
+        "valueEUR": 40750
       }
     ]
   }

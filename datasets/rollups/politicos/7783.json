@@ -11,6 +11,15 @@
       "startDate": "2025-03-11T18:38:00.000Z",
       "endDate": null,
       "natureTypeLabel": "Substituição",
+      "year": 2026
+    },
+    {
+      "role": "Presidente",
+      "entity": "Autoridade Nacional de Segurança Rodoviária",
+      "board": "Presidente",
+      "startDate": "2025-03-11T18:38:00.000Z",
+      "endDate": null,
+      "natureTypeLabel": "Substituição",
       "year": 2025
     },
     {
@@ -23,15 +32,33 @@
       "year": 2025
     }
   ],
-  "declarationCount": 2,
-  "mostRecentDeclarationId": 7111,
+  "declarationCount": 3,
+  "mostRecentDeclarationId": 14543,
   "parliamentary": null,
   "companies": [
     {
       "nif": "600006662",
       "displayName": "Polícia de Segurança Pública",
-      "canonicalName": "Polícia de Segurança Pública",
+      "canonicalName": "Comando Distrital Psp de Beja",
       "links": [
+        {
+          "kind": "activity",
+          "declarationId": 14543,
+          "ongoing": false,
+          "declaredRole": "Inspetor Nacional da PSP",
+          "declaredStartDate": "2018-02-02T00:00:00Z",
+          "declaredEndDate": "2023-09-19T23:00:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "activity",
+          "declarationId": 14543,
+          "ongoing": false,
+          "declaredRole": "Professor auxiliar",
+          "declaredStartDate": "1997-08-31T23:00:00Z",
+          "declaredEndDate": "2024-02-29T00:00:00Z",
+          "declarationYear": 2026
+        },
         {
           "kind": "activity",
           "declarationId": 7111,
@@ -71,15 +98,15 @@
       ],
       "tier": "C",
       "exposure": {
-        "contractCount": 250,
-        "totalValueEUR": 13504586.28,
+        "contractCount": 283,
+        "totalValueEUR": 15136933.75,
         "ajusteDiretoCount": 63,
         "ajusteDiretoValueEUR": 1500069.97,
-        "distinctBuyers": 83,
+        "distinctBuyers": 91,
         "firstYear": 2012,
         "lastYear": 2026,
-        "duringLinkCount": 58,
-        "duringLinkValueEUR": 1846985.34,
+        "duringLinkCount": 59,
+        "duringLinkValueEUR": 1860894.64,
         "byYear": [
           [
             2012,
@@ -138,23 +165,23 @@
           ],
           [
             2023,
-            7,
-            128981.99
+            8,
+            142891.29
           ],
           [
             2024,
-            34,
-            2335398.02
+            40,
+            2435683.82
           ],
           [
             2025,
-            84,
-            5027007.68
+            87,
+            5273141.45
           ],
           [
             2026,
-            58,
-            4678192.19
+            81,
+            5950210.79
           ]
         ]
       }
@@ -164,6 +191,14 @@
       "displayName": "Universidade Aberta",
       "canonicalName": "Universidade Aberta",
       "links": [
+        {
+          "kind": "activity",
+          "declarationId": 14543,
+          "ongoing": true,
+          "declaredRole": "Docência",
+          "declaredStartDate": "2025-09-09T14:36:00Z",
+          "declarationYear": 2026
+        },
         {
           "kind": "activity",
           "declarationId": 7111,
@@ -235,6 +270,14 @@
       "links": [
         {
           "kind": "activity",
+          "declarationId": 14543,
+          "ongoing": true,
+          "declaredRole": "Professor auxiliar",
+          "declaredStartDate": "2025-09-02T14:32:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "activity",
           "declarationId": 7111,
           "ongoing": true,
           "declaredRole": "Professor auxiliar",
@@ -282,6 +325,6 @@
   "totals": {
     "linkedCompanies": 3,
     "companiesWithContracts": 3,
-    "totalExposureEUR": 13921588.78
+    "totalExposureEUR": 15553936.25
   }
 }

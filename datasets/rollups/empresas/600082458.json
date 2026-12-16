@@ -3,18 +3,19 @@
   "nif": "600082458",
   "canonicalName": "Gabinete de Planeamento, Políticas e Administração Geral",
   "declaredNames": [
-    "Gabinete de Planeamento, politicas e Admistração Geral"
+    "Gabinete de Planeamento, politicas e Admistração Geral",
+    "junta de freguesia da Ajuda"
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 488,
+    "totalContracts": 515,
     "supplierCount": 0,
     "supplierTotalEUR": 0,
-    "buyerCount": 488,
-    "buyerTotalEUR": 34467269.28
+    "buyerCount": 515,
+    "buyerTotalEUR": 35424702.69
   },
   "politicians": [
     {
@@ -26,6 +27,19 @@
       ],
       "roles": [
         "Técnico Superior"
+      ],
+      "ongoing": true,
+      "exposure": null
+    },
+    {
+      "holderId": 4902,
+      "name": "Hugo Alberto Cordeiro Lobo",
+      "tier": "C",
+      "kinds": [
+        "activity"
+      ],
+      "roles": [
+        "tesoureiro da junta de freguesia da Ajuda"
       ],
       "ongoing": true,
       "exposure": null
@@ -52,8 +66,8 @@
           "valueEUR": 0
         },
         "buyer": {
-          "count": 5,
-          "valueEUR": 1947477.87
+          "count": 4,
+          "valueEUR": 183476.97
         },
         "competitorCount": 0
       },
@@ -64,8 +78,8 @@
           "valueEUR": 0
         },
         "buyer": {
-          "count": 2,
-          "valueEUR": 106731.23
+          "count": 3,
+          "valueEUR": 943799.02
         },
         "competitorCount": 0
       },
@@ -88,8 +102,8 @@
           "valueEUR": 0
         },
         "buyer": {
-          "count": 32,
-          "valueEUR": 616762.48
+          "count": 33,
+          "valueEUR": 617240.98
         },
         "competitorCount": 0
       },
@@ -172,8 +186,8 @@
           "valueEUR": 0
         },
         "buyer": {
-          "count": 37,
-          "valueEUR": 1502717.76
+          "count": 35,
+          "valueEUR": 1400361.28
         },
         "competitorCount": 0
       },
@@ -196,8 +210,8 @@
           "valueEUR": 0
         },
         "buyer": {
-          "count": 33,
-          "valueEUR": 765749.13
+          "count": 34,
+          "valueEUR": 770889.13
         },
         "competitorCount": 0
       },
@@ -208,8 +222,8 @@
           "valueEUR": 0
         },
         "buyer": {
-          "count": 29,
-          "valueEUR": 1019750.03
+          "count": 49,
+          "valueEUR": 1813794.84
         },
         "competitorCount": 0
       }
@@ -227,15 +241,6 @@
         "object": "aquisição de serviços de limpeza das instalações"
       },
       {
-        "id": 954567,
-        "date": "2013-09-01",
-        "procedureType": "Ao abrigo de acordo-quadro (art.º 259.º)",
-        "valueEUR": 1764000.9,
-        "otherPartyNif": "502600268",
-        "otherPartyName": "MEO - Serviços de Comunicações e Multimédia, SA",
-        "object": "Aquisição de serviço móvel terrestre para as entidades vinculadas do ex-MAMAOT"
-      },
-      {
         "id": 1529031,
         "date": "2015-07-28",
         "procedureType": "Concurso público",
@@ -243,6 +248,15 @@
         "otherPartyNif": "504857312",
         "otherPartyName": "Novabase Business Solutions - S.A",
         "object": "Prestação de serviços de manutenção evolutiva e corretiva do sistema de informação do Programa de Desenvolvimento Rural do Continente 2014-2"
+      },
+      {
+        "id": 1046391,
+        "date": "2014-03-31",
+        "procedureType": "Ao abrigo de acordo-quadro (art.º 259.º)",
+        "valueEUR": 837067.79,
+        "otherPartyNif": "501058400",
+        "otherPartyName": "TUI Portugal - Agência de Viagens e Turismo, SA",
+        "object": "Aquisição de serviços de viagens e de alojamentos ao abrigo do Acordo Quadro n.º 17 – Viagens e Alojamentos – Lote 1 – Serviços de Viagens, "
       },
       {
         "id": 9695940,
@@ -271,6 +285,16 @@
         "otherPartyNif": "504839748",
         "otherPartyName": "SAMSIC PORTUGAL - Facility Services SA",
         "object": "Contratação centralizada de Serviços de Higiene e Limpeza, para as entidades do MA e MM, por um período de 30 meses."
+      },
+      {
+        "id": 15536214,
+        "date": "2026-08-26",
+        "procedureType": "Concurso público",
+        "valueEUR": 365500.88,
+        "discountPct": 0.93,
+        "otherPartyNif": "509418627",
+        "otherPartyName": "Fine Facility Services, Lda",
+        "object": "Aquisição serviços Higiene e Limpeza em todo o território nacional, máximo 33 meses, de 1/4/2026 a 31/12/2028, nas instalações dos organismo"
       },
       {
         "id": 15099485,
@@ -513,15 +537,6 @@
         "object": "Fornecimento de eletricidade em regime de mercado livre para Portugal Continental"
       },
       {
-        "id": 10921174,
-        "date": "2023-12-21",
-        "procedureType": "Ao abrigo de acordo-quadro (art.º 259.º)",
-        "valueEUR": 97560.98,
-        "otherPartyNif": "980245974",
-        "otherPartyName": "Endesa Energia, S.A. Sucursal Portugal",
-        "object": "Fornecimento de eletricidade em regime de mercado livre para Portugal Continental"
-      },
-      {
         "id": 775729,
         "date": "2013-05-06",
         "procedureType": "Concurso público",
@@ -693,8 +708,8 @@
       "valueEUR": 0
     },
     "buyerNotShown": {
-      "count": 376,
-      "valueEUR": 6076797.9
+      "count": 396,
+      "valueEUR": 6506164.83
     },
     "amendments": {
       "amendedContractCount": 0,
@@ -705,7 +720,7 @@
       "meanDiscountPct": null
     },
     "distinctBuyers": 0,
-    "distinctSuppliers": 209,
+    "distinctSuppliers": 217,
     "topBuyers": [],
     "topSuppliers": [
       {
@@ -715,12 +730,6 @@
         "valueEUR": 5016152.48
       },
       {
-        "nif": "502600268",
-        "name": "TMN-TELECOMUNICAÇÕES MOVEIS NACIONAIS, SA",
-        "count": 2,
-        "valueEUR": 1775954.68
-      },
-      {
         "nif": "504857312",
         "name": "Novabase Business Solutions - S.A",
         "count": 1,
@@ -728,21 +737,27 @@
       },
       {
         "nif": "500243719",
-        "name": "SECURITAS SERVIÇOS E TECNOLOGIA DE SEGURANÇA SA",
+        "name": "Securitas SA",
         "count": 10,
         "valueEUR": 942312.44
       },
       {
         "nif": "500697370",
         "name": "Petrogal, S.A.",
-        "count": 7,
-        "valueEUR": 844064.37
+        "count": 8,
+        "valueEUR": 880064.37
       },
       {
-        "nif": "980245974",
-        "name": "Endesa Energia, SA - Sucursal Portugal",
+        "nif": "501058400",
+        "name": "TUI Portugal - Agência de Viagens e Turismo, SA",
+        "count": 1,
+        "valueEUR": 837067.79
+      },
+      {
+        "nif": "509418627",
+        "name": "Fine Facility Services, Lda",
         "count": 5,
-        "valueEUR": 608331.49
+        "valueEUR": 611358.92
       },
       {
         "nif": "508170710",
@@ -757,16 +772,16 @@
         "valueEUR": 548046.95
       },
       {
+        "nif": "980245974",
+        "name": "Endesa Energia, SA - Sucursal Portugal",
+        "count": 4,
+        "valueEUR": 510770.51
+      },
+      {
         "nif": "503990159",
         "name": "Monumenta - Reabilitação de Edificios e Conservação do Patrimonio Lda",
         "count": 3,
         "valueEUR": 507552.84
-      },
-      {
-        "nif": "502113332",
-        "name": "Euroteste - Marketing e Opinião, S.A.",
-        "count": 2,
-        "valueEUR": 379740
       }
     ]
   }

@@ -7,14 +7,14 @@
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 2,
+    "totalContracts": 3,
     "supplierCount": 0,
     "supplierTotalEUR": 0,
-    "buyerCount": 2,
-    "buyerTotalEUR": 60482.03
+    "buyerCount": 3,
+    "buyerTotalEUR": 112962.03
   },
   "politicians": [
     {
@@ -56,11 +56,32 @@
           "valueEUR": 32261.63
         },
         "competitorCount": 0
+      },
+      {
+        "year": 2026,
+        "supplier": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "buyer": {
+          "count": 1,
+          "valueEUR": 52480
+        },
+        "competitorCount": 0
       }
     ],
     "byProcedureType": {},
     "supplierTop": [],
     "buyerTop": [
+      {
+        "id": 15960835,
+        "date": "2026-10-14",
+        "procedureType": "Consulta Prévia",
+        "valueEUR": 52480,
+        "otherPartyNif": "503766526",
+        "otherPartyName": "Megastock",
+        "object": "CP1_AEPJS_2026_Aquisição de Computadores"
+      },
       {
         "id": 1434776,
         "date": "2014-12-29",
@@ -98,7 +119,7 @@
       "meanDiscountPct": null
     },
     "distinctBuyers": 0,
-    "distinctSuppliers": 1,
+    "distinctSuppliers": 2,
     "topBuyers": [],
     "topSuppliers": [
       {
@@ -106,6 +127,12 @@
         "name": "Lacogal-Produtos alimentares",
         "count": 2,
         "valueEUR": 60482.03
+      },
+      {
+        "nif": "503766526",
+        "name": "Megastock",
+        "count": 1,
+        "valueEUR": 52480
       }
     ]
   }

@@ -8,14 +8,14 @@
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 27,
+    "totalContracts": 29,
     "supplierCount": 7,
     "supplierTotalEUR": 243607.63,
-    "buyerCount": 20,
-    "buyerTotalEUR": 2828193.9
+    "buyerCount": 22,
+    "buyerTotalEUR": 3481024.35
   },
   "politicians": [
     {
@@ -182,8 +182,8 @@
           "valueEUR": 0
         },
         "buyer": {
-          "count": 2,
-          "valueEUR": 404669.95
+          "count": 3,
+          "valueEUR": 690962.45
         },
         "competitorCount": 0
       }
@@ -269,6 +269,16 @@
         "otherPartyNif": "504043811",
         "otherPartyName": "Construtora Santovaiense - Construção Civil e Obras Publicas, Lda",
         "object": "Alteração e Ampliação de Antiga Escola para Centro de Dia"
+      },
+      {
+        "id": 15840823,
+        "date": "2026-08-28",
+        "procedureType": "Concurso público",
+        "valueEUR": 286292.5,
+        "discountPct": 0.0387,
+        "otherPartyNif": "501241582",
+        "otherPartyName": "FONSECA E FONSECA.LDA",
+        "object": "Casa do Brasileiro - Lar Residencial"
       },
       {
         "id": 10321741,
@@ -450,7 +460,7 @@
       "meanDiscountPct": null
     },
     "distinctBuyers": 3,
-    "distinctSuppliers": 12,
+    "distinctSuppliers": 13,
     "topBuyers": [
       {
         "nif": "506852318",
@@ -477,6 +487,12 @@
         "name": "Construtora Santovaiense - Construção Civil e Obras Publicas, Lda",
         "count": 3,
         "valueEUR": 416958.95
+      },
+      {
+        "nif": "501241582",
+        "name": "FONSECA E FONSECA.LDA",
+        "count": 1,
+        "valueEUR": 286292.5
       },
       {
         "nif": "502737948",
@@ -525,12 +541,6 @@
         "name": "GRUPO VITALINO LDA",
         "count": 1,
         "valueEUR": 24425.56
-      },
-      {
-        "nif": "504737597",
-        "name": "SEIXAS & MARIA, LDA",
-        "count": 1,
-        "valueEUR": 14967.19
       }
     ]
   }

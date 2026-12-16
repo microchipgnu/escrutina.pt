@@ -7,14 +7,14 @@
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 13,
-    "supplierCount": 4,
-    "supplierTotalEUR": 145730.87,
-    "buyerCount": 9,
-    "buyerTotalEUR": 6927827.89
+    "totalContracts": 21,
+    "supplierCount": 5,
+    "supplierTotalEUR": 397580.87,
+    "buyerCount": 16,
+    "buyerTotalEUR": 8100863.88
   },
   "politicians": [
     {
@@ -29,15 +29,15 @@
       ],
       "ongoing": true,
       "exposure": {
-        "contractCount": 4,
-        "totalValueEUR": 145730.87,
+        "contractCount": 5,
+        "totalValueEUR": 397580.87,
         "ajusteDiretoCount": 4,
         "ajusteDiretoValueEUR": 145730.87,
-        "distinctBuyers": 3,
+        "distinctBuyers": 4,
         "firstYear": 2018,
-        "lastYear": 2025,
-        "duringLinkCount": 4,
-        "duringLinkValueEUR": 145730.87
+        "lastYear": 2026,
+        "duringLinkCount": 5,
+        "duringLinkValueEUR": 397580.87
       }
     },
     {
@@ -52,15 +52,15 @@
       ],
       "ongoing": true,
       "exposure": {
-        "contractCount": 4,
-        "totalValueEUR": 145730.87,
+        "contractCount": 5,
+        "totalValueEUR": 397580.87,
         "ajusteDiretoCount": 4,
         "ajusteDiretoValueEUR": 145730.87,
-        "distinctBuyers": 3,
+        "distinctBuyers": 4,
         "firstYear": 2018,
-        "lastYear": 2025,
-        "duringLinkCount": 4,
-        "duringLinkValueEUR": 145730.87
+        "lastYear": 2026,
+        "duringLinkCount": 5,
+        "duringLinkValueEUR": 397580.87
       }
     }
   ],
@@ -109,8 +109,8 @@
           "valueEUR": 0
         },
         "buyer": {
-          "count": 1,
-          "valueEUR": 2479983.58
+          "count": 2,
+          "valueEUR": 2514183.58
         },
         "competitorCount": 0
       },
@@ -129,17 +129,21 @@
       {
         "year": 2026,
         "supplier": {
-          "count": 0,
-          "valueEUR": 0
+          "count": 1,
+          "valueEUR": 251850
         },
         "buyer": {
-          "count": 3,
-          "valueEUR": 413049.16
+          "count": 8,
+          "valueEUR": 1500135.44
         },
         "competitorCount": 0
       }
     ],
     "byProcedureType": {
+      "Contratação excluída II": {
+        "count": 1,
+        "valueEUR": 251850
+      },
       "Ajuste Direto Regime Geral": {
         "count": 4,
         "valueEUR": 145730.87
@@ -147,12 +151,21 @@
     },
     "supplierTop": [
       {
+        "id": 15845350,
+        "date": "2026-09-17",
+        "procedureType": "Contratação excluída II",
+        "valueEUR": 251850,
+        "otherPartyNif": "508093937",
+        "otherPartyName": "Unidade Local de Saúde do Médio Ave, EPE",
+        "object": "Serviços de internamento a utentes internados na ULSMAve por motivos sociais"
+      },
+      {
         "id": 9092000,
         "date": "2022-03-11",
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 105330.87,
         "otherPartyNif": "506361381",
-        "otherPartyName": "Hospital de Santa Maria Maior, E. P. E.",
+        "otherPartyName": "Unidade Local de Saúde de Barcelos\\/Esposende, EPE",
         "object": "Renda do HSMM,E.P.E"
       },
       {
@@ -161,7 +174,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 19000,
         "otherPartyNif": "503494933",
-        "otherPartyName": "Instituto Politécnico do Cávado e do Ave",
+        "otherPartyName": "Universidade Politécnica do Cávado e do Ave",
         "object": "Aquisição de serviços de apoio para desenvolvimento de ensaios de validação clínica em centro de reabilitação no âmbito do projeto Health fr"
       },
       {
@@ -170,7 +183,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 13000,
         "otherPartyNif": "503494933",
-        "otherPartyName": "Instituto Politécnico do Cávado e do Ave",
+        "otherPartyName": "Universidade Politécnica do Cávado e do Ave",
         "object": "Aquisição de serviços de apoio a ensaios em lar de idosos e centro de dia para idosos no âmbito do projeto ICT4SILVER"
       },
       {
@@ -179,7 +192,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 8400,
         "otherPartyNif": "501442600",
-        "otherPartyName": "Instituto do Emprego e da Formação Profissional, I. P.",
+        "otherPartyName": "Centro de Formação e Reabilitação Profissional de Alcoitão",
         "object": "PR2025328/262 - Instalações para formação profissional e serviços conexos ao desenvolvimento de formação na localidade de Barcelos"
       }
     ],
@@ -189,6 +202,7 @@
         "date": "2023-02-10",
         "procedureType": "Concurso público",
         "valueEUR": 3588528.27,
+        "valueAmendedEUR": 3588528.27,
         "discountPct": -0.1774,
         "otherPartyNif": "502701110",
         "otherPartyName": "NVE Engenharias, S.A.",
@@ -199,10 +213,20 @@
         "date": "2024-07-30",
         "procedureType": "Concurso público",
         "valueEUR": 2479983.58,
+        "valueAmendedEUR": 2479983.58,
         "discountPct": 0.1112,
-        "otherPartyNif": "501129740",
-        "otherPartyName": "FLOSEL - INSTALAÇÕES ELÉCTICAS E HIDRÁULICAS, LDA.",
+        "otherPartyNif": "514492988",
+        "otherPartyName": "MWT - Metalworking Technologies, Lda.",
         "object": "Processo n.º E00002/24/CP/SCMB - Empreitada de obras de reconstrução, alteração e ampliação da Casa de Santa Maria."
+      },
+      {
+        "id": 15544430,
+        "date": "2026-08-27",
+        "procedureType": "Consulta Prévia Simplificada",
+        "valueEUR": 734421.55,
+        "otherPartyNif": "504108948",
+        "otherPartyName": "Longras & Miranda - Sociedade de Construções, Lda",
+        "object": "Empreitada de Requalificação dos espaços interiores e exteriores da Unidade de Cuidados Continuados Integrados (UCCI) da Santa Casa da Miser"
       },
       {
         "id": 13302575,
@@ -223,6 +247,15 @@
         "object": "Processo n.º E00003/25.SCMB - Remodelação e ampliação do Centro Infantil de Barcelos (CIB) - Lote 1, Remodelação e ampliação do Infantário R"
       },
       {
+        "id": 15550372,
+        "date": "2026-08-28",
+        "procedureType": "Consulta Prévia Simplificada",
+        "valueEUR": 132177.73,
+        "otherPartyNif": "508560152",
+        "otherPartyName": "BRAMÉDICA FISIO - PRODUTOS DE SAÚDE, LDA.",
+        "object": "Aquisição de Equipamento Médico e Mobiliário Diverso destinados à Unidade de Cuidados Continuados Integrados (UCCI) da Santa Casa da Miseric"
+      },
+      {
         "id": 11898421,
         "date": "2025-10-28",
         "procedureType": "Consulta Prévia Simplificada",
@@ -241,6 +274,24 @@
         "object": "Empreitada de Remodelação da Unidade de Cuidados Continuados Integrados de Santo António com vista à criação de uma Unidade de Convalescença"
       },
       {
+        "id": 15442332,
+        "date": "2026-08-03",
+        "procedureType": "Consulta Prévia Simplificada",
+        "valueEUR": 84900,
+        "otherPartyNif": "507714580",
+        "otherPartyName": "Huild – Building Solutions, Lda",
+        "object": "Aquisição de Serviços de Assessoria Jurídica à Contratação Pública, Gestão de Obra, Fiscalização e Coordenação de Segurança em Obra, para a "
+      },
+      {
+        "id": 15550361,
+        "date": "2026-08-28",
+        "procedureType": "Consulta Prévia",
+        "valueEUR": 74750,
+        "otherPartyNif": "510990312",
+        "otherPartyName": "Bitpro Sistemas Informção, Lda",
+        "object": "Aquisição de Equipamentos Informáticos para a UCCI de Santo António da Santa Casa da Misericórdia de Barcelos"
+      },
+      {
         "id": 9797496,
         "date": "2023-02-10",
         "procedureType": "Consulta Prévia",
@@ -250,6 +301,15 @@
         "object": "Aquisição de serviços de fiscalização de segurança para empreitada de Alteração do Centro Social de Silveiros da Santa Casa da Misericórdia"
       },
       {
+        "id": 15558867,
+        "date": "2026-08-31",
+        "procedureType": "Consulta Prévia Simplificada",
+        "valueEUR": 60837,
+        "otherPartyNif": "508560152",
+        "otherPartyName": "BRAMÉDICA FISIO - PRODUTOS DE SAÚDE, LDA.",
+        "object": "Aquisição de Equipamentos Móveis para a Unidade de Convalescença da UCCI de Santo António da Santa Casa da Misericórdia de Barcelos"
+      },
+      {
         "id": 15354395,
         "date": "2026-07-17",
         "procedureType": "Consulta Prévia",
@@ -257,6 +317,15 @@
         "otherPartyNif": "500268460",
         "otherPartyName": "SOCIEDADE DE REPRESENTAÇÕES ETHOS, LDA",
         "object": "Aquisição de um veículo 100% elétrico, ligeiro de passageiros com 9 lugares e adaptação para o transporte de pessoas com mobilidade condicio"
+      },
+      {
+        "id": 15517396,
+        "date": "2024-11-22",
+        "procedureType": "Consulta Prévia",
+        "valueEUR": 34200,
+        "otherPartyNif": "516755161",
+        "otherPartyName": "BARCELHAUSER PORTUGAL, LDA.",
+        "object": "AQUISIÇÃO DE SERVIÇOS DE FISCALIZAÇÃO E COORDENAÇÃO DE SEGURANÇA PARA A EMPREITADA DE RECONSTRUÇÃO, ALTERAÇÃO E AMPLIAÇÃO DA CASA DE SANTA M"
       },
       {
         "id": 11485510,
@@ -294,24 +363,30 @@
       "withAnuncioCount": 0,
       "meanDiscountPct": null
     },
-    "distinctBuyers": 3,
-    "distinctSuppliers": 9,
+    "distinctBuyers": 4,
+    "distinctSuppliers": 13,
     "topBuyers": [
       {
+        "nif": "508093937",
+        "name": "Unidade Local de Saúde do Médio Ave, EPE",
+        "count": 1,
+        "valueEUR": 251850
+      },
+      {
         "nif": "506361381",
-        "name": "Hospital de Santa Maria Maior, E. P. E.",
+        "name": "Unidade Local de Saúde de Barcelos\\/Esposende, EPE",
         "count": 1,
         "valueEUR": 105330.87
       },
       {
         "nif": "503494933",
-        "name": "Instituto Politécnico do Cávado e do Ave",
+        "name": "Universidade Politécnica do Cávado e do Ave",
         "count": 2,
         "valueEUR": 32000
       },
       {
         "nif": "501442600",
-        "name": "Instituto do Emprego e da Formação Profissional, I. P.",
+        "name": "Centro de Formação e Reabilitação Profissional de Alcoitão",
         "count": 1,
         "valueEUR": 8400
       }
@@ -336,16 +411,34 @@
         "valueEUR": 2479983.58
       },
       {
+        "nif": "504108948",
+        "name": "Longras & Miranda - Sociedade de Construções, Lda",
+        "count": 2,
+        "valueEUR": 842050.55
+      },
+      {
         "nif": "501369546",
         "name": "Francisco Ribeiro Braga & Ca. Lda.",
         "count": 2,
         "valueEUR": 356879.46
       },
       {
-        "nif": "504108948",
-        "name": "Longras & Miranda - Sociedade de Construções, Lda",
+        "nif": "508560152",
+        "name": "BRAMÉDICA FISIO - PRODUTOS DE SAÚDE, LDA.",
+        "count": 2,
+        "valueEUR": 193014.73
+      },
+      {
+        "nif": "507714580",
+        "name": "Huild – Building Solutions, Lda",
         "count": 1,
-        "valueEUR": 107629
+        "valueEUR": 84900
+      },
+      {
+        "nif": "510990312",
+        "name": "Bitpro Sistemas Informção, Lda",
+        "count": 1,
+        "valueEUR": 74750
       },
       {
         "nif": "502422351",
@@ -358,18 +451,6 @@
         "name": "SOCIEDADE DE REPRESENTAÇÕES ETHOS, LDA",
         "count": 1,
         "valueEUR": 51749.71
-      },
-      {
-        "nif": "503048852",
-        "name": "Carclasse - Comércio de Automóveis, S.a.",
-        "count": 1,
-        "valueEUR": 33500
-      },
-      {
-        "nif": "500635609",
-        "name": "Cardan Representações Automóveis, SA",
-        "count": 1,
-        "valueEUR": 33237.13
       }
     ]
   }

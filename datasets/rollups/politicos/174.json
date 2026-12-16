@@ -10,6 +10,15 @@
       "board": "Secretariado Nacional",
       "startDate": "2021-06-05T13:49:00.000Z",
       "endDate": null,
+      "natureTypeLabel": "Substituição",
+      "year": 2026
+    },
+    {
+      "role": "Secretário Nacional",
+      "entity": "Partido Socialista",
+      "board": "Secretariado Nacional",
+      "startDate": "2021-06-05T13:49:00.000Z",
+      "endDate": null,
       "natureTypeLabel": "Inicial",
       "year": 2025
     },
@@ -23,8 +32,8 @@
       "year": 2024
     }
   ],
-  "declarationCount": 2,
-  "mostRecentDeclarationId": 7769,
+  "declarationCount": 3,
+  "mostRecentDeclarationId": 14477,
   "parliamentary": null,
   "companies": [
     {
@@ -32,6 +41,15 @@
       "displayName": "Assembleia Municipal de Lisboa",
       "canonicalName": "Município de Lisboa",
       "links": [
+        {
+          "kind": "support",
+          "declarationId": 14477,
+          "ongoing": false,
+          "declaredRole": "Senhas de Presença",
+          "declaredStartDate": "2021-09-26T14:28:00Z",
+          "declaredEndDate": "2024-04-30T14:28:00Z",
+          "declarationYear": 2026
+        },
         {
           "kind": "support",
           "declarationId": 7769,
@@ -53,11 +71,11 @@
       ],
       "tier": "C",
       "exposure": {
-        "contractCount": 76,
-        "totalValueEUR": 3360896.41,
+        "contractCount": 80,
+        "totalValueEUR": 3511694.56,
         "ajusteDiretoCount": 39,
         "ajusteDiretoValueEUR": 770521.32,
-        "distinctBuyers": 37,
+        "distinctBuyers": 40,
         "firstYear": 2012,
         "lastYear": 2026,
         "duringLinkCount": 15,
@@ -125,13 +143,112 @@
           ],
           [
             2025,
-            15,
-            240145.71
+            16,
+            292545.71
           ],
           [
             2026,
-            14,
-            2018668.2
+            17,
+            2117066.35
+          ]
+        ]
+      }
+    },
+    {
+      "nif": "503604577",
+      "displayName": "GCI Media Group",
+      "canonicalName": "MC - Media Consulting Consultores de Imagem e Comunicação, S.A.,",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 14477,
+          "ongoing": true,
+          "declaredRole": "Diretor geral",
+          "declaredStartDate": "2024-05-01T21:30:00Z",
+          "declarationYear": 2026
+        }
+      ],
+      "tier": "B",
+      "exposure": {
+        "contractCount": 28,
+        "totalValueEUR": 1277846.94,
+        "ajusteDiretoCount": 16,
+        "ajusteDiretoValueEUR": 473501.94,
+        "distinctBuyers": 17,
+        "firstYear": 2012,
+        "lastYear": 2026,
+        "duringLinkCount": 7,
+        "duringLinkValueEUR": 490805,
+        "byYear": [
+          [
+            2012,
+            1,
+            19990
+          ],
+          [
+            2013,
+            1,
+            9934.03
+          ],
+          [
+            2014,
+            1,
+            60500
+          ],
+          [
+            2015,
+            2,
+            125565.83
+          ],
+          [
+            2016,
+            1,
+            21600
+          ],
+          [
+            2017,
+            3,
+            66716.61
+          ],
+          [
+            2018,
+            2,
+            34210
+          ],
+          [
+            2020,
+            4,
+            174495.47
+          ],
+          [
+            2021,
+            1,
+            72000
+          ],
+          [
+            2022,
+            3,
+            130780
+          ],
+          [
+            2023,
+            2,
+            71250
+          ],
+          [
+            2024,
+            1,
+            14400
+          ],
+          [
+            2025,
+            3,
+            118025
+          ],
+          [
+            2026,
+            3,
+            358380
           ]
         ]
       }
@@ -141,6 +258,15 @@
       "displayName": "Junta de Freguesia de Campo de Ourique",
       "canonicalName": "Freguesia de Campo de Ourique",
       "links": [
+        {
+          "kind": "activity",
+          "declarationId": 14477,
+          "ongoing": false,
+          "declaredRole": "Presidente",
+          "declaredStartDate": "2021-09-26T14:21:00Z",
+          "declaredEndDate": "2024-04-30T14:21:00Z",
+          "declarationYear": 2026
+        },
         {
           "kind": "activity",
           "declarationId": 7769,
@@ -169,6 +295,15 @@
       "links": [
         {
           "kind": "activity",
+          "declarationId": 14477,
+          "ongoing": false,
+          "declaredRole": "Gerente",
+          "declaredStartDate": "2023-10-04T14:55:00Z",
+          "declaredEndDate": "2023-12-04T15:55:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "activity",
           "declarationId": 7769,
           "ongoing": false,
           "declaredRole": "Gerente",
@@ -188,12 +323,28 @@
       ],
       "tier": "B",
       "exposure": null
+    },
+    {
+      "nif": "518714446",
+      "displayName": "Motim das Formigas, lda",
+      "links": [
+        {
+          "kind": "shareholding",
+          "declarationId": 14477,
+          "ongoing": true,
+          "declaredSharePercent": 0.7,
+          "declaredSocialValueEUR": 50000,
+          "declarationYear": 2026
+        }
+      ],
+      "tier": "A",
+      "exposure": null
     }
   ],
   "selfContracting": null,
   "totals": {
-    "linkedCompanies": 3,
-    "companiesWithContracts": 1,
-    "totalExposureEUR": 3360896.41
+    "linkedCompanies": 5,
+    "companiesWithContracts": 2,
+    "totalExposureEUR": 4789541.5
   }
 }

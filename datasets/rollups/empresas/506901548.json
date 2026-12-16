@@ -7,14 +7,14 @@
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 6,
+    "totalContracts": 8,
     "supplierCount": 0,
     "supplierTotalEUR": 0,
-    "buyerCount": 6,
-    "buyerTotalEUR": 119050.69
+    "buyerCount": 8,
+    "buyerTotalEUR": 139050.69
   },
   "politicians": [
     {
@@ -88,8 +88,8 @@
           "valueEUR": 0
         },
         "buyer": {
-          "count": 1,
-          "valueEUR": 8400
+          "count": 3,
+          "valueEUR": 28400
         },
         "competitorCount": 0
       }
@@ -121,8 +121,17 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 15000,
         "otherPartyNif": "503172740",
-        "otherPartyName": "Quinta Dona Adelaide/ Testamento-Salão de Festas, Sa.",
+        "otherPartyName": "Quinta Dona Adelaide\\/ Testamento-Salão de Festas, Sa.",
         "object": "Ajuste direto para aquisição de serviço de restauração"
+      },
+      {
+        "id": 15597816,
+        "date": "2026-08-26",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 15000,
+        "otherPartyNif": "507245261",
+        "otherPartyName": "Empreendimentos Hoteleiros Quinta do Carvalho LDA",
+        "object": "Aquisição de serviços e fornecimento de refeições e animação Convívio Sénior"
       },
       {
         "id": 11717922,
@@ -148,6 +157,15 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 8400,
         "object": "Serviço de Assessoria jurídica"
+      },
+      {
+        "id": 15598811,
+        "date": "2026-08-26",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 5000,
+        "otherPartyNif": "500151571",
+        "otherPartyName": "Joaquim da Costa Ferreira & Filhos LDA",
+        "object": "Aquisição de serviços de transporte coletivo de passageiros"
       }
     ],
     "competitorTop": [],
@@ -168,7 +186,7 @@
       "meanDiscountPct": null
     },
     "distinctBuyers": 0,
-    "distinctSuppliers": 3,
+    "distinctSuppliers": 4,
     "topBuyers": [],
     "topSuppliers": [
       {
@@ -180,14 +198,20 @@
       {
         "nif": "507245261",
         "name": "EMPREENDIMENTOS HOTELEIROS QUINTA DO CARVALHO, LDA",
-        "count": 2,
-        "valueEUR": 25231.09
+        "count": 3,
+        "valueEUR": 40231.09
       },
       {
         "nif": "503172740",
-        "name": "Quinta Dona Adelaide/ Testamento-Salão de Festas, Sa.",
+        "name": "Quinta Dona Adelaide\\/ Testamento-Salão de Festas, Sa.",
         "count": 1,
         "valueEUR": 15000
+      },
+      {
+        "nif": "500151571",
+        "name": "Joaquim da Costa Ferreira & Filhos LDA",
+        "count": 1,
+        "valueEUR": 5000
       }
     ]
   }

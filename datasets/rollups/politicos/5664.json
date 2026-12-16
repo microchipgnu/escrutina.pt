@@ -5,6 +5,15 @@
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-5664/declaracoes",
   "offices": [
     {
+      "role": "Presidente",
+      "entity": "Imprensa Nacional-Casa da Moeda, S.A.",
+      "board": "Conselho de Administração",
+      "startDate": "2026-06-01T17:01:00.000Z",
+      "endDate": null,
+      "natureTypeLabel": "Inicial",
+      "year": 2026
+    },
+    {
       "role": "Secretário de Estado dos Negócios Estrangeiros e Cooperação",
       "entity": "Governo",
       "board": "Governo da República",
@@ -32,8 +41,8 @@
       "year": 2024
     }
   ],
-  "declarationCount": 3,
-  "mostRecentDeclarationId": 6907,
+  "declarationCount": 4,
+  "mostRecentDeclarationId": 14386,
   "parliamentary": null,
   "companies": [
     {
@@ -41,6 +50,23 @@
       "displayName": "Universidade Católica Portuguesa",
       "canonicalName": "Universidade Católica Portuguesa",
       "links": [
+        {
+          "kind": "activity",
+          "declarationId": 14386,
+          "ongoing": true,
+          "declaredRole": "Professor Auxiliar",
+          "declaredStartDate": "2025-06-06T16:16:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "other_activity",
+          "declarationId": 14386,
+          "ongoing": false,
+          "declaredRole": "Docência",
+          "declaredStartDate": "2009-08-31T23:00:00Z",
+          "declaredEndDate": "2022-02-28T00:00:00Z",
+          "declarationYear": 2026
+        },
         {
           "kind": "activity",
           "declarationId": 6907,
@@ -89,15 +115,15 @@
       ],
       "tier": "C",
       "exposure": {
-        "contractCount": 351,
-        "totalValueEUR": 12523095.93,
-        "ajusteDiretoCount": 271,
-        "ajusteDiretoValueEUR": 7451774.15,
-        "distinctBuyers": 159,
+        "contractCount": 364,
+        "totalValueEUR": 12735136.98,
+        "ajusteDiretoCount": 278,
+        "ajusteDiretoValueEUR": 7526445.49,
+        "distinctBuyers": 164,
         "firstYear": 2012,
         "lastYear": 2026,
-        "duringLinkCount": 257,
-        "duringLinkValueEUR": 8486158.45,
+        "duringLinkCount": 305,
+        "duringLinkValueEUR": 9512067.27,
         "byYear": [
           [
             2012,
@@ -167,12 +193,12 @@
           [
             2025,
             35,
-            879527.67
+            882239.05
           ],
           [
             2026,
-            16,
-            433966.12
+            29,
+            643295.79
           ]
         ]
       }
@@ -262,6 +288,15 @@
       "links": [
         {
           "kind": "activity",
+          "declarationId": 14386,
+          "ongoing": false,
+          "declaredRole": "Consultor",
+          "declaredStartDate": "2025-07-01T16:05:00Z",
+          "declaredEndDate": "2026-03-08T18:49:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "activity",
           "declarationId": 6907,
           "ongoing": false,
           "declaredRole": "Consultor",
@@ -298,12 +333,30 @@
           ]
         ]
       }
+    },
+    {
+      "nif": "600014576",
+      "displayName": "Ministério dos Negócios Estrangeiros",
+      "canonicalName": "Secretaria-Geral do Ministério dos Negócios Estrangeiros",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 14386,
+          "ongoing": false,
+          "declaredRole": "Secretário de Estado dos Negócios Estrangeiros e Cooperação",
+          "declaredStartDate": "2024-04-05T17:57:00Z",
+          "declaredEndDate": "2025-06-05T17:58:00Z",
+          "declarationYear": 2026
+        }
+      ],
+      "tier": "C",
+      "exposure": null
     }
   ],
   "selfContracting": null,
   "totals": {
-    "linkedCompanies": 3,
+    "linkedCompanies": 4,
     "companiesWithContracts": 3,
-    "totalExposureEUR": 12560006.22
+    "totalExposureEUR": 12772047.27
   }
 }

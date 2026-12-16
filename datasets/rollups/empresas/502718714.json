@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "nif": "502718714",
-  "canonicalName": "IPAI - Instituto Português de Auditoria Interna",
+  "canonicalName": "Instituto Português de Auditoria Interna",
   "declaredNames": [
     "IPAI-INSTITUTO PORTUGUES DE AUDITORIA INTERNA"
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
     "totalContracts": 9,
@@ -102,6 +102,18 @@
           "valueEUR": 0
         },
         "competitorCount": 0
+      },
+      {
+        "year": 2026,
+        "supplier": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 4
       }
     ],
     "byProcedureType": {
@@ -121,7 +133,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 33600,
         "otherPartyNif": "515545180",
-        "otherPartyName": "Hospital de Braga, E. P. E.",
+        "otherPartyName": "Unidade Local Saúde de Braga, E.P.E.",
         "object": "Aquisição de Albumina humana 20€ (g)l"
       },
       {
@@ -130,7 +142,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 16400,
         "otherPartyNif": "503933813",
-        "otherPartyName": "Infraestruturas de Portugal, S. A.",
+        "otherPartyName": "Infraestruturas de Portugal",
         "object": "Avaliação Externa de Qualidade"
       },
       {
@@ -157,7 +169,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 6000,
         "otherPartyNif": "600084779",
-        "otherPartyName": "Autoridade Tributária e Aduaneira",
+        "otherPartyName": "AUTORIDADE TRIBUTARIA ADUANEIRA",
         "object": "Aquisição de serviços de formação \"Relatórios de Auditoria\""
       },
       {
@@ -166,7 +178,7 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 5440,
         "otherPartyNif": "600012662",
-        "otherPartyName": "Ministério da Defesa Nacional - Marinha",
+        "otherPartyName": "Superintendência do Material - Direção de Infraestruturas",
         "object": "3024002514/Formação em ALQ19 - Curso Prático Intensivo de Auditoria Interna"
       },
       {
@@ -175,7 +187,7 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 920,
         "otherPartyNif": "505305500",
-        "otherPartyName": "Instituto da Segurança Social, I. P.",
+        "otherPartyName": "Instituto da Segurança Social, IP",
         "object": "NPD 2225001695 - Formação \"Os novos standards globais de auditoria interna (GIAS)\""
       },
       {
@@ -184,7 +196,7 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 700,
         "otherPartyNif": "508195446",
-        "otherPartyName": "Instituto da Mobilidade e dos Transportes, I. P.",
+        "otherPartyName": "Instituto da Mobilidade e dos Transportes",
         "object": "Curso Intensivo de Iniciação à Auditoria Interna"
       },
       {
@@ -193,12 +205,49 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 600,
         "otherPartyNif": "509822932",
-        "otherPartyName": "Unidade Local de Saúde da Região de Leiria, E. P. E.",
+        "otherPartyName": "Unidade Local de Saúde da Região de Leiria, EPE",
         "object": "J0/1231/2024 - PREPARAÇÃO PARA C.I.A. -FORMAÇÃO-PARTE 1"
       }
     ],
     "buyerTop": [],
-    "competitorTop": [],
+    "competitorTop": [
+      {
+        "id": 15575354,
+        "date": "2026-09-02",
+        "procedureType": "Contratação excluída II",
+        "valueEUR": 64400,
+        "otherPartyNif": "505305500",
+        "otherPartyName": "Instituto da Segurança Social, IP",
+        "object": "Aquisição do Serviço de Formação por Lotes"
+      },
+      {
+        "id": 15510515,
+        "date": "2026-08-10",
+        "procedureType": "Contratação excluída II",
+        "valueEUR": 11588,
+        "otherPartyNif": "505305500",
+        "otherPartyName": "Instituto da Segurança Social, IP",
+        "object": "Aquisição do Serviço de Formação por Lotes"
+      },
+      {
+        "id": 15510396,
+        "date": "2026-08-04",
+        "procedureType": "Contratação excluída II",
+        "valueEUR": 7900,
+        "otherPartyNif": "505305500",
+        "otherPartyName": "Instituto da Segurança Social, IP",
+        "object": "Aquisição do Serviço de Formação por Lotes"
+      },
+      {
+        "id": 15510015,
+        "date": "2026-08-04",
+        "procedureType": "Contratação excluída II",
+        "valueEUR": 5100,
+        "otherPartyNif": "505305500",
+        "otherPartyName": "Instituto da Segurança Social, IP",
+        "object": "Aquisição do Serviço de Formação por Lotes"
+      }
+    ],
     "supplierNotShown": {
       "count": 0,
       "valueEUR": 0
@@ -220,13 +269,13 @@
     "topBuyers": [
       {
         "nif": "515545180",
-        "name": "Hospital de Braga, E. P. E.",
+        "name": "Unidade Local Saúde de Braga, E.P.E.",
         "count": 1,
         "valueEUR": 33600
       },
       {
         "nif": "503933813",
-        "name": "Infraestruturas de Portugal, S. A.",
+        "name": "Infraestruturas de Portugal",
         "count": 1,
         "valueEUR": 16400
       },
@@ -244,31 +293,31 @@
       },
       {
         "nif": "600084779",
-        "name": "Autoridade Tributária e Aduaneira",
+        "name": "AUTORIDADE TRIBUTARIA ADUANEIRA",
         "count": 1,
         "valueEUR": 6000
       },
       {
         "nif": "600012662",
-        "name": "Ministério da Defesa Nacional - Marinha",
+        "name": "Superintendência do Material - Direção de Infraestruturas",
         "count": 1,
         "valueEUR": 5440
       },
       {
         "nif": "505305500",
-        "name": "Instituto da Segurança Social, I. P.",
+        "name": "Instituto da Segurança Social, IP",
         "count": 1,
         "valueEUR": 920
       },
       {
         "nif": "508195446",
-        "name": "Instituto da Mobilidade e dos Transportes, I. P.",
+        "name": "Instituto da Mobilidade e dos Transportes",
         "count": 1,
         "valueEUR": 700
       },
       {
         "nif": "509822932",
-        "name": "Unidade Local de Saúde da Região de Leiria, E. P. E.",
+        "name": "Unidade Local de Saúde da Região de Leiria, EPE",
         "count": 1,
         "valueEUR": 600
       }

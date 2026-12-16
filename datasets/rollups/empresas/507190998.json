@@ -7,14 +7,14 @@
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 5,
+    "totalContracts": 7,
     "supplierCount": 0,
     "supplierTotalEUR": 0,
-    "buyerCount": 5,
-    "buyerTotalEUR": 68884.55
+    "buyerCount": 7,
+    "buyerTotalEUR": 93884.55
   },
   "politicians": [
     {
@@ -44,6 +44,18 @@
           "valueEUR": 45800
         },
         "competitorCount": 0
+      },
+      {
+        "year": 2026,
+        "supplier": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "buyer": {
+          "count": 2,
+          "valueEUR": 25000
+        },
+        "competitorCount": 0
       }
     ],
     "byProcedureType": {},
@@ -66,6 +78,15 @@
         "object": "Limpeza dos espaços públicos (parques, arruamentos, caminhos, bermas e valetas da Freguesia), com recolha e transporte dos restos e combustí"
       },
       {
+        "id": 15388313,
+        "date": "2026-07-28",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 15000,
+        "otherPartyNif": "514179260",
+        "otherPartyName": "MANUEL DA RESSURREIÇÃO SOARES, UNIPESSOAL, LDA",
+        "object": "limpeza e regularização de plataforma em ruas e caminhos vicinais"
+      },
+      {
         "id": 12168531,
         "date": "2025-12-11",
         "procedureType": "Ajuste Direto Regime Geral",
@@ -73,6 +94,13 @@
         "otherPartyNif": "514179260",
         "otherPartyName": "MANUEL DA RESSURREIÇÃO SOARES, UNIPESSOAL, LDA",
         "object": "serviços de “limpeza e regularização de plataforma em ruas e caminhos vicinais”"
+      },
+      {
+        "id": 15388757,
+        "date": "2026-07-27",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 10000,
+        "object": "limpeza dos espaços públicos (parques, arruamentos, caminhos, bermas e valetas da Freguesia), com recolha e transporte dos restos e combustí"
       }
     ],
     "competitorTop": [],
@@ -97,16 +125,16 @@
     "topBuyers": [],
     "topSuppliers": [
       {
+        "nif": "514179260",
+        "name": "MANUEL DA RESSURREIÇÃO SOARES, UNIPESSOAL, LDA",
+        "count": 2,
+        "valueEUR": 26900
+      },
+      {
         "nif": "516306723",
         "name": "Má Raça - Serviços Agrícolas, Lda",
         "count": 1,
         "valueEUR": 15000
-      },
-      {
-        "nif": "514179260",
-        "name": "MANUEL DA RESSURREIÇÃO SOARES, UNIPESSOAL, LDA",
-        "count": 1,
-        "valueEUR": 11900
       }
     ]
   }

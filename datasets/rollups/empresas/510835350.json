@@ -1,20 +1,20 @@
 {
   "schemaVersion": 1,
   "nif": "510835350",
-  "canonicalName": "Freguesia de Caldelas, Sequeiros e Paranhos",
+  "canonicalName": "União das Freguesias de Caldelas, Sequeiros e Paranhos",
   "declaredNames": [
     "JUNTA DE FREGUESIA DE CALDELAS, SEQUEIROS E PARANHOS"
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 22,
+    "totalContracts": 24,
     "supplierCount": 0,
     "supplierTotalEUR": 0,
-    "buyerCount": 22,
-    "buyerTotalEUR": 652107.63
+    "buyerCount": 24,
+    "buyerTotalEUR": 746864.73
   },
   "politicians": [
     {
@@ -104,6 +104,18 @@
           "valueEUR": 232120.63
         },
         "competitorCount": 0
+      },
+      {
+        "year": 2026,
+        "supplier": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "buyer": {
+          "count": 2,
+          "valueEUR": 94757.1
+        },
+        "competitorCount": 0
       }
     ],
     "byProcedureType": {},
@@ -117,6 +129,15 @@
         "otherPartyNif": "505414317",
         "otherPartyName": "Manuel Ferreira Abreu & Filhos, Lda",
         "object": "Pavimentação de Troço de Acesso ao Monte São Pedro Fins"
+      },
+      {
+        "id": 16052735,
+        "date": "2026-10-08",
+        "procedureType": "Consulta Prévia",
+        "valueEUR": 78982.1,
+        "otherPartyNif": "505849020",
+        "otherPartyName": "José Dias Fernandes, Lda",
+        "object": "Beneficiação de vários arruamentos da União de Freguesias."
       },
       {
         "id": 7834229,
@@ -227,6 +248,15 @@
         "object": "Reconstrução de Muro na Rua José António Gonçalves - Caldelas"
       },
       {
+        "id": 15589622,
+        "date": "2026-08-17",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 15775,
+        "otherPartyNif": "508189560",
+        "otherPartyName": "Globaltendas, Lda.",
+        "object": "Aquisição de serviços de aluguer, montagem e desmontagem de tenda e standes - Festival do Bacalhau e do Petisco - 2026."
+      },
+      {
         "id": 11034592,
         "date": "2024-10-19",
         "procedureType": "Consulta Prévia",
@@ -329,9 +359,9 @@
     "topSuppliers": [
       {
         "nif": "505849020",
-        "name": "José Manuel Dias Fernandes Lda",
-        "count": 13,
-        "valueEUR": 398216.1
+        "name": "JOSÉ DIAS FERANDES, LDA",
+        "count": 14,
+        "valueEUR": 477198.2
       },
       {
         "nif": "505414317",
@@ -346,6 +376,12 @@
         "valueEUR": 46781.93
       },
       {
+        "nif": "508189560",
+        "name": "Globaltendas, Lda.",
+        "count": 3,
+        "valueEUR": 29725
+      },
+      {
         "nif": "517395339",
         "name": "Pedrambiciosa unipessoal, Lda",
         "count": 2,
@@ -356,12 +392,6 @@
         "name": "Augusto & Alberto Vieira Lda",
         "count": 1,
         "valueEUR": 28450.5
-      },
-      {
-        "nif": "508189560",
-        "name": "Globaltendas, Lda.",
-        "count": 2,
-        "valueEUR": 13950
       },
       {
         "nif": "506009114",

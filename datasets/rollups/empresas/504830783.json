@@ -7,14 +7,14 @@
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 28,
+    "totalContracts": 30,
     "supplierCount": 0,
     "supplierTotalEUR": 0,
-    "buyerCount": 28,
-    "buyerTotalEUR": 640061.65
+    "buyerCount": 30,
+    "buyerTotalEUR": 687041.93
   },
   "politicians": [
     {
@@ -140,6 +140,18 @@
           "valueEUR": 147847.2
         },
         "competitorCount": 0
+      },
+      {
+        "year": 2026,
+        "supplier": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "buyer": {
+          "count": 2,
+          "valueEUR": 46980.28
+        },
+        "competitorCount": 0
       }
     ],
     "byProcedureType": {},
@@ -171,6 +183,16 @@
         "otherPartyNif": "500069514",
         "otherPartyName": "Companhia de Seguros Allianz, SA",
         "object": "Contratação de prestação de serviços de seguro de saúde para os colaboradores da EMEM,EM, prevenindo eventuais variações no quadro de pessoa"
+      },
+      {
+        "id": 16068222,
+        "date": "2026-11-27",
+        "procedureType": "Concurso público",
+        "valueEUR": 39404.28,
+        "discountPct": 0,
+        "otherPartyNif": "500077568",
+        "otherPartyName": "CTT CORREIOS DE PORTUGAL SA",
+        "object": "Prestação de serviços de printing & finishing para a produção e tratamento documental dos processos de contraordenação"
       },
       {
         "id": 4296087,
@@ -329,7 +351,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 8978,
         "otherPartyNif": "508935393",
-        "otherPartyName": "PICAROTE&BAGANHA",
+        "otherPartyName": "PICAROTE&BAGANHA;, LDA",
         "object": "Serviço de instalação de sistema de deteção de monóxido de carbono no Parque Central da Maia e retirada do existente."
       },
       {
@@ -340,6 +362,15 @@
         "otherPartyNif": "500231206",
         "otherPartyName": "Resopre SA",
         "object": "Aquisição de leitores de matrícula para o Parque Central da Maia"
+      },
+      {
+        "id": 15589777,
+        "date": "2026-08-12",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 7576,
+        "otherPartyNif": "500290946",
+        "otherPartyName": "Turbomar Energia - Equipamentos de Produção e Serviços de Assistência Lda.",
+        "object": "Prestação de serviços de manutenção preventiva e corretiva do gerador Caterpillar do Parque Central da Maia"
       },
       {
         "id": 9610389,
@@ -392,7 +423,7 @@
       "meanDiscountPct": null
     },
     "distinctBuyers": 0,
-    "distinctSuppliers": 16,
+    "distinctSuppliers": 17,
     "topBuyers": [],
     "topSuppliers": [
       {
@@ -400,6 +431,12 @@
         "name": "Datarede, SA",
         "count": 3,
         "valueEUR": 186707.66
+      },
+      {
+        "nif": "500077568",
+        "name": "CTT",
+        "count": 3,
+        "valueEUR": 78734.28
       },
       {
         "nif": "511135610",
@@ -424,12 +461,6 @@
         "name": "Resopre - Sociedade Revendedora de Aparelhos de Precisão,m SA",
         "count": 2,
         "valueEUR": 40400
-      },
-      {
-        "nif": "500077568",
-        "name": "CTT",
-        "count": 2,
-        "valueEUR": 39330
       },
       {
         "nif": "507150856",

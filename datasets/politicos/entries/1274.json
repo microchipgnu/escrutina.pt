@@ -2,9 +2,21 @@
   "schemaVersion": 1,
   "holderId": 1274,
   "name": "Rui Miguel dos Santos Braga",
-  "nif": "212612484",
+  "nif": null,
   "oppositionKeys": [],
   "declarations": [
+    {
+      "declarationId": 14653,
+      "natureType": 2,
+      "natureTypeLabel": "Substituição",
+      "year": 2026,
+      "startDate": "2025-11-01T17:42:00.000Z",
+      "endDate": "2029-11-02T17:43:00.000Z",
+      "entity": "Câmara Municipal do Barreiro",
+      "board": "Câmara Municipal",
+      "role": "Vice-Presidente",
+      "deliveryDate": "2026-08-24T11:21:13.460Z"
+    },
     {
       "declarationId": 10976,
       "natureType": 16,
@@ -30,8 +42,80 @@
       "deliveryDate": "2025-11-05T17:45:25.147Z"
     }
   ],
-  "mostRecentDeclarationId": 10976,
+  "mostRecentDeclarationId": 14653,
   "content": [
+    {
+      "declarationId": 14653,
+      "fields": [
+        {
+          "uuid": "6a4b3e2d-c82c-49f8-a1c0-5ad86ddb0d67",
+          "label": "Outro Cargo/Função",
+          "type": "Text",
+          "value": "Vice Presidente"
+        },
+        {
+          "uuid": "d34723dc-dc8f-4515-abc3-eb2a16d58ed1",
+          "label": "Outro Titular",
+          "type": "Text",
+          "value": "Rui Miguel dos Santos Braga"
+        },
+        {
+          "uuid": "b8de313d-cc0d-445d-b211-368794d7a2df",
+          "label": "Exercício de funções em regime de exclusividade",
+          "type": "RadioBtn",
+          "value": "1"
+        },
+        {
+          "uuid": "54854c64-5845-40bb-a536-8c03da55420a",
+          "label": "Sexo",
+          "type": "RadioBtn",
+          "value": "M"
+        },
+        {
+          "uuid": "a5bf96eb-8af0-4c05-bb76-a15f57f8490d",
+          "label": "Naturalidade",
+          "type": "Text",
+          "value": "Moita"
+        },
+        {
+          "uuid": "25fa81a1-70d2-4fca-8292-4717ba2e8cdb",
+          "label": "Data nascimento",
+          "type": "DatePicker",
+          "value": "1976-02-23T00:00:00"
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826211",
+          "label": "Estado Civil",
+          "type": "Multiselect",
+          "value": 1
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826212",
+          "label": "Regime de Bens",
+          "type": "Multiselect",
+          "value": 2
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826213",
+          "label": "Nome do cônjuge ou unido/a de facto",
+          "type": "Text",
+          "value": "Sandra Cristina Fialho Casadinho Braga"
+        },
+        {
+          "uuid": "2b75bfd8-392e-49d7-866f-1353a5e765c3",
+          "label": "Concelho",
+          "type": "Text",
+          "value": "BARREIRO"
+        }
+      ],
+      "lists": [],
+      "hiddenByReason": {
+        "0": 200,
+        "1": 82,
+        "4": 10,
+        "5": 1
+      }
+    },
     {
       "declarationId": 10976,
       "fields": [
@@ -180,7 +264,7 @@
   "provenance": {
     "sourceId": "entidade_transparencia",
     "sourceUrl": "https://entidadetransparencia.pt/titularidades/holder-1274/declaracoes",
-    "fetchedAt": "2026-04-22T17:14:52.850Z",
+    "fetchedAt": "2026-12-16T16:12:41.434Z",
     "extractorVersion": "ept-declarations@0.2.0"
   }
 }

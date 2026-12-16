@@ -1,11 +1,21 @@
 {
   "schemaVersion": 1,
   "nif": "500075140",
-  "canonicalName": null,
+  "canonicalName": "COOPERATIVA AGRICOLA BOMBARRAL",
   "declaredNames": [
     "Cooperativa Agrícola do Bombarral, CRL"
   ],
-  "lifetime": null,
+  "country": {
+    "name": "Portugal",
+    "code": "PRT"
+  },
+  "lifetime": {
+    "totalContracts": 1,
+    "supplierCount": 1,
+    "supplierTotalEUR": 11600,
+    "buyerCount": 0,
+    "buyerTotalEUR": 0
+  },
   "politicians": [
     {
       "holderId": 9796,
@@ -18,13 +28,51 @@
         "Operador de empilhador"
       ],
       "ongoing": false,
-      "exposure": null
+      "exposure": {
+        "contractCount": 1,
+        "totalValueEUR": 11600,
+        "ajusteDiretoCount": 1,
+        "ajusteDiretoValueEUR": 11600,
+        "distinctBuyers": 1,
+        "firstYear": 2026,
+        "lastYear": 2026,
+        "duringLinkCount": 0,
+        "duringLinkValueEUR": 0
+      }
     }
   ],
   "activity": {
-    "perYear": [],
-    "byProcedureType": {},
-    "supplierTop": [],
+    "perYear": [
+      {
+        "year": 2026,
+        "supplier": {
+          "count": 1,
+          "valueEUR": 11600
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
+      }
+    ],
+    "byProcedureType": {
+      "Ajuste Direto Regime Geral": {
+        "count": 1,
+        "valueEUR": 11600
+      }
+    },
+    "supplierTop": [
+      {
+        "id": 15413941,
+        "date": "2026-07-07",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 11600,
+        "otherPartyNif": "510835120",
+        "otherPartyName": "União das Freguesias do Bombarral e Vale Covo",
+        "object": "AQUISIÇÃO COMBUSTIVEIS E HERBICIDAS"
+      }
+    ],
     "buyerTop": [],
     "competitorTop": [],
     "supplierNotShown": {
@@ -43,9 +91,16 @@
       "withAnuncioCount": 0,
       "meanDiscountPct": null
     },
-    "distinctBuyers": 0,
+    "distinctBuyers": 1,
     "distinctSuppliers": 0,
-    "topBuyers": [],
+    "topBuyers": [
+      {
+        "nif": "510835120",
+        "name": "União das Freguesias do Bombarral e Vale Covo",
+        "count": 1,
+        "valueEUR": 11600
+      }
+    ],
     "topSuppliers": []
   }
 }

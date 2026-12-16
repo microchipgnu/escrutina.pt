@@ -34,15 +34,15 @@
       ],
       "tier": "B",
       "exposure": {
-        "contractCount": 46,
-        "totalValueEUR": 3350843.76,
-        "ajusteDiretoCount": 39,
-        "ajusteDiretoValueEUR": 360747.58,
+        "contractCount": 47,
+        "totalValueEUR": 3355583.76,
+        "ajusteDiretoCount": 40,
+        "ajusteDiretoValueEUR": 365487.58,
         "distinctBuyers": 16,
         "firstYear": 2012,
-        "lastYear": 2025,
-        "duringLinkCount": 5,
-        "duringLinkValueEUR": 137225,
+        "lastYear": 2026,
+        "duringLinkCount": 6,
+        "duringLinkValueEUR": 141965,
         "byYear": [
           [
             2012,
@@ -113,6 +113,56 @@
             2025,
             2,
             78880
+          ],
+          [
+            2026,
+            1,
+            4740
+          ]
+        ]
+      }
+    },
+    {
+      "nif": "506697320",
+      "displayName": "CMV",
+      "canonicalName": "Municipio de Viseu",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 11216,
+          "ongoing": false,
+          "declaredRole": "Vereador não executivo",
+          "declaredStartDate": "2021-10-12T23:00:00Z",
+          "declaredEndDate": "2025-10-31T22:57:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "C",
+      "exposure": {
+        "contractCount": 6,
+        "totalValueEUR": 27730.94,
+        "ajusteDiretoCount": 6,
+        "ajusteDiretoValueEUR": 27730.94,
+        "distinctBuyers": 1,
+        "firstYear": 2024,
+        "lastYear": 2026,
+        "duringLinkCount": 4,
+        "duringLinkValueEUR": 2870.23,
+        "byYear": [
+          [
+            2024,
+            2,
+            1512.18
+          ],
+          [
+            2025,
+            2,
+            1358.05
+          ],
+          [
+            2026,
+            2,
+            24860.71
           ]
         ]
       }
@@ -120,7 +170,7 @@
     {
       "nif": "501442600",
       "displayName": "IEFP",
-      "canonicalName": "Instituto do Emprego e da Formação Profissional, IP",
+      "canonicalName": "Centro de Emprego e Formação Profissional de Bragança",
       "links": [
         {
           "kind": "activity",
@@ -166,57 +216,12 @@
           ]
         ]
       }
-    },
-    {
-      "nif": "506697320",
-      "displayName": "CMV",
-      "canonicalName": "Municipio de Viseu",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 11216,
-          "ongoing": false,
-          "declaredRole": "Vereador não executivo",
-          "declaredStartDate": "2021-10-12T23:00:00Z",
-          "declaredEndDate": "2025-10-31T22:57:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "C",
-      "exposure": {
-        "contractCount": 5,
-        "totalValueEUR": 4534.87,
-        "ajusteDiretoCount": 5,
-        "ajusteDiretoValueEUR": 4534.87,
-        "distinctBuyers": 1,
-        "firstYear": 2024,
-        "lastYear": 2026,
-        "duringLinkCount": 4,
-        "duringLinkValueEUR": 2870.23,
-        "byYear": [
-          [
-            2024,
-            2,
-            1512.18
-          ],
-          [
-            2025,
-            2,
-            1358.05
-          ],
-          [
-            2026,
-            1,
-            1664.64
-          ]
-        ]
-      }
     }
   ],
   "selfContracting": null,
   "totals": {
     "linkedCompanies": 3,
     "companiesWithContracts": 3,
-    "totalExposureEUR": 3377102.9
+    "totalExposureEUR": 3405038.97
   }
 }

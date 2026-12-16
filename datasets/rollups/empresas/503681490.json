@@ -1,20 +1,20 @@
 {
   "schemaVersion": 1,
   "nif": "503681490",
-  "canonicalName": "Entidade Reguladora dos Serviços Energético (ERSE)",
+  "canonicalName": "Entidade Reguladora dos Serviços Energéticos",
   "declaredNames": [
     "Entidade Reguladora dos Serviços Energéticos"
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 597,
+    "totalContracts": 617,
     "supplierCount": 0,
     "supplierTotalEUR": 0,
-    "buyerCount": 597,
-    "buyerTotalEUR": 18394496.61
+    "buyerCount": 617,
+    "buyerTotalEUR": 19386430.58
   },
   "politicians": [
     {
@@ -208,8 +208,8 @@
           "valueEUR": 0
         },
         "buyer": {
-          "count": 14,
-          "valueEUR": 1450565.4
+          "count": 29,
+          "valueEUR": 1985610.06
         },
         "competitorCount": 0
       }
@@ -263,6 +263,8 @@
         "procedureType": "Concurso público",
         "valueEUR": 327000,
         "discountPct": 0,
+        "otherPartyNif": "500918880",
+        "otherPartyName": "Fidelidade – Companhia de Seguros, S.A.",
         "object": "Aquisição de serviços de seguro de saúde"
       },
       {
@@ -340,6 +342,16 @@
         "otherPartyNif": "507349601",
         "otherPartyName": "ARMIS – SISTEMAS DE INFORMAÇÃO, LDA.",
         "object": "Aquisição de solução de submissão, controlo, tratamento e análise de dados e disponibilização de informação dos setores energéticos regulado"
+      },
+      {
+        "id": 15813129,
+        "date": "2026-09-01",
+        "procedureType": "Concurso público",
+        "valueEUR": 186293.15,
+        "discountPct": 0.0195,
+        "otherPartyNif": "500940231",
+        "otherPartyName": "Generali Seguros, S.a.",
+        "object": "Aquisição de serviços de seguros para a ERSE, incluindo, seguro de acidentes pessoais – assistência de viagem, seguro de acidentes de trabal"
       },
       {
         "id": 10351702,
@@ -452,6 +464,15 @@
         "otherPartyNif": "504615947",
         "otherPartyName": "PT Comunicações, S.A.",
         "object": "Aquisição de serviços de comunicações de voz e dados em local fixo"
+      },
+      {
+        "id": 15893990,
+        "date": "2026-11-02",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 91147.5,
+        "otherPartyNif": "506176142",
+        "otherPartyName": "Indra Sistemas Portugal, S.A.",
+        "object": "Aquisição de upgrade tecnológico e funcional do ERP GIAF e Portal MyGIAF e implementação do módulo de contabilidade de gestão"
       },
       {
         "id": 7796922,
@@ -659,24 +680,6 @@
         "otherPartyNif": "502120070",
         "otherPartyName": "Konica Minolta Business Solutions Portugal, Unipessoal, Lda.",
         "object": "Aquisição e retoma de equipamentos e serviços de impressão"
-      },
-      {
-        "id": 932033,
-        "date": "2013-12-20",
-        "procedureType": "Ajuste Direto Regime Geral",
-        "valueEUR": 70000,
-        "otherPartyNif": "503454109",
-        "otherPartyName": "AXA PORTUGAL – Companhia de Seguros, S.A.",
-        "object": "Aquisição de serviços de seguros, nos Ramos: Acidentes Pessoais, Acidentes Pessoais-deslocações, Acidentes de Trabalho, Bens Patrimoniais, E"
-      },
-      {
-        "id": 3536014,
-        "date": "2017-06-28",
-        "procedureType": "Ajuste Direto Regime Geral",
-        "valueEUR": 69988.7,
-        "otherPartyNif": "508499046",
-        "otherPartyName": "Simbologia - Mobiliário e Projectos de Interiores, Lda.",
-        "object": "Aquisição de bens móveis e serviços de instalação"
       }
     ],
     "competitorTop": [],
@@ -685,8 +688,8 @@
       "valueEUR": 0
     },
     "buyerNotShown": {
-      "count": 460,
-      "valueEUR": 8866567.82
+      "count": 475,
+      "valueEUR": 9264160.53
     },
     "amendments": {
       "amendedContractCount": 0,
@@ -707,10 +710,28 @@
         "valueEUR": 1220714.46
       },
       {
+        "nif": "500918880",
+        "name": "Fidelidade",
+        "count": 2,
+        "valueEUR": 537350.29
+      },
+      {
         "nif": "501418180",
         "name": "Transalpino - Viagens e Turismo, Lda.",
         "count": 2,
         "valueEUR": 419900
+      },
+      {
+        "nif": "506176142",
+        "name": "Indra Sistemas de Portugal, S.A.",
+        "count": 16,
+        "valueEUR": 405572.51
+      },
+      {
+        "nif": "500940231",
+        "name": "Seguradoras Unidas, SA",
+        "count": 3,
+        "valueEUR": 404654.93
       },
       {
         "nif": "508272319",
@@ -741,24 +762,6 @@
         "name": "INTEGRITY,S.A.",
         "count": 7,
         "valueEUR": 315586.5
-      },
-      {
-        "nif": "505134195",
-        "name": "Warpcom Services, SA",
-        "count": 9,
-        "valueEUR": 301577.55
-      },
-      {
-        "nif": "515926574",
-        "name": "EIPEOPLE, LDA",
-        "count": 1,
-        "valueEUR": 294208.28
-      },
-      {
-        "nif": "503461245",
-        "name": "RH Portugal - Consultores em Investimentos Humanos, Lda.",
-        "count": 5,
-        "valueEUR": 290180.49
       }
     ]
   }

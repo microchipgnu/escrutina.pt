@@ -1,21 +1,21 @@
 {
   "schemaVersion": 1,
   "nif": "512088357",
-  "canonicalName": "Nordeste Ativo, EM, SA",
+  "canonicalName": "Nordeste Ativo E.M., S.A.",
   "declaredNames": [
     "Nordeste Ativo",
     "Nordeste Ativo E. M, S.A"
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 129,
+    "totalContracts": 131,
     "supplierCount": 5,
     "supplierTotalEUR": 55724.36,
-    "buyerCount": 124,
-    "buyerTotalEUR": 7189874.46
+    "buyerCount": 126,
+    "buyerTotalEUR": 7242724.46
   },
   "politicians": [
     {
@@ -109,8 +109,8 @@
           "valueEUR": 0
         },
         "buyer": {
-          "count": 7,
-          "valueEUR": 213219.47
+          "count": 6,
+          "valueEUR": 164675.79
         },
         "competitorCount": 0
       },
@@ -265,8 +265,8 @@
           "valueEUR": 0
         },
         "buyer": {
-          "count": 4,
-          "valueEUR": 301950.03
+          "count": 6,
+          "valueEUR": 354800.03
         },
         "competitorCount": 0
       }
@@ -395,15 +395,6 @@
         "object": "Prestação de Serviços de Fiscalização da Empreitada de Construção da Adutora de Abastecimento de Água à Lomba da Fazenda a partir da Adutora"
       },
       {
-        "id": 739830,
-        "date": "2013-03-27",
-        "procedureType": "Ajuste Direto Regime Geral",
-        "valueEUR": 48543.68,
-        "otherPartyNif": "512004048",
-        "otherPartyName": "Companhia de Seguros Açoreana, S.A.",
-        "object": "Aquisição de Seguros direta, designadamente: Multirriscos; Automóvel; Acidentes Pessoais para os Eleitos Locais; Acidentes de Trabalho; Resp"
-      },
-      {
         "id": 3238415,
         "date": "2017-03-31",
         "procedureType": "Ajuste Direto Regime Geral",
@@ -456,6 +447,15 @@
         "otherPartyNif": "510119336",
         "otherPartyName": "Agroleico Açores, Laboratório de Análises Quimicas e Bacteriológicas, Lda.",
         "object": "Controlo de qualidade de água"
+      },
+      {
+        "id": 15768820,
+        "date": "2026-05-26",
+        "procedureType": "Consulta Prévia",
+        "valueEUR": 33250,
+        "otherPartyNif": "501213350",
+        "otherPartyName": "NORAQUA, Consultores de Engenharia, Lda",
+        "object": "Projeto para reabilitação da adutora da nascente do Espigão"
       },
       {
         "id": 640522,
@@ -682,6 +682,15 @@
         "object": "Prestação de serviços na área de direito"
       },
       {
+        "id": 15859759,
+        "date": "2026-05-26",
+        "procedureType": "Consulta Prévia",
+        "valueEUR": 19600,
+        "otherPartyNif": "510314430",
+        "otherPartyName": "Amaral & Câmara - Aluguer de Máquinas Agrícolas",
+        "object": "Limpeza de fossas"
+      },
+      {
         "id": 5175926,
         "date": "2019-01-10",
         "procedureType": "Consulta Prévia",
@@ -740,15 +749,6 @@
         "otherPartyNif": "510119336",
         "otherPartyName": "Agroleico Açores, Laboratório de Análises Químicas e Bacteriológicas, Lda.",
         "object": "Prestação de serviços de controlo da qualidade da água dos sistemas de abastecimento público destinada ao consumo humano"
-      },
-      {
-        "id": 9717481,
-        "date": "2023-01-11",
-        "procedureType": "Consulta Prévia",
-        "valueEUR": 17625.85,
-        "otherPartyNif": "510119336",
-        "otherPartyName": "Agroleico Açores, Lda.",
-        "object": "Prestação de serviços de controlo da qualidade da água dos sistemas de abastecimento público destinada ao consumo humano"
       }
     ],
     "competitorTop": [],
@@ -757,8 +757,8 @@
       "valueEUR": 0
     },
     "buyerNotShown": {
-      "count": 32,
-      "valueEUR": 339751.22
+      "count": 33,
+      "valueEUR": 357377.07
     },
     "amendments": {
       "amendedContractCount": 0,
@@ -769,7 +769,7 @@
       "meanDiscountPct": null
     },
     "distinctBuyers": 1,
-    "distinctSuppliers": 30,
+    "distinctSuppliers": 31,
     "topBuyers": [
       {
         "nif": "510148921",
@@ -828,16 +828,16 @@
         "valueEUR": 104903.35
       },
       {
-        "nif": "512004048",
-        "name": "Companhia de Seguros Açoreana, S.A.",
-        "count": 3,
-        "valueEUR": 72038.13
-      },
-      {
         "nif": "512026459",
         "name": "Engº Tavares Vieira Lda.",
         "count": 2,
         "valueEUR": 64000.01
+      },
+      {
+        "nif": "512000158",
+        "name": "Dionísio Carreiro de Almeida Lda.",
+        "count": 1,
+        "valueEUR": 62469
       }
     ]
   }

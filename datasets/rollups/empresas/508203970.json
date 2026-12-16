@@ -7,14 +7,14 @@
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 2621,
-    "supplierCount": 4,
-    "supplierTotalEUR": 1160728,
-    "buyerCount": 2617,
-    "buyerTotalEUR": 66605805.03
+    "totalContracts": 2726,
+    "supplierCount": 5,
+    "supplierTotalEUR": 1340853,
+    "buyerCount": 2721,
+    "buyerTotalEUR": 70422443.79
   },
   "politicians": [
     {
@@ -29,15 +29,15 @@
       ],
       "ongoing": true,
       "exposure": {
-        "contractCount": 4,
-        "totalValueEUR": 1160728,
+        "contractCount": 5,
+        "totalValueEUR": 1340853,
         "ajusteDiretoCount": 0,
         "ajusteDiretoValueEUR": 0,
-        "distinctBuyers": 2,
+        "distinctBuyers": 3,
         "firstYear": 2023,
         "lastYear": 2026,
-        "duringLinkCount": 4,
-        "duringLinkValueEUR": 1160728
+        "duringLinkCount": 5,
+        "duringLinkValueEUR": 1340853
       }
     }
   ],
@@ -74,8 +74,8 @@
           "valueEUR": 0
         },
         "buyer": {
-          "count": 127,
-          "valueEUR": 1467810.41
+          "count": 128,
+          "valueEUR": 1484937.5
         },
         "competitorCount": 0
       },
@@ -182,8 +182,8 @@
           "valueEUR": 1087900
         },
         "buyer": {
-          "count": 389,
-          "valueEUR": 9642725.35
+          "count": 388,
+          "valueEUR": 9290295.09
         },
         "competitorCount": 0
       },
@@ -194,8 +194,8 @@
           "valueEUR": 24276
         },
         "buyer": {
-          "count": 147,
-          "valueEUR": 7950182.94
+          "count": 148,
+          "valueEUR": 7958866.04
         },
         "competitorCount": 0
       },
@@ -206,7 +206,7 @@
           "valueEUR": 24276
         },
         "buyer": {
-          "count": 174,
+          "count": 173,
           "valueEUR": 9532864.41
         },
         "competitorCount": 0
@@ -214,20 +214,20 @@
       {
         "year": 2026,
         "supplier": {
-          "count": 1,
-          "valueEUR": 24276
+          "count": 2,
+          "valueEUR": 204401
         },
         "buyer": {
-          "count": 57,
-          "valueEUR": 2551905.24
+          "count": 143,
+          "valueEUR": 6061497.6
         },
         "competitorCount": 0
       }
     ],
     "byProcedureType": {
       "Contratação excluída II": {
-        "count": 4,
-        "valueEUR": 1160728
+        "count": 5,
+        "valueEUR": 1340853
       }
     },
     "supplierTop": [
@@ -241,12 +241,21 @@
         "object": "INML 2023"
       },
       {
+        "id": 15480355,
+        "date": "2026-07-30",
+        "procedureType": "Contratação excluída II",
+        "valueEUR": 180125,
+        "otherPartyNif": "518530876",
+        "otherPartyName": "Instituto de Mobilidade e Transportes, IP-RAM",
+        "object": "Aquisição de exames de toxicologia para determinação do estado de influenciado pelo álcool ou por substâncias psicotrópicas, ao INMLCF - Ins"
+      },
+      {
         "id": 10972986,
         "date": "2024-03-18",
         "procedureType": "Contratação excluída II",
         "valueEUR": 24276,
         "otherPartyNif": "506361616",
-        "otherPartyName": "Instituto Português de Oncologia de Lisboa Francisco Gentil, E. P. E.",
+        "otherPartyName": "Instituto Português de Oncologia de Lisboa FG, E.P.E.",
         "object": "EX/1211/2024 - Monitorização Terapêutica Individualizada de Bussulfano"
       },
       {
@@ -255,7 +264,7 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 24276,
         "otherPartyNif": "506361616",
-        "otherPartyName": "Instituto Português de Oncologia de Lisboa Francisco Gentil, E. P. E.",
+        "otherPartyName": "Instituto Português de Oncologia de Lisboa FG, E.P.E.",
         "object": "EX/1620/2025 - MONITORIZAÇÃO TERAPÊUTICA INDIVIDUALIZADA DE BUSSULFANO"
       },
       {
@@ -264,7 +273,7 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 24276,
         "otherPartyNif": "506361616",
-        "otherPartyName": "Instituto Português de Oncologia de Lisboa Francisco Gentil, EPE",
+        "otherPartyName": "Instituto Português de Oncologia de Lisboa FG, E.P.E.",
         "object": "Análises destinadas à monitorização de fármacos"
       }
     ],
@@ -337,6 +346,14 @@
         "otherPartyNif": "500274797",
         "otherPartyName": "SOTÉCNICA, SOCIEDADE ELETROTÉCNICA, S.A.",
         "object": "Empreitada para reabilitação das redes elétricas e de telecomunicações das Delegações do Sul e do Norte do INMLCF, I.P., para adequação aos "
+      },
+      {
+        "id": 16012111,
+        "date": "2026-11-14",
+        "procedureType": "Concurso público",
+        "valueEUR": 633223.64,
+        "discountPct": 0.3123,
+        "object": "5262010329_Aquisição de reagentes/consumíveis (2) para o Serviço de Genética e Biologia Forense e para a Unidade de Medicina Laboratorial Fo"
       },
       {
         "id": 9867309,
@@ -435,15 +452,6 @@
         "otherPartyNif": "980158419",
         "otherPartyName": "Life Technologies Europe BV",
         "object": "AQUISIÇÃO DE REAGENTES PARA A REALIZAÇÃO DE EXAMES RELACIONADOS COM PERÍCIAS DE GENÉTICA FORENSE (INVESTIGAÇÕES DE PATERNIDADE/PARENTESCOS, "
-      },
-      {
-        "id": 10676278,
-        "date": "2023-12-14",
-        "procedureType": "Ao abrigo de acordo-quadro (art.º 259.º)",
-        "valueEUR": 352430.26,
-        "otherPartyNif": "502124083",
-        "otherPartyName": "Iberdrola Clientes Portugal, Unipessoal, Lda.",
-        "object": "Fornecimento de eletricidade em regime de mercado livre para Portugal Continental"
       },
       {
         "id": 10676278,
@@ -599,6 +607,7 @@
         "date": "2019-12-30",
         "procedureType": "Concurso público",
         "valueEUR": 225613.58,
+        "discountPct": 0.9876,
         "otherPartyNif": "509418627",
         "otherPartyName": "FINE FACILITY SERVICES",
         "object": "Procedimento de aquisição centralizada de serviços de limpeza para 24 meses (2020 e 2021)"
@@ -660,6 +669,16 @@
         "otherPartyNif": "502629428",
         "otherPartyName": "Euromex - Facility Services, Lda.",
         "object": "Aquisição de serviços"
+      },
+      {
+        "id": 15828131,
+        "date": "2026-10-22",
+        "procedureType": "Concurso público",
+        "valueEUR": 207000,
+        "discountPct": 0,
+        "otherPartyNif": "502515619",
+        "otherPartyName": "Irlandox - Laboratórios de Química Analítica Lda",
+        "object": "Aquisição de testes para deteção de drogas de abuso em regime de contra consumo através da instalação de 3 equipamentos para a realização de"
       },
       {
         "id": 1493539,
@@ -730,15 +749,6 @@
         "otherPartyNif": "980158419",
         "otherPartyName": "Life Technologies Eurpe BV - Sucursal em Portugal",
         "object": "bens"
-      },
-      {
-        "id": 8115408,
-        "date": "2021-10-14",
-        "procedureType": "Ajuste Direto Regime Geral",
-        "valueEUR": 195444.18,
-        "otherPartyNif": "501301321",
-        "otherPartyName": "Bio-Rad Laboratories, Lda",
-        "object": "Delegação Sul_5800_Reagentes para ensaios imuno-enzimáticos"
       }
     ],
     "competitorTop": [],
@@ -747,8 +757,8 @@
       "valueEUR": 0
     },
     "buyerNotShown": {
-      "count": 2336,
-      "valueEUR": 35471563.9
+      "count": 2422,
+      "valueEUR": 38362186.99
     },
     "amendments": {
       "amendedContractCount": 0,
@@ -758,8 +768,8 @@
       "withAnuncioCount": 0,
       "meanDiscountPct": null
     },
-    "distinctBuyers": 2,
-    "distinctSuppliers": 428,
+    "distinctBuyers": 3,
+    "distinctSuppliers": 436,
     "topBuyers": [
       {
         "nif": "600082563",
@@ -768,8 +778,14 @@
         "valueEUR": 1087900
       },
       {
+        "nif": "518530876",
+        "name": "Instituto de Mobilidade e Transportes, IP-RAM",
+        "count": 1,
+        "valueEUR": 180125
+      },
+      {
         "nif": "506361616",
-        "name": "Instituto Português de Oncologia de Lisboa Francisco Gentil, E. P. E.",
+        "name": "Instituto Português de Oncologia de Lisboa FG, E.P.E.",
         "count": 3,
         "valueEUR": 72828
       }
@@ -778,32 +794,32 @@
       {
         "nif": "980158419",
         "name": "Life Technologies Europe BV, Lda,",
-        "count": 74,
-        "valueEUR": 5697275.12
+        "count": 75,
+        "valueEUR": 5715293.84
+      },
+      {
+        "nif": "503842770",
+        "name": "VWR-Internacional Mat. laboratório, Lda",
+        "count": 110,
+        "valueEUR": 2553608.04
       },
       {
         "nif": "500777314",
         "name": "Garal-Gabinete Técnico Comercial, Lda.",
-        "count": 39,
-        "valueEUR": 2520292.6
+        "count": 41,
+        "valueEUR": 2535090.6
+      },
+      {
+        "nif": "510433669",
+        "name": "Waters Technologies LC-MS Portugal, Unipessoal, Lda.",
+        "count": 29,
+        "valueEUR": 2280211.94
       },
       {
         "nif": "501301321",
         "name": "BIORAD",
         "count": 18,
         "valueEUR": 2212685.16
-      },
-      {
-        "nif": "503842770",
-        "name": "VWR-Internacional Mat. laboratório, Lda",
-        "count": 102,
-        "valueEUR": 2149859.21
-      },
-      {
-        "nif": "510433669",
-        "name": "Waters Technologies LC-MS Portugal, Unipessoal, Lda.",
-        "count": 28,
-        "valueEUR": 2110264.48
       },
       {
         "nif": "507925173",
@@ -830,10 +846,10 @@
         "valueEUR": 1271718
       },
       {
-        "nif": "502124083",
-        "name": "Iberdrola Clientes Portugal, Unipessoal, Lda.",
+        "nif": "500274797",
+        "name": "SOTÉCNICA - SOCIEDADE ELETROTÉCNICA, S.A.",
         "count": 5,
-        "valueEUR": 1089929.36
+        "valueEUR": 1203129.95
       }
     ]
   }

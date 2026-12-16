@@ -7,14 +7,14 @@
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 25,
+    "totalContracts": 32,
     "supplierCount": 0,
     "supplierTotalEUR": 0,
-    "buyerCount": 25,
-    "buyerTotalEUR": 431929.59
+    "buyerCount": 32,
+    "buyerTotalEUR": 816846.74
   },
   "politicians": [
     {
@@ -64,8 +64,8 @@
           "valueEUR": 0
         },
         "buyer": {
-          "count": 8,
-          "valueEUR": 112950.49
+          "count": 13,
+          "valueEUR": 467814.6
         },
         "competitorCount": 0
       }
@@ -73,6 +73,16 @@
     "byProcedureType": {},
     "supplierTop": [],
     "buyerTop": [
+      {
+        "id": 15570978,
+        "date": "2026-08-25",
+        "procedureType": "Concurso público",
+        "valueEUR": 307893.98,
+        "discountPct": 0.0201,
+        "otherPartyNif": "500960046",
+        "otherPartyName": "Caixa Geral de Depósitos, S.A",
+        "object": "Concurso Público Internacional para aquisição de serviços financeiros relativos à celebração de contrato de locação financeira mobiliária (L"
+      },
       {
         "id": 11147991,
         "date": "2025-01-06",
@@ -108,6 +118,15 @@
         "otherPartyNif": "501326456",
         "otherPartyName": "PRESTIBEL - EMPRESA DE SEGURANÇA S.A",
         "object": "Aquisição de serviços de vigilância e segurança humana e ligação a central de alarmes"
+      },
+      {
+        "id": 15572513,
+        "date": "2026-08-24",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 27945.8,
+        "otherPartyNif": "504329553",
+        "otherPartyName": "Propemi - Protecção e Sinalização Rodoviária, Lda",
+        "object": "Aquisição e Instalação e Manutenção de Sinalização Rodoviária de \nEstacionamento"
       },
       {
         "id": 12032441,
@@ -212,8 +231,8 @@
         "date": "2025-12-02",
         "procedureType": "Ao abrigo de acordo-quadro (art.º 258.º)",
         "valueEUR": 14346.12,
-        "otherPartyNif": "503412031",
-        "otherPartyName": "Claranet Portugal, SA",
+        "otherPartyNif": "510728189",
+        "otherPartyName": "CLARANET II SOLUTIONS, S.A.",
         "object": "2025_87_Aquisição de PC's"
       },
       {
@@ -253,6 +272,15 @@
         "object": "Prestação de Serviços de Comunicações fixas e móveis"
       },
       {
+        "id": 15362721,
+        "date": "2026-07-09",
+        "procedureType": "Contratação excluída II",
+        "valueEUR": 10075,
+        "otherPartyNif": "500077568",
+        "otherPartyName": "CTT- Correios de Portugal, SA",
+        "object": "Aquisição de Serviços Postais - CTT"
+      },
+      {
         "id": 11071252,
         "date": "2024-12-05",
         "procedureType": "Ajuste Direto Regime Geral",
@@ -260,6 +288,15 @@
         "otherPartyNif": "502286784",
         "otherPartyName": "GRANT THORNTON & ASSOCIADOS - SROC LDA",
         "object": "Aquisição de serviços de Revisor Oficial de Contas / Fiscal Único para os exercícios de 2024 e 2025"
+      },
+      {
+        "id": 15653922,
+        "date": "2026-09-14",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 8949.33,
+        "otherPartyNif": "502641878",
+        "otherPartyName": "VP 2 - Vestuário Profissional Proteção, Lda",
+        "object": "Fornecimento Contínuo de Fardamento"
       },
       {
         "id": 11338116,
@@ -314,6 +351,15 @@
         "otherPartyNif": "507979168",
         "otherPartyName": "PAYPAYUE – INSTITUIÇÃO DE PAGAMENTO, UNIPESSOAL, LDA.,",
         "object": "Aquisição de Serviços de plataforma de pagamentos eletrónicos - Pay Pay"
+      },
+      {
+        "id": 15476499,
+        "date": "2026-07-22",
+        "procedureType": "Consulta Prévia",
+        "valueEUR": 0,
+        "otherPartyNif": "502274085",
+        "otherPartyName": "Diagonal - Corretores de Seguros, SA",
+        "object": "Aquisição de serviços de consultadoria e de gestão das apólices de seguros"
       }
     ],
     "competitorTop": [],
@@ -334,9 +380,15 @@
       "meanDiscountPct": null
     },
     "distinctBuyers": 0,
-    "distinctSuppliers": 20,
+    "distinctSuppliers": 25,
     "topBuyers": [],
     "topSuppliers": [
+      {
+        "nif": "500960046",
+        "name": "Caixa Geral de Depósitos, S.A",
+        "count": 1,
+        "valueEUR": 307893.98
+      },
       {
         "nif": "505275970",
         "name": "BDO Consulting, Lda",
@@ -351,7 +403,7 @@
       },
       {
         "nif": "501326456",
-        "name": "PRESTIBEL - Empresa de Segurança, SA",
+        "name": "PRESTIBEL - EMPRESA DE SEGURANÇA S.A",
         "count": 2,
         "valueEUR": 49475.44
       },
@@ -374,6 +426,12 @@
         "valueEUR": 32425
       },
       {
+        "nif": "504329553",
+        "name": "Propemi - Protecção e Sinalização Rodoviária, Lda",
+        "count": 1,
+        "valueEUR": 27945.8
+      },
+      {
         "nif": "502611057",
         "name": "Interlimpe - Facility services, SA",
         "count": 1,
@@ -384,18 +442,6 @@
         "name": "Verijelly, Lda.",
         "count": 1,
         "valueEUR": 19700
-      },
-      {
-        "nif": "514274620",
-        "name": "Antunes Rodrigues & Célia Custódio, SROC, Lda.",
-        "count": 1,
-        "valueEUR": 14400
-      },
-      {
-        "nif": "503412031",
-        "name": "Claranet Portugal, SA",
-        "count": 1,
-        "valueEUR": 14346.12
       }
     ]
   }

@@ -2,9 +2,21 @@
   "schemaVersion": 1,
   "holderId": 9124,
   "name": "Paulo Jorge Leitão Marcelo",
-  "nif": "205337279",
+  "nif": null,
   "oppositionKeys": [],
   "declarations": [
+    {
+      "declarationId": 14796,
+      "natureType": 2,
+      "natureTypeLabel": "Substituição",
+      "year": 2026,
+      "startDate": "2025-11-05T00:00:00.000Z",
+      "endDate": "2029-11-05T00:00:00.000Z",
+      "entity": "Câmara Municipal de Santa Maria da Feira",
+      "board": "Câmara Municipal",
+      "role": "Vereador",
+      "deliveryDate": "2026-09-13T14:56:21.910Z"
+    },
     {
       "declarationId": 9510,
       "natureType": 1,
@@ -18,8 +30,230 @@
       "deliveryDate": "2025-12-15T22:52:28.817Z"
     }
   ],
-  "mostRecentDeclarationId": 9510,
+  "mostRecentDeclarationId": 14796,
   "content": [
+    {
+      "declarationId": 14796,
+      "fields": [
+        {
+          "uuid": "6a4b3e2d-c82c-49f8-a1c0-5ad86ddb0d67",
+          "label": "Outro Cargo/Função",
+          "type": "Text",
+          "value": "Vereador"
+        },
+        {
+          "uuid": "d34723dc-dc8f-4515-abc3-eb2a16d58ed1",
+          "label": "Outro Titular",
+          "type": "Text",
+          "value": "Paulo Jorge Leitão Marcelo"
+        },
+        {
+          "uuid": "b8de313d-cc0d-445d-b211-368794d7a2df",
+          "label": "Exercício de funções em regime de exclusividade",
+          "type": "RadioBtn",
+          "value": "1"
+        },
+        {
+          "uuid": "54854c64-5845-40bb-a536-8c03da55420a",
+          "label": "Sexo",
+          "type": "RadioBtn",
+          "value": "M"
+        },
+        {
+          "uuid": "a5bf96eb-8af0-4c05-bb76-a15f57f8490d",
+          "label": "Naturalidade",
+          "type": "Text",
+          "value": "S. João da madeira"
+        },
+        {
+          "uuid": "25fa81a1-70d2-4fca-8292-4717ba2e8cdb",
+          "label": "Data nascimento",
+          "type": "DatePicker",
+          "value": "1972-11-25T00:00:00"
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826211",
+          "label": "Estado Civil",
+          "type": "Multiselect",
+          "value": 1
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826212",
+          "label": "Regime de Bens",
+          "type": "Multiselect",
+          "value": 2
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826213",
+          "label": "Nome do cônjuge ou unido/a de facto",
+          "type": "Text",
+          "value": "Sónia Maria Ramos Maçano"
+        },
+        {
+          "uuid": "2b75bfd8-392e-49d7-866f-1353a5e765c3",
+          "label": "Concelho",
+          "type": "Text",
+          "value": "Santa Maria da Feira"
+        }
+      ],
+      "lists": [
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 0,
+          "cells": {
+            "col1": "Vogal Administração",
+            "col2": "Feira Viva, Cultura e Desporto, EM",
+            "col3": "Cultura e Desporto",
+            "col4": "Santa Maria da Feira",
+            "col5": "0",
+            "col6": "2021-11-29T16:31:00Z",
+            "col7": null,
+            "col8": null,
+            "col9": "505120151"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 1,
+          "cells": {
+            "col1": "Sócio Gerente",
+            "col2": "PMDESIGN Sociedade Unipessoal, Lda.",
+            "col3": "Design e Comunicação",
+            "col4": "Rua Travanca de Cima, 570 Santa Maria da Feira",
+            "col5": "0",
+            "col6": "2008-06-19T15:34:00Z",
+            "col7": null,
+            "col8": null,
+            "col9": "508626285"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 2,
+          "cells": {
+            "col1": "Técnico Superior Marketing",
+            "col2": "Fundação Terras de Santa Maria da Feira",
+            "col3": "Ensino Superior",
+            "col4": "Santa Maria da Feira",
+            "col5": "1",
+            "col6": "1997-07-01T15:39:00Z",
+            "col7": "2025-10-30T00:00:00Z",
+            "col8": null,
+            "col9": "502556773"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 3,
+          "cells": {
+            "col1": "Designer",
+            "col2": "PMDESIGN Sociedade Unipessoal Lda.",
+            "col3": "Design/Comunicação",
+            "col4": "Rua Travanca de Cima, 570",
+            "col5": "1",
+            "col6": "2008-06-18T23:00:00Z",
+            "col7": "2025-10-30T22:19:00Z",
+            "col8": null,
+            "col9": "508626285"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 4,
+          "cells": {
+            "col1": "Docente Ensino Superior",
+            "col2": "Fundação Terras de Santa Maria da Feira",
+            "col3": "Ensino Superior",
+            "col4": "Santa Maria da Feira",
+            "col5": "1",
+            "col6": "2000-08-31T23:00:00Z",
+            "col7": null,
+            "col8": null,
+            "col9": "502556773"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 5,
+          "cells": {
+            "col1": "Presidente",
+            "col2": "Associação Orquestra e de Banda Sinfónica de Jovens de Santa",
+            "col3": "Atividades das artes do Espectáculo",
+            "col4": "Santa Maria da Feira",
+            "col5": "0",
+            "col6": "2025-12-11T14:41:00Z",
+            "col7": null,
+            "col8": null,
+            "col9": "506536130"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 6,
+          "cells": {
+            "col1": "Vogal Administração",
+            "col2": "Fundação Terras de Santa Maria da Feira",
+            "col3": "Ensino Superior",
+            "col4": "Santa Maria da Feira",
+            "col5": "0",
+            "col6": "2026-02-26T14:43:00Z",
+            "col7": null,
+            "col8": null,
+            "col9": "502556773"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 7,
+          "cells": {
+            "col1": "Vogal Direção Executiva",
+            "col2": "Fundação Terras de Santa Maria da Feira",
+            "col3": "Ensino Superior",
+            "col4": "Santa Maria da Feira",
+            "col5": "0",
+            "col6": "2026-05-27T13:45:00Z",
+            "col7": null,
+            "col8": null,
+            "col9": "502556773"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 8,
+          "cells": {
+            "col1": "Representante do Município da Feira no Conselho Fundadores ",
+            "col2": "Fundação de Serralves",
+            "col3": "Actividades dos Museus",
+            "col4": "Porto",
+            "col5": "0",
+            "col6": "2025-12-11T14:54:00Z",
+            "col7": null,
+            "col8": null,
+            "col9": "502266643"
+          }
+        },
+        {
+          "templateUuid": "9b58c917-b14c-4eed-9b3c-40c3d99d45da",
+          "rowIndex": 0,
+          "cells": {
+            "col1": "PMDESIGN Sociedade Unipessoal Lda",
+            "col2": "Design/Comunicação",
+            "col3": "Rua Travanca de Cima, 570 Santa Maria da Feira",
+            "col4": 500000,
+            "col5": 1,
+            "col6": 2,
+            "col7": "508626285",
+            "col8": 1
+          }
+        }
+      ],
+      "hiddenByReason": {
+        "0": 204,
+        "1": 84,
+        "4": 11,
+        "5": 1
+      }
+    },
     {
       "declarationId": 9510,
       "fields": [
@@ -186,7 +420,7 @@
   "provenance": {
     "sourceId": "entidade_transparencia",
     "sourceUrl": "https://entidadetransparencia.pt/titularidades/holder-9124/declaracoes",
-    "fetchedAt": "2026-04-22T17:09:37.607Z",
+    "fetchedAt": "2026-12-16T16:08:49.604Z",
     "extractorVersion": "ept-declarations@0.2.0"
   }
 }

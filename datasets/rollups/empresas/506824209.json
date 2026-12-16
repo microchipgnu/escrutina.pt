@@ -9,12 +9,12 @@
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 44,
-    "supplierCount": 0,
-    "supplierTotalEUR": 0,
+    "totalContracts": 46,
+    "supplierCount": 2,
+    "supplierTotalEUR": 10500,
     "buyerCount": 44,
     "buyerTotalEUR": 429869.08
   },
@@ -30,7 +30,17 @@
         "presidente"
       ],
       "ongoing": true,
-      "exposure": null
+      "exposure": {
+        "contractCount": 2,
+        "totalValueEUR": 10500,
+        "ajusteDiretoCount": 0,
+        "ajusteDiretoValueEUR": 0,
+        "distinctBuyers": 1,
+        "firstYear": 2026,
+        "lastYear": 2026,
+        "duringLinkCount": 2,
+        "duringLinkValueEUR": 10500
+      }
     },
     {
       "holderId": 8839,
@@ -43,7 +53,17 @@
         "Vogal"
       ],
       "ongoing": true,
-      "exposure": null
+      "exposure": {
+        "contractCount": 2,
+        "totalValueEUR": 10500,
+        "ajusteDiretoCount": 0,
+        "ajusteDiretoValueEUR": 0,
+        "distinctBuyers": 1,
+        "firstYear": 2026,
+        "lastYear": 2026,
+        "duringLinkCount": 2,
+        "duringLinkValueEUR": 10500
+      }
     },
     {
       "holderId": 10519,
@@ -56,7 +76,17 @@
         "Outro - Vogal"
       ],
       "ongoing": true,
-      "exposure": null
+      "exposure": {
+        "contractCount": 2,
+        "totalValueEUR": 10500,
+        "ajusteDiretoCount": 0,
+        "ajusteDiretoValueEUR": 0,
+        "distinctBuyers": 1,
+        "firstYear": 2026,
+        "lastYear": 2026,
+        "duringLinkCount": 2,
+        "duringLinkValueEUR": 10500
+      }
     }
   ],
   "activity": {
@@ -180,10 +210,46 @@
           "valueEUR": 26400
         },
         "competitorCount": 0
+      },
+      {
+        "year": 2026,
+        "supplier": {
+          "count": 2,
+          "valueEUR": 10500
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 6
       }
     ],
-    "byProcedureType": {},
-    "supplierTop": [],
+    "byProcedureType": {
+      "Contratação excluída II": {
+        "count": 2,
+        "valueEUR": 10500
+      }
+    },
+    "supplierTop": [
+      {
+        "id": 15458678,
+        "date": "2026-07-14",
+        "procedureType": "Contratação excluída II",
+        "valueEUR": 5500,
+        "otherPartyNif": "507718640",
+        "otherPartyName": "Ágora - Cultura e Desporto do Porto, E.M., S.A.",
+        "object": "Rugas de São João 2026"
+      },
+      {
+        "id": 15756222,
+        "date": "2026-06-17",
+        "procedureType": "Contratação excluída II",
+        "valueEUR": 5000,
+        "otherPartyNif": "507718640",
+        "otherPartyName": "Ágora - Cultura e Desporto do Porto, E.M., S.A.",
+        "object": "R_844/2025UOE - Rusgas de São João 2025 - Regulamento e Contratação - CAMPANHÃ"
+      }
+    ],
     "buyerTop": [
       {
         "id": 3173229,
@@ -517,7 +583,62 @@
         "object": "Renovação da assistência Técnica ao software 'Medidata'."
       }
     ],
-    "competitorTop": [],
+    "competitorTop": [
+      {
+        "id": 15458606,
+        "date": "2026-07-14",
+        "procedureType": "Contratação excluída II",
+        "valueEUR": 5500,
+        "otherPartyNif": "507718640",
+        "otherPartyName": "Ágora - Cultura e Desporto do Porto, E.M., S.A.",
+        "object": "Rugas de São João 2026"
+      },
+      {
+        "id": 15458660,
+        "date": "2026-07-14",
+        "procedureType": "Contratação excluída II",
+        "valueEUR": 5500,
+        "otherPartyNif": "507718640",
+        "otherPartyName": "Ágora - Cultura e Desporto do Porto, E.M., S.A.",
+        "object": "Rugas de São João 2026"
+      },
+      {
+        "id": 15458687,
+        "date": "2026-07-14",
+        "procedureType": "Contratação excluída II",
+        "valueEUR": 5500,
+        "otherPartyNif": "507718640",
+        "otherPartyName": "Ágora - Cultura e Desporto do Porto, E.M., S.A.",
+        "object": "Rugas de São João 2026"
+      },
+      {
+        "id": 15458704,
+        "date": "2026-07-14",
+        "procedureType": "Contratação excluída II",
+        "valueEUR": 5500,
+        "otherPartyNif": "507718640",
+        "otherPartyName": "Ágora - Cultura e Desporto do Porto, E.M., S.A.",
+        "object": "Rugas de São João 2026"
+      },
+      {
+        "id": 15458715,
+        "date": "2026-07-14",
+        "procedureType": "Contratação excluída II",
+        "valueEUR": 5500,
+        "otherPartyNif": "507718640",
+        "otherPartyName": "Ágora - Cultura e Desporto do Porto, E.M., S.A.",
+        "object": "Rugas de São João 2026"
+      },
+      {
+        "id": 15458738,
+        "date": "2026-07-14",
+        "procedureType": "Contratação excluída II",
+        "valueEUR": 5500,
+        "otherPartyNif": "507718640",
+        "otherPartyName": "Ágora - Cultura e Desporto do Porto, E.M., S.A.",
+        "object": "Rugas de São João 2026"
+      }
+    ],
     "supplierNotShown": {
       "count": 0,
       "valueEUR": 0
@@ -534,9 +655,16 @@
       "withAnuncioCount": 0,
       "meanDiscountPct": null
     },
-    "distinctBuyers": 0,
+    "distinctBuyers": 1,
     "distinctSuppliers": 8,
-    "topBuyers": [],
+    "topBuyers": [
+      {
+        "nif": "507718640",
+        "name": "Ágora - Cultura e Desporto do Porto, E.M., S.A.",
+        "count": 2,
+        "valueEUR": 10500
+      }
+    ],
     "topSuppliers": [
       {
         "nif": "508039274",

@@ -2,9 +2,21 @@
   "schemaVersion": 1,
   "holderId": 5947,
   "name": "Mariana de Lemos Quintão Correia Leitão",
-  "nif": "204695716",
+  "nif": null,
   "oppositionKeys": [],
   "declarations": [
+    {
+      "declarationId": 14782,
+      "natureType": 2,
+      "natureTypeLabel": "Substituição",
+      "year": 2026,
+      "startDate": "2025-06-03T11:12:00.000Z",
+      "endDate": null,
+      "entity": "Assembleia da República - XVII Legislatura",
+      "board": "Assembleia da República",
+      "role": "Deputado",
+      "deliveryDate": "2026-09-10T10:15:21.940Z"
+    },
     {
       "declarationId": 8419,
       "natureType": 16,
@@ -78,8 +90,208 @@
       "deliveryDate": "2024-05-27T14:41:24.327Z"
     }
   ],
-  "mostRecentDeclarationId": 8419,
+  "mostRecentDeclarationId": 14782,
   "content": [
+    {
+      "declarationId": 14782,
+      "fields": [
+        {
+          "uuid": "b8de313d-cc0d-445d-b211-368794d7a2df",
+          "label": "Exercício de funções em regime de exclusividade",
+          "type": "RadioBtn",
+          "value": "1"
+        },
+        {
+          "uuid": "54854c64-5845-40bb-a536-8c03da55420a",
+          "label": "Sexo",
+          "type": "RadioBtn",
+          "value": "F"
+        },
+        {
+          "uuid": "a5bf96eb-8af0-4c05-bb76-a15f57f8490d",
+          "label": "Naturalidade",
+          "type": "Text",
+          "value": "São Jorge de Arroios"
+        },
+        {
+          "uuid": "25fa81a1-70d2-4fca-8292-4717ba2e8cdb",
+          "label": "Data nascimento",
+          "type": "DatePicker",
+          "value": "1982-09-28T00:00:00"
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826211",
+          "label": "Estado Civil",
+          "type": "Multiselect",
+          "value": 0
+        },
+        {
+          "uuid": "2b75bfd8-392e-49d7-866f-1353a5e765c3",
+          "label": "Concelho",
+          "type": "Text",
+          "value": "Oeiras"
+        }
+      ],
+      "lists": [
+        {
+          "templateUuid": "70fdd906-58d5-4682-967d-90ae90805436",
+          "rowIndex": 0,
+          "cells": {
+            "col4": 0.0833,
+            "col17": null
+          }
+        },
+        {
+          "templateUuid": "70fdd906-58d5-4682-967d-90ae90805436",
+          "rowIndex": 1,
+          "cells": {
+            "col4": 0.0792,
+            "col17": null
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 0,
+          "cells": {
+            "col1": "Presidente",
+            "col2": "Associação Regional de Bridge de Lisboa",
+            "col3": "Desporto, sem fins lucrativos",
+            "col4": "Lisboa",
+            "col5": "0",
+            "col6": "2021-01-01T14:31:00Z",
+            "col7": "2023-07-17T13:36:00Z",
+            "col8": "false",
+            "col9": "506995100"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 1,
+          "cells": {
+            "col1": "Deputada Assembleia Municipal Oeiras",
+            "col2": "Assembleia Municipal Oeiras",
+            "col3": "Autarquia",
+            "col4": "Oeiras",
+            "col5": "0",
+            "col6": "2021-09-25T23:00:00Z",
+            "col7": "2024-12-04T15:15:00Z",
+            "col8": "false",
+            "col9": "500745943"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 2,
+          "cells": {
+            "col1": "Presidente do Conselho Nacional",
+            "col2": "Iniciativa Liberal",
+            "col3": "Partido Político",
+            "col4": "Porto",
+            "col5": "0",
+            "col6": "2021-03-27T16:15:00Z",
+            "col7": "2023-02-26T16:17:00Z",
+            "col8": "false",
+            "col9": "514813911"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 3,
+          "cells": {
+            "col1": "Membro do Conselho Nacional",
+            "col2": "Iniciativa Liberal",
+            "col3": "Partido Político",
+            "col4": "Porto",
+            "col5": "0",
+            "col6": "2023-02-26T16:18:00Z",
+            "col7": "2025-02-02T15:39:00Z",
+            "col8": "false",
+            "col9": "514813911"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 4,
+          "cells": {
+            "col1": "Chefe de Gabinete do Grupo Parlamentar da Iniciativa Liberal",
+            "col2": "Assembleia da República",
+            "col3": "Órgão de soberania",
+            "col4": "Lisboa",
+            "col5": "1",
+            "col6": "2023-03-01T16:21:00Z",
+            "col7": "2024-03-25T16:21:00Z",
+            "col8": "false",
+            "col9": "600054128"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 5,
+          "cells": {
+            "col1": "Membro da Comissão Executiva",
+            "col2": "Iniciativa Liberal",
+            "col3": "Partido Politico",
+            "col4": "Porto",
+            "col5": "0",
+            "col6": "2025-02-02T15:38:00Z",
+            "col7": "2025-07-18T23:00:00Z",
+            "col8": "false",
+            "col9": "514813911"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 6,
+          "cells": {
+            "col1": "Presidente da Comissão Executiva",
+            "col2": "Iniciativa Liberal",
+            "col3": "Partido Político",
+            "col4": "Porto",
+            "col5": "0",
+            "col6": "2025-07-18T23:00:00Z",
+            "col7": null,
+            "col8": null,
+            "col9": "514813911"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 7,
+          "cells": {
+            "col1": "Deputada Assembleia República",
+            "col2": "Assembleia da República",
+            "col3": "Órgão de soberania",
+            "col4": "Lisboa",
+            "col5": "1",
+            "col6": "2024-03-10T09:54:00Z",
+            "col7": "2025-05-18T08:55:00Z",
+            "col8": null,
+            "col9": "500379327"
+          }
+        },
+        {
+          "templateUuid": "62fb0107-a68d-4ba2-822b-bc8adc54369b",
+          "rowIndex": 0,
+          "cells": {
+            "col1": "Senhas de presença",
+            "col2": "Assembleia Municipal de Oeiras",
+            "col3": "Assembleia Municipal",
+            "col4": "Senhas de presença em reuniões da Assembleia Municipal",
+            "col5": "2021-09-25T23:00:00Z",
+            "col6": "500745943",
+            "col7": "2024-12-04T00:00:00Z",
+            "col8": 0,
+            "col9": null
+          }
+        }
+      ],
+      "hiddenByReason": {
+        "0": 287,
+        "1": 111,
+        "4": 12,
+        "5": 2
+      }
+    },
     {
       "declarationId": 8419,
       "fields": [
@@ -949,7 +1161,7 @@
   "provenance": {
     "sourceId": "entidade_transparencia",
     "sourceUrl": "https://entidadetransparencia.pt/titularidades/holder-5947/declaracoes",
-    "fetchedAt": "2026-04-22T16:14:26.076Z",
+    "fetchedAt": "2026-12-16T16:05:53.439Z",
     "extractorVersion": "ept-declarations@0.2.0"
   }
 }

@@ -7,14 +7,14 @@
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 68,
-    "supplierCount": 7,
-    "supplierTotalEUR": 78194,
-    "buyerCount": 61,
-    "buyerTotalEUR": 522343.5
+    "totalContracts": 72,
+    "supplierCount": 8,
+    "supplierTotalEUR": 85994,
+    "buyerCount": 64,
+    "buyerTotalEUR": 576593.5
   },
   "politicians": [
     {
@@ -29,15 +29,15 @@
       ],
       "ongoing": true,
       "exposure": {
-        "contractCount": 5,
-        "totalValueEUR": 59494,
+        "contractCount": 6,
+        "totalValueEUR": 67294,
         "ajusteDiretoCount": 4,
         "ajusteDiretoValueEUR": 53241.6,
-        "distinctBuyers": 2,
+        "distinctBuyers": 3,
         "firstYear": 2015,
-        "lastYear": 2019,
-        "duringLinkCount": 0,
-        "duringLinkValueEUR": 0
+        "lastYear": 2026,
+        "duringLinkCount": 1,
+        "duringLinkValueEUR": 7800
       }
     }
   ],
@@ -178,14 +178,14 @@
       {
         "year": 2026,
         "supplier": {
-          "count": 0,
-          "valueEUR": 0
+          "count": 1,
+          "valueEUR": 7800
         },
         "buyer": {
-          "count": 2,
-          "valueEUR": 44000
+          "count": 3,
+          "valueEUR": 54250
         },
-        "competitorCount": 0
+        "competitorCount": 3
       }
     ],
     "byProcedureType": {
@@ -194,8 +194,8 @@
         "valueEUR": 53241.6
       },
       "Consulta Prévia": {
-        "count": 1,
-        "valueEUR": 6252.4
+        "count": 2,
+        "valueEUR": 14052.4
       }
     },
     "supplierTop": [
@@ -205,7 +205,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 30000,
         "otherPartyNif": "505037700",
-        "otherPartyName": "CMPH - DomusSocial - Empresa de Habitação e Manutenção do Município do Porto, E. M.",
+        "otherPartyName": "CMPH - DomusSocial - Empresa de Habitação e Manutenção do Município do Porto, EM",
         "object": "Contratação de serviços de dinamização sócio-cultural direccionada às populações dos bairros municipais do Porto (PC.001.2015.756)"
       },
       {
@@ -214,7 +214,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 8997.6,
         "otherPartyNif": "501442600",
-        "otherPartyName": "Instituto do Emprego e da Formação Profissional, I. P.",
+        "otherPartyName": "Centro de Formação e Reabilitação Profissional de Alcoitão",
         "object": "AQUISIÇÃO DE SERVIÇOS DE CEDÊNCIA DE ESPAÇOS  PARA FORMAÇÃO PROFISSIONAL E SERVIÇOS CONEXOS DESTINADOS AO DESENVOLVIMENTO DE UMA AÇÃO EFA B3"
       },
       {
@@ -223,8 +223,17 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 8160,
         "otherPartyNif": "501442600",
-        "otherPartyName": "Instituto do Emprego e da Formação Profissional, I. P.",
+        "otherPartyName": "Centro de Formação e Reabilitação Profissional de Alcoitão",
         "object": "SERVIÇOS DE CEDÊNCIA DE ESPAÇOS PARA FORMAÇÃO PROFISSIONAL E SERVIÇOS CONEXOS DESTINADOS AO DESENVOLVIMENTO DE VA EQ - 1600H"
+      },
+      {
+        "id": 15739154,
+        "date": "2026-10-01",
+        "procedureType": "Consulta Prévia",
+        "valueEUR": 7800,
+        "otherPartyNif": "507718640",
+        "otherPartyName": "Ágora - Cultura e Desporto do Porto, E.M., S.A.",
+        "object": "Aquisição de serviços de aulas da modalidade de Rugby, no âmbito do programa desportivo municipal - Desporto no Bairro e Missão Férias"
       },
       {
         "id": 6282243,
@@ -232,7 +241,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 6252.4,
         "otherPartyNif": "501442600",
-        "otherPartyName": "Instituto do Emprego e da Formação Profissional, I. P.",
+        "otherPartyName": "Centro de Formação e Reabilitação Profissional de Alcoitão",
         "object": "AQUISIÇÃO DE SERVIÇOS DE CEDÊNCIA DE ESPAÇOS PARA FORMAÇÃO PROFISSIONAL E SERVIÇOS CONEXOS, DESTINADOS AO DESENVOLVIMENTO DE UMA AÇÃO DE FOR"
       },
       {
@@ -241,7 +250,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 6084,
         "otherPartyNif": "501442600",
-        "otherPartyName": "Instituto do Emprego e da Formação Profissional, I. P.",
+        "otherPartyName": "Centro de Formação e Reabilitação Profissional de Alcoitão",
         "object": "PA 20183211243 - Aquisição de serviços de cedência de espaços para a formação profissional e serviços conexos destinados ao desenvolvimento "
       }
     ],
@@ -422,6 +431,15 @@
         "otherPartyNif": "509985661",
         "otherPartyName": "Miguel Novo Design Studio Unip. Lda",
         "object": "Aquisição de Serviços de Design Gráfico"
+      },
+      {
+        "id": 15594132,
+        "date": "2026-08-31",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 10250,
+        "otherPartyNif": "509985661",
+        "otherPartyName": "Miguel Novo Design Studio, Unipessoal Lda.,",
+        "object": "Aquisição de serviços de design gráfico"
       },
       {
         "id": 6684735,
@@ -664,24 +682,44 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 2400,
         "object": "formação"
-      },
-      {
-        "id": 1299359,
-        "date": "2014-01-02",
-        "procedureType": "Ajuste Direto Regime Geral",
-        "valueEUR": 2400,
-        "object": "aquisição serviços de formação na área de rugby"
       }
     ],
     "competitorTop": [
+      {
+        "id": 15739153,
+        "date": "2026-09-25",
+        "procedureType": "Consulta Prévia",
+        "valueEUR": 9400,
+        "otherPartyNif": "507718640",
+        "otherPartyName": "Ágora - Cultura e Desporto do Porto, E.M., S.A.",
+        "object": "Aquisição de serviços de aulas da modalidade de Rugby, no âmbito do programa desportivo municipal - Desporto no Bairro e Missão Férias"
+      },
       {
         "id": 5939796,
         "date": "2019-09-11",
         "procedureType": "Consulta Prévia",
         "valueEUR": 8515.57,
         "otherPartyNif": "501442600",
-        "otherPartyName": "Instituto do Emprego e Formação Profissional, IP",
+        "otherPartyName": "Centro de Formação e Reabilitação Profissional de Alcoitão",
         "object": "AQUISIÇÃO DE SERVIÇOS DE CEDÊNCIA DE ESPAÇOS PARA FORMAÇÃO PROFISSIONAL E SERVIÇOS CONEXOS, DESTINADOS AO DESENVOLVIMENTO DE UMA AÇÃO DE FOR"
+      },
+      {
+        "id": 15739916,
+        "date": "2026-09-30",
+        "procedureType": "Consulta Prévia",
+        "valueEUR": 7800,
+        "otherPartyNif": "507718640",
+        "otherPartyName": "Ágora - Cultura e Desporto do Porto, E.M., S.A.",
+        "object": "Aquisição de serviços de aulas da modalidade de Rugby, no âmbito do programa desportivo municipal - Desporto no Bairro e Missão Férias"
+      },
+      {
+        "id": 15739921,
+        "date": "2026-09-28",
+        "procedureType": "Consulta Prévia",
+        "valueEUR": 7800,
+        "otherPartyNif": "507718640",
+        "otherPartyName": "Ágora - Cultura e Desporto do Porto, E.M., S.A.",
+        "object": "Aquisição de serviços de aulas da modalidade de Rugby, no âmbito do programa desportivo municipal - Desporto no Bairro e Missão Férias"
       }
     ],
     "supplierNotShown": {
@@ -689,8 +727,8 @@
       "valueEUR": 0
     },
     "buyerNotShown": {
-      "count": 13,
-      "valueEUR": 17570.74
+      "count": 14,
+      "valueEUR": 19970.74
     },
     "amendments": {
       "amendedContractCount": 0,
@@ -700,20 +738,26 @@
       "withAnuncioCount": 0,
       "meanDiscountPct": null
     },
-    "distinctBuyers": 2,
+    "distinctBuyers": 3,
     "distinctSuppliers": 17,
     "topBuyers": [
       {
         "nif": "505037700",
-        "name": "CMPH - DomusSocial - Empresa de Habitação e Manutenção do Município do Porto, E. M.",
+        "name": "CMPH - DomusSocial - Empresa de Habitação e Manutenção do Município do Porto, EM",
         "count": 1,
         "valueEUR": 30000
       },
       {
         "nif": "501442600",
-        "name": "Instituto do Emprego e da Formação Profissional, I. P.",
+        "name": "Centro de Formação e Reabilitação Profissional de Alcoitão",
         "count": 4,
         "valueEUR": 29494
+      },
+      {
+        "nif": "507718640",
+        "name": "Ágora - Cultura e Desporto do Porto, E.M., S.A.",
+        "count": 1,
+        "valueEUR": 7800
       }
     ],
     "topSuppliers": [
@@ -766,16 +810,16 @@
         "valueEUR": 22521.6
       },
       {
+        "nif": "509985661",
+        "name": "Miguel Novo Design Studio Unip. Lda",
+        "count": 2,
+        "valueEUR": 20500
+      },
+      {
         "nif": "507252659",
         "name": "TAXBASE - ASSESSORIA CONTABILÍSTICA, FISCAL E FINANCEIRA, UNIPESSOAL, LDA.",
         "count": 1,
         "valueEUR": 19312
-      },
-      {
-        "nif": "505510430",
-        "name": "MÁRIO SOUSA LDA.",
-        "count": 1,
-        "valueEUR": 12870
       }
     ]
   }

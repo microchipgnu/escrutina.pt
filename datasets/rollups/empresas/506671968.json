@@ -7,14 +7,14 @@
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 11,
+    "totalContracts": 12,
     "supplierCount": 0,
     "supplierTotalEUR": 0,
-    "buyerCount": 11,
-    "buyerTotalEUR": 656409.16
+    "buyerCount": 12,
+    "buyerTotalEUR": 706064.16
   },
   "politicians": [
     {
@@ -104,6 +104,18 @@
           "valueEUR": 62423.5
         },
         "competitorCount": 0
+      },
+      {
+        "year": 2026,
+        "supplier": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "buyer": {
+          "count": 1,
+          "valueEUR": 49655
+        },
+        "competitorCount": 0
       }
     ],
     "byProcedureType": {},
@@ -144,6 +156,15 @@
         "otherPartyNif": "505276135",
         "otherPartyName": "A. L. & A. J. Construção Civil Unipessoal, Lda",
         "object": "Requalificação do Espaço Envolvente ao Largo da Capela de S. Silvestre"
+      },
+      {
+        "id": 15607022,
+        "date": "2026-07-30",
+        "procedureType": "Consulta Prévia",
+        "valueEUR": 49655,
+        "otherPartyNif": "503335096",
+        "otherPartyName": "Irmãos Almeida Cabral, Lda",
+        "object": "CPRE 2026/0001 - Reposição e reparação de infraestruturas e equipamentos públicos municipais de suporte às populações destruídos pelos incên"
       },
       {
         "id": 698534,
@@ -189,7 +210,7 @@
       "meanDiscountPct": null
     },
     "distinctBuyers": 0,
-    "distinctSuppliers": 3,
+    "distinctSuppliers": 4,
     "topBuyers": [],
     "topSuppliers": [
       {
@@ -209,6 +230,12 @@
         "name": "Floresta Bem Cuidada, Lda",
         "count": 1,
         "valueEUR": 76330.88
+      },
+      {
+        "nif": "503335096",
+        "name": "Irmãos Almeida Cabral, Lda",
+        "count": 1,
+        "valueEUR": 49655
       }
     ]
   }

@@ -9,14 +9,14 @@
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 49,
-    "supplierCount": 0,
-    "supplierTotalEUR": 0,
-    "buyerCount": 49,
-    "buyerTotalEUR": 491010.8
+    "totalContracts": 54,
+    "supplierCount": 1,
+    "supplierTotalEUR": 140000,
+    "buyerCount": 53,
+    "buyerTotalEUR": 519063.91
   },
   "politicians": [
     {
@@ -33,7 +33,17 @@
         "tesoureiro"
       ],
       "ongoing": true,
-      "exposure": null
+      "exposure": {
+        "contractCount": 1,
+        "totalValueEUR": 140000,
+        "ajusteDiretoCount": 0,
+        "ajusteDiretoValueEUR": 0,
+        "distinctBuyers": 1,
+        "firstYear": 2026,
+        "lastYear": 2026,
+        "duringLinkCount": 1,
+        "duringLinkValueEUR": 140000
+      }
     },
     {
       "holderId": 9355,
@@ -46,7 +56,17 @@
         "Vogal"
       ],
       "ongoing": false,
-      "exposure": null
+      "exposure": {
+        "contractCount": 1,
+        "totalValueEUR": 140000,
+        "ajusteDiretoCount": 0,
+        "ajusteDiretoValueEUR": 0,
+        "distinctBuyers": 1,
+        "firstYear": 2026,
+        "lastYear": 2026,
+        "duringLinkCount": 0,
+        "duringLinkValueEUR": 0
+      }
     }
   ],
   "activity": {
@@ -186,18 +206,33 @@
       {
         "year": 2026,
         "supplier": {
-          "count": 0,
-          "valueEUR": 0
+          "count": 1,
+          "valueEUR": 140000
         },
         "buyer": {
-          "count": 5,
-          "valueEUR": 35583.74
+          "count": 7,
+          "valueEUR": 48492.85
         },
         "competitorCount": 0
       }
     ],
-    "byProcedureType": {},
-    "supplierTop": [],
+    "byProcedureType": {
+      "Contratação excluída II": {
+        "count": 1,
+        "valueEUR": 140000
+      }
+    },
+    "supplierTop": [
+      {
+        "id": 15686003,
+        "date": "2026-04-28",
+        "procedureType": "Contratação excluída II",
+        "valueEUR": 140000,
+        "otherPartyNif": "506833224",
+        "otherPartyName": "Municipio de Vila Real de Santo António",
+        "object": "Atribuição de apoio financeiro, no âmbito da delegação de competências da Câmara Municipal na Junta de Freguesia de VRSA"
+      }
+    ],
     "buyerTop": [
       {
         "id": 3566947,
@@ -273,6 +308,15 @@
         "otherPartyNif": "507673638",
         "otherPartyName": "Web4u, L.da",
         "object": "Assistência Informática no âmbito do programa cresce2020"
+      },
+      {
+        "id": 15736206,
+        "date": "2026-10-02",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 10569.11,
+        "otherPartyNif": "504476084",
+        "otherPartyName": "Sulcones",
+        "object": "aquisição de material de limpeza para as Escolas"
       },
       {
         "id": 12326724,
@@ -531,6 +575,15 @@
         "object": "Ajuste Direto para Consultoria Autárquica e Financeira"
       },
       {
+        "id": 15441599,
+        "date": "2026-07-27",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 2340,
+        "otherPartyNif": "513415734",
+        "otherPartyName": "Localgest - Serviços de Contabilidade e Gestão, Unipessoal Lda",
+        "object": "serviços de consultoria especializada para a elaboração de peças procedimentais, assessoria técnica e acompanhamento jurídico-administrativo"
+      },
+      {
         "id": 2501015,
         "date": "2016-10-06",
         "procedureType": "Ajuste Direto Regime Geral",
@@ -585,15 +638,22 @@
       "withAnuncioCount": 0,
       "meanDiscountPct": null
     },
-    "distinctBuyers": 0,
-    "distinctSuppliers": 7,
-    "topBuyers": [],
+    "distinctBuyers": 1,
+    "distinctSuppliers": 8,
+    "topBuyers": [
+      {
+        "nif": "506833224",
+        "name": "Municipio de Vila Real de Santo António",
+        "count": 1,
+        "valueEUR": 140000
+      }
+    ],
     "topSuppliers": [
       {
         "nif": "504476084",
         "name": "Sulcones - Comercio de Produtos Alimentares, SA",
-        "count": 8,
-        "valueEUR": 53348.39
+        "count": 9,
+        "valueEUR": 63917.5
       },
       {
         "nif": "507673638",
@@ -630,6 +690,12 @@
         "name": "Alltrain, Consultores, Lda.",
         "count": 1,
         "valueEUR": 3150
+      },
+      {
+        "nif": "513415734",
+        "name": "Localgest - Serviços de Contabilidade e Gestão, Unipessoal Lda",
+        "count": 1,
+        "valueEUR": 2340
       }
     ]
   }

@@ -2,9 +2,21 @@
   "schemaVersion": 1,
   "holderId": 7226,
   "name": "Ricardo Miguel Correia Leitão Ferreira da Silva",
-  "nif": "197326501",
+  "nif": null,
   "oppositionKeys": [],
   "declarations": [
+    {
+      "declarationId": 14931,
+      "natureType": 4,
+      "natureTypeLabel": "Cessação",
+      "year": 2026,
+      "startDate": "2021-10-20T20:40:00.000Z",
+      "endDate": "2025-11-01T11:05:00.000Z",
+      "entity": "Câmara Municipal da Covilhã",
+      "board": "Câmara Municipal",
+      "role": "Vereador",
+      "deliveryDate": "2026-10-08T11:07:37.900Z"
+    },
     {
       "declarationId": 13061,
       "natureType": 1,
@@ -18,8 +30,87 @@
       "deliveryDate": "2026-02-26T10:12:16.537Z"
     }
   ],
-  "mostRecentDeclarationId": 13061,
+  "mostRecentDeclarationId": 14931,
   "content": [
+    {
+      "declarationId": 14931,
+      "fields": [
+        {
+          "uuid": "b8de313d-cc0d-445d-b211-368794d7a2df",
+          "label": "Exercício de funções em regime de exclusividade",
+          "type": "RadioBtn",
+          "value": "0"
+        },
+        {
+          "uuid": "54854c64-5845-40bb-a536-8c03da55420a",
+          "label": "Sexo",
+          "type": "RadioBtn",
+          "value": "M"
+        },
+        {
+          "uuid": "a5bf96eb-8af0-4c05-bb76-a15f57f8490d",
+          "label": "Naturalidade",
+          "type": "Text",
+          "value": "Covilhã"
+        },
+        {
+          "uuid": "25fa81a1-70d2-4fca-8292-4717ba2e8cdb",
+          "label": "Data nascimento",
+          "type": "DatePicker",
+          "value": "1970-07-17T00:00:00"
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826211",
+          "label": "Estado Civil",
+          "type": "Multiselect",
+          "value": 2
+        },
+        {
+          "uuid": "2b75bfd8-392e-49d7-866f-1353a5e765c3",
+          "label": "Concelho",
+          "type": "Text",
+          "value": "Covilhã"
+        }
+      ],
+      "lists": [
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 0,
+          "cells": {
+            "col1": "Vereador sem Pelouros",
+            "col2": "Municipio da Covilhã",
+            "col3": "Pública",
+            "col4": "Covilhã",
+            "col5": "0",
+            "col6": "2021-10-19T23:00:00Z",
+            "col7": "2025-11-01T00:00:00Z",
+            "col8": null,
+            "col9": "505330768"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 1,
+          "cells": {
+            "col1": "Diretor do Agrupamento de Escolas",
+            "col2": "AE A Lã e a Neve",
+            "col3": "Pública",
+            "col4": "Covilhã",
+            "col5": "1",
+            "col6": "2017-07-16T23:00:00Z",
+            "col7": "2025-02-23T00:00:00Z",
+            "col8": null,
+            "col9": "600074471"
+          }
+        }
+      ],
+      "hiddenByReason": {
+        "0": 265,
+        "1": 120,
+        "4": 14,
+        "5": 1
+      }
+    },
     {
       "declarationId": 13061,
       "fields": [
@@ -115,7 +206,7 @@
   "provenance": {
     "sourceId": "entidade_transparencia",
     "sourceUrl": "https://entidadetransparencia.pt/titularidades/holder-7226/declaracoes",
-    "fetchedAt": "2026-07-27T06:33:40.564Z",
+    "fetchedAt": "2026-12-16T16:11:44.238Z",
     "extractorVersion": "ept-declarations@0.2.0"
   }
 }

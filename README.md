@@ -41,27 +41,27 @@ factual, source-cited, neutrally worded.
 
 ## Current corpus
 
-Snapshot of 2026-07-27 (`bun run data:check` reports drift against upstream).
+Snapshot of 2026-12-16 (`bun run data:check` reports drift against upstream).
 
 | Dataset | Scale |
 |---|---|
-| Politicos (EpT) | 7,831 people, from 7,837 holder records |
-| Contratos públicos (BASE) | 2,221,306 contracts, 2012 – 2026-07-25 |
-| Deputy activity (parlamento.pt) | 4 legislatures (XIV–XVII), 40,726 sponsored bills, 19,047 interventions |
-| Supplier-side politico↔contract matches | 762,517 |
-| Distinct (politico × company) pairs | 3,566 — Tier A 215, B 1,261, C 2,090 |
-| Deputy-matched pairs | 36 (Tier A 10, B 10, C 16) |
-| Published-quality findings | 6 draft |
+| Politicos (EpT) | 8,286 people, from 8,289 holder records |
+| Contratos públicos (BASE) | 2,309,350 contracts, 2012 – 2026-12-05 |
+| Deputy activity (parlamento.pt) | 4 legislatures (XIV–XVII), 55,145 sponsored bills, 23,174 interventions |
+| Supplier-side politico↔contract matches | 899,912 |
+| Distinct (politico × company) pairs | 3,938 — Tier A 231, B 1,433, C 2,274 |
+| Deputy-matched pairs | 32 (Tier A 11, B 7, C 14) |
+| Findings | 2 published, 11 draft |
 
 EpT issues a holder record per *titularidade*, so a person holding two
 offices appears twice. The join collapses those on titular NIF + name and
-takes the union of their declarations — hence 7,831 people from 7,837
+takes the union of their declarations — hence 8,286 people from 8,289
 records.
 
-The EpT register lists **12,138** titulares, but 4,307 of them have filed
+The EpT register lists **12,615** titulares, but 4,333 of them have filed
 no declaration at all — they exist in the register with nothing to read.
-So 7,837 decoded records is near-complete coverage of what is actually
-declared, not 65% of the register.
+So 8,289 decoded records is near-complete coverage of what is actually
+declared, not 66% of the register.
 
 ## Quick start
 

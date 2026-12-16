@@ -9,14 +9,14 @@
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 14,
-    "supplierCount": 3,
-    "supplierTotalEUR": 151990,
-    "buyerCount": 11,
-    "buyerTotalEUR": 522177.5
+    "totalContracts": 21,
+    "supplierCount": 5,
+    "supplierTotalEUR": 291750,
+    "buyerCount": 16,
+    "buyerTotalEUR": 913892.45
   },
   "politicians": [
     {
@@ -31,8 +31,8 @@
       ],
       "ongoing": false,
       "exposure": {
-        "contractCount": 4,
-        "totalValueEUR": 208590,
+        "contractCount": 5,
+        "totalValueEUR": 291750,
         "ajusteDiretoCount": 2,
         "ajusteDiretoValueEUR": 76410,
         "distinctBuyers": 2,
@@ -54,8 +54,8 @@
       ],
       "ongoing": false,
       "exposure": {
-        "contractCount": 4,
-        "totalValueEUR": 208590,
+        "contractCount": 5,
+        "totalValueEUR": 291750,
         "ajusteDiretoCount": 2,
         "ajusteDiretoValueEUR": 76410,
         "distinctBuyers": 2,
@@ -77,15 +77,15 @@
       ],
       "ongoing": true,
       "exposure": {
-        "contractCount": 4,
-        "totalValueEUR": 208590,
+        "contractCount": 5,
+        "totalValueEUR": 291750,
         "ajusteDiretoCount": 2,
         "ajusteDiretoValueEUR": 76410,
         "distinctBuyers": 2,
         "firstYear": 2025,
         "lastYear": 2026,
-        "duringLinkCount": 4,
-        "duringLinkValueEUR": 208590
+        "duringLinkCount": 5,
+        "duringLinkValueEUR": 291750
       }
     }
   ],
@@ -106,20 +106,20 @@
       {
         "year": 2026,
         "supplier": {
-          "count": 2,
-          "valueEUR": 124280
+          "count": 3,
+          "valueEUR": 207440
         },
         "buyer": {
-          "count": 2,
-          "valueEUR": 24213.5
+          "count": 7,
+          "valueEUR": 415928.45
         },
         "competitorCount": 0
       }
     ],
     "byProcedureType": {
       "Setores especiais – isenção parte II": {
-        "count": 2,
-        "valueEUR": 132180
+        "count": 3,
+        "valueEUR": 215340
       },
       "Ajuste Direto Regime Geral": {
         "count": 2,
@@ -128,12 +128,21 @@
     },
     "supplierTop": [
       {
+        "id": 15633639,
+        "date": "2026-09-17",
+        "procedureType": "Setores especiais – isenção parte II",
+        "valueEUR": 83160,
+        "otherPartyNif": "503671320",
+        "otherPartyName": "Metro Mondego, S.A.",
+        "object": "Fornecimento de 180.000 cartões do tipo fanfold e 2.000 cartões pré-impressos, com layout MOVE-C"
+      },
+      {
         "id": 13740819,
         "date": "2026-02-27",
         "procedureType": "Setores especiais – isenção parte II",
         "valueEUR": 67680,
         "otherPartyNif": "503671320",
-        "otherPartyName": "Metro Mondego, SA",
+        "otherPartyName": "Metro Mondego, S.A.",
         "object": "Fornecimento de 144.000 cartões do tipo fanfold e 2.000 cartões pré-impressos, com layout MOVE-C"
       },
       {
@@ -142,7 +151,7 @@
         "procedureType": "Setores especiais – isenção parte II",
         "valueEUR": 64500,
         "otherPartyNif": "503671320",
-        "otherPartyName": "Metro Mondego, SA",
+        "otherPartyName": "Metro Mondego, S.A.",
         "object": "Aquisição de 150.000 cartões do tipo fanfold com layout MOVE-C"
       },
       {
@@ -176,6 +185,15 @@
         "object": "Contratação da conceção, desenvolvimento, instalação e colocação em serviço da Plataforma AGIT da Região de Coimbra (PARC)"
       },
       {
+        "id": 15590599,
+        "date": "2026-08-19",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 212914.95,
+        "otherPartyNif": "516150359",
+        "otherPartyName": "Transportes Metropolitanos de Lisboa, E.M.T., S.A.",
+        "object": "Fornecimento de cartões e bilhetes sem contacto"
+      },
+      {
         "id": 11336943,
         "date": "2025-04-08",
         "procedureType": "Ajuste Direto Regime Geral",
@@ -185,8 +203,35 @@
         "object": "Fornecimento de cartões e bilhetes sem contacto"
       },
       {
+        "id": 15370427,
+        "date": "2026-05-30",
+        "procedureType": "Consulta Prévia",
+        "valueEUR": 59400,
+        "otherPartyNif": "510603912",
+        "otherPartyName": "ENSOORIGINS, LDA",
+        "object": "Aquisição de serviços especializados de informática para apoio contínuo a infraestrutura informática da AGIT"
+      },
+      {
+        "id": 15370430,
+        "date": "2026-05-28",
+        "procedureType": "Consulta Prévia",
+        "valueEUR": 51800,
+        "otherPartyNif": "510603912",
+        "otherPartyName": "ENSOORIGINS, LDA",
+        "object": "Aquisição de serviços para o desenvolvimento de um software para a implementação de um sistema unificado de mobilidade pela AGIT"
+      },
+      {
         "id": 11362692,
         "date": "2025-04-17",
+        "procedureType": "Setores especiais – isenção parte II",
+        "valueEUR": 48000,
+        "otherPartyNif": "514208422",
+        "otherPartyName": "GAPLET - CONSULTORIA E SERVIÇOS, LDA",
+        "object": "Assessoria Técnica Especializada e Consultoria para a Implementação do Sistema de Bilhética Intermodal"
+      },
+      {
+        "id": 15370429,
+        "date": "2026-06-19",
         "procedureType": "Setores especiais – isenção parte II",
         "valueEUR": 48000,
         "otherPartyNif": "514208422",
@@ -210,6 +255,15 @@
         "otherPartyNif": "510603912",
         "otherPartyName": "ENSOORIGINS, LDA",
         "object": "Aquisição de serviços de informática."
+      },
+      {
+        "id": 15370428,
+        "date": "2026-07-16",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 19600,
+        "otherPartyNif": "513144110",
+        "otherPartyName": "MOTRIZ - Consultadoria, Lda",
+        "object": "Serviços de Consultoria no Apoio à Gestão"
       },
       {
         "id": 11361024,
@@ -288,9 +342,9 @@
     "topBuyers": [
       {
         "nif": "503671320",
-        "name": "Metro Mondego, SA",
-        "count": 2,
-        "valueEUR": 132180
+        "name": "Metro Mondego, S.A.",
+        "count": 3,
+        "valueEUR": 215340
       },
       {
         "nif": "680015965",
@@ -301,40 +355,40 @@
     ],
     "topSuppliers": [
       {
+        "nif": "516150359",
+        "name": "Transportes Metropolitanos de Lisboa, E.M.T., S.A.",
+        "count": 2,
+        "valueEUR": 345414.95
+      },
+      {
         "nif": "508357748",
         "name": "CARD4B SYSTEMS S.A.",
         "count": 1,
         "valueEUR": 233256
       },
       {
-        "nif": "516150359",
-        "name": "Transportes Metropolitanos de Lisboa, E.M.T., S.A.",
-        "count": 1,
-        "valueEUR": 132500
+        "nif": "510603912",
+        "name": "ENSOORIGINS, LDA",
+        "count": 3,
+        "valueEUR": 131000
       },
       {
         "nif": "514208422",
         "name": "GAPLET - CONSULTORIA E SERVIÇOS, LDA",
-        "count": 1,
-        "valueEUR": 48000
+        "count": 2,
+        "valueEUR": 96000
+      },
+      {
+        "nif": "513144110",
+        "name": "MOTRIZ - Consultadoria, Lda",
+        "count": 2,
+        "valueEUR": 35600
       },
       {
         "nif": "503000140",
         "name": "Rcsoft - Sistemas de Informação Unipessoal, Lda",
         "count": 1,
         "valueEUR": 27573
-      },
-      {
-        "nif": "510603912",
-        "name": "ENSOORIGINS, LDA",
-        "count": 1,
-        "valueEUR": 19800
-      },
-      {
-        "nif": "513144110",
-        "name": "MOTRIZ - Consultadoria, Lda",
-        "count": 1,
-        "valueEUR": 16000
       },
       {
         "nif": "504033441",

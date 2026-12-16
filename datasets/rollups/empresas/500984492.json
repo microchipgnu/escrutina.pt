@@ -6,18 +6,19 @@
     "Colégio de Saúde Pública da Ordem dos Médicos",
     "Ordem dos Médicos",
     "Ordem dos médicos",
-    "Secção Regional Norte Ordem dos Médicos"
+    "Secção Regional Norte Ordem dos Médicos",
+    "Sub-regiao de Bragança da Ordem dos Médicos"
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 909,
+    "totalContracts": 966,
     "supplierCount": 1,
     "supplierTotalEUR": 243.9,
-    "buyerCount": 908,
-    "buyerTotalEUR": 19529316.76
+    "buyerCount": 965,
+    "buyerTotalEUR": 20779414.54
   },
   "politicians": [
     {
@@ -101,6 +102,29 @@
         "Bastonário"
       ],
       "ongoing": false,
+      "exposure": {
+        "contractCount": 1,
+        "totalValueEUR": 243.9,
+        "ajusteDiretoCount": 1,
+        "ajusteDiretoValueEUR": 243.9,
+        "distinctBuyers": 1,
+        "firstYear": 2015,
+        "lastYear": 2015,
+        "duringLinkCount": 0,
+        "duringLinkValueEUR": 0
+      }
+    },
+    {
+      "holderId": 10804,
+      "name": "Cristiana Margarida Fernandes Batouxas",
+      "tier": "B",
+      "kinds": [
+        "activity"
+      ],
+      "roles": [
+        "Vice presidente"
+      ],
+      "ongoing": true,
       "exposure": {
         "contractCount": 1,
         "totalValueEUR": 243.9,
@@ -314,8 +338,8 @@
           "valueEUR": 0
         },
         "buyer": {
-          "count": 36,
-          "valueEUR": 909477.8
+          "count": 80,
+          "valueEUR": 1647377.52
         },
         "competitorCount": 0
       }
@@ -333,7 +357,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 243.9,
         "otherPartyNif": "508142156",
-        "otherPartyName": "Centro Hospitalar Vila Nova de Gaia - Espinho, E. P. E.",
+        "otherPartyName": "Unidade Local de Saúde de Gaia\\/Espinho, EPE",
         "object": "Serviços de Assistencia Tecnica"
       }
     ],
@@ -805,8 +829,8 @@
       "valueEUR": 0
     },
     "buyerNotShown": {
-      "count": 827,
-      "valueEUR": 11745689.91
+      "count": 871,
+      "valueEUR": 12483589.63
     },
     "amendments": {
       "amendedContractCount": 0,
@@ -817,11 +841,11 @@
       "meanDiscountPct": null
     },
     "distinctBuyers": 1,
-    "distinctSuppliers": 329,
+    "distinctSuppliers": 340,
     "topBuyers": [
       {
         "nif": "508142156",
-        "name": "Centro Hospitalar Vila Nova de Gaia - Espinho, E. P. E.",
+        "name": "Unidade Local de Saúde de Gaia\\/Espinho, EPE",
         "count": 1,
         "valueEUR": 243.9
       }

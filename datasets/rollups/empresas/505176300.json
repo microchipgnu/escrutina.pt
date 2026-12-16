@@ -9,14 +9,14 @@
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 1477,
-    "supplierCount": 15,
-    "supplierTotalEUR": 560988.71,
-    "buyerCount": 1462,
-    "buyerTotalEUR": 714425721.76
+    "totalContracts": 1541,
+    "supplierCount": 17,
+    "supplierTotalEUR": 4078144.49,
+    "buyerCount": 1524,
+    "buyerTotalEUR": 744851973.21
   },
   "politicians": [
     {
@@ -31,15 +31,15 @@
       ],
       "ongoing": false,
       "exposure": {
-        "contractCount": 15,
-        "totalValueEUR": 560988.71,
+        "contractCount": 17,
+        "totalValueEUR": 4078144.49,
         "ajusteDiretoCount": 12,
         "ajusteDiretoValueEUR": 134989.26,
-        "distinctBuyers": 2,
+        "distinctBuyers": 3,
         "firstYear": 2016,
         "lastYear": 2025,
-        "duringLinkCount": 2,
-        "duringLinkValueEUR": 200149.45
+        "duringLinkCount": 4,
+        "duringLinkValueEUR": 3717305.23
       }
     },
     {
@@ -54,15 +54,15 @@
       ],
       "ongoing": true,
       "exposure": {
-        "contractCount": 15,
-        "totalValueEUR": 560988.71,
+        "contractCount": 17,
+        "totalValueEUR": 4078144.49,
         "ajusteDiretoCount": 12,
         "ajusteDiretoValueEUR": 134989.26,
-        "distinctBuyers": 2,
+        "distinctBuyers": 3,
         "firstYear": 2016,
         "lastYear": 2025,
-        "duringLinkCount": 2,
-        "duringLinkValueEUR": 416049.45
+        "duringLinkCount": 4,
+        "duringLinkValueEUR": 3933205.23
       }
     },
     {
@@ -77,15 +77,15 @@
       ],
       "ongoing": true,
       "exposure": {
-        "contractCount": 15,
-        "totalValueEUR": 560988.71,
+        "contractCount": 17,
+        "totalValueEUR": 4078144.49,
         "ajusteDiretoCount": 12,
         "ajusteDiretoValueEUR": 134989.26,
-        "distinctBuyers": 2,
+        "distinctBuyers": 3,
         "firstYear": 2016,
         "lastYear": 2025,
-        "duringLinkCount": 2,
-        "duringLinkValueEUR": 416049.45
+        "duringLinkCount": 4,
+        "duringLinkValueEUR": 3933205.23
       }
     }
   ],
@@ -122,8 +122,8 @@
           "valueEUR": 0
         },
         "buyer": {
-          "count": 49,
-          "valueEUR": 9136952.45
+          "count": 48,
+          "valueEUR": 9129065.75
         },
         "competitorCount": 0
       },
@@ -218,8 +218,8 @@
           "valueEUR": 0
         },
         "buyer": {
-          "count": 82,
-          "valueEUR": 89656555.47
+          "count": 80,
+          "valueEUR": 89615140.46
         },
         "competitorCount": 0
       },
@@ -242,16 +242,16 @@
           "valueEUR": 0
         },
         "buyer": {
-          "count": 146,
-          "valueEUR": 188391996.66
+          "count": 151,
+          "valueEUR": 188985210.74
         },
         "competitorCount": 0
       },
       {
         "year": 2025,
         "supplier": {
-          "count": 1,
-          "valueEUR": 225850
+          "count": 3,
+          "valueEUR": 3743005.78
         },
         "buyer": {
           "count": 169,
@@ -266,13 +266,17 @@
           "valueEUR": 0
         },
         "buyer": {
-          "count": 96,
-          "valueEUR": 41169883.46
+          "count": 131,
+          "valueEUR": 52737092.18
         },
         "competitorCount": 0
       }
     ],
     "byProcedureType": {
+      "Contratação excluída II": {
+        "count": 2,
+        "valueEUR": 3517155.78
+      },
       "Setores especiais – isenção parte II": {
         "count": 2,
         "valueEUR": 416049.45
@@ -288,6 +292,15 @@
     },
     "supplierTop": [
       {
+        "id": 15892568,
+        "date": "2025-02-19",
+        "procedureType": "Contratação excluída II",
+        "valueEUR": 3475345.57,
+        "otherPartyNif": "505170876",
+        "otherPartyName": "MUNICIPIO DE LAGOS",
+        "object": "Fornecimento de água em alta e tratamento de efluentes no concelho de Lagos"
+      },
+      {
         "id": 11968983,
         "date": "2025-11-05",
         "procedureType": "Setores especiais – isenção parte II",
@@ -302,8 +315,17 @@
         "procedureType": "Setores especiais – isenção parte II",
         "valueEUR": 190199.45,
         "otherPartyNif": "509133843",
-        "otherPartyName": "AgdA - Águas Públicas do Alentejo, S. A.",
+        "otherPartyName": "AgdA - Águas Públicas do Alentejo, SA",
         "object": "Serviços de Análises de Águas para Consumo Humano e de Assessoria na gestão dos dados analíticos a desenvolver no âmbito do Plano de Monitor"
+      },
+      {
+        "id": 16053971,
+        "date": "2025-02-19",
+        "procedureType": "Contratação excluída II",
+        "valueEUR": 41810.21,
+        "otherPartyNif": "505170876",
+        "otherPartyName": "MUNICIPIO DE LAGOS",
+        "object": "Taxa de Recursos Hídricos – Saneamento"
       },
       {
         "id": 3602739,
@@ -311,7 +333,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 20687.06,
         "otherPartyNif": "509133843",
-        "otherPartyName": "AgdA - Águas Públicas do Alentejo, S. A.",
+        "otherPartyName": "AgdA - Águas Públicas do Alentejo, SA",
         "object": "Análises PCQA-2ºTrimestre 2017"
       },
       {
@@ -320,7 +342,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 19500,
         "otherPartyNif": "509133843",
-        "otherPartyName": "AgdA - Águas Públicas do Alentejo, S. A.",
+        "otherPartyName": "AgdA - Águas Públicas do Alentejo, SA",
         "object": "Aquisição de serviços de Análises de Água Naturais"
       },
       {
@@ -329,7 +351,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 10969.5,
         "otherPartyNif": "509133843",
-        "otherPartyName": "AgdA - Águas Públicas do Alentejo, S. A.",
+        "otherPartyName": "AgdA - Águas Públicas do Alentejo, SA",
         "object": "Análises Aguas Residuais"
       },
       {
@@ -338,7 +360,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 10924.6,
         "otherPartyNif": "509133843",
-        "otherPartyName": "AgdA - Águas Públicas do Alentejo, S. A.",
+        "otherPartyName": "AgdA - Águas Públicas do Alentejo, SA",
         "object": "Análises Aguas Residuais"
       },
       {
@@ -347,7 +369,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 10649,
         "otherPartyNif": "509133843",
-        "otherPartyName": "AgdA - Águas Públicas do Alentejo, S. A.",
+        "otherPartyName": "AgdA - Águas Públicas do Alentejo, SA",
         "object": "Análises Aguas Residuais"
       },
       {
@@ -356,7 +378,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 10133,
         "otherPartyNif": "509133843",
-        "otherPartyName": "AgdA - Águas Públicas do Alentejo, S. A.",
+        "otherPartyName": "AgdA - Águas Públicas do Alentejo, SA",
         "object": "Análises AR - Set 2016"
       },
       {
@@ -365,7 +387,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 10009.6,
         "otherPartyNif": "509133843",
-        "otherPartyName": "AgdA - Águas Públicas do Alentejo, S. A.",
+        "otherPartyName": "AgdA - Águas Públicas do Alentejo, SA",
         "object": "Análises Aguas Residuais - Junho 2016"
       },
       {
@@ -374,7 +396,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 9950,
         "otherPartyNif": "680019600",
-        "otherPartyName": "Serviços Municipalizados da Câmara Municipal de Peniche",
+        "otherPartyName": "Serviços Municipalizados de Peniche",
         "object": "Monitorização do estado trófico da albufeira de S Domingos"
       },
       {
@@ -383,7 +405,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 9196.5,
         "otherPartyNif": "509133843",
-        "otherPartyName": "AgdA - Águas Públicas do Alentejo, S. A.",
+        "otherPartyName": "AgdA - Águas Públicas do Alentejo, SA",
         "object": "Análises Aguas Residuais"
       },
       {
@@ -392,7 +414,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 9185.2,
         "otherPartyNif": "509133843",
-        "otherPartyName": "AgdA - Águas Públicas do Alentejo, S. A.",
+        "otherPartyName": "AgdA - Águas Públicas do Alentejo, SA",
         "object": "Análises AR - Agosto 2016"
       },
       {
@@ -401,7 +423,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 8970,
         "otherPartyNif": "509133843",
-        "otherPartyName": "AgdA - Águas Públicas do Alentejo, S. A.",
+        "otherPartyName": "AgdA - Águas Públicas do Alentejo, SA",
         "object": "Análises Aguas Residuais"
       },
       {
@@ -410,7 +432,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 8882.5,
         "otherPartyNif": "509133843",
-        "otherPartyName": "AgdA - Águas Públicas do Alentejo, S. A.",
+        "otherPartyName": "AgdA - Águas Públicas do Alentejo, SA",
         "object": "Análises Aguas Residuais"
       },
       {
@@ -419,7 +441,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 5882.3,
         "otherPartyNif": "509133843",
-        "otherPartyName": "AgdA - Águas Públicas do Alentejo, S. A.",
+        "otherPartyName": "AgdA - Águas Públicas do Alentejo, SA",
         "object": "Análises AR - Outubro 2016"
       }
     ],
@@ -430,8 +452,8 @@
         "procedureType": "Concurso público",
         "valueEUR": 107922830,
         "discountPct": -0.1991,
-        "otherPartyNif": "507738950",
-        "otherPartyName": "Luságua - Serviços Ambientais, S.A.",
+        "otherPartyNif": "503913758",
+        "otherPartyName": "AQUAPOR - SERVIÇOS, S.A",
         "object": "Conceção-Construção e Exploração do Sistema de Dessalinização na Região do Algarve"
       },
       {
@@ -492,6 +514,7 @@
         "date": "2024-06-20",
         "procedureType": "Concurso público",
         "valueEUR": 13468279.01,
+        "valueAmendedEUR": 14664973,
         "discountPct": 0.1197,
         "otherPartyNif": "500838909",
         "otherPartyName": "Camacho Engenharia, S. A.",
@@ -503,8 +526,8 @@
         "procedureType": "Concurso público",
         "valueEUR": 13229190,
         "valueAmendedEUR": 18164954.9,
-        "otherPartyNif": "500246653",
-        "otherPartyName": "Suez Treatment Solutions, S.A.",
+        "otherPartyNif": "502307242",
+        "otherPartyName": "Ecociaf Construção Civil Obras Públicas, Lda",
         "object": "Empreitada de Reabilitação da ETAR de Lagos por Conceção-Construção"
       },
       {
@@ -524,8 +547,8 @@
         "valueEUR": 10349000,
         "valueAmendedEUR": 10407324,
         "discountPct": 0.1376,
-        "otherPartyNif": "980172853",
-        "otherPartyName": "ACCIONA ÁGUA, S.A.",
+        "otherPartyNif": "501157344",
+        "otherPartyName": "Oliveiras, S.A.",
         "object": "O presente Contrato tem por objeto a elaboração do Projeto de Execução da ETAR da Companheira, do Relatório de Conformidade Ambiental do Pro"
       },
       {
@@ -535,9 +558,18 @@
         "valueEUR": 9994844.75,
         "valueAmendedEUR": 10522112.9,
         "discountPct": 0.083,
-        "otherPartyNif": "980172853",
-        "otherPartyName": "Acciona Agua, S.A.U - Sucursal Portugal",
+        "otherPartyNif": "502519533",
+        "otherPartyName": "TECNORÉM - Engenharia e Construções, S.A",
         "object": "Empreitada de Execução de Infraestruturas de Elevação e Adução de ApR da ETAR de Vilamoura."
+      },
+      {
+        "id": 15375650,
+        "date": "2026-07-08",
+        "procedureType": "Concurso público",
+        "valueEUR": 8678252.52,
+        "otherPartyNif": "502124083",
+        "otherPartyName": "Iberdrola Clientes Portugal Unipessoal",
+        "object": "2026_016CP Aquisição de energia elétrica em Alta Tensão, Média Tensão e Baixa Tensão Especial para as empresas do Grupo AdP."
       },
       {
         "id": 10568485,
@@ -603,6 +635,8 @@
         "date": "2020-06-09",
         "procedureType": "Concurso público",
         "valueEUR": 5516687.47,
+        "otherPartyNif": "980245974",
+        "otherPartyName": "Endesa Energia, S.A. - Sucursal Portugal",
         "object": "Aquisição de energia elétrica em Média Tensão e Baixa Tensão Especial (MT/BTE) para as empresas do Grupo Águas de Portugal"
       },
       {
@@ -644,8 +678,8 @@
         "valueEUR": 4831008.68,
         "valueAmendedEUR": 5658418.26,
         "discountPct": 0.0213,
-        "otherPartyNif": "980172853",
-        "otherPartyName": "ACCIONA ÁGUA, S.A.",
+        "otherPartyNif": "500838909",
+        "otherPartyName": "Camacho Engenharia, SA",
         "object": "Empreitada de Fases de Reforço de Adução a Loulé - Ligação ao Reservatório Intermédio"
       },
       {
@@ -665,8 +699,8 @@
         "valueEUR": 4599267.62,
         "valueAmendedEUR": 4805776.59,
         "discountPct": 0.0735,
-        "otherPartyNif": "502519533",
-        "otherPartyName": "Tecnorém - Engenharia e Construções, S.A.",
+        "otherPartyNif": "980172853",
+        "otherPartyName": "ACCIONA ÁGUA, S.A.",
         "object": "O presente contrato tem por objeto a execução da “Obra” – Obra de Abastecimento e Tratamento de Água (de acordo com Secção IX do Anexo II da"
       },
       {
@@ -692,7 +726,7 @@
         "date": "2025-07-22",
         "procedureType": "Concurso público",
         "valueEUR": 4395956.35,
-        "valueAmendedEUR": 4396390.13,
+        "valueAmendedEUR": 5111050.52,
         "discountPct": 0.1859,
         "otherPartyNif": "506477940",
         "otherPartyName": "Ambiágua-Gestão de equipamentos de água S.A.",
@@ -880,8 +914,8 @@
         "procedureType": "Concurso público",
         "valueEUR": 2473693.8,
         "discountPct": 0.0717,
-        "otherPartyNif": "503447145",
-        "otherPartyName": "Terra Fértil - Gestão e Valorização de Resíduos, S.A.",
+        "otherPartyNif": "506540693",
+        "otherPartyName": "Biosolum - Gestão de Resíduos, Lda",
         "object": "Fornecimento de Serviços de Recolha, Transporte e Valorização/Deposição em Destino Final de Lamas de Tratamento de Águas Residuais das Zonas"
       },
       {
@@ -914,15 +948,6 @@
         "otherPartyNif": "501369295",
         "otherPartyName": "CME-Construção e Manutenção Eletromecânica, SA",
         "object": "O contrato tem por objeto a construção das estações elevatórias de águas residuais denominadas EE5, EE7, EE8 e EE8 do Sistema de Águas Resid"
-      },
-      {
-        "id": 9408073,
-        "date": "2022-07-05",
-        "procedureType": "Concurso público",
-        "valueEUR": 2250000,
-        "valueAmendedEUR": 2333829.51,
-        "discountPct": 0.1788,
-        "object": "Sistema de elevação de água para o túnel de Odeleite / Beliche"
       }
     ],
     "competitorTop": [],
@@ -931,8 +956,8 @@
       "valueEUR": 0
     },
     "buyerNotShown": {
-      "count": 1327,
-      "valueEUR": 152245148.4
+      "count": 1364,
+      "valueEUR": 157928016.97
     },
     "amendments": {
       "amendedContractCount": 0,
@@ -942,18 +967,24 @@
       "withAnuncioCount": 0,
       "meanDiscountPct": null
     },
-    "distinctBuyers": 2,
-    "distinctSuppliers": 477,
+    "distinctBuyers": 3,
+    "distinctSuppliers": 487,
     "topBuyers": [
       {
+        "nif": "505170876",
+        "name": "MUNICIPIO DE LAGOS",
+        "count": 2,
+        "valueEUR": 3517155.78
+      },
+      {
         "nif": "509133843",
-        "name": "AgdA - Águas Públicas do Alentejo, S. A.",
+        "name": "AgdA - Águas Públicas do Alentejo, SA",
         "count": 14,
         "valueEUR": 551038.71
       },
       {
         "nif": "680019600",
-        "name": "Serviços Municipalizados da Câmara Municipal de Peniche",
+        "name": "Serviços Municipalizados de Peniche",
         "count": 1,
         "valueEUR": 9950
       }
@@ -968,8 +999,8 @@
       {
         "nif": "507738950",
         "name": "Luságua - Serviço Ambientais, S.A.",
-        "count": 4,
-        "valueEUR": 109141103.97
+        "count": 5,
+        "valueEUR": 109588223.97
       },
       {
         "nif": "503913758",
@@ -990,10 +1021,16 @@
         "valueEUR": 39570517.51
       },
       {
+        "nif": "502124083",
+        "name": "Iberdrola Clientes Portugal, Unipessoal, Lda.",
+        "count": 11,
+        "valueEUR": 35016569.71
+      },
+      {
         "nif": "503956112",
         "name": "BIOSMAR - Soluções Ambientais, S.A.",
-        "count": 16,
-        "valueEUR": 31610279
+        "count": 17,
+        "valueEUR": 32060795
       },
       {
         "nif": "500838909",
@@ -1002,22 +1039,16 @@
         "valueEUR": 30874231.4
       },
       {
-        "nif": "502124083",
-        "name": "Iberdrola Clientes Portugal, Unipessoal, Lda.",
-        "count": 10,
-        "valueEUR": 26338317.19
+        "nif": "980245974",
+        "name": "Endesa Energia, S.A. – Sucursal Portugal",
+        "count": 12,
+        "valueEUR": 22360679.16
       },
       {
         "nif": "502519533",
         "name": "Tecnorém - Engenharia e Construções, S.A.",
         "count": 4,
         "valueEUR": 17936868.63
-      },
-      {
-        "nif": "980245974",
-        "name": "Endesa Energia, S.A. – Sucursal Portugal",
-        "count": 10,
-        "valueEUR": 16049826.74
       }
     ]
   }

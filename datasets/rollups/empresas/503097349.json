@@ -7,12 +7,12 @@
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 5,
-    "supplierCount": 2,
-    "supplierTotalEUR": 12725,
+    "totalContracts": 6,
+    "supplierCount": 3,
+    "supplierTotalEUR": 18525,
     "buyerCount": 3,
     "buyerTotalEUR": 1731190.46
   },
@@ -29,15 +29,15 @@
       ],
       "ongoing": true,
       "exposure": {
-        "contractCount": 2,
-        "totalValueEUR": 12725,
-        "ajusteDiretoCount": 0,
-        "ajusteDiretoValueEUR": 0,
+        "contractCount": 3,
+        "totalValueEUR": 18525,
+        "ajusteDiretoCount": 1,
+        "ajusteDiretoValueEUR": 5800,
         "distinctBuyers": 1,
         "firstYear": 2018,
-        "lastYear": 2025,
-        "duringLinkCount": 1,
-        "duringLinkValueEUR": 5600
+        "lastYear": 2026,
+        "duringLinkCount": 2,
+        "duringLinkValueEUR": 11400
       }
     }
   ],
@@ -90,12 +90,28 @@
           "valueEUR": 0
         },
         "competitorCount": 0
+      },
+      {
+        "year": 2026,
+        "supplier": {
+          "count": 1,
+          "valueEUR": 5800
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
       }
     ],
     "byProcedureType": {
       "Consulta Prévia": {
         "count": 2,
         "valueEUR": 12725
+      },
+      "Ajuste Direto Regime Geral": {
+        "count": 1,
+        "valueEUR": 5800
       }
     },
     "supplierTop": [
@@ -107,6 +123,15 @@
         "otherPartyNif": "501122486",
         "otherPartyName": "Município de Aljustrel",
         "object": "Fornecimento do Almoço de Natal dos Idosos e Pensionistas do Concelho de Aljustrel"
+      },
+      {
+        "id": 16056394,
+        "date": "2026-12-03",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 5800,
+        "otherPartyNif": "501122486",
+        "otherPartyName": "Município de Aljustrel",
+        "object": "Proc.º 57/2026 - Ajuste Direto – Fornecimento do Almoço de Natal Para a População Sénior do Concelho"
       },
       {
         "id": 12023491,
@@ -171,8 +196,8 @@
       {
         "nif": "501122486",
         "name": "Município de Aljustrel",
-        "count": 2,
-        "valueEUR": 12725
+        "count": 3,
+        "valueEUR": 18525
       }
     ],
     "topSuppliers": [
