@@ -56,8 +56,12 @@ jobs:
           tar -xzf "$RUNNER_TEMP/raw-ept.tar.gz"
           rm "$RUNNER_TEMP/raw-ept.tar.gz"
 
+      # EpT's firewall blocks GitHub-hosted runner IPs ("Web Page Blocked!",
+      # first seen 2026-12-16), so declarations are re-checked by hand from a
+      # machine EpT allows: `bun run ingest:ept-all --refresh`. The rebuild
+      # below uses the committed EpT entries.
       - name: Refresh sources and rebuild derived data
-        run: bash scripts/refresh.sh --all
+        run: bash scripts/refresh.sh --with-parlamento
 
       - name: Sanity-check the refreshed data
         run: bun run src/analysis/refresh-guard.ts | tee "$RUNNER_TEMP/guard.txt"
@@ -96,6 +100,8 @@ jobs:
             echo "Scheduled data refresh: $RUN_URL"
             echo
             echo "**Merging this PR publishes the draft snapshot \`$tag\`.** Use a merge commit, so the tagged commit lands on \`main\`. Closing the PR deletes the draft."
+            echo
+            echo "EpT declarations are not refreshed here: EpT blocks GitHub's runners. Run \`bun run ingest:ept-all --refresh\` locally (~30 min) when they need updating."
             echo
             echo "This run already passed the refresh guard below, \`bun run typecheck\`, \`bun test\` and the site build. CI doesn't re-run on PRs opened by GitHub Actions. Spot-check a few politician and company pages in the Vercel preview before merging."
             echo

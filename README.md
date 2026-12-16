@@ -111,8 +111,11 @@ EpT is the slower axis: `--all` re-checks every holder in the register
 (`ingest:ept-all --refresh`, ~2 API calls per unchanged holder, ~30 min)
 and ingests newly-listed officeholders and changed declarations.
 
-**Scheduled refresh.** `.github/workflows/refresh.yml` runs `refresh --all`
-on the 10th of every month (or on demand from the Actions tab). It checks
+**Scheduled refresh.** `.github/workflows/refresh.yml` runs
+`refresh --with-parlamento` on the 10th of every month (or on demand from the
+Actions tab). EpT is not part of it: EpT's firewall blocks GitHub's runners,
+so re-check declarations by hand with `bun run ingest:ept-all --refresh`.
+The workflow checks
 the result with `src/analysis/refresh-guard.ts`, runs the tests and the site
 build, and then opens a `data/refresh-<date>` PR with a draft data snapshot
 attached. Merging the PR publishes the snapshot, and closing it deletes the
