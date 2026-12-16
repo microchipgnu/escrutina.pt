@@ -137,8 +137,9 @@ async function main() {
     parsed++;
     if (validated.data.nif !== "-" && /^\d{9}$/.test(validated.data.nif))
       withNif++;
-    if (validated.data.countryCode && validated.data.countryCode !== "PT")
-      foreign++;
+    // AliasPais went from ISO-2 ("PT") to ISO-3 ("PRT") in Dec 2026.
+    const cc = validated.data.countryCode;
+    if (cc && cc !== "PT" && cc !== "PRT") foreign++;
     if (parsed % 50_000 === 0) console.log(`    … ${parsed} rows written`);
   }
   await new Promise<void>((resolve) => outStream.end(resolve));

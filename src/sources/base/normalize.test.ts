@@ -107,6 +107,46 @@ describe("parseNifNameList", () => {
   );
 });
 
+describe("key=value records (IMPIC format since Dec 2026)", () => {
+  const ip =
+    "nifEntContrato=503933813|descEntContrato=Infraestruturas de Portugal|codPaisEntContrato=PRT|NUTsCod=PT170|NUTsDesc=Área Metropolitana de Lisboa|tipoEntidade=Empresa pública";
+
+  test("parseNifName reads nifEntContrato and descEntContrato", () => {
+    expect(parseNifName(ip)).toEqual({ nif: "503933813", name: "Infraestruturas de Portugal" });
+  });
+
+  test("foreign entities (nifEntContrato=-) yield no PT entity", () => {
+    expect(
+      parseNifName("nifEntContrato=-|descEntContrato=EBSCO Information Services S.L.U.|codPaisEntContrato=ESP"),
+    ).toBeNull();
+  });
+
+  test("names keep ' - ', '|' and decoded entities", () => {
+    expect(parseNifName("nifEntContrato=501334610|descEntContrato=MMAS - Dragagens &amp; Obras|S.A.|codPaisEntContrato=PRT")).toEqual({
+      nif: "501334610",
+      name: "MMAS - Dragagens & Obras|S.A.",
+    });
+  });
+
+  test("parseNifNameList splits one record per line and skips foreign ones", () => {
+    const raw = [
+      "nifEntContrato=501334610|descEntContrato=MMAS - Dragagens, S.A.|codPaisEntContrato=PRT|adjudicatarioPME=Sim",
+      "nifEntContrato=-|descEntContrato=Acme GmbH|codPaisEntContrato=DEU",
+      "nifEntContrato=500101531|descEntContrato=ETERMAR - ENGENHARIA, S.A.|codPaisEntContrato=PRT",
+    ].join("\n");
+    expect(parseNifNameList(raw)).toEqual([
+      { nif: "501334610", name: "MMAS - Dragagens, S.A." },
+      { nif: "500101531", name: "ETERMAR - ENGENHARIA, S.A." },
+    ]);
+  });
+
+  test("parseNifNameList keeps a ';' inside a name", () => {
+    expect(parseNifNameList("nifEntContrato=123456789|descEntContrato=Alfa; Beta Lda|codPaisEntContrato=PRT")).toEqual([
+      { nif: "123456789", name: "Alfa; Beta Lda" },
+    ]);
+  });
+});
+
 // TZ safety: only date-only ISO strings (parsed as UTC) and Date objects are pinned;
 // local date-time strings like "2024-01-15 10:00" depend on the machine timezone.
 describe("toIsoDate", () => {

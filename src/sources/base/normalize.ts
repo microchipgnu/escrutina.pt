@@ -5,6 +5,12 @@
  * Names themselves can contain " - " (e.g. "Oasipor - Importação e Exportação"),
  * so we anchor the parser on the leading 9-digit NIF.
  *
+ * Since IMPIC's December 2026 republication, buyer and supplier cells are
+ * key=value records instead, one per line:
+ *   nifEntContrato=503933813|descEntContrato=Infraestruturas de Portugal|codPaisEntContrato=PRT|…
+ * Foreign entities carry `nifEntContrato=-`. Competitors still use "NIF-Name".
+ * Both formats are accepted.
+ *
  * HTML entities (`&amp;`, `&quot;`, …) appear in names and are decoded.
  */
 
@@ -26,10 +32,32 @@ export function decodeEntities(s: string): string {
     .replace(/&#x([0-9a-fA-F]+);/g, (_, d) => String.fromCodePoint(parseInt(d, 16)));
 }
 
-/** "NIF - Name" → { nif, name }. Tolerates missing spaces around the hyphen. */
+const KV_RECORD = "nifEntContrato=";
+
+/** One `key=value|key=value` record → { nif, name }; null for non-PT NIFs. */
+function parseKvRecord(record: string): Entity | null {
+  const fields: Record<string, string> = {};
+  let last: string | null = null;
+  for (const part of record.split("|")) {
+    const m = part.match(/^([A-Za-z]+)=(.*)$/s);
+    if (m) {
+      last = m[1]!;
+      fields[last] = m[2]!;
+    } else if (last) {
+      fields[last] += `|${part}`; // a "|" inside a value, e.g. a name
+    }
+  }
+  const nif = fields.nifEntContrato?.trim();
+  const name = fields.descEntContrato?.trim();
+  if (!nif || !/^\d{9}$/.test(nif) || !name) return null;
+  return { nif, name };
+}
+
+/** "NIF - Name" or a key=value record → { nif, name }. Tolerates missing spaces around the hyphen. */
 export function parseNifName(raw: string | null | undefined): Entity | null {
   if (!raw) return null;
   const s = decodeEntities(String(raw)).trim();
+  if (s.includes(KV_RECORD)) return parseKvRecord(s);
   const m = s.match(/^(\d{9})\s*-\s*(.+?)\s*$/s);
   if (!m) return null;
   return { nif: m[1]!, name: m[2]! };
@@ -43,6 +71,20 @@ export function parseNifName(raw: string | null | undefined): Entity | null {
 export function parseNifNameList(raw: string | null | undefined): Entity[] {
   if (!raw) return [];
   const text = decodeEntities(String(raw));
+  if (text.includes(KV_RECORD)) {
+    // Every record starts with nifEntContrato=, so split there rather than on
+    // ";", which can appear inside a name.
+    const out: Entity[] = [];
+    const seen = new Set<string>();
+    for (const record of text.split(new RegExp(`(?=${KV_RECORD})`))) {
+      const parsed = parseKvRecord(record.trim());
+      if (parsed && !seen.has(parsed.nif)) {
+        seen.add(parsed.nif);
+        out.push(parsed);
+      }
+    }
+    return out;
+  }
   const byLine = text
     .split(/[\r\n;]+/)
     .map((l) => l.trim())
