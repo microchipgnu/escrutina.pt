@@ -226,6 +226,10 @@ counterproductive.
 - [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) — architectural choices and
   the shape of the code.
 
+## Contributing
+
+See [CONTRIBUTING.md](CONTRIBUTING.md).
+
 ## License
 
 Code: [MIT](LICENSE). Dataset content: derived from public sources; citations included
