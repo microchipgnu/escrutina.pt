@@ -9,6 +9,15 @@
       "entity": "Instituto Politécnico de Castelo Branco",
       "board": "Presidente",
       "startDate": "2022-07-06T09:39:00.000Z",
+      "endDate": "2026-07-07T15:47:00.000Z",
+      "natureTypeLabel": "Cessação",
+      "year": 2026
+    },
+    {
+      "role": "Vice-Presidente",
+      "entity": "Instituto Politécnico de Castelo Branco",
+      "board": "Presidente",
+      "startDate": "2022-07-06T09:39:00.000Z",
       "endDate": "2026-07-06T09:40:00.000Z",
       "natureTypeLabel": "Substituição",
       "year": 2025
@@ -23,15 +32,24 @@
       "year": 2025
     }
   ],
-  "declarationCount": 2,
-  "mostRecentDeclarationId": 4340,
+  "declarationCount": 3,
+  "mostRecentDeclarationId": 14267,
   "parliamentary": null,
   "companies": [
     {
       "nif": "501617582",
       "displayName": "Universidade de Coimbra",
-      "canonicalName": "Universidade de Coimbra",
+      "canonicalName": "Universidade de Coimbra (OE)",
       "links": [
+        {
+          "kind": "activity",
+          "declarationId": 14267,
+          "ongoing": false,
+          "declaredRole": "Docente",
+          "declaredStartDate": "2021-09-01T10:46:00Z",
+          "declaredEndDate": "2022-08-31T10:46:00Z",
+          "declarationYear": 2026
+        },
         {
           "kind": "activity",
           "declarationId": 4340,
@@ -53,11 +71,11 @@
       ],
       "tier": "C",
       "exposure": {
-        "contractCount": 218,
-        "totalValueEUR": 16790068.17,
-        "ajusteDiretoCount": 151,
-        "ajusteDiretoValueEUR": 4755882.25,
-        "distinctBuyers": 114,
+        "contractCount": 235,
+        "totalValueEUR": 17811336.74,
+        "ajusteDiretoCount": 157,
+        "ajusteDiretoValueEUR": 4874143.39,
+        "distinctBuyers": 120,
         "firstYear": 2012,
         "lastYear": 2026,
         "duringLinkCount": 7,
@@ -135,8 +153,8 @@
           ],
           [
             2026,
-            12,
-            902522.36
+            29,
+            1923790.93
           ]
         ]
       }
@@ -144,8 +162,25 @@
     {
       "nif": "504152980",
       "displayName": "Instituto Politécnico de Castelo Branco",
-      "canonicalName": "Instituto Politécnico de Castelo Branco",
+      "canonicalName": "Universidade Politécnica de Castelo Branco",
       "links": [
+        {
+          "kind": "activity",
+          "declarationId": 14267,
+          "ongoing": true,
+          "declaredRole": "Docente",
+          "declaredStartDate": "1998-11-02T11:43:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "activity",
+          "declarationId": 14267,
+          "ongoing": false,
+          "declaredRole": "Vice-Presidente",
+          "declaredStartDate": "2022-07-06T10:49:00Z",
+          "declaredEndDate": "2026-07-07T10:49:00Z",
+          "declarationYear": 2026
+        },
         {
           "kind": "activity",
           "declarationId": 4340,
@@ -263,6 +298,15 @@
       "links": [
         {
           "kind": "activity",
+          "declarationId": 14267,
+          "ongoing": false,
+          "declaredRole": "Vereadora (regime de não permanência)",
+          "declaredStartDate": "2021-10-15T10:52:00Z",
+          "declaredEndDate": "2024-08-05T10:52:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "activity",
           "declarationId": 4340,
           "ongoing": false,
           "declaredRole": "Vereadora (regime de não permanência)",
@@ -320,6 +364,6 @@
   "totals": {
     "linkedCompanies": 3,
     "companiesWithContracts": 3,
-    "totalExposureEUR": 17467788.68
+    "totalExposureEUR": 18489057.25
   }
 }

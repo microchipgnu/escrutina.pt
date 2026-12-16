@@ -1,21 +1,21 @@
 {
   "schemaVersion": 1,
   "nif": "502978481",
-  "canonicalName": "Fundação Alentejo",
+  "canonicalName": "FUNDAÇÃO ALENTEJO",
   "declaredNames": [
     "FUNDAÇÃO ALENTEJO",
     "Fundação Alentejo"
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 433,
-    "supplierCount": 4,
-    "supplierTotalEUR": 36376,
-    "buyerCount": 429,
-    "buyerTotalEUR": 13703030.87
+    "totalContracts": 444,
+    "supplierCount": 5,
+    "supplierTotalEUR": 44031,
+    "buyerCount": 439,
+    "buyerTotalEUR": 15377227.03
   },
   "politicians": [
     {
@@ -30,11 +30,11 @@
       ],
       "ongoing": false,
       "exposure": {
-        "contractCount": 3,
-        "totalValueEUR": 23480,
-        "ajusteDiretoCount": 3,
-        "ajusteDiretoValueEUR": 23480,
-        "distinctBuyers": 1,
+        "contractCount": 4,
+        "totalValueEUR": 31135,
+        "ajusteDiretoCount": 4,
+        "ajusteDiretoValueEUR": 31135,
+        "distinctBuyers": 2,
         "firstYear": 2024,
         "lastYear": 2026,
         "duringLinkCount": 2,
@@ -53,15 +53,15 @@
       ],
       "ongoing": true,
       "exposure": {
-        "contractCount": 3,
-        "totalValueEUR": 23480,
-        "ajusteDiretoCount": 3,
-        "ajusteDiretoValueEUR": 23480,
-        "distinctBuyers": 1,
+        "contractCount": 4,
+        "totalValueEUR": 31135,
+        "ajusteDiretoCount": 4,
+        "ajusteDiretoValueEUR": 31135,
+        "distinctBuyers": 2,
         "firstYear": 2024,
         "lastYear": 2026,
-        "duringLinkCount": 3,
-        "duringLinkValueEUR": 23480
+        "duringLinkCount": 4,
+        "duringLinkValueEUR": 31135
       }
     }
   ],
@@ -238,20 +238,20 @@
       {
         "year": 2026,
         "supplier": {
-          "count": 1,
-          "valueEUR": 9000
+          "count": 2,
+          "valueEUR": 16655
         },
         "buyer": {
-          "count": 23,
-          "valueEUR": 4373637.92
+          "count": 32,
+          "valueEUR": 5973434.08
         },
         "competitorCount": 0
       }
     ],
     "byProcedureType": {
       "Ajuste Direto Regime Geral": {
-        "count": 3,
-        "valueEUR": 23480
+        "count": 4,
+        "valueEUR": 31135
       }
     },
     "supplierTop": [
@@ -272,6 +272,15 @@
         "otherPartyNif": "600078671",
         "otherPartyName": "Agrupamento de Escolas André de Gouveia, Évora",
         "object": "Serviço Restauração - Centro Formação"
+      },
+      {
+        "id": 15772314,
+        "date": "2026-09-28",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 7655,
+        "otherPartyNif": "517699044",
+        "otherPartyName": "Comissão de Coordenação e Desenvolvimento Regional do Alentejo, IP",
+        "object": "Coffee-Breaks e Almoços no âmbito da Assembleia Geral do Projeto DRYAD"
       },
       {
         "id": 10714610,
@@ -300,6 +309,15 @@
         "valueEUR": 1876500,
         "otherPartyNif": "518418642",
         "otherPartyName": "ODESA LX FILMS, LDA",
+        "object": "Aquisição de Serviços de desenvolvimento, produção cinematográfica, produção audiovisual, pós-produção e entrega da longa-metragem documenta"
+      },
+      {
+        "id": 15629005,
+        "date": "2026-09-14",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 1444275,
+        "otherPartyNif": "503592617",
+        "otherPartyName": "TRIX - Produção Audiovisual, Lda.",
         "object": "Aquisição de Serviços de desenvolvimento, produção cinematográfica, produção audiovisual, pós-produção e entrega da longa-metragem documenta"
       },
       {
@@ -473,6 +491,7 @@
         "date": "2025-10-03",
         "procedureType": "Consulta Prévia",
         "valueEUR": 74995,
+        "valueAmendedEUR": 104995,
         "otherPartyNif": "517494663",
         "otherPartyName": "Proença & Barbosa, Lda.",
         "object": "Aquisição de Serviços de Consultoria e Conformidade das intervenções no Palacete Fundação Alentejo (Estremoz) e no Convento da Orada (Monsar"
@@ -604,6 +623,8 @@
         "procedureType": "Concurso público",
         "valueEUR": 42252.4,
         "discountPct": 0.4366,
+        "otherPartyNif": "980245974",
+        "otherPartyName": "Endesa Energia, S.A. - Sucursal Portugal",
         "object": "Fornecimento de Eletricidade para as Instalações da Fundação Alentejo (IPSS) BTE (Baixa Tensão Especial)"
       },
       {
@@ -623,6 +644,15 @@
         "otherPartyNif": "508041031",
         "otherPartyName": "JM Cameirão - Contabilidade e Serviços, Lda",
         "object": "Prestação de serviços de contabilidade inerentes às funções de Técnico Oficial de Contas."
+      },
+      {
+        "id": 15808338,
+        "date": "2026-10-19",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 39720,
+        "otherPartyNif": "516249070",
+        "otherPartyName": "Virtuosos Adornos, Ldª",
+        "object": "Aquisição de Serviços de Lavandaria para o CFA"
       },
       {
         "id": 10069605,
@@ -656,8 +686,8 @@
         "date": "2014-07-03",
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 37011.63,
-        "otherPartyNif": "504615947",
-        "otherPartyName": "altice",
+        "otherPartyNif": "502600268",
+        "otherPartyName": "MEO - Serviços de Comunicações e Multimédia, SA",
         "object": "Serviços de Comunicações de Voz, Dados e Internet"
       },
       {
@@ -688,6 +718,15 @@
         "object": "Aquisição de Apólices de Seguros"
       },
       {
+        "id": 15519428,
+        "date": "2026-08-21",
+        "procedureType": "Consulta Prévia",
+        "valueEUR": 30893.24,
+        "otherPartyNif": "501523375",
+        "otherPartyName": "Areal Editores, SA",
+        "object": "Aquisição de Écrans Interativos"
+      },
+      {
         "id": 1026947,
         "date": "2014-03-21",
         "procedureType": "Ajuste Direto Regime Geral",
@@ -716,40 +755,13 @@
         "object": "Fornecimento Contínuo de Frutas e Legumes"
       },
       {
-        "id": 12525436,
-        "date": "2026-01-01",
+        "id": 15579837,
+        "date": "2026-09-03",
         "procedureType": "Consulta Prévia",
-        "valueEUR": 26240,
-        "otherPartyNif": "503747580",
-        "otherPartyName": "Frutas Manga Lda.",
-        "object": "Fornecimento Contínuo de Frutas e Legumes"
-      },
-      {
-        "id": 9145577,
-        "date": "2022-03-25",
-        "procedureType": "Consulta Prévia",
-        "valueEUR": 25123.48,
-        "otherPartyNif": "506504948",
-        "otherPartyName": "Ésistemas - Cons. Sistemas Com. Visual e Mult. Lda",
-        "object": "Aquisição de Equipamentos de Multimédia, Fotografia e Vídeo para a EPRAL"
-      },
-      {
-        "id": 6874558,
-        "date": "2020-08-01",
-        "procedureType": "Consulta Prévia",
-        "valueEUR": 24748.2,
-        "otherPartyNif": "504615947",
-        "otherPartyName": "MEO - Serviços de Comunicações e Multimédia, S.A.",
-        "object": "Serviços de Comunicações de Voz, Dados e Internet"
-      },
-      {
-        "id": 585782,
-        "date": "2012-03-07",
-        "procedureType": "Ajuste Direto Regime Geral",
-        "valueEUR": 24500,
-        "otherPartyNif": "506791262",
-        "otherPartyName": "Palco e Bancada - Venda e Aluguer de Equipamento para Espectáculo, Organização de Eventos, Lda",
-        "object": "Tem por objecto principal a aquisição do serviço de aluguer, montagem e desmontagem de equipamento, bem como acompanhamento e assistência, a"
+        "valueEUR": 28600,
+        "otherPartyNif": "510667228",
+        "otherPartyName": "CBC Sado Unipessoal, Ldª",
+        "object": "Aquisição, Assistência Técnica e Manutenção de Impressoras"
       }
     ],
     "competitorTop": [],
@@ -758,8 +770,8 @@
       "valueEUR": 0
     },
     "buyerNotShown": {
-      "count": 368,
-      "valueEUR": 2691986.3
+      "count": 377,
+      "valueEUR": 2848905.9
     },
     "amendments": {
       "amendedContractCount": 0,
@@ -769,14 +781,20 @@
       "withAnuncioCount": 0,
       "meanDiscountPct": null
     },
-    "distinctBuyers": 1,
-    "distinctSuppliers": 121,
+    "distinctBuyers": 2,
+    "distinctSuppliers": 125,
     "topBuyers": [
       {
         "nif": "600078671",
         "name": "Agrupamento de Escolas André de Gouveia, Évora",
         "count": 3,
         "valueEUR": 23480
+      },
+      {
+        "nif": "517699044",
+        "name": "Comissão de Coordenação e Desenvolvimento Regional do Alentejo, IP",
+        "count": 1,
+        "valueEUR": 7655
       }
     ],
     "topSuppliers": [
@@ -791,6 +809,12 @@
         "name": "ODESA LX FILMS, LDA",
         "count": 1,
         "valueEUR": 1876500
+      },
+      {
+        "nif": "503592617",
+        "name": "TRIX - Produção Audiovisual, Lda.",
+        "count": 1,
+        "valueEUR": 1444275
       },
       {
         "nif": "503504564",
@@ -833,12 +857,6 @@
         "name": "Gália - Empresa de Segurança, S.A.",
         "count": 1,
         "valueEUR": 184014
-      },
-      {
-        "nif": "506425800",
-        "name": "VISACASA - Serviços de Assistência e Manutenção Global, S.A.",
-        "count": 3,
-        "valueEUR": 180616.15
       }
     ]
   }

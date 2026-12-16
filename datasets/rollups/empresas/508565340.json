@@ -7,7 +7,7 @@
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
     "totalContracts": 41,
@@ -134,8 +134,8 @@
           "valueEUR": 10989.6
         },
         "buyer": {
-          "count": 3,
-          "valueEUR": 70800
+          "count": 2,
+          "valueEUR": 41400
         },
         "competitorCount": 0
       },
@@ -173,7 +173,7 @@
           "count": 4,
           "valueEUR": 51574
         },
-        "competitorCount": 0
+        "competitorCount": 1
       }
     ],
     "byProcedureType": {
@@ -197,7 +197,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 28000,
         "otherPartyNif": "502753943",
-        "otherPartyName": "Associação de Desenvolvimento Rural Integrado das Serras do Montemuro Gralheira e Arada",
+        "otherPartyName": "ADRIMAG - Associação de Desenvolvimento Rural Integrado das Serras de Montemuro, Arada e Gralheira",
         "object": "Prestação de serviços para a elaboração de um estudo denominado “Património geológico do território abrangido pelas serras de Montemuro, Ara"
       },
       {
@@ -207,7 +207,7 @@
         "valueEUR": 12364.8,
         "discountPct": 0.16,
         "otherPartyNif": "506808122",
-        "otherPartyName": "Município de Arouca",
+        "otherPartyName": "MUNICÍPIO DE AROUCA",
         "object": "Fornecimento de fruta nos estabelecimentos de ensino do Município de Arouca"
       },
       {
@@ -216,7 +216,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 10989.6,
         "otherPartyNif": "506808122",
-        "otherPartyName": "Município de Arouca",
+        "otherPartyName": "MUNICÍPIO DE AROUCA",
         "object": "Fornecimento de fruta escolar nos estabelecimentos de ensino do Município de Arouca"
       }
     ],
@@ -275,15 +275,6 @@
         "otherPartyNif": "510005780",
         "otherPartyName": "Snapspot, Lda",
         "object": "Aquisição de serviços para a conceção gráfica, edição e impressão do Guia de Apoio ao Visitante do Arouca Geopark, incluindo traduções para "
-      },
-      {
-        "id": 10344702,
-        "date": "2023-10-18",
-        "procedureType": "Consulta Prévia",
-        "valueEUR": 29400,
-        "otherPartyNif": "515970069",
-        "otherPartyName": "Unfomal – Rafael Gilde, Unipessoal, Lda.",
-        "object": "Aquisição de serviços para a conceção gráfica e produção de matéria promocional Iter Hominis no contexto do Arouca Geopark"
       },
       {
         "id": 10344702,
@@ -579,8 +570,17 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 35604,
         "otherPartyNif": "506808122",
-        "otherPartyName": "Município de Arouca",
+        "otherPartyName": "MUNICÍPIO DE AROUCA",
         "object": "Fornecimento de fruta nos estabelecimentos de ensino do Município de Arouca - Ano letivo 2025/2026"
+      },
+      {
+        "id": 15628880,
+        "date": "2026-09-16",
+        "procedureType": "Consulta Prévia",
+        "valueEUR": 33948,
+        "otherPartyNif": "506808122",
+        "otherPartyName": "MUNICÍPIO DE AROUCA",
+        "object": "Fornecimento de fruta nos estabelecimentos de ensino do Município de Arouca - Ano Letivo 2026/2027"
       },
       {
         "id": 11020464,
@@ -589,7 +589,7 @@
         "valueEUR": 26136,
         "discountPct": 0.1538,
         "otherPartyNif": "506808122",
-        "otherPartyName": "Município de Arouca",
+        "otherPartyName": "MUNICÍPIO DE AROUCA",
         "object": "Fornecimento de fruta escolar nos estabelecimentos de ensino do Município de Arouca - Ano letivo 2024-2025"
       }
     ],
@@ -623,13 +623,13 @@
     "topBuyers": [
       {
         "nif": "502753943",
-        "name": "Associação de Desenvolvimento Rural Integrado das Serras do Montemuro Gralheira e Arada",
+        "name": "ADRIMAG - Associação de Desenvolvimento Rural Integrado das Serras de Montemuro, Arada e Gralheira",
         "count": 1,
         "valueEUR": 28000
       },
       {
         "nif": "506808122",
-        "name": "Município de Arouca",
+        "name": "MUNICÍPIO DE AROUCA",
         "count": 2,
         "valueEUR": 23354.4
       }
@@ -666,12 +666,6 @@
         "valueEUR": 61035
       },
       {
-        "nif": "515970069",
-        "name": "Unfomal – Rafael Gilde, Unipessoal, Lda.",
-        "count": 2,
-        "valueEUR": 58800
-      },
-      {
         "nif": "500096538",
         "name": "Gráfica Feirense, S.A",
         "count": 4,
@@ -693,6 +687,12 @@
         "nif": "509096220",
         "name": "Ballon Happy Unipessoal, Lda",
         "count": 2,
+        "valueEUR": 29400
+      },
+      {
+        "nif": "515970069",
+        "name": "Unfomal – Rafael Gilde, Unipessoal, Lda.",
+        "count": 1,
         "valueEUR": 29400
       }
     ]

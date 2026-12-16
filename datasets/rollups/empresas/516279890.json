@@ -7,12 +7,12 @@
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 3,
-    "supplierCount": 3,
-    "supplierTotalEUR": 29878,
+    "totalContracts": 4,
+    "supplierCount": 4,
+    "supplierTotalEUR": 40753,
     "buyerCount": 0,
     "buyerTotalEUR": 0
   },
@@ -27,15 +27,15 @@
       "roles": [],
       "ongoing": true,
       "exposure": {
-        "contractCount": 3,
-        "totalValueEUR": 29878,
-        "ajusteDiretoCount": 3,
-        "ajusteDiretoValueEUR": 29878,
-        "distinctBuyers": 2,
+        "contractCount": 4,
+        "totalValueEUR": 40753,
+        "ajusteDiretoCount": 4,
+        "ajusteDiretoValueEUR": 40753,
+        "distinctBuyers": 3,
         "firstYear": 2021,
-        "lastYear": 2022,
-        "duringLinkCount": 3,
-        "duringLinkValueEUR": 29878
+        "lastYear": 2026,
+        "duringLinkCount": 4,
+        "duringLinkValueEUR": 40753
       }
     }
   ],
@@ -64,12 +64,24 @@
           "valueEUR": 0
         },
         "competitorCount": 0
+      },
+      {
+        "year": 2026,
+        "supplier": {
+          "count": 1,
+          "valueEUR": 10875
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
       }
     ],
     "byProcedureType": {
       "Ajuste Direto Regime Geral": {
-        "count": 3,
-        "valueEUR": 29878
+        "count": 4,
+        "valueEUR": 40753
       }
     },
     "supplierTop": [
@@ -81,6 +93,15 @@
         "otherPartyNif": "508754496",
         "otherPartyName": "Comunidade Intermunicipal do Alto Minho",
         "object": "O objetivo principal é a adjudicação de uma proposta para aquisição de serviços especializados de “Organização e Promoção Transversal da Cer"
+      },
+      {
+        "id": 16047918,
+        "date": "2026-11-26",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 10875,
+        "otherPartyNif": "506632938",
+        "otherPartyName": "Município de Paredes de Coura",
+        "object": "Aquisição de serviços de comunicação, organização e apoio logístico ao evento do Projeto SparkleFire"
       },
       {
         "id": 9478539,
@@ -120,7 +141,7 @@
       "withAnuncioCount": 0,
       "meanDiscountPct": null
     },
-    "distinctBuyers": 2,
+    "distinctBuyers": 3,
     "distinctSuppliers": 0,
     "topBuyers": [
       {
@@ -128,6 +149,12 @@
         "name": "Comunidade Intermunicipal do Alto Minho",
         "count": 2,
         "valueEUR": 25000
+      },
+      {
+        "nif": "506632938",
+        "name": "Município de Paredes de Coura",
+        "count": 1,
+        "valueEUR": 10875
       },
       {
         "nif": "508013755",

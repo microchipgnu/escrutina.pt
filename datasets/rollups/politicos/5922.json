@@ -10,6 +10,15 @@
       "board": "Assembleia da República",
       "startDate": "2025-06-03T13:44:00.000Z",
       "endDate": null,
+      "natureTypeLabel": "Substituição",
+      "year": 2026
+    },
+    {
+      "role": "Deputado",
+      "entity": "Assembleia da República",
+      "board": "Assembleia da República",
+      "startDate": "2025-06-03T13:44:00.000Z",
+      "endDate": null,
       "natureTypeLabel": "ReElection",
       "year": 2025
     },
@@ -32,8 +41,8 @@
       "year": 2024
     }
   ],
-  "declarationCount": 3,
-  "mostRecentDeclarationId": 6839,
+  "declarationCount": 4,
+  "mostRecentDeclarationId": 14230,
   "parliamentary": {
     "matched": true,
     "ambiguous": false,
@@ -46,16 +55,24 @@
       "XVI",
       "XVII"
     ],
-    "initiativeCount": 38,
-    "interventionCount": 53,
+    "initiativeCount": 57,
+    "interventionCount": 60,
     "committeeCount": 6
   },
   "companies": [
     {
       "nif": "501413197",
       "displayName": "Comissão de Ética da FMUP",
-      "canonicalName": "Universidade do Porto - Faculdade de Ciências",
+      "canonicalName": "Universidade do Porto - Escola Superior de Enfermagem (ESEP)",
       "links": [
+        {
+          "kind": "activity",
+          "declarationId": 14230,
+          "ongoing": true,
+          "declaredRole": "Membro",
+          "declaredStartDate": "2021-04-29T18:27:00Z",
+          "declarationYear": 2026
+        },
         {
           "kind": "activity",
           "declarationId": 6839,
@@ -75,15 +92,15 @@
       ],
       "tier": "C",
       "exposure": {
-        "contractCount": 435,
-        "totalValueEUR": 17913566.86,
-        "ajusteDiretoCount": 328,
-        "ajusteDiretoValueEUR": 7726187.45,
-        "distinctBuyers": 160,
+        "contractCount": 451,
+        "totalValueEUR": 18734807.36,
+        "ajusteDiretoCount": 334,
+        "ajusteDiretoValueEUR": 7816368.45,
+        "distinctBuyers": 162,
         "firstYear": 2012,
         "lastYear": 2026,
-        "duringLinkCount": 172,
-        "duringLinkValueEUR": 10247137.95,
+        "duringLinkCount": 188,
+        "duringLinkValueEUR": 11068378.45,
         "byYear": [
           [
             2012,
@@ -147,18 +164,18 @@
           ],
           [
             2024,
-            31,
-            870863.85
+            30,
+            860863.85
           ],
           [
             2025,
-            38,
-            6367256.63
+            40,
+            6449256.63
           ],
           [
             2026,
-            20,
-            764105.57
+            34,
+            1503346.07
           ]
         ]
       }
@@ -168,6 +185,15 @@
       "displayName": "Ordem dos Médicos",
       "canonicalName": "Ordem dos Médicos",
       "links": [
+        {
+          "kind": "activity",
+          "declarationId": 14230,
+          "ongoing": false,
+          "declaredRole": "Bastonário",
+          "declaredStartDate": "2017-02-08T12:31:00Z",
+          "declaredEndDate": "2023-03-15T12:32:00Z",
+          "declarationYear": 2026
+        },
         {
           "kind": "activity",
           "declarationId": 6839,
@@ -213,6 +239,14 @@
       "links": [
         {
           "kind": "shareholding",
+          "declarationId": 14230,
+          "ongoing": true,
+          "declaredSharePercent": 0.5,
+          "declaredSocialValueEUR": 500000,
+          "declarationYear": 2026
+        },
+        {
+          "kind": "shareholding",
           "declarationId": 6839,
           "ongoing": true,
           "declaredSharePercent": 0.5,
@@ -244,6 +278,15 @@
       "displayName": "Conselho Económico e Social",
       "canonicalName": "Conselho Económico e Social",
       "links": [
+        {
+          "kind": "activity",
+          "declarationId": 14230,
+          "ongoing": false,
+          "declaredRole": "Conselheiro",
+          "declaredStartDate": "2022-05-10T23:00:00Z",
+          "declaredEndDate": "2023-03-23T19:16:00Z",
+          "declarationYear": 2026
+        },
         {
           "kind": "activity",
           "declarationId": 6839,
@@ -282,6 +325,15 @@
       "links": [
         {
           "kind": "activity",
+          "declarationId": 14230,
+          "ongoing": false,
+          "declaredRole": "Conselheiro",
+          "declaredStartDate": "2019-04-17T11:47:00Z",
+          "declaredEndDate": "2024-02-16T12:49:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "activity",
           "declarationId": 6839,
           "ongoing": false,
           "declaredRole": "Conselheiro",
@@ -307,6 +359,6 @@
   "totals": {
     "linkedCompanies": 5,
     "companiesWithContracts": 2,
-    "totalExposureEUR": 17913810.76
+    "totalExposureEUR": 18735051.26
   }
 }

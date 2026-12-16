@@ -23,15 +23,23 @@
       "year": 2025
     }
   ],
-  "declarationCount": 2,
-  "mostRecentDeclarationId": 12963,
+  "declarationCount": 3,
+  "mostRecentDeclarationId": 15058,
   "parliamentary": null,
   "companies": [
     {
       "nif": "514452820",
       "displayName": "Fundação para os Estudos e Formação nas Autarquias Locais",
-      "canonicalName": "Fundação FEFAL- Fundação para Estudos e Formação nas Autarquias Locais",
+      "canonicalName": "Fundação FEFAL-Fundação Estudos e Form. Aut. Locais",
       "links": [
+        {
+          "kind": "activity",
+          "declarationId": 15058,
+          "ongoing": true,
+          "declaredRole": "Formador",
+          "declaredStartDate": "2024-05-05T23:00:00Z",
+          "declarationYear": 2026
+        },
         {
           "kind": "activity",
           "declarationId": 12963,
@@ -51,15 +59,15 @@
       ],
       "tier": "C",
       "exposure": {
-        "contractCount": 90,
-        "totalValueEUR": 2529029.73,
-        "ajusteDiretoCount": 62,
-        "ajusteDiretoValueEUR": 1143247.64,
-        "distinctBuyers": 56,
+        "contractCount": 105,
+        "totalValueEUR": 2946794.73,
+        "ajusteDiretoCount": 65,
+        "ajusteDiretoValueEUR": 1221583.64,
+        "distinctBuyers": 60,
         "firstYear": 2019,
         "lastYear": 2026,
-        "duringLinkCount": 46,
-        "duringLinkValueEUR": 1599722.09,
+        "duringLinkCount": 61,
+        "duringLinkValueEUR": 2017487.09,
         "byYear": [
           [
             2019,
@@ -93,13 +101,13 @@
           ],
           [
             2025,
-            19,
-            861715
+            20,
+            888040
           ],
           [
             2026,
-            10,
-            340357.09
+            24,
+            731797.09
           ]
         ]
       }
@@ -109,6 +117,14 @@
       "displayName": "Comissão Normalização Contabilistica",
       "canonicalName": "Secretaria-Geral do Ministério das Finanças",
       "links": [
+        {
+          "kind": "activity",
+          "declarationId": 15058,
+          "ongoing": true,
+          "declaredRole": "Membro",
+          "declaredStartDate": "2024-03-05T15:42:00Z",
+          "declarationYear": 2026
+        },
         {
           "kind": "activity",
           "declarationId": 12963,
@@ -153,6 +169,14 @@
       "links": [
         {
           "kind": "activity",
+          "declarationId": 15058,
+          "ongoing": true,
+          "declaredRole": "Membro Assembleia Municipal",
+          "declaredStartDate": "2025-10-22T23:00:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "activity",
           "declarationId": 12963,
           "ongoing": true,
           "declaredRole": "Membro Assembleia Municipal",
@@ -179,12 +203,29 @@
           ]
         ]
       }
+    },
+    {
+      "nif": "502266694",
+      "displayName": "Comunidade Intermunicipal do Oeste",
+      "canonicalName": "Comunidade Intermunicipal do Oeste",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 15058,
+          "ongoing": true,
+          "declaredRole": "Presidente Assembleia Intermunicipal",
+          "declaredStartDate": "2026-10-29T14:32:00Z",
+          "declarationYear": 2026
+        }
+      ],
+      "tier": "B",
+      "exposure": null
     }
   ],
   "selfContracting": null,
   "totals": {
-    "linkedCompanies": 3,
+    "linkedCompanies": 4,
     "companiesWithContracts": 3,
-    "totalExposureEUR": 2695932.59
+    "totalExposureEUR": 3113697.59
   }
 }

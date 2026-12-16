@@ -147,20 +147,25 @@
       ],
       "tier": "A",
       "exposure": {
-        "contractCount": 2,
-        "totalValueEUR": 47273.2,
+        "contractCount": 3,
+        "totalValueEUR": 66398.2,
         "ajusteDiretoCount": 0,
         "ajusteDiretoValueEUR": 0,
-        "distinctBuyers": 1,
+        "distinctBuyers": 2,
         "firstYear": 2025,
-        "lastYear": 2025,
-        "duringLinkCount": 2,
-        "duringLinkValueEUR": 47273.2,
+        "lastYear": 2026,
+        "duringLinkCount": 3,
+        "duringLinkValueEUR": 66398.2,
         "byYear": [
           [
             2025,
             2,
             47273.2
+          ],
+          [
+            2026,
+            1,
+            19125
           ]
         ]
       }
@@ -218,6 +223,6 @@
   "totals": {
     "linkedCompanies": 6,
     "companiesWithContracts": 3,
-    "totalExposureEUR": 396653.95
+    "totalExposureEUR": 415778.95
   }
 }

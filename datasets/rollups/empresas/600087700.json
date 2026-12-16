@@ -7,14 +7,14 @@
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 1,
+    "totalContracts": 3,
     "supplierCount": 0,
     "supplierTotalEUR": 0,
-    "buyerCount": 1,
-    "buyerTotalEUR": 19500
+    "buyerCount": 3,
+    "buyerTotalEUR": 100065.04
   },
   "politicians": [
     {
@@ -45,11 +45,41 @@
           "valueEUR": 19500
         },
         "competitorCount": 0
+      },
+      {
+        "year": 2026,
+        "supplier": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "buyer": {
+          "count": 2,
+          "valueEUR": 80565.04
+        },
+        "competitorCount": 0
       }
     ],
     "byProcedureType": {},
     "supplierTop": [],
     "buyerTop": [
+      {
+        "id": 15503335,
+        "date": "2026-08-14",
+        "procedureType": "Concurso público",
+        "valueEUR": 50000,
+        "otherPartyNif": "506019608",
+        "otherPartyName": "Smile - Viagens e Turismo, Unipessoal Lda",
+        "object": "CP/1394/2025- Serviço de viagens, transporte aéreo, ferroviário e rodoviário e alojamento"
+      },
+      {
+        "id": 15454771,
+        "date": "2026-07-24",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 30565.04,
+        "otherPartyNif": "501061126",
+        "otherPartyName": "Top Atlântico - Viagens e Turismo, S.A.",
+        "object": "Aquisição de serviços de viagens e alojamento"
+      },
       {
         "id": 11857944,
         "date": "2025-10-27",
@@ -78,9 +108,21 @@
       "meanDiscountPct": null
     },
     "distinctBuyers": 0,
-    "distinctSuppliers": 1,
+    "distinctSuppliers": 3,
     "topBuyers": [],
     "topSuppliers": [
+      {
+        "nif": "506019608",
+        "name": "Smile - Viagens e Turismo, Unipessoal Lda",
+        "count": 1,
+        "valueEUR": 50000
+      },
+      {
+        "nif": "501061126",
+        "name": "Top Atlântico - Viagens e Turismo, S.A.",
+        "count": 1,
+        "valueEUR": 30565.04
+      },
       {
         "nif": "517180090",
         "name": "JSVS Consulting, Lda.",

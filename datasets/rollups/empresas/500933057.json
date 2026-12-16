@@ -5,11 +5,12 @@
   "declaredNames": [
     "ESE – Ensino Superior Empresarial, Lda",
     "Ensino Superior Empresarial",
-    "ISAG"
+    "ISAG",
+    "Instituto Superior de Administração e Gestão"
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
     "totalContracts": 6,
@@ -19,6 +20,29 @@
     "buyerTotalEUR": 0
   },
   "politicians": [
+    {
+      "holderId": 2708,
+      "name": "Maria Beatriz da Silva Duarte Vieira Borges",
+      "tier": "C",
+      "kinds": [
+        "other_activity"
+      ],
+      "roles": [
+        "Docência"
+      ],
+      "ongoing": true,
+      "exposure": {
+        "contractCount": 6,
+        "totalValueEUR": 61567.31,
+        "ajusteDiretoCount": 6,
+        "ajusteDiretoValueEUR": 61567.31,
+        "distinctBuyers": 6,
+        "firstYear": 2017,
+        "lastYear": 2023,
+        "duringLinkCount": 2,
+        "duringLinkValueEUR": 21876.91
+      }
+    },
     {
       "holderId": 2709,
       "name": "Rita Sofia da Silva Veloso",
@@ -200,7 +224,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 19200,
         "otherPartyNif": "501305912",
-        "otherPartyName": "Município de Matosinhos",
+        "otherPartyName": "Câmara Municipal de Matosinhos",
         "object": "CONTRATAÇÃO DE ESTUDO PARA AVALIAR O IMPACTO DOS PATROCÍNIOS DESPORTIVOS CONCEDIDOS EOU A CONCEDER PELA C. M. MATOSINHOS"
       },
       {
@@ -209,7 +233,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 15820,
         "otherPartyNif": "503966908",
-        "otherPartyName": "Teatro Nacional de São João, E. P. E.",
+        "otherPartyName": "Teatro Nacional de São João, EPE",
         "object": "PRESTAÇÃO DE SERVIÇOS DE ESTUDO DE PÚBLICOS E DE SATISFAÇÃO"
       },
       {
@@ -245,7 +269,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 5642.4,
         "otherPartyNif": "507718640",
-        "otherPartyName": "CMPL - Porto Lazer - Empresa de Desporto e Lazer do Município do Porto, E. E. M.",
+        "otherPartyName": "Ágora - Cultura e Desporto do Porto, E.M., S.A.",
         "object": "Aquisição de serviços de elaboração de estudo de impacto económico do evento Red Bull Air Race 2017"
       }
     ],
@@ -258,7 +282,7 @@
         "valueEUR": 14880,
         "valueAmendedEUR": 14880,
         "otherPartyNif": "503393517",
-        "otherPartyName": "Associação de Turismo do Porto",
+        "otherPartyName": "ASSOCIAÇÃO DE TURISMO DO PORTO E NORTE DE PORTUGAL-ATPN",
         "object": "Aquisição de serviços de consultoria para o desenvolvimento de um estudo de mapeamento e posicionamento do segmento Meeting Industry, Bleisu"
       }
     ],
@@ -283,13 +307,13 @@
     "topBuyers": [
       {
         "nif": "501305912",
-        "name": "Município de Matosinhos",
+        "name": "Câmara Municipal de Matosinhos",
         "count": 1,
         "valueEUR": 19200
       },
       {
         "nif": "503966908",
-        "name": "Teatro Nacional de São João, E. P. E.",
+        "name": "Teatro Nacional de São João, EPE",
         "count": 1,
         "valueEUR": 15820
       },
@@ -313,7 +337,7 @@
       },
       {
         "nif": "507718640",
-        "name": "CMPL - Porto Lazer - Empresa de Desporto e Lazer do Município do Porto, E. E. M.",
+        "name": "Ágora - Cultura e Desporto do Porto, E.M., S.A.",
         "count": 1,
         "valueEUR": 5642.4
       }

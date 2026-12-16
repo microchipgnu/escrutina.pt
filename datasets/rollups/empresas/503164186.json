@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
   "nif": "503164186",
-  "canonicalName": "Oval - Gabinete de Arquitectura, Planeamento e Engenharia, Ldª",
+  "canonicalName": "OVAL - GABINETE DE ARQUITECTURA, PLANEAMENTO E ENGENHARIA LDA",
   "declaredNames": [
     "OVAL, lda"
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 14,
-    "supplierCount": 14,
-    "supplierTotalEUR": 497196.14,
+    "totalContracts": 15,
+    "supplierCount": 15,
+    "supplierTotalEUR": 527196.14,
     "buyerCount": 0,
     "buyerTotalEUR": 0
   },
@@ -29,15 +29,15 @@
       ],
       "ongoing": true,
       "exposure": {
-        "contractCount": 12,
-        "totalValueEUR": 426549,
+        "contractCount": 13,
+        "totalValueEUR": 456549,
         "ajusteDiretoCount": 6,
         "ajusteDiretoValueEUR": 93469,
-        "distinctBuyers": 9,
+        "distinctBuyers": 10,
         "firstYear": 2017,
-        "lastYear": 2024,
-        "duringLinkCount": 11,
-        "duringLinkValueEUR": 409049
+        "lastYear": 2026,
+        "duringLinkCount": 12,
+        "duringLinkValueEUR": 439049
       }
     }
   ],
@@ -138,6 +138,18 @@
           "valueEUR": 0
         },
         "competitorCount": 1
+      },
+      {
+        "year": 2026,
+        "supplier": {
+          "count": 1,
+          "valueEUR": 30000
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 2
       }
     ],
     "byProcedureType": {
@@ -148,6 +160,10 @@
       "Ajuste Direto Regime Geral": {
         "count": 6,
         "valueEUR": 93469
+      },
+      "Concurso público": {
+        "count": 1,
+        "valueEUR": 30000
       }
     },
     "supplierTop": [
@@ -175,7 +191,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 59500,
         "otherPartyNif": "506741400",
-        "otherPartyName": "Município da Póvoa de Varzim",
+        "otherPartyName": "Município de Póvoa de Varzim",
         "object": "Habitação a custos controlados - Habitação jovem, 150 fogos - Rua Dr. Belarmino Pereira: Pavilhão Desportivo - Projeto de arquitetura e espe"
       },
       {
@@ -197,6 +213,16 @@
         "object": "Elaboração do projeto de execução \"Construção de Pavilhão Desportivo da Escola Secundária Eça de Queirós\""
       },
       {
+        "id": 16011201,
+        "date": "2026-11-24",
+        "procedureType": "Concurso público",
+        "valueEUR": 30000,
+        "discountPct": 0.8182,
+        "otherPartyNif": "501306099",
+        "otherPartyName": "Município do Porto",
+        "object": "Serviços de avaliação de imóveis - Lote 4 – pedidos de avaliação efetuados pela Divisão Municipal de Gestão de Ativos (DMGA)."
+      },
+      {
         "id": 7864130,
         "date": "2021-07-27",
         "procedureType": "Consulta Prévia",
@@ -211,7 +237,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 19850,
         "otherPartyNif": "501305912",
-        "otherPartyName": "Município de Matosinhos",
+        "otherPartyName": "Câmara Municipal de Matosinhos",
         "object": "Metro Bus – BRT - Estudo Preliminar"
       },
       {
@@ -285,12 +311,21 @@
         "object": "2021_CPI_002 - Aquisição de serviços para a Construção do Centro de Investigação e Desenvolvimento-ESA"
       },
       {
+        "id": 15772957,
+        "date": "2026-10-14",
+        "procedureType": "Consulta Prévia",
+        "valueEUR": 74250,
+        "otherPartyNif": "506848957",
+        "otherPartyName": "Município de Gondomar",
+        "object": "CPR 33/26 – Aquisição de serviços de assessoria técnica especializada em mobilidade e transportes públicos"
+      },
+      {
         "id": 7603331,
         "date": "2021-04-07",
         "procedureType": "Consulta Prévia",
         "valueEUR": 64500,
         "otherPartyNif": "501305912",
-        "otherPartyName": "Município de Matosinhos",
+        "otherPartyName": "Câmara Municipal de Matosinhos",
         "object": "APOIO AO PROGRAMA MUNICIPAL \"MATOSINHOS: CASA ACESSÍVEL\""
       },
       {
@@ -301,6 +336,16 @@
         "otherPartyNif": "506614913",
         "otherPartyName": "Município de Vila Franca de Xira",
         "object": "Revisão do \"Projeto de Reabilitação e Ampliação da \"Flamenga\" - Quinta da Flamenga, Vialonga - Acordo-Quadro n.º 01CPI2022 da AML"
+      },
+      {
+        "id": 16011186,
+        "date": "2026-11-23",
+        "procedureType": "Concurso público",
+        "valueEUR": 45000,
+        "discountPct": 0.7273,
+        "otherPartyNif": "501306099",
+        "otherPartyName": "Município do Porto",
+        "object": "Serviços de avaliação de imóveis - Lote 3 – 1/3 dos pedidos de avaliação solicitados pela Divisão Municipal de Solos e Património Imobiliári"
       },
       {
         "id": 7773894,
@@ -361,10 +406,19 @@
       "amendmentDeltaEUR": 0
     },
     "discounts": {
-      "withAnuncioCount": 0,
-      "meanDiscountPct": null
+      "withAnuncioCount": 1,
+      "meanDiscountPct": 0.8182,
+      "histogram": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ]
     },
-    "distinctBuyers": 9,
+    "distinctBuyers": 10,
     "distinctSuppliers": 0,
     "topBuyers": [
       {
@@ -392,6 +446,12 @@
         "valueEUR": 54400
       },
       {
+        "nif": "501306099",
+        "name": "Município do Porto",
+        "count": 1,
+        "valueEUR": 30000
+      },
+      {
         "nif": "501114599",
         "name": "Centro Social Paroquial de Alfena",
         "count": 1,
@@ -399,7 +459,7 @@
       },
       {
         "nif": "501305912",
-        "name": "Município de Matosinhos",
+        "name": "Câmara Municipal de Matosinhos",
         "count": 1,
         "valueEUR": 19850
       },

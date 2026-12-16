@@ -1,25 +1,25 @@
 {
   "schemaVersion": 1,
   "nif": "500792771",
-  "canonicalName": "Banco de Portugal",
+  "canonicalName": "BANCO DE PORTUGAL",
   "declaredNames": [
     "Banco de Portugal"
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 4470,
+    "totalContracts": 4546,
     "supplierCount": 0,
     "supplierTotalEUR": 0,
-    "buyerCount": 4470,
-    "buyerTotalEUR": 604761217.15
+    "buyerCount": 4546,
+    "buyerTotalEUR": 610199347.17
   },
   "politicians": [
     {
       "holderId": 2054,
-      "name": "Hélder Manuel Sebastião Rosalino",
+      "name": "Helder Manuel Sebastião Rosalino",
       "tier": "B",
       "kinds": [
         "activity"
@@ -28,6 +28,19 @@
         "Administrador"
       ],
       "ongoing": false,
+      "exposure": null
+    },
+    {
+      "holderId": 2060,
+      "name": "Pedro Jorge Oliveira de Sousa Marques",
+      "tier": "B",
+      "kinds": [
+        "activity"
+      ],
+      "roles": [
+        "Diretor do Departamento de Emissão e Tesouraria"
+      ],
+      "ongoing": true,
       "exposure": null
     },
     {
@@ -207,8 +220,8 @@
           "valueEUR": 0
         },
         "buyer": {
-          "count": 270,
-          "valueEUR": 26962108.8
+          "count": 269,
+          "valueEUR": 26895942.8
         },
         "competitorCount": 0
       },
@@ -219,8 +232,8 @@
           "valueEUR": 0
         },
         "buyer": {
-          "count": 326,
-          "valueEUR": 65729940.77
+          "count": 325,
+          "valueEUR": 65667140.77
         },
         "competitorCount": 0
       },
@@ -315,8 +328,8 @@
           "valueEUR": 0
         },
         "buyer": {
-          "count": 234,
-          "valueEUR": 57237519.02
+          "count": 233,
+          "valueEUR": 54637519.02
         },
         "competitorCount": 0
       },
@@ -351,8 +364,8 @@
           "valueEUR": 0
         },
         "buyer": {
-          "count": 79,
-          "valueEUR": 6320104.88
+          "count": 142,
+          "valueEUR": 10940544.64
         },
         "competitorCount": 0
       }
@@ -535,8 +548,8 @@
         "valueEUR": 4000114.55,
         "valueAmendedEUR": 4266470.65,
         "discountPct": 0.1666,
-        "otherPartyNif": "500058806",
-        "otherPartyName": "Cari Construções, S.A.",
+        "otherPartyNif": "501489126",
+        "otherPartyName": "Domingos da Silva Teixeira",
         "object": "Empreitada de Fit Out do EAP - OA030824"
       },
       {
@@ -636,16 +649,6 @@
         "otherPartyNif": "980245974",
         "otherPartyName": "Endesa Energia, S.A. - Sucursal Portugal",
         "object": "OA003423 - Fornecimento de energia elétrica"
-      },
-      {
-        "id": 10562999,
-        "date": "2023-10-25",
-        "procedureType": "Concurso público",
-        "valueEUR": 2600000,
-        "discountPct": 0,
-        "otherPartyNif": "980245974",
-        "otherPartyName": "Endesa Energia, S.A. - Sucursal Portugal",
-        "object": "OA038323 - Fornecimento de energia elétrica"
       },
       {
         "id": 10562999,
@@ -818,6 +821,15 @@
         "otherPartyNif": "503794619",
         "otherPartyName": "Vieira de Almeida & Associados - Sociedade de Advogados, SP RL",
         "object": "OA038923 - Aquisição de serviços de assessoria jurídica"
+      },
+      {
+        "id": 10831636,
+        "date": "2024-07-19",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 1800000,
+        "otherPartyNif": "503794619",
+        "otherPartyName": "Vieira de Almeida & Associados - Sociedade de Advogados, SP RL",
+        "object": "Aquisição de serviços de assessoria jurídica - OA017024"
       }
     ],
     "competitorTop": [],
@@ -826,8 +838,8 @@
       "valueEUR": 0
     },
     "buyerNotShown": {
-      "count": 3664,
-      "valueEUR": 320130969.14
+      "count": 3724,
+      "valueEUR": 322822442.9
     },
     "amendments": {
       "amendedContractCount": 0,
@@ -838,14 +850,14 @@
       "meanDiscountPct": null
     },
     "distinctBuyers": 0,
-    "distinctSuppliers": 954,
+    "distinctSuppliers": 963,
     "topBuyers": [],
     "topSuppliers": [
       {
         "nif": "980245974",
         "name": "Endesa Energia, S.A. - Sucursal Portugal",
-        "count": 10,
-        "valueEUR": 30196954
+        "count": 9,
+        "valueEUR": 27596954
       },
       {
         "nif": "503794619",
@@ -862,8 +874,8 @@
       {
         "nif": "504615947",
         "name": "PT Comunicações, S.A.",
-        "count": 42,
-        "valueEUR": 19848261.6
+        "count": 47,
+        "valueEUR": 20144353.73
       },
       {
         "nif": "505046555",
@@ -874,8 +886,8 @@
       {
         "nif": "503412031",
         "name": "Claranet Portugal, S.A.",
-        "count": 16,
-        "valueEUR": 15156286.24
+        "count": 17,
+        "valueEUR": 15172575.24
       },
       {
         "nif": "502604751",

@@ -7,14 +7,14 @@
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 104,
-    "supplierCount": 7,
-    "supplierTotalEUR": 786418,
-    "buyerCount": 97,
-    "buyerTotalEUR": 21072446.91
+    "totalContracts": 116,
+    "supplierCount": 10,
+    "supplierTotalEUR": 1112279.5,
+    "buyerCount": 106,
+    "buyerTotalEUR": 22546877.24
   },
   "politicians": [
     {
@@ -29,15 +29,15 @@
       ],
       "ongoing": true,
       "exposure": {
-        "contractCount": 7,
-        "totalValueEUR": 786418,
+        "contractCount": 10,
+        "totalValueEUR": 1112279.5,
         "ajusteDiretoCount": 1,
         "ajusteDiretoValueEUR": 5000,
-        "distinctBuyers": 3,
+        "distinctBuyers": 4,
         "firstYear": 2013,
         "lastYear": 2026,
-        "duringLinkCount": 1,
-        "duringLinkValueEUR": 113400
+        "duringLinkCount": 4,
+        "duringLinkValueEUR": 439261.5
       }
     }
   ],
@@ -214,20 +214,20 @@
       {
         "year": 2026,
         "supplier": {
-          "count": 1,
-          "valueEUR": 113400
+          "count": 4,
+          "valueEUR": 439261.5
         },
         "buyer": {
-          "count": 9,
-          "valueEUR": 1394452.27
+          "count": 17,
+          "valueEUR": 2862299.01
         },
         "competitorCount": 0
       }
     ],
     "byProcedureType": {
       "Contratação excluída II": {
-        "count": 6,
-        "valueEUR": 781418
+        "count": 9,
+        "valueEUR": 1107279.5
       },
       "Ajuste Direto Regime Geral": {
         "count": 1,
@@ -241,8 +241,17 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 321360,
         "otherPartyNif": "516487493",
-        "otherPartyName": "Unidade Local de Saúde do Estuário do Tejo, E.P.E.",
+        "otherPartyName": "Unidade Local de Saúde do Estuário do Tejo, EPE",
         "object": "77011625_Acordo de Cooperação entre a ULS Estuario Tejo e a SCM de Alenquer (10/00000777/2025)"
+      },
+      {
+        "id": 15608561,
+        "date": "2026-09-07",
+        "procedureType": "Contratação excluída II",
+        "valueEUR": 305240,
+        "otherPartyNif": "517686260",
+        "otherPartyName": "Agência para a Integração Migrações e Asilo",
+        "object": "Aquisição de serviços de fornecimento de refeições a requerentes de asilo e/ou proteção internacional"
       },
       {
         "id": 11005748,
@@ -250,7 +259,7 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 183000,
         "otherPartyNif": "517686260",
-        "otherPartyName": "Agência para a Integração, Migrações e Asilo, I. P.",
+        "otherPartyName": "Agência para a Integração Migrações e Asilo",
         "object": "Adenda ao contrato de serviços de alimentação para requerentes de asilo e/ou de proteção internacional"
       },
       {
@@ -259,7 +268,7 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 152658,
         "otherPartyNif": "517686260",
-        "otherPartyName": "Agência para a Integração, Migrações e Asilo, I. P.",
+        "otherPartyName": "Agência para a Integração Migrações e Asilo",
         "object": "Aquisição de serviços de alimentação para requerentes de asilo e/oi proteção internacional."
       },
       {
@@ -270,6 +279,15 @@
         "otherPartyNif": "516487493",
         "otherPartyName": "Unidade Local de Saúde do Estuário do Tejo, EPE",
         "object": "10/00003361/2026_Acordo de Cooperação entre a ULS do Estuário do Tejo, E.P.E. e Santa Casa da Misericórdia de Alenquer – Bata Branca"
+      },
+      {
+        "id": 15794061,
+        "date": "2026-10-19",
+        "procedureType": "Contratação excluída II",
+        "valueEUR": 15121.5,
+        "otherPartyNif": "501390642",
+        "otherPartyName": "Casa Pia de Lisboa, IP",
+        "object": "2526000483 Serviço de Internamento"
       },
       {
         "id": 10742064,
@@ -283,6 +301,15 @@
       {
         "id": 11599374,
         "date": "2025-07-17",
+        "procedureType": "Contratação excluída II",
+        "valueEUR": 5500,
+        "otherPartyNif": "500745471",
+        "otherPartyName": "Santa Casa da Misericórdia de Lisboa",
+        "object": "Contrato de prestação de serviços de publicidade"
+      },
+      {
+        "id": 15567969,
+        "date": "2026-08-31",
         "procedureType": "Contratação excluída II",
         "valueEUR": 5500,
         "otherPartyNif": "500745471",
@@ -332,12 +359,23 @@
         "object": "Ajuste Direto para a “Aquisição de equipamentos, bens e serviços necessários à prevenção, contenção, mitigação e tratamento de infeção por S"
       },
       {
+        "id": 15470638,
+        "date": "2026-08-07",
+        "procedureType": "Consulta Prévia Simplificada",
+        "valueEUR": 749935.31,
+        "otherPartyNif": "513564772",
+        "otherPartyName": "SOMAFLOOR, LDA.",
+        "object": "Empreitada de Requalificação dos espaços interiores e exteriores da Unidade de Cuidados Continuados Integrados (UCCI) da União das Misericór"
+      },
+      {
         "id": 8078188,
         "date": "2021-09-27",
         "procedureType": "Concurso público",
         "valueEUR": 454340.73,
         "valueAmendedEUR": 454340.73,
         "discountPct": 0.0333,
+        "otherPartyNif": "504615947",
+        "otherPartyName": "MEO - Serviços de Comunicações e Multimédia, S.A.",
         "object": "CONCURSO PÚBLICO INTERNACIONAL PARA A \"SEGUNDA ETAPA DE MODERNIZAÇÃO DO SISTEMA INFORMÁTICO DA UNIÃO DAS MISERICÓRDIAS PORTUGUESAS\""
       },
       {
@@ -345,6 +383,7 @@
         "date": "2026-02-10",
         "procedureType": "Consulta Prévia Simplificada",
         "valueEUR": 359475.78,
+        "valueAmendedEUR": 359475.78,
         "otherPartyNif": "513564772",
         "otherPartyName": "SOMAFLOOR, LDA.",
         "object": "Empreitada de Requalificação do Centro de Apoio a Deficientes João Paulo II, em Fátima"
@@ -354,6 +393,7 @@
         "date": "2026-02-16",
         "procedureType": "Consulta Prévia Simplificada",
         "valueEUR": 347756.03,
+        "valueAmendedEUR": 347756.03,
         "otherPartyNif": "510635164",
         "otherPartyName": "Focuscribble - Unipessoal, Lda",
         "object": "Empreitada de Requalificação do Centro de Apoio a Deficientes Luís da Silva, em Borba"
@@ -377,6 +417,16 @@
         "otherPartyNif": "504615947",
         "otherPartyName": "MEO - Serviços de Comunicações e Multimédia, S.A.",
         "object": "Modernização do Sistema Informático da UMP"
+      },
+      {
+        "id": 15574622,
+        "date": "2026-09-01",
+        "procedureType": "Concurso público",
+        "valueEUR": 264084,
+        "discountPct": 0.326,
+        "otherPartyNif": "507625455",
+        "otherPartyName": "Mojomarti-unipessoal,Lda",
+        "object": "Aquisição de Equipamento Diverso para o Centro de Apoio a Deficientes João Paulo II, localizado em Fátima"
       },
       {
         "id": 10170155,
@@ -421,8 +471,9 @@
         "date": "2026-05-18",
         "procedureType": "Consulta Prévia Simplificada",
         "valueEUR": 179656.87,
+        "valueAmendedEUR": 179656.87,
         "otherPartyNif": "502925140",
-        "otherPartyName": "Pedro Moreira &amp",
+        "otherPartyName": "Pedro Moreira & Cia., Lda.",
         "object": "Empreitada de Requalificação do Centro de Apoio a Deficientes Santo Estevão, em Viseu"
       },
       {
@@ -445,6 +496,15 @@
         "otherPartyNif": "506204650",
         "otherPartyName": "NTT Data Portugal, S.A",
         "object": "Aq. Serviços Consultoria Análise Dados e Power BI para a UMP, At. Op. Cap. PESSOAS-FSE + 00343100, Capacitação de parceiros da economia soci"
+      },
+      {
+        "id": 15555898,
+        "date": "2026-08-28",
+        "procedureType": "Consulta Prévia Simplificada",
+        "valueEUR": 158851.81,
+        "otherPartyNif": "508560152",
+        "otherPartyName": "BRAMÉDICA FISIO - PRODUTOS DE SAÚDE, LDA.",
+        "object": "Aquisição de Equipamento Diverso destinado à Unidade de Cuidados Continuados Integrados (UCCI) da União das Misericórdias Portuguesas"
       },
       {
         "id": 5249599,
@@ -520,6 +580,15 @@
         "object": "Empreitada para a execução da estrutura da cobertura, instalação de equipamentos para aquecimento e desumidificação da piscina e todos os tr"
       },
       {
+        "id": 15574504,
+        "date": "2026-09-01",
+        "procedureType": "Consulta Prévia Simplificada",
+        "valueEUR": 122995.22,
+        "otherPartyNif": "508560152",
+        "otherPartyName": "BRAMÉDICA FISIO - PRODUTOS DE SAÚDE, LDA.",
+        "object": "Aquisição de Equipamentos Móveis para o Centro de Apoio a Deficientes Luís da Silva da União das Misericórdias Portuguesas, em Borba"
+      },
+      {
         "id": 14911011,
         "date": "2026-05-18",
         "procedureType": "Consulta Prévia Simplificada",
@@ -592,6 +661,16 @@
         "otherPartyNif": "504282107",
         "otherPartyName": "Ceiequisoft Consultoria em Equipamento Informático e Software Unipessoal, Lda.",
         "object": "O presente Procedimento tem por objecto os trabalhos de Fornecimento e Montagem de Hardware e Software para a União das Misericórdias Portug"
+      },
+      {
+        "id": 15574552,
+        "date": "2026-09-03",
+        "procedureType": "Concurso público",
+        "valueEUR": 103472.43,
+        "discountPct": 0.0302,
+        "otherPartyNif": "502365889",
+        "otherPartyName": "Frisinde - Equipamentos Industriais, Lda.",
+        "object": "Aquisição de Equipamento Industrial para o Centro de Apoio a Deficientes João Paulo II, localizado em Fátima"
       },
       {
         "id": 1021382,
@@ -718,51 +797,6 @@
         "otherPartyNif": "504719300",
         "otherPartyName": "Marketividade - Marketing Comunicação e Vendas, Lda.",
         "object": "Aq. Serv.Elab.de Prog. Audiovisuais UMP TV da UMP, proj. 3.36 - Cap. Instit. Org. Eco. Soc. membros CNES¿, candidatura POISE-03-4639-FSE-000"
-      },
-      {
-        "id": 1021397,
-        "date": "2014-03-14",
-        "procedureType": "Ajuste Direto Regime Geral",
-        "valueEUR": 48721.34,
-        "otherPartyNif": "502929103",
-        "otherPartyName": "Hospiarte - Equipamentos Hospitalares e Veterinários, Lda.",
-        "object": "O presente Procedimento tem por objecto os trabalhos de fornecimento e montagem de equipamentos fisioterapia para o “Lar Residencial e Centr"
-      },
-      {
-        "id": 6731266,
-        "date": "2020-06-19",
-        "procedureType": "Ajuste Direto Regime Geral",
-        "valueEUR": 45553,
-        "otherPartyNif": "508854466",
-        "otherPartyName": "Adi Higiene Lda",
-        "object": "Aquisição de Equipamentos e Bens Necessários à Prevenção, Contenção, Mitigação e Tratamento de Infeção por SARS - Cov -2 e da doença COVID -"
-      },
-      {
-        "id": 9414591,
-        "date": "2022-08-17",
-        "procedureType": "Consulta Prévia",
-        "valueEUR": 45153.7,
-        "otherPartyNif": "510064736",
-        "otherPartyName": "My Cloud",
-        "object": "Aquisição de máquinas de processamento de dados (Hardware) e respetiva instalação, ensaios de funcionamento e parametrização UMP"
-      },
-      {
-        "id": 1058308,
-        "date": "2014-04-22",
-        "procedureType": "Ajuste Direto Regime Geral",
-        "valueEUR": 43624.35,
-        "otherPartyNif": "506260658",
-        "otherPartyName": "António Carlos Magro, Lda.",
-        "object": "O presente Procedimento tem por objecto os trabalhos de fornecimento de equipamentos para uso terapêutico em contexto de piscina/hidroterapi"
-      },
-      {
-        "id": 1760671,
-        "date": "2015-06-05",
-        "procedureType": "Ajuste Direto Regime Geral",
-        "valueEUR": 39957.24,
-        "otherPartyNif": "510853560",
-        "otherPartyName": "C2G - Sistemas Hospitalares, Lda.",
-        "object": "1 ― O presente Caderno de Encargos compreende as cláusulas a incluir no contrato a celebrar na sequência do procedimento pré-contratual que "
       }
     ],
     "competitorTop": [],
@@ -771,8 +805,8 @@
       "valueEUR": 0
     },
     "buyerNotShown": {
-      "count": 39,
-      "valueEUR": 739140.23
+      "count": 47,
+      "valueEUR": 1030657.83
     },
     "amendments": {
       "amendedContractCount": 0,
@@ -782,26 +816,32 @@
       "withAnuncioCount": 0,
       "meanDiscountPct": null
     },
-    "distinctBuyers": 3,
-    "distinctSuppliers": 64,
+    "distinctBuyers": 4,
+    "distinctSuppliers": 66,
     "topBuyers": [
       {
+        "nif": "517686260",
+        "name": "Agência para a Integração Migrações e Asilo",
+        "count": 3,
+        "valueEUR": 640898
+      },
+      {
         "nif": "516487493",
-        "name": "Unidade Local de Saúde do Estuário do Tejo, E.P.E.",
+        "name": "Unidade Local de Saúde do Estuário do Tejo, EPE",
         "count": 2,
         "valueEUR": 434760
       },
       {
-        "nif": "517686260",
-        "name": "Agência para a Integração, Migrações e Asilo, I. P.",
-        "count": 2,
-        "valueEUR": 335658
-      },
-      {
         "nif": "500745471",
         "name": "Santa Casa da Misericórdia de Lisboa",
-        "count": 3,
-        "valueEUR": 16000
+        "count": 4,
+        "valueEUR": 21500
+      },
+      {
+        "nif": "501390642",
+        "name": "Casa Pia de Lisboa, IP",
+        "count": 1,
+        "valueEUR": 15121.5
       }
     ],
     "topSuppliers": [
@@ -818,16 +858,22 @@
         "valueEUR": 2948834
       },
       {
+        "nif": "513564772",
+        "name": "SOMAFLOOR, LDA.",
+        "count": 2,
+        "valueEUR": 1109411.09
+      },
+      {
         "nif": "508854466",
         "name": "ADI-HIGIENE, LDA.",
         "count": 2,
         "valueEUR": 979589.94
       },
       {
-        "nif": "513564772",
-        "name": "SOMAFLOOR, LDA.",
-        "count": 1,
-        "valueEUR": 359475.78
+        "nif": "504615947",
+        "name": "MEO - Serviços de Comunicações e Multimédia, S.A.",
+        "count": 3,
+        "valueEUR": 753035.18
       },
       {
         "nif": "510635164",
@@ -848,22 +894,16 @@
         "valueEUR": 319800
       },
       {
-        "nif": "504615947",
-        "name": "MEO - Serviços de Comunicações e Multimédia, S.A.",
-        "count": 2,
-        "valueEUR": 298694.45
+        "nif": "508560152",
+        "name": "BRAMÉDICA FISIO - PRODUTOS DE SAÚDE, LDA.",
+        "count": 3,
+        "valueEUR": 295735.75
       },
       {
         "nif": "513207449",
         "name": "GBR - Engenharia, Lda",
         "count": 4,
         "valueEUR": 295330
-      },
-      {
-        "nif": "502213531",
-        "name": "Serga - Serviços, Organização e Informática, Lda.",
-        "count": 2,
-        "valueEUR": 250697
       }
     ]
   }

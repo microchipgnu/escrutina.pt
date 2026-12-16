@@ -83,6 +83,40 @@
       }
     },
     {
+      "nif": "503596744",
+      "displayName": "Fundação do Desporto",
+      "canonicalName": "Fundação do Desporto",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 12730,
+          "ongoing": true,
+          "declaredRole": "Presidente do Conselho de Fundadores",
+          "declaredStartDate": "2021-01-01T00:00:00Z",
+          "declarationYear": 2026
+        }
+      ],
+      "tier": "B",
+      "exposure": {
+        "contractCount": 1,
+        "totalValueEUR": 10000,
+        "ajusteDiretoCount": 0,
+        "ajusteDiretoValueEUR": 0,
+        "distinctBuyers": 1,
+        "firstYear": 2025,
+        "lastYear": 2025,
+        "duringLinkCount": 1,
+        "duringLinkValueEUR": 10000,
+        "byYear": [
+          [
+            2025,
+            1,
+            10000
+          ]
+        ]
+      }
+    },
+    {
       "nif": "503278602",
       "displayName": "Metro do Porto, S.A.",
       "canonicalName": "Metro do Porto, SA",
@@ -115,23 +149,6 @@
           ]
         ]
       }
-    },
-    {
-      "nif": "503596744",
-      "displayName": "Fundação do Desporto",
-      "canonicalName": "Fundação do Desporto",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 12730,
-          "ongoing": true,
-          "declaredRole": "Presidente do Conselho de Fundadores",
-          "declaredStartDate": "2021-01-01T00:00:00Z",
-          "declarationYear": 2026
-        }
-      ],
-      "tier": "B",
-      "exposure": null
     },
     {
       "nif": "504830783",
@@ -171,7 +188,7 @@
   "selfContracting": null,
   "totals": {
     "linkedCompanies": 5,
-    "companiesWithContracts": 2,
-    "totalExposureEUR": 574461.96
+    "companiesWithContracts": 3,
+    "totalExposureEUR": 584461.96
   }
 }

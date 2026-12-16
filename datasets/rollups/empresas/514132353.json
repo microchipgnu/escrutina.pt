@@ -1,19 +1,19 @@
 {
   "schemaVersion": 1,
   "nif": "514132353",
-  "canonicalName": "Periodic Table of events Lda",
+  "canonicalName": "Periodic Table of Events, lda",
   "declaredNames": [
     "Periodic Table of Events",
     "Periodic table of Events"
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 31,
-    "supplierCount": 31,
-    "supplierTotalEUR": 2533951.88,
+    "totalContracts": 41,
+    "supplierCount": 41,
+    "supplierTotalEUR": 3037609.88,
     "buyerCount": 0,
     "buyerTotalEUR": 0
   },
@@ -34,15 +34,15 @@
       ],
       "ongoing": true,
       "exposure": {
-        "contractCount": 33,
-        "totalValueEUR": 2571066.88,
-        "ajusteDiretoCount": 12,
-        "ajusteDiretoValueEUR": 517551,
-        "distinctBuyers": 24,
+        "contractCount": 41,
+        "totalValueEUR": 3037609.88,
+        "ajusteDiretoCount": 14,
+        "ajusteDiretoValueEUR": 560791,
+        "distinctBuyers": 27,
         "firstYear": 2017,
         "lastYear": 2026,
-        "duringLinkCount": 33,
-        "duringLinkValueEUR": 2571066.88
+        "duringLinkCount": 41,
+        "duringLinkValueEUR": 3037609.88
       }
     }
   ],
@@ -130,7 +130,7 @@
           "count": 0,
           "valueEUR": 0
         },
-        "competitorCount": 10
+        "competitorCount": 9
       },
       {
         "year": 2024,
@@ -159,32 +159,36 @@
       {
         "year": 2026,
         "supplier": {
-          "count": 5,
-          "valueEUR": 453815
+          "count": 13,
+          "valueEUR": 920358
         },
         "buyer": {
           "count": 0,
           "valueEUR": 0
         },
-        "competitorCount": 9
+        "competitorCount": 10
       }
     ],
     "byProcedureType": {
       "Concurso público": {
-        "count": 16,
-        "valueEUR": 1667678.88
+        "count": 18,
+        "valueEUR": 1781248.88
       },
       "Ajuste Direto Regime Geral": {
-        "count": 12,
-        "valueEUR": 517551
+        "count": 14,
+        "valueEUR": 560791
+      },
+      "Contratação excluída II": {
+        "count": 3,
+        "valueEUR": 300000
       },
       "Ao abrigo de acordo-quadro (art.º 259.º)": {
         "count": 2,
         "valueEUR": 297500
       },
       "Consulta Prévia": {
-        "count": 3,
-        "valueEUR": 88337
+        "count": 4,
+        "valueEUR": 98070
       }
     },
     "supplierTop": [
@@ -193,6 +197,7 @@
         "date": "2025-06-26",
         "procedureType": "Concurso público",
         "valueEUR": 443470,
+        "valueAmendedEUR": 613470,
         "discountPct": 0.0145,
         "otherPartyNif": "503904023",
         "otherPartyName": "APICER - Associação Portuguesa das Indústrias de Cerâmica e de Cristalaria",
@@ -214,7 +219,7 @@
         "valueEUR": 197500,
         "valueAmendedEUR": 197500,
         "otherPartyNif": "509540716",
-        "otherPartyName": "SPMS - Serviços Partilhados do Ministério da Saúde, E. P. E.",
+        "otherPartyName": "Serviços Partilhados do Ministério da Saúde, EPE",
         "object": "Convite ao abrigo de AQ - Serviços para a produção de eventos - Lote 2 - Serviços de Desenvolvimento de Conteúdos Audiovisuais e Reportagem "
       },
       {
@@ -224,8 +229,17 @@
         "valueEUR": 184000,
         "discountPct": 0,
         "otherPartyNif": "503904040",
-        "otherPartyName": "Fundação para a Ciência e a Tecnologia, IP",
+        "otherPartyName": "Fundação para a Ciência e a Tecnologia I.P.",
         "object": "Aquisição de serviço de organização de eventos e de catering para as Jornadas FCCN 2026"
+      },
+      {
+        "id": 15678721,
+        "date": "2026-09-21",
+        "procedureType": "Contratação excluída II",
+        "valueEUR": 170000,
+        "otherPartyNif": "509540716",
+        "otherPartyName": "Serviços Partilhados do Ministério da Saúde, EPE",
+        "object": "Serviços para a Produção e Organização de Eventos, no Âmbito do Projeto 3.1.2 – Comunicação e Capacitação PRR – Transição Digital da Saúde ("
       },
       {
         "id": 12978092,
@@ -244,7 +258,7 @@
         "valueEUR": 106798.88,
         "discountPct": 0.6894,
         "otherPartyNif": "509540716",
-        "otherPartyName": "SPMS - Serviços Partilhados do Ministério da Saúde, E. P. E.",
+        "otherPartyName": "Serviços Partilhados do Ministério da Saúde, EPE",
         "object": "Serviços para organização e produção de eventos em 2024 - Lote 3 - Aq. de serviços de produção de materiais gráficos"
       },
       {
@@ -254,8 +268,18 @@
         "valueEUR": 100000,
         "valueAmendedEUR": 100000,
         "otherPartyNif": "509540716",
-        "otherPartyName": "SPMS - Serviços Partilhados do Ministério da Saúde, E. P. E.",
+        "otherPartyName": "Serviços Partilhados do Ministério da Saúde, EPE",
         "object": "Convite ao abrigo de acordo quadro - Serviços para a produção de eventos - Lote 1 - Serviços de Planeamento, Organização e Realização do Eve"
+      },
+      {
+        "id": 15430800,
+        "date": "2026-07-20",
+        "procedureType": "Concurso público",
+        "valueEUR": 99600,
+        "discountPct": 0.0945,
+        "otherPartyNif": "508527864",
+        "otherPartyName": "Health Cluster Portugal - Associação do Pólo de Competitividade da Saúde",
+        "object": "Aquisição de serviços de organização da Innovating Health Together Conference 2026"
       },
       {
         "id": 11484139,
@@ -276,6 +300,15 @@
         "otherPartyNif": "501433813",
         "otherPartyName": "Serviços Sociais da Guarda Nacional Republicana",
         "object": "Aquisição de Serviços Para as Atividades de Animação Lúdica e Cultural Para o Evento Dia da Criança dos SSGNR"
+      },
+      {
+        "id": 15678782,
+        "date": "2026-09-21",
+        "procedureType": "Contratação excluída II",
+        "valueEUR": 80000,
+        "otherPartyNif": "509540716",
+        "otherPartyName": "Serviços Partilhados do Ministério da Saúde, EPE",
+        "object": "Serviços para a Produção e Organização de Eventos, no Âmbito do Projeto 3.1.2 – Comunicação e Capacitação PRR – Transição Digital da Saúde ("
       },
       {
         "id": 10795594,
@@ -322,7 +355,7 @@
         "procedureType": "Concurso público",
         "valueEUR": 64000,
         "otherPartyNif": "501067191",
-        "otherPartyName": "Município de Tavira",
+        "otherPartyName": "Municipio de Tavira",
         "object": "Contratação de serviços especializados nas áreas de direção, produção e conteúdos artísticos, no âmbito do projeto Promoção Turística e Even"
       },
       {
@@ -369,7 +402,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 51585,
         "otherPartyNif": "502599189",
-        "otherPartyName": "Associação de Municípios do Vale de Sousa",
+        "otherPartyName": "Associação de Municípios do Vale do Sousa",
         "object": "Preparação, Organização e Execução da AR&PA | Bienal Ibérica de Património Cultural"
       },
       {
@@ -383,13 +416,22 @@
         "object": "Aquisição de serviços de organização de Congresso da CIBELAE"
       },
       {
+        "id": 15734650,
+        "date": "2026-10-01",
+        "procedureType": "Contratação excluída II",
+        "valueEUR": 50000,
+        "otherPartyNif": "509540716",
+        "otherPartyName": "Serviços Partilhados do Ministério da Saúde, EPE",
+        "object": "Serviços para a Produção e Organização de Eventos, no Âmbito do Projeto 3.1.2 – Comunicação e Capacitação PRR – Transição Digital da Saúde ("
+      },
+      {
         "id": 7650711,
         "date": "2021-04-28",
         "procedureType": "Concurso público",
         "valueEUR": 44730,
         "discountPct": 0.1,
         "otherPartyNif": "504895788",
-        "otherPartyName": "Resialentejo - Tratamento e Valorização de Resíduos, E. I. M.",
+        "otherPartyName": "Resialentejo-tratamento e Valorização de Residuos, Eim",
         "object": "CAMPANHA DE EDUCAÇÃO E SENSIBILIZAÇÃO COM VISTA À VALORIZAÇÃO DE BIO RESÍDUOS - COMPOSTAGEM DOMÉSTICA E COMUNITÁRIA"
       },
       {
@@ -407,8 +449,17 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 30487,
         "otherPartyNif": "508817897",
-        "otherPartyName": "Turismo do Alentejo, E. R. T.",
+        "otherPartyName": "Turismo do Alentejo, ERT",
         "object": "Serviços para o desenvolvimento de Ações de Marketing para a comercialização da oferta no território do Empreendimento de Fins Múltiplos de "
+      },
+      {
+        "id": 15989080,
+        "date": "2026-11-24",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 29990,
+        "otherPartyNif": "501559094",
+        "otherPartyName": "Universidade Nova de Lisboa - Reitoria",
+        "object": "R000-2026/1755 - “Serviços de Promoção e Apoio a Eventos para o Dia da NOVA”"
       },
       {
         "id": 3753355,
@@ -416,7 +467,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 22764,
         "otherPartyNif": "509896448",
-        "otherPartyName": "Associação de Municipios do Baixo Tamega - AMBT",
+        "otherPartyName": "Associação de Municípios do Douro e Tâmega",
         "object": "AR&PA - Bienal Ibérica de Património Cultural: Sistema de Som e Imagem"
       },
       {
@@ -442,8 +493,9 @@
         "date": "2026-07-03",
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 18615,
+        "valueAmendedEUR": 18615,
         "otherPartyNif": "503904040",
-        "otherPartyName": "Fundação para a Ciência e a Tecnologia, IP",
+        "otherPartyName": "Fundação para a Ciência e a Tecnologia I.P.",
         "object": "Aquisição de serviço de organização de eventos para o ECA 2026"
       },
       {
@@ -452,7 +504,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 18500,
         "otherPartyNif": "501559094",
-        "otherPartyName": "Universidade Nova de Lisboa",
+        "otherPartyName": "Universidade Nova de Lisboa - Reitoria",
         "object": "Serviços de acompanhamento do evento 39th ACUNS Annual Meeting"
       },
       {
@@ -461,7 +513,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 18000,
         "otherPartyNif": "501449752",
-        "otherPartyName": "APDL - Administração dos Portos do Douro, Leixões e Viana do Castelo",
+        "otherPartyName": "APDL - Administração dos Portos do Douro, Leixões e Viana do Castelo, SA",
         "object": "Aquisição de Serviços para a Organização do dia do Douro 2023"
       },
       {
@@ -470,8 +522,27 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 17250,
         "otherPartyNif": "501442600",
-        "otherPartyName": "Instituto do Emprego e da Formação Profissional, I. P.",
+        "otherPartyName": "Centro de Formação e Reabilitação Profissional de Alcoitão",
         "object": "FORUM SOCIAL PORTO 2025 - FSP2025 - Imagem, Conteúdos e Tipografia"
+      },
+      {
+        "id": 15734161,
+        "date": "2026-09-28",
+        "procedureType": "Concurso público",
+        "valueEUR": 13970,
+        "discountPct": 0.0366,
+        "otherPartyNif": "510306624",
+        "otherPartyName": "Agência Portuguesa do Ambiente, IP",
+        "object": "Procedimento pré-contratual de prestação de serviços para a organização da reunião bienal Autumn COMMON FORUM Meeting 2026"
+      },
+      {
+        "id": 15624687,
+        "date": "2026-07-16",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 13250,
+        "otherPartyNif": "506838730",
+        "otherPartyName": "Associação Porto Digital",
+        "object": "Aquisição de serviços de montagem e desmontagem de estruturas no âmbito da European Innovation Academy 2026"
       },
       {
         "id": 10814022,
@@ -479,7 +550,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 12237,
         "otherPartyNif": "501413197",
-        "otherPartyName": "Universidade do Porto",
+        "otherPartyName": "Universidade do Porto - Escola Superior de Enfermagem (ESEP)",
         "object": "Serviço de aluguer com produção e instalação de estruturas e acessórios para suporte a materiais gráficos para o evento EIA 2024"
       },
       {
@@ -497,8 +568,17 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 10832,
         "otherPartyNif": "508188423",
-        "otherPartyName": "Administração Central do Sistema de Saúde, I. P.",
+        "otherPartyName": "Administração Central Sistema de Saúde, IP",
         "object": "Locação de sala para workshop no âmbito do Projeto Heroes no Porto ( 21 e 22 novembro)"
+      },
+      {
+        "id": 15742186,
+        "date": "2026-09-29",
+        "procedureType": "Consulta Prévia",
+        "valueEUR": 9733,
+        "otherPartyNif": "506625419",
+        "otherPartyName": "Município de Almeida",
+        "object": "Aquisição de Serviços de Conceção e Design Gráfico, bem como a Produção Gráfica e Coordenação de Materiais de Merchandising e Divulgação no "
       }
     ],
     "buyerTop": [],
@@ -511,7 +591,7 @@
         "valueAmendedEUR": 1699795.04,
         "discountPct": 0.0287,
         "otherPartyNif": "510089224",
-        "otherPartyName": "Instituto Português do Desporto e Juventude, I. P.",
+        "otherPartyName": "Instituto Português do Desporto e Juventude, I.P.",
         "object": "DAP 2024.0012 – Aquisição de serviços para a conceção e realização da Campanha\nNacional de promoção da atividade física e desportiva (PRR/C0"
       },
       {
@@ -519,6 +599,7 @@
         "date": "2025-10-23",
         "procedureType": "Concurso público",
         "valueEUR": 545194.68,
+        "valueAmendedEUR": 545194.68,
         "discountPct": 0,
         "otherPartyNif": "501373357",
         "otherPartyName": "IAPMEI, I.P., Agência para a Competitividade e Inovação, I.P.",
@@ -531,19 +612,8 @@
         "valueEUR": 495800,
         "discountPct": 0.1377,
         "otherPartyNif": "501394192",
-        "otherPartyName": "Lipor - Serviço Intermunicipalizado de Gestão de Resíduos do Grande Porto",
+        "otherPartyName": "LIPOR - Associação de Municípios para a Gestão Sustentável de Resíduos do Grande Porto",
         "object": "CONCURSO PÚBLICO COM PUBLICIDADE INTERNACIONAL PARA A PRESTAÇÃO DE SERVIÇOS DE SENSIBILIZAÇÃO, COMUNICAÇÃO E ENTREGA DE EQUIPAMENTOS, PARA A"
-      },
-      {
-        "id": 10427504,
-        "date": "2023-12-21",
-        "procedureType": "Concurso público",
-        "valueEUR": 401040.4,
-        "valueAmendedEUR": 421430.08,
-        "discountPct": 0.0108,
-        "otherPartyNif": "600084884",
-        "otherPartyName": "Serviço de Intervenção nos Comportamentos Aditivos e nas Dependências",
-        "object": "Organização Conferência Lisbon Addictions 2024"
       },
       {
         "id": 10427504,
@@ -573,7 +643,7 @@
         "valueEUR": 377850,
         "discountPct": 0.0373,
         "otherPartyNif": "514280956",
-        "otherPartyName": "Empresa Municipal de Ambiente do Porto, E. M., S. A.",
+        "otherPartyName": "Empresa Municipal de Ambiente do Porto, EM, SA",
         "object": "Realização e Operacionalização da Campanha de Comunicação e Sensibilização no âmbito do Projeto Orgânico - Recolha Seletiva de Biorresíduos "
       },
       {
@@ -593,7 +663,7 @@
         "valueEUR": 258866.48,
         "discountPct": 0.1371,
         "otherPartyNif": "501394192",
-        "otherPartyName": "Lipor - Serviço Intermunicipalizado de Gestão de Resíduos do Grande Porto",
+        "otherPartyName": "LIPOR - Associação de Municípios para a Gestão Sustentável de Resíduos do Grande Porto",
         "object": "Concurso Público com Publicidade Internacional para a Realização de uma Campanha de Comunicação com Vista à Promoção da Colaboração dos Cida"
       },
       {
@@ -613,7 +683,7 @@
         "valueEUR": 239980,
         "discountPct": 0.2501,
         "otherPartyNif": "503093742",
-        "otherPartyName": "AdP - Águas de Portugal, SGPS, S. A.",
+        "otherPartyName": "AdP - Águas de Portugal, SGPS, SA",
         "object": "2024_036CP Aquisição de serviços para a veiculação da campanha de sensibilização para o valor da água."
       },
       {
@@ -621,9 +691,10 @@
         "date": "2025-11-21",
         "procedureType": "Concurso público",
         "valueEUR": 228600,
+        "valueAmendedEUR": 228600,
         "discountPct": 0,
         "otherPartyNif": "501373357",
-        "otherPartyName": "IAPMEI - Agência para a Competitividade e Inovação, I. P.",
+        "otherPartyName": "IAPMEI, I.P., Agência para a Competitividade e Inovação, I.P.",
         "object": "Aquisição de serviços de Organização e Dinamização de Bootcamps, no âmbito do projeto nº 18729, StartUp Voucher"
       },
       {
@@ -653,7 +724,7 @@
         "valueEUR": 176053.5,
         "discountPct": 0.6653,
         "otherPartyNif": "502280336",
-        "otherPartyName": "Nerpor Núcleo Empresarial Região Portalegre",
+        "otherPartyName": "Nerpor - Núcleo Empresarial Região Portalegre",
         "object": "CP 01/2019 - Prestação de serviços no âmbito do Projeto Alto Alentejo Inmotion (Lote 2 - Ações de Capacitação, Sensibilização e Seminários)"
       },
       {
@@ -664,7 +735,7 @@
         "valueAmendedEUR": 138808.5,
         "discountPct": 0.0085,
         "otherPartyNif": "505060868",
-        "otherPartyName": "Maiambiente, E. M.",
+        "otherPartyName": "Maiambiente, EM",
         "object": "Campanha de Comunicação e Sensibilização Porta-a-Porta: Recolha Seletiva de Resíduos Alimentares no Setor Residencial e Não Residencial"
       },
       {
@@ -674,7 +745,7 @@
         "valueEUR": 138350,
         "discountPct": 0.3013,
         "otherPartyNif": "501442600",
-        "otherPartyName": "Instituto do Emprego e Formação Profissional, IP",
+        "otherPartyName": "Centro de Formação e Reabilitação Profissional de Alcoitão",
         "object": "PR2025210/228 - Aquisição de serviços de realização, produção, cobertura e streaming da competição e cerimónias do evento comemorativo dos 7"
       },
       {
@@ -704,7 +775,7 @@
         "valueEUR": 122000,
         "discountPct": 0,
         "otherPartyNif": "503904040",
-        "otherPartyName": "Fundação para a Ciência e a Tecnologia, I. P.",
+        "otherPartyName": "Fundação para a Ciência e a Tecnologia I.P.",
         "object": "Aquisição de serviço de organização de eventos e de catering para as Jornadas FCCN 2025"
       },
       {
@@ -714,7 +785,7 @@
         "valueEUR": 116679.28,
         "discountPct": 0.0048,
         "otherPartyNif": "506346773",
-        "otherPartyName": "GESAMB - Gestão Ambiental e de Resíduos, E. I. M.",
+        "otherPartyName": "GESAMB - Gestão Ambiental e de Resíduos, EIM",
         "object": "Ações de educação, sensibilização e informação ambiental para os\r biorresíduos"
       },
       {
@@ -724,7 +795,7 @@
         "valueEUR": 110000,
         "discountPct": 0.7909,
         "otherPartyNif": "502280336",
-        "otherPartyName": "Nerpor Núcleo Empresarial Região Portalegre",
+        "otherPartyName": "Nerpor - Núcleo Empresarial Região Portalegre",
         "object": "CP 01/2019 - Prestação de serviços no âmbito do Projeto Alto Alentejo Inmotion (Lote 1 - Estudos, Pesquisa e Diagnósticos)"
       },
       {
@@ -744,18 +815,29 @@
         "valueEUR": 99470,
         "discountPct": 0.0053,
         "otherPartyNif": "501394192",
-        "otherPartyName": "Lipor - Serviço Intermunicipalizado de Gestão de Resíduos do Grande Porto",
+        "otherPartyName": "LIPOR - Associação de Municípios para a Gestão Sustentável de Resíduos do Grande Porto",
         "object": "Concurso Público para a Prestação de Serviços de uma Campanha de Comunicação e Sensibilização para a Recolha Seletiva de Resíduos Domésticos"
       },
       {
-        "id": 15056286,
-        "date": "2026-06-01",
+        "id": 15771703,
+        "date": "2026-10-09",
         "procedureType": "Concurso público",
         "valueEUR": 97800,
         "discountPct": 0.348,
         "otherPartyNif": "600017583",
         "otherPartyName": "Instituto Nacional da Propriedade Industrial, IP",
         "object": "Comemoração do 50.º aniversário do INPI, I.P."
+      },
+      {
+        "id": 11512842,
+        "date": "2025-06-09",
+        "procedureType": "Concurso limitado por prévia qualificação",
+        "valueEUR": 94700,
+        "valueAmendedEUR": 98200,
+        "discountPct": 0.4243,
+        "otherPartyNif": "506838730",
+        "otherPartyName": "Associação Porto Digital",
+        "object": "Aquisição de serviços de produção de conteúdos e de ações de ativação, alinhadas com os planos de marketing e comunicação do Bairro Comercia"
       }
     ],
     "supplierNotShown": {
@@ -767,36 +849,36 @@
       "valueEUR": 0
     },
     "amendments": {
-      "amendedContractCount": 3,
-      "amendmentDeltaEUR": 0
+      "amendedContractCount": 5,
+      "amendmentDeltaEUR": 170000
     },
     "discounts": {
-      "withAnuncioCount": 12,
-      "meanDiscountPct": 0.2202,
+      "withAnuncioCount": 14,
+      "meanDiscountPct": 0.1981,
       "histogram": [
         0,
         4,
-        0,
         1,
+        2,
         3,
         1,
         3
       ]
     },
-    "distinctBuyers": 24,
+    "distinctBuyers": 27,
     "distinctSuppliers": 0,
     "topBuyers": [
+      {
+        "nif": "509540716",
+        "name": "Serviços Partilhados do Ministério da Saúde, EPE",
+        "count": 6,
+        "valueEUR": 704298.88
+      },
       {
         "nif": "503904023",
         "name": "APICER - Associação Portuguesa das Indústrias de Cerâmica e de Cristalaria",
         "count": 1,
         "valueEUR": 443470
-      },
-      {
-        "nif": "509540716",
-        "name": "SPMS - Serviços Partilhados do Ministério da Saúde, E. P. E.",
-        "count": 3,
-        "valueEUR": 404298.88
       },
       {
         "nif": "503539473",
@@ -812,7 +894,7 @@
       },
       {
         "nif": "503904040",
-        "name": "Fundação para a Ciência e a Tecnologia, IP",
+        "name": "Fundação para a Ciência e a Tecnologia I.P.",
         "count": 2,
         "valueEUR": 202615
       },
@@ -835,14 +917,14 @@
         "valueEUR": 120380
       },
       {
-        "nif": "501067191",
-        "name": "Município de Tavira",
+        "nif": "508527864",
+        "name": "Health Cluster Portugal - Associação do Pólo de Competitividade da Saúde",
         "count": 1,
-        "valueEUR": 64000
+        "valueEUR": 99600
       },
       {
-        "nif": "506321894",
-        "name": "Município de Olhão",
+        "nif": "501067191",
+        "name": "Municipio de Tavira",
         "count": 1,
         "valueEUR": 64000
       }

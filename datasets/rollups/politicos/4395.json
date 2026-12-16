@@ -9,13 +9,22 @@
       "entity": "Autoridade Tributária e Aduaneira",
       "board": "Subdiretora-Geral",
       "startDate": "2021-02-02T00:00:00.000Z",
+      "endDate": "2026-07-14T09:37:00.000Z",
+      "natureTypeLabel": "Cessação",
+      "year": 2026
+    },
+    {
+      "role": "Subdiretora-Geral",
+      "entity": "Autoridade Tributária e Aduaneira",
+      "board": "Subdiretora-Geral",
+      "startDate": "2021-02-02T00:00:00.000Z",
       "endDate": null,
       "natureTypeLabel": "Substituição",
       "year": 2025
     }
   ],
-  "declarationCount": 1,
-  "mostRecentDeclarationId": 4770,
+  "declarationCount": 2,
+  "mostRecentDeclarationId": 14441,
   "parliamentary": null,
   "companies": [
     {
@@ -23,6 +32,15 @@
       "displayName": "UCP",
       "canonicalName": "Universidade Católica Portuguesa",
       "links": [
+        {
+          "kind": "other_activity",
+          "declarationId": 14441,
+          "ongoing": false,
+          "declaredRole": "Formação",
+          "declaredStartDate": "2023-03-28T16:44:00Z",
+          "declaredEndDate": "2023-03-31T16:48:00Z",
+          "declarationYear": 2026
+        },
         {
           "kind": "other_activity",
           "declarationId": 4770,
@@ -35,11 +53,11 @@
       ],
       "tier": "C",
       "exposure": {
-        "contractCount": 351,
-        "totalValueEUR": 12523095.93,
-        "ajusteDiretoCount": 271,
-        "ajusteDiretoValueEUR": 7451774.15,
-        "distinctBuyers": 159,
+        "contractCount": 364,
+        "totalValueEUR": 12735136.98,
+        "ajusteDiretoCount": 278,
+        "ajusteDiretoValueEUR": 7526445.49,
+        "distinctBuyers": 164,
         "firstYear": 2012,
         "lastYear": 2026,
         "duringLinkCount": 0,
@@ -113,12 +131,12 @@
           [
             2025,
             35,
-            879527.67
+            882239.05
           ],
           [
             2026,
-            16,
-            433966.12
+            29,
+            643295.79
           ]
         ]
       }
@@ -126,8 +144,17 @@
     {
       "nif": "506764877",
       "displayName": "IDEFF",
-      "canonicalName": "Instituto de Direito Económico Financeiro e Fiscal",
+      "canonicalName": "Instituto de Direito Económico Financeiro e Fiscal Associação",
       "links": [
+        {
+          "kind": "other_activity",
+          "declarationId": 14441,
+          "ongoing": false,
+          "declaredRole": "Formação",
+          "declaredStartDate": "2023-05-01T16:52:00Z",
+          "declaredEndDate": "2023-05-31T16:52:00Z",
+          "declarationYear": 2026
+        },
         {
           "kind": "other_activity",
           "declarationId": 4770,
@@ -163,6 +190,6 @@
   "totals": {
     "linkedCompanies": 2,
     "companiesWithContracts": 2,
-    "totalExposureEUR": 12553095.93
+    "totalExposureEUR": 12765136.98
   }
 }

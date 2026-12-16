@@ -2,9 +2,21 @@
   "schemaVersion": 1,
   "holderId": 3182,
   "name": "Pedro Miguel César Ribeiro",
-  "nif": "216495652",
+  "nif": null,
   "oppositionKeys": [],
   "declarations": [
+    {
+      "declarationId": 14806,
+      "natureType": 2,
+      "natureTypeLabel": "Substituição",
+      "year": 2026,
+      "startDate": "2025-10-31T21:43:00.000Z",
+      "endDate": null,
+      "entity": "Câmara Municipal de Santarém",
+      "board": "Câmara Municipal",
+      "role": "Vereador",
+      "deliveryDate": "2026-09-15T14:42:06.553Z"
+    },
     {
       "declarationId": 9378,
       "natureType": 1,
@@ -18,8 +30,228 @@
       "deliveryDate": "2025-12-13T11:50:53.987Z"
     }
   ],
-  "mostRecentDeclarationId": 9378,
+  "mostRecentDeclarationId": 14806,
   "content": [
+    {
+      "declarationId": 14806,
+      "fields": [
+        {
+          "uuid": "d34723dc-dc8f-4515-abc3-eb2a16d58ed1",
+          "label": "Outro Titular",
+          "type": "Text",
+          "value": "Pedro Miguel Cesar Ribeiro"
+        },
+        {
+          "uuid": "b8de313d-cc0d-445d-b211-368794d7a2df",
+          "label": "Exercício de funções em regime de exclusividade",
+          "type": "RadioBtn",
+          "value": "0"
+        },
+        {
+          "uuid": "54854c64-5845-40bb-a536-8c03da55420a",
+          "label": "Sexo",
+          "type": "RadioBtn",
+          "value": "M"
+        },
+        {
+          "uuid": "a5bf96eb-8af0-4c05-bb76-a15f57f8490d",
+          "label": "Naturalidade",
+          "type": "Text",
+          "value": "Almeirim"
+        },
+        {
+          "uuid": "25fa81a1-70d2-4fca-8292-4717ba2e8cdb",
+          "label": "Data nascimento",
+          "type": "DatePicker",
+          "value": "1974-02-14T00:00:00"
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826211",
+          "label": "Estado Civil",
+          "type": "Multiselect",
+          "value": 0
+        },
+        {
+          "uuid": "2b75bfd8-392e-49d7-866f-1353a5e765c3",
+          "label": "Concelho",
+          "type": "Text",
+          "value": "ALMEIRIM"
+        }
+      ],
+      "lists": [
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 0,
+          "cells": {
+            "col1": "Membro",
+            "col2": "Comité das Regiões ",
+            "col3": "Orgão da UE",
+            "col4": "Bruxelas ",
+            "col5": "0",
+            "col6": "2018-07-04T23:00:00Z",
+            "col7": "2025-12-31T00:00:00Z",
+            "col8": null,
+            "col9": "BE04310123970231"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 1,
+          "cells": {
+            "col1": "Presidente",
+            "col2": "CIMLT",
+            "col3": "Comunidade Intermunicipal",
+            "col4": "Santarém",
+            "col5": "0",
+            "col6": "2013-10-23T23:00:00Z",
+            "col7": "2025-10-31T15:13:00Z",
+            "col8": null,
+            "col9": "508787033"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 2,
+          "cells": {
+            "col1": "Presidente ",
+            "col2": "Resiurb",
+            "col3": "Associação Municípios Fins Específicos",
+            "col4": "Almeirim",
+            "col5": "0",
+            "col6": "2013-11-21T00:00:00Z",
+            "col7": "2025-10-31T11:17:00Z",
+            "col8": null,
+            "col9": "504876864"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 3,
+          "cells": {
+            "col1": "Presidente Assembleia Geral",
+            "col2": "Aguas do Ribatejo",
+            "col3": "Empresa Intermunicipal",
+            "col4": "Salvaterra de Magos",
+            "col5": "0",
+            "col6": "2013-10-31T00:00:00Z",
+            "col7": "2025-12-31T15:17:00Z",
+            "col8": null,
+            "col9": "508345464"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 4,
+          "cells": {
+            "col1": "Presidente Conselho regional",
+            "col2": "CCDR LVT",
+            "col3": "CCDR",
+            "col4": "Lisboa",
+            "col5": "0",
+            "col6": "2014-02-07T00:00:00Z",
+            "col7": "2025-10-31T00:00:00Z",
+            "col8": null,
+            "col9": "517622610"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 5,
+          "cells": {
+            "col1": "Presidente Direção",
+            "col2": "Ass Humanitária de Bombeiros Voluntários de Almeirim",
+            "col3": "Associação Humanitária",
+            "col4": "Almeirim",
+            "col5": "0",
+            "col6": "2009-01-19T00:00:00Z",
+            "col7": null,
+            "col8": null,
+            "col9": "501208704"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 6,
+          "cells": {
+            "col1": "Presidente Assembleia Geral",
+            "col2": "Associação Atletismo de Santarém",
+            "col3": "Associação de Atletismo integrada na Federação",
+            "col4": "Almeirim",
+            "col5": "0",
+            "col6": "2012-12-01T00:00:00Z",
+            "col7": null,
+            "col8": null,
+            "col9": "501742743"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 7,
+          "cells": {
+            "col1": "Membro Conselho Geral",
+            "col2": "ANMP",
+            "col3": "Associação Nacional de Municípios Portugueses",
+            "col4": "Coimbra",
+            "col5": "0",
+            "col6": "2013-11-23T00:00:00Z",
+            "col7": "2025-12-31T00:00:00Z",
+            "col8": null,
+            "col9": "501627413"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 8,
+          "cells": {
+            "col1": "Presidente da Assembleia Geral",
+            "col2": "Escola Nacional de Bombeiros",
+            "col3": "Ass Sem fins lucrativos de Utilidade Publica ",
+            "col4": "Sintra",
+            "col5": "0",
+            "col6": "2023-05-30T23:00:00Z",
+            "col7": "2024-07-01T23:00:00Z",
+            "col8": null,
+            "col9": "503657190"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 9,
+          "cells": {
+            "col1": "Membro direção ",
+            "col2": "Entidade Regional de Turismo Alentejo e Ribatejo",
+            "col3": "Entidade Regional Turismo",
+            "col4": "Beja",
+            "col5": "0",
+            "col6": "2023-07-19T23:00:00Z",
+            "col7": "2025-10-31T00:00:00Z",
+            "col8": null,
+            "col9": "508817897"
+          }
+        },
+        {
+          "templateUuid": "62fb0107-a68d-4ba2-822b-bc8adc54369b",
+          "rowIndex": 0,
+          "cells": {
+            "col1": "Despesas para alojamento, viagens etc",
+            "col2": "Comité das Regioes",
+            "col3": "Orgão da União Europeia",
+            "col4": "Despesas para alojamento, viagens, alimentação, etc.",
+            "col5": "2018-07-04T23:00:00Z",
+            "col6": "BE04310123970231",
+            "col7": null,
+            "col8": 0,
+            "col9": null
+          }
+        }
+      ],
+      "hiddenByReason": {
+        "0": 226,
+        "1": 95,
+        "4": 13,
+        "5": 1
+      }
+    },
     {
       "declarationId": 9378,
       "fields": [
@@ -244,7 +476,7 @@
   "provenance": {
     "sourceId": "entidade_transparencia",
     "sourceUrl": "https://entidadetransparencia.pt/titularidades/holder-3182/declaracoes",
-    "fetchedAt": "2026-04-22T17:11:13.546Z",
+    "fetchedAt": "2026-12-16T16:10:36.498Z",
     "extractorVersion": "ept-declarations@0.2.0"
   }
 }

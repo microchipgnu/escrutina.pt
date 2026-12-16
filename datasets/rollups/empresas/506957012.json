@@ -8,14 +8,14 @@
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 37,
+    "totalContracts": 38,
     "supplierCount": 0,
     "supplierTotalEUR": 0,
-    "buyerCount": 37,
-    "buyerTotalEUR": 854170.37
+    "buyerCount": 38,
+    "buyerTotalEUR": 862660.94
   },
   "politicians": [
     {
@@ -116,6 +116,18 @@
         "buyer": {
           "count": 4,
           "valueEUR": 71000
+        },
+        "competitorCount": 0
+      },
+      {
+        "year": 2026,
+        "supplier": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "buyer": {
+          "count": 1,
+          "valueEUR": 8490.57
         },
         "competitorCount": 0
       }
@@ -241,6 +253,15 @@
         "object": "Execução de muro na Rua Principal em Tondelinha junto à Ecopista - GF 301"
       },
       {
+        "id": 15809429,
+        "date": "2026-10-09",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 8490.57,
+        "otherPartyNif": "506049337",
+        "otherPartyName": "CEDRUS - Associação de Produtores Florestais de Viseu",
+        "object": "Serviços de limpeza de vias públicas"
+      },
+      {
         "id": 11445135,
         "date": "2025-05-14",
         "procedureType": "Ajuste Direto Regime Geral",
@@ -277,7 +298,7 @@
       "meanDiscountPct": null
     },
     "distinctBuyers": 0,
-    "distinctSuppliers": 9,
+    "distinctSuppliers": 10,
     "topBuyers": [],
     "topSuppliers": [
       {
@@ -321,6 +342,12 @@
         "name": "Aresta Divertida - Unipessoal, Lda",
         "count": 1,
         "valueEUR": 8900
+      },
+      {
+        "nif": "506049337",
+        "name": "CEDRUS - Associação de Produtores Florestais de Viseu",
+        "count": 1,
+        "valueEUR": 8490.57
       },
       {
         "nif": "516788957",

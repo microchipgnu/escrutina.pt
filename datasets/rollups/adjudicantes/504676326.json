@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
   "nif": "504676326",
-  "name": "ESPROSER - Escola Profissional S.A.",
+  "name": "Esproser - Escola Profissional, SA",
   "lifetime": {
-    "buyerCount": 50,
-    "buyerTotalEUR": 13251232.76
+    "buyerCount": 61,
+    "buyerTotalEUR": 13316542.76
   },
   "tracked": {
-    "contractCount": 3,
-    "totalValueEUR": 35185.35,
+    "contractCount": 6,
+    "totalValueEUR": 103803.49,
     "perYear": [
       [
         2020,
@@ -21,15 +21,46 @@
         13682
       ],
       [
-        2026,
+        2023,
         1,
-        8901
+        15349.24
+      ],
+      [
+        2026,
+        3,
+        62169.9
       ]
     ],
     "companies": [
       {
+        "nif": "503640549",
+        "name": "Caravela Companhia de Seguros SA",
+        "tier": "C",
+        "politicians": [
+          {
+            "holderId": 12223,
+            "name": "Nuno Miguel Novais Grangeon Cárcomo Lobo"
+          }
+        ],
+        "contractCount": 2,
+        "totalValueEUR": 53268.9
+      },
+      {
+        "nif": "980420636",
+        "name": "ZURICH",
+        "tier": "C",
+        "politicians": [
+          {
+            "holderId": 2355,
+            "name": "Luís Filipe dos Santos Alberto"
+          }
+        ],
+        "contractCount": 2,
+        "totalValueEUR": 29031.24
+      },
+      {
         "nif": "500940231",
-        "name": "GENERALI, Seguros, S.A.",
+        "name": "GENERALI SEGUROS, SA",
         "tier": "C",
         "politicians": [
           {
@@ -47,19 +78,6 @@
         ],
         "contractCount": 2,
         "totalValueEUR": 21503.35
-      },
-      {
-        "nif": "980420636",
-        "name": "ZURICH INSURANCE PLC - SUCURSAL EM PORTUGAL",
-        "tier": "C",
-        "politicians": [
-          {
-            "holderId": 2355,
-            "name": "Luís Filipe dos Santos Alberto"
-          }
-        ],
-        "contractCount": 1,
-        "totalValueEUR": 13682
       }
     ]
   }

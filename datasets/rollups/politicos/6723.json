@@ -5,6 +5,24 @@
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-6723/declaracoes",
   "offices": [
     {
+      "role": "Vogal",
+      "entity": "Agência para o Desenvolvimento e Coesão, I.P.",
+      "board": "Conselho Diretivo",
+      "startDate": "2026-08-23T23:00:00.000Z",
+      "endDate": null,
+      "natureTypeLabel": "Inicial",
+      "year": 2026
+    },
+    {
+      "role": "Subdiretor-Geral",
+      "entity": "PlanAPP — Centro de Competências de Planeamento, de Políticas e de Prospetiva da Administração Pública",
+      "board": "Direção",
+      "startDate": "2023-11-20T00:00:00.000Z",
+      "endDate": "2025-02-15T17:44:00.000Z",
+      "natureTypeLabel": "Cessação",
+      "year": 2026
+    },
+    {
       "role": "Subdiretor-Geral",
       "entity": "PlanAPP — Centro de Competências de Planeamento, de Políticas e de Prospetiva da Administração Pública",
       "board": "Direção",
@@ -14,8 +32,8 @@
       "year": 2024
     }
   ],
-  "declarationCount": 1,
-  "mostRecentDeclarationId": 3027,
+  "declarationCount": 3,
+  "mostRecentDeclarationId": 15069,
   "parliamentary": null,
   "companies": [
     {
@@ -23,6 +41,41 @@
       "displayName": "Agência para o Desenvolvimento e Coesão",
       "canonicalName": "Agência para o Desenvolvimento e Coesão, IP",
       "links": [
+        {
+          "kind": "activity",
+          "declarationId": 15069,
+          "ongoing": false,
+          "declaredRole": "Diretor da Unidade de Política Regional",
+          "declaredStartDate": "2019-01-01T12:53:00Z",
+          "declaredEndDate": "2023-11-19T12:54:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "activity",
+          "declarationId": 15069,
+          "ongoing": false,
+          "declaredRole": "Diretor da Unidade de Coordenação de Fundos",
+          "declaredStartDate": "2025-02-15T00:00:00Z",
+          "declaredEndDate": "2026-08-23T20:10:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "activity",
+          "declarationId": 14491,
+          "ongoing": false,
+          "declaredRole": "Diretor da Unidade de Política Regional",
+          "declaredStartDate": "2019-01-01T12:53:00Z",
+          "declaredEndDate": "2023-11-19T12:54:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "activity",
+          "declarationId": 14491,
+          "ongoing": true,
+          "declaredRole": "Diretor da Unidade de Coordenação de Fundos",
+          "declaredStartDate": "2025-02-15T00:00:00Z",
+          "declarationYear": 2026
+        },
         {
           "kind": "activity",
           "declarationId": 3027,
@@ -52,11 +105,29 @@
           ]
         ]
       }
+    },
+    {
+      "nif": "600087557",
+      "displayName": "PlanAPP — Centro de Competências de Planeamento, de Política",
+      "canonicalName": "Centro de Planeamento e de Avaliação de Políticas Públicas",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 15069,
+          "ongoing": false,
+          "declaredRole": "Subdiretor-Geral",
+          "declaredStartDate": "2023-11-20T21:12:00Z",
+          "declaredEndDate": "2025-02-16T21:12:00Z",
+          "declarationYear": 2026
+        }
+      ],
+      "tier": "C",
+      "exposure": null
     }
   ],
   "selfContracting": null,
   "totals": {
-    "linkedCompanies": 1,
+    "linkedCompanies": 2,
     "companiesWithContracts": 1,
     "totalExposureEUR": 21912
   }

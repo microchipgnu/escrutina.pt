@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
   "nif": "500065080",
-  "canonicalName": "CLISA - CLINICA SANTO ANTONIO",
+  "canonicalName": "Lusiadas Centro, SA",
   "declaredNames": [
     "Lusíadas Centro SA"
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 20,
-    "supplierCount": 20,
-    "supplierTotalEUR": 3856758.81,
+    "totalContracts": 29,
+    "supplierCount": 29,
+    "supplierTotalEUR": 7060357.01,
     "buyerCount": 0,
     "buyerTotalEUR": 0
   },
@@ -29,15 +29,15 @@
       ],
       "ongoing": false,
       "exposure": {
-        "contractCount": 22,
-        "totalValueEUR": 5477138.3,
+        "contractCount": 27,
+        "totalValueEUR": 7050809.7,
         "ajusteDiretoCount": 2,
         "ajusteDiretoValueEUR": 84700,
         "distinctBuyers": 11,
         "firstYear": 2016,
         "lastYear": 2026,
-        "duringLinkCount": 17,
-        "duringLinkValueEUR": 2944939.8
+        "duringLinkCount": 18,
+        "duringLinkValueEUR": 3403249.8
       }
     }
   ],
@@ -142,24 +142,24 @@
       {
         "year": 2026,
         "supplier": {
-          "count": 8,
-          "valueEUR": 2852996.8
+          "count": 13,
+          "valueEUR": 4426668.2
         },
         "buyer": {
           "count": 0,
           "valueEUR": 0
         },
-        "competitorCount": 2
+        "competitorCount": 4
       }
     ],
     "byProcedureType": {
-      "Contratação excluída II": {
-        "count": 10,
-        "valueEUR": 2795063.3
-      },
       "Concurso público": {
-        "count": 9,
-        "valueEUR": 2590375
+        "count": 12,
+        "valueEUR": 3602296.4
+      },
+      "Contratação excluída II": {
+        "count": 12,
+        "valueEUR": 3356813.3
       },
       "Ajuste Direto Regime Geral": {
         "count": 2,
@@ -178,7 +178,7 @@
         "valueEUR": 1412335,
         "discountPct": 0.678,
         "otherPartyNif": "506361616",
-        "otherPartyName": "Instituto Português de Oncologia de Lisboa Francisco Gentil, EPE",
+        "otherPartyName": "Instituto Português de Oncologia de Lisboa FG, E.P.E.",
         "object": "PI/426/2026 - PRESTAÇÃO DE CUIDADOS DE SAÚDE NA ÁREA DA RADIOTERAPIA EXTERNA"
       },
       {
@@ -205,8 +205,18 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 589275,
         "otherPartyNif": "506361470",
-        "otherPartyName": "Unidade Local de Saúde de Almada-Seixal, E. P. E.",
+        "otherPartyName": "Unidade Local de Saúde de Almada-Seixal, EPE",
         "object": "Aquisição de prestação de serviços de internamento de doentes agudos para o ano de 2025"
+      },
+      {
+        "id": 15656544,
+        "date": "2026-09-21",
+        "procedureType": "Concurso público",
+        "valueEUR": 507770,
+        "discountPct": 0.7569,
+        "otherPartyNif": "506361616",
+        "otherPartyName": "Instituto Português de Oncologia de Lisboa FG, E.P.E.",
+        "object": "PI/1781/2026 - Prestação de Cuidados de Saúde na Área da Radioterapia Externa"
       },
       {
         "id": 14772661,
@@ -218,13 +228,33 @@
         "object": "14000000812026 serviços de Tomografia por emissão de positrões com Tomografia Computorizada ( PET)"
       },
       {
+        "id": 15521670,
+        "date": "2026-04-03",
+        "procedureType": "Contratação excluída II",
+        "valueEUR": 479660,
+        "valueAmendedEUR": 479660,
+        "otherPartyNif": "506361616",
+        "otherPartyName": "Instituto Português de Oncologia de Lisboa FG, E.P.E.",
+        "object": "Prestação de cuidados de saúde na área da radioterapia externa"
+      },
+      {
+        "id": 15458522,
+        "date": "2026-01-11",
+        "procedureType": "Concurso público",
+        "valueEUR": 458310,
+        "discountPct": 0.3851,
+        "otherPartyNif": "506361616",
+        "otherPartyName": "Instituto Português de Oncologia de Lisboa FG, E.P.E.",
+        "object": "PI/167/2026 - PRESTAÇÃO DE CUIDADOS DE SAÚDE NA ÁREA DA RADIOTERAPIA EXTERNA"
+      },
+      {
         "id": 10115395,
         "date": "2023-03-22",
         "procedureType": "Concurso público",
         "valueEUR": 381750,
         "discountPct": 0.7709,
         "otherPartyNif": "506361616",
-        "otherPartyName": "Instituto Português de Oncologia de Lisboa Francisco Gentil, E. P. E.",
+        "otherPartyName": "Instituto Português de Oncologia de Lisboa FG, E.P.E.",
         "object": "PI/76/2022 - Prestação de Cuidados de Saúde na Área da Radioterapia Externa"
       },
       {
@@ -233,7 +263,7 @@
         "procedureType": "Concurso público",
         "valueEUR": 292441,
         "otherPartyNif": "506361616",
-        "otherPartyName": "Instituto Português de Oncologia de Lisboa Francisco Gentil, E. P. E.",
+        "otherPartyName": "Instituto Português de Oncologia de Lisboa FG, E.P.E.",
         "object": "Prestação de Cuidados de Saúde na Área da Radioterapia Externa"
       },
       {
@@ -243,7 +273,7 @@
         "valueEUR": 221150,
         "discountPct": 0.9441,
         "otherPartyNif": "506361616",
-        "otherPartyName": "Instituto Português de Oncologia de Lisboa Francisco Gentil, E. P. E.",
+        "otherPartyName": "Instituto Português de Oncologia de Lisboa FG, E.P.E.",
         "object": "PRESTAÇÃO DE CUIDADOS DE SAÚDE NA ÁREA DA RADIOTERAPIA EXTERNA"
       },
       {
@@ -253,7 +283,7 @@
         "valueEUR": 136135.5,
         "discountPct": 0.8935,
         "otherPartyNif": "509186998",
-        "otherPartyName": "Centro Hospitalar Barreiro Montijo, E. P. E.",
+        "otherPartyName": "Unidade Local de Saúde do Arco Ribeirinho, EPE",
         "object": "1900009/2023 Fornecimento de Serviços de Tratamentos Simples e Complexos por IMRT de Radioterapia aos Doentes do CHBM, EPE, para o ano 2023"
       },
       {
@@ -280,8 +310,17 @@
         "procedureType": "Concurso público",
         "valueEUR": 107800,
         "otherPartyNif": "506361470",
-        "otherPartyName": "Hospital Garcia de Orta, E. P. E.",
+        "otherPartyName": "Unidade Local de Saúde de Almada-Seixal, EPE",
         "object": "Prestação de Serviços por Equipa Não Cirúrgica em Sala de Cirurgia de Ambulatório - C.P. N.º 8208568"
+      },
+      {
+        "id": 15465370,
+        "date": "2026-07-30",
+        "procedureType": "Contratação excluída II",
+        "valueEUR": 82090,
+        "otherPartyNif": "506361470",
+        "otherPartyName": "Unidade Local de Saúde de Almada-Seixal, EPE",
+        "object": "SERVIÇO DE COLONOSCOPIAS AO EXTERIOR PARA 2026"
       },
       {
         "id": 15323229,
@@ -298,7 +337,7 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 71890,
         "otherPartyNif": "509186998",
-        "otherPartyName": "Unidade Local de Saúde do Arco Ribeirinho, E. P. E.",
+        "otherPartyName": "Unidade Local de Saúde do Arco Ribeirinho, EPE",
         "object": "4790029/2025 MCDT's ORL - ANO 2025 E 2026"
       },
       {
@@ -307,8 +346,18 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 64800,
         "otherPartyNif": "503035416",
-        "otherPartyName": "Hospital Professor Doutor Fernando Fonseca, E. P. E.",
+        "otherPartyName": "Unidade Local de Saude Amadora\\/Sintra, E.P.E.",
         "object": "PRESTAÇÃO DE SERVIÇOS DE INTERNAMENTO"
+      },
+      {
+        "id": 15635120,
+        "date": "2026-07-31",
+        "procedureType": "Concurso público",
+        "valueEUR": 45841.4,
+        "discountPct": 0.9565,
+        "otherPartyNif": "507618319",
+        "otherPartyName": "Unidade Local de Saúde de Lisboa Ocidental, E. P. E.",
+        "object": "Prestação de serviços de realização de meios complementares de diagnóstico e terapêutica, em Medicina Nuclear, a utentes da Unidade Local de"
       },
       {
         "id": 11685819,
@@ -325,7 +374,7 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 35100,
         "otherPartyNif": "509186998",
-        "otherPartyName": "Unidade Local de Saúde do Arco Ribeirinho, E. P. E.",
+        "otherPartyName": "Unidade Local de Saúde do Arco Ribeirinho, EPE",
         "object": "4790030/2025 TRATAMENTOS RADIOTERAPIA – ANO 2025"
       },
       {
@@ -344,7 +393,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 19900,
         "otherPartyNif": "505456010",
-        "otherPartyName": "Município da Amadora",
+        "otherPartyName": "Municipio da Amadora",
         "object": "Aquisição de serviços de realização de exames médicos em regime de Fornecimento Continuo"
       },
       {
@@ -396,7 +445,7 @@
         "valueEUR": 2067113,
         "discountPct": 0.4774,
         "otherPartyNif": "506361616",
-        "otherPartyName": "Instituto Português de Oncologia de Lisboa Francisco Gentil, E. P. E.",
+        "otherPartyName": "Instituto Português de Oncologia de Lisboa FG, E.P.E.",
         "object": "PRESTAÇÃO DE CUIDADOS DE SAÚDE NA ÁREA DA RADIOTERAPIA EXTERNA"
       },
       {
@@ -406,7 +455,7 @@
         "valueEUR": 1652994,
         "discountPct": 0.5821,
         "otherPartyNif": "506361616",
-        "otherPartyName": "Instituto Português de Oncologia de Lisboa Francisco Gentil, E. P. E.",
+        "otherPartyName": "Instituto Português de Oncologia de Lisboa FG, E.P.E.",
         "object": "PRESTAÇÃO DE CUIDADOS DE SAÚDE NA ÁREA DA RADIOTERAPIA EXTERNA"
       },
       {
@@ -416,8 +465,28 @@
         "valueEUR": 665641,
         "discountPct": 0.5351,
         "otherPartyNif": "506361616",
-        "otherPartyName": "Instituto Português de Oncologia de Lisboa Francisco Gentil, E. P. E.",
+        "otherPartyName": "Instituto Português de Oncologia de Lisboa FG, E.P.E.",
         "object": "PI/1867/2023 - Prestação de Cuidados de Saúde na Área da Radioterapia Externa"
+      },
+      {
+        "id": 15656096,
+        "date": "2026-09-22",
+        "procedureType": "Concurso público",
+        "valueEUR": 515015,
+        "discountPct": 0.7534,
+        "otherPartyNif": "506361616",
+        "otherPartyName": "Instituto Português de Oncologia de Lisboa FG, E.P.E.",
+        "object": "PI/1781/2026 - Prestação de Cuidados de Saúde na Área da Radioterapia Externa"
+      },
+      {
+        "id": 15656628,
+        "date": "2026-09-16",
+        "procedureType": "Concurso público",
+        "valueEUR": 500035,
+        "discountPct": 0.7606,
+        "otherPartyNif": "506361616",
+        "otherPartyName": "Instituto Português de Oncologia de Lisboa FG, E.P.E.",
+        "object": "PI/1781/2026 - Prestação de Cuidados de Saúde na Área da Radioterapia Externa"
       },
       {
         "id": 11870985,
@@ -436,7 +505,7 @@
         "valueEUR": 437500,
         "discountPct": 0.6576,
         "otherPartyNif": "509186998",
-        "otherPartyName": "Centro Hospitalar Barreiro Montijo, E. P. E.",
+        "otherPartyName": "Unidade Local de Saúde do Arco Ribeirinho, EPE",
         "object": "1900009/2023 Fornecimento de Serviços de Tratamentos Simples e Complexos por IMRT de Radioterapia aos Doentes do CHBM, EPE, para o ano 2023"
       },
       {
@@ -446,7 +515,7 @@
         "valueEUR": 319595,
         "discountPct": 0.0098,
         "otherPartyNif": "506361616",
-        "otherPartyName": "Instituto Português de Oncologia de Lisboa Francisco Gentil, E. P. E.",
+        "otherPartyName": "Instituto Português de Oncologia de Lisboa FG, E.P.E.",
         "object": "PI/1051/2021 - Prestação de Cuidados de Saúde na Área da Radioterapia Externa"
       },
       {
@@ -455,7 +524,7 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 317980,
         "otherPartyNif": "509186998",
-        "otherPartyName": "Unidade Local de Saúde do Arco Ribeirinho, E. P. E.",
+        "otherPartyName": "Unidade Local de Saúde do Arco Ribeirinho, EPE",
         "object": "4790030/2025 TRATAMENTOS RADIOTERAPIA – ANO 2025"
       },
       {
@@ -464,7 +533,7 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 229190,
         "otherPartyNif": "509186998",
-        "otherPartyName": "Unidade Local de Saúde do Arco Ribeirinho, E. P. E.",
+        "otherPartyName": "Unidade Local de Saúde do Arco Ribeirinho, EPE",
         "object": "4790030/2025 TRATAMENTOS RADIOTERAPIA – ANO 2025"
       },
       {
@@ -501,7 +570,7 @@
         "valueEUR": 158120,
         "discountPct": 0.9127,
         "otherPartyNif": "506361616",
-        "otherPartyName": "Instituto Português de Oncologia de Lisboa Francisco Gentil, E. P. E.",
+        "otherPartyName": "Instituto Português de Oncologia de Lisboa FG, E.P.E.",
         "object": "PI/2140/2022 - Prestação de Cuidados de Saúde na Área da Radioterapia Externa"
       },
       {
@@ -511,7 +580,7 @@
         "valueEUR": 106333.5,
         "discountPct": 0.9168,
         "otherPartyNif": "509186998",
-        "otherPartyName": "Centro Hospitalar Barreiro Montijo, E. P. E.",
+        "otherPartyName": "Unidade Local de Saúde do Arco Ribeirinho, EPE",
         "object": "1900009/2023 Fornecimento de Serviços de Tratamentos Simples e Complexos por IMRT de Radioterapia aos Doentes do CHBM, EPE, para o ano 2023"
       },
       {
@@ -531,7 +600,7 @@
         "valueEUR": 28800,
         "discountPct": 0.9775,
         "otherPartyNif": "509186998",
-        "otherPartyName": "Centro Hospitalar Barreiro Montijo, E. P. E.",
+        "otherPartyName": "Unidade Local de Saúde do Arco Ribeirinho, EPE",
         "object": "1900009/2023 Fornecimento de Serviços de Tratamentos Simples e Complexos por IMRT de Radioterapia aos Doentes do CHBM, EPE, para o ano 2023"
       }
     ],
@@ -544,20 +613,20 @@
       "valueEUR": 0
     },
     "amendments": {
-      "amendedContractCount": 0,
+      "amendedContractCount": 1,
       "amendmentDeltaEUR": 0
     },
     "discounts": {
-      "withAnuncioCount": 7,
-      "meanDiscountPct": 0.7633,
+      "withAnuncioCount": 10,
+      "meanDiscountPct": 0.7442,
       "histogram": [
         0,
         0,
         0,
         1,
         0,
-        0,
-        6
+        1,
+        8
       ]
     },
     "distinctBuyers": 11,
@@ -565,21 +634,21 @@
     "topBuyers": [
       {
         "nif": "506361616",
-        "name": "Instituto Português de Oncologia de Lisboa Francisco Gentil, E. P. E.",
-        "count": 5,
-        "valueEUR": 2318219.5
+        "name": "Instituto Português de Oncologia de Lisboa FG, E.P.E.",
+        "count": 8,
+        "valueEUR": 3763959.5
       },
       {
         "nif": "506361470",
-        "name": "Hospital Garcia de Orta, E. P. E.",
-        "count": 3,
-        "valueEUR": 1304575
+        "name": "Unidade Local de Saúde de Almada-Seixal, EPE",
+        "count": 4,
+        "valueEUR": 1386665
       },
       {
         "nif": "507618319",
         "name": "Unidade Local de Saúde de Lisboa Ocidental, E. P. E.",
-        "count": 2,
-        "valueEUR": 670500
+        "count": 3,
+        "valueEUR": 716341.4
       },
       {
         "nif": "516726862",
@@ -589,7 +658,7 @@
       },
       {
         "nif": "509186998",
-        "name": "Centro Hospitalar Barreiro Montijo, E. P. E.",
+        "name": "Unidade Local de Saúde do Arco Ribeirinho, EPE",
         "count": 4,
         "valueEUR": 356875.5
       },
@@ -601,7 +670,7 @@
       },
       {
         "nif": "503035416",
-        "name": "Hospital Professor Doutor Fernando Fonseca, E. P. E.",
+        "name": "Unidade Local de Saude Amadora\\/Sintra, E.P.E.",
         "count": 1,
         "valueEUR": 64800
       },
@@ -613,7 +682,7 @@
       },
       {
         "nif": "505456010",
-        "name": "Município da Amadora",
+        "name": "Municipio da Amadora",
         "count": 1,
         "valueEUR": 19900
       },

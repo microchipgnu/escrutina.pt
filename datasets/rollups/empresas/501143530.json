@@ -11,16 +11,39 @@
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 3523,
+    "totalContracts": 3666,
     "supplierCount": 5,
     "supplierTotalEUR": 292.2,
-    "buyerCount": 3518,
-    "buyerTotalEUR": 331308420.97
+    "buyerCount": 3661,
+    "buyerTotalEUR": 341756334.64
   },
   "politicians": [
+    {
+      "holderId": 1341,
+      "name": "Luís Filipe Reis dos Santos",
+      "tier": "C",
+      "kinds": [
+        "activity"
+      ],
+      "roles": [
+        "Eleito na Assembleia Municipal"
+      ],
+      "ongoing": true,
+      "exposure": {
+        "contractCount": 5,
+        "totalValueEUR": 292.2,
+        "ajusteDiretoCount": 5,
+        "ajusteDiretoValueEUR": 292.2,
+        "distinctBuyers": 2,
+        "firstYear": 2013,
+        "lastYear": 2016,
+        "duringLinkCount": 0,
+        "duringLinkValueEUR": 0
+      }
+    },
     {
       "holderId": 5770,
       "name": "João Filipe Dias Ribeiro",
@@ -270,8 +293,8 @@
           "valueEUR": 0
         },
         "buyer": {
-          "count": 340,
-          "valueEUR": 40231287.97
+          "count": 337,
+          "valueEUR": 40091398.97
         },
         "competitorCount": 0
       },
@@ -282,8 +305,8 @@
           "valueEUR": 0
         },
         "buyer": {
-          "count": 314,
-          "valueEUR": 29805701.76
+          "count": 307,
+          "valueEUR": 29456046.26
         },
         "competitorCount": 0
       },
@@ -294,8 +317,8 @@
           "valueEUR": 0
         },
         "buyer": {
-          "count": 128,
-          "valueEUR": 6031388.22
+          "count": 237,
+          "valueEUR": 14922247.76
         },
         "competitorCount": 0
       }
@@ -313,7 +336,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 69.3,
         "otherPartyNif": "505305500",
-        "otherPartyName": "Instituto da Segurança Social, I. P.",
+        "otherPartyName": "Instituto da Segurança Social, IP",
         "object": "Inspeção de elevador C.D.C.B."
       },
       {
@@ -322,7 +345,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 69.3,
         "otherPartyNif": "505305500",
-        "otherPartyName": "Instituto da Segurança Social, I. P.",
+        "otherPartyName": "Instituto da Segurança Social, IP",
         "object": "2132 - Serviço inspeção elevador - sede"
       },
       {
@@ -331,7 +354,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 69.3,
         "otherPartyNif": "505305500",
-        "otherPartyName": "Instituto da Segurança Social, I. P.",
+        "otherPartyName": "Instituto da Segurança Social, IP",
         "object": "2132 - Serviço de inspeção elevador (EE.05.02.378) - Sede"
       },
       {
@@ -340,7 +363,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 69.3,
         "otherPartyNif": "505305500",
-        "otherPartyName": "Instituto da Segurança Social, I. P.",
+        "otherPartyName": "Instituto da Segurança Social, IP",
         "object": "2132 - Serviço inspeção de elevador - sede"
       },
       {
@@ -349,7 +372,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 15,
         "otherPartyNif": "509906478",
-        "otherPartyName": "Centro de Formação Profissional da Indústria Têxtil, Vestuário, Confecção e Lanifícios (Modatex)",
+        "otherPartyName": "Centro de Formação Profisssional da Indústria Têxtil, Vestuário Confecção e Lanifícios - MODATEX",
         "object": "Bilhetes Museu"
       }
     ],
@@ -372,6 +395,16 @@
         "otherPartyNif": "980245974",
         "otherPartyName": "Endesa Energia, S.A. – Sucursal Portugal",
         "object": "Aquisição de serviços para fornecimento de energia elétrica"
+      },
+      {
+        "id": 15917110,
+        "date": "2026-10-29",
+        "procedureType": "Concurso público",
+        "valueEUR": 3913113.56,
+        "discountPct": 0.0387,
+        "otherPartyNif": "514492988",
+        "otherPartyName": "MWT, METALWORKING TECNOLOGIES, LDA,",
+        "object": "Construção de Novos Equipamentos na Área de Lazer de Castelo Branco - Construção de Pavilhão"
       },
       {
         "id": 607893,
@@ -520,7 +553,7 @@
         "date": "2024-10-23",
         "procedureType": "Concurso público",
         "valueEUR": 2175943.77,
-        "valueAmendedEUR": 2175943.77,
+        "valueAmendedEUR": 2317645.53,
         "discountPct": 0.0539,
         "otherPartyNif": "504837796",
         "otherPartyName": "Construtora Jerónimo Reis e Afonso, Lda.",
@@ -757,6 +790,15 @@
         "object": "Pretende-se a requalificação da ex-E.N. 18 entre Alcains e Lardosa"
       },
       {
+        "id": 15425802,
+        "date": "2026-07-29",
+        "procedureType": "Ao abrigo de acordo-quadro (art.º 259.º)",
+        "valueEUR": 1000350.74,
+        "otherPartyNif": "508170710",
+        "otherPartyName": "PSG - Segurança Privada SA",
+        "object": "Prestação de serviços de Vigilância e Segurança Humana"
+      },
+      {
         "id": 387564,
         "date": "2012-01-27",
         "procedureType": "Concurso público",
@@ -764,6 +806,15 @@
         "otherPartyNif": "501355510",
         "otherPartyName": "João de Sousa Baltazar, S.A.",
         "object": "Obras de Requalificação Urbana em Castelo Branco - Requalificação da Avenida do Brasil"
+      },
+      {
+        "id": 16014606,
+        "date": "2026-11-26",
+        "procedureType": "Ao abrigo de acordo-quadro (art.º 258.º)",
+        "valueEUR": 971210.48,
+        "otherPartyNif": "507857542",
+        "otherPartyName": "Goldenergy - Comercializadora de Energia SA",
+        "object": "Fornecimento de gás natural ao abrigo do acordo quadro CNCM-AQ/67/2023 - Lote 1"
       },
       {
         "id": 1527181,
@@ -835,36 +886,6 @@
         "otherPartyNif": "505684322",
         "otherPartyName": "Duafar, Lda.",
         "object": "Pretende-se a construção de uma Pista de Karting"
-      },
-      {
-        "id": 728803,
-        "date": "2013-01-25",
-        "procedureType": "Concurso público",
-        "valueEUR": 826440.78,
-        "discountPct": 0.3388,
-        "otherPartyNif": "503504564",
-        "otherPartyName": "EDP Comercial - Comercialização de Energia, S.A.",
-        "object": "Fornecimento de energia elétrica em MT (Média Tensão), BTE (Baixa Tensão Especial) e BTN (Baixa Tensão Normal, para o Município de Castelo B"
-      },
-      {
-        "id": 886673,
-        "date": "2013-11-05",
-        "procedureType": "Concurso público",
-        "valueEUR": 803995.05,
-        "discountPct": 0.1831,
-        "otherPartyNif": "501355510",
-        "otherPartyName": "João de Sousa Baltazar, S.A.",
-        "object": "Pretende-se a requalificação da EN 233 entre o Km 103+000 e o Km 106+925"
-      },
-      {
-        "id": 1527190,
-        "date": "2015-08-12",
-        "procedureType": "Concurso público",
-        "valueEUR": 798565.52,
-        "discountPct": 0.2896,
-        "otherPartyNif": "504075497",
-        "otherPartyName": "CIP - Construção SA",
-        "object": "Pretende-se a construção do Crematório de Castelo Branco"
       }
     ],
     "competitorTop": [],
@@ -873,8 +894,8 @@
       "valueEUR": 0
     },
     "buyerNotShown": {
-      "count": 3096,
-      "valueEUR": 180201805.06
+      "count": 3195,
+      "valueEUR": 185147446.67
     },
     "amendments": {
       "amendedContractCount": 0,
@@ -885,17 +906,17 @@
       "meanDiscountPct": null
     },
     "distinctBuyers": 2,
-    "distinctSuppliers": 1063,
+    "distinctSuppliers": 1097,
     "topBuyers": [
       {
         "nif": "505305500",
-        "name": "Instituto da Segurança Social, I. P.",
+        "name": "Instituto da Segurança Social, IP",
         "count": 4,
         "valueEUR": 277.2
       },
       {
         "nif": "509906478",
-        "name": "Centro de Formação Profissional da Indústria Têxtil, Vestuário, Confecção e Lanifícios (Modatex)",
+        "name": "Centro de Formação Profisssional da Indústria Têxtil, Vestuário Confecção e Lanifícios - MODATEX",
         "count": 1,
         "valueEUR": 15
       }
@@ -950,16 +971,16 @@
         "valueEUR": 8637638.01
       },
       {
+        "nif": "514492988",
+        "name": "MWT, METALWORKING TECNOLOGIES, LDA,",
+        "count": 1,
+        "valueEUR": 3913113.56
+      },
+      {
         "nif": "507458583",
         "name": "Civilcasa II - Construções, S.A.",
         "count": 1,
         "valueEUR": 3722342.4
-      },
-      {
-        "nif": "505595672",
-        "name": "Opsan - Sociedade de Construções, Ldª.",
-        "count": 23,
-        "valueEUR": 3304125.46
       }
     ]
   }

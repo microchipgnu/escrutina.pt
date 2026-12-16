@@ -10,19 +10,112 @@
       "board": "Câmara Municipal",
       "startDate": "2025-11-05T00:00:00.000Z",
       "endDate": "2029-11-05T22:13:00.000Z",
+      "natureTypeLabel": "Substituição",
+      "year": 2026
+    },
+    {
+      "role": "Vereadora",
+      "entity": "Câmara Municipal de Santa Maria da Feira",
+      "board": "Câmara Municipal",
+      "startDate": "2025-11-05T00:00:00.000Z",
+      "endDate": "2029-11-05T22:13:00.000Z",
       "natureTypeLabel": "Inicial",
       "year": 2025
     }
   ],
-  "declarationCount": 1,
-  "mostRecentDeclarationId": 9618,
+  "declarationCount": 2,
+  "mostRecentDeclarationId": 14818,
   "parliamentary": null,
   "companies": [
     {
+      "nif": "506536130",
+      "displayName": "Orquestra e Banda Sinfónica de Jovens de Santa Maria da Feir",
+      "canonicalName": "Associação Orquestra e Banda Sinfónica de Jovens de Santa Maria da Feira",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 14818,
+          "ongoing": false,
+          "declaredRole": "Presidente da Mesa de Assembleia",
+          "declaredStartDate": "2026-01-15T12:53:00Z",
+          "declaredEndDate": "2029-10-06T11:53:00Z",
+          "declarationYear": 2026
+        }
+      ],
+      "tier": "B",
+      "exposure": {
+        "contractCount": 15,
+        "totalValueEUR": 773390,
+        "ajusteDiretoCount": 15,
+        "ajusteDiretoValueEUR": 773390,
+        "distinctBuyers": 3,
+        "firstYear": 2013,
+        "lastYear": 2022,
+        "duringLinkCount": 0,
+        "duringLinkValueEUR": 0,
+        "byYear": [
+          [
+            2013,
+            3,
+            139200
+          ],
+          [
+            2014,
+            2,
+            87500
+          ],
+          [
+            2015,
+            2,
+            81230
+          ],
+          [
+            2016,
+            2,
+            93230
+          ],
+          [
+            2017,
+            2,
+            93230
+          ],
+          [
+            2019,
+            1,
+            69750
+          ],
+          [
+            2020,
+            1,
+            69750
+          ],
+          [
+            2021,
+            1,
+            69750
+          ],
+          [
+            2022,
+            1,
+            69750
+          ]
+        ]
+      }
+    },
+    {
       "nif": "505120151",
       "displayName": "Feira Viva, Cultura e Desporto, E.M",
-      "canonicalName": "Feira Viva - Cultura e Desporto, EM",
+      "canonicalName": "FEIRA VIVA - CULTURA E DESPORTO, E.M.",
       "links": [
+        {
+          "kind": "activity",
+          "declarationId": 14818,
+          "ongoing": false,
+          "declaredRole": "Administrador",
+          "declaredStartDate": "2021-11-11T00:35:00Z",
+          "declaredEndDate": "2025-12-17T00:38:13.381Z",
+          "declarationYear": 2026
+        },
         {
           "kind": "activity",
           "declarationId": 9618,
@@ -107,12 +200,52 @@
           ]
         ]
       }
+    },
+    {
+      "nif": "508225736",
+      "displayName": "ADRITEM",
+      "canonicalName": "Associação de Desenvolvimento Rural Integrado das Terras de Santa Maria",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 14818,
+          "ongoing": false,
+          "declaredRole": "Presidente de Direção",
+          "declaredStartDate": "2026-01-15T12:49:00Z",
+          "declaredEndDate": "2029-10-06T11:52:00Z",
+          "declarationYear": 2026
+        }
+      ],
+      "tier": "B",
+      "exposure": {
+        "contractCount": 2,
+        "totalValueEUR": 52644.3,
+        "ajusteDiretoCount": 1,
+        "ajusteDiretoValueEUR": 11676.3,
+        "distinctBuyers": 2,
+        "firstYear": 2018,
+        "lastYear": 2025,
+        "duringLinkCount": 0,
+        "duringLinkValueEUR": 0,
+        "byYear": [
+          [
+            2018,
+            1,
+            11676.3
+          ],
+          [
+            2025,
+            1,
+            40968
+          ]
+        ]
+      }
     }
   ],
   "selfContracting": null,
   "totals": {
-    "linkedCompanies": 1,
-    "companiesWithContracts": 1,
-    "totalExposureEUR": 393335.33
+    "linkedCompanies": 3,
+    "companiesWithContracts": 3,
+    "totalExposureEUR": 1219369.63
   }
 }

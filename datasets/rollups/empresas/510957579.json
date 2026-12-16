@@ -4,18 +4,19 @@
   "canonicalName": "Comunidade Intermunicipal do Alto Tâmega e Barroso",
   "declaredNames": [
     "CIMAT",
+    "CIMATB",
     "Comunidade Intermunicipal do Alto Tâmega e Barroso"
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 251,
+    "totalContracts": 263,
     "supplierCount": 1,
     "supplierTotalEUR": 45000,
-    "buyerCount": 250,
-    "buyerTotalEUR": 13461770.15
+    "buyerCount": 262,
+    "buyerTotalEUR": 13703226.66
   },
   "politicians": [
     {
@@ -101,6 +102,31 @@
       ],
       "roles": [
         "Presidente do Conselho Intermunicipal"
+      ],
+      "ongoing": false,
+      "exposure": {
+        "contractCount": 1,
+        "totalValueEUR": 45000,
+        "ajusteDiretoCount": 1,
+        "ajusteDiretoValueEUR": 45000,
+        "distinctBuyers": 1,
+        "firstYear": 2014,
+        "lastYear": 2014,
+        "duringLinkCount": 0,
+        "duringLinkValueEUR": 0
+      }
+    },
+    {
+      "holderId": 5822,
+      "name": "Amílcar Rodrigues Alves Castro de Almeida",
+      "tier": "B",
+      "kinds": [
+        "activity"
+      ],
+      "roles": [
+        "Presidente",
+        "Vice-Presidente",
+        "Vice-presidente"
       ],
       "ongoing": false,
       "exposure": {
@@ -222,7 +248,7 @@
         },
         "buyer": {
           "count": 30,
-          "valueEUR": 12551803.4
+          "valueEUR": 6658999.59
         },
         "competitorCount": 0
       },
@@ -269,8 +295,8 @@
           "valueEUR": 0
         },
         "buyer": {
-          "count": 24,
-          "valueEUR": 773468.75
+          "count": 33,
+          "valueEUR": 963584.86
         },
         "competitorCount": 0
       }
@@ -293,16 +319,6 @@
       }
     ],
     "buyerTop": [
-      {
-        "id": 10580005,
-        "date": "2022-08-30",
-        "procedureType": "Concurso público",
-        "valueEUR": 5914093.01,
-        "discountPct": 0.0793,
-        "otherPartyNif": "516970208",
-        "otherPartyName": "Flaviamobil, Lda.",
-        "object": "Concurso público para a contratação de serviço de transporte rodoviário de passageiros na Região do Alto Tâmega"
-      },
       {
         "id": 10580005,
         "date": "2022-08-30",
@@ -501,6 +517,7 @@
         "date": "2026-05-22",
         "procedureType": "Consulta Prévia",
         "valueEUR": 70750,
+        "valueAmendedEUR": 70750,
         "otherPartyNif": "509988830",
         "otherPartyName": "Astrolábio, Orientação e Estratégia, S.A.",
         "object": "Aquisição de Serviços: “Consultoria para Desenvolvimento e Implementação da atividade A1 Identificação das competências de futuro e oferta f"
@@ -709,6 +726,15 @@
         "object": "Concurso Público para aquisição de bens e serviços: Aquisição e instalação de software de gestão e informação de bibliotecas para as bibliot"
       },
       {
+        "id": 15792842,
+        "date": "2026-10-19",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 59403.15,
+        "otherPartyNif": "500697370",
+        "otherPartyName": "Petrogal, S.A.",
+        "object": "Aquisição de Bens para “Fornecimento contínuo de combustíveis rodoviários (gasóleo e gasolina), para frota automóvel e equipamento motomanua"
+      },
+      {
         "id": 14970373,
         "date": "2026-05-22",
         "procedureType": "Consulta Prévia",
@@ -760,8 +786,8 @@
       "valueEUR": 0
     },
     "buyerNotShown": {
-      "count": 203,
-      "valueEUR": 4062404.46
+      "count": 212,
+      "valueEUR": 4214406.62
     },
     "amendments": {
       "amendedContractCount": 0,
@@ -772,7 +798,7 @@
       "meanDiscountPct": null
     },
     "distinctBuyers": 1,
-    "distinctSuppliers": 122,
+    "distinctSuppliers": 128,
     "topBuyers": [
       {
         "nif": "600074404",
@@ -785,8 +811,8 @@
       {
         "nif": "516970208",
         "name": "Flaviamobil, Lda.",
-        "count": 2,
-        "valueEUR": 11828186.02
+        "count": 1,
+        "valueEUR": 5914093.01
       },
       {
         "nif": "503821012",

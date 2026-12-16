@@ -1,0 +1,154 @@
+{
+  "schemaVersion": 1,
+  "nif": "510442854",
+  "canonicalName": "DR. JOAO PAULO BRANDÃO, LDA",
+  "declaredNames": [
+    "Dr. Joao Paulo Brandão Lda",
+    "Dr. João Paulo Brandão Lda"
+  ],
+  "country": {
+    "name": "Portugal",
+    "code": "PRT"
+  },
+  "lifetime": {
+    "totalContracts": 3,
+    "supplierCount": 3,
+    "supplierTotalEUR": 137280,
+    "buyerCount": 0,
+    "buyerTotalEUR": 0
+  },
+  "politicians": [
+    {
+      "holderId": 12274,
+      "name": "Paula Manuela Ferreira Santos Levy",
+      "tier": "A",
+      "kinds": [
+        "activity",
+        "shareholding"
+      ],
+      "roles": [
+        "serviço de expediente"
+      ],
+      "ongoing": true,
+      "exposure": {
+        "contractCount": 3,
+        "totalValueEUR": 137280,
+        "ajusteDiretoCount": 2,
+        "ajusteDiretoValueEUR": 34320,
+        "distinctBuyers": 3,
+        "firstYear": 2013,
+        "lastYear": 2026,
+        "duringLinkCount": 3,
+        "duringLinkValueEUR": 137280
+      }
+    }
+  ],
+  "activity": {
+    "perYear": [
+      {
+        "year": 2013,
+        "supplier": {
+          "count": 1,
+          "valueEUR": 14520
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
+      },
+      {
+        "year": 2026,
+        "supplier": {
+          "count": 2,
+          "valueEUR": 122760
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
+      }
+    ],
+    "byProcedureType": {
+      "Contratação excluída II": {
+        "count": 1,
+        "valueEUR": 102960
+      },
+      "Ajuste Direto Regime Geral": {
+        "count": 2,
+        "valueEUR": 34320
+      }
+    },
+    "supplierTop": [
+      {
+        "id": 15311917,
+        "date": "2026-01-16",
+        "procedureType": "Contratação excluída II",
+        "valueEUR": 102960,
+        "otherPartyNif": "507606787",
+        "otherPartyName": "Unidade Local de Saúde da Arrábida, EPE",
+        "object": "AQUISIÇÃO DE SERVIÇOS DE SAÚDE NO SERVIÇO DE MEDICINA DO TRABALHO"
+      },
+      {
+        "id": 15235014,
+        "date": "2026-06-18",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 19800,
+        "otherPartyNif": "501294104",
+        "otherPartyName": "Município de Setúbal",
+        "object": "Contratação de Serviços de Medicina do Trabalho pelo Período de 15 Semanas"
+      },
+      {
+        "id": 926543,
+        "date": "2013-03-27",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 14520,
+        "otherPartyNif": "503876321",
+        "otherPartyName": "AMARSUL - Valorização e Tratamento de Resíduos Sólidos, SA",
+        "object": "FORNECIMENTO DE SERVIÇOS NO ÂMBITO DA MEDICINA DO TRABALHO"
+      }
+    ],
+    "buyerTop": [],
+    "competitorTop": [],
+    "supplierNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "buyerNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "amendments": {
+      "amendedContractCount": 0,
+      "amendmentDeltaEUR": 0
+    },
+    "discounts": {
+      "withAnuncioCount": 0,
+      "meanDiscountPct": null
+    },
+    "distinctBuyers": 3,
+    "distinctSuppliers": 0,
+    "topBuyers": [
+      {
+        "nif": "507606787",
+        "name": "Unidade Local de Saúde da Arrábida, EPE",
+        "count": 1,
+        "valueEUR": 102960
+      },
+      {
+        "nif": "501294104",
+        "name": "Município de Setúbal",
+        "count": 1,
+        "valueEUR": 19800
+      },
+      {
+        "nif": "503876321",
+        "name": "AMARSUL - Valorização e Tratamento de Resíduos Sólidos, SA",
+        "count": 1,
+        "valueEUR": 14520
+      }
+    ],
+    "topSuppliers": []
+  }
+}

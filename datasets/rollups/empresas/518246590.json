@@ -1,11 +1,21 @@
 {
   "schemaVersion": 1,
   "nif": "518246590",
-  "canonicalName": null,
+  "canonicalName": "AGROTINTAS-COMERCIO DE TINTAS E PRODUTOS AGRICOLAS, LDA",
   "declaredNames": [
     "AGROTINTAS COMERCIO DE TINTAS E PRODUTOS AGRICOLAS LDA"
   ],
-  "lifetime": null,
+  "country": {
+    "name": "Portugal",
+    "code": "PRT"
+  },
+  "lifetime": {
+    "totalContracts": 1,
+    "supplierCount": 1,
+    "supplierTotalEUR": 20252.8,
+    "buyerCount": 0,
+    "buyerTotalEUR": 0
+  },
   "politicians": [
     {
       "holderId": 11154,
@@ -16,7 +26,17 @@
       ],
       "roles": [],
       "ongoing": true,
-      "exposure": null
+      "exposure": {
+        "contractCount": 1,
+        "totalValueEUR": 20252.8,
+        "ajusteDiretoCount": 0,
+        "ajusteDiretoValueEUR": 0,
+        "distinctBuyers": 1,
+        "firstYear": 2026,
+        "lastYear": 2026,
+        "duringLinkCount": 1,
+        "duringLinkValueEUR": 20252.8
+      }
     }
   ],
   "activity": {
@@ -32,10 +52,38 @@
           "valueEUR": 0
         },
         "competitorCount": 3
+      },
+      {
+        "year": 2026,
+        "supplier": {
+          "count": 1,
+          "valueEUR": 20252.8
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 1
       }
     ],
-    "byProcedureType": {},
-    "supplierTop": [],
+    "byProcedureType": {
+      "Concurso público": {
+        "count": 1,
+        "valueEUR": 20252.8
+      }
+    },
+    "supplierTop": [
+      {
+        "id": 15516760,
+        "date": "2026-08-19",
+        "procedureType": "Concurso público",
+        "valueEUR": 20252.8,
+        "discountPct": 0.7468,
+        "otherPartyNif": "501156003",
+        "otherPartyName": "Município de Vinhais",
+        "object": "Fornecimento Contínuo de Madeiras e Tintas"
+      }
+    ],
     "buyerTop": [],
     "competitorTop": [
       {
@@ -47,6 +95,16 @@
         "otherPartyNif": "501156003",
         "otherPartyName": "Município de Vinhais",
         "object": "Fornecimento contínuo de materiais de construção"
+      },
+      {
+        "id": 15541409,
+        "date": "2026-08-21",
+        "procedureType": "Concurso público",
+        "valueEUR": 38759,
+        "discountPct": 0.5155,
+        "otherPartyNif": "501156003",
+        "otherPartyName": "Município de Vinhais",
+        "object": "Fornecimento Contínuo de Madeiras e Tintas"
       },
       {
         "id": 11445142,
@@ -82,12 +140,28 @@
       "amendmentDeltaEUR": 0
     },
     "discounts": {
-      "withAnuncioCount": 0,
-      "meanDiscountPct": null
+      "withAnuncioCount": 1,
+      "meanDiscountPct": 0.7468,
+      "histogram": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ]
     },
-    "distinctBuyers": 0,
+    "distinctBuyers": 1,
     "distinctSuppliers": 0,
-    "topBuyers": [],
+    "topBuyers": [
+      {
+        "nif": "501156003",
+        "name": "Município de Vinhais",
+        "count": 1,
+        "valueEUR": 20252.8
+      }
+    ],
     "topSuppliers": []
   }
 }

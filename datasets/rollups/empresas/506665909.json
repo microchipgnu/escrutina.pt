@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
   "nif": "506665909",
-  "canonicalName": "Instituto Português de Corporate Governance",
+  "canonicalName": "IPCG - Instituto Português de Corporate Governance",
   "declaredNames": [
     "Instituto Português de Corporate Governance"
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 1,
-    "supplierCount": 1,
-    "supplierTotalEUR": 2000,
+    "totalContracts": 2,
+    "supplierCount": 2,
+    "supplierTotalEUR": 9400,
     "buyerCount": 0,
     "buyerTotalEUR": 0
   },
@@ -29,15 +29,15 @@
       ],
       "ongoing": true,
       "exposure": {
-        "contractCount": 1,
-        "totalValueEUR": 2000,
+        "contractCount": 2,
+        "totalValueEUR": 9400,
         "ajusteDiretoCount": 0,
         "ajusteDiretoValueEUR": 0,
-        "distinctBuyers": 1,
+        "distinctBuyers": 2,
         "firstYear": 2026,
         "lastYear": 2026,
-        "duringLinkCount": 1,
-        "duringLinkValueEUR": 2000
+        "duringLinkCount": 2,
+        "duringLinkValueEUR": 9400
       }
     }
   ],
@@ -46,8 +46,8 @@
       {
         "year": 2026,
         "supplier": {
-          "count": 1,
-          "valueEUR": 2000
+          "count": 2,
+          "valueEUR": 9400
         },
         "buyer": {
           "count": 0,
@@ -58,18 +58,27 @@
     ],
     "byProcedureType": {
       "Contratação excluída II": {
-        "count": 1,
-        "valueEUR": 2000
+        "count": 2,
+        "valueEUR": 9400
       }
     },
     "supplierTop": [
+      {
+        "id": 15594042,
+        "date": "2026-09-07",
+        "procedureType": "Contratação excluída II",
+        "valueEUR": 7400,
+        "otherPartyNif": "506320120",
+        "otherPartyName": "Agência para o Investimento e Comércio Externo de Portugal, EPE",
+        "object": "Programa avançado em inteligência artificial para Administradores"
+      },
       {
         "id": 14493876,
         "date": "2026-04-10",
         "procedureType": "Contratação excluída II",
         "valueEUR": 2000,
         "otherPartyNif": "503606251",
-        "otherPartyName": "Instituto Politécnico do Porto",
+        "otherPartyName": "Universidade Técnica do Porto",
         "object": "PROGRAMA AVANÇADO EM INTELIGÊNCIA ARTIFICIAL PARA ADMINISTRADORES"
       }
     ],
@@ -91,12 +100,18 @@
       "withAnuncioCount": 0,
       "meanDiscountPct": null
     },
-    "distinctBuyers": 1,
+    "distinctBuyers": 2,
     "distinctSuppliers": 0,
     "topBuyers": [
       {
+        "nif": "506320120",
+        "name": "Agência para o Investimento e Comércio Externo de Portugal, EPE",
+        "count": 1,
+        "valueEUR": 7400
+      },
+      {
         "nif": "503606251",
-        "name": "Instituto Politécnico do Porto",
+        "name": "Universidade Técnica do Porto",
         "count": 1,
         "valueEUR": 2000
       }

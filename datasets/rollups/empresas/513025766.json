@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "nif": "513025766",
-  "canonicalName": "Comunidade Intermunicipal Região Beiras e Serra da Estrela",
+  "canonicalName": "Comunidade Intermunicipal das Beiras e Serra da Estrela",
   "declaredNames": [
     "ACIMRBSE",
     "Assembleia Intermunicipal da CIM Beiras e Serra da Estrela",
@@ -13,14 +13,14 @@
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 299,
+    "totalContracts": 330,
     "supplierCount": 0,
     "supplierTotalEUR": 0,
-    "buyerCount": 299,
-    "buyerTotalEUR": 37255214.91
+    "buyerCount": 330,
+    "buyerTotalEUR": 38568166.19
   },
   "politicians": [
     {
@@ -270,8 +270,8 @@
           "valueEUR": 0
         },
         "buyer": {
-          "count": 25,
-          "valueEUR": 18429729.09
+          "count": 50,
+          "valueEUR": 19265480.37
         },
         "competitorCount": 0
       }
@@ -437,6 +437,7 @@
         "date": "2026-06-16",
         "procedureType": "Concurso público",
         "valueEUR": 347000,
+        "valueAmendedEUR": 347000,
         "discountPct": 0.5488,
         "otherPartyNif": "508245567",
         "otherPartyName": "Ubiwhere Lda.",
@@ -509,6 +510,16 @@
         "otherPartyNif": "504267620",
         "otherPartyName": "Auditaccount - Gabinete Empresarial, LDA",
         "object": "Aquisição de serviços para recrutamento, seleção, acompanhamento e gestão de recursos humanos (na modalidade de prestação de serviços)"
+      },
+      {
+        "id": 15480965,
+        "date": "2026-07-23",
+        "procedureType": "Consulta Prévia Simplificada",
+        "valueEUR": 167795.53,
+        "valueAmendedEUR": 167795.53,
+        "otherPartyNif": "504813480",
+        "otherPartyName": "Wavecom-Soluções Rádio, SA",
+        "object": "Aquisição de Hardware de Sensorização, Instalação e Conectores NGSI-LD"
       },
       {
         "id": 13769383,
@@ -736,15 +747,6 @@
         "otherPartyNif": "503187682",
         "otherPartyName": "Tecnat, Lda",
         "object": "O Fornecimento e montagem do Stand Expositivo da CIM-BSE”"
-      },
-      {
-        "id": 1554462,
-        "date": "2015-09-07",
-        "procedureType": "Ajuste Direto Regime Geral",
-        "valueEUR": 74500,
-        "otherPartyNif": "504527380",
-        "otherPartyName": "TISPT - CONSULTORES EM TRANSPORTES INOVAÇÃO E SISTEMAS S.A",
-        "object": "Aquisição de serviços para a elaboração do Plano de Ação de Mobilidade Urbana Sustentável (PAMUS-NUTS III) da área Territorial da CIM-BSE"
       }
     ],
     "competitorTop": [],
@@ -753,8 +755,8 @@
       "valueEUR": 0
     },
     "buyerNotShown": {
-      "count": 255,
-      "valueEUR": 7161903.23
+      "count": 280,
+      "valueEUR": 7904358.98
     },
     "amendments": {
       "amendedContractCount": 0,
@@ -765,7 +767,7 @@
       "meanDiscountPct": null
     },
     "distinctBuyers": 0,
-    "distinctSuppliers": 162,
+    "distinctSuppliers": 171,
     "topBuyers": [],
     "topSuppliers": [
       {
@@ -799,16 +801,16 @@
         "valueEUR": 1148312.14
       },
       {
+        "nif": "505002892",
+        "name": "INESC INOVAÇÃO - Instituto de Novas Tecnologias",
+        "count": 5,
+        "valueEUR": 989060
+      },
+      {
         "nif": "500301336",
         "name": "Viúva Monteiro & Irmão, Lda",
         "count": 3,
         "valueEUR": 941180.45
-      },
-      {
-        "nif": "505002892",
-        "name": "INESC INOVAÇÃO - Instituto de Novas Tecnologias",
-        "count": 4,
-        "valueEUR": 915400
       },
       {
         "nif": "513221727",
@@ -817,16 +819,16 @@
         "valueEUR": 464625
       },
       {
+        "nif": "508245567",
+        "name": "Ubiwhere Lda.",
+        "count": 4,
+        "valueEUR": 438640
+      },
+      {
         "nif": "500374686",
         "name": "LOPES & FILHOS, LDA.",
         "count": 3,
         "valueEUR": 374550.62
-      },
-      {
-        "nif": "508245567",
-        "name": "Ubiwhere Lda.",
-        "count": 1,
-        "valueEUR": 347000
       }
     ]
   }

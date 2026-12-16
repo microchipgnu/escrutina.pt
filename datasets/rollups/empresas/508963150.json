@@ -7,12 +7,12 @@
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 526,
-    "supplierCount": 526,
-    "supplierTotalEUR": 821734.98,
+    "totalContracts": 532,
+    "supplierCount": 532,
+    "supplierTotalEUR": 997857.63,
     "buyerCount": 0,
     "buyerTotalEUR": 0
   },
@@ -29,8 +29,8 @@
       ],
       "ongoing": false,
       "exposure": {
-        "contractCount": 530,
-        "totalValueEUR": 859741.55,
+        "contractCount": 532,
+        "totalValueEUR": 997857.63,
         "ajusteDiretoCount": 510,
         "ajusteDiretoValueEUR": 348482.18,
         "distinctBuyers": 7,
@@ -190,20 +190,20 @@
       {
         "year": 2026,
         "supplier": {
-          "count": 5,
-          "valueEUR": 112629.36
+          "count": 7,
+          "valueEUR": 250745.44
         },
         "buyer": {
           "count": 0,
           "valueEUR": 0
         },
-        "competitorCount": 24
+        "competitorCount": 76
       }
     ],
     "byProcedureType": {
       "Contratação excluída II": {
-        "count": 19,
-        "valueEUR": 486059.37
+        "count": 21,
+        "valueEUR": 624175.45
       },
       "Ajuste Direto Regime Geral": {
         "count": 510,
@@ -222,8 +222,17 @@
         "valueEUR": 94000,
         "valueAmendedEUR": 111000,
         "otherPartyNif": "506362299",
-        "otherPartyName": "Instituto Português de Oncologia do Porto Francisco Gentil, E. P. E.",
+        "otherPartyName": "Instituto Português de Oncologia do Porto Francisco Gentil, EPE",
         "object": "Prestação de Serviços de Imagiologia Mamária para o IPO Porto"
+      },
+      {
+        "id": 15366712,
+        "date": "2026-07-22",
+        "procedureType": "Contratação excluída II",
+        "valueEUR": 80935.93,
+        "otherPartyNif": "508142156",
+        "otherPartyName": "Unidade Local de Saúde de Gaia\\/Espinho, EPE",
+        "object": "Pedido de autorização para a regularização de despesa realizada com SIGIC"
       },
       {
         "id": 11412474,
@@ -231,7 +240,7 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 60000,
         "otherPartyNif": "509932584",
-        "otherPartyName": "Unidade Local de Saúde do Nordeste, E. P. E.",
+        "otherPartyName": "Unidade Local de Saúde do Nordeste, EPE",
         "object": "72250083 - Aquisição de Serviços de Gastroenterologia"
       },
       {
@@ -240,7 +249,7 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 60000,
         "otherPartyNif": "509932584",
-        "otherPartyName": "Unidade Local de Saúde do Nordeste, E. P. E.",
+        "otherPartyName": "Unidade Local de Saúde do Nordeste, EPE",
         "object": "72250110 - Aquisição de Serviços Médicos"
       },
       {
@@ -248,6 +257,7 @@
         "date": "2026-02-25",
         "procedureType": "Contratação excluída II",
         "valueEUR": 60000,
+        "valueAmendedEUR": 90000,
         "otherPartyNif": "509932584",
         "otherPartyName": "Unidade Local de Saúde do Nordeste, EPE",
         "object": "72260052 - Aquisição Serviços Saúde"
@@ -258,7 +268,16 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 57876.17,
         "otherPartyNif": "508142156",
-        "otherPartyName": "Unidade Local de Saúde de Gaia/Espinho, E. P. E.",
+        "otherPartyName": "Unidade Local de Saúde de Gaia\\/Espinho, EPE",
+        "object": "Regularização SIGIC"
+      },
+      {
+        "id": 15589197,
+        "date": "2026-09-03",
+        "procedureType": "Contratação excluída II",
+        "valueEUR": 57180.15,
+        "otherPartyNif": "508142156",
+        "otherPartyName": "Unidade Local de Saúde de Gaia\\/Espinho, EPE",
         "object": "Regularização SIGIC"
       },
       {
@@ -267,7 +286,7 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 29279.27,
         "otherPartyNif": "508142156",
-        "otherPartyName": "Unidade Local de Saúde de Gaia/Espinho, EPE",
+        "otherPartyName": "Unidade Local de Saúde de Gaia\\/Espinho, EPE",
         "object": "Regularização de despesas no âmbito do SIGIC"
       },
       {
@@ -276,7 +295,7 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 27647.4,
         "otherPartyNif": "508318262",
-        "otherPartyName": "Unidade Local de Saúde do Tâmega e Sousa, EPE",
+        "otherPartyName": "Unidade Local de Saúde Tâmega e Sousa, E.P.E.",
         "object": "PS Meios Complementares de Diagnóstico e Terapêutica na área do Estudo do Sono"
       },
       {
@@ -285,7 +304,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 25200,
         "otherPartyNif": "508318262",
-        "otherPartyName": "Centro Hospitalar do Tâmega e Sousa, E.P.E.",
+        "otherPartyName": "Unidade Local de Saúde Tâmega e Sousa, E.P.E.",
         "object": "PS MCDT Estudo do Sono 2023"
       },
       {
@@ -294,7 +313,7 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 24258.27,
         "otherPartyNif": "508142156",
-        "otherPartyName": "Unidade Local de Saúde de Gaia/Espinho, E. P. E.",
+        "otherPartyName": "Unidade Local de Saúde de Gaia\\/Espinho, EPE",
         "object": "Regularização SIGIC"
       },
       {
@@ -312,7 +331,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 15969.25,
         "otherPartyNif": "506362299",
-        "otherPartyName": "Instituto Português de Oncologia do Porto Francisco Gentil, E. P. E.",
+        "otherPartyName": "Instituto Português de Oncologia do Porto Francisco Gentil, EPE",
         "object": "SIGIC"
       },
       {
@@ -321,7 +340,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 15180,
         "otherPartyNif": "501510150",
-        "otherPartyName": "HOSPITAL DR FRANCISCO ZAGALO",
+        "otherPartyName": "Hospital Dr. Francisco Zagalo - Ovar",
         "object": "Exames MCDT efectuados por utentes em Abril de 2012"
       },
       {
@@ -330,7 +349,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 15180,
         "otherPartyNif": "501510150",
-        "otherPartyName": "HOSPITAL DR FRANCISCO ZAGALO",
+        "otherPartyName": "Hospital Dr. Francisco Zagalo - Ovar",
         "object": "Serviços de exames de M.C.D.T. efectuados a doentes"
       },
       {
@@ -339,7 +358,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 13832,
         "otherPartyNif": "501413197",
-        "otherPartyName": "Universidade do Porto",
+        "otherPartyName": "Universidade do Porto - Escola Superior de Enfermagem (ESEP)",
         "object": "Aquisição de serviços no âmbito do Projeto de I&D n.º PTDC/SAU-SAP/119192/2010 \"ICAR - Impacto e Controlo da Asma e Rinite\" - zona do Grande"
       },
       {
@@ -348,7 +367,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 13684.23,
         "otherPartyNif": "501510150",
-        "otherPartyName": "HOSPITAL DR FRANCISCO ZAGALO",
+        "otherPartyName": "Hospital Dr. Francisco Zagalo - Ovar",
         "object": "Exames de gastrenterologia efectuados a utentes"
       },
       {
@@ -357,7 +376,7 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 11501.11,
         "otherPartyNif": "508142156",
-        "otherPartyName": "Unidade Local de Saúde de Gaia/Espinho, E. P. E.",
+        "otherPartyName": "Unidade Local de Saúde de Gaia\\/Espinho, EPE",
         "object": "Realização de Cirurgias - SIGIC´S"
       },
       {
@@ -366,7 +385,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 11423.71,
         "otherPartyNif": "506362299",
-        "otherPartyName": "Instituto Português de Oncologia do Porto Francisco Gentil, E. P. E.",
+        "otherPartyName": "Instituto Português de Oncologia do Porto Francisco Gentil, EPE",
         "object": "2022020134 - CIRURGIAS SIGIC"
       },
       {
@@ -375,7 +394,7 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 10211.02,
         "otherPartyNif": "508142156",
-        "otherPartyName": "Unidade Local de Saúde de Gaia/Espinho, E. P. E.",
+        "otherPartyName": "Unidade Local de Saúde de Gaia\\/Espinho, EPE",
         "object": "Regularização de SIGIC's"
       },
       {
@@ -384,7 +403,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 10038.57,
         "otherPartyNif": "506362299",
-        "otherPartyName": "Instituto Português de Oncologia do Porto Francisco Gentil, E. P. E.",
+        "otherPartyName": "Instituto Português de Oncologia do Porto Francisco Gentil, EPE",
         "object": "SIGIC"
       },
       {
@@ -393,7 +412,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 9291.23,
         "otherPartyNif": "506362299",
-        "otherPartyName": "Instituto Português de Oncologia do Porto Francisco Gentil, E. P. E.",
+        "otherPartyName": "Instituto Português de Oncologia do Porto Francisco Gentil, EPE",
         "object": "PCD2022040026 - CIRURGIAS SIGIC"
       },
       {
@@ -402,7 +421,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 9247.8,
         "otherPartyNif": "501510150",
-        "otherPartyName": "Hospital Dr. Francisco Zagalo",
+        "otherPartyName": "Hospital Dr. Francisco Zagalo - Ovar",
         "object": "Serviços de exames de gastrenterologia"
       },
       {
@@ -411,7 +430,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 9199.58,
         "otherPartyNif": "506362299",
-        "otherPartyName": "Instituto Português de Oncologia do Porto Francisco Gentil, E. P. E.",
+        "otherPartyName": "Instituto Português de Oncologia do Porto Francisco Gentil, EPE",
         "object": "SIGIC"
       },
       {
@@ -420,7 +439,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 9008.7,
         "otherPartyNif": "506362299",
-        "otherPartyName": "Instituto Português de Oncologia do Porto Francisco Gentil, E. P. E.",
+        "otherPartyName": "Instituto Português de Oncologia do Porto Francisco Gentil, EPE",
         "object": "PCD2021090093,PCD2021100033 - CIRURGIA SIGIC D"
       },
       {
@@ -429,7 +448,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 9000,
         "otherPartyNif": "501510150",
-        "otherPartyName": "HOSPITAL DR FRANCISCO ZAGALO",
+        "otherPartyName": "Hospital Dr. Francisco Zagalo - Ovar",
         "object": "Aquisição de serv iços de exames MCDT de Gastrenterologia a utentes"
       },
       {
@@ -438,7 +457,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 9000,
         "otherPartyNif": "501510150",
-        "otherPartyName": "HOSPITAL DR FRANCISCO ZAGALO",
+        "otherPartyName": "Hospital Dr. Francisco Zagalo - Ovar",
         "object": "exames"
       },
       {
@@ -447,7 +466,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 9000,
         "otherPartyNif": "501510150",
-        "otherPartyName": "HOSPITAL DR FRANCISCO ZAGALO",
+        "otherPartyName": "Hospital Dr. Francisco Zagalo - Ovar",
         "object": "Serviços de exames de MCDT Gastrenterologia"
       },
       {
@@ -456,7 +475,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 9000,
         "otherPartyNif": "501510150",
-        "otherPartyName": "HOSPITAL DR FRANCISCO ZAGALO",
+        "otherPartyName": "Hospital Dr. Francisco Zagalo - Ovar",
         "object": "Exames de MCDT de Gastrenterologia a utentes"
       },
       {
@@ -465,7 +484,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 9000,
         "otherPartyNif": "501510150",
-        "otherPartyName": "HOSPITAL DR FRANCISCO ZAGALO",
+        "otherPartyName": "Hospital Dr. Francisco Zagalo - Ovar",
         "object": "Exames de Gastrenterologia efectuados a utentes em Maio/2013"
       },
       {
@@ -474,7 +493,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 8583.24,
         "otherPartyNif": "506362299",
-        "otherPartyName": "Instituto Português de Oncologia do Porto Francisco Gentil, E. P. E.",
+        "otherPartyName": "Instituto Português de Oncologia do Porto Francisco Gentil, EPE",
         "object": "70767723     SIGIC"
       },
       {
@@ -483,7 +502,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 8285.79,
         "otherPartyNif": "506362299",
-        "otherPartyName": "Instituto Português de Oncologia do Porto Francisco Gentil, E. P. E.",
+        "otherPartyName": "Instituto Português de Oncologia do Porto Francisco Gentil, EPE",
         "object": "PCD2021110117 - CIRURGIA SIGIC D"
       },
       {
@@ -492,7 +511,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 8167.1,
         "otherPartyNif": "501510150",
-        "otherPartyName": "Hospital Dr. Francisco Zagalo",
+        "otherPartyName": "Hospital Dr. Francisco Zagalo - Ovar",
         "object": "Serviços de exames MCDT -Gastrenterologia, a utentes"
       },
       {
@@ -501,7 +520,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 8027,
         "otherPartyNif": "501510150",
-        "otherPartyName": "Hospital Dr. Francisco Zagalo",
+        "otherPartyName": "Hospital Dr. Francisco Zagalo - Ovar",
         "object": "Serviços exames medicos de Neurofisiologia - Electromiografias"
       },
       {
@@ -510,7 +529,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 7769,
         "otherPartyNif": "501510150",
-        "otherPartyName": "Hospital Dr. Francisco Zagalo",
+        "otherPartyName": "Hospital Dr. Francisco Zagalo - Ovar",
         "object": "Exames MCDT - Neurofisiologia"
       },
       {
@@ -519,7 +538,7 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 7768.74,
         "otherPartyNif": "508142156",
-        "otherPartyName": "Unidade Local de Saúde de Gaia/Espinho, E. P. E.",
+        "otherPartyName": "Unidade Local de Saúde de Gaia\\/Espinho, EPE",
         "object": "SIGIC’s"
       },
       {
@@ -528,7 +547,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 7179.6,
         "otherPartyNif": "501510150",
-        "otherPartyName": "Hospital Dr. Francisco Zagalo",
+        "otherPartyName": "Hospital Dr. Francisco Zagalo - Ovar",
         "object": "Exames MCDT- Gastrenterologia"
       },
       {
@@ -537,7 +556,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 6518.48,
         "otherPartyNif": "506362299",
-        "otherPartyName": "Instituto Português de Oncologia do Porto Francisco Gentil, E. P. E.",
+        "otherPartyName": "Instituto Português de Oncologia do Porto Francisco Gentil, EPE",
         "object": "2022010186 - CIRURGIA SIGIC"
       },
       {
@@ -546,7 +565,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 6148.4,
         "otherPartyNif": "501510150",
-        "otherPartyName": "Hospital Dr. Francisco Zagalo",
+        "otherPartyName": "Hospital Dr. Francisco Zagalo - Ovar",
         "object": "Exames MCDT efectuados no ano 2013"
       },
       {
@@ -555,7 +574,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 6120.04,
         "otherPartyNif": "506362299",
-        "otherPartyName": "Instituto Português de Oncologia do Porto Francisco Gentil, E. P. E.",
+        "otherPartyName": "Instituto Português de Oncologia do Porto Francisco Gentil, EPE",
         "object": "PCD2022070186    71023422,  CIRURGIA SIGIC D- 76236666 / LIC- 222858 / GDH-850,   SIGIC D- 47417287 / LIC- 223715 / GDH- 363"
       },
       {
@@ -564,7 +583,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 6032,
         "otherPartyNif": "501510150",
-        "otherPartyName": "Hospital Dr. Francisco Zagalo",
+        "otherPartyName": "Hospital Dr. Francisco Zagalo - Ovar",
         "object": "Exames MCDT-Urologia"
       },
       {
@@ -573,7 +592,7 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 6025.42,
         "otherPartyNif": "508142156",
-        "otherPartyName": "Unidade Local de Saúde de Gaia/Espinho, EPE",
+        "otherPartyName": "Unidade Local de Saúde de Gaia\\/Espinho, EPE",
         "object": "8285025-\tRegularização de SIGIC's"
       },
       {
@@ -582,7 +601,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 5947.3,
         "otherPartyNif": "501510150",
-        "otherPartyName": "HOSPITAL DR FRANCISCO ZAGALO",
+        "otherPartyName": "Hospital Dr. Francisco Zagalo - Ovar",
         "object": "Exames efectuados a vários utentes na area da Gastrenterologia"
       },
       {
@@ -591,7 +610,7 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 5909.85,
         "otherPartyNif": "508142156",
-        "otherPartyName": "Unidade Local de Saúde de Gaia/Espinho, E. P. E.",
+        "otherPartyName": "Unidade Local de Saúde de Gaia\\/Espinho, EPE",
         "object": "Regularização de SIGIC's"
       },
       {
@@ -600,7 +619,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 5900,
         "otherPartyNif": "501510150",
-        "otherPartyName": "Hospital Dr. Francisco Zagalo",
+        "otherPartyName": "Hospital Dr. Francisco Zagalo - Ovar",
         "object": "Exames MCDT de otorrrinolaringologia"
       },
       {
@@ -609,7 +628,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 5611.31,
         "otherPartyNif": "506362299",
-        "otherPartyName": "Instituto Português de Oncologia do Porto Francisco Gentil, E. P. E.",
+        "otherPartyName": "Instituto Português de Oncologia do Porto Francisco Gentil, EPE",
         "object": "PCD2021100127 - CIRURGIA SIGIC D"
       },
       {
@@ -618,7 +637,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 5341.3,
         "otherPartyNif": "501510150",
-        "otherPartyName": "Hospital Dr. Francisco Zagalo",
+        "otherPartyName": "Hospital Dr. Francisco Zagalo - Ovar",
         "object": "Exames de MCDT - Gastrenterologia a utentes"
       },
       {
@@ -627,7 +646,7 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 5303.62,
         "otherPartyNif": "508142156",
-        "otherPartyName": "Unidade Local de Saúde de Gaia/Espinho, E. P. E.",
+        "otherPartyName": "Unidade Local de Saúde de Gaia\\/Espinho, EPE",
         "object": "Regularização de SIGIC's"
       },
       {
@@ -636,7 +655,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 5022,
         "otherPartyNif": "506362299",
-        "otherPartyName": "Instituto Português de Oncologia do Porto Francisco Gentil, E. P. E.",
+        "otherPartyName": "Instituto Português de Oncologia do Porto Francisco Gentil, EPE",
         "object": "PCD2021120038 - CIRURGIA SIGIC CIRURGIA SIGIC D"
       },
       {
@@ -645,7 +664,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 4900,
         "otherPartyNif": "501510150",
-        "otherPartyName": "Hospital Dr. Francisco Zagalo",
+        "otherPartyName": "Hospital Dr. Francisco Zagalo - Ovar",
         "object": "Exames - MCDT - Pneumologia"
       },
       {
@@ -654,7 +673,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 4013.41,
         "otherPartyNif": "506362299",
-        "otherPartyName": "Instituto Português de Oncologia do Porto Francisco Gentil, E. P. E.",
+        "otherPartyName": "Instituto Português de Oncologia do Porto Francisco Gentil, EPE",
         "object": "SIGIC"
       },
       {
@@ -663,7 +682,7 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 3718.43,
         "otherPartyNif": "508142156",
-        "otherPartyName": "Unidade Local de Saúde de Gaia/Espinho, E. P. E.",
+        "otherPartyName": "Unidade Local de Saúde de Gaia\\/Espinho, EPE",
         "object": "Regularização de SIGIC's"
       },
       {
@@ -672,7 +691,7 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 3634.78,
         "otherPartyNif": "508142156",
-        "otherPartyName": "Unidade Local de Saúde de Gaia/Espinho, EPE",
+        "otherPartyName": "Unidade Local de Saúde de Gaia\\/Espinho, EPE",
         "object": "Regularização SIGIC"
       },
       {
@@ -681,7 +700,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 3000,
         "otherPartyNif": "501510150",
-        "otherPartyName": "Hospital Dr. Francisco Zagalo",
+        "otherPartyName": "Hospital Dr. Francisco Zagalo - Ovar",
         "object": "Exames MCDT de Cardiologia"
       },
       {
@@ -690,7 +709,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 1984,
         "otherPartyNif": "506362299",
-        "otherPartyName": "Instituto Português de Oncologia do Porto Francisco Gentil, E. P. E.",
+        "otherPartyName": "Instituto Português de Oncologia do Porto Francisco Gentil, EPE",
         "object": "0419/21 - ANGIOPLASTIA DE ACESSO VASCULAR PARA DIALISE"
       },
       {
@@ -699,7 +718,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 1677.42,
         "otherPartyNif": "506362299",
-        "otherPartyName": "IPO Porto FG, EPE",
+        "otherPartyName": "Instituto Português de Oncologia do Porto Francisco Gentil, EPE",
         "object": "70599425 - SIGIC d- 122040260 lic- 259849 gdh- 484"
       },
       {
@@ -708,7 +727,7 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 1600.62,
         "otherPartyNif": "508142156",
-        "otherPartyName": "Unidade Local de Saúde de Gaia/Espinho, EPE",
+        "otherPartyName": "Unidade Local de Saúde de Gaia\\/Espinho, EPE",
         "object": "8147925-\tRegularização de SIGIC's"
       },
       {
@@ -717,7 +736,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 1587,
         "otherPartyNif": "506362299",
-        "otherPartyName": "Instituto Português de Oncologia do Porto Francisco Gentil, E. P. E.",
+        "otherPartyName": "Instituto Português de Oncologia do Porto Francisco Gentil, EPE",
         "object": "1430/21 - ANGIOPLASTIA PERCUTANEA"
       },
       {
@@ -726,7 +745,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 1587,
         "otherPartyNif": "506362299",
-        "otherPartyName": "Instituto Português de Oncologia do Porto Francisco Gentil, E. P. E.",
+        "otherPartyName": "Instituto Português de Oncologia do Porto Francisco Gentil, EPE",
         "object": "PC 1070/22 - TRATAMENTO PERCUTANEO DE MALFORMAÇÕES"
       },
       {
@@ -735,7 +754,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 1280.83,
         "otherPartyNif": "506362299",
-        "otherPartyName": "IPO Porto FG, EPE",
+        "otherPartyName": "Instituto Português de Oncologia do Porto Francisco Gentil, EPE",
         "object": "2022010009 - CIRURGIA SIGIC"
       },
       {
@@ -744,7 +763,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 1247.15,
         "otherPartyNif": "506362299",
-        "otherPartyName": "Instituto Português de Oncologia do Porto Francisco Gentil, E. P. E.",
+        "otherPartyName": "Instituto Português de Oncologia do Porto Francisco Gentil, EPE",
         "object": "SIGIC d- 85445458 lic- 254800 gdh- 482"
       },
       {
@@ -753,7 +772,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 1223.3,
         "otherPartyNif": "506362299",
-        "otherPartyName": "Instituto Português de Oncologia do Porto Francisco Gentil, E. P. E.",
+        "otherPartyName": "Instituto Português de Oncologia do Porto Francisco Gentil, EPE",
         "object": "PCD2021110080 - CIRURGIAS SIGIC D"
       },
       {
@@ -762,7 +781,7 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 1101.26,
         "otherPartyNif": "508142156",
-        "otherPartyName": "Unidade Local de Saúde de Gaia/Espinho, EPE",
+        "otherPartyName": "Unidade Local de Saúde de Gaia\\/Espinho, EPE",
         "object": "8255925-Regularização de SIGIC's"
       },
       {
@@ -771,7 +790,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 1026.5,
         "otherPartyNif": "600010180",
-        "otherPartyName": "Estado-Maior-General das Forças Armadas (EMGFA)",
+        "otherPartyName": "ESTADO-MAIOR-GENERAL DAS FORÇAS ARMADAS",
         "object": "2022000133 - SERVIÇOS DE SAUDE DIVERSOS"
       },
       {
@@ -780,7 +799,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 935,
         "otherPartyNif": "506362299",
-        "otherPartyName": "Instituto Português de Oncologia do Porto Francisco Gentil, E. P. E.",
+        "otherPartyName": "Instituto Português de Oncologia do Porto Francisco Gentil, EPE",
         "object": "0033/21 - ANGIOPLASTIA DE ACESSO VASCULAR PARA DIALISE"
       },
       {
@@ -789,7 +808,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 935,
         "otherPartyNif": "506362299",
-        "otherPartyName": "Instituto Português de Oncologia do Porto Francisco Gentil, E. P. E.",
+        "otherPartyName": "Instituto Português de Oncologia do Porto Francisco Gentil, EPE",
         "object": "0265/21 - PONTE ARTERIO VENOSA"
       },
       {
@@ -798,7 +817,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 935,
         "otherPartyNif": "506362299",
-        "otherPartyName": "Instituto Português de Oncologia do Porto Francisco Gentil, E. P. E.",
+        "otherPartyName": "Instituto Português de Oncologia do Porto Francisco Gentil, EPE",
         "object": "896/21 - CONSTRUÇAO DE FISTULA"
       },
       {
@@ -807,7 +826,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 935,
         "otherPartyNif": "506362299",
-        "otherPartyName": "Instituto Português de Oncologia do Porto Francisco Gentil, E. P. E.",
+        "otherPartyName": "Instituto Português de Oncologia do Porto Francisco Gentil, EPE",
         "object": "1481/21 - IDEM, COM SACRIFICIO DO ACESSO VASCULAR"
       },
       {
@@ -816,7 +835,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 935,
         "otherPartyNif": "506362299",
-        "otherPartyName": "Instituto Português de Oncologia do Porto Francisco Gentil, E. P. E.",
+        "otherPartyName": "Instituto Português de Oncologia do Porto Francisco Gentil, EPE",
         "object": "PC 0916/22 - ANGIOPLASTIA DE ACESSO VASCULAR"
       },
       {
@@ -825,7 +844,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 919.55,
         "otherPartyNif": "506362299",
-        "otherPartyName": "Instituto Português de Oncologia do Porto Francisco Gentil, E. P. E.",
+        "otherPartyName": "Instituto Português de Oncologia do Porto Francisco Gentil, EPE",
         "object": "SIGIC d- 107412951 lic- 252507 gdh- 73"
       },
       {
@@ -834,7 +853,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 912,
         "otherPartyNif": "501510150",
-        "otherPartyName": "Hospital Dr. Francisco Zagalo",
+        "otherPartyName": "Hospital Dr. Francisco Zagalo - Ovar",
         "object": "EXAMES DE PNEUMOLOGIA"
       },
       {
@@ -843,7 +862,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 833.98,
         "otherPartyNif": "501510150",
-        "otherPartyName": "Hospital Dr. Francisco Zagalo",
+        "otherPartyName": "Hospital Dr. Francisco Zagalo - Ovar",
         "object": "Aquisição Exames/MCDT"
       },
       {
@@ -852,7 +871,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 580,
         "otherPartyNif": "506362299",
-        "otherPartyName": "Instituto Português de Oncologia do Porto Francisco Gentil, E. P. E.",
+        "otherPartyName": "Instituto Português de Oncologia do Porto Francisco Gentil, EPE",
         "object": "Laser Yag"
       },
       {
@@ -861,7 +880,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 574,
         "otherPartyNif": "501510150",
-        "otherPartyName": "Hospital Dr. Francisco Zagalo",
+        "otherPartyName": "Hospital Dr. Francisco Zagalo - Ovar",
         "object": "AD49048914-EXAMES DE OTORRINOLARINGOLOGIA"
       },
       {
@@ -870,7 +889,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 539,
         "otherPartyNif": "506362299",
-        "otherPartyName": "Instituto Português de Oncologia do Porto Francisco Gentil, E. P. E.",
+        "otherPartyName": "Instituto Português de Oncologia do Porto Francisco Gentil, EPE",
         "object": "MCDT FISTULA ARTERIO VENOSA"
       },
       {
@@ -879,7 +898,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 539,
         "otherPartyNif": "506362299",
-        "otherPartyName": "Instituto Português de Oncologia do Porto Francisco Gentil, E. P. E.",
+        "otherPartyName": "Instituto Português de Oncologia do Porto Francisco Gentil, EPE",
         "object": "PC0642/21 - TRATAMENTOS NO EXTERIOR"
       },
       {
@@ -888,7 +907,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 539,
         "otherPartyNif": "506362299",
-        "otherPartyName": "Instituto Português de Oncologia do Porto Francisco Gentil, E. P. E.",
+        "otherPartyName": "Instituto Português de Oncologia do Porto Francisco Gentil, EPE",
         "object": "PC0569/21 - TRATAMENTOS NO EXTERIOR"
       },
       {
@@ -897,7 +916,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 539,
         "otherPartyNif": "506362299",
-        "otherPartyName": "Instituto Português de Oncologia do Porto Francisco Gentil, E. P. E.",
+        "otherPartyName": "Instituto Português de Oncologia do Porto Francisco Gentil, EPE",
         "object": "3955/20 -CIRURGIA"
       },
       {
@@ -906,7 +925,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 539,
         "otherPartyNif": "506362299",
-        "otherPartyName": "Instituto Português de Oncologia do Porto Francisco Gentil, E. P. E.",
+        "otherPartyName": "Instituto Português de Oncologia do Porto Francisco Gentil, EPE",
         "object": "880/21 - CONSTRUÇAO DE FISTULA"
       },
       {
@@ -915,7 +934,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 539,
         "otherPartyNif": "506362299",
-        "otherPartyName": "Instituto Português de Oncologia do Porto Francisco Gentil, E. P. E.",
+        "otherPartyName": "Instituto Português de Oncologia do Porto Francisco Gentil, EPE",
         "object": "000246/21 - FISTULA ARTERIO VENOSA"
       },
       {
@@ -924,7 +943,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 539,
         "otherPartyNif": "506362299",
-        "otherPartyName": "Instituto Português de Oncologia do Porto Francisco Gentil, E. P. E.",
+        "otherPartyName": "Instituto Português de Oncologia do Porto Francisco Gentil, EPE",
         "object": "785/21 - FISTULA ARTERIO VENOSA"
       },
       {
@@ -933,7 +952,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 539,
         "otherPartyNif": "506362299",
-        "otherPartyName": "Instituto Português de Oncologia do Porto Francisco Gentil, E. P. E.",
+        "otherPartyName": "Instituto Português de Oncologia do Porto Francisco Gentil, EPE",
         "object": "000627/21 - CONSTRUÇAO DE FISTULA ARTERIOVENOSAS P/ HEMODIALISE"
       },
       {
@@ -942,7 +961,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 539,
         "otherPartyNif": "506362299",
-        "otherPartyName": "Instituto Português de Oncologia do Porto Francisco Gentil, E. P. E.",
+        "otherPartyName": "Instituto Português de Oncologia do Porto Francisco Gentil, EPE",
         "object": "955/21 - CONSTRUÇAO DE FISTULA"
       },
       {
@@ -951,7 +970,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 539,
         "otherPartyNif": "506362299",
-        "otherPartyName": "Instituto Português de Oncologia do Porto Francisco Gentil, E. P. E.",
+        "otherPartyName": "Instituto Português de Oncologia do Porto Francisco Gentil, EPE",
         "object": "000586/21 - CONSTRUÇAO DE FISTULA"
       },
       {
@@ -960,7 +979,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 539,
         "otherPartyNif": "506362299",
-        "otherPartyName": "Instituto Português de Oncologia do Porto Francisco Gentil, E. P. E.",
+        "otherPartyName": "Instituto Português de Oncologia do Porto Francisco Gentil, EPE",
         "object": "000705/21 - CONSTRUÇAO DE FISTULA"
       },
       {
@@ -969,7 +988,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 539,
         "otherPartyNif": "506362299",
-        "otherPartyName": "Instituto Português de Oncologia do Porto Francisco Gentil, E. P. E.",
+        "otherPartyName": "Instituto Português de Oncologia do Porto Francisco Gentil, EPE",
         "object": "000578/21 - CONSTRUÇAO DE FISTULA"
       },
       {
@@ -978,7 +997,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 539,
         "otherPartyNif": "506362299",
-        "otherPartyName": "Instituto Português de Oncologia do Porto Francisco Gentil, E. P. E.",
+        "otherPartyName": "Instituto Português de Oncologia do Porto Francisco Gentil, EPE",
         "object": "1265/21 - CONSTRUÇAO DE FISTULA"
       },
       {
@@ -987,7 +1006,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 539,
         "otherPartyNif": "506362299",
-        "otherPartyName": "Instituto Português de Oncologia do Porto Francisco Gentil, E. P. E.",
+        "otherPartyName": "Instituto Português de Oncologia do Porto Francisco Gentil, EPE",
         "object": "1434/21 - CONSTRUÇAO DE FISTULA"
       },
       {
@@ -996,7 +1015,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 539,
         "otherPartyNif": "506362299",
-        "otherPartyName": "Instituto Português de Oncologia do Porto Francisco Gentil, E. P. E.",
+        "otherPartyName": "Instituto Português de Oncologia do Porto Francisco Gentil, EPE",
         "object": "1505/21 - FISTULA AV DE HEMODIALISE"
       },
       {
@@ -1005,7 +1024,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 539,
         "otherPartyNif": "506362299",
-        "otherPartyName": "Instituto Português de Oncologia do Porto Francisco Gentil, E. P. E.",
+        "otherPartyName": "Instituto Português de Oncologia do Porto Francisco Gentil, EPE",
         "object": "1527/21 - CIRURGIA - FISTULA ARTERIOCENOSA NO COTOVELO"
       },
       {
@@ -1014,7 +1033,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 539,
         "otherPartyNif": "506362299",
-        "otherPartyName": "Instituto Português de Oncologia do Porto Francisco Gentil, E. P. E.",
+        "otherPartyName": "Instituto Português de Oncologia do Porto Francisco Gentil, EPE",
         "object": "1621/21 - CIRURGIA - FISTULA ARTERIOCENOSA NO COTOVELO"
       },
       {
@@ -1023,7 +1042,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 539,
         "otherPartyNif": "506362299",
-        "otherPartyName": "Instituto Português de Oncologia do Porto Francisco Gentil, E. P. E.",
+        "otherPartyName": "Instituto Português de Oncologia do Porto Francisco Gentil, EPE",
         "object": "1656/21 - CIRURGIA - FISTULA ARTERIOCENOSA NO COTOVELO"
       },
       {
@@ -1032,7 +1051,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 539,
         "otherPartyNif": "506362299",
-        "otherPartyName": "Instituto Português de Oncologia do Porto Francisco Gentil, E. P. E.",
+        "otherPartyName": "Instituto Português de Oncologia do Porto Francisco Gentil, EPE",
         "object": "512/22 - OUTROS PROCEDIMENTOS, EFETUADOS FORA DA INSTITUIÇÃO"
       },
       {
@@ -1041,7 +1060,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 413,
         "otherPartyNif": "506362299",
-        "otherPartyName": "IPO Porto FG, EPE",
+        "otherPartyName": "Instituto Português de Oncologia do Porto Francisco Gentil, EPE",
         "object": "71230824 - Imunocito(histo)química, cada anticorpo."
       },
       {
@@ -1050,7 +1069,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 400,
         "otherPartyNif": "506362299",
-        "otherPartyName": "Instituto Português de Oncologia do Porto Francisco Gentil, E. P. E.",
+        "otherPartyName": "Instituto Português de Oncologia do Porto Francisco Gentil, EPE",
         "object": "Capsulotomia"
       },
       {
@@ -1059,7 +1078,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 400,
         "otherPartyNif": "506362299",
-        "otherPartyName": "Instituto Português de Oncologia do Porto Francisco Gentil, E. P. E.",
+        "otherPartyName": "Instituto Português de Oncologia do Porto Francisco Gentil, EPE",
         "object": "Laser Yag"
       },
       {
@@ -1086,7 +1105,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 320,
         "otherPartyNif": "506362299",
-        "otherPartyName": "Instituto Português de Oncologia do Porto Francisco Gentil, E. P. E.",
+        "otherPartyName": "Instituto Português de Oncologia do Porto Francisco Gentil, EPE",
         "object": "Laser Yag"
       },
       {
@@ -1095,26 +1114,8 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 320,
         "otherPartyNif": "506362299",
-        "otherPartyName": "Instituto Português de Oncologia do Porto Francisco Gentil, E. P. E.",
-        "object": "Laser Yag"
-      },
-      {
-        "id": 11978372,
-        "date": "2024-02-28",
-        "procedureType": "Ajuste Direto Regime Geral",
-        "valueEUR": 320,
-        "otherPartyNif": "506362299",
         "otherPartyName": "Instituto Português de Oncologia do Porto Francisco Gentil, EPE",
-        "object": "70314324 - Laser Árgon ou monocromático (por sessão) (unilateral)."
-      },
-      {
-        "id": 2111250,
-        "date": "2016-03-22",
-        "procedureType": "Ajuste Direto Regime Geral",
-        "valueEUR": 172.5,
-        "otherPartyNif": "501510150",
-        "otherPartyName": "Hospital Dr. Francisco Zagalo",
-        "object": "Aquisição Exames/MCDT"
+        "object": "Laser Yag"
       }
     ],
     "buyerTop": [],
@@ -1126,7 +1127,7 @@
         "valueEUR": 723519.75,
         "discountPct": 0.0472,
         "otherPartyNif": "508318262",
-        "otherPartyName": "Centro Hospitalar do Tâmega e Sousa, E. P. E.",
+        "otherPartyName": "Unidade Local de Saúde Tâmega e Sousa, E.P.E.",
         "object": "Contratação de MCDT's para a área de Ressonância Magnética (Dr. Campos Costa)"
       },
       {
@@ -1135,8 +1136,17 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 539600,
         "otherPartyNif": "515545180",
-        "otherPartyName": "Unidade Local de Saúde de Braga, E. P. E.",
+        "otherPartyName": "Unidade Local Saúde de Braga, E.P.E.",
         "object": "Aquisição de serviços médicos para a realização de cirurgias de vitrectomia via pars Plana com anestesia Geral ou bloqueio em regime ambulat"
+      },
+      {
+        "id": 15364120,
+        "date": "2026-07-22",
+        "procedureType": "Contratação excluída II",
+        "valueEUR": 188709.09,
+        "otherPartyNif": "508142156",
+        "otherPartyName": "Unidade Local de Saúde de Gaia\\/Espinho, EPE",
+        "object": "Pedido de autorização para a regularização de despesa realizada com SIGIC"
       },
       {
         "id": 11848151,
@@ -1144,7 +1154,7 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 104121.17,
         "otherPartyNif": "508142156",
-        "otherPartyName": "Unidade Local de Saúde de Gaia/Espinho, E. P. E.",
+        "otherPartyName": "Unidade Local de Saúde de Gaia\\/Espinho, EPE",
         "object": "Regularização de SIGIC's"
       },
       {
@@ -1154,7 +1164,7 @@
         "valueEUR": 100000,
         "valueAmendedEUR": 117000,
         "otherPartyNif": "506362299",
-        "otherPartyName": "Instituto Português de Oncologia do Porto Francisco Gentil, E. P. E.",
+        "otherPartyName": "Instituto Português de Oncologia do Porto Francisco Gentil, EPE",
         "object": "Prestação de Serviços de Imagiologia Mamária para o IPO Porto"
       },
       {
@@ -1164,8 +1174,26 @@
         "valueEUR": 95000,
         "valueAmendedEUR": 112000,
         "otherPartyNif": "506362299",
-        "otherPartyName": "Instituto Português de Oncologia do Porto Francisco Gentil, E. P. E.",
+        "otherPartyName": "Instituto Português de Oncologia do Porto Francisco Gentil, EPE",
         "object": "Prestação de Serviços de Imagiologia Mamária para o IPO Porto"
+      },
+      {
+        "id": 15367041,
+        "date": "2026-07-22",
+        "procedureType": "Contratação excluída II",
+        "valueEUR": 72483.16,
+        "otherPartyNif": "508142156",
+        "otherPartyName": "Unidade Local de Saúde de Gaia\\/Espinho, EPE",
+        "object": "Pedido de autorização para a regularização de despesa realizada com SIGIC"
+      },
+      {
+        "id": 15367147,
+        "date": "2026-07-22",
+        "procedureType": "Contratação excluída II",
+        "valueEUR": 63403.75,
+        "otherPartyNif": "508142156",
+        "otherPartyName": "Unidade Local de Saúde de Gaia\\/Espinho, EPE",
+        "object": "Pedido de autorização para a regularização de despesa realizada com SIGIC"
       },
       {
         "id": 11668911,
@@ -1173,7 +1201,43 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 59817.82,
         "otherPartyNif": "508142156",
-        "otherPartyName": "Unidade Local de Saúde de Gaia/Espinho, E. P. E.",
+        "otherPartyName": "Unidade Local de Saúde de Gaia\\/Espinho, EPE",
+        "object": "Regularização SIGIC"
+      },
+      {
+        "id": 15367599,
+        "date": "2026-07-22",
+        "procedureType": "Contratação excluída II",
+        "valueEUR": 57637.16,
+        "otherPartyNif": "508142156",
+        "otherPartyName": "Unidade Local de Saúde de Gaia\\/Espinho, EPE",
+        "object": "Pedido de autorização para a regularização de despesa realizada com SIGIC"
+      },
+      {
+        "id": 15364012,
+        "date": "2026-07-22",
+        "procedureType": "Contratação excluída II",
+        "valueEUR": 49492.56,
+        "otherPartyNif": "508142156",
+        "otherPartyName": "Unidade Local de Saúde de Gaia\\/Espinho, EPE",
+        "object": "Pedido de autorização para a regularização de despesa realizada com SIGIC"
+      },
+      {
+        "id": 15589124,
+        "date": "2026-09-03",
+        "procedureType": "Contratação excluída II",
+        "valueEUR": 48613.96,
+        "otherPartyNif": "508142156",
+        "otherPartyName": "Unidade Local de Saúde de Gaia\\/Espinho, EPE",
+        "object": "Regularização SIGIC"
+      },
+      {
+        "id": 15589104,
+        "date": "2026-09-03",
+        "procedureType": "Contratação excluída II",
+        "valueEUR": 40469.01,
+        "otherPartyNif": "508142156",
+        "otherPartyName": "Unidade Local de Saúde de Gaia\\/Espinho, EPE",
         "object": "Regularização SIGIC"
       },
       {
@@ -1182,7 +1246,7 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 37685.67,
         "otherPartyNif": "508142156",
-        "otherPartyName": "Unidade Local de Saúde de Gaia/Espinho, EPE",
+        "otherPartyName": "Unidade Local de Saúde de Gaia\\/Espinho, EPE",
         "object": "8147925-\tRegularização de SIGIC's"
       },
       {
@@ -1191,8 +1255,17 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 30364.84,
         "otherPartyNif": "508142156",
-        "otherPartyName": "Unidade Local de Saúde de Gaia/Espinho, EPE",
+        "otherPartyName": "Unidade Local de Saúde de Gaia\\/Espinho, EPE",
         "object": "Regularização de despesas no âmbito do SIGIC"
+      },
+      {
+        "id": 15589389,
+        "date": "2026-09-03",
+        "procedureType": "Contratação excluída II",
+        "valueEUR": 28823.02,
+        "otherPartyNif": "508142156",
+        "otherPartyName": "Unidade Local de Saúde de Gaia\\/Espinho, EPE",
+        "object": "Regularização SIGIC"
       },
       {
         "id": 11668907,
@@ -1200,7 +1273,7 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 25938.77,
         "otherPartyNif": "508142156",
-        "otherPartyName": "Unidade Local de Saúde de Gaia/Espinho, E. P. E.",
+        "otherPartyName": "Unidade Local de Saúde de Gaia\\/Espinho, EPE",
         "object": "Regularização SIGIC"
       },
       {
@@ -1209,8 +1282,17 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 25007.9,
         "otherPartyNif": "508142156",
-        "otherPartyName": "Unidade Local de Saúde de Gaia/Espinho, EPE",
+        "otherPartyName": "Unidade Local de Saúde de Gaia\\/Espinho, EPE",
         "object": "Regularização SIGIC"
+      },
+      {
+        "id": 15367165,
+        "date": "2026-07-22",
+        "procedureType": "Contratação excluída II",
+        "valueEUR": 24163.6,
+        "otherPartyNif": "508142156",
+        "otherPartyName": "Unidade Local de Saúde de Gaia\\/Espinho, EPE",
+        "object": "Pedido de autorização para a regularização de despesa realizada com SIGIC"
       },
       {
         "id": 11577427,
@@ -1218,8 +1300,17 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 23601.49,
         "otherPartyNif": "508142156",
-        "otherPartyName": "Unidade Local de Saúde de Gaia/Espinho, E. P. E.",
+        "otherPartyName": "Unidade Local de Saúde de Gaia\\/Espinho, EPE",
         "object": "SIGIC’s"
+      },
+      {
+        "id": 15363732,
+        "date": "2026-07-22",
+        "procedureType": "Contratação excluída II",
+        "valueEUR": 21806.04,
+        "otherPartyNif": "508142156",
+        "otherPartyName": "Unidade Local de Saúde de Gaia\\/Espinho, EPE",
+        "object": "Pedido de autorização para a regularização de despesa realizada com SIGIC"
       },
       {
         "id": 11802793,
@@ -1227,7 +1318,7 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 19318.82,
         "otherPartyNif": "508142156",
-        "otherPartyName": "Unidade Local de Saúde de Gaia/Espinho, E. P. E.",
+        "otherPartyName": "Unidade Local de Saúde de Gaia\\/Espinho, EPE",
         "object": "Regularização de SIGIC's"
       },
       {
@@ -1236,7 +1327,7 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 18862.14,
         "otherPartyNif": "508142156",
-        "otherPartyName": "Unidade Local de Saúde de Gaia/Espinho, EPE",
+        "otherPartyName": "Unidade Local de Saúde de Gaia\\/Espinho, EPE",
         "object": "Regularização de despesas no âmbito do SIGIC"
       },
       {
@@ -1245,120 +1336,30 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 17801.88,
         "otherPartyNif": "508142156",
-        "otherPartyName": "Unidade Local de Saúde de Gaia/Espinho, E. P. E.",
+        "otherPartyName": "Unidade Local de Saúde de Gaia\\/Espinho, EPE",
         "object": "SIGIC’s"
       },
       {
-        "id": 11701379,
-        "date": "2025-01-30",
+        "id": 15363847,
+        "date": "2026-07-22",
         "procedureType": "Contratação excluída II",
-        "valueEUR": 15150.45,
+        "valueEUR": 17477.27,
         "otherPartyNif": "508142156",
-        "otherPartyName": "Unidade Local de Saúde de Gaia/Espinho, E. P. E.",
-        "object": "Realização de Cirurgias - SIGIC´S"
-      },
-      {
-        "id": 11848207,
-        "date": "2024-11-20",
-        "procedureType": "Contratação excluída II",
-        "valueEUR": 14009.02,
-        "otherPartyNif": "508142156",
-        "otherPartyName": "Unidade Local de Saúde de Gaia/Espinho, E. P. E.",
-        "object": "Regularização de SIGIC's"
-      },
-      {
-        "id": 15256502,
-        "date": "2026-03-24",
-        "procedureType": "Contratação excluída II",
-        "valueEUR": 13094.37,
-        "otherPartyNif": "508142156",
-        "otherPartyName": "Unidade Local de Saúde de Gaia/Espinho, EPE",
-        "object": "8285025-\tRegularização de SIGIC's"
-      },
-      {
-        "id": 11577509,
-        "date": "2025-04-22",
-        "procedureType": "Contratação excluída II",
-        "valueEUR": 12678.66,
-        "otherPartyNif": "508142156",
-        "otherPartyName": "Unidade Local de Saúde de Gaia/Espinho, E. P. E.",
-        "object": "SIGIC’s"
-      },
-      {
-        "id": 11848668,
-        "date": "2024-11-20",
-        "procedureType": "Contratação excluída II",
-        "valueEUR": 10819.93,
-        "otherPartyNif": "508142156",
-        "otherPartyName": "Unidade Local de Saúde de Gaia/Espinho, E. P. E.",
-        "object": "Regularização de SIGIC's"
-      },
-      {
-        "id": 15306085,
-        "date": "2026-03-28",
-        "procedureType": "Contratação excluída II",
-        "valueEUR": 10779.98,
-        "otherPartyNif": "508142156",
-        "otherPartyName": "Unidade Local de Saúde de Gaia/Espinho, EPE",
-        "object": "Regularização de despesas no âmbito do SIGIC"
-      },
-      {
-        "id": 15306108,
-        "date": "2026-03-28",
-        "procedureType": "Contratação excluída II",
-        "valueEUR": 10174.73,
-        "otherPartyNif": "508142156",
-        "otherPartyName": "Unidade Local de Saúde de Gaia/Espinho, EPE",
-        "object": "Regularização de despesas no âmbito do SIGIC"
-      },
-      {
-        "id": 15257309,
-        "date": "2025-01-28",
-        "procedureType": "Contratação excluída II",
-        "valueEUR": 9665.06,
-        "otherPartyNif": "508142156",
-        "otherPartyName": "Unidade Local de Saúde de Gaia/Espinho, EPE",
-        "object": "8147925-\tRegularização de SIGIC's"
-      },
-      {
-        "id": 15306390,
-        "date": "2026-03-28",
-        "procedureType": "Contratação excluída II",
-        "valueEUR": 9654.03,
-        "otherPartyNif": "508142156",
-        "otherPartyName": "Unidade Local de Saúde de Gaia/Espinho, EPE",
-        "object": "Regularização de despesas no âmbito do SIGIC"
-      },
-      {
-        "id": 11819600,
-        "date": "2025-02-19",
-        "procedureType": "Contratação excluída II",
-        "valueEUR": 9268.92,
-        "otherPartyNif": "508142156",
-        "otherPartyName": "Unidade Local de Saúde de Gaia/Espinho, E. P. E.",
-        "object": "Regularização de SIGIC's"
-      },
-      {
-        "id": 11802725,
-        "date": "2025-01-09",
-        "procedureType": "Contratação excluída II",
-        "valueEUR": 9218.04,
-        "otherPartyNif": "508142156",
-        "otherPartyName": "Unidade Local de Saúde de Gaia/Espinho, E. P. E.",
-        "object": "Regularização de SIGIC's"
+        "otherPartyName": "Unidade Local de Saúde de Gaia\\/Espinho, EPE",
+        "object": "Pedido de autorização para a regularização de despesa realizada com SIGIC"
       }
     ],
     "supplierNotShown": {
-      "count": 430,
-      "valueEUR": 25406.91
+      "count": 432,
+      "valueEUR": 25899.41
     },
     "buyerNotShown": {
       "count": 0,
       "valueEUR": 0
     },
     "amendments": {
-      "amendedContractCount": 1,
-      "amendmentDeltaEUR": 17000
+      "amendedContractCount": 2,
+      "amendmentDeltaEUR": 47000
     },
     "discounts": {
       "withAnuncioCount": 0,
@@ -1368,44 +1369,44 @@
     "distinctSuppliers": 0,
     "topBuyers": [
       {
+        "nif": "508142156",
+        "name": "Unidade Local de Saúde de Gaia\\/Espinho, EPE",
+        "count": 15,
+        "valueEUR": 306304.64
+      },
+      {
         "nif": "506362299",
-        "name": "Instituto Português de Oncologia do Porto Francisco Gentil, E. P. E.",
+        "name": "Instituto Português de Oncologia do Porto Francisco Gentil, EPE",
         "count": 483,
         "valueEUR": 274342.88
       },
       {
         "nif": "509932584",
-        "name": "Unidade Local de Saúde do Nordeste, E. P. E.",
+        "name": "Unidade Local de Saúde do Nordeste, EPE",
         "count": 3,
         "valueEUR": 180000
       },
       {
         "nif": "501510150",
-        "name": "HOSPITAL DR FRANCISCO ZAGALO",
+        "name": "Hospital Dr. Francisco Zagalo - Ovar",
         "count": 27,
         "valueEUR": 169504.21
       },
       {
-        "nif": "508142156",
-        "name": "Unidade Local de Saúde de Gaia/Espinho, E. P. E.",
-        "count": 13,
-        "valueEUR": 168188.56
-      },
-      {
         "nif": "508318262",
-        "name": "Centro Hospitalar do Tâmega e Sousa, E.P.E.",
+        "name": "Unidade Local de Saúde Tâmega e Sousa, E.P.E.",
         "count": 2,
         "valueEUR": 52847.4
       },
       {
         "nif": "501413197",
-        "name": "Universidade do Porto",
+        "name": "Universidade do Porto - Escola Superior de Enfermagem (ESEP)",
         "count": 1,
         "valueEUR": 13832
       },
       {
         "nif": "600010180",
-        "name": "Estado-Maior-General das Forças Armadas (EMGFA)",
+        "name": "ESTADO-MAIOR-GENERAL DAS FORÇAS ARMADAS",
         "count": 1,
         "valueEUR": 1026.5
       }

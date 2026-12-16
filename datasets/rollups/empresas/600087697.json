@@ -1,21 +1,21 @@
 {
   "schemaVersion": 1,
   "nif": "600087697",
-  "canonicalName": "Gabinete do SE da Modernização e Digitalização",
+  "canonicalName": "Gabinete do Secretário de Estado para a Digitalização",
   "declaredNames": [
     "Gabinete SEMD no XXIV Governo",
     "XXV Governo de Portugal"
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 2,
+    "totalContracts": 6,
     "supplierCount": 0,
     "supplierTotalEUR": 0,
-    "buyerCount": 2,
-    "buyerTotalEUR": 12532.52
+    "buyerCount": 6,
+    "buyerTotalEUR": 106177.51
   },
   "politicians": [
     {
@@ -70,11 +70,59 @@
           "valueEUR": 6916.56
         },
         "competitorCount": 0
+      },
+      {
+        "year": 2026,
+        "supplier": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "buyer": {
+          "count": 4,
+          "valueEUR": 93644.99
+        },
+        "competitorCount": 0
       }
     ],
     "byProcedureType": {},
     "supplierTop": [],
     "buyerTop": [
+      {
+        "id": 15800800,
+        "date": "2026-10-08",
+        "procedureType": "Consulta Prévia",
+        "valueEUR": 35000,
+        "otherPartyNif": "501061126",
+        "otherPartyName": "TOP ATLANTICO VIAGENS E TURISMO, SA",
+        "object": "Aquisição de Serviço de viagens e alojamento"
+      },
+      {
+        "id": 15383187,
+        "date": "2026-02-09",
+        "procedureType": "Concurso público",
+        "valueEUR": 32800,
+        "otherPartyNif": "500886113",
+        "otherPartyName": "Raso - Viagens e Turismo, S.A.",
+        "object": "CP/1394/2025- Serviço de viagens e alojamento"
+      },
+      {
+        "id": 15427332,
+        "date": "2026-04-15",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 14289.63,
+        "otherPartyNif": "500886113",
+        "otherPartyName": "Raso - Viagens e Turismo, S.A.",
+        "object": "Viagens e alojamento"
+      },
+      {
+        "id": 15637971,
+        "date": "2026-09-08",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 11555.36,
+        "otherPartyNif": "500886113",
+        "otherPartyName": "Raso - Viagens e Turismo, S.A.",
+        "object": "Serviço de viagens, transporte aéreo, ferroviário e rodoviário e alojamento"
+      },
       {
         "id": 12429624,
         "date": "2025-12-12",
@@ -112,20 +160,26 @@
       "meanDiscountPct": null
     },
     "distinctBuyers": 0,
-    "distinctSuppliers": 2,
+    "distinctSuppliers": 3,
     "topBuyers": [],
     "topSuppliers": [
+      {
+        "nif": "500886113",
+        "name": "Raso - Viagens e Turismo, S.A.",
+        "count": 3,
+        "valueEUR": 58644.99
+      },
+      {
+        "nif": "501061126",
+        "name": "Top Atlântico - Viagens & Turismo, S.A.",
+        "count": 2,
+        "valueEUR": 40615.96
+      },
       {
         "nif": "502650230",
         "name": "Valpi Rent, Lda.",
         "count": 1,
         "valueEUR": 6916.56
-      },
-      {
-        "nif": "501061126",
-        "name": "Top Atlântico - Viagens & Turismo, S.A.",
-        "count": 1,
-        "valueEUR": 5615.96
       }
     ]
   }

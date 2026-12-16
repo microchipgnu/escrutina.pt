@@ -7,12 +7,12 @@
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 2,
-    "supplierCount": 2,
-    "supplierTotalEUR": 71550,
+    "totalContracts": 3,
+    "supplierCount": 3,
+    "supplierTotalEUR": 103380,
     "buyerCount": 0,
     "buyerTotalEUR": 0
   },
@@ -29,15 +29,15 @@
       ],
       "ongoing": true,
       "exposure": {
-        "contractCount": 2,
-        "totalValueEUR": 71550,
+        "contractCount": 3,
+        "totalValueEUR": 103380,
         "ajusteDiretoCount": 0,
         "ajusteDiretoValueEUR": 0,
         "distinctBuyers": 1,
         "firstYear": 2024,
-        "lastYear": 2025,
-        "duringLinkCount": 2,
-        "duringLinkValueEUR": 71550
+        "lastYear": 2026,
+        "duringLinkCount": 3,
+        "duringLinkValueEUR": 103380
       }
     }
   ],
@@ -66,12 +66,24 @@
           "valueEUR": 0
         },
         "competitorCount": 0
+      },
+      {
+        "year": 2026,
+        "supplier": {
+          "count": 1,
+          "valueEUR": 31830
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
       }
     ],
     "byProcedureType": {
       "Consulta Prévia": {
-        "count": 2,
-        "valueEUR": 71550
+        "count": 3,
+        "valueEUR": 103380
       }
     },
     "supplierTop": [
@@ -83,6 +95,15 @@
         "otherPartyNif": "501216839",
         "otherPartyName": "Município de Ferreira do Zêzere",
         "object": "Prestação de serviços para assegurar as atividades de enriquecimento curricular para os alunos do 1.º CEB. 2024/2025"
+      },
+      {
+        "id": 15716717,
+        "date": "2026-09-14",
+        "procedureType": "Consulta Prévia",
+        "valueEUR": 31830,
+        "otherPartyNif": "501216839",
+        "otherPartyName": "Município de Ferreira do Zêzere",
+        "object": "Prestação de serviços para assegurar as atividades de enriquecimento curricular para os alunos do 1º CEB- 2026/2027"
       },
       {
         "id": 11724590,
@@ -118,8 +139,8 @@
       {
         "nif": "501216839",
         "name": "Município de Ferreira do Zêzere",
-        "count": 2,
-        "valueEUR": 71550
+        "count": 3,
+        "valueEUR": 103380
       }
     ],
     "topSuppliers": []

@@ -7,12 +7,12 @@
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 26,
-    "supplierCount": 26,
-    "supplierTotalEUR": 1978460.36,
+    "totalContracts": 32,
+    "supplierCount": 32,
+    "supplierTotalEUR": 2258836.36,
     "buyerCount": 0,
     "buyerTotalEUR": 0
   },
@@ -29,15 +29,15 @@
       ],
       "ongoing": true,
       "exposure": {
-        "contractCount": 28,
-        "totalValueEUR": 2038800.36,
-        "ajusteDiretoCount": 18,
-        "ajusteDiretoValueEUR": 806214.35,
-        "distinctBuyers": 13,
+        "contractCount": 32,
+        "totalValueEUR": 2258836.36,
+        "ajusteDiretoCount": 20,
+        "ajusteDiretoValueEUR": 900314.35,
+        "distinctBuyers": 15,
         "firstYear": 2015,
         "lastYear": 2026,
-        "duringLinkCount": 15,
-        "duringLinkValueEUR": 1429385.01
+        "duringLinkCount": 19,
+        "duringLinkValueEUR": 1649421.01
       }
     }
   ],
@@ -178,28 +178,28 @@
       {
         "year": 2026,
         "supplier": {
-          "count": 4,
-          "valueEUR": 207791
+          "count": 8,
+          "valueEUR": 427827
         },
         "buyer": {
           "count": 0,
           "valueEUR": 0
         },
-        "competitorCount": 16
+        "competitorCount": 28
       }
     ],
     "byProcedureType": {
       "Ajuste Direto Regime Geral": {
-        "count": 18,
-        "valueEUR": 806214.35
+        "count": 20,
+        "valueEUR": 900314.35
+      },
+      "Consulta Prévia": {
+        "count": 11,
+        "valueEUR": 693522
       },
       "Concurso público": {
         "count": 1,
         "valueEUR": 665000.01
-      },
-      "Consulta Prévia": {
-        "count": 9,
-        "valueEUR": 567586
       }
     },
     "supplierTop": [
@@ -220,7 +220,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 132174,
         "otherPartyNif": "500965099",
-        "otherPartyName": "ORDEM DOS ADVOGADOS",
+        "otherPartyName": "Ordem dos Advogados",
         "object": "AJD417/OA/2019 - Voto Eletrónico para a Eleição dos Órgãos da Ordem dos Advogados e da Caixa de Previdência dos Advogados e Solicitadores"
       },
       {
@@ -229,7 +229,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 74900,
         "otherPartyNif": "501559094",
-        "otherPartyName": "Universidade Nova de Lisboa",
+        "otherPartyName": "Universidade Nova de Lisboa - Reitoria",
         "object": "Aquisição de serviços de análise funcional (business analysis) em regime bolsa de horas"
       },
       {
@@ -242,12 +242,21 @@
         "object": "Aquisição de serviços de desenvolvimento de sistema de avaliação e melhoria contínua dos serviços da Administração Pública Regional"
       },
       {
+        "id": 15481071,
+        "date": "2026-08-11",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 74900,
+        "otherPartyNif": "600087484",
+        "otherPartyName": "Direção Regional das Comunicações e da Transição Digital",
+        "object": "aquisição de serviços de manutenção evolutiva do PS.APR"
+      },
+      {
         "id": 11218664,
         "date": "2025-02-10",
         "procedureType": "Consulta Prévia",
         "valueEUR": 74250,
         "otherPartyNif": "500965099",
-        "otherPartyName": "ORDEM DOS ADVOGADOS",
+        "otherPartyName": "Ordem dos Advogados",
         "object": "CLT30/OA/2025_Implementação de Solução de Inteligência Artificial para Advogados"
       },
       {
@@ -284,8 +293,17 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 71100,
         "otherPartyNif": "500225680",
-        "otherPartyName": "Rádio e Televisão de Portugal, S. A.",
+        "otherPartyName": "Rádio e Televisão de Portugal, SA",
         "object": "Aquisição de Serviços de Consultoria Tecnológica para Desenvolvimento software Gestão (AD 141/16 - PC 45_2578/85323 - 1)"
+      },
+      {
+        "id": 15567102,
+        "date": "2026-08-31",
+        "procedureType": "Consulta Prévia",
+        "valueEUR": 69350,
+        "otherPartyNif": "517839539",
+        "otherPartyName": "Instituto para os Comportamentos Aditivos e as Dependências, IP",
+        "object": "Aquisição de serviços de análise, desenvolvimento e implementação do Projeto Gestão do Planeamento em Saúde (GPS), visando a criação e opera"
       },
       {
         "id": 7722291,
@@ -302,7 +320,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 68000,
         "otherPartyNif": "504289616",
-        "otherPartyName": "Instituto do Cinema e do Audiovisual, I. P.",
+        "otherPartyName": "Instituto do Cinema e do Audiovisual, IP",
         "object": "Prestação de serviços especializados de revisão de processos de\nnegócio do ICA."
       },
       {
@@ -311,7 +329,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 64000,
         "otherPartyNif": "514107405",
-        "otherPartyName": "Startup Portugal - Associação Portuguesa para a Promoção do Empreendedorismo, SPAPPE",
+        "otherPartyName": "Startup Portugal - Associação Portuguesa para a Promoção do Empreendedorismo - SPAPPE",
         "object": "Aquisição de serviços de gestão do projeto de desenvolvimento da Plataforma de Mapeamento do Ecossistema Empreendedor Português"
       },
       {
@@ -320,7 +338,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 62880,
         "otherPartyNif": "504289616",
-        "otherPartyName": "Instituto do Cinema e do Audiovisual, I. P.",
+        "otherPartyName": "Instituto do Cinema e do Audiovisual, IP",
         "object": "Contratação de serviços técnicos para acompanhamento da implementação do sistema informático e-ICA"
       },
       {
@@ -329,7 +347,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 59175,
         "otherPartyNif": "502549254",
-        "otherPartyName": "COMISSÃO DO MERCADO DE VALORES MOBILIARIOS",
+        "otherPartyName": "Comissão do Mercado de Valores Mobiliários",
         "object": "Serviços de assistência técnica, ao portal Balcão Único Eletrónico (BUE), portal de Gestão de Supervisão, portal Institucional e Área do Inv"
       },
       {
@@ -342,12 +360,21 @@
         "object": "Aquisição de migração da aplicação SICC para solução Outsystems"
       },
       {
+        "id": 15459184,
+        "date": "2026-08-04",
+        "procedureType": "Consulta Prévia",
+        "valueEUR": 56586,
+        "otherPartyNif": "501618392",
+        "otherPartyName": "ADENE - Agência para a Energia",
+        "object": "ADENE_CPr_019_2026_DITE Aquisição de Serviços para o Desenvolvimento da Funcionalidade \"Simulador de Autoconsumo Coletivo e Comunidades de E"
+      },
+      {
         "id": 3202412,
         "date": "2017-03-08",
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 55000,
         "otherPartyNif": "500225680",
-        "otherPartyName": "Rádio e Televisão de Portugal, S. A.",
+        "otherPartyName": "Rádio e Televisão de Portugal, SA",
         "object": "Serviços de consultoria tecnológica"
       },
       {
@@ -365,7 +392,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 32636.35,
         "otherPartyNif": "504289616",
-        "otherPartyName": "Instituto do Cinema e do Audiovisual, I. P.",
+        "otherPartyName": "Instituto do Cinema e do Audiovisual, IP",
         "object": "Contratação de serviços para a elaboração do caderno de encargos de consulta ao mercado para implementação de um novo sistema informático de"
       },
       {
@@ -374,7 +401,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 32500,
         "otherPartyNif": "600087093",
-        "otherPartyName": "Direção Regional de Organização, Planeamento e Emprego Público",
+        "otherPartyName": "Direção Regional da organização, Planeamento e Emprego Público",
         "object": "Aquisição de serviços para a evolução funcional, adequação operacional e desenvolvimento de novas capacidades da Plataforma Bolsa de Emprego"
       },
       {
@@ -383,7 +410,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 32000,
         "otherPartyNif": "504289616",
-        "otherPartyName": "Instituto do Cinema e do Audiovisual, I. P.",
+        "otherPartyName": "Instituto do Cinema e do Audiovisual, IP",
         "object": "Prestação de serviços para acompanhamento aos testes e entrada em produção do sistema de Gestão Integrada \"eICA"
       },
       {
@@ -392,7 +419,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 32000,
         "otherPartyNif": "504289616",
-        "otherPartyName": "Instituto do Cinema e do Audiovisual, I. P.",
+        "otherPartyName": "Instituto do Cinema e do Audiovisual, IP",
         "object": "Prestação de serviços (adicionais) de suporte técnico, funcional e de gestão nas atividades de testes e entrada em produção do sistema de Ge"
       },
       {
@@ -400,6 +427,7 @@
         "date": "2026-06-24",
         "procedureType": "Consulta Prévia",
         "valueEUR": 27840,
+        "valueAmendedEUR": 27840,
         "otherPartyNif": "600072525",
         "otherPartyName": "Direção-Geral da Administração da Justiça",
         "object": "Aquisição de serviços de desenvolvimento de plataformas aplicacionais e integração de sistemas de informação na área de recursos humanos, in"
@@ -410,8 +438,17 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 19500,
         "otherPartyNif": "500900469",
-        "otherPartyName": "Serviço de Utilização Comum dos Hospitais",
+        "otherPartyName": "Serviço de Utilização Comum dos Hospitais - SUCH",
         "object": "Aquisição de serviços de auditoria tecnológica a ERP - SINGAP"
+      },
+      {
+        "id": 15458683,
+        "date": "2026-07-27",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 19200,
+        "otherPartyNif": "504289616",
+        "otherPartyName": "Instituto do Cinema e do Audiovisual, IP",
+        "object": "PAQ_20DG2026 – Monitorização de processos de negócio ICA e evolução da solução RPA"
       },
       {
         "id": 12139837,
@@ -428,7 +465,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 15000,
         "otherPartyNif": "600082733",
-        "otherPartyName": "Direcção-Geral das Artes",
+        "otherPartyName": "Direção-Geral das Artes",
         "object": "Serviços de consultadoria para a identificação dos requisitos do novo Sistema de Informação da DGArtes e respetivo caderno de encargos para "
       },
       {
@@ -437,7 +474,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 13200,
         "otherPartyNif": "500225680",
-        "otherPartyName": "Rádio e Televisão de Portugal, S. A.",
+        "otherPartyName": "Rádio e Televisão de Portugal, SA",
         "object": "Serviços de manutenção e suporte à aplicação/software QLik"
       },
       {
@@ -446,7 +483,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 9945,
         "otherPartyNif": "504289616",
-        "otherPartyName": "Instituto do Cinema e do Audiovisual, I. P.",
+        "otherPartyName": "Instituto do Cinema e do Audiovisual, IP",
         "object": "Serviços de consultadoria para análise e avaliação de propostas do concurso para implementação do sistema eICA  - PAQ20DG2017"
       },
       {
@@ -455,7 +492,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 9600,
         "otherPartyNif": "504289616",
-        "otherPartyName": "Instituto do Cinema e do Audiovisual, I. P.",
+        "otherPartyName": "Instituto do Cinema e do Audiovisual, IP",
         "object": "PAQ_20DG2021_Suporte Técnico HAL"
       }
     ],
@@ -479,7 +516,7 @@
         "valueEUR": 1088959.5,
         "discountPct": 0.5964,
         "otherPartyNif": "510928374",
-        "otherPartyName": "Agência para o Desenvolvimento e Coesão, I. P.",
+        "otherPartyName": "Agência para o Desenvolvimento e Coesão, IP",
         "object": "Aquisição de serviços de manutenção preventiva, corretiva e evolutiva de sistemas de informação baseados em tecnologia low-code"
       },
       {
@@ -493,13 +530,23 @@
         "object": "Aquisição de solução para a gestão integrada da doença (GID) para o Pilar 3 - Reforma dos SI disponibilizados aos profissionais de saúde (PR"
       },
       {
+        "id": 16003081,
+        "date": "2026-05-05",
+        "procedureType": "Concurso público",
+        "valueEUR": 1049500,
+        "discountPct": 0.5026,
+        "otherPartyNif": "519078500",
+        "otherPartyName": "Instituto para o Ensino Superior, IP",
+        "object": "Aquisição de Serviços de desenvolvimento e implementação do Sistema Integrado do Estudante do Ensino Superior: Acesso e Sucesso no Ensino Su"
+      },
+      {
         "id": 11191307,
         "date": "2025-01-24",
         "procedureType": "Concurso público",
         "valueEUR": 1021298.25,
         "discountPct": 0.3773,
         "otherPartyNif": "510928374",
-        "otherPartyName": "Agência para o Desenvolvimento e Coesão, I. P.",
+        "otherPartyName": "Agência para o Desenvolvimento e Coesão, IP",
         "object": "Aquisição de serviços de manutenção preventiva, corretiva e evolutiva de sistemas de informação baseados em tecnologias.Net"
       },
       {
@@ -509,7 +556,7 @@
         "valueEUR": 819022.5,
         "discountPct": 0.1,
         "otherPartyNif": "510928374",
-        "otherPartyName": "Agência para o Desenvolvimento e Coesão, I. P.",
+        "otherPartyName": "Agência para o Desenvolvimento e Coesão, IP",
         "object": "Aquisição de serviços de manutenção preventiva, corretiva e evolutiva do Balcão dos Fundos"
       },
       {
@@ -540,7 +587,7 @@
         "valueEUR": 606686.2,
         "discountPct": 0.7751,
         "otherPartyNif": "510928374",
-        "otherPartyName": "Agência para o Desenvolvimento e Coesão, I. P.",
+        "otherPartyName": "Agência para o Desenvolvimento e Coesão, IP",
         "object": "Aquisição de serviços de manutenção preventiva, corretiva e evolutiva de sistemas de informação baseados em tecnologia low-code"
       },
       {
@@ -570,7 +617,7 @@
         "valueEUR": 578838,
         "discountPct": 0.7855,
         "otherPartyNif": "510928374",
-        "otherPartyName": "Agência para o Desenvolvimento e Coesão, I. P.",
+        "otherPartyName": "Agência para o Desenvolvimento e Coesão, IP",
         "object": "Aquisição de serviços de manutenção preventiva, corretiva e evolutiva de sistemas de informação baseados em tecnologia low-code"
       },
       {
@@ -588,6 +635,7 @@
         "date": "2026-04-27",
         "procedureType": "Concurso público",
         "valueEUR": 385600,
+        "valueAmendedEUR": 385600,
         "discountPct": 0.5705,
         "otherPartyNif": "509540716",
         "otherPartyName": "Serviços Partilhados do Ministério da Saúde, EPE",
@@ -610,7 +658,7 @@
         "valueEUR": 306130,
         "discountPct": 0.225,
         "otherPartyNif": "517713233",
-        "otherPartyName": "Comissão de Coordenação e Desenvolvimento Regional do Norte, I. P.",
+        "otherPartyName": "Comissão de Coordenação e Desenvolvimento Regional do Norte, IP",
         "object": "Aquisição de serviços para a realização do estudo técnico-científico na área da qualidade do ar ambiente"
       },
       {
@@ -620,7 +668,7 @@
         "valueEUR": 298900,
         "discountPct": 0.8178,
         "otherPartyNif": "510928374",
-        "otherPartyName": "Agência para o Desenvolvimento e Coesão, I. P.",
+        "otherPartyName": "Agência para o Desenvolvimento e Coesão, IP",
         "object": "Aquisição de serviços de manutenção preventiva, corretiva e evolutiva de sistemas de informação baseados em tecnologias.Net"
       },
       {
@@ -640,8 +688,18 @@
         "valueEUR": 224400.8,
         "discountPct": 0.8632,
         "otherPartyNif": "510928374",
-        "otherPartyName": "Agência para o Desenvolvimento e Coesão, I. P.",
+        "otherPartyName": "Agência para o Desenvolvimento e Coesão, IP",
         "object": "Aquisição de serviços de manutenção preventiva, corretiva e evolutiva de sistemas de informação baseados em tecnologias.Net"
+      },
+      {
+        "id": 15799500,
+        "date": "2026-10-19",
+        "procedureType": "Concurso público",
+        "valueEUR": 203500.08,
+        "discountPct": 0.4347,
+        "otherPartyNif": "503271055",
+        "otherPartyName": "Banco Português de Fomento, SA",
+        "object": "Serviços de licenciamento de software integrado de análise de dados, data governance e business intelligence"
       },
       {
         "id": 11771388,
@@ -651,7 +709,7 @@
         "valueAmendedEUR": 192950,
         "discountPct": 0.646,
         "otherPartyNif": "505305500",
-        "otherPartyName": "Instituto da Segurança Social, I. P.",
+        "otherPartyName": "Instituto da Segurança Social, IP",
         "object": "Aquisição de Serviços de Consultoria para a Reestruturação da Gestão do Relacionamento e Desenvolvimento Organizacional, do Instituto da Seg"
       },
       {
@@ -661,7 +719,7 @@
         "valueEUR": 176053.5,
         "discountPct": 0.6653,
         "otherPartyNif": "502280336",
-        "otherPartyName": "Nerpor Núcleo Empresarial Região Portalegre",
+        "otherPartyName": "Nerpor - Núcleo Empresarial Região Portalegre",
         "object": "CP 01/2019 - Prestação de serviços no âmbito do Projeto Alto Alentejo Inmotion (Lote 2 - Ações de Capacitação, Sensibilização e Seminários)"
       },
       {
@@ -670,7 +728,7 @@
         "procedureType": "Consulta Prévia Simplificada",
         "valueEUR": 175620,
         "otherPartyNif": "501460888",
-        "otherPartyName": "Instituto da Habitação e da Reabilitação Urbana, I. P.",
+        "otherPartyName": "Instituto da Habitação e da Reabilitação Urbana, IP",
         "object": "PC10720210001377 - Reestruturação da plataforma do 1º Direito (Projeto 11720)"
       },
       {
@@ -693,26 +751,6 @@
         "otherPartyNif": "500965099",
         "otherPartyName": "Ordem dos Advogados",
         "object": "CNC434/OA/2022_Plataforma para realização da Eleição dos Órgãos da Ordem dos Advogados e da Caixa de Previdência dos Advogados e Solicitador"
-      },
-      {
-        "id": 15058466,
-        "date": "2026-06-01",
-        "procedureType": "Concurso público",
-        "valueEUR": 117501.33,
-        "discountPct": 0.7093,
-        "otherPartyNif": "509540716",
-        "otherPartyName": "Serviços Partilhados do Ministério da Saúde, EPE",
-        "object": "Serviços para o desenvolvimento de uma solução para formação geral e especializada do internato médico referente ao Sistema Gestão dos Profi"
-      },
-      {
-        "id": 14699278,
-        "date": "2026-04-27",
-        "procedureType": "Concurso público",
-        "valueEUR": 116099.2,
-        "discountPct": 0.6966,
-        "otherPartyNif": "509540716",
-        "otherPartyName": "Serviços Partilhados do Ministério da Saúde, EPE",
-        "object": "Serviços de gestão de projeto e tester, referente ao projeto recursos humanos e vencimentos (RHV) do Pilar 3 Reforma dos SI disponibilizados"
       }
     ],
     "supplierNotShown": {
@@ -724,7 +762,7 @@
       "valueEUR": 0
     },
     "amendments": {
-      "amendedContractCount": 2,
+      "amendedContractCount": 3,
       "amendmentDeltaEUR": 105000
     },
     "discounts": {
@@ -740,30 +778,30 @@
         0
       ]
     },
-    "distinctBuyers": 13,
+    "distinctBuyers": 15,
     "distinctSuppliers": 0,
     "topBuyers": [
       {
         "nif": "600087484",
         "name": "Direção Regional das Comunicações e da Transição Digital",
-        "count": 3,
-        "valueEUR": 813900.01
+        "count": 4,
+        "valueEUR": 888800.01
       },
       {
         "nif": "504289616",
-        "name": "Instituto do Cinema e do Audiovisual, I. P.",
-        "count": 9,
-        "valueEUR": 337296.35
+        "name": "Instituto do Cinema e do Audiovisual, IP",
+        "count": 10,
+        "valueEUR": 356496.35
       },
       {
         "nif": "500965099",
-        "name": "ORDEM DOS ADVOGADOS",
+        "name": "Ordem dos Advogados",
         "count": 3,
         "valueEUR": 275404
       },
       {
         "nif": "500225680",
-        "name": "Rádio e Televisão de Portugal, S. A.",
+        "name": "Rádio e Televisão de Portugal, SA",
         "count": 3,
         "valueEUR": 139300
       },
@@ -775,19 +813,25 @@
       },
       {
         "nif": "501559094",
-        "name": "Universidade Nova de Lisboa",
+        "name": "Universidade Nova de Lisboa - Reitoria",
         "count": 1,
         "valueEUR": 74900
       },
       {
+        "nif": "517839539",
+        "name": "Instituto para os Comportamentos Aditivos e as Dependências, IP",
+        "count": 1,
+        "valueEUR": 69350
+      },
+      {
         "nif": "514107405",
-        "name": "Startup Portugal - Associação Portuguesa para a Promoção do Empreendedorismo, SPAPPE",
+        "name": "Startup Portugal - Associação Portuguesa para a Promoção do Empreendedorismo - SPAPPE",
         "count": 1,
         "valueEUR": 64000
       },
       {
         "nif": "502549254",
-        "name": "COMISSÃO DO MERCADO DE VALORES MOBILIARIOS",
+        "name": "Comissão do Mercado de Valores Mobiliários",
         "count": 1,
         "valueEUR": 59175
       },
@@ -796,12 +840,6 @@
         "name": "Ordem dos Contabilistas Certificados",
         "count": 1,
         "valueEUR": 56990
-      },
-      {
-        "nif": "672002728",
-        "name": "Secretaria Regional das Finanças, Planeamento e Administração Pública",
-        "count": 1,
-        "valueEUR": 49995
       }
     ],
     "topSuppliers": []

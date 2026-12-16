@@ -7,14 +7,14 @@
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 3,
+    "totalContracts": 4,
     "supplierCount": 0,
     "supplierTotalEUR": 0,
-    "buyerCount": 3,
-    "buyerTotalEUR": 212833.35
+    "buyerCount": 4,
+    "buyerTotalEUR": 222872.36
   },
   "politicians": [
     {
@@ -68,6 +68,18 @@
           "valueEUR": 7308.38
         },
         "competitorCount": 0
+      },
+      {
+        "year": 2026,
+        "supplier": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "buyer": {
+          "count": 1,
+          "valueEUR": 10039.01
+        },
+        "competitorCount": 0
       }
     ],
     "byProcedureType": {},
@@ -92,6 +104,15 @@
         "otherPartyNif": "502888539",
         "otherPartyName": "Bricantel - Comércio de Material Elétrico de Bragança, S.A.",
         "object": "Aquisição e Instalação de equipamentos para Parque Infantil na Freguesia de Nossa Senhora da Graça dos Degolados."
+      },
+      {
+        "id": 15541977,
+        "date": "2026-07-24",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 10039.01,
+        "otherPartyNif": "503188247",
+        "otherPartyName": "Tecnidelta - Equipamentos Hoteleiros, Lda.",
+        "object": "AQUISIÇÃO DE MOBILIÁRIO DIVERSO PARA A CASA MORTUÁRIA DE DEGOLADOS, VINIS, CADEIRAS, CORTINAS, BANCOS, POLTRONAS, SOFÁS E ALMOFADAS"
       },
       {
         "id": 10719400,
@@ -119,7 +140,7 @@
       "meanDiscountPct": null
     },
     "distinctBuyers": 0,
-    "distinctSuppliers": 2,
+    "distinctSuppliers": 3,
     "topBuyers": [],
     "topSuppliers": [
       {
@@ -133,6 +154,12 @@
         "name": "Bricantel - Comércio de Material Elétrico de Bragança, S.A.",
         "count": 1,
         "valueEUR": 16098.08
+      },
+      {
+        "nif": "503188247",
+        "name": "Tecnidelta - Equipamentos Hoteleiros, Lda.",
+        "count": 1,
+        "valueEUR": 10039.01
       }
     ]
   }

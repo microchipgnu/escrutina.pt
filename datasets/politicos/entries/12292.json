@@ -1,0 +1,126 @@
+{
+  "schemaVersion": 1,
+  "holderId": 12292,
+  "name": "Maria Antonieta Facha Loureiro",
+  "nif": null,
+  "oppositionKeys": [],
+  "declarations": [
+    {
+      "declarationId": 14717,
+      "natureType": 1,
+      "natureTypeLabel": "Inicial",
+      "year": 2026,
+      "startDate": "2026-07-01T14:40:00.000Z",
+      "endDate": null,
+      "entity": "Agência de Geologia e Energia, I. P.",
+      "board": "Comissão Instaladora",
+      "role": "Vice-Presidente",
+      "deliveryDate": "2026-08-31T21:59:33.830Z"
+    }
+  ],
+  "mostRecentDeclarationId": 14717,
+  "content": [
+    {
+      "declarationId": 14717,
+      "fields": [
+        {
+          "uuid": "b8de313d-cc0d-445d-b211-368794d7a2df",
+          "label": "Exercício de funções em regime de exclusividade",
+          "type": "RadioBtn",
+          "value": "1"
+        },
+        {
+          "uuid": "54854c64-5845-40bb-a536-8c03da55420a",
+          "label": "Sexo",
+          "type": "RadioBtn",
+          "value": "F"
+        },
+        {
+          "uuid": "a5bf96eb-8af0-4c05-bb76-a15f57f8490d",
+          "label": "Naturalidade",
+          "type": "Text",
+          "value": "Portalegre"
+        },
+        {
+          "uuid": "25fa81a1-70d2-4fca-8292-4717ba2e8cdb",
+          "label": "Data nascimento",
+          "type": "DatePicker",
+          "value": "1967-09-29T00:00:00"
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826211",
+          "label": "Estado Civil",
+          "type": "Multiselect",
+          "value": 2
+        },
+        {
+          "uuid": "2b75bfd8-392e-49d7-866f-1353a5e765c3",
+          "label": "Concelho",
+          "type": "Text",
+          "value": "LISBOA"
+        }
+      ],
+      "lists": [
+        {
+          "templateUuid": "112c6561-4a51-4f79-b637-bbd8d2c0c74c",
+          "rowIndex": 1,
+          "cells": {
+            "col17": "747757232",
+            "col18": "25%"
+          }
+        },
+        {
+          "templateUuid": "1a5d2580-aaf3-4874-9e20-68ce10671263",
+          "rowIndex": 4,
+          "cells": {
+            "col11": "747757232",
+            "col12": "25%"
+          }
+        },
+        {
+          "templateUuid": "e498015f-062e-4fcd-93a8-c5f1393f568b",
+          "rowIndex": 0,
+          "cells": {
+            "col12": "747757232",
+            "col13": "25%"
+          }
+        },
+        {
+          "templateUuid": "873b46af-f3a5-4329-9aa0-a04fd1114467",
+          "rowIndex": 0,
+          "cells": {
+            "col11": "747757232",
+            "col12": "25%"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 0,
+          "cells": {
+            "col1": "Diretora Geral",
+            "col2": "Siemens Energy Unipessoal, Lda",
+            "col3": "Emp priv setor da energia de engenharia",
+            "col4": "Amadora",
+            "col5": "1",
+            "col6": "2023-06-01T09:30:00Z",
+            "col7": "2023-06-30T09:30:00Z",
+            "col8": null,
+            "col9": "515673579"
+          }
+        }
+      ],
+      "hiddenByReason": {
+        "0": 393,
+        "1": 113,
+        "4": 10,
+        "5": 1
+      }
+    }
+  ],
+  "provenance": {
+    "sourceId": "entidade_transparencia",
+    "sourceUrl": "https://entidadetransparencia.pt/titularidades/holder-12292/declaracoes",
+    "fetchedAt": "2026-12-16T16:04:11.280Z",
+    "extractorVersion": "ept-declarations@0.2.0"
+  }
+}

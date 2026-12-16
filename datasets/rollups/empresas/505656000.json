@@ -1,20 +1,21 @@
 {
   "schemaVersion": 1,
   "nif": "505656000",
-  "canonicalName": "Município de Rio Maior",
+  "canonicalName": "Municipio de Rio Maior",
   "declaredNames": [
+    "Assembleia Municipal Rio Maior",
     "Câmara Municipal de Rio Maior"
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 2060,
-    "supplierCount": 5,
-    "supplierTotalEUR": 36696.83,
-    "buyerCount": 2055,
-    "buyerTotalEUR": 144148246.17
+    "totalContracts": 2139,
+    "supplierCount": 6,
+    "supplierTotalEUR": 46696.83,
+    "buyerCount": 2133,
+    "buyerTotalEUR": 148164621.08
   },
   "politicians": [
     {
@@ -29,15 +30,15 @@
       ],
       "ongoing": true,
       "exposure": {
-        "contractCount": 5,
-        "totalValueEUR": 36696.83,
+        "contractCount": 6,
+        "totalValueEUR": 46696.83,
         "ajusteDiretoCount": 4,
         "ajusteDiretoValueEUR": 17432.68,
         "distinctBuyers": 2,
         "firstYear": 2013,
-        "lastYear": 2025,
-        "duringLinkCount": 1,
-        "duringLinkValueEUR": 19264.15
+        "lastYear": 2026,
+        "duringLinkCount": 2,
+        "duringLinkValueEUR": 29264.15
       }
     },
     {
@@ -52,15 +53,38 @@
       ],
       "ongoing": true,
       "exposure": {
-        "contractCount": 5,
-        "totalValueEUR": 36696.83,
+        "contractCount": 6,
+        "totalValueEUR": 46696.83,
         "ajusteDiretoCount": 4,
         "ajusteDiretoValueEUR": 17432.68,
         "distinctBuyers": 2,
         "firstYear": 2013,
-        "lastYear": 2025,
-        "duringLinkCount": 5,
-        "duringLinkValueEUR": 36696.83
+        "lastYear": 2026,
+        "duringLinkCount": 6,
+        "duringLinkValueEUR": 46696.83
+      }
+    },
+    {
+      "holderId": 5337,
+      "name": "Isaura Maria Elias Crisóstomo Bernardino Morais",
+      "tier": "B",
+      "kinds": [
+        "activity"
+      ],
+      "roles": [
+        "Presidente"
+      ],
+      "ongoing": true,
+      "exposure": {
+        "contractCount": 6,
+        "totalValueEUR": 46696.83,
+        "ajusteDiretoCount": 4,
+        "ajusteDiretoValueEUR": 17432.68,
+        "distinctBuyers": 2,
+        "firstYear": 2013,
+        "lastYear": 2026,
+        "duringLinkCount": 2,
+        "duringLinkValueEUR": 29264.15
       }
     }
   ],
@@ -205,8 +229,8 @@
           "valueEUR": 0
         },
         "buyer": {
-          "count": 145,
-          "valueEUR": 10435577.1
+          "count": 140,
+          "valueEUR": 9459363.28
         },
         "competitorCount": 0
       },
@@ -237,20 +261,20 @@
       {
         "year": 2026,
         "supplier": {
-          "count": 0,
-          "valueEUR": 0
+          "count": 1,
+          "valueEUR": 10000
         },
         "buyer": {
-          "count": 94,
-          "valueEUR": 13803869.32
+          "count": 156,
+          "valueEUR": 17453516.4
         },
         "competitorCount": 0
       }
     ],
     "byProcedureType": {
       "Contratação excluída II": {
-        "count": 1,
-        "valueEUR": 19264.15
+        "count": 2,
+        "valueEUR": 29264.15
       },
       "Ajuste Direto Regime Geral": {
         "count": 4,
@@ -264,8 +288,17 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 19264.15,
         "otherPartyNif": "501403906",
-        "otherPartyName": "Instituto Politécnico de Santarém",
+        "otherPartyName": "Universidade Politécnica de Santarém",
         "object": "Fornecimento de água - 2025"
+      },
+      {
+        "id": 15495877,
+        "date": "2026-03-16",
+        "procedureType": "Contratação excluída II",
+        "valueEUR": 10000,
+        "otherPartyNif": "501403906",
+        "otherPartyName": "Universidade Politécnica de Santarém",
+        "object": "Consumo de água para o ano de 2026"
       },
       {
         "id": 975357,
@@ -300,7 +333,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 4187.62,
         "otherPartyNif": "503148776",
-        "otherPartyName": "Administração Regional de Saúde de Lisboa e Vale do Tejo, I.P.",
+        "otherPartyName": "Administração Regional de Saúde de Lisboa e Vale do Tejo, I. P.",
         "object": "Fornecimento de Águas para o ano de2013 - ACES Lezíria"
       }
     ],
@@ -311,8 +344,8 @@
         "procedureType": "Concurso limitado por prévia qualificação",
         "valueEUR": 11169122.4,
         "discountPct": 0.1079,
-        "otherPartyNif": "502604751",
-        "otherPartyName": "NOS - Comunicações S.A.",
+        "otherPartyNif": "516104659",
+        "otherPartyName": "BrightCity, S.A.",
         "object": "Empreitada de conceção-construção das ações previstas no Projeto de Investimento nº 76 - Parque empresarial de área de acolhimento empresari"
       },
       {
@@ -322,8 +355,8 @@
         "valueEUR": 9994419.66,
         "valueAmendedEUR": 9994419.66,
         "discountPct": 0.2018,
-        "otherPartyNif": "502604751",
-        "otherPartyName": "NOS Comunicações, S.A.",
+        "otherPartyNif": "516104659",
+        "otherPartyName": "BrightCity, S.A.",
         "object": "Conceção-construção das ações previstas no Projeto de Investimento C07-i01.03 – “Áreas de Acolhimento Empresarial (AAE) - Rio Maior New Gene"
       },
       {
@@ -342,6 +375,8 @@
         "date": "2020-01-07",
         "procedureType": "Ao abrigo de acordo-quadro (art.º 258.º)",
         "valueEUR": 3219512,
+        "otherPartyNif": "980245974",
+        "otherPartyName": "Endesa Energia, S.A. - Sucursal Portugal",
         "object": "Fornecimento de Energia Elétrica"
       },
       {
@@ -377,7 +412,7 @@
         "date": "2025-02-13",
         "procedureType": "Concurso público",
         "valueEUR": 2398000,
-        "valueAmendedEUR": 2444127.54,
+        "valueAmendedEUR": 2594696.39,
         "discountPct": 0,
         "otherPartyNif": "514061979",
         "otherPartyName": "Detalhes Cautelosos, Unipessoal, Lda",
@@ -481,16 +516,6 @@
         "object": "Aquisição de Refeições Escolares (Almoços, Lanches e Pequenos Almoços) - Ano Letivo 2023/2024"
       },
       {
-        "id": 10179836,
-        "date": "2023-08-04",
-        "procedureType": "Ao abrigo de acordo-quadro (art.º 258.º)",
-        "valueEUR": 832808.52,
-        "valueAmendedEUR": 950964.71,
-        "otherPartyNif": "500126623",
-        "otherPartyName": "Gertal - Companhia Geral de Restaurantes e Alimentação, S.A.",
-        "object": "Aquisição de Refeições Escolares (Almoços, Lanches e Pequenos Almoços) - Ano Letivo 2023/2024"
-      },
-      {
         "id": 4834533,
         "date": "2018-07-16",
         "procedureType": "Ao abrigo de acordo-quadro (art.º 258.º)",
@@ -557,6 +582,15 @@
         "object": "Requalificação da Villa Romana"
       },
       {
+        "id": 15949475,
+        "date": "2026-11-12",
+        "procedureType": "Ao abrigo de acordo-quadro (art.º 258.º)",
+        "valueEUR": 665620.59,
+        "otherPartyNif": "500126623",
+        "otherPartyName": "Gertal - Companhia Geral de Restaurantes e Alimentação, S.A.",
+        "object": "Aquisição de Refeições Escolares (Almoços, Lanches e Pequenos Almoços) – Ano letivo 2026/2027 - janeiro a agosto de 2027"
+      },
+      {
         "id": 7475033,
         "date": "2021-01-22",
         "procedureType": "Concurso público",
@@ -580,8 +614,8 @@
         "date": "2016-09-01",
         "procedureType": "Ao abrigo de acordo-quadro (art.º 258.º)",
         "valueEUR": 621961.5,
-        "otherPartyNif": "504215965",
-        "otherPartyName": "Socigeste- Serviços , Indústria e Comercio de Refeições, LDa",
+        "otherPartyNif": "500126623",
+        "otherPartyName": "GERTAL,S.A.",
         "object": "Aquisição de refeições escolares para os anos letivos 2016/2017 e 2017/2018"
       },
       {
@@ -595,12 +629,22 @@
         "object": "Reabilitação das Escolas Básicas Integradas do Concelho"
       },
       {
+        "id": 15770045,
+        "date": "2026-09-24",
+        "procedureType": "Concurso público",
+        "valueEUR": 554515.22,
+        "discountPct": 0.1173,
+        "otherPartyNif": "500940231",
+        "otherPartyName": "Generali Seguros, S.A.",
+        "object": "Aquisição de Apólices de Seguros"
+      },
+      {
         "id": 7864722,
         "date": "2021-09-23",
         "procedureType": "Ao abrigo de acordo-quadro (art.º 258.º)",
         "valueEUR": 554245.42,
-        "otherPartyNif": "504215965",
-        "otherPartyName": "Socigeste- Serviços , Indústria e Comercio de Refeições, LDa",
+        "otherPartyNif": "500126623",
+        "otherPartyName": "Gertal - Companhia Geral de Restaurantes e Alimentação, S.A.",
         "object": "Aquisição de Refeições Escolares (Almoços, Lanches e Pequenos Almoços) - Ano Letivo 2021/2022"
       },
       {
@@ -627,6 +671,7 @@
         "date": "2025-02-13",
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 480114.93,
+        "valueAmendedEUR": 560704.93,
         "otherPartyNif": "500777462",
         "otherPartyName": "Cimalha - Construções da Batalha, S.A.",
         "object": "Construção de Parque de Estacionamento para Pesados na Periferia da Cidade - 1ª Fase"
@@ -689,6 +734,15 @@
         "object": "Requalificação de Vias e Arruamentos em todo o Concelho - 2022"
       },
       {
+        "id": 15515683,
+        "date": "2026-08-11",
+        "procedureType": "Ao abrigo de acordo-quadro (art.º 258.º)",
+        "valueEUR": 387374.37,
+        "otherPartyNif": "500126623",
+        "otherPartyName": "GERTAL – Companhia Geral de Restaurantes e Alimentação, S.A.,",
+        "object": "Aquisição de Refeições Escolares (Almoços, Lanches e Pequenos Almoços) – Ano letivo 2026/2027 – setembro a dezembro de 2026"
+      },
+      {
         "id": 4870183,
         "date": "2018-10-01",
         "procedureType": "Concurso público",
@@ -743,8 +797,8 @@
         "date": "2020-12-18",
         "procedureType": "Ao abrigo de acordo-quadro (art.º 258.º)",
         "valueEUR": 373957.77,
-        "otherPartyNif": "500126623",
-        "otherPartyName": "Gertal - Companhia Geral de Restaurantes e Alimentação, S.A.",
+        "otherPartyNif": "504215965",
+        "otherPartyName": "Socigeste- Serviços , Indústria e Comercio de Refeições, LDa",
         "object": "Aquisição de Refeições Escolares (Almoços, Lanches e Pequenos Almoços) ¿ Ano Letivo 2020/2021"
       },
       {
@@ -766,25 +820,6 @@
         "otherPartyNif": "514184701",
         "otherPartyName": "Pinto Miranda - Engenharia e Construção Unipessoal, Lda",
         "object": "Ampliação da Creches da Chainça e da Creche de Malaqueijo"
-      },
-      {
-        "id": 10509649,
-        "date": "2024-01-10",
-        "procedureType": "Ao abrigo de acordo-quadro (art.º 258.º)",
-        "valueEUR": 362461.75,
-        "otherPartyNif": "980245974",
-        "otherPartyName": "Endesa Energia, S.A. – Sucursal Portugal",
-        "object": "Fornecimento de Energia Elétrica (MT e BTE)"
-      },
-      {
-        "id": 10222162,
-        "date": "2023-08-10",
-        "procedureType": "Concurso público",
-        "valueEUR": 354908.71,
-        "discountPct": 0.0561,
-        "otherPartyNif": "503847933",
-        "otherPartyName": "Topbet-Trabalhos de Obras Publicas e Pavimentos Betuminosos S.A.",
-        "object": "Requalificação de vias e arruamentos em todo o concelho - 2023"
       }
     ],
     "competitorTop": [],
@@ -793,8 +828,8 @@
       "valueEUR": 0
     },
     "buyerNotShown": {
-      "count": 1613,
-      "valueEUR": 51706999.14
+      "count": 1670,
+      "valueEUR": 54323101.2
     },
     "amendments": {
       "amendedContractCount": 0,
@@ -805,17 +840,17 @@
       "meanDiscountPct": null
     },
     "distinctBuyers": 2,
-    "distinctSuppliers": 511,
+    "distinctSuppliers": 526,
     "topBuyers": [
       {
         "nif": "501403906",
-        "name": "Instituto Politécnico de Santarém",
-        "count": 1,
-        "valueEUR": 19264.15
+        "name": "Universidade Politécnica de Santarém",
+        "count": 2,
+        "valueEUR": 29264.15
       },
       {
         "nif": "503148776",
-        "name": "Administração Regional de Saúde de Lisboa e Vale do Tejo, I.P.",
+        "name": "Administração Regional de Saúde de Lisboa e Vale do Tejo, I. P.",
         "count": 4,
         "valueEUR": 17432.68
       }
@@ -848,20 +883,20 @@
       {
         "nif": "500126623",
         "name": "Gertal - Companhia Geral de Restaurantes e Alimentação, S.A",
-        "count": 18,
-        "valueEUR": 7917623.5
+        "count": 19,
+        "valueEUR": 8137809.94
+      },
+      {
+        "nif": "980245974",
+        "name": "Endesa Energia, S.A. - Sucursal Portugal",
+        "count": 9,
+        "valueEUR": 6720509.99
       },
       {
         "nif": "515629847",
         "name": "VOMERA BUILDING SOLUTIONS, UNIPESSOAL LDA",
         "count": 1,
         "valueEUR": 4123929.69
-      },
-      {
-        "nif": "980245974",
-        "name": "Endesa Energia, S.A. – Sucursal Portugal",
-        "count": 7,
-        "valueEUR": 3427222.16
       },
       {
         "nif": "504215965",
@@ -872,8 +907,8 @@
       {
         "nif": "502877472",
         "name": "Ecoambiente - Consultores de Engenharia, Geatão e Prestação de Serviços, SA",
-        "count": 2,
-        "valueEUR": 3052730.92
+        "count": 3,
+        "valueEUR": 3105090.92
       },
       {
         "nif": "514061979",

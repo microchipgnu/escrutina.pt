@@ -8,12 +8,12 @@
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 4,
-    "supplierCount": 4,
-    "supplierTotalEUR": 86249.79,
+    "totalContracts": 5,
+    "supplierCount": 5,
+    "supplierTotalEUR": 104337.13,
     "buyerCount": 0,
     "buyerTotalEUR": 0
   },
@@ -30,13 +30,13 @@
       ],
       "ongoing": false,
       "exposure": {
-        "contractCount": 4,
-        "totalValueEUR": 86249.79,
-        "ajusteDiretoCount": 1,
-        "ajusteDiretoValueEUR": 19997.5,
+        "contractCount": 5,
+        "totalValueEUR": 104337.13,
+        "ajusteDiretoCount": 2,
+        "ajusteDiretoValueEUR": 38084.84,
         "distinctBuyers": 1,
         "firstYear": 2019,
-        "lastYear": 2025,
+        "lastYear": 2026,
         "duringLinkCount": 1,
         "duringLinkValueEUR": 19997.5
       }
@@ -54,13 +54,13 @@
       ],
       "ongoing": false,
       "exposure": {
-        "contractCount": 4,
-        "totalValueEUR": 86249.79,
-        "ajusteDiretoCount": 1,
-        "ajusteDiretoValueEUR": 19997.5,
+        "contractCount": 5,
+        "totalValueEUR": 104337.13,
+        "ajusteDiretoCount": 2,
+        "ajusteDiretoValueEUR": 38084.84,
         "distinctBuyers": 1,
         "firstYear": 2019,
-        "lastYear": 2025,
+        "lastYear": 2026,
         "duringLinkCount": 3,
         "duringLinkValueEUR": 51449.79
       }
@@ -115,6 +115,18 @@
           "valueEUR": 0
         },
         "competitorCount": 0
+      },
+      {
+        "year": 2026,
+        "supplier": {
+          "count": 1,
+          "valueEUR": 18087.34
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
       }
     ],
     "byProcedureType": {
@@ -123,8 +135,8 @@
         "valueEUR": 66252.29
       },
       "Ajuste Direto Regime Geral": {
-        "count": 1,
-        "valueEUR": 19997.5
+        "count": 2,
+        "valueEUR": 38084.84
       }
     },
     "supplierTop": [
@@ -134,7 +146,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 34800,
         "otherPartyNif": "500788499",
-        "otherPartyName": "Associação de Pais e Amigos das Crianças Inadaptadas - APACI",
+        "otherPartyName": "Associação de Pais e Amigos Centrada na Inclusão - APACI",
         "object": "CPV 04/2019 - Fornecimento de Combustível"
       },
       {
@@ -143,7 +155,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 19997.5,
         "otherPartyNif": "500788499",
-        "otherPartyName": "Associação de Pais e Amigos das Crianças Inadaptadas - APACI",
+        "otherPartyName": "Associação de Pais e Amigos Centrada na Inclusão - APACI",
         "object": "Fornecimento de Combustível"
       },
       {
@@ -152,7 +164,16 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 19600.29,
         "otherPartyNif": "500788499",
-        "otherPartyName": "Associação de Pais e Amigos das Crianças Inadaptadas - APACI",
+        "otherPartyName": "Associação de Pais e Amigos Centrada na Inclusão - APACI",
+        "object": "Fornecimento contínuo de combustíveis"
+      },
+      {
+        "id": 16004556,
+        "date": "2026-11-24",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 18087.34,
+        "otherPartyNif": "500788499",
+        "otherPartyName": "Associação de Pais e Amigos Centrada na Inclusão - APACI",
         "object": "Fornecimento contínuo de combustíveis"
       },
       {
@@ -161,7 +182,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 11852,
         "otherPartyNif": "500788499",
-        "otherPartyName": "Associação de Pais e Amigos das Crianças Inadaptadas - APACI",
+        "otherPartyName": "Associação de Pais e Amigos Centrada na Inclusão - APACI",
         "object": "Fornecimento contínuo de combustíveis"
       }
     ],
@@ -188,9 +209,9 @@
     "topBuyers": [
       {
         "nif": "500788499",
-        "name": "Associação de Pais e Amigos das Crianças Inadaptadas - APACI",
-        "count": 4,
-        "valueEUR": 86249.79
+        "name": "Associação de Pais e Amigos Centrada na Inclusão - APACI",
+        "count": 5,
+        "valueEUR": 104337.13
       }
     ],
     "topSuppliers": []

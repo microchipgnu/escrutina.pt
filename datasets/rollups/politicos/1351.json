@@ -19,9 +19,59 @@
   "parliamentary": null,
   "companies": [
     {
+      "nif": "502360984",
+      "displayName": "Centro da Biomassa para a Energia",
+      "canonicalName": "Centro Biomassa para a Energia",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 4882,
+          "ongoing": false,
+          "declaredRole": "Vogal",
+          "declaredStartDate": "2024-10-30T13:21:00Z",
+          "declaredEndDate": "2025-02-16T10:39:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "B",
+      "exposure": {
+        "contractCount": 4,
+        "totalValueEUR": 90524.49,
+        "ajusteDiretoCount": 2,
+        "ajusteDiretoValueEUR": 35311.27,
+        "distinctBuyers": 3,
+        "firstYear": 2014,
+        "lastYear": 2026,
+        "duringLinkCount": 0,
+        "duringLinkValueEUR": 0,
+        "byYear": [
+          [
+            2014,
+            1,
+            27488
+          ],
+          [
+            2018,
+            1,
+            39950
+          ],
+          [
+            2020,
+            1,
+            7823.27
+          ],
+          [
+            2026,
+            1,
+            15263.22
+          ]
+        ]
+      }
+    },
+    {
       "nif": "504295071",
       "displayName": "Tapada Nacional de Mafra",
-      "canonicalName": "Tapada Nacional de Mafra - Centro Turístico, Cinegético e de Educação Ambiental - Cooperativa de Interesse Público de Responsabilidade Limitada",
+      "canonicalName": "Tapada Nacional de Mafra",
       "links": [
         {
           "kind": "activity",
@@ -79,51 +129,6 @@
       }
     },
     {
-      "nif": "502360984",
-      "displayName": "Centro da Biomassa para a Energia",
-      "canonicalName": "Centro Biomassa para a Energia",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 4882,
-          "ongoing": false,
-          "declaredRole": "Vogal",
-          "declaredStartDate": "2024-10-30T13:21:00Z",
-          "declaredEndDate": "2025-02-16T10:39:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "B",
-      "exposure": {
-        "contractCount": 3,
-        "totalValueEUR": 75261.27,
-        "ajusteDiretoCount": 2,
-        "ajusteDiretoValueEUR": 35311.27,
-        "distinctBuyers": 3,
-        "firstYear": 2014,
-        "lastYear": 2020,
-        "duringLinkCount": 0,
-        "duringLinkValueEUR": 0,
-        "byYear": [
-          [
-            2014,
-            1,
-            27488
-          ],
-          [
-            2018,
-            1,
-            39950
-          ],
-          [
-            2020,
-            1,
-            7823.27
-          ]
-        ]
-      }
-    },
-    {
       "nif": "507553098",
       "displayName": "Troia-Natura",
       "links": [
@@ -145,6 +150,6 @@
   "totals": {
     "linkedCompanies": 3,
     "companiesWithContracts": 2,
-    "totalExposureEUR": 160384.07
+    "totalExposureEUR": 175647.29
   }
 }

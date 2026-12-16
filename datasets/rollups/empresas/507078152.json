@@ -1,12 +1,22 @@
 {
   "schemaVersion": 1,
   "nif": "507078152",
-  "canonicalName": null,
+  "canonicalName": "Previtec Serviços de Engenharia, Lda",
   "declaredNames": [
     "Previtec - Serviços de Engenharia, Lda",
     "Privada"
   ],
-  "lifetime": null,
+  "country": {
+    "name": "Portugal",
+    "code": "PRT"
+  },
+  "lifetime": {
+    "totalContracts": 1,
+    "supplierCount": 1,
+    "supplierTotalEUR": 4000,
+    "buyerCount": 0,
+    "buyerTotalEUR": 0
+  },
   "politicians": [
     {
       "holderId": 12008,
@@ -20,7 +30,17 @@
         "Sócio-Gerente"
       ],
       "ongoing": true,
-      "exposure": null
+      "exposure": {
+        "contractCount": 1,
+        "totalValueEUR": 4000,
+        "ajusteDiretoCount": 1,
+        "ajusteDiretoValueEUR": 4000,
+        "distinctBuyers": 1,
+        "firstYear": 2026,
+        "lastYear": 2026,
+        "duringLinkCount": 1,
+        "duringLinkValueEUR": 4000
+      }
     }
   ],
   "activity": {
@@ -52,20 +72,95 @@
       {
         "year": 2026,
         "supplier": {
-          "count": 0,
-          "valueEUR": 0
+          "count": 1,
+          "valueEUR": 4000
         },
         "buyer": {
           "count": 0,
           "valueEUR": 0
         },
-        "competitorCount": 1
+        "competitorCount": 8
       }
     ],
-    "byProcedureType": {},
-    "supplierTop": [],
+    "byProcedureType": {
+      "Ajuste Direto Regime Geral": {
+        "count": 1,
+        "valueEUR": 4000
+      }
+    },
+    "supplierTop": [
+      {
+        "id": 15924340,
+        "date": "2026-06-22",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 4000,
+        "otherPartyNif": "505330334",
+        "otherPartyName": "Município de Cabeceiras de Basto",
+        "object": "serviços assistência técnica especializada para elaboração e execução do plano de sensibilização e informação pública em matéria de proteção"
+      }
+    ],
     "buyerTop": [],
     "competitorTop": [
+      {
+        "id": 15479490,
+        "date": "2026-05-27",
+        "procedureType": "Concurso público",
+        "valueEUR": 370800,
+        "discountPct": 0.0137,
+        "otherPartyNif": "506625435",
+        "otherPartyName": "Instituto Educativo Padre Afonso Luisier SJ",
+        "object": "Serviços de Limpeza e Portaria no estabelecimento de educação e ensino Instituto Nun'Alvres / Instituto Educativo Padre Afonso Luisier SJ"
+      },
+      {
+        "id": 16015864,
+        "date": "2026-11-18",
+        "procedureType": "Concurso público",
+        "valueEUR": 290000,
+        "discountPct": 0.7238,
+        "otherPartyNif": "501306099",
+        "otherPartyName": "Município do Porto",
+        "object": "Serviços de poda e abate de árvores e de trabalhos em Intempéries - Lote 4 – Podas e abates na União de Freguesias de Cedofeita, Santo Ildef"
+      },
+      {
+        "id": 16015646,
+        "date": "2026-11-18",
+        "procedureType": "Concurso público",
+        "valueEUR": 270000,
+        "discountPct": 0.7429,
+        "otherPartyNif": "501306099",
+        "otherPartyName": "Município do Porto",
+        "object": "Serviços de poda e abate de árvores e de trabalhos em Intempéries - Lote 3 – Podas e abates na Freguesia de Ramalde e Freguesia de Paranhos."
+      },
+      {
+        "id": 15825939,
+        "date": "2026-06-11",
+        "procedureType": "Concurso público",
+        "valueEUR": 250339.32,
+        "discountPct": 0.15,
+        "otherPartyNif": "506625451",
+        "otherPartyName": "Instituto de Formação Profissional Albino Sousa Cruz",
+        "object": "Prestação de Serviços de Limpeza e Portaria na OFICINA  Escola Profissional do\nInstituto NunAlvres"
+      },
+      {
+        "id": 16015360,
+        "date": "2026-11-20",
+        "procedureType": "Concurso público",
+        "valueEUR": 240000,
+        "discountPct": 0.7714,
+        "otherPartyNif": "501306099",
+        "otherPartyName": "Município do Porto",
+        "object": "Serviços de poda e abate de árvores e de trabalhos em Intempéries - Lote 2 – Podas e abates na União de Freguesias de Lordelo do Ouro e Mass"
+      },
+      {
+        "id": 16015028,
+        "date": "2026-11-20",
+        "procedureType": "Concurso público",
+        "valueEUR": 220000,
+        "discountPct": 0.7905,
+        "otherPartyNif": "501306099",
+        "otherPartyName": "Município do Porto",
+        "object": "Serviços de poda e abate de árvores e de trabalhos em Intempéries - Lote 1 – Podas e abates na União de Freguesias de Aldoar, Foz do Douro e"
+      },
       {
         "id": 12714413,
         "date": "2025-12-30",
@@ -75,6 +170,16 @@
         "otherPartyNif": "503683388",
         "otherPartyName": "CEFOSAP - Centro de Formação Sindical e Aperfeiçoamento Profissional",
         "object": "Aquisição de serviços de limpeza para as instalações de Lisboa e do Porto do Centro de Formação Sindical e Aperfeiçoamento Profissional (CEF"
+      },
+      {
+        "id": 16015497,
+        "date": "2026-11-20",
+        "procedureType": "Concurso público",
+        "valueEUR": 30000,
+        "discountPct": 0.9714,
+        "otherPartyNif": "501306099",
+        "otherPartyName": "Município do Porto",
+        "object": "Serviços de poda e abate de árvores e de trabalhos em Intempéries - Lote 5 – Todas as freguesias do Município do Porto - Trabalhos em Intemp"
       },
       {
         "id": 7383483,
@@ -112,9 +217,16 @@
       "withAnuncioCount": 0,
       "meanDiscountPct": null
     },
-    "distinctBuyers": 0,
+    "distinctBuyers": 1,
     "distinctSuppliers": 0,
-    "topBuyers": [],
+    "topBuyers": [
+      {
+        "nif": "505330334",
+        "name": "Município de Cabeceiras de Basto",
+        "count": 1,
+        "valueEUR": 4000
+      }
+    ],
     "topSuppliers": []
   }
 }

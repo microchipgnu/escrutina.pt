@@ -21,7 +21,7 @@
     {
       "nif": "600006662",
       "displayName": "Policia de Segurança Pública",
-      "canonicalName": "Polícia de Segurança Pública",
+      "canonicalName": "Comando Distrital Psp de Beja",
       "links": [
         {
           "kind": "activity",
@@ -34,15 +34,15 @@
       ],
       "tier": "C",
       "exposure": {
-        "contractCount": 250,
-        "totalValueEUR": 13504586.28,
+        "contractCount": 283,
+        "totalValueEUR": 15136933.75,
         "ajusteDiretoCount": 63,
         "ajusteDiretoValueEUR": 1500069.97,
-        "distinctBuyers": 83,
+        "distinctBuyers": 91,
         "firstYear": 2012,
         "lastYear": 2026,
-        "duringLinkCount": 176,
-        "duringLinkValueEUR": 12040597.89,
+        "duringLinkCount": 208,
+        "duringLinkValueEUR": 13659036.06,
         "byYear": [
           [
             2012,
@@ -101,23 +101,68 @@
           ],
           [
             2023,
-            7,
-            128981.99
+            8,
+            142891.29
           ],
           [
             2024,
-            34,
-            2335398.02
+            40,
+            2435683.82
           ],
           [
             2025,
-            84,
-            5027007.68
+            87,
+            5273141.45
           ],
           [
             2026,
-            58,
-            4678192.19
+            81,
+            5950210.79
+          ]
+        ]
+      }
+    },
+    {
+      "nif": "506697320",
+      "displayName": "Assembleia Municipal de Viseu",
+      "canonicalName": "Municipio de Viseu",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 7765,
+          "ongoing": false,
+          "declaredRole": "Membro da Assembleia",
+          "declaredStartDate": "2021-10-14T23:00:00Z",
+          "declaredEndDate": "2025-10-31T00:00:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "C",
+      "exposure": {
+        "contractCount": 6,
+        "totalValueEUR": 27730.94,
+        "ajusteDiretoCount": 6,
+        "ajusteDiretoValueEUR": 27730.94,
+        "distinctBuyers": 1,
+        "firstYear": 2024,
+        "lastYear": 2026,
+        "duringLinkCount": 4,
+        "duringLinkValueEUR": 2870.23,
+        "byYear": [
+          [
+            2024,
+            2,
+            1512.18
+          ],
+          [
+            2025,
+            2,
+            1358.05
+          ],
+          [
+            2026,
+            2,
+            24860.71
           ]
         ]
       }
@@ -163,51 +208,6 @@
       }
     },
     {
-      "nif": "506697320",
-      "displayName": "Assembleia Municipal de Viseu",
-      "canonicalName": "Municipio de Viseu",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 7765,
-          "ongoing": false,
-          "declaredRole": "Membro da Assembleia",
-          "declaredStartDate": "2021-10-14T23:00:00Z",
-          "declaredEndDate": "2025-10-31T00:00:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "C",
-      "exposure": {
-        "contractCount": 5,
-        "totalValueEUR": 4534.87,
-        "ajusteDiretoCount": 5,
-        "ajusteDiretoValueEUR": 4534.87,
-        "distinctBuyers": 1,
-        "firstYear": 2024,
-        "lastYear": 2026,
-        "duringLinkCount": 4,
-        "duringLinkValueEUR": 2870.23,
-        "byYear": [
-          [
-            2024,
-            2,
-            1512.18
-          ],
-          [
-            2025,
-            2,
-            1358.05
-          ],
-          [
-            2026,
-            1,
-            1664.64
-          ]
-        ]
-      }
-    },
-    {
       "nif": "506956652",
       "displayName": "Assembleia de Freguesia de Bodiosa",
       "canonicalName": "Freguesia de Bodiosa",
@@ -247,6 +247,6 @@
   "totals": {
     "linkedCompanies": 5,
     "companiesWithContracts": 3,
-    "totalExposureEUR": 13519324.75
+    "totalExposureEUR": 15174868.29
   }
 }

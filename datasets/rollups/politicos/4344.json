@@ -10,19 +10,90 @@
       "board": "Câmara Municipal",
       "startDate": "2025-11-03T22:13:00.000Z",
       "endDate": null,
+      "natureTypeLabel": "Substituição",
+      "year": 2026
+    },
+    {
+      "role": "Vereadora",
+      "entity": "Câmara Municipal de Braga",
+      "board": "Câmara Municipal",
+      "startDate": "2025-11-03T22:13:00.000Z",
+      "endDate": null,
       "natureTypeLabel": "Inicial",
       "year": 2025
     }
   ],
-  "declarationCount": 1,
-  "mostRecentDeclarationId": 10604,
+  "declarationCount": 2,
+  "mostRecentDeclarationId": 14233,
   "parliamentary": null,
   "companies": [
     {
+      "nif": "500463964",
+      "displayName": "Faz Cultura - Empresa Municipal de Cultura de Braga, E.M.",
+      "canonicalName": "Faz Cultura - Empresa Municipal de Cultura de Braga, EM",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 14233,
+          "ongoing": true,
+          "declaredRole": "Presidente da Assembleia Geral",
+          "declaredStartDate": "2026-01-08T00:04:00Z",
+          "declarationYear": 2026
+        }
+      ],
+      "tier": "B",
+      "exposure": {
+        "contractCount": 9,
+        "totalValueEUR": 689772.75,
+        "ajusteDiretoCount": 3,
+        "ajusteDiretoValueEUR": 32857.75,
+        "distinctBuyers": 5,
+        "firstYear": 2016,
+        "lastYear": 2026,
+        "duringLinkCount": 2,
+        "duringLinkValueEUR": 218430.08,
+        "byYear": [
+          [
+            2016,
+            1,
+            14500
+          ],
+          [
+            2017,
+            1,
+            11967.75
+          ],
+          [
+            2024,
+            2,
+            196690
+          ],
+          [
+            2025,
+            3,
+            248184.92
+          ],
+          [
+            2026,
+            2,
+            218430.08
+          ]
+        ]
+      }
+    },
+    {
       "nif": "502547952",
       "displayName": "Associação Portuguesa de Apoio à Vítima (APAV)",
-      "canonicalName": "APAV - Associação Portuguesa de Apoio à Vítima",
+      "canonicalName": "Associação Portuguesa de Apoio à Vítima",
       "links": [
+        {
+          "kind": "activity",
+          "declarationId": 14233,
+          "ongoing": true,
+          "declaredRole": "Gestora do GAV de Braga",
+          "declaredStartDate": "2017-09-01T21:43:00Z",
+          "declarationYear": 2026
+        },
         {
           "kind": "activity",
           "declarationId": 10604,
@@ -34,15 +105,15 @@
       ],
       "tier": "C",
       "exposure": {
-        "contractCount": 8,
-        "totalValueEUR": 67089,
+        "contractCount": 9,
+        "totalValueEUR": 252049,
         "ajusteDiretoCount": 6,
         "ajusteDiretoValueEUR": 65389,
-        "distinctBuyers": 6,
+        "distinctBuyers": 7,
         "firstYear": 2013,
         "lastYear": 2026,
-        "duringLinkCount": 6,
-        "duringLinkValueEUR": 47229,
+        "duringLinkCount": 7,
+        "duringLinkValueEUR": 232189,
         "byYear": [
           [
             2013,
@@ -71,8 +142,8 @@
           ],
           [
             2026,
-            1,
-            550
+            2,
+            185510
           ]
         ]
       }
@@ -80,8 +151,8 @@
   ],
   "selfContracting": null,
   "totals": {
-    "linkedCompanies": 1,
-    "companiesWithContracts": 1,
-    "totalExposureEUR": 67089
+    "linkedCompanies": 2,
+    "companiesWithContracts": 2,
+    "totalExposureEUR": 941821.75
   }
 }

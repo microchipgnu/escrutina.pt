@@ -9,14 +9,14 @@
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 654,
+    "totalContracts": 691,
     "supplierCount": 4,
     "supplierTotalEUR": 5321.98,
-    "buyerCount": 650,
-    "buyerTotalEUR": 42369972.6
+    "buyerCount": 687,
+    "buyerTotalEUR": 43408811.29
   },
   "politicians": [
     {
@@ -266,8 +266,8 @@
           "valueEUR": 0
         },
         "buyer": {
-          "count": 38,
-          "valueEUR": 1101470.16
+          "count": 65,
+          "valueEUR": 1798033.71
         },
         "competitorCount": 0
       }
@@ -303,7 +303,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 386.66,
         "otherPartyNif": "503148776",
-        "otherPartyName": "Administração Regional de Saúde de Lisboa e Vale do Tejo, I.P.",
+        "otherPartyName": "Administração Regional de Saúde de Lisboa e Vale do Tejo, I. P.",
         "object": "Fornecimento de Águas para o ano de2013 - ACES Lezíria"
       },
       {
@@ -351,6 +351,7 @@
         "date": "2024-11-27",
         "procedureType": "Concurso público",
         "valueEUR": 1317228.37,
+        "valueAmendedEUR": 1570779.88,
         "discountPct": 0.0052,
         "otherPartyNif": "501145923",
         "otherPartyName": "Canas Engenharia e Construção, S.A.",
@@ -400,7 +401,7 @@
         "date": "2025-03-07",
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 893507.77,
-        "valueAmendedEUR": 834316.99,
+        "valueAmendedEUR": 935387.21,
         "otherPartyNif": "509117287",
         "otherPartyName": "Eco Demo - Demolições, Ecologia e Construção SA",
         "object": "Empreitada de Obras Públicas – Estratégia Local de Habitação –Programa de Apoio ao Acesso à\nHabitação – Reabilitação de Habitações em Golegã"
@@ -442,6 +443,8 @@
         "date": "2020-01-20",
         "procedureType": "Ao abrigo de acordo-quadro (art.º 258.º)",
         "valueEUR": 618971.1,
+        "otherPartyNif": "980245974",
+        "otherPartyName": "Endesa Energia, S.A. - Sucursal Portugal",
         "object": "Fornecimento de Energia Elétrica"
       },
       {
@@ -564,8 +567,8 @@
         "date": "2018-09-04",
         "procedureType": "Ao abrigo de acordo-quadro (art.º 258.º)",
         "valueEUR": 240000,
-        "otherPartyNif": "500142858",
-        "otherPartyName": "ITAU-Instituto Técnico de Alimentação Humana, SA",
+        "otherPartyNif": "504215965",
+        "otherPartyName": "SOCIGESTE - Serviços, Indústria e Comércio de Refeições, SA",
         "object": "Aquisição de refeições escolares"
       },
       {
@@ -743,6 +746,15 @@
         "object": "Prestação de Serviços - Locação Operacional de 1 (uma) Varredora Mecânica"
       },
       {
+        "id": 15795588,
+        "date": "2026-10-07",
+        "procedureType": "Ao abrigo de acordo-quadro (art.º 258.º)",
+        "valueEUR": 160203.7,
+        "otherPartyNif": "500126623",
+        "otherPartyName": "Gertal - Companhia Geral de Restaurantes e Alimentação, S.A.",
+        "object": "Aquisição de Refeições Escolares (Almoços, Lanches e Pequenos Almoços)"
+      },
+      {
         "id": 1528862,
         "date": "2015-08-24",
         "procedureType": "Concurso público",
@@ -790,15 +802,6 @@
         "otherPartyNif": "504818384",
         "otherPartyName": "Arquijardim, S.A.",
         "object": "Estabilidade de Taludes com Técnicas de Engenharia Natural"
-      },
-      {
-        "id": 9810293,
-        "date": "2022-03-31",
-        "procedureType": "Consulta Prévia Simplificada",
-        "valueEUR": 138800,
-        "otherPartyNif": "507052552",
-        "otherPartyName": "MODO Arquitectos Associados Lda",
-        "object": "Elaboração de Projetos Técnicos de Execução - Estratégia Local de Habitação 1º Dtº (Golegã ¿ Azinhaga ¿ Pombalinho)"
       }
     ],
     "competitorTop": [],
@@ -807,8 +810,8 @@
       "valueEUR": 0
     },
     "buyerNotShown": {
-      "count": 501,
-      "valueEUR": 11021690.42
+      "count": 528,
+      "valueEUR": 11696850.27
     },
     "amendments": {
       "amendedContractCount": 0,
@@ -819,11 +822,11 @@
       "meanDiscountPct": null
     },
     "distinctBuyers": 1,
-    "distinctSuppliers": 209,
+    "distinctSuppliers": 215,
     "topBuyers": [
       {
         "nif": "503148776",
-        "name": "Administração Regional de Saúde de Lisboa e Vale do Tejo, I.P.",
+        "name": "Administração Regional de Saúde de Lisboa e Vale do Tejo, I. P.",
         "count": 4,
         "valueEUR": 5321.98
       }
@@ -860,10 +863,22 @@
         "valueEUR": 1151870.64
       },
       {
+        "nif": "500126623",
+        "name": "GERTAL  - Companhia Geral de Restaurantes e Alimentação, S.A",
+        "count": 11,
+        "valueEUR": 1088887.67
+      },
+      {
         "nif": "505563746",
         "name": "CORDIVIAS ENGENHARIA, LDA.",
         "count": 2,
         "valueEUR": 1079780.36
+      },
+      {
+        "nif": "980245974",
+        "name": "Endesa Energia, S.A. - Sucursal Portugal",
+        "count": 6,
+        "valueEUR": 1008145.5
       },
       {
         "nif": "500940231",
@@ -876,18 +891,6 @@
         "name": "ARQUIJARDIM, S.A.",
         "count": 2,
         "valueEUR": 958486.44
-      },
-      {
-        "nif": "500697370",
-        "name": "GALP ENERGIA - Petróleos de Portugal - Petrogal, S.A.",
-        "count": 7,
-        "valueEUR": 952987.36
-      },
-      {
-        "nif": "500126623",
-        "name": "GERTAL  - Companhia Geral de Restaurantes e Alimentação, S.A",
-        "count": 10,
-        "valueEUR": 928683.97
       }
     ]
   }

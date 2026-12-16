@@ -1,20 +1,20 @@
 {
   "schemaVersion": 1,
   "nif": "501306390",
-  "canonicalName": "Associação Humanitária Bombeiros Voluntários Vila Viçosa",
+  "canonicalName": "Associação Humanitária dos Bombeiros Voluntários de Vila Viçosa",
   "declaredNames": [
     "Associação Humanitária Bombeiros Voluntários de Vila Viçosa"
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 13,
+    "totalContracts": 14,
     "supplierCount": 12,
     "supplierTotalEUR": 144703.5,
-    "buyerCount": 1,
-    "buyerTotalEUR": 13500
+    "buyerCount": 2,
+    "buyerTotalEUR": 282500
   },
   "politicians": [
     {
@@ -138,6 +138,18 @@
           "valueEUR": 0
         },
         "competitorCount": 0
+      },
+      {
+        "year": 2026,
+        "supplier": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "buyer": {
+          "count": 1,
+          "valueEUR": 269000
+        },
+        "competitorCount": 0
       }
     ],
     "byProcedureType": {
@@ -153,7 +165,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 26006.74,
         "otherPartyNif": "508085888",
-        "otherPartyName": "Hospital do Espírito Santo de Évora, E.P.E.",
+        "otherPartyName": "Unidade Local de Saúde do Alentejo Central, EPE",
         "object": "Transporte de doentes em ambulancia"
       },
       {
@@ -207,7 +219,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 11250,
         "otherPartyNif": "508085888",
-        "otherPartyName": "Hospital do Espírito Santo de Évora, E. P. E.",
+        "otherPartyName": "Unidade Local de Saúde do Alentejo Central, EPE",
         "object": "Transporte de doentes"
       },
       {
@@ -216,7 +228,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 9993.26,
         "otherPartyNif": "508085888",
-        "otherPartyName": "Hospital do Espírito Santo de Évora, E.P.E.",
+        "otherPartyName": "Unidade Local de Saúde do Alentejo Central, EPE",
         "object": "Transporte de doentes de ambulancia"
       },
       {
@@ -234,7 +246,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 450,
         "otherPartyNif": "501442600",
-        "otherPartyName": "Instituto do Emprego e da Formação Profissional, I. P.",
+        "otherPartyName": "Centro de Formação e Reabilitação Profissional de Alcoitão",
         "object": "CEDÊNCIA DE INSTALAÇÕES A.H.B.V. DE VILA VIÇOSA"
       },
       {
@@ -243,7 +255,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 225,
         "otherPartyNif": "501442600",
-        "otherPartyName": "Instituto do Emprego e da Formação Profissional, I. P.",
+        "otherPartyName": "Centro de Formação e Reabilitação Profissional de Alcoitão",
         "object": "AQUISIÇÃO DE SERVIÇO DE CEDÊNCIA DE INSTALAÇÕES AHBV VILA VIÇOSA"
       },
       {
@@ -252,11 +264,20 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 75,
         "otherPartyNif": "501442600",
-        "otherPartyName": "Instituto do Emprego e da Formação Profissional, I. P.",
+        "otherPartyName": "Centro de Formação e Reabilitação Profissional de Alcoitão",
         "object": "CEDÊNCIA INSTALAÇÕES A.H. B.V. VILA VIÇOSA"
       }
     ],
     "buyerTop": [
+      {
+        "id": 15730106,
+        "date": "2026-09-30",
+        "procedureType": "Ao abrigo de acordo-quadro (art.º 259.º)",
+        "valueEUR": 269000,
+        "otherPartyNif": "509067883",
+        "otherPartyName": "Luís Alberto Martins de Figueiredo, S.A.",
+        "object": "Aquisição de um Veículo Tanque Tático Florestal (VTTF), ao abrigo do Acordo-Quadro n.º 02/2025 da Central de Compras da CIMAC – Lote 3"
+      },
       {
         "id": 623771,
         "date": "2012-08-29",
@@ -285,7 +306,7 @@
       "meanDiscountPct": null
     },
     "distinctBuyers": 4,
-    "distinctSuppliers": 1,
+    "distinctSuppliers": 2,
     "topBuyers": [
       {
         "nif": "506613461",
@@ -295,7 +316,7 @@
       },
       {
         "nif": "508085888",
-        "name": "Hospital do Espírito Santo de Évora, E.P.E.",
+        "name": "Unidade Local de Saúde do Alentejo Central, EPE",
         "count": 3,
         "valueEUR": 47250
       },
@@ -307,12 +328,18 @@
       },
       {
         "nif": "501442600",
-        "name": "Instituto do Emprego e da Formação Profissional, I. P.",
+        "name": "Centro de Formação e Reabilitação Profissional de Alcoitão",
         "count": 3,
         "valueEUR": 750
       }
     ],
     "topSuppliers": [
+      {
+        "nif": "509067883",
+        "name": "Luís Alberto Martins de Figueiredo, S.A.",
+        "count": 1,
+        "valueEUR": 269000
+      },
       {
         "nif": "501117393",
         "name": "MIC Renováveis Lda",

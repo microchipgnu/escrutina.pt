@@ -6,7 +6,16 @@
   "offices": [
     {
       "role": "Secretário de Estado Adjunto e da Energia",
-      "entity": "Governo",
+      "entity": "XXV Governo Constitucional",
+      "board": "Governo da República",
+      "startDate": "2025-06-05T23:00:00.000Z",
+      "endDate": null,
+      "natureTypeLabel": "Substituição",
+      "year": 2026
+    },
+    {
+      "role": "Secretário de Estado Adjunto e da Energia",
+      "entity": "XXV Governo Constitucional",
       "board": "Governo da República",
       "startDate": "2025-06-05T23:00:00.000Z",
       "endDate": null,
@@ -32,15 +41,24 @@
       "year": 2025
     }
   ],
-  "declarationCount": 3,
-  "mostRecentDeclarationId": 6891,
+  "declarationCount": 4,
+  "mostRecentDeclarationId": 14460,
   "parliamentary": null,
   "companies": [
     {
       "nif": "500918880",
       "displayName": "Fidelidade",
-      "canonicalName": "Fidelidade Companhia de Seguros, S.A.",
+      "canonicalName": "Companhia de Seguros Fidelidade SA",
       "links": [
+        {
+          "kind": "other_activity",
+          "declarationId": 14460,
+          "ongoing": false,
+          "declaredRole": "Consultoria - como funcionário da Deloitte",
+          "declaredStartDate": "2020-08-31T23:00:00Z",
+          "declaredEndDate": "2025-02-12T00:00:00Z",
+          "declarationYear": 2026
+        },
         {
           "kind": "other_activity",
           "declarationId": 6891,
@@ -71,15 +89,15 @@
       ],
       "tier": "C",
       "exposure": {
-        "contractCount": 3153,
-        "totalValueEUR": 455339348.71,
-        "ajusteDiretoCount": 1145,
-        "ajusteDiretoValueEUR": 53527428.52,
-        "distinctBuyers": 619,
+        "contractCount": 3313,
+        "totalValueEUR": 481138744.59,
+        "ajusteDiretoCount": 1179,
+        "ajusteDiretoValueEUR": 55292189.63,
+        "distinctBuyers": 627,
         "firstYear": 2012,
         "lastYear": 2026,
-        "duringLinkCount": 1248,
-        "duringLinkValueEUR": 206221185.8,
+        "duringLinkCount": 1296,
+        "duringLinkValueEUR": 215101426.56,
         "byYear": [
           [
             2012,
@@ -103,58 +121,58 @@
           ],
           [
             2016,
-            175,
-            15883488.28
+            179,
+            15952774.97
           ],
           [
             2017,
-            218,
-            20248850.69
+            226,
+            21675637.9
           ],
           [
             2018,
-            211,
-            30233798.5
+            213,
+            30422614.28
           ],
           [
             2019,
-            267,
-            39962260.73
+            270,
+            40117532.93
           ],
           [
             2020,
-            238,
-            24420514.31
+            246,
+            26998158.36
           ],
           [
             2021,
-            235,
-            36854606.22
+            242,
+            38053688.22
           ],
           [
             2022,
-            257,
-            24766877.82
+            272,
+            26276901.98
           ],
           [
             2023,
-            281,
-            52658575.68
+            288,
+            52789341.77
           ],
           [
             2024,
-            335,
-            71663817.16
+            344,
+            75175910.33
           ],
           [
             2025,
             322,
-            52344697.33
+            52430768
           ],
           [
             2026,
-            179,
-            39223604.72
+            270,
+            53843493.54
           ]
         ]
       }
@@ -164,6 +182,15 @@
       "displayName": "Bag Consulting lda",
       "canonicalName": "Bag Consulting, Ldª",
       "links": [
+        {
+          "kind": "activity",
+          "declarationId": 14460,
+          "ongoing": false,
+          "declaredRole": "Sócio Gerente",
+          "declaredStartDate": "2012-01-23T00:00:00Z",
+          "declaredEndDate": "2025-02-12T00:00:00Z",
+          "declarationYear": 2026
+        },
         {
           "kind": "activity",
           "declarationId": 6891,
@@ -231,6 +258,15 @@
       "links": [
         {
           "kind": "activity",
+          "declarationId": 14460,
+          "ongoing": false,
+          "declaredRole": "Gerente",
+          "declaredStartDate": "2013-03-12T00:00:00Z",
+          "declaredEndDate": "2025-01-14T00:00:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "activity",
           "declarationId": 6891,
           "ongoing": false,
           "declaredRole": "Gerente",
@@ -265,6 +301,6 @@
   "totals": {
     "linkedCompanies": 3,
     "companiesWithContracts": 2,
-    "totalExposureEUR": 455515058.71
+    "totalExposureEUR": 481314454.59
   }
 }

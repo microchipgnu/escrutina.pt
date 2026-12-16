@@ -3,20 +3,44 @@
   "nif": "506362299",
   "canonicalName": "Instituto Português de Oncologia do Porto Francisco Gentil, EPE",
   "declaredNames": [
-    "IPO Porto"
+    "IPO Porto",
+    "Instituto Português de Oncologia do Porto Francisco Gentil"
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 72061,
-    "supplierCount": 29,
-    "supplierTotalEUR": 775333.24,
-    "buyerCount": 72032,
-    "buyerTotalEUR": 1384575177.88
+    "totalContracts": 78590,
+    "supplierCount": 38,
+    "supplierTotalEUR": 1366824.45,
+    "buyerCount": 78552,
+    "buyerTotalEUR": 1479541436.75
   },
   "politicians": [
+    {
+      "holderId": 1028,
+      "name": "Sónia Cristina Duarte da Cruz",
+      "tier": "B",
+      "kinds": [
+        "activity"
+      ],
+      "roles": [
+        "Vogal Executiva"
+      ],
+      "ongoing": false,
+      "exposure": {
+        "contractCount": 38,
+        "totalValueEUR": 1366824.45,
+        "ajusteDiretoCount": 9,
+        "ajusteDiretoValueEUR": 303911.4,
+        "distinctBuyers": 8,
+        "firstYear": 2014,
+        "lastYear": 2026,
+        "duringLinkCount": 17,
+        "duringLinkValueEUR": 313455.02
+      }
+    },
     {
       "holderId": 9134,
       "name": "Cláudia Margarida Pereira Vieira",
@@ -31,15 +55,38 @@
       ],
       "ongoing": true,
       "exposure": {
-        "contractCount": 31,
-        "totalValueEUR": 923679.34,
+        "contractCount": 38,
+        "totalValueEUR": 1366824.45,
         "ajusteDiretoCount": 9,
         "ajusteDiretoValueEUR": 303911.4,
         "distinctBuyers": 8,
         "firstYear": 2014,
         "lastYear": 2026,
-        "duringLinkCount": 24,
-        "duringLinkValueEUR": 722523.34
+        "duringLinkCount": 31,
+        "duringLinkValueEUR": 1165668.45
+      }
+    },
+    {
+      "holderId": 12385,
+      "name": "António Manuel de Sousa Pereira",
+      "tier": "B",
+      "kinds": [
+        "activity"
+      ],
+      "roles": [
+        "Vice-Presidente do Conselho Consultivo"
+      ],
+      "ongoing": true,
+      "exposure": {
+        "contractCount": 38,
+        "totalValueEUR": 1366824.45,
+        "ajusteDiretoCount": 9,
+        "ajusteDiretoValueEUR": 303911.4,
+        "distinctBuyers": 8,
+        "firstYear": 2014,
+        "lastYear": 2026,
+        "duringLinkCount": 37,
+        "duringLinkValueEUR": 1293324.45
       }
     }
   ],
@@ -148,8 +195,8 @@
           "valueEUR": 0
         },
         "buyer": {
-          "count": 7372,
-          "valueEUR": 132634307.07
+          "count": 7374,
+          "valueEUR": 132718023.07
         },
         "competitorCount": 0
       },
@@ -160,8 +207,8 @@
           "valueEUR": 0
         },
         "buyer": {
-          "count": 2869,
-          "valueEUR": 154413095.51
+          "count": 2868,
+          "valueEUR": 154509931.98
         },
         "competitorCount": 0
       },
@@ -172,8 +219,8 @@
           "valueEUR": 0
         },
         "buyer": {
-          "count": 18990,
-          "valueEUR": 183088284.42
+          "count": 18988,
+          "valueEUR": 183104637.71
         },
         "competitorCount": 0
       },
@@ -184,28 +231,28 @@
           "valueEUR": 313455.02
         },
         "buyer": {
-          "count": 15258,
-          "valueEUR": 211238618
+          "count": 15256,
+          "valueEUR": 211201591
         },
         "competitorCount": 104
       },
       {
         "year": 2026,
         "supplier": {
-          "count": 5,
-          "valueEUR": 306312.92
+          "count": 12,
+          "valueEUR": 749458.03
         },
         "buyer": {
-          "count": 5909,
-          "valueEUR": 237403193.75
+          "count": 11216,
+          "valueEUR": 292622921.6
         },
-        "competitorCount": 21
+        "competitorCount": 63
       }
     ],
     "byProcedureType": {
       "Contratação excluída II": {
-        "count": 22,
-        "valueEUR": 619767.94
+        "count": 29,
+        "valueEUR": 1062913.05
       },
       "Ajuste Direto Regime Geral": {
         "count": 9,
@@ -214,12 +261,21 @@
     },
     "supplierTop": [
       {
+        "id": 15673676,
+        "date": "2026-09-25",
+        "procedureType": "Contratação excluída II",
+        "valueEUR": 357536.16,
+        "otherPartyNif": "510103448",
+        "otherPartyName": "CENTRO HOSPITALAR E UNIVERSITÁRIO DE COIMBRA, EPE",
+        "object": "Tratamentos de fotoforese extracorporal para doentes seguidos na consulta de dermatologia | Ano de 2026"
+      },
+      {
         "id": 15203104,
         "date": "2026-06-16",
         "procedureType": "Contratação excluída II",
         "valueEUR": 140000,
         "otherPartyNif": "508142156",
-        "otherPartyName": "Unidade Local de Saúde de Gaia/Espinho, EPE",
+        "otherPartyName": "Unidade Local de Saúde de Gaia\\/Espinho, EPE",
         "object": "Aquisição de Serviços de MCDT´S – Genética"
       },
       {
@@ -228,7 +284,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 86762.4,
         "otherPartyNif": "515545180",
-        "otherPartyName": "Hospital de Braga, E. P. E.",
+        "otherPartyName": "Unidade Local Saúde de Braga, E.P.E.",
         "object": "Realização de MCDT: Tratamento com Lu - DOTA-TATE, da área de Medicina Nuclear"
       },
       {
@@ -237,7 +293,7 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 78000,
         "otherPartyNif": "508142156",
-        "otherPartyName": "Unidade Local de Saúde de Gaia/Espinho, E. P. E.",
+        "otherPartyName": "Unidade Local de Saúde de Gaia\\/Espinho, EPE",
         "object": "Aquisição de MCDT’s Patologia – Ano 2025"
       },
       {
@@ -246,7 +302,7 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 75754.82,
         "otherPartyNif": "517392259",
-        "otherPartyName": "Unidade Local de Saúde de Santo António, EPE",
+        "otherPartyName": "Unidade Local de Saúde de Santo António, E. P. E.",
         "object": "CE/28/2026 – Contratação de Serviços para Fotoaférese Extracorporal"
       },
       {
@@ -255,7 +311,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 73500,
         "otherPartyNif": "508100496",
-        "otherPartyName": "Centro Hospitalar de Trás-os-Montes e Alto Douro, E. P. E.",
+        "otherPartyName": "Unidade Local de Saúde de Trás-os-Montes e Alto Douro, E. P. E.",
         "object": "AD 651-2014 Prestação de Serviços para a Realização de PET's - Tomografia de Positrões"
       },
       {
@@ -264,7 +320,7 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 73062,
         "otherPartyNif": "517392259",
-        "otherPartyName": "Unidade Local de Saúde de Santo António, EPE",
+        "otherPartyName": "Unidade Local de Saúde de Santo António, E. P. E.",
         "object": "Contratação de Serviços para Fotoaférese Extracorporal"
       },
       {
@@ -273,8 +329,17 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 67994.06,
         "otherPartyNif": "510103448",
-        "otherPartyName": "Unidade Local de Saúde de Coimbra, EPE",
+        "otherPartyName": "CENTRO HOSPITALAR E UNIVERSITÁRIO DE COIMBRA, EPE",
         "object": "MCDT's realizados pelo IPO do Porto no âmbito da terapia celular no ano de 2024"
+      },
+      {
+        "id": 15912503,
+        "date": "2026-03-24",
+        "procedureType": "Contratação excluída II",
+        "valueEUR": 61923.25,
+        "otherPartyNif": "508142156",
+        "otherPartyName": "Unidade Local de Saúde de Gaia\\/Espinho, EPE",
+        "object": "Regularização de MCDT's"
       },
       {
         "id": 12207948,
@@ -282,7 +347,7 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 52200.5,
         "otherPartyNif": "510103448",
-        "otherPartyName": "Unidade Local de Saúde de Coimbra, EPE",
+        "otherPartyName": "CENTRO HOSPITALAR E UNIVERSITÁRIO DE COIMBRA, EPE",
         "object": "MCDT's realizados pelo IPO do Porto no âmbito da terapia celular no ano de 2025"
       },
       {
@@ -291,7 +356,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 40000,
         "otherPartyNif": "501617582",
-        "otherPartyName": "Universidade de Coimbra",
+        "otherPartyName": "Universidade de Coimbra (OE)",
         "object": "17I00315 - Aquisição de tomógrafo PET/CT para o ICNAS"
       },
       {
@@ -300,7 +365,7 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 38966.4,
         "otherPartyNif": "508142156",
-        "otherPartyName": "Unidade Local de Saúde de Gaia/Espinho, E. P. E.",
+        "otherPartyName": "Unidade Local de Saúde de Gaia\\/Espinho, EPE",
         "object": "Aquisição de MCDT- Fotoforese extra-corporal (99020)"
       },
       {
@@ -309,7 +374,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 25000,
         "otherPartyNif": "510745997",
-        "otherPartyName": "Centro Hospitalar do Algarve, E. P. E.",
+        "otherPartyName": "Unidade Local de Saúde do Algarve, E.P.E",
         "object": "Proc. 68/4488/2016- Cedencia de Profissionais-Protocolo c/ IPO Porto- Junho a Dezembro/2016"
       },
       {
@@ -318,7 +383,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 23350.07,
         "otherPartyNif": "510745997",
-        "otherPartyName": "Centro Hospitalar do Algarve, E.P.E.",
+        "otherPartyName": "Unidade Local de Saúde do Algarve, E.P.E",
         "object": "Proc. 68/1659/2017- Protocolo Cedência de Profissionais-Serviços Médicos-Agosto a Dezembro/2016"
       },
       {
@@ -336,7 +401,7 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 19603.5,
         "otherPartyNif": "508481287",
-        "otherPartyName": "Unidade Local de Saúde de Santa Maria, EPE",
+        "otherPartyName": "Unidade Local de Saúde de Santa Maria, E. P. E.",
         "object": "Prestação de serviços de MCDT´s referentes a análises clínicas relativos a Termos de Responsabilidade a emitir pelo Gabinete de Termos de Re"
       },
       {
@@ -345,7 +410,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 15993,
         "otherPartyNif": "515545180",
-        "otherPartyName": "Hospital de Braga, E. P. E.",
+        "otherPartyName": "Unidade Local Saúde de Braga, E.P.E.",
         "object": "Aquisição de exame MCDT - Radioembolização no IPO Porto - HB 40334945"
       },
       {
@@ -354,7 +419,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 15957.6,
         "otherPartyNif": "510745997",
-        "otherPartyName": "Centro Hospitalar do Algarve, E. P. E.",
+        "otherPartyName": "Unidade Local de Saúde do Algarve, E.P.E",
         "object": "Serviços Medicos ( 68/2954/16)"
       },
       {
@@ -363,7 +428,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 13732.18,
         "otherPartyNif": "510745997",
-        "otherPartyName": "Centro Hospitalar do Algarve, E. P. E.",
+        "otherPartyName": "Unidade Local de Saúde do Algarve, E.P.E",
         "object": "Serviços médicos de Radioterapia"
       },
       {
@@ -372,8 +437,26 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 9616.15,
         "otherPartyNif": "510745997",
-        "otherPartyName": "Centro Hospitalar do Algarve, E. P. E.",
+        "otherPartyName": "Unidade Local de Saúde do Algarve, E.P.E",
         "object": "Proc. 68/2955/2016- Serviços Medicos- (Cedencia de Medicos-IPO-Porto)-Novº e Dezº/2015"
+      },
+      {
+        "id": 15574436,
+        "date": "2026-08-27",
+        "procedureType": "Contratação excluída II",
+        "valueEUR": 9390.4,
+        "otherPartyNif": "508481287",
+        "otherPartyName": "Unidade Local de Saúde de Santa Maria, E. P. E.",
+        "object": "Prestação de serviços de MCDT´s referentes a análises clínicas relativos a Termos de Responsabilidade emitidos pelo Gabinete de Termos de Re"
+      },
+      {
+        "id": 15767443,
+        "date": "2026-10-01",
+        "procedureType": "Contratação excluída II",
+        "valueEUR": 9303.4,
+        "otherPartyNif": "517392259",
+        "otherPartyName": "Unidade Local de Saúde de Santo António, E. P. E.",
+        "object": "CE/973/2026 - Aquisição de Serviços Fotoforese extra-corporal"
       },
       {
         "id": 11715136,
@@ -381,7 +464,7 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 9189.8,
         "otherPartyNif": "508142156",
-        "otherPartyName": "Unidade Local de Saúde de Gaia/Espinho, E. P. E.",
+        "otherPartyName": "Unidade Local de Saúde de Gaia\\/Espinho, EPE",
         "object": "Serviços de MCDT´S"
       },
       {
@@ -390,7 +473,7 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 9150,
         "otherPartyNif": "508142156",
-        "otherPartyName": "Unidade Local de Saúde de Gaia/Espinho, EPE",
+        "otherPartyName": "Unidade Local de Saúde de Gaia\\/Espinho, EPE",
         "object": "MCDT´S - Imunoensaio enzimático - Cromogranina A"
       },
       {
@@ -399,7 +482,7 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 8346.1,
         "otherPartyNif": "508481287",
-        "otherPartyName": "Unidade Local de Saúde de Santa Maria, EPE",
+        "otherPartyName": "Unidade Local de Saúde de Santa Maria, E. P. E.",
         "object": "Prestação de serviços de MCDT´s referentes a análises clínicas relativos a Termos de Responsabilidade emitidos pelo Gabinete de Termos de Re"
       },
       {
@@ -426,8 +509,17 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 4968.06,
         "otherPartyNif": "508142156",
-        "otherPartyName": "Unidade Local de Saúde de Gaia/Espinho, E. P. E.",
+        "otherPartyName": "Unidade Local de Saúde de Gaia\\/Espinho, EPE",
         "object": "Regularização de MCDT's"
+      },
+      {
+        "id": 15711593,
+        "date": "2026-09-18",
+        "procedureType": "Contratação excluída II",
+        "valueEUR": 4168,
+        "otherPartyNif": "508481287",
+        "otherPartyName": "Unidade Local de Saúde de Santa Maria, E. P. E.",
+        "object": "Prestação de serviços referente ao envio de unidades terapêuticas de sangue para a Unidade Local de Saúde de Santa Maria, E.P.E"
       },
       {
         "id": 11818630,
@@ -435,7 +527,7 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 1590.8,
         "otherPartyNif": "508142156",
-        "otherPartyName": "Unidade Local de Saúde de Gaia/Espinho, E. P. E.",
+        "otherPartyName": "Unidade Local de Saúde de Gaia\\/Espinho, EPE",
         "object": "Regularização de MCDT's"
       },
       {
@@ -444,7 +536,7 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 1482.3,
         "otherPartyNif": "508142156",
-        "otherPartyName": "Unidade Local de Saúde de Gaia/Espinho, E. P. E.",
+        "otherPartyName": "Unidade Local de Saúde de Gaia\\/Espinho, EPE",
         "object": "MCDT's"
       },
       {
@@ -462,8 +554,17 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 1000,
         "otherPartyNif": "508142156",
-        "otherPartyName": "Unidade Local de Saúde de Gaia/Espinho, E. P. E.",
+        "otherPartyName": "Unidade Local de Saúde de Gaia\\/Espinho, EPE",
         "object": "Anatomia Patológica 2025"
+      },
+      {
+        "id": 15590266,
+        "date": "2026-09-03",
+        "procedureType": "Contratação excluída II",
+        "valueEUR": 771.1,
+        "otherPartyNif": "508481287",
+        "otherPartyName": "Unidade Local de Saúde de Santa Maria, E. P. E.",
+        "object": "Prestação de serviços de MCDT´s referentes a análises clínicas relativos a Termos de Responsabilidade emitidos pelo Gabinete de Termos de Re"
       },
       {
         "id": 11576820,
@@ -471,7 +572,7 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 279.3,
         "otherPartyNif": "508142156",
-        "otherPartyName": "Unidade Local de Saúde de Gaia/Espinho, E. P. E.",
+        "otherPartyName": "Unidade Local de Saúde de Gaia\\/Espinho, EPE",
         "object": "MCDT's"
       },
       {
@@ -480,7 +581,7 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 132,
         "otherPartyNif": "508142156",
-        "otherPartyName": "Unidade Local de Saúde de Gaia/Espinho, E. P. E.",
+        "otherPartyName": "Unidade Local de Saúde de Gaia\\/Espinho, EPE",
         "object": "Serviços de MCDT´S"
       },
       {
@@ -489,8 +590,17 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 52.8,
         "otherPartyNif": "508142156",
-        "otherPartyName": "Unidade Local de Saúde de Gaia/Espinho, E. P. E.",
+        "otherPartyName": "Unidade Local de Saúde de Gaia\\/Espinho, EPE",
         "object": "Serviços de MCDT´S"
+      },
+      {
+        "id": 15670586,
+        "date": "2026-09-22",
+        "procedureType": "Contratação excluída II",
+        "valueEUR": 52.8,
+        "otherPartyNif": "508142156",
+        "otherPartyName": "Unidade Local de Saúde de Gaia\\/Espinho, EPE",
+        "object": "8562326-Regularização de despesa com prestação de serviços de MCDT’s patologia clinica_entidades públicas"
       }
     ],
     "buyerTop": [
@@ -773,6 +883,15 @@
         "object": "832/2024 - Convite à apresentação de propostas ao abrigo do(s) acordo(s)-quadro 2023/491 (Medicamentos do foro oncológico e imunomoduladores"
       },
       {
+        "id": 15420879,
+        "date": "2026-04-16",
+        "procedureType": "Ao abrigo de acordo-quadro (art.º 259.º)",
+        "valueEUR": 3987704.21,
+        "otherPartyNif": "500063524",
+        "otherPartyName": "NOVARTIS FARMA-PROD.FARMACÊUTICOS,SA.",
+        "object": "2026/0279 - 2022/0173 (Medicamentos diversos), 2023/0436 (Medicamentos para o sistema nervoso central), 2023/0491 (Medicamentos do foro onco"
+      },
+      {
         "id": 10102219,
         "date": "2023-05-11",
         "procedureType": "Ao abrigo de acordo-quadro (art.º 259.º)",
@@ -806,6 +925,16 @@
         "otherPartyNif": "500048193",
         "otherPartyName": "BRISTOL - MYERS SQUIBB SA.",
         "object": "Convite ao abrigo do(s) acordo(s)-quadro 2020/18, 2021/6, 2021/47 e 2021/55 para suprir necessidades na área da saúde"
+      },
+      {
+        "id": 15835935,
+        "date": "2026-10-21",
+        "procedureType": "Concurso público",
+        "valueEUR": 3560294.07,
+        "discountPct": 0.7265,
+        "otherPartyNif": "514319143",
+        "otherPartyName": "DAMOS VIDA - SERVIÇOS DE SAÚDE, LDA",
+        "object": "CPI 0015/26 - Prestação de Serviços de Transporte não Urgente de Doentes"
       },
       {
         "id": 14951849,
@@ -843,6 +972,15 @@
         "otherPartyNif": "500191360",
         "otherPartyName": "Merck Sharp & Dohme, Lda.",
         "object": "Convite à apresentação de propostas ao abrigo do(s) acordo(s)-quadro 2022/40 - Medicamentos antirretrovíricos para o tratamento da infeção p"
+      },
+      {
+        "id": 15806884,
+        "date": "2026-10-21",
+        "procedureType": "Contratação excluída II",
+        "valueEUR": 3450660.47,
+        "otherPartyNif": "500900469",
+        "otherPartyName": "Serviço de Utilização Comum dos Hospitais",
+        "object": "CE 2759-26 - Prestação de Serviços de Lavandaria para o IPO-Porto, para o período compreendido entre outubro de 2026 e dezembro de 2028"
       },
       {
         "id": 7539004,
@@ -915,36 +1053,18 @@
         "otherPartyNif": "502540249",
         "otherPartyName": "ASTELLAS FARMA, LDA.",
         "object": "Convite ao abrigo do(s) acordo(s)-quadro 2020/18, 2020/61, 2021/47, 2021/55, 2021/6, 2021/61 e 2022/40, para suprir necessidades na área da "
-      },
-      {
-        "id": 9135116,
-        "date": "2022-01-31",
-        "procedureType": "Ao abrigo de acordo-quadro (art.º 259.º)",
-        "valueEUR": 2964410.28,
-        "otherPartyNif": "500189412",
-        "otherPartyName": "Janssen Cilag Farmaceutica",
-        "object": "P259-2021-127 - Convite ao abrigo do(s) acordo(s)-quadro 2019/40 (Medicamentos antirretrovíricos para o tratamento da infeção por VIH), 2019"
-      },
-      {
-        "id": 4410335,
-        "date": "2014-12-17",
-        "procedureType": "Ajuste Direto Regime Geral",
-        "valueEUR": 2955483,
-        "otherPartyNif": "502629428",
-        "otherPartyName": "Euromex - Facility Services, Lda.",
-        "object": "Prestação de Serviços de Limpeza"
-      },
-      {
-        "id": 12210852,
-        "date": "2025-11-27",
-        "procedureType": "Ao abrigo de acordo-quadro (art.º 259.º)",
-        "valueEUR": 2805000,
-        "otherPartyNif": "500191360",
-        "otherPartyName": "MERCK SHARP & DOHME LDA",
-        "object": "1794/2025 - Convite à apresentação de propostas ao abrigo do(s) acordo(s)-quadro 1077/2024 - Medicamentos diversos (II), 900/2024 - Medicame"
       }
     ],
     "competitorTop": [
+      {
+        "id": 15589981,
+        "date": "2026-09-03",
+        "procedureType": "Contratação excluída II",
+        "valueEUR": 588286.7,
+        "otherPartyNif": "508481287",
+        "otherPartyName": "Unidade Local de Saúde de Santa Maria, E. P. E.",
+        "object": "Prestação de serviços de MCDT´s referentes a análises clínicas relativos a Termos de Responsabilidade emitidos pelo Gabinete de Termos de Re"
+      },
       {
         "id": 11960855,
         "date": "2025-11-06",
@@ -960,7 +1080,7 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 288000,
         "otherPartyNif": "508142156",
-        "otherPartyName": "Unidade Local de Saúde de Gaia/Espinho, E. P. E.",
+        "otherPartyName": "Unidade Local de Saúde de Gaia\\/Espinho, EPE",
         "object": "Aquisição de MCDT’s Patologia – Ano 2025"
       },
       {
@@ -969,7 +1089,7 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 231392.62,
         "otherPartyNif": "508481287",
-        "otherPartyName": "Unidade Local de Saúde de Santa Maria, EPE",
+        "otherPartyName": "Unidade Local de Saúde de Santa Maria, E. P. E.",
         "object": "Prestação de serviços de MCDT´s referentes a análises clínicas relativos a Termos de Responsabilidade a emitir pelo Gabinete de Termos de Re"
       },
       {
@@ -978,7 +1098,7 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 201177.4,
         "otherPartyNif": "508481287",
-        "otherPartyName": "Unidade Local de Saúde de Santa Maria, EPE",
+        "otherPartyName": "Unidade Local de Saúde de Santa Maria, E. P. E.",
         "object": "Prestação de serviços de MCDT´s referentes a análises clínicas relativos a Termos de Responsabilidade a emitir pelo Gabinete de Termos de Re"
       },
       {
@@ -996,8 +1116,26 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 178008.4,
         "otherPartyNif": "508142156",
-        "otherPartyName": "Unidade Local de Saúde de Gaia/Espinho, E. P. E.",
+        "otherPartyName": "Unidade Local de Saúde de Gaia\\/Espinho, EPE",
         "object": "Serviços de MCDT´S"
+      },
+      {
+        "id": 15573218,
+        "date": "2026-08-27",
+        "procedureType": "Contratação excluída II",
+        "valueEUR": 144612,
+        "otherPartyNif": "508481287",
+        "otherPartyName": "Unidade Local de Saúde de Santa Maria, E. P. E.",
+        "object": "Prestação de serviços de MCDT´s referentes a análises clínicas relativos a Termos de Responsabilidade emitidos pelo Gabinete de Termos de Re"
+      },
+      {
+        "id": 15573190,
+        "date": "2026-08-27",
+        "procedureType": "Contratação excluída II",
+        "valueEUR": 143605.2,
+        "otherPartyNif": "508481287",
+        "otherPartyName": "Unidade Local de Saúde de Santa Maria, E. P. E.",
+        "object": "Prestação de serviços de MCDT´s referentes a análises clínicas relativos a Termos de Responsabilidade emitidos pelo Gabinete de Termos de Re"
       },
       {
         "id": 15339032,
@@ -1005,7 +1143,7 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 142442,
         "otherPartyNif": "508481287",
-        "otherPartyName": "Unidade Local de Saúde de Santa Maria, EPE",
+        "otherPartyName": "Unidade Local de Saúde de Santa Maria, E. P. E.",
         "object": "Prestação de serviços de MCDT´s referentes a análises clínicas relativos a Termos de Responsabilidade emitidos pelo Gabinete de Termos de Re"
       },
       {
@@ -1014,7 +1152,7 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 126840.1,
         "otherPartyNif": "508481287",
-        "otherPartyName": "Unidade Local de Saúde de Santa Maria, EPE",
+        "otherPartyName": "Unidade Local de Saúde de Santa Maria, E. P. E.",
         "object": "Prestação de serviços de MCDT´s referentes a análises clínicas relativos a Termos de Responsabilidade emitidos pelo Gabinete de Termos de Re"
       },
       {
@@ -1023,8 +1161,17 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 124004.53,
         "otherPartyNif": "508481287",
-        "otherPartyName": "Unidade Local de Saúde de Santa Maria, EPE",
+        "otherPartyName": "Unidade Local de Saúde de Santa Maria, E. P. E.",
         "object": "Prestação de serviços de MCDT´s referentes a análises clínicas relativos a Termos de Responsabilidade a emitir pelo Gabinete de Termos de Re"
+      },
+      {
+        "id": 15574447,
+        "date": "2026-08-27",
+        "procedureType": "Contratação excluída II",
+        "valueEUR": 119407.59,
+        "otherPartyNif": "508481287",
+        "otherPartyName": "Unidade Local de Saúde de Santa Maria, E. P. E.",
+        "object": "Prestação de serviços de MCDT´s referentes a análises clínicas relativos a Termos de Responsabilidade emitidos pelo Gabinete de Termos de Re"
       },
       {
         "id": 11715140,
@@ -1032,7 +1179,7 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 117743.64,
         "otherPartyNif": "508142156",
-        "otherPartyName": "Unidade Local de Saúde de Gaia/Espinho, E. P. E.",
+        "otherPartyName": "Unidade Local de Saúde de Gaia\\/Espinho, EPE",
         "object": "Serviços de MCDT´S"
       },
       {
@@ -1041,8 +1188,17 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 108518.33,
         "otherPartyNif": "508481287",
-        "otherPartyName": "Unidade Local de Saúde de Santa Maria, EPE",
+        "otherPartyName": "Unidade Local de Saúde de Santa Maria, E. P. E.",
         "object": "Prestação de serviços de MCDT´s referentes a análises clínicas relativos a Termos de Responsabilidade emitidos pelo Gabinete de Termos de Re"
+      },
+      {
+        "id": 15739881,
+        "date": "2026-09-28",
+        "procedureType": "Contratação excluída II",
+        "valueEUR": 100000,
+        "otherPartyNif": "508142156",
+        "otherPartyName": "Unidade Local de Saúde de Gaia\\/Espinho, EPE",
+        "object": "MCDT - Área Laboratorial - Necessidades 2026 - Entidades Públicas"
       },
       {
         "id": 11961630,
@@ -1086,8 +1242,17 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 79000,
         "otherPartyNif": "508142156",
-        "otherPartyName": "Unidade Local de Saúde de Gaia/Espinho, E. P. E.",
+        "otherPartyName": "Unidade Local de Saúde de Gaia\\/Espinho, EPE",
         "object": "Aquisição de MCDT’s Patologia – Ano 2025"
+      },
+      {
+        "id": 15573153,
+        "date": "2026-08-27",
+        "procedureType": "Contratação excluída II",
+        "valueEUR": 75753.5,
+        "otherPartyNif": "508481287",
+        "otherPartyName": "Unidade Local de Saúde de Santa Maria, E. P. E.",
+        "object": "Prestação de serviços de MCDT´s referentes a análises clínicas relativos a Termos de Responsabilidade emitidos pelo Gabinete de Termos de Re"
       },
       {
         "id": 11456046,
@@ -1104,7 +1269,7 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 73451.05,
         "otherPartyNif": "508142156",
-        "otherPartyName": "Unidade Local de Saúde de Gaia/Espinho, E. P. E.",
+        "otherPartyName": "Unidade Local de Saúde de Gaia\\/Espinho, EPE",
         "object": "Serviços de MCDT´S"
       },
       {
@@ -1113,62 +1278,8 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 72006.4,
         "otherPartyNif": "508142156",
-        "otherPartyName": "Unidade Local de Saúde de Gaia/Espinho, E. P. E.",
+        "otherPartyName": "Unidade Local de Saúde de Gaia\\/Espinho, EPE",
         "object": "Serviços de MCDT´S"
-      },
-      {
-        "id": 11961274,
-        "date": "2025-11-06",
-        "procedureType": "Contratação excluída II",
-        "valueEUR": 70358.8,
-        "otherPartyNif": "508481287",
-        "otherPartyName": "Unidade Local de Saúde de Santa Maria, E. P. E.",
-        "object": "Prestação de serviços de MCDT´s referentes a análises clínicas relativos a Termos de Responsabilidade emitidos pelo Gabinete de Termos de Re"
-      },
-      {
-        "id": 15336681,
-        "date": "2026-07-22",
-        "procedureType": "Contratação excluída II",
-        "valueEUR": 68491.71,
-        "otherPartyNif": "508481287",
-        "otherPartyName": "Unidade Local de Saúde de Santa Maria, EPE",
-        "object": "Prestação de serviços de MCDT´s referentes a análises clínicas relativos a Termos de Responsabilidade emitidos pelo Gabinete de Termos de Re"
-      },
-      {
-        "id": 11899186,
-        "date": "2025-10-30",
-        "procedureType": "Contratação excluída II",
-        "valueEUR": 61819.33,
-        "otherPartyNif": "508481287",
-        "otherPartyName": "Unidade Local de Saúde de Santa Maria, E. P. E.",
-        "object": "Prestação de serviços referente ao envio de unidades terapêuticas de sangue para a Unidade Local de Saúde de Santa Maria, E.P.E."
-      },
-      {
-        "id": 11456013,
-        "date": "2025-05-15",
-        "procedureType": "Contratação excluída II",
-        "valueEUR": 61401.52,
-        "otherPartyNif": "508481287",
-        "otherPartyName": "Unidade Local de Saúde de Santa Maria, E. P. E.",
-        "object": "Prestação de serviços de MCDT´s referentes a análises clínicas relativos a Termos de Responsabilidade emitidos pelo Gabinete de Termos de Re"
-      },
-      {
-        "id": 11577609,
-        "date": "2025-05-06",
-        "procedureType": "Contratação excluída II",
-        "valueEUR": 57966,
-        "otherPartyNif": "508142156",
-        "otherPartyName": "Unidade Local de Saúde de Gaia/Espinho, E. P. E.",
-        "object": "Serviços de MCDT´S"
-      },
-      {
-        "id": 11576962,
-        "date": "2025-03-27",
-        "procedureType": "Contratação excluída II",
-        "valueEUR": 53731.5,
-        "otherPartyNif": "508142156",
-        "otherPartyName": "Unidade Local de Saúde de Gaia/Espinho, E. P. E.",
-        "object": "MCDT's"
       }
     ],
     "supplierNotShown": {
@@ -1176,8 +1287,8 @@
       "valueEUR": 0
     },
     "buyerNotShown": {
-      "count": 73196,
-      "valueEUR": 1063408398.33
+      "count": 78500,
+      "valueEUR": 1116514239.47
     },
     "amendments": {
       "amendedContractCount": 0,
@@ -1188,53 +1299,53 @@
       "meanDiscountPct": null
     },
     "distinctBuyers": 8,
-    "distinctSuppliers": 1268,
+    "distinctSuppliers": 1294,
     "topBuyers": [
       {
+        "nif": "510103448",
+        "name": "CENTRO HOSPITALAR E UNIVERSITÁRIO DE COIMBRA, EPE",
+        "count": 3,
+        "valueEUR": 477730.72
+      },
+      {
         "nif": "508142156",
-        "name": "Unidade Local de Saúde de Gaia/Espinho, E. P. E.",
-        "count": 12,
-        "valueEUR": 284811.46
+        "name": "Unidade Local de Saúde de Gaia\\/Espinho, EPE",
+        "count": 14,
+        "valueEUR": 346787.51
       },
       {
         "nif": "517392259",
-        "name": "Unidade Local de Saúde de Santo António, EPE",
-        "count": 2,
-        "valueEUR": 148816.82
-      },
-      {
-        "nif": "510103448",
-        "name": "Unidade Local de Saúde de Coimbra, EPE",
-        "count": 2,
-        "valueEUR": 120194.56
+        "name": "Unidade Local de Saúde de Santo António, E. P. E.",
+        "count": 3,
+        "valueEUR": 158120.22
       },
       {
         "nif": "515545180",
-        "name": "Hospital de Braga, E. P. E.",
+        "name": "Unidade Local Saúde de Braga, E.P.E.",
         "count": 2,
         "valueEUR": 102755.4
       },
       {
         "nif": "510745997",
-        "name": "Centro Hospitalar do Algarve, E. P. E.",
+        "name": "Unidade Local de Saúde do Algarve, E.P.E",
         "count": 5,
         "valueEUR": 87656
       },
       {
+        "nif": "508481287",
+        "name": "Unidade Local de Saúde de Santa Maria, E. P. E.",
+        "count": 9,
+        "valueEUR": 80274.6
+      },
+      {
         "nif": "508100496",
-        "name": "Centro Hospitalar de Trás-os-Montes e Alto Douro, E. P. E.",
+        "name": "Unidade Local de Saúde de Trás-os-Montes e Alto Douro, E. P. E.",
         "count": 1,
         "valueEUR": 73500
       },
       {
-        "nif": "508481287",
-        "name": "Unidade Local de Saúde de Santa Maria, E. P. E.",
-        "count": 6,
-        "valueEUR": 65945.1
-      },
-      {
         "nif": "501617582",
-        "name": "Universidade de Coimbra",
+        "name": "Universidade de Coimbra (OE)",
         "count": 1,
         "valueEUR": 40000
       }
@@ -1243,62 +1354,62 @@
       {
         "nif": "500233810",
         "name": "ROCHE FARMACÊUTICA QUIMICA, LDA.",
-        "count": 945,
-        "valueEUR": 156210982.81
+        "count": 974,
+        "valueEUR": 157141102.74
       },
       {
         "nif": "500063524",
-        "name": "Novartis",
-        "count": 908,
-        "valueEUR": 110989621.31
+        "name": "NOVARTIS FARMA-PROD.FARMACÊUTICOS,SA.",
+        "count": 930,
+        "valueEUR": 117027064.88
       },
       {
         "nif": "500191360",
-        "name": "MERCK SHARP E DOHME, LDA",
-        "count": 348,
-        "valueEUR": 92369469.8
+        "name": "Merck Sharp & Dohme",
+        "count": 367,
+        "valueEUR": 92886981.26
       },
       {
         "nif": "502942240",
-        "name": "ASTRAZENECA PROD FARM LDA",
-        "count": 498,
-        "valueEUR": 67925211.37
+        "name": "ASTRAZENECA-PRODUTOS FARMACÊUTICOS,LDA.",
+        "count": 516,
+        "valueEUR": 69520287.59
       },
       {
         "nif": "500048193",
-        "name": "BRISTOL MYERS SQUIBB FARMACEUTICA PORTUGUESA",
-        "count": 388,
-        "valueEUR": 60239754.05
+        "name": "BRISTOL MYERS SQUIBB-FARM.PORTUGUESA, SA",
+        "count": 399,
+        "valueEUR": 60375560.48
       },
       {
         "nif": "500189412",
         "name": "Janssen Cilag Farmacêutica, Lda",
-        "count": 443,
-        "valueEUR": 57238649
+        "count": 478,
+        "valueEUR": 59445648.04
       },
       {
         "nif": "503604704",
         "name": "GILEAD SCIENCES, LDA",
-        "count": 222,
-        "valueEUR": 41255860.55
+        "count": 224,
+        "valueEUR": 41606987.95
       },
       {
         "nif": "502540249",
-        "name": "Astellas Farma, S.A.",
-        "count": 241,
-        "valueEUR": 35777083.59
+        "name": "ASTELLAS",
+        "count": 267,
+        "valueEUR": 36325337.99
       },
       {
         "nif": "500162166",
-        "name": "LABORATORIOS PFIZER, S.A.",
-        "count": 938,
-        "valueEUR": 28079600.4
+        "name": "LAB. PFIZER, LDA.",
+        "count": 973,
+        "valueEUR": 28345117.16
       },
       {
         "nif": "500650870",
-        "name": "MERCK S.A.",
-        "count": 145,
-        "valueEUR": 22543999.04
+        "name": "MERCK, SA",
+        "count": 146,
+        "valueEUR": 22544151.92
       }
     ]
   }

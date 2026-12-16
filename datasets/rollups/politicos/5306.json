@@ -10,7 +10,25 @@
       "board": "Assembleia da República",
       "startDate": "2025-06-03T12:14:00.000Z",
       "endDate": null,
+      "natureTypeLabel": "Replace",
+      "year": 2026
+    },
+    {
+      "role": "Deputado",
+      "entity": "Assembleia da República - XVII Legislatura",
+      "board": "Assembleia da República",
+      "startDate": "2025-06-03T12:14:00.000Z",
+      "endDate": null,
       "natureTypeLabel": "Substituição",
+      "year": 2026
+    },
+    {
+      "role": "Deputado",
+      "entity": "Assembleia da República",
+      "board": "Assembleia da República",
+      "startDate": "2024-03-26T13:14:00.000Z",
+      "endDate": null,
+      "natureTypeLabel": "Replace",
       "year": 2026
     },
     {
@@ -41,8 +59,8 @@
       "year": 2024
     }
   ],
-  "declarationCount": 4,
-  "mostRecentDeclarationId": 13912,
+  "declarationCount": 6,
+  "mostRecentDeclarationId": 14227,
   "parliamentary": {
     "matched": true,
     "ambiguous": false,
@@ -55,8 +73,8 @@
       "XVI",
       "XVII"
     ],
-    "initiativeCount": 84,
-    "interventionCount": 32,
+    "initiativeCount": 94,
+    "interventionCount": 34,
     "committeeCount": 12
   },
   "companies": [
@@ -64,6 +82,22 @@
       "nif": "501094644",
       "displayName": "SINTAP, Sindicato dos Trabalhadores da Administração Pública",
       "links": [
+        {
+          "kind": "activity",
+          "declarationId": 14227,
+          "ongoing": true,
+          "declaredRole": "Presidente",
+          "declaredStartDate": "2022-10-07T23:00:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "activity",
+          "declarationId": 14208,
+          "ongoing": true,
+          "declaredRole": "Presidente",
+          "declaredStartDate": "2022-10-07T23:00:00Z",
+          "declarationYear": 2026
+        },
         {
           "kind": "activity",
           "declarationId": 13912,
@@ -102,8 +136,26 @@
     },
     {
       "nif": "509525687",
-      "displayName": "União Geral Trabalhadores dos Açores",
+      "displayName": "União Geral dos Trabalhadores dos Açores",
       "links": [
+        {
+          "kind": "activity",
+          "declarationId": 14227,
+          "ongoing": false,
+          "declaredRole": "Presidente",
+          "declaredStartDate": "2010-02-27T00:00:00Z",
+          "declaredEndDate": "2023-07-29T23:00:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "activity",
+          "declarationId": 14208,
+          "ongoing": false,
+          "declaredRole": "Presidente",
+          "declaredStartDate": "2010-02-27T00:00:00Z",
+          "declaredEndDate": "2023-07-29T23:00:00Z",
+          "declarationYear": 2026
+        },
         {
           "kind": "activity",
           "declarationId": 13912,
@@ -136,10 +188,72 @@
       "exposure": null
     },
     {
+      "nif": "600054128",
+      "displayName": "Assembleia da República XV legislatura",
+      "canonicalName": "Assembleia da República",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 14227,
+          "ongoing": false,
+          "declaredRole": "Deputado",
+          "declaredStartDate": "2022-03-28T23:00:00Z",
+          "declaredEndDate": "2024-03-25T00:00:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "activity",
+          "declarationId": 14208,
+          "ongoing": false,
+          "declaredRole": "Deputado",
+          "declaredStartDate": "2022-03-28T23:00:00Z",
+          "declaredEndDate": "2024-03-25T00:00:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "activity",
+          "declarationId": 14208,
+          "ongoing": false,
+          "declaredRole": "Deputado",
+          "declaredStartDate": "2024-03-26T00:00:00Z",
+          "declaredEndDate": "2025-06-01T23:00:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "activity",
+          "declarationId": 14208,
+          "ongoing": true,
+          "declaredRole": "Deputado",
+          "declaredStartDate": "2025-06-02T23:00:00Z",
+          "declarationYear": 2026
+        }
+      ],
+      "tier": "C",
+      "exposure": null
+    },
+    {
       "nif": "600087131",
       "displayName": "CESA, Conselho Económico e Social dos Açores",
       "canonicalName": "Direção Regional de Qualificação Profissional e Emprego",
       "links": [
+        {
+          "kind": "activity",
+          "declarationId": 14227,
+          "ongoing": false,
+          "declaredRole": "Vice-presidente",
+          "declaredStartDate": "2021-07-01T23:00:00Z",
+          "declaredEndDate": "2022-05-01T23:00:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "activity",
+          "declarationId": 14208,
+          "ongoing": false,
+          "declaredRole": "Vice-presidente",
+          "declaredStartDate": "2021-07-01T23:00:00Z",
+          "declaredEndDate": "2022-05-01T23:00:00Z",
+          "declarationYear": 2026
+        },
         {
           "kind": "activity",
           "declarationId": 13912,
@@ -174,7 +288,7 @@
   ],
   "selfContracting": null,
   "totals": {
-    "linkedCompanies": 3,
+    "linkedCompanies": 4,
     "companiesWithContracts": 0,
     "totalExposureEUR": 0
   }

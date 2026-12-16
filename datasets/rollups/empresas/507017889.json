@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "nif": "507017889",
-  "canonicalName": "FREGUESIA DE ESGUEIRA",
+  "canonicalName": "Freguesia de Esgueira",
   "declaredNames": [
     "ANAFRE",
     "Freguesia de Esgueira",
@@ -9,14 +9,14 @@
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 21,
+    "totalContracts": 24,
     "supplierCount": 0,
     "supplierTotalEUR": 0,
-    "buyerCount": 21,
-    "buyerTotalEUR": 401095.68
+    "buyerCount": 24,
+    "buyerTotalEUR": 465595.27
   },
   "politicians": [
     {
@@ -195,6 +195,18 @@
           "valueEUR": 55411.85
         },
         "competitorCount": 0
+      },
+      {
+        "year": 2026,
+        "supplier": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "buyer": {
+          "count": 3,
+          "valueEUR": 64499.59
+        },
+        "competitorCount": 0
       }
     ],
     "byProcedureType": {},
@@ -226,6 +238,15 @@
         "otherPartyNif": "517739070",
         "otherPartyName": "JOAO GUERRA LOPES UNIPESSOAL LDA",
         "object": "Construção de Parque Natura - local da Bela Vista na Freguesia de Esgueira"
+      },
+      {
+        "id": 15869151,
+        "date": "2026-03-30",
+        "procedureType": "Consulta Prévia",
+        "valueEUR": 32500,
+        "otherPartyNif": "504305301",
+        "otherPartyName": "centro de jardinagem de vagos,lda",
+        "object": "Prestação de Serviços de Jardinagem, com colocação e substituição de flores e plantas, sempre que necessário, nos seguintes locais da fregue"
       },
       {
         "id": 11006723,
@@ -282,6 +303,15 @@
         "object": "CONSTRUÇÃO DE PARQUE INFANTIL"
       },
       {
+        "id": 15991368,
+        "date": "2026-06-23",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 18999.6,
+        "otherPartyNif": "510072704",
+        "otherPartyName": "Beira Cruz, Lda",
+        "object": "AQUISIÇÃO DE CENTO E VINTE AROS BC214 DE SEPULTURAS PARA OS CEMITÉRIOS DA FREGUESIA DE ESGUEIRA"
+      },
+      {
         "id": 11006742,
         "date": "2024-03-06",
         "procedureType": "Ajuste Direto Regime Geral",
@@ -307,6 +337,15 @@
         "otherPartyNif": "503821586",
         "otherPartyName": "BUROMÓVEL - MOBILIÁRIO DE ESCRITÓRIO, LDA",
         "object": "FORNECIMENTO DO SEGUINTE MATERIAL: BALOIÇO; BONECO DE MOLA; CARRO DE MOLA; CONSTRUÇÃO MODELO 1033; PAINEL DE INFORMAÇÃO; VEDAÇÃO EM HPL; POR"
+      },
+      {
+        "id": 15869150,
+        "date": "2026-05-25",
+        "procedureType": "Consulta Prévia",
+        "valueEUR": 12999.99,
+        "otherPartyNif": "516566210",
+        "otherPartyName": "Terras de Viri'arte",
+        "object": "Aquisição de Serviços de Planeamento, Programação e Curadoria Artística - Feira Quinhentista'26"
       },
       {
         "id": 11670119,
@@ -404,20 +443,20 @@
       "meanDiscountPct": null
     },
     "distinctBuyers": 0,
-    "distinctSuppliers": 13,
+    "distinctSuppliers": 14,
     "topBuyers": [],
     "topSuppliers": [
+      {
+        "nif": "504305301",
+        "name": "centro de jardinagem de vagos,lda",
+        "count": 3,
+        "valueEUR": 106480
+      },
       {
         "nif": "517739070",
         "name": "JOAO GUERRA LOPES UNIPESSOAL LDA",
         "count": 3,
         "valueEUR": 84403.64
-      },
-      {
-        "nif": "504305301",
-        "name": "centro de jardinagem de vagos,lda",
-        "count": 2,
-        "valueEUR": 73980
       },
       {
         "nif": "508839599",
@@ -444,6 +483,12 @@
         "valueEUR": 28195.38
       },
       {
+        "nif": "510072704",
+        "name": "Beira Cruz, Lda",
+        "count": 2,
+        "valueEUR": 24199.6
+      },
+      {
         "nif": "509153976",
         "name": "Espaço Genial",
         "count": 1,
@@ -460,12 +505,6 @@
         "name": "CONCRETOS DETALHES UNIPESSOAL , LDA.",
         "count": 1,
         "valueEUR": 15978.11
-      },
-      {
-        "nif": "506149404",
-        "name": "INÁCIO VIAGENS TURISMO, LDA",
-        "count": 1,
-        "valueEUR": 6509
       }
     ]
   }

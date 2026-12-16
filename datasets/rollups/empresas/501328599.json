@@ -7,14 +7,14 @@
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 3403,
+    "totalContracts": 3445,
     "supplierCount": 0,
     "supplierTotalEUR": 0,
-    "buyerCount": 3403,
-    "buyerTotalEUR": 49798284.93
+    "buyerCount": 3445,
+    "buyerTotalEUR": 54315808.17
   },
   "politicians": [
     {
@@ -208,8 +208,8 @@
           "valueEUR": 0
         },
         "buyer": {
-          "count": 39,
-          "valueEUR": 2401735.62
+          "count": 72,
+          "valueEUR": 6354346.05
         },
         "competitorCount": 0
       }
@@ -218,11 +218,21 @@
     "supplierTop": [],
     "buyerTop": [
       {
+        "id": 16006080,
+        "date": "2026-11-17",
+        "procedureType": "Concurso limitado por prévia qualificação",
+        "valueEUR": 2495603.88,
+        "discountPct": 0.2262,
+        "otherPartyNif": "507246152",
+        "otherPartyName": "CLOSER - Consultoria, Unipessoal Lda",
+        "object": "Aquisição e Implementação de Ferramentas Digitais no âmbito da Estratégia de Transformação Digital da ASF"
+      },
+      {
         "id": 10783978,
         "date": "2024-06-06",
         "procedureType": "Concurso público",
         "valueEUR": 2074062.71,
-        "valueAmendedEUR": 2217189.81,
+        "valueAmendedEUR": 2390874.11,
         "discountPct": 0.0097,
         "otherPartyNif": "500918880",
         "otherPartyName": "Fidelidade – Companhia de Seguros, S.A",
@@ -306,6 +316,15 @@
         "object": "Aquisição de um pacote de seguros pessoais"
       },
       {
+        "id": 15478390,
+        "date": "2026-08-04",
+        "procedureType": "Ao abrigo de acordo-quadro (art.º 259.º)",
+        "valueEUR": 475139.22,
+        "otherPartyNif": "507011724",
+        "otherPartyName": "Ronsegur - Rondas e Segurança, S.A",
+        "object": "Serviços de vigilância e segurança humana para as instalações da ASF, em Lisboa e no Porto, ao abrigo do Lote 8 do Acordo Quadro AQ-VS-2022 "
+      },
+      {
         "id": 2036714,
         "date": "2016-02-25",
         "procedureType": "Ajuste Direto Regime Geral",
@@ -347,7 +366,7 @@
         "date": "2023-10-31",
         "procedureType": "Ao abrigo de acordo-quadro (art.º 259.º)",
         "valueEUR": 349342.41,
-        "valueAmendedEUR": 372754.8,
+        "valueAmendedEUR": 393287.86,
         "otherPartyNif": "507011724",
         "otherPartyName": "Ronsegur - Rondas e Segurança, S.A.",
         "object": "Serviços de vigilância e segurança"
@@ -670,25 +689,6 @@
         "otherPartyNif": "501340467",
         "otherPartyName": "BDO & Associados, Sociedade de Revisores Oficiais de Contas, Lda",
         "object": "O presente procedimento de concurso público, com publicação de anúncio no Jornal Oficial da União Europeia, tem por objeto a aquisição de se"
-      },
-      {
-        "id": 7861074,
-        "date": "2021-09-02",
-        "procedureType": "Concurso público",
-        "valueEUR": 175796.88,
-        "discountPct": 0.0938,
-        "otherPartyNif": "516274554",
-        "otherPartyName": "Sois - Serviços Operacionais e Intervenção de Segurança, Lda",
-        "object": "Concurso Público para a contratação de serviços de vigilância e segurança humana para a sede da ASF, em Lisboa, e para as instalações no Por"
-      },
-      {
-        "id": 10398619,
-        "date": "2023-12-15",
-        "procedureType": "Consulta Prévia Simplificada",
-        "valueEUR": 169060.88,
-        "otherPartyNif": "501968326",
-        "otherPartyName": "INCENTEA",
-        "object": "Aquisição de sistema integrado de planeamento de recursos empresariais"
       }
     ],
     "competitorTop": [],
@@ -697,8 +697,8 @@
       "valueEUR": 0
     },
     "buyerNotShown": {
-      "count": 3162,
-      "valueEUR": 26122872.5
+      "count": 3195,
+      "valueEUR": 27449597.59
     },
     "amendments": {
       "amendedContractCount": 0,
@@ -709,20 +709,26 @@
       "meanDiscountPct": null
     },
     "distinctBuyers": 0,
-    "distinctSuppliers": 521,
+    "distinctSuppliers": 535,
     "topBuyers": [],
     "topSuppliers": [
       {
         "nif": "500918880",
         "name": "FIDELIDADE - COMPANHIA DE SEGUROS, S.A.",
-        "count": 35,
-        "valueEUR": 5277254.29
+        "count": 36,
+        "valueEUR": 5287648.84
+      },
+      {
+        "nif": "507246152",
+        "name": "CLOSER - Consultoria, Unipessoal Lda",
+        "count": 1,
+        "valueEUR": 2495603.88
       },
       {
         "nif": "502167610",
         "name": "Leaseplan, Lda",
-        "count": 17,
-        "valueEUR": 1523529.63
+        "count": 18,
+        "valueEUR": 1632009.15
       },
       {
         "nif": "980371171",
@@ -749,28 +755,22 @@
         "valueEUR": 1011844.74
       },
       {
+        "nif": "513369635",
+        "name": "P2V-Serviços de Consultadoria e Informática, Lda",
+        "count": 42,
+        "valueEUR": 925859.98
+      },
+      {
         "nif": "504551221",
         "name": "Link Consulting - Tecnologias de Informação SA",
         "count": 36,
         "valueEUR": 913878.19
       },
       {
-        "nif": "502584866",
-        "name": "Finlog - Aluguer e Comércio de Automóveis, SA",
-        "count": 11,
-        "valueEUR": 810288.2
-      },
-      {
-        "nif": "513246290",
-        "name": "CRAYON SOFTWARE LICENSING, UNIPESSOAL LDA",
-        "count": 1,
-        "valueEUR": 810277.29
-      },
-      {
-        "nif": "513369635",
-        "name": "P2V-Serviços de Consultadoria e Informática, Lda",
-        "count": 41,
-        "valueEUR": 747011.98
+        "nif": "507011724",
+        "name": "Ronsegur - Rondas e Segurança, S.A.",
+        "count": 2,
+        "valueEUR": 824481.63
       }
     ]
   }

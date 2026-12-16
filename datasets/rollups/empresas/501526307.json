@@ -7,12 +7,12 @@
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 2,
-    "supplierCount": 1,
-    "supplierTotalEUR": 20250,
+    "totalContracts": 3,
+    "supplierCount": 2,
+    "supplierTotalEUR": 30250,
     "buyerCount": 1,
     "buyerTotalEUR": 64572.5
   },
@@ -28,13 +28,51 @@
         "Administrador Executivo"
       ],
       "ongoing": false,
-      "exposure": null
+      "exposure": {
+        "contractCount": 1,
+        "totalValueEUR": 10000,
+        "ajusteDiretoCount": 0,
+        "ajusteDiretoValueEUR": 0,
+        "distinctBuyers": 1,
+        "firstYear": 2026,
+        "lastYear": 2026,
+        "duringLinkCount": 0,
+        "duringLinkValueEUR": 0
+      }
     }
   ],
   "activity": {
-    "perYear": [],
-    "byProcedureType": {},
-    "supplierTop": [],
+    "perYear": [
+      {
+        "year": 2026,
+        "supplier": {
+          "count": 1,
+          "valueEUR": 10000
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
+      }
+    ],
+    "byProcedureType": {
+      "Contratação excluída II": {
+        "count": 1,
+        "valueEUR": 10000
+      }
+    },
+    "supplierTop": [
+      {
+        "id": 15702792,
+        "date": "2026-09-21",
+        "procedureType": "Contratação excluída II",
+        "valueEUR": 10000,
+        "otherPartyNif": "507718640",
+        "otherPartyName": "Ágora - Cultura e Desporto do Porto, E.M., S.A.",
+        "object": "R_384/2026 - DAC - Prop.CA - Parceria Ágora - FLAD - Open Call Flechada (01.03.26"
+      }
+    ],
     "buyerTop": [],
     "competitorTop": [],
     "supplierNotShown": {
@@ -53,9 +91,16 @@
       "withAnuncioCount": 0,
       "meanDiscountPct": null
     },
-    "distinctBuyers": 0,
+    "distinctBuyers": 1,
     "distinctSuppliers": 0,
-    "topBuyers": [],
+    "topBuyers": [
+      {
+        "nif": "507718640",
+        "name": "Ágora - Cultura e Desporto do Porto, E.M., S.A.",
+        "count": 1,
+        "valueEUR": 10000
+      }
+    ],
     "topSuppliers": []
   }
 }

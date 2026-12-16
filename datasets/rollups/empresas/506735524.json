@@ -7,20 +7,34 @@
     "Camara Municipal de Vale de Cambra",
     "Câmara Municipal",
     "Câmara Municipal de Vale de Cambra",
-    "MUNICÍPIO DE VALE DE CAMBRA"
+    "MUNICÍPIO DE VALE DE CAMBRA",
+    "Municipio de Vale de Cambra"
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 1578,
+    "totalContracts": 1646,
     "supplierCount": 0,
     "supplierTotalEUR": 0,
-    "buyerCount": 1578,
-    "buyerTotalEUR": 107467871.69
+    "buyerCount": 1646,
+    "buyerTotalEUR": 114730791.83
   },
   "politicians": [
+    {
+      "holderId": 958,
+      "name": "José Alberto Freitas Soares Pinheiro e Silva",
+      "tier": "B",
+      "kinds": [
+        "activity"
+      ],
+      "roles": [
+        "Presidente da Câmara Municipal"
+      ],
+      "ongoing": false,
+      "exposure": null
+    },
     {
       "holderId": 4085,
       "name": "Sérgio Miguel dos Santos Soares",
@@ -230,8 +244,8 @@
           "valueEUR": 0
         },
         "buyer": {
-          "count": 111,
-          "valueEUR": 6645798.8
+          "count": 110,
+          "valueEUR": 6453798.8
         },
         "competitorCount": 0
       },
@@ -266,8 +280,8 @@
           "valueEUR": 0
         },
         "buyer": {
-          "count": 72,
-          "valueEUR": 4359656.82
+          "count": 122,
+          "valueEUR": 9504398.81
         },
         "competitorCount": 0
       }
@@ -275,6 +289,15 @@
     "byProcedureType": {},
     "supplierTop": [],
     "buyerTop": [
+      {
+        "id": 15891013,
+        "date": "2026-10-29",
+        "procedureType": "Ao abrigo de acordo-quadro (art.º 258.º)",
+        "valueEUR": 3541294.2,
+        "otherPartyNif": "503504564",
+        "otherPartyName": "EDP COMERCIAL, S.A.",
+        "object": "FORNECIMENTO DE ENERGIA EM REGIME DE MERCADO LIVRE EM PORTUGAL AO ABRIGO DO ACORDO QUADRO (CNCM-AQ/105/2024)"
+      },
       {
         "id": 6017827,
         "date": "2019-07-31",
@@ -430,7 +453,7 @@
         "date": "2021-11-04",
         "procedureType": "Concurso público",
         "valueEUR": 794400,
-        "valueAmendedEUR": 794400,
+        "valueAmendedEUR": 79440,
         "discountPct": 0.0856,
         "otherPartyNif": "501323325",
         "otherPartyName": "Uniself",
@@ -510,7 +533,7 @@
         "date": "2025-03-12",
         "procedureType": "Concurso público",
         "valueEUR": 666546.74,
-        "valueAmendedEUR": 762729.73,
+        "valueAmendedEUR": 796834.13,
         "discountPct": 0.2586,
         "otherPartyNif": "502896604",
         "otherPartyName": "Paviazeméis - Pavimentações de Azeméis, Lda",
@@ -531,8 +554,8 @@
         "date": "2013-04-19",
         "procedureType": "Concurso limitado por prévia qualificação",
         "valueEUR": 599948.82,
-        "otherPartyNif": "500974357",
-        "otherPartyName": "Painhas, S.A.",
+        "otherPartyNif": "503369489",
+        "otherPartyName": "Construções Carlos Pinho, Lda.",
         "object": "VIA DE LIGAÇÃO DA E.N. 328 À SRA. DA SAÚDE"
       },
       {
@@ -765,17 +788,6 @@
         "otherPartyNif": "509361218",
         "otherPartyName": "Binómio Elevado – Técnicas de Engenharia e Construção, Lda.",
         "object": "Remodelação do Mercado Municipal"
-      },
-      {
-        "id": 7626219,
-        "date": "2021-04-06",
-        "procedureType": "Concurso público",
-        "valueEUR": 316890.03,
-        "valueAmendedEUR": 411957.03,
-        "discountPct": 0.1683,
-        "otherPartyNif": "500940231",
-        "otherPartyName": "GENERALI SEGUROS, S.A.",
-        "object": "Prestação de Serviços de Seguros"
       }
     ],
     "competitorTop": [],
@@ -784,8 +796,8 @@
       "valueEUR": 0
     },
     "buyerNotShown": {
-      "count": 1339,
-      "valueEUR": 43969552.05
+      "count": 1388,
+      "valueEUR": 45697889.87
     },
     "amendments": {
       "amendedContractCount": 0,
@@ -796,9 +808,15 @@
       "meanDiscountPct": null
     },
     "distinctBuyers": 0,
-    "distinctSuppliers": 496,
+    "distinctSuppliers": 510,
     "topBuyers": [],
     "topSuppliers": [
+      {
+        "nif": "503504564",
+        "name": "EDP COMERCIAL - COMERCIALIZAÇÃO DE ENERGIA, S.A.",
+        "count": 8,
+        "valueEUR": 6439113.16
+      },
       {
         "nif": "502877472",
         "name": "ECOAMBIENTE - SERVIÇOS E MEIO AMBIENTE, S.A.",
@@ -852,12 +870,6 @@
         "name": "Euroessen - Restauração e Serviços, LDA",
         "count": 3,
         "valueEUR": 3039979.02
-      },
-      {
-        "nif": "501323325",
-        "name": "Uniself - Sociedade de Restaurantes Públicos e Privados, S.A.",
-        "count": 10,
-        "valueEUR": 2967160.85
       }
     ]
   }

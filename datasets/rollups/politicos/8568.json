@@ -9,20 +9,37 @@
       "entity": "Junta de Freguesia de Pedroso",
       "board": "Junta de Freguesia",
       "startDate": "2025-11-04T13:50:00.000Z",
+      "endDate": "2026-07-14T09:44:00.000Z",
+      "natureTypeLabel": "Cessação",
+      "year": 2026
+    },
+    {
+      "role": "Vogal",
+      "entity": "Junta de Freguesia de Pedroso",
+      "board": "Junta de Freguesia",
+      "startDate": "2025-11-04T13:50:00.000Z",
       "endDate": null,
       "natureTypeLabel": "Inicial",
       "year": 2025
     }
   ],
-  "declarationCount": 1,
-  "mostRecentDeclarationId": 8819,
+  "declarationCount": 2,
+  "mostRecentDeclarationId": 14313,
   "parliamentary": null,
   "companies": [
     {
       "nif": "502547952",
       "displayName": "APAV",
-      "canonicalName": "APAV - Associação Portuguesa de Apoio à Vítima",
+      "canonicalName": "Associação Portuguesa de Apoio à Vítima",
       "links": [
+        {
+          "kind": "activity",
+          "declarationId": 14313,
+          "ongoing": true,
+          "declaredRole": "Assessora Técnica da Direção",
+          "declaredStartDate": "2015-12-01T00:00:00Z",
+          "declarationYear": 2026
+        },
         {
           "kind": "activity",
           "declarationId": 8819,
@@ -34,15 +51,15 @@
       ],
       "tier": "C",
       "exposure": {
-        "contractCount": 8,
-        "totalValueEUR": 67089,
+        "contractCount": 9,
+        "totalValueEUR": 252049,
         "ajusteDiretoCount": 6,
         "ajusteDiretoValueEUR": 65389,
-        "distinctBuyers": 6,
+        "distinctBuyers": 7,
         "firstYear": 2013,
         "lastYear": 2026,
-        "duringLinkCount": 6,
-        "duringLinkValueEUR": 47229,
+        "duringLinkCount": 7,
+        "duringLinkValueEUR": 232189,
         "byYear": [
           [
             2013,
@@ -71,8 +88,8 @@
           ],
           [
             2026,
-            1,
-            550
+            2,
+            185510
           ]
         ]
       }
@@ -82,6 +99,6 @@
   "totals": {
     "linkedCompanies": 1,
     "companiesWithContracts": 1,
-    "totalExposureEUR": 67089
+    "totalExposureEUR": 252049
   }
 }

@@ -4,19 +4,20 @@
   "canonicalName": "Secretaria-Geral da Presidência da República",
   "declaredNames": [
     "Conselho de Estado",
+    "Conselho do Estado",
     "PRESIDENCIA DA REPUBLICA",
     "Presidência da República"
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 580,
+    "totalContracts": 641,
     "supplierCount": 2,
     "supplierTotalEUR": 39000,
-    "buyerCount": 578,
-    "buyerTotalEUR": 21535714.84
+    "buyerCount": 639,
+    "buyerTotalEUR": 23345812.81
   },
   "politicians": [
     {
@@ -29,6 +30,52 @@
       "roles": [
         "Membro do Conselho de Estado",
         "Presidente da República"
+      ],
+      "ongoing": true,
+      "exposure": {
+        "contractCount": 1,
+        "totalValueEUR": 8000,
+        "ajusteDiretoCount": 1,
+        "ajusteDiretoValueEUR": 8000,
+        "distinctBuyers": 1,
+        "firstYear": 2016,
+        "lastYear": 2016,
+        "duringLinkCount": 0,
+        "duringLinkValueEUR": 0
+      }
+    },
+    {
+      "holderId": 1016,
+      "name": "José João Gordo Nunes Abrantes",
+      "tier": "C",
+      "kinds": [
+        "activity"
+      ],
+      "roles": [
+        "Conselheiro de Estado"
+      ],
+      "ongoing": false,
+      "exposure": {
+        "contractCount": 1,
+        "totalValueEUR": 8000,
+        "ajusteDiretoCount": 1,
+        "ajusteDiretoValueEUR": 8000,
+        "distinctBuyers": 1,
+        "firstYear": 2016,
+        "lastYear": 2016,
+        "duringLinkCount": 0,
+        "duringLinkValueEUR": 0
+      }
+    },
+    {
+      "holderId": 1799,
+      "name": "Carlos Manuel Félix Moedas",
+      "tier": "C",
+      "kinds": [
+        "activity"
+      ],
+      "roles": [
+        "Conselheiro"
       ],
       "ongoing": true,
       "exposure": {
@@ -226,6 +273,29 @@
         "duringLinkCount": 0,
         "duringLinkValueEUR": 0
       }
+    },
+    {
+      "holderId": 12136,
+      "name": "Cláudia Cristina Martins Ribeiro Diogo",
+      "tier": "B",
+      "kinds": [
+        "activity"
+      ],
+      "roles": [
+        "Consultora da Casa Civil do Presidente da República"
+      ],
+      "ongoing": false,
+      "exposure": {
+        "contractCount": 1,
+        "totalValueEUR": 8000,
+        "ajusteDiretoCount": 1,
+        "ajusteDiretoValueEUR": 8000,
+        "distinctBuyers": 1,
+        "firstYear": 2016,
+        "lastYear": 2016,
+        "duringLinkCount": 0,
+        "duringLinkValueEUR": 0
+      }
     }
   ],
   "activity": {
@@ -273,8 +343,8 @@
           "valueEUR": 0
         },
         "buyer": {
-          "count": 55,
-          "valueEUR": 844647.75
+          "count": 52,
+          "valueEUR": 804093.63
         },
         "competitorCount": 0
       },
@@ -285,8 +355,8 @@
           "valueEUR": 0
         },
         "buyer": {
-          "count": 71,
-          "valueEUR": 1661519.3
+          "count": 70,
+          "valueEUR": 1646125.18
         },
         "competitorCount": 0
       },
@@ -309,8 +379,8 @@
           "valueEUR": 0
         },
         "buyer": {
-          "count": 90,
-          "valueEUR": 3068610.22
+          "count": 91,
+          "valueEUR": 3117210.22
         },
         "competitorCount": 0
       },
@@ -321,8 +391,8 @@
           "valueEUR": 0
         },
         "buyer": {
-          "count": 91,
-          "valueEUR": 6348120.76
+          "count": 90,
+          "valueEUR": 6341950.71
         },
         "competitorCount": 0
       },
@@ -345,8 +415,8 @@
           "valueEUR": 0
         },
         "buyer": {
-          "count": 61,
-          "valueEUR": 1841302.19
+          "count": 101,
+          "valueEUR": 3039626.48
         },
         "competitorCount": 0
       }
@@ -509,10 +579,21 @@
         "object": "Aquisição de equipamento audiovisual e mesa técnica."
       },
       {
+        "id": 15454696,
+        "date": "2026-07-10",
+        "procedureType": "Concurso público",
+        "valueEUR": 230112,
+        "discountPct": 0.5094,
+        "otherPartyNif": "503188620",
+        "otherPartyName": "LEASYS MOBILITY PORTUGAL, S.A",
+        "object": "Substituição de 14 (catorze) veículos automóveis em fim de contrato por novos"
+      },
+      {
         "id": 10644406,
         "date": "2024-03-26",
         "procedureType": "Concurso público",
         "valueEUR": 226260,
+        "valueAmendedEUR": 244535,
         "discountPct": 0.2356,
         "otherPartyNif": "501188568",
         "otherPartyName": "ESPACOS VERDES - PROJ. CONS.,LDA",
@@ -536,6 +617,15 @@
         "otherPartyNif": "502167610",
         "otherPartyName": "LeasePlan Portugal - Com. e Alug. de Autom. e Equip., Unip. Lda.",
         "object": "Substituição de 5 (cinco) veículos automóveis em fim de contrato por novos, da mesma tipologia, em regime de Aluguer Operacional de Veículos"
+      },
+      {
+        "id": 15609133,
+        "date": "2026-09-10",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 180000,
+        "otherPartyNif": "507598563",
+        "otherPartyName": "Florista Jardim de Belém, Ldª",
+        "object": "Aquisição de serviços de fornecimento de coroas de flores (Art.º 30.º do Decreto-lei n.º 28-A/96, de 4 de abril)"
       },
       {
         "id": 10772737,
@@ -758,6 +848,7 @@
         "date": "2026-03-04",
         "procedureType": "Consulta Prévia",
         "valueEUR": 104050.86,
+        "valueAmendedEUR": 107077.3,
         "otherPartyNif": "515541737",
         "otherPartyName": "Distancia Oblíqua",
         "object": "Empreitada de reabilitação do sistema de AVAC da Residência Oficial"
@@ -839,26 +930,6 @@
         "otherPartyNif": "506963357",
         "otherPartyName": "Arturai - Tecnlogias de Informação, Lda.",
         "object": "Aquisição de serviços para alojamento dos sítios web"
-      },
-      {
-        "id": 9374867,
-        "date": "2022-07-13",
-        "procedureType": "Concurso público",
-        "valueEUR": 91200,
-        "discountPct": 0,
-        "otherPartyNif": "506963357",
-        "otherPartyName": "ARTURAI - TECNOLOGIAS DE INFORMAÇÃO, LDA",
-        "object": "Aquisição de serviços de alojamento dos sítios web da presidência da república numa rede de distribuição de conteúdos (content delivery netw"
-      },
-      {
-        "id": 10858360,
-        "date": "2024-07-31",
-        "procedureType": "Concurso público",
-        "valueEUR": 91200,
-        "discountPct": 0,
-        "otherPartyNif": "506963357",
-        "otherPartyName": "ARTURAI - TECNOLOGIAS DE INFORMAÇÃO, LDA",
-        "object": "Aquisição de serviços para alojamento dos sítios web da Presidência da República numa rede de distribuição de conteúdos (CDN)."
       }
     ],
     "competitorTop": [],
@@ -867,8 +938,8 @@
       "valueEUR": 0
     },
     "buyerNotShown": {
-      "count": 553,
-      "valueEUR": 10916646.2
+      "count": 589,
+      "valueEUR": 11873740.2
     },
     "amendments": {
       "amendedContractCount": 0,
@@ -879,7 +950,7 @@
       "meanDiscountPct": null
     },
     "distinctBuyers": 1,
-    "distinctSuppliers": 290,
+    "distinctSuppliers": 310,
     "topBuyers": [
       {
         "nif": "506841561",
@@ -909,21 +980,21 @@
       },
       {
         "nif": "502022469",
-        "name": "OMEP- OBRAS, MEDIÇÕES E PROJECTOS, LIMITADA",
+        "name": "OMEP- OBRAS, MEDIÇÕES E PROJECTOS, LDA",
         "count": 5,
         "valueEUR": 1042967.25
       },
       {
         "nif": "500697370",
         "name": "PETROGAL, S.A.",
-        "count": 3,
-        "valueEUR": 840000
+        "count": 4,
+        "valueEUR": 859900
       },
       {
         "nif": "510728189",
         "name": "Claranet II Solutions, S.A.",
-        "count": 3,
-        "valueEUR": 761056.63
+        "count": 5,
+        "valueEUR": 779672.47
       },
       {
         "nif": "980079659",

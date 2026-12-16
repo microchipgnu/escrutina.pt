@@ -7,12 +7,12 @@
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 5,
-    "supplierCount": 5,
-    "supplierTotalEUR": 106424.45,
+    "totalContracts": 6,
+    "supplierCount": 6,
+    "supplierTotalEUR": 134174.45,
     "buyerCount": 0,
     "buyerTotalEUR": 0
   },
@@ -29,13 +29,13 @@
       ],
       "ongoing": false,
       "exposure": {
-        "contractCount": 5,
-        "totalValueEUR": 106424.45,
+        "contractCount": 6,
+        "totalValueEUR": 134174.45,
         "ajusteDiretoCount": 2,
         "ajusteDiretoValueEUR": 39980,
         "distinctBuyers": 2,
         "firstYear": 2019,
-        "lastYear": 2025,
+        "lastYear": 2026,
         "duringLinkCount": 5,
         "duringLinkValueEUR": 106424.45
       }
@@ -90,12 +90,24 @@
           "valueEUR": 0
         },
         "competitorCount": 0
+      },
+      {
+        "year": 2026,
+        "supplier": {
+          "count": 1,
+          "valueEUR": 27750
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
       }
     ],
     "byProcedureType": {
       "Consulta Prévia": {
-        "count": 3,
-        "valueEUR": 66444.45
+        "count": 4,
+        "valueEUR": 94194.45
       },
       "Ajuste Direto Regime Geral": {
         "count": 2,
@@ -103,6 +115,15 @@
       }
     },
     "supplierTop": [
+      {
+        "id": 15744207,
+        "date": "2026-08-28",
+        "procedureType": "Consulta Prévia",
+        "valueEUR": 27750,
+        "otherPartyNif": "501272976",
+        "otherPartyName": "Município de Montemor-o-Velho",
+        "object": "Aquisição de combustíveis rodoviários a granel - gasolina sem chumbo 95"
+      },
       {
         "id": 10831186,
         "date": "2024-01-26",
@@ -127,7 +148,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 19990,
         "otherPartyNif": "501652299",
-        "otherPartyName": "CONFAGRI - Confederação Nacional das Cooperativas Agrícolas e do Crédito Agrícola de Portugal, C. C. R. L.",
+        "otherPartyName": "CONFAGRI - Confederação Nacional das Cooperativas Agrícolas e do Crédito Agrícola de Portugal, CCRL",
         "object": "1.8-2019 Aquisição de serviços de apoio à formação para o ano de 2019"
       },
       {
@@ -136,7 +157,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 19990,
         "otherPartyNif": "501652299",
-        "otherPartyName": "CONFAGRI - Confederação Nacional das Cooperativas Agrícolas e do Crédito Agrícola de Portugal, C. C. R. L.",
+        "otherPartyName": "CONFAGRI - Confederação Nacional das Cooperativas Agrícolas e do Crédito Agrícola de Portugal, CCRL",
         "object": "1.4-2020 Aquisição de serviços de apoio à formação para o ano de 2020"
       },
       {
@@ -173,12 +194,12 @@
       {
         "nif": "501272976",
         "name": "Município de Montemor-o-Velho",
-        "count": 3,
-        "valueEUR": 66444.45
+        "count": 4,
+        "valueEUR": 94194.45
       },
       {
         "nif": "501652299",
-        "name": "CONFAGRI - Confederação Nacional das Cooperativas Agrícolas e do Crédito Agrícola de Portugal, C. C. R. L.",
+        "name": "CONFAGRI - Confederação Nacional das Cooperativas Agrícolas e do Crédito Agrícola de Portugal, CCRL",
         "count": 2,
         "valueEUR": 39980
       }

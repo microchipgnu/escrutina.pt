@@ -1,20 +1,20 @@
 {
   "schemaVersion": 1,
   "nif": "504797956",
-  "canonicalName": "INOVINTER - Centro de Formação e de Inovação Tecnológica",
+  "canonicalName": "INNOVINTER  Centro de Formação e de Inovação Tecnológica",
   "declaredNames": [
     "Inovinter"
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 215,
-    "supplierCount": 0,
-    "supplierTotalEUR": 0,
-    "buyerCount": 215,
-    "buyerTotalEUR": 4316755.53
+    "totalContracts": 219,
+    "supplierCount": 1,
+    "supplierTotalEUR": 20125,
+    "buyerCount": 218,
+    "buyerTotalEUR": 4351687.53
   },
   "politicians": [
     {
@@ -28,7 +28,17 @@
         "Formador"
       ],
       "ongoing": false,
-      "exposure": null
+      "exposure": {
+        "contractCount": 1,
+        "totalValueEUR": 20125,
+        "ajusteDiretoCount": 1,
+        "ajusteDiretoValueEUR": 20125,
+        "distinctBuyers": 1,
+        "firstYear": 2026,
+        "lastYear": 2026,
+        "duringLinkCount": 0,
+        "duringLinkValueEUR": 0
+      }
     }
   ],
   "activity": {
@@ -192,18 +202,33 @@
       {
         "year": 2026,
         "supplier": {
-          "count": 0,
-          "valueEUR": 0
+          "count": 1,
+          "valueEUR": 20125
         },
         "buyer": {
-          "count": 16,
-          "valueEUR": 249462.41
+          "count": 18,
+          "valueEUR": 258062.41
         },
         "competitorCount": 0
       }
     ],
-    "byProcedureType": {},
-    "supplierTop": [],
+    "byProcedureType": {
+      "Ajuste Direto Regime Geral": {
+        "count": 1,
+        "valueEUR": 20125
+      }
+    },
+    "supplierTop": [
+      {
+        "id": 15933594,
+        "date": "2026-11-11",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 20125,
+        "otherPartyNif": "506901173",
+        "otherPartyName": "Município de Braga",
+        "object": "ADCM/73/26/DCP - A aquisição de serviços de docência e dinamização de atividades formativas para a Academia Sénior de Braga- TIC e Inglês"
+      }
+    ],
     "buyerTop": [
       {
         "id": 11284848,
@@ -666,8 +691,8 @@
       "valueEUR": 0
     },
     "buyerNotShown": {
-      "count": 164,
-      "valueEUR": 1731607.84
+      "count": 166,
+      "valueEUR": 1740207.84
     },
     "amendments": {
       "amendedContractCount": 0,
@@ -677,9 +702,16 @@
       "withAnuncioCount": 0,
       "meanDiscountPct": null
     },
-    "distinctBuyers": 0,
+    "distinctBuyers": 1,
     "distinctSuppliers": 75,
-    "topBuyers": [],
+    "topBuyers": [
+      {
+        "nif": "506901173",
+        "name": "Município de Braga",
+        "count": 1,
+        "valueEUR": 20125
+      }
+    ],
     "topSuppliers": [
       {
         "nif": "504458086",

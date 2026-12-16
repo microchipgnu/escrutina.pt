@@ -14,6 +14,15 @@
       "year": 2026
     },
     {
+      "role": "Vice-Presidente",
+      "entity": "Comissão de Coordenação e Desenvolvimento Regional do Algarve, I.P.",
+      "board": "Conselho Diretivo",
+      "startDate": "2026-03-02T10:46:00.000Z",
+      "endDate": "2030-03-02T15:53:00.000Z",
+      "natureTypeLabel": "Substituição",
+      "year": 2026
+    },
+    {
       "role": "Deputado",
       "entity": "Assembleia da República",
       "board": "Assembleia da República",
@@ -41,8 +50,8 @@
       "year": 2024
     }
   ],
-  "declarationCount": 5,
-  "mostRecentDeclarationId": 13136,
+  "declarationCount": 6,
+  "mostRecentDeclarationId": 14695,
   "parliamentary": null,
   "companies": [
     {
@@ -50,6 +59,14 @@
       "displayName": "Universidade Católica",
       "canonicalName": "Universidade Católica Portuguesa",
       "links": [
+        {
+          "kind": "activity",
+          "declarationId": 14695,
+          "ongoing": true,
+          "declaredRole": "Professor convidado",
+          "declaredStartDate": "2025-03-01T16:07:00Z",
+          "declarationYear": 2026
+        },
         {
           "kind": "activity",
           "declarationId": 13136,
@@ -61,15 +78,15 @@
       ],
       "tier": "C",
       "exposure": {
-        "contractCount": 351,
-        "totalValueEUR": 12523095.93,
-        "ajusteDiretoCount": 271,
-        "ajusteDiretoValueEUR": 7451774.15,
-        "distinctBuyers": 159,
+        "contractCount": 364,
+        "totalValueEUR": 12735136.98,
+        "ajusteDiretoCount": 278,
+        "ajusteDiretoValueEUR": 7526445.49,
+        "distinctBuyers": 164,
         "firstYear": 2012,
         "lastYear": 2026,
-        "duringLinkCount": 46,
-        "duringLinkValueEUR": 1157132,
+        "duringLinkCount": 59,
+        "duringLinkValueEUR": 1369173.05,
         "byYear": [
           [
             2012,
@@ -139,12 +156,12 @@
           [
             2025,
             35,
-            879527.67
+            882239.05
           ],
           [
             2026,
-            16,
-            433966.12
+            29,
+            643295.79
           ]
         ]
       }
@@ -154,6 +171,24 @@
       "displayName": "Universidade Lusíada de Lisboa",
       "canonicalName": "Fundação Minerva - Cultura - Ensino e Investigação Cientifíca",
       "links": [
+        {
+          "kind": "activity",
+          "declarationId": 14695,
+          "ongoing": false,
+          "declaredRole": "Professor Universitário",
+          "declaredStartDate": "2018-02-02T11:09:00Z",
+          "declaredEndDate": "2022-06-01T10:09:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "other_activity",
+          "declarationId": 14695,
+          "ongoing": false,
+          "declaredRole": "docencia",
+          "declaredStartDate": "2018-02-02T11:20:00Z",
+          "declaredEndDate": "2023-06-01T10:21:00Z",
+          "declarationYear": 2026
+        },
         {
           "kind": "activity",
           "declarationId": 13136,
@@ -282,9 +317,27 @@
     },
     {
       "nif": "503539473",
-      "displayName": "Municipio de Albufeira",
+      "displayName": "Município de Albufeira",
       "canonicalName": "Município de Albufeira",
       "links": [
+        {
+          "kind": "activity",
+          "declarationId": 14695,
+          "ongoing": false,
+          "declaredRole": "Vice-Presidente",
+          "declaredStartDate": "2021-09-01T15:37:00Z",
+          "declaredEndDate": "2025-11-01T15:01:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "activity",
+          "declarationId": 14695,
+          "ongoing": false,
+          "declaredRole": "Vereador sem pelouros",
+          "declaredStartDate": "2025-10-13T11:36:00Z",
+          "declaredEndDate": "2026-03-02T12:36:00Z",
+          "declarationYear": 2026
+        },
         {
           "kind": "activity",
           "declarationId": 13136,
@@ -358,6 +411,14 @@
       "links": [
         {
           "kind": "shareholding",
+          "declarationId": 14695,
+          "ongoing": true,
+          "declaredSharePercent": 0.8,
+          "declaredSocialValueEUR": 400000,
+          "declarationYear": 2026
+        },
+        {
+          "kind": "shareholding",
           "declarationId": 13136,
           "ongoing": true,
           "declaredSharePercent": 0.8,
@@ -405,6 +466,6 @@
   "totals": {
     "linkedCompanies": 4,
     "companiesWithContracts": 2,
-    "totalExposureEUR": 12641666.43
+    "totalExposureEUR": 12853707.48
   }
 }

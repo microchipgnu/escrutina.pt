@@ -7,14 +7,14 @@
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 19,
+    "totalContracts": 22,
     "supplierCount": 0,
     "supplierTotalEUR": 0,
-    "buyerCount": 19,
-    "buyerTotalEUR": 1130763.47
+    "buyerCount": 22,
+    "buyerTotalEUR": 1249817.77
   },
   "politicians": [
     {
@@ -164,6 +164,18 @@
           "valueEUR": 275177.1
         },
         "competitorCount": 0
+      },
+      {
+        "year": 2026,
+        "supplier": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "buyer": {
+          "count": 3,
+          "valueEUR": 119054.3
+        },
+        "competitorCount": 0
       }
     ],
     "byProcedureType": {},
@@ -233,6 +245,24 @@
         "object": "Aquisição e Instalação de Sistema de Produção de Água Quente/Fria com Bombas de Calor"
       },
       {
+        "id": 15914915,
+        "date": "2026-10-19",
+        "procedureType": "Consulta Prévia",
+        "valueEUR": 55946.8,
+        "otherPartyNif": "500695024",
+        "otherPartyName": "Construções Vieira Mendes, Lda",
+        "object": "Alcatroamentos 2026"
+      },
+      {
+        "id": 15830994,
+        "date": "2026-09-29",
+        "procedureType": "Consulta Prévia",
+        "valueEUR": 55907.5,
+        "otherPartyNif": "513733272",
+        "otherPartyName": "Tracomourem, Unipessoal, Lda",
+        "object": "Empreitada Reformulação do Centro de Saúde de S. Pedro de Tomar"
+      },
+      {
         "id": 11390742,
         "date": "2025-04-10",
         "procedureType": "Consulta Prévia",
@@ -256,7 +286,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 40730,
         "otherPartyNif": "500681490",
-        "otherPartyName": "Construções Vias Manso",
+        "otherPartyName": "Construções Vias Manso; Ldª",
         "object": "Pavimentação das Rua do Moinho - (Alverangel), Largo de S. Sebastião, Travessa da Rua Projectada, Rua do Mirante, Rua das Piteiras"
       },
       {
@@ -317,6 +347,13 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 10000,
         "object": "Contratação de serviços de máquinas e limpeza de vias"
+      },
+      {
+        "id": 15525579,
+        "date": "2026-08-03",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 7200,
+        "object": "Campo de Férias 2026 - Fornecimento de refeições"
       }
     ],
     "competitorTop": [],
@@ -337,7 +374,7 @@
       "meanDiscountPct": null
     },
     "distinctBuyers": 0,
-    "distinctSuppliers": 7,
+    "distinctSuppliers": 8,
     "topBuyers": [],
     "topSuppliers": [
       {
@@ -365,22 +402,28 @@
         "valueEUR": 71039.6
       },
       {
+        "nif": "513733272",
+        "name": "TRACOMOUREM UNIPESSOAL LDA",
+        "count": 2,
+        "valueEUR": 68647.5
+      },
+      {
         "nif": "513818537",
         "name": "Pedro José Graça - Canalizações Unipessoal, Lda",
         "count": 1,
         "valueEUR": 64780
       },
       {
+        "nif": "500695024",
+        "name": "Construções Vieira Mendes, Lda",
+        "count": 1,
+        "valueEUR": 55946.8
+      },
+      {
         "nif": "504534297",
         "name": "Forminorte - Construções Unipessoal Lda",
         "count": 1,
         "valueEUR": 17610
-      },
-      {
-        "nif": "513733272",
-        "name": "TRACOMOUREM UNIPESSOAL LDA",
-        "count": 1,
-        "valueEUR": 12740
       }
     ]
   }

@@ -10,17 +10,43 @@
       "board": "Câmara Municipal",
       "startDate": "2025-10-30T00:00:00.000Z",
       "endDate": null,
+      "natureTypeLabel": "Substituição",
+      "year": 2026
+    },
+    {
+      "role": "Presidente",
+      "entity": "Câmara Municipal de Vila Nova de Foz Côa",
+      "board": "Câmara Municipal",
+      "startDate": "2025-10-30T00:00:00.000Z",
+      "endDate": null,
       "natureTypeLabel": "ReElection",
       "year": 2025
     }
   ],
-  "declarationCount": 1,
-  "mostRecentDeclarationId": 11256,
+  "declarationCount": 2,
+  "mostRecentDeclarationId": 14979,
   "parliamentary": null,
-  "companies": [],
+  "companies": [
+    {
+      "nif": "508981905",
+      "displayName": "Decorxisto",
+      "links": [
+        {
+          "kind": "shareholding",
+          "declarationId": 14979,
+          "ongoing": true,
+          "declaredSharePercent": 0.5834,
+          "declaredSocialValueEUR": 2917000,
+          "declarationYear": 2026
+        }
+      ],
+      "tier": "A",
+      "exposure": null
+    }
+  ],
   "selfContracting": null,
   "totals": {
-    "linkedCompanies": 0,
+    "linkedCompanies": 1,
     "companiesWithContracts": 0,
     "totalExposureEUR": 0
   }

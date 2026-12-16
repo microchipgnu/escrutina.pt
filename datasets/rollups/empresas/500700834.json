@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
   "nif": "500700834",
-  "canonicalName": "Ana - Aeroportos de Portugal, S.A",
+  "canonicalName": "Aeroportos Ana",
   "declaredNames": [
     "Ana - Aeroportos de Portugal S.A"
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 948,
-    "supplierCount": 12,
-    "supplierTotalEUR": 132375.84,
+    "totalContracts": 950,
+    "supplierCount": 14,
+    "supplierTotalEUR": 207898.29,
     "buyerCount": 936,
     "buyerTotalEUR": 210207377.45
   },
@@ -29,15 +29,15 @@
       ],
       "ongoing": true,
       "exposure": {
-        "contractCount": 12,
-        "totalValueEUR": 132375.84,
+        "contractCount": 14,
+        "totalValueEUR": 207898.29,
         "ajusteDiretoCount": 3,
         "ajusteDiretoValueEUR": 193.82,
-        "distinctBuyers": 3,
+        "distinctBuyers": 4,
         "firstYear": 2012,
         "lastYear": 2026,
-        "duringLinkCount": 12,
-        "duringLinkValueEUR": 132375.84
+        "duringLinkCount": 14,
+        "duringLinkValueEUR": 207898.29
       }
     }
   ],
@@ -106,8 +106,8 @@
       {
         "year": 2026,
         "supplier": {
-          "count": 2,
-          "valueEUR": 31508.8
+          "count": 4,
+          "valueEUR": 107031.25
         },
         "buyer": {
           "count": 0,
@@ -118,8 +118,8 @@
     ],
     "byProcedureType": {
       "Contratação excluída II": {
-        "count": 9,
-        "valueEUR": 132182.02
+        "count": 11,
+        "valueEUR": 207704.47
       },
       "Ajuste Direto Regime Geral": {
         "count": 3,
@@ -128,12 +128,30 @@
     },
     "supplierTop": [
       {
+        "id": 15992578,
+        "date": "2026-11-10",
+        "procedureType": "Contratação excluída II",
+        "valueEUR": 44201.63,
+        "otherPartyNif": "600006662",
+        "otherPartyName": "Comando Distrital Psp de Beja",
+        "object": "Pagamento dos encargos referente aos consumos com água, eletricidade, comunicações, dados e tubagens da Divisão de Segurança Aeroportuária e"
+      },
+      {
+        "id": 15992362,
+        "date": "2026-11-10",
+        "procedureType": "Contratação excluída II",
+        "valueEUR": 31320.82,
+        "otherPartyNif": "600006662",
+        "otherPartyName": "Comando Distrital Psp de Beja",
+        "object": "Pagamento dos encargos referente aos consumos com água, eletricidade, comunicações, dados e tubagens da Divisão de Segurança Aeroportuária e"
+      },
+      {
         "id": 11656799,
         "date": "2025-05-30",
         "procedureType": "Contratação excluída II",
         "valueEUR": 28455.28,
         "otherPartyNif": "600084779",
-        "otherPartyName": "Autoridade Tributária e Aduaneira",
+        "otherPartyName": "AUTORIDADE TRIBUTARIA ADUANEIRA",
         "object": "Serviço de avença de estacionamento de viaturas nas áreas do domínio público aeroportuário"
       },
       {
@@ -142,7 +160,7 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 25359.59,
         "otherPartyNif": "600084779",
-        "otherPartyName": "Autoridade Tributária e Aduaneira",
+        "otherPartyName": "AUTORIDADE TRIBUTARIA ADUANEIRA",
         "object": "Serviços de estacionamento de viaturas nas áreas do domínio público aeroportuário"
       },
       {
@@ -151,7 +169,7 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 21902.4,
         "otherPartyNif": "600084779",
-        "otherPartyName": "Autoridade Tributária e Aduaneira",
+        "otherPartyName": "AUTORIDADE TRIBUTARIA ADUANEIRA",
         "object": "Formação externa \"Ação de Sensibilização em Segurança da Aviação Civil\" para os trabalhadores das alfândegas dos aeroportos de Lisboa, Porto"
       },
       {
@@ -160,7 +178,7 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 13327.8,
         "otherPartyNif": "600084779",
-        "otherPartyName": "Autoridade Tributária e Aduaneira",
+        "otherPartyName": "AUTORIDADE TRIBUTARIA ADUANEIRA",
         "object": "Formação externa \"Ação de Sensibilização em Segurança da Aviação Civil\""
       },
       {
@@ -169,7 +187,7 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 9687.55,
         "otherPartyNif": "510265600",
-        "otherPartyName": "Instituto Português do Mar e da Atmosfera, I. P.",
+        "otherPartyName": "Instituto Português do Mar e da Atmosfera, IP",
         "object": "Aquisição de serviços para  avenças relativas ao estacionamento, das viaturas dos trabalhadores do CMAL, no parque de estacionamento do Aero"
       },
       {
@@ -187,7 +205,7 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 9561.65,
         "otherPartyNif": "510265600",
-        "otherPartyName": "Instituto Português do Mar e da Atmosfera, I. P.",
+        "otherPartyName": "Instituto Português do Mar e da Atmosfera, IP",
         "object": "Aquisição de serviços públicos dos centros meteorológicos instalados nas infraestruturas da ANA-Aeroportos"
       },
       {
@@ -196,7 +214,7 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 8159.91,
         "otherPartyNif": "510265600",
-        "otherPartyName": "Instituto Português do Mar e da Atmosfera, I. P.",
+        "otherPartyName": "Instituto Português do Mar e da Atmosfera, IP",
         "object": "Despesas de utilização das instalações da ANA Aeroportos de Portugal, S.A."
       },
       {
@@ -205,7 +223,7 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 6121.44,
         "otherPartyNif": "600084779",
-        "otherPartyName": "Autoridade Tributária e Aduaneira",
+        "otherPartyName": "AUTORIDADE TRIBUTARIA ADUANEIRA",
         "object": "Formação externa \"Ação de Sensibilização em Segurança da Aviação Civil\""
       },
       {
@@ -214,7 +232,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 134.02,
         "otherPartyNif": "600045234",
-        "otherPartyName": "Direcção-Geral de Veterinária",
+        "otherPartyName": "Direção-Geral de Alimentação e Veterinária",
         "object": "Aquisição de Serviços - ANA Aeoportos de Portugal, SA    (PIF de Lisboa)"
       },
       {
@@ -232,7 +250,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 27.09,
         "otherPartyNif": "600045234",
-        "otherPartyName": "Direcção-Geral de Veterinária",
+        "otherPartyName": "Direção-Geral de Alimentação e Veterinária",
         "object": "Aquisição de Serviços"
       }
     ],
@@ -661,8 +679,8 @@
         "date": "2012-02-02",
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 32500,
-        "otherPartyNif": "502161078",
-        "otherPartyName": "KPMG & Associados - Sociedade de Revisores Oficiais de Contas, S.A.",
+        "otherPartyNif": "506944670",
+        "otherPartyName": "KPMG II - Consultores de Negócios, S.A.",
         "object": "O contrato tem por objecto a realização de uma análise e avaliação da situação atual da função de Auditoria Interna da ANA, S.A. face às boa"
       },
       {
@@ -701,24 +719,30 @@
       "withAnuncioCount": 0,
       "meanDiscountPct": null
     },
-    "distinctBuyers": 3,
+    "distinctBuyers": 4,
     "distinctSuppliers": 96,
     "topBuyers": [
       {
         "nif": "600084779",
-        "name": "Autoridade Tributária e Aduaneira",
+        "name": "AUTORIDADE TRIBUTARIA ADUANEIRA",
         "count": 5,
         "valueEUR": 95166.51
       },
       {
+        "nif": "600006662",
+        "name": "Comando Distrital Psp de Beja",
+        "count": 2,
+        "valueEUR": 75522.45
+      },
+      {
         "nif": "510265600",
-        "name": "Instituto Português do Mar e da Atmosfera, I. P.",
+        "name": "Instituto Português do Mar e da Atmosfera, IP",
         "count": 4,
         "valueEUR": 37015.51
       },
       {
         "nif": "600045234",
-        "name": "Direcção-Geral de Veterinária",
+        "name": "Direção-Geral de Alimentação e Veterinária",
         "count": 3,
         "valueEUR": 193.82
       }

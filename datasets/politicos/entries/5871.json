@@ -2,9 +2,33 @@
   "schemaVersion": 1,
   "holderId": 5871,
   "name": "Eva Luna Brás Pinho",
-  "nif": "258276584",
+  "nif": null,
   "oppositionKeys": [],
   "declarations": [
+    {
+      "declarationId": 14596,
+      "natureType": 16,
+      "natureTypeLabel": "Replace",
+      "year": 2026,
+      "startDate": "2024-03-26T18:30:00.000Z",
+      "endDate": null,
+      "entity": "Assembleia da República",
+      "board": "Assembleia da República",
+      "role": "Deputado",
+      "deliveryDate": "2026-08-13T22:47:42.577Z"
+    },
+    {
+      "declarationId": 14345,
+      "natureType": 16,
+      "natureTypeLabel": "Replace",
+      "year": 2026,
+      "startDate": "2025-06-02T23:00:00.000Z",
+      "endDate": null,
+      "entity": "Assembleia da República - XVII Legislatura",
+      "board": "Assembleia da República",
+      "role": "Deputado",
+      "deliveryDate": "2026-07-17T12:07:04.383Z"
+    },
     {
       "declarationId": 6724,
       "natureType": 32,
@@ -54,8 +78,211 @@
       "deliveryDate": "2024-05-27T20:00:11.587Z"
     }
   ],
-  "mostRecentDeclarationId": 6724,
+  "mostRecentDeclarationId": 14596,
   "content": [
+    {
+      "declarationId": 14596,
+      "fields": [
+        {
+          "uuid": "b8de313d-cc0d-445d-b211-368794d7a2df",
+          "label": "Exercício de funções em regime de exclusividade",
+          "type": "RadioBtn",
+          "value": "0"
+        },
+        {
+          "uuid": "54854c64-5845-40bb-a536-8c03da55420a",
+          "label": "Sexo",
+          "type": "RadioBtn",
+          "value": "F"
+        },
+        {
+          "uuid": "a5bf96eb-8af0-4c05-bb76-a15f57f8490d",
+          "label": "Naturalidade",
+          "type": "Text",
+          "value": "São Domingos de Rana"
+        },
+        {
+          "uuid": "25fa81a1-70d2-4fca-8292-4717ba2e8cdb",
+          "label": "Data nascimento",
+          "type": "DatePicker",
+          "value": "1999-12-04T00:00:00"
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826211",
+          "label": "Estado Civil",
+          "type": "Multiselect",
+          "value": 0
+        },
+        {
+          "uuid": "2b75bfd8-392e-49d7-866f-1353a5e765c3",
+          "label": "Concelho",
+          "type": "Text",
+          "value": "CASCAIS"
+        }
+      ],
+      "lists": [
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 0,
+          "cells": {
+            "col1": "Membro da Assembleia Municipal",
+            "col2": "Município de Cascais",
+            "col3": "Política",
+            "col4": "Praça 5 de Outubro 2754-501 CASCAIS",
+            "col5": "1",
+            "col6": "2021-10-18T23:00:00Z",
+            "col7": null,
+            "col8": "false",
+            "col9": "505187531"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 1,
+          "cells": {
+            "col1": "Advogada-Estagiária",
+            "col2": "Morais Leitão, Galvão Teles, Soares da Silva e Associados",
+            "col3": "Advocacia",
+            "col4": "Rua Castilho nº165",
+            "col5": "1",
+            "col6": "2022-09-21T18:36:00Z",
+            "col7": "2024-05-31T10:38:00Z",
+            "col8": "false",
+            "col9": "503095303"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 2,
+          "cells": {
+            "col1": "Comentadora ",
+            "col2": "TVI – Televisão Independente, SA",
+            "col3": "Comentário Político/ atualidade ",
+            "col4": "Rua Mário Castelhano, 40 – Queluz de Baixo – 2734-502 Barcar",
+            "col5": "1",
+            "col6": "2025-02-14T00:00:00Z",
+            "col7": null,
+            "col8": "false",
+            "col9": "502529750"
+          }
+        }
+      ],
+      "hiddenByReason": {
+        "0": 204,
+        "1": 84,
+        "4": 11,
+        "5": 1
+      }
+    },
+    {
+      "declarationId": 14345,
+      "fields": [
+        {
+          "uuid": "b8de313d-cc0d-445d-b211-368794d7a2df",
+          "label": "Exercício de funções em regime de exclusividade",
+          "type": "RadioBtn",
+          "value": "1"
+        },
+        {
+          "uuid": "54854c64-5845-40bb-a536-8c03da55420a",
+          "label": "Sexo",
+          "type": "RadioBtn",
+          "value": "F"
+        },
+        {
+          "uuid": "a5bf96eb-8af0-4c05-bb76-a15f57f8490d",
+          "label": "Naturalidade",
+          "type": "Text",
+          "value": "São Domingos de Rana"
+        },
+        {
+          "uuid": "25fa81a1-70d2-4fca-8292-4717ba2e8cdb",
+          "label": "Data nascimento",
+          "type": "DatePicker",
+          "value": "1999-12-04T00:00:00"
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826211",
+          "label": "Estado Civil",
+          "type": "Multiselect",
+          "value": 0
+        },
+        {
+          "uuid": "2b75bfd8-392e-49d7-866f-1353a5e765c3",
+          "label": "Concelho",
+          "type": "Text",
+          "value": "CASCAIS"
+        }
+      ],
+      "lists": [
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 0,
+          "cells": {
+            "col1": "Membro da Assembleia Municipal",
+            "col2": "Município de Cascais",
+            "col3": "Política",
+            "col4": "Praça 5 de Outubro 2754-501 CASCAIS",
+            "col5": "0",
+            "col6": "2021-10-18T23:00:00Z",
+            "col7": null,
+            "col8": "false",
+            "col9": "505187531"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 1,
+          "cells": {
+            "col1": "Advogada-Estagiária",
+            "col2": "Morais Leitão, Galvão Teles, Soares da Silva e Associados",
+            "col3": "Advocacia",
+            "col4": "Rua Castilho nº165",
+            "col5": "1",
+            "col6": "2022-09-21T18:36:00Z",
+            "col7": "2024-05-31T10:38:00Z",
+            "col8": "false",
+            "col9": "503095303"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 2,
+          "cells": {
+            "col1": "Comentadora ",
+            "col2": "TVI – Televisão Independente, SA",
+            "col3": "Comentário Político/ atualidade ",
+            "col4": "Rua Mário Castelhano, 40 – Queluz de Baixo – 2734-502 Barcar",
+            "col5": "1",
+            "col6": "2025-02-14T00:00:00Z",
+            "col7": "2025-12-31T00:00:00Z",
+            "col8": "false",
+            "col9": "502529750"
+          }
+        },
+        {
+          "templateUuid": "62fb0107-a68d-4ba2-822b-bc8adc54369b",
+          "rowIndex": 0,
+          "cells": {
+            "col1": "Senhas de presença e apoio à deslocação",
+            "col2": "Município de Cascais ",
+            "col3": "Administração Local do Estado ",
+            "col4": "Membro da Assembleia Municipal ",
+            "col5": "2021-10-19T14:21:00Z",
+            "col6": "505187531",
+            "col7": null,
+            "col8": 0,
+            "col9": null
+          }
+        }
+      ],
+      "hiddenByReason": {
+        "0": 209,
+        "1": 86,
+        "4": 11,
+        "5": 1
+      }
+    },
     {
       "declarationId": 6724,
       "fields": [
@@ -406,7 +633,7 @@
   "provenance": {
     "sourceId": "entidade_transparencia",
     "sourceUrl": "https://entidadetransparencia.pt/titularidades/holder-5871/declaracoes",
-    "fetchedAt": "2026-04-22T16:13:28.367Z",
+    "fetchedAt": "2026-12-16T15:53:27.033Z",
     "extractorVersion": "ept-declarations@0.2.0"
   }
 }

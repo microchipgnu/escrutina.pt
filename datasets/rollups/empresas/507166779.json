@@ -7,14 +7,14 @@
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 2,
+    "totalContracts": 3,
     "supplierCount": 0,
     "supplierTotalEUR": 0,
-    "buyerCount": 2,
-    "buyerTotalEUR": 85694.67
+    "buyerCount": 3,
+    "buyerTotalEUR": 115662.67
   },
   "politicians": [
     {
@@ -44,6 +44,18 @@
           "valueEUR": 85694.67
         },
         "competitorCount": 0
+      },
+      {
+        "year": 2026,
+        "supplier": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "buyer": {
+          "count": 1,
+          "valueEUR": 29968
+        },
+        "competitorCount": 0
       }
     ],
     "byProcedureType": {},
@@ -57,6 +69,15 @@
         "otherPartyNif": "505675498",
         "otherPartyName": "CAETANOBUS - FABRICAÇÃO DE CARROÇARIAS, S.A.",
         "object": "Aquisição de um Mini Autocarro de passageiros de 26 Lugares + Guia +Motorista"
+      },
+      {
+        "id": 15477419,
+        "date": "2026-08-10",
+        "procedureType": "Consulta Prévia",
+        "valueEUR": 29968,
+        "otherPartyNif": "505154870",
+        "otherPartyName": "Predilethes - Construções, L.da",
+        "object": "Requalificação da Rua do Beco"
       },
       {
         "id": 527149,
@@ -86,7 +107,7 @@
       "meanDiscountPct": null
     },
     "distinctBuyers": 0,
-    "distinctSuppliers": 2,
+    "distinctSuppliers": 3,
     "topBuyers": [],
     "topSuppliers": [
       {
@@ -94,6 +115,12 @@
         "name": "CAETANOBUS - FABRICAÇÃO DE CARROÇARIAS, S.A.",
         "count": 1,
         "valueEUR": 74694.67
+      },
+      {
+        "nif": "505154870",
+        "name": "Predilethes - Construções, L.da",
+        "count": 1,
+        "valueEUR": 29968
       },
       {
         "nif": "500239037",

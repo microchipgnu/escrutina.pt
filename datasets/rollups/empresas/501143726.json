@@ -7,14 +7,14 @@
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 1094,
-    "supplierCount": 1,
-    "supplierTotalEUR": 9300,
-    "buyerCount": 1093,
-    "buyerTotalEUR": 54348956.16
+    "totalContracts": 1167,
+    "supplierCount": 4,
+    "supplierTotalEUR": 242121.38,
+    "buyerCount": 1163,
+    "buyerTotalEUR": 56572319.44
   },
   "politicians": [
     {
@@ -29,15 +29,15 @@
       ],
       "ongoing": false,
       "exposure": {
-        "contractCount": 1,
-        "totalValueEUR": 9300,
+        "contractCount": 4,
+        "totalValueEUR": 242121.38,
         "ajusteDiretoCount": 1,
         "ajusteDiretoValueEUR": 9300,
-        "distinctBuyers": 1,
+        "distinctBuyers": 2,
         "firstYear": 2023,
-        "lastYear": 2023,
-        "duringLinkCount": 0,
-        "duringLinkValueEUR": 0
+        "lastYear": 2026,
+        "duringLinkCount": 1,
+        "duringLinkValueEUR": 106000
       }
     }
   ],
@@ -190,8 +190,8 @@
       {
         "year": 2024,
         "supplier": {
-          "count": 0,
-          "valueEUR": 0
+          "count": 1,
+          "valueEUR": 51184.64
         },
         "buyer": {
           "count": 104,
@@ -202,29 +202,33 @@
       {
         "year": 2025,
         "supplier": {
-          "count": 0,
-          "valueEUR": 0
+          "count": 1,
+          "valueEUR": 75636.74
         },
         "buyer": {
-          "count": 118,
-          "valueEUR": 9767128.12
+          "count": 119,
+          "valueEUR": 9797128.12
         },
         "competitorCount": 0
       },
       {
         "year": 2026,
         "supplier": {
-          "count": 0,
-          "valueEUR": 0
+          "count": 1,
+          "valueEUR": 106000
         },
         "buyer": {
-          "count": 70,
-          "valueEUR": 3483250.45
+          "count": 128,
+          "valueEUR": 5236160.19
         },
         "competitorCount": 0
       }
     ],
     "byProcedureType": {
+      "Contratação excluída II": {
+        "count": 3,
+        "valueEUR": 232821.38
+      },
       "Ajuste Direto Regime Geral": {
         "count": 1,
         "valueEUR": 9300
@@ -232,13 +236,40 @@
     },
     "supplierTop": [
       {
+        "id": 15999092,
+        "date": "2026-07-31",
+        "procedureType": "Contratação excluída II",
+        "valueEUR": 106000,
+        "otherPartyNif": "504593447",
+        "otherPartyName": "Associação Promotora do Ensino Profissional da Beira Transmontana - Escola Profissional de Trancoso",
+        "object": "Prestação de serviços de alojamento para o ano letivo 2026/2027 na residência de estudantes"
+      },
+      {
+        "id": 15738939,
+        "date": "2025-08-01",
+        "procedureType": "Contratação excluída II",
+        "valueEUR": 75636.74,
+        "otherPartyNif": "504593447",
+        "otherPartyName": "Associação Promotora do Ensino Profissional da Beira Transmontana - Escola Profissional de Trancoso",
+        "object": "Aquisição de serviços de alojamento para alunos da Escola Profissional de Trancoso"
+      },
+      {
+        "id": 15873538,
+        "date": "2024-08-29",
+        "procedureType": "Contratação excluída II",
+        "valueEUR": 51184.64,
+        "otherPartyNif": "504593447",
+        "otherPartyName": "Associação Promotora do Ensino Profissional da Beira Transmontana - Escola Profissional de Trancoso",
+        "object": "Prestação de serviços de alojamento a alunos da Escola Profissional de Trancoso"
+      },
+      {
         "id": 10156619,
         "date": "2023-06-15",
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 9300,
         "valueAmendedEUR": 8365,
         "otherPartyNif": "501442600",
-        "otherPartyName": "Instituto do Emprego e da Formação Profissional, I. P.",
+        "otherPartyName": "Centro de Formação e Reabilitação Profissional de Alcoitão",
         "object": "PR2023431/330 - Aquisição de Serviços de Formação - Aluguer de Espaço Formativo -Técnico/a de Distribuição EFA"
       }
     ],
@@ -287,6 +318,7 @@
         "date": "2025-10-14",
         "procedureType": "Concurso público",
         "valueEUR": 961543.76,
+        "valueAmendedEUR": 1033540.93,
         "discountPct": 0.1315,
         "otherPartyNif": "509214460",
         "otherPartyName": "INTERIORUNICO, LDA",
@@ -490,6 +522,8 @@
         "procedureType": "Concurso público",
         "valueEUR": 353509.05,
         "valueAmendedEUR": 452509.05,
+        "otherPartyNif": "980245974",
+        "otherPartyName": "Endesa Energia, S.A. - Sucursal Portugal",
         "object": "Aquisição, por Lotes, do fornecimento de energia elétrica em MT, BTE, BTN e IP"
       },
       {
@@ -537,6 +571,7 @@
         "date": "2026-04-02",
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 282000,
+        "valueAmendedEUR": 282000,
         "otherPartyNif": "505395649",
         "otherPartyName": "SIMULTÂNEO DE IDEIAS E MÚSICA PRODUÇÃO DE EVENTOS CULTURAIS LDA",
         "object": "Aquisição de serviços de animação musical para o Festival de Música no Castelo e Feira de São Bartolomeu 2026"
@@ -748,8 +783,8 @@
       "valueEUR": 0
     },
     "buyerNotShown": {
-      "count": 936,
-      "valueEUR": 22753210.01
+      "count": 995,
+      "valueEUR": 24536119.75
     },
     "amendments": {
       "amendedContractCount": 1,
@@ -759,12 +794,18 @@
       "withAnuncioCount": 0,
       "meanDiscountPct": null
     },
-    "distinctBuyers": 1,
-    "distinctSuppliers": 295,
+    "distinctBuyers": 2,
+    "distinctSuppliers": 315,
     "topBuyers": [
       {
+        "nif": "504593447",
+        "name": "Associação Promotora do Ensino Profissional da Beira Transmontana - Escola Profissional de Trancoso",
+        "count": 3,
+        "valueEUR": 232821.38
+      },
+      {
         "nif": "501442600",
-        "name": "Instituto do Emprego e da Formação Profissional, I. P.",
+        "name": "Centro de Formação e Reabilitação Profissional de Alcoitão",
         "count": 1,
         "valueEUR": 9300
       }
@@ -773,8 +814,8 @@
       {
         "nif": "508005833",
         "name": "EDIBEIRAS - Edifícios e Obras Públicas das Beiras, Lda.",
-        "count": 19,
-        "valueEUR": 7330950.25
+        "count": 20,
+        "valueEUR": 7429483
       },
       {
         "nif": "508307880",
@@ -803,8 +844,8 @@
       {
         "nif": "505395649",
         "name": "Simultâneo de Ideias e Música, Produção de Eventos Culturais, Limitada",
-        "count": 20,
-        "valueEUR": 1612929
+        "count": 21,
+        "valueEUR": 1741729
       },
       {
         "nif": "510287050",

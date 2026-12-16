@@ -7,14 +7,14 @@
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 4,
+    "totalContracts": 5,
     "supplierCount": 4,
     "supplierTotalEUR": 157594.13,
-    "buyerCount": 0,
-    "buyerTotalEUR": 0
+    "buyerCount": 1,
+    "buyerTotalEUR": 64000
   },
   "politicians": [
     {
@@ -78,6 +78,18 @@
           "valueEUR": 0
         },
         "competitorCount": 1
+      },
+      {
+        "year": 2026,
+        "supplier": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "buyer": {
+          "count": 1,
+          "valueEUR": 64000
+        },
+        "competitorCount": 0
       }
     ],
     "byProcedureType": {
@@ -128,7 +140,17 @@
         "object": "Aquisição de Serviços de Formação de Jovens - Academia J, agosto e setembro de 2025."
       }
     ],
-    "buyerTop": [],
+    "buyerTop": [
+      {
+        "id": 15644318,
+        "date": "2026-07-20",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 64000,
+        "otherPartyNif": "509285279",
+        "otherPartyName": "New Tour – Azores, S.A",
+        "object": "Objeto principal é a aquisição de serviços para o desenvolvimento, implementação e operacionalização de uma campanha turística integrada par"
+      }
+    ],
     "competitorTop": [
       {
         "id": 11793334,
@@ -157,7 +179,7 @@
       "meanDiscountPct": null
     },
     "distinctBuyers": 3,
-    "distinctSuppliers": 0,
+    "distinctSuppliers": 1,
     "topBuyers": [
       {
         "nif": "512044040",
@@ -178,6 +200,13 @@
         "valueEUR": 7520.4
       }
     ],
-    "topSuppliers": []
+    "topSuppliers": [
+      {
+        "nif": "509285279",
+        "name": "New Tour – Azores, S.A",
+        "count": 1,
+        "valueEUR": 64000
+      }
+    ]
   }
 }

@@ -7,14 +7,14 @@
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 4259,
-    "supplierCount": 5,
-    "supplierTotalEUR": 71650.75,
-    "buyerCount": 4254,
-    "buyerTotalEUR": 97303777.62
+    "totalContracts": 4444,
+    "supplierCount": 6,
+    "supplierTotalEUR": 72848.01,
+    "buyerCount": 4438,
+    "buyerTotalEUR": 116805557.5
   },
   "politicians": [
     {
@@ -30,13 +30,13 @@
       ],
       "ongoing": false,
       "exposure": {
-        "contractCount": 5,
-        "totalValueEUR": 71650.75,
+        "contractCount": 6,
+        "totalValueEUR": 72848.01,
         "ajusteDiretoCount": 5,
         "ajusteDiretoValueEUR": 71650.75,
-        "distinctBuyers": 2,
+        "distinctBuyers": 3,
         "firstYear": 2014,
-        "lastYear": 2022,
+        "lastYear": 2026,
         "duringLinkCount": 1,
         "duringLinkValueEUR": 2350.5
       }
@@ -147,8 +147,8 @@
           "valueEUR": 0
         },
         "buyer": {
-          "count": 649,
-          "valueEUR": 6070120.19
+          "count": 648,
+          "valueEUR": 6065815.89
         },
         "competitorCount": 0
       },
@@ -183,8 +183,8 @@
           "valueEUR": 0
         },
         "buyer": {
-          "count": 448,
-          "valueEUR": 15342704.22
+          "count": 449,
+          "valueEUR": 15385422.82
         },
         "competitorCount": 0
       },
@@ -195,28 +195,32 @@
           "valueEUR": 0
         },
         "buyer": {
-          "count": 287,
-          "valueEUR": 13403335.49
+          "count": 290,
+          "valueEUR": 17631304.7
         },
         "competitorCount": 0
       },
       {
         "year": 2026,
         "supplier": {
-          "count": 0,
-          "valueEUR": 0
+          "count": 1,
+          "valueEUR": 1197.26
         },
         "buyer": {
-          "count": 156,
-          "valueEUR": 3425290.11
+          "count": 297,
+          "valueEUR": 17970076.68
         },
-        "competitorCount": 0
+        "competitorCount": 33
       }
     ],
     "byProcedureType": {
       "Ajuste Direto Regime Geral": {
         "count": 5,
         "valueEUR": 71650.75
+      },
+      "Contratação excluída II": {
+        "count": 1,
+        "valueEUR": 1197.26
       }
     },
     "supplierTop": [
@@ -244,7 +248,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 11257.2,
         "otherPartyNif": "509822932",
-        "otherPartyName": "Centro Hospitalar de Leiria, E. P. E.",
+        "otherPartyName": "Unidade Local de Saúde da Região de Leiria, EPE",
         "object": "0168E16- SIGIC"
       },
       {
@@ -264,9 +268,28 @@
         "otherPartyNif": "503767336",
         "otherPartyName": "Centro de Medicina de Reabilitação da Região Centro - Rovisco Pais",
         "object": "Prestação de serviços de assistente técnico conforme protocolo com HDFF"
+      },
+      {
+        "id": 15368016,
+        "date": "2026-07-22",
+        "procedureType": "Contratação excluída II",
+        "valueEUR": 1197.26,
+        "otherPartyNif": "508142156",
+        "otherPartyName": "Unidade Local de Saúde de Gaia\\/Espinho, EPE",
+        "object": "Pedido de autorização para a regularização de despesa realizada com SIGIC"
       }
     ],
     "buyerTop": [
+      {
+        "id": 15878443,
+        "date": "2025-11-20",
+        "procedureType": "Concurso público",
+        "valueEUR": 4197736.19,
+        "discountPct": -0.096,
+        "otherPartyNif": "507391160",
+        "otherPartyName": "CCR - Engenharia & Construção, S.A.",
+        "object": "Empreitada Serviço de Pneumologia e Gastroenterologia (PRR)"
+      },
       {
         "id": 12010402,
         "date": "2025-05-06",
@@ -278,6 +301,16 @@
         "object": "Empreitada Unidade de Cuidados de Convalescença e Hospital de Dia da Unidade Local de Saúde do Baixo Mondego, EPE (ULSBM, EPE)"
       },
       {
+        "id": 15975013,
+        "date": "2026-01-08",
+        "procedureType": "Concurso público",
+        "valueEUR": 3525616.05,
+        "discountPct": -0.1967,
+        "otherPartyNif": "507391160",
+        "otherPartyName": "CCR - Engenharia & Construção, S.A.",
+        "object": "Empreitada para reabilitação de fachadas"
+      },
+      {
         "id": 6854842,
         "date": "2020-08-03",
         "procedureType": "Concurso público",
@@ -286,6 +319,36 @@
         "otherPartyNif": "507391160",
         "otherPartyName": "Construções Corte Recto, Lda.",
         "object": "Empreitada do Bloco Operatório"
+      },
+      {
+        "id": 15413719,
+        "date": "2026-05-21",
+        "procedureType": "Concurso público",
+        "valueEUR": 2949900,
+        "discountPct": 0,
+        "otherPartyNif": "500357129",
+        "otherPartyName": "General Electric Healthcare Portugal, Sociedade Unipessoal, Lda.",
+        "object": "Aquisição, instalação de Ressonância Magnética e Tomografia Axial Computorizada (PRR)"
+      },
+      {
+        "id": 15877224,
+        "date": "2026-07-24",
+        "procedureType": "Concurso público",
+        "valueEUR": 1972578.03,
+        "discountPct": 0.0067,
+        "otherPartyNif": "513373101",
+        "otherPartyName": "Redemaior Engenharia, Lda.",
+        "object": "Empreitada para construção da nova Central Elétrica da ULSBM, EPE"
+      },
+      {
+        "id": 15879182,
+        "date": "2026-04-06",
+        "procedureType": "Concurso público",
+        "valueEUR": 1625936.62,
+        "discountPct": 0.0436,
+        "otherPartyNif": "507391160",
+        "otherPartyName": "CCR - Engenharia & Construção, S.A.",
+        "object": "Empreitada Reconversão do espaço da Cozinha para Serviço de Imagiologia (PRR)"
       },
       {
         "id": 11463599,
@@ -334,8 +397,8 @@
         "procedureType": "Concurso público",
         "valueEUR": 833926,
         "discountPct": 0.2339,
-        "otherPartyNif": "514728892",
-        "otherPartyName": "HidroCNT Instalações Mecânicas Lda",
+        "otherPartyNif": "507842278",
+        "otherPartyName": "OPERTEC - OPERAÇÃO E MANUTENÇÃO DE INSTALAÇÕES, LDA.",
         "object": "Execução das Instalações de Águas Quentes Sanitárias no âmbito do programa de fundos comunitários do POSEUR 01–12–03 FC–000185"
       },
       {
@@ -455,6 +518,16 @@
         "object": "Prestação de serviços de vigilância e segurança"
       },
       {
+        "id": 15429824,
+        "date": "2026-03-18",
+        "procedureType": "Concurso público",
+        "valueEUR": 411564.34,
+        "discountPct": 0.0541,
+        "otherPartyNif": "501689168",
+        "otherPartyName": "LUSITANIA-COMPANHIA DE SEGUROS, S.A.",
+        "object": "Seguro de acidentes de trabalho"
+      },
+      {
         "id": 6720553,
         "date": "2020-05-07",
         "procedureType": "Concurso público",
@@ -550,6 +623,15 @@
         "object": "Aquisição de refeições confecionadas para o HDFF, EPE"
       },
       {
+        "id": 15457560,
+        "date": "2026-04-22",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 337799.47,
+        "otherPartyNif": "500142858",
+        "otherPartyName": "ITAU - Instituto Técnico de Alimentação Humana, S.A.",
+        "object": "Refeições confecionadas"
+      },
+      {
         "id": 3294018,
         "date": "2017-04-28",
         "procedureType": "Concurso público",
@@ -567,6 +649,16 @@
         "otherPartyNif": "500126623",
         "otherPartyName": "Gertal",
         "object": "Aquisição de refeições confeccionadas para o Hospital Distrital da Figueira da Foz, EPE"
+      },
+      {
+        "id": 15572409,
+        "date": "2026-09-01",
+        "procedureType": "Concurso público",
+        "valueEUR": 323009.5,
+        "discountPct": 0,
+        "otherPartyNif": "505899914",
+        "otherPartyName": "Bonecare, Lda",
+        "object": "Componentes para cirurgias de membros superiores e inferiores"
       },
       {
         "id": 9301612,
@@ -674,90 +766,242 @@
         "otherPartyNif": "504458086",
         "otherPartyName": "Sá Limpa - Facility Services, Lda",
         "object": "Serviços de Higiene e Limpeza"
-      },
-      {
-        "id": 10738209,
-        "date": "2024-04-17",
-        "procedureType": "Ajuste Direto Regime Geral",
-        "valueEUR": 281649.12,
-        "otherPartyNif": "500142858",
-        "otherPartyName": "ITAU - Instituto Técnico de Alimentação Humana, S.A.",
-        "object": "Fornecimento de Refeições Confecionadas"
-      },
-      {
-        "id": 11482500,
-        "date": "2024-12-02",
-        "procedureType": "Concurso público",
-        "valueEUR": 281649.12,
-        "discountPct": 0.12,
-        "otherPartyNif": "500142858",
-        "otherPartyName": "ITAU",
-        "object": "Fornecimento de Refeições Confecionadas"
-      },
-      {
-        "id": 6464866,
-        "date": "2019-11-14",
-        "procedureType": "Ao abrigo de acordo-quadro (art.º 259.º)",
-        "valueEUR": 280008.6,
-        "otherPartyNif": "502540249",
-        "otherPartyName": "ASTELLAS FARMA LDA",
-        "object": "CONVITE À APRESENTAÇÃO DE PROPOSTA AO ABRIGO DOS ACORDOS QUADRO 2017/6 E 2017/61 PARA AS INSTITUIÇÕES DO SERVIÇO NACIONAL DE SAÚDE"
-      },
-      {
-        "id": 9138101,
-        "date": "2022-02-08",
-        "procedureType": "Ao abrigo de acordo-quadro (art.º 259.º)",
-        "valueEUR": 277044.01,
-        "otherPartyNif": "502540249",
-        "otherPartyName": "ASTELLAS FARMA, LDA",
-        "object": "AQUISIÇÃO DE MEDICAMENTOS DO FORO ONCOLÓGICO E IMUNOMODULADORES, AO ABRIGO DO ACORDO QUADRO 2021/006 DOS SPMS, EPE"
-      },
-      {
-        "id": 5429889,
-        "date": "2018-12-28",
-        "procedureType": "Ao abrigo de acordo-quadro (art.º 259.º)",
-        "valueEUR": 274695.12,
-        "otherPartyNif": "502540249",
-        "otherPartyName": "ASTELLAS FARMA, LDA",
-        "object": "L403 - Leuprorrelina (22,5 Mg; Pó e solv. p/ sol. Inj.; Seringa)\nE552 - enzalutamida (40 Mg; Cáps)"
-      },
-      {
-        "id": 10587969,
-        "date": "2024-02-28",
-        "procedureType": "Ajuste Direto Regime Geral",
-        "valueEUR": 272985.63,
-        "otherPartyNif": "504223933",
-        "otherPartyName": "MEDTRONIC PORTUGAL, LDA",
-        "object": "Sutura mecânica e Energia"
-      },
-      {
-        "id": 9935049,
-        "date": "2023-04-05",
-        "procedureType": "Ajuste Direto Regime Geral",
-        "valueEUR": 266210.97,
-        "otherPartyNif": "500142858",
-        "otherPartyName": "ITAU - Instituto Técnico de Alimentação Humana, S.A.,",
-        "object": "Prestação de Serviços para Fornecimento de Refeições Confecionadas"
-      },
-      {
-        "id": 10207635,
-        "date": "2023-08-23",
-        "procedureType": "Concurso público",
-        "valueEUR": 265483.64,
-        "discountPct": 0,
-        "otherPartyNif": "500142858",
-        "otherPartyName": "ITAU - Instituto Técnico de Alimentação Humana, S.A.",
-        "object": "Prestação de Serviços para Fornecimento de Refeições Confecionadas"
       }
     ],
-    "competitorTop": [],
+    "competitorTop": [
+      {
+        "id": 15364120,
+        "date": "2026-07-22",
+        "procedureType": "Contratação excluída II",
+        "valueEUR": 188709.09,
+        "otherPartyNif": "508142156",
+        "otherPartyName": "Unidade Local de Saúde de Gaia\\/Espinho, EPE",
+        "object": "Pedido de autorização para a regularização de despesa realizada com SIGIC"
+      },
+      {
+        "id": 15366712,
+        "date": "2026-07-22",
+        "procedureType": "Contratação excluída II",
+        "valueEUR": 80935.93,
+        "otherPartyNif": "508142156",
+        "otherPartyName": "Unidade Local de Saúde de Gaia\\/Espinho, EPE",
+        "object": "Pedido de autorização para a regularização de despesa realizada com SIGIC"
+      },
+      {
+        "id": 15367041,
+        "date": "2026-07-22",
+        "procedureType": "Contratação excluída II",
+        "valueEUR": 72483.16,
+        "otherPartyNif": "508142156",
+        "otherPartyName": "Unidade Local de Saúde de Gaia\\/Espinho, EPE",
+        "object": "Pedido de autorização para a regularização de despesa realizada com SIGIC"
+      },
+      {
+        "id": 15367147,
+        "date": "2026-07-22",
+        "procedureType": "Contratação excluída II",
+        "valueEUR": 63403.75,
+        "otherPartyNif": "508142156",
+        "otherPartyName": "Unidade Local de Saúde de Gaia\\/Espinho, EPE",
+        "object": "Pedido de autorização para a regularização de despesa realizada com SIGIC"
+      },
+      {
+        "id": 15367599,
+        "date": "2026-07-22",
+        "procedureType": "Contratação excluída II",
+        "valueEUR": 57637.16,
+        "otherPartyNif": "508142156",
+        "otherPartyName": "Unidade Local de Saúde de Gaia\\/Espinho, EPE",
+        "object": "Pedido de autorização para a regularização de despesa realizada com SIGIC"
+      },
+      {
+        "id": 15364012,
+        "date": "2026-07-22",
+        "procedureType": "Contratação excluída II",
+        "valueEUR": 49492.56,
+        "otherPartyNif": "508142156",
+        "otherPartyName": "Unidade Local de Saúde de Gaia\\/Espinho, EPE",
+        "object": "Pedido de autorização para a regularização de despesa realizada com SIGIC"
+      },
+      {
+        "id": 15367165,
+        "date": "2026-07-22",
+        "procedureType": "Contratação excluída II",
+        "valueEUR": 24163.6,
+        "otherPartyNif": "508142156",
+        "otherPartyName": "Unidade Local de Saúde de Gaia\\/Espinho, EPE",
+        "object": "Pedido de autorização para a regularização de despesa realizada com SIGIC"
+      },
+      {
+        "id": 15363732,
+        "date": "2026-07-22",
+        "procedureType": "Contratação excluída II",
+        "valueEUR": 21806.04,
+        "otherPartyNif": "508142156",
+        "otherPartyName": "Unidade Local de Saúde de Gaia\\/Espinho, EPE",
+        "object": "Pedido de autorização para a regularização de despesa realizada com SIGIC"
+      },
+      {
+        "id": 15363847,
+        "date": "2026-07-22",
+        "procedureType": "Contratação excluída II",
+        "valueEUR": 17477.27,
+        "otherPartyNif": "508142156",
+        "otherPartyName": "Unidade Local de Saúde de Gaia\\/Espinho, EPE",
+        "object": "Pedido de autorização para a regularização de despesa realizada com SIGIC"
+      },
+      {
+        "id": 15367075,
+        "date": "2026-07-22",
+        "procedureType": "Contratação excluída II",
+        "valueEUR": 16857.62,
+        "otherPartyNif": "508142156",
+        "otherPartyName": "Unidade Local de Saúde de Gaia\\/Espinho, EPE",
+        "object": "Pedido de autorização para a regularização de despesa realizada com SIGIC"
+      },
+      {
+        "id": 15367885,
+        "date": "2026-07-22",
+        "procedureType": "Contratação excluída II",
+        "valueEUR": 13109.24,
+        "otherPartyNif": "508142156",
+        "otherPartyName": "Unidade Local de Saúde de Gaia\\/Espinho, EPE",
+        "object": "Pedido de autorização para a regularização de despesa realizada com SIGIC"
+      },
+      {
+        "id": 15364033,
+        "date": "2026-07-22",
+        "procedureType": "Contratação excluída II",
+        "valueEUR": 10530.19,
+        "otherPartyNif": "508142156",
+        "otherPartyName": "Unidade Local de Saúde de Gaia\\/Espinho, EPE",
+        "object": "Pedido de autorização para a regularização de despesa realizada com SIGIC"
+      },
+      {
+        "id": 15363940,
+        "date": "2026-07-22",
+        "procedureType": "Contratação excluída II",
+        "valueEUR": 10445.54,
+        "otherPartyNif": "508142156",
+        "otherPartyName": "Unidade Local de Saúde de Gaia\\/Espinho, EPE",
+        "object": "Pedido de autorização para a regularização de despesa realizada com SIGIC"
+      },
+      {
+        "id": 15364223,
+        "date": "2026-07-22",
+        "procedureType": "Contratação excluída II",
+        "valueEUR": 10288.11,
+        "otherPartyNif": "508142156",
+        "otherPartyName": "Unidade Local de Saúde de Gaia\\/Espinho, EPE",
+        "object": "Pedido de autorização para a regularização de despesa realizada com SIGIC"
+      },
+      {
+        "id": 15367157,
+        "date": "2026-07-22",
+        "procedureType": "Contratação excluída II",
+        "valueEUR": 9982.12,
+        "otherPartyNif": "508142156",
+        "otherPartyName": "Unidade Local de Saúde de Gaia\\/Espinho, EPE",
+        "object": "Pedido de autorização para a regularização de despesa realizada com SIGIC"
+      },
+      {
+        "id": 15367769,
+        "date": "2026-07-22",
+        "procedureType": "Contratação excluída II",
+        "valueEUR": 9682.7,
+        "otherPartyNif": "508142156",
+        "otherPartyName": "Unidade Local de Saúde de Gaia\\/Espinho, EPE",
+        "object": "Pedido de autorização para a regularização de despesa realizada com SIGIC"
+      },
+      {
+        "id": 15366649,
+        "date": "2026-07-22",
+        "procedureType": "Contratação excluída II",
+        "valueEUR": 9533.65,
+        "otherPartyNif": "508142156",
+        "otherPartyName": "Unidade Local de Saúde de Gaia\\/Espinho, EPE",
+        "object": "Pedido de autorização para a regularização de despesa realizada com SIGIC"
+      },
+      {
+        "id": 15366929,
+        "date": "2026-07-22",
+        "procedureType": "Contratação excluída II",
+        "valueEUR": 5952.22,
+        "otherPartyNif": "508142156",
+        "otherPartyName": "Unidade Local de Saúde de Gaia\\/Espinho, EPE",
+        "object": "Pedido de autorização para a regularização de despesa realizada com SIGIC"
+      },
+      {
+        "id": 15367160,
+        "date": "2026-07-22",
+        "procedureType": "Contratação excluída II",
+        "valueEUR": 5760.55,
+        "otherPartyNif": "508142156",
+        "otherPartyName": "Unidade Local de Saúde de Gaia\\/Espinho, EPE",
+        "object": "Pedido de autorização para a regularização de despesa realizada com SIGIC"
+      },
+      {
+        "id": 15367664,
+        "date": "2026-07-22",
+        "procedureType": "Contratação excluída II",
+        "valueEUR": 5241.7,
+        "otherPartyNif": "508142156",
+        "otherPartyName": "Unidade Local de Saúde de Gaia\\/Espinho, EPE",
+        "object": "Pedido de autorização para a regularização de despesa realizada com SIGIC"
+      },
+      {
+        "id": 15367170,
+        "date": "2026-07-22",
+        "procedureType": "Contratação excluída II",
+        "valueEUR": 5225.37,
+        "otherPartyNif": "508142156",
+        "otherPartyName": "Unidade Local de Saúde de Gaia\\/Espinho, EPE",
+        "object": "Pedido de autorização para a regularização de despesa realizada com SIGIC"
+      },
+      {
+        "id": 15366769,
+        "date": "2026-07-22",
+        "procedureType": "Contratação excluída II",
+        "valueEUR": 4086.62,
+        "otherPartyNif": "508142156",
+        "otherPartyName": "Unidade Local de Saúde de Gaia\\/Espinho, EPE",
+        "object": "Pedido de autorização para a regularização de despesa realizada com SIGIC"
+      },
+      {
+        "id": 15366819,
+        "date": "2026-07-22",
+        "procedureType": "Contratação excluída II",
+        "valueEUR": 3343.24,
+        "otherPartyNif": "508142156",
+        "otherPartyName": "Unidade Local de Saúde de Gaia\\/Espinho, EPE",
+        "object": "Pedido de autorização para a regularização de despesa realizada com SIGIC"
+      },
+      {
+        "id": 15366975,
+        "date": "2026-07-22",
+        "procedureType": "Contratação excluída II",
+        "valueEUR": 3282.1,
+        "otherPartyNif": "508142156",
+        "otherPartyName": "Unidade Local de Saúde de Gaia\\/Espinho, EPE",
+        "object": "Pedido de autorização para a regularização de despesa realizada com SIGIC"
+      },
+      {
+        "id": 15363765,
+        "date": "2026-07-22",
+        "procedureType": "Contratação excluída II",
+        "valueEUR": 2658.46,
+        "otherPartyNif": "508142156",
+        "otherPartyName": "Unidade Local de Saúde de Gaia\\/Espinho, EPE",
+        "object": "Pedido de autorização para a regularização de despesa realizada com SIGIC"
+      }
+    ],
     "supplierNotShown": {
       "count": 0,
       "valueEUR": 0
     },
     "buyerNotShown": {
-      "count": 4238,
-      "valueEUR": 66426677.5
+      "count": 4382,
+      "valueEUR": 72093433.59
     },
     "amendments": {
       "amendedContractCount": 0,
@@ -767,8 +1011,8 @@
       "withAnuncioCount": 0,
       "meanDiscountPct": null
     },
-    "distinctBuyers": 2,
-    "distinctSuppliers": 564,
+    "distinctBuyers": 3,
+    "distinctSuppliers": 587,
     "topBuyers": [
       {
         "nif": "503767336",
@@ -778,12 +1022,30 @@
       },
       {
         "nif": "509822932",
-        "name": "Centro Hospitalar de Leiria, E. P. E.",
+        "name": "Unidade Local de Saúde da Região de Leiria, EPE",
         "count": 1,
         "valueEUR": 11257.2
+      },
+      {
+        "nif": "508142156",
+        "name": "Unidade Local de Saúde de Gaia\\/Espinho, EPE",
+        "count": 1,
+        "valueEUR": 1197.26
       }
     ],
     "topSuppliers": [
+      {
+        "nif": "507391160",
+        "name": "Construções Corte Recto, Lda.",
+        "count": 5,
+        "valueEUR": 12707423.07
+      },
+      {
+        "nif": "500357129",
+        "name": "GENERAL ELECTRIC HEALTHCARE PORTUGAL, SOC UNIP LDA",
+        "count": 17,
+        "valueEUR": 3891387.9
+      },
       {
         "nif": "502540249",
         "name": "ASTELLAS FARMA, LDA",
@@ -797,12 +1059,6 @@
         "valueEUR": 3796966.81
       },
       {
-        "nif": "507391160",
-        "name": "Construções Corte Recto, Lda.",
-        "count": 1,
-        "valueEUR": 3349999.93
-      },
-      {
         "nif": "500189412",
         "name": "Janssen - Cilag Farmacêutica, Lda.",
         "count": 37,
@@ -811,14 +1067,20 @@
       {
         "nif": "501251685",
         "name": "ALCON PORTUGAL-PROD.EQUIP.OFTALM., LDA",
-        "count": 29,
-        "valueEUR": 3043356.59
+        "count": 30,
+        "valueEUR": 3053766.86
       },
       {
         "nif": "504458086",
         "name": "SÁ LIMPA - SOCIEDADE DE LIMPEZAS, LDA.",
         "count": 11,
         "valueEUR": 2868117.88
+      },
+      {
+        "nif": "500142858",
+        "name": "ITAU - Instituto Técnico de Alimentação Humana, S.A.",
+        "count": 13,
+        "valueEUR": 2666480.3
       },
       {
         "nif": "500191360",
@@ -831,18 +1093,6 @@
         "name": "ROCHE SISTEMA DE DIAGNOSTICOS",
         "count": 17,
         "valueEUR": 2469543.96
-      },
-      {
-        "nif": "500142858",
-        "name": "ITAU - Instituto Técnico de Alimentação Humana, S.A.",
-        "count": 12,
-        "valueEUR": 2328680.83
-      },
-      {
-        "nif": "500153370",
-        "name": "JOHNSON & JOHNSON MEDICAL",
-        "count": 40,
-        "valueEUR": 2309091.29
       }
     ]
   }

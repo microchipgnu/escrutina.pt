@@ -10,12 +10,21 @@
       "board": "Câmara Municipal",
       "startDate": "2025-11-05T00:00:00.000Z",
       "endDate": null,
+      "natureTypeLabel": "Substituição",
+      "year": 2026
+    },
+    {
+      "role": "Vereador",
+      "entity": "Câmara Municipal de Viseu",
+      "board": "Câmara Municipal",
+      "startDate": "2025-11-05T00:00:00.000Z",
+      "endDate": null,
       "natureTypeLabel": "ReElection",
       "year": 2025
     }
   ],
-  "declarationCount": 1,
-  "mostRecentDeclarationId": 10564,
+  "declarationCount": 2,
+  "mostRecentDeclarationId": 14706,
   "parliamentary": null,
   "companies": [
     {
@@ -23,6 +32,15 @@
       "displayName": "Câmara Municipal de Viseu",
       "canonicalName": "Municipio de Viseu",
       "links": [
+        {
+          "kind": "activity",
+          "declarationId": 14706,
+          "ongoing": false,
+          "declaredRole": "Vereador",
+          "declaredStartDate": "2021-10-12T23:00:00Z",
+          "declaredEndDate": "2025-10-31T02:19:00Z",
+          "declarationYear": 2026
+        },
         {
           "kind": "activity",
           "declarationId": 10564,
@@ -35,10 +53,10 @@
       ],
       "tier": "C",
       "exposure": {
-        "contractCount": 5,
-        "totalValueEUR": 4534.87,
-        "ajusteDiretoCount": 5,
-        "ajusteDiretoValueEUR": 4534.87,
+        "contractCount": 6,
+        "totalValueEUR": 27730.94,
+        "ajusteDiretoCount": 6,
+        "ajusteDiretoValueEUR": 27730.94,
         "distinctBuyers": 1,
         "firstYear": 2024,
         "lastYear": 2026,
@@ -57,8 +75,8 @@
           ],
           [
             2026,
-            1,
-            1664.64
+            2,
+            24860.71
           ]
         ]
       }
@@ -68,6 +86,6 @@
   "totals": {
     "linkedCompanies": 1,
     "companiesWithContracts": 1,
-    "totalExposureEUR": 4534.87
+    "totalExposureEUR": 27730.94
   }
 }

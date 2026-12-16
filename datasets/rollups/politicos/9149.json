@@ -19,6 +19,55 @@
   "parliamentary": null,
   "companies": [
     {
+      "nif": "500239886",
+      "displayName": "Santa Casa da Misericórdia de Barcelos",
+      "canonicalName": "Santa Casa da Misericórdia de Barcelos",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 11632,
+          "ongoing": true,
+          "declaredRole": "Secretário",
+          "declaredStartDate": "2018-01-01T00:00:00Z",
+          "declarationYear": 2026
+        }
+      ],
+      "tier": "C",
+      "exposure": {
+        "contractCount": 5,
+        "totalValueEUR": 397580.87,
+        "ajusteDiretoCount": 4,
+        "ajusteDiretoValueEUR": 145730.87,
+        "distinctBuyers": 4,
+        "firstYear": 2018,
+        "lastYear": 2026,
+        "duringLinkCount": 5,
+        "duringLinkValueEUR": 397580.87,
+        "byYear": [
+          [
+            2018,
+            1,
+            13000
+          ],
+          [
+            2022,
+            1,
+            105330.87
+          ],
+          [
+            2025,
+            2,
+            27400
+          ],
+          [
+            2026,
+            1,
+            251850
+          ]
+        ]
+      }
+    },
+    {
       "nif": "501250174",
       "displayName": "Associação Humanitária dos Bombeiros Voluntários de Barcelos",
       "canonicalName": "Associação Humanitária de Bombeiros Voluntários de Barcelos",
@@ -63,50 +112,6 @@
             2024,
             1,
             26750
-          ]
-        ]
-      }
-    },
-    {
-      "nif": "500239886",
-      "displayName": "Santa Casa da Misericórdia de Barcelos",
-      "canonicalName": "Santa Casa da Misericórdia de Barcelos",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 11632,
-          "ongoing": true,
-          "declaredRole": "Secretário",
-          "declaredStartDate": "2018-01-01T00:00:00Z",
-          "declarationYear": 2026
-        }
-      ],
-      "tier": "C",
-      "exposure": {
-        "contractCount": 4,
-        "totalValueEUR": 145730.87,
-        "ajusteDiretoCount": 4,
-        "ajusteDiretoValueEUR": 145730.87,
-        "distinctBuyers": 3,
-        "firstYear": 2018,
-        "lastYear": 2025,
-        "duringLinkCount": 4,
-        "duringLinkValueEUR": 145730.87,
-        "byYear": [
-          [
-            2018,
-            1,
-            13000
-          ],
-          [
-            2022,
-            1,
-            105330.87
-          ],
-          [
-            2025,
-            2,
-            27400
           ]
         ]
       }
@@ -204,6 +209,6 @@
   "totals": {
     "linkedCompanies": 6,
     "companiesWithContracts": 3,
-    "totalExposureEUR": 348960.87
+    "totalExposureEUR": 600810.87
   }
 }

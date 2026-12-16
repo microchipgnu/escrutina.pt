@@ -7,14 +7,14 @@
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 300,
+    "totalContracts": 319,
     "supplierCount": 0,
     "supplierTotalEUR": 0,
-    "buyerCount": 300,
-    "buyerTotalEUR": 25741090.95
+    "buyerCount": 319,
+    "buyerTotalEUR": 48643432.87
   },
   "politicians": [
     {
@@ -208,8 +208,8 @@
           "valueEUR": 0
         },
         "buyer": {
-          "count": 22,
-          "valueEUR": 1416408.47
+          "count": 37,
+          "valueEUR": 24172055.59
         },
         "competitorCount": 0
       }
@@ -218,11 +218,20 @@
     "supplierTop": [],
     "buyerTop": [
       {
+        "id": 15940105,
+        "date": "2026-10-09",
+        "procedureType": "Contratação excluída II",
+        "valueEUR": 22384526.81,
+        "otherPartyNif": "500697370",
+        "otherPartyName": "Petrogal, S.A.",
+        "object": "Contrato de Armazenagem de Produtos Petrolíferos para Constituição de Reservas Estratégicas"
+      },
+      {
         "id": 11321249,
         "date": "2025-03-12",
         "procedureType": "Concurso limitado por prévia qualificação",
         "valueEUR": 4800198.16,
-        "valueAmendedEUR": 4800198.16,
+        "valueAmendedEUR": 5244848.12,
         "discountPct": 0.0243,
         "otherPartyNif": "503439800",
         "otherPartyName": "Cimontubo - Tubagens e Soldadura, Lda",
@@ -314,6 +323,7 @@
         "date": "2026-04-22",
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 467383.36,
+        "valueAmendedEUR": 467383.36,
         "otherPartyNif": "503439800",
         "otherPartyName": "Cimontubo - Tubagens e Soldadura, Lda",
         "object": "Reposição urgente dos danos provocados pelos eventos meteorológicos nas instalações e envolvente do depósito da Polnato em Lisboa (DPNL). I"
@@ -682,15 +692,6 @@
         "otherPartyNif": "516202073",
         "otherPartyName": "GONÇALO CAPITÃO E ASSOCIADOS - SOCIEDADE DE ADVOGADOS, SP,RL",
         "object": "Prestação de serviços jurídicos e de patrocínio judiciário"
-      },
-      {
-        "id": 10423902,
-        "date": "2023-12-28",
-        "procedureType": "Ajuste Direto Regime Geral",
-        "valueEUR": 74990,
-        "otherPartyNif": "516202073",
-        "otherPartyName": "Gonçalo Capitão e Associados, Sociedade de Advogados, S.P., R.L.",
-        "object": "AQUISIÇÃO DE SERVIÇOS DE PATROCÍNIO JUDICIÁRIO E SERVIÇOS JURÍDICOS"
       }
     ],
     "competitorTop": [],
@@ -699,8 +700,8 @@
       "valueEUR": 0
     },
     "buyerNotShown": {
-      "count": 250,
-      "valueEUR": 6759658.82
+      "count": 265,
+      "valueEUR": 7205769.13
     },
     "amendments": {
       "amendedContractCount": 0,
@@ -711,9 +712,15 @@
       "meanDiscountPct": null
     },
     "distinctBuyers": 0,
-    "distinctSuppliers": 150,
+    "distinctSuppliers": 153,
     "topBuyers": [],
     "topSuppliers": [
+      {
+        "nif": "500697370",
+        "name": "Petrogal S.A.",
+        "count": 2,
+        "valueEUR": 22480425.63
+      },
       {
         "nif": "503439800",
         "name": "Cimontubo - Tubagens e Soldadura, Lda",
@@ -735,14 +742,14 @@
       {
         "nif": "500243719",
         "name": "Securitas",
-        "count": 4,
-        "valueEUR": 1369751.88
+        "count": 5,
+        "valueEUR": 1390396.24
       },
       {
         "nif": "500171459",
         "name": "Technoedif Engenharia S.A.",
-        "count": 4,
-        "valueEUR": 698341.19
+        "count": 5,
+        "valueEUR": 717641.19
       },
       {
         "nif": "512047235",
@@ -764,15 +771,9 @@
       },
       {
         "nif": "502054883",
-        "name": "BUREAU VERITAS RINAVE, SOC. UNIP. LDA",
+        "name": "Bureau Veritas RINAVE, Lda.",
         "count": 5,
         "valueEUR": 434516.25
-      },
-      {
-        "nif": "510899641",
-        "name": "GPHIX - Engenharia e Gestão de Projectos, Lda.",
-        "count": 3,
-        "valueEUR": 429947.58
       }
     ]
   }

@@ -7,14 +7,14 @@
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 95,
-    "supplierCount": 7,
-    "supplierTotalEUR": 128054.25,
-    "buyerCount": 88,
-    "buyerTotalEUR": 16723757.95
+    "totalContracts": 105,
+    "supplierCount": 9,
+    "supplierTotalEUR": 169549.25,
+    "buyerCount": 96,
+    "buyerTotalEUR": 17201608.6
   },
   "politicians": [
     {
@@ -29,15 +29,15 @@
       ],
       "ongoing": true,
       "exposure": {
-        "contractCount": 7,
-        "totalValueEUR": 128054.25,
+        "contractCount": 9,
+        "totalValueEUR": 169549.25,
         "ajusteDiretoCount": 4,
         "ajusteDiretoValueEUR": 41665,
         "distinctBuyers": 6,
         "firstYear": 2020,
-        "lastYear": 2024,
-        "duringLinkCount": 7,
-        "duringLinkValueEUR": 128054.25
+        "lastYear": 2026,
+        "duringLinkCount": 9,
+        "duringLinkValueEUR": 169549.25
       }
     }
   ],
@@ -166,12 +166,12 @@
       {
         "year": 2026,
         "supplier": {
-          "count": 0,
-          "valueEUR": 0
+          "count": 2,
+          "valueEUR": 41495
         },
         "buyer": {
-          "count": 13,
-          "valueEUR": 514330.7
+          "count": 19,
+          "valueEUR": 655015.72
         },
         "competitorCount": 0
       }
@@ -184,6 +184,10 @@
       "Ajuste Direto Regime Geral": {
         "count": 4,
         "valueEUR": 41665
+      },
+      "Contratação excluída II": {
+        "count": 2,
+        "valueEUR": 41495
       }
     },
     "supplierTop": [
@@ -193,8 +197,17 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 36999,
         "otherPartyNif": "501373357",
-        "otherPartyName": "IAPMEI - Agência para a Competitividade e Inovação, I. P.",
+        "otherPartyName": "IAPMEI, I.P., Agência para a Competitividade e Inovação, I.P.",
         "object": "Ciclos de Sessões de Capacitação – Capacitar para Empreender – Ação 2.1"
+      },
+      {
+        "id": 15797514,
+        "date": "2026-10-19",
+        "procedureType": "Contratação excluída II",
+        "valueEUR": 29300,
+        "otherPartyNif": "501345361",
+        "otherPartyName": "Universidade de Trás-os-Montes e Alto Douro",
+        "object": "Aquisição de serviços de Apoio ao Empreendedorismo Jovem em Territórios Rurais - Projeto Lires"
       },
       {
         "id": 7118596,
@@ -202,7 +215,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 25000,
         "otherPartyNif": "501559094",
-        "otherPartyName": "Universidade Nova de Lisboa",
+        "otherPartyName": "Universidade Nova de Lisboa - Reitoria",
         "object": "Aquisição de serviços para o desenvolvimento da plataforma digital de envolvimento Stakeholders da Universidade Nova de Lisboa - Faculdade d"
       },
       {
@@ -229,8 +242,17 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 14140,
         "otherPartyNif": "501559094",
-        "otherPartyName": "Universidade Nova de Lisboa",
+        "otherPartyName": "Universidade Nova de Lisboa - Reitoria",
         "object": "Aquisição de serviços de consultoria para elaboração de um guia prático para capitalizar os resultados do projeto OceanWise do Departamento "
+      },
+      {
+        "id": 15391733,
+        "date": "2026-07-17",
+        "procedureType": "Contratação excluída II",
+        "valueEUR": 12195,
+        "otherPartyNif": "501345361",
+        "otherPartyName": "Universidade de Trás-os-Montes e Alto Douro",
+        "object": "Aquisição de Serviços de Criação e Implementação de um Conjunto de Iniciativas de Empreendedorismo de Base Tecnológica - AI0098"
       },
       {
         "id": 9144450,
@@ -238,7 +260,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 6600,
         "otherPartyNif": "508184509",
-        "otherPartyName": "Agência para a Modernização Administrativa, I. P.",
+        "otherPartyName": "ARTE - Agência para a Reforma Tecnológica do Estado",
         "object": "Conceção e produção do protótipo de alta-fidelidade da estrutura suporte para a solução resultante do projeto on@18 e dos protótipos de baix"
       },
       {
@@ -457,6 +479,15 @@
         "object": "Aquisição de Mobiliário, Tapetes, Iluminação e Phone Booth para a Design Factory do PCI, S.A"
       },
       {
+        "id": 15534757,
+        "date": "2026-08-25",
+        "procedureType": "Consulta Prévia",
+        "valueEUR": 74937.42,
+        "otherPartyNif": "508609119",
+        "otherPartyName": "CentroAssist Lda",
+        "object": "Manutenção e Reparação dos Sistemas AVAC"
+      },
+      {
         "id": 10205759,
         "date": "2023-08-09",
         "procedureType": "Consulta Prévia",
@@ -642,7 +673,7 @@
         "valueEUR": 29844,
         "discountPct": 0.8782,
         "otherPartyNif": "507360923",
-        "otherPartyName": "Terrages, Novas Tecnologias p/ a Gestão Agro-Florestal e Ambiente, Unip.Lda.",
+        "otherPartyName": "Terrages, Novas Tecnologias p\\/ a Gestão Agro-Florestal e Ambiente, Unip.Lda.",
         "object": "Aquisição de Equipamento para a operação da Aveiro Media Competence Center Test Bed"
       },
       {
@@ -673,6 +704,15 @@
         "otherPartyNif": "501854037",
         "otherPartyName": "EXPORLUX - ILUMINACAO, S.A.",
         "object": "Aquisição de Mobiliário, Tapetes, Iluminação e Phone Booth para a Design Factory do PCI, S.A"
+      },
+      {
+        "id": 15454557,
+        "date": "2026-08-03",
+        "procedureType": "Consulta Prévia",
+        "valueEUR": 26250,
+        "otherPartyNif": "515079227",
+        "otherPartyName": "CITYCHECK - CONSULTING, LDA",
+        "object": "Aquisição de Serviços de Consultoria"
       },
       {
         "id": 6094565,
@@ -713,22 +753,6 @@
         "otherPartyNif": "503439673",
         "otherPartyName": "Rederia-Innovation, S.A.",
         "object": "Aquisição de Equipamento Informático"
-      },
-      {
-        "id": 10393907,
-        "date": "2023-09-26",
-        "procedureType": "Consulta Prévia",
-        "valueEUR": 20000,
-        "otherPartyNif": "516757407",
-        "otherPartyName": "PISTON DRIVE, LDA.",
-        "object": "Aquisição de Serviços de Mentoria e Consultadoria Especializada para Execução do Programa de Aceleração Rocket Booster da PCI – Parque de Ci"
-      },
-      {
-        "id": 13659491,
-        "date": "2026-02-18",
-        "procedureType": "Ajuste Direto Regime Geral",
-        "valueEUR": 20000,
-        "object": "Aquisição de Serviços de Apoio Jurídico"
       }
     ],
     "competitorTop": [],
@@ -737,8 +761,8 @@
       "valueEUR": 0
     },
     "buyerNotShown": {
-      "count": 40,
-      "valueEUR": 511611.03
+      "count": 46,
+      "valueEUR": 591108.63
     },
     "amendments": {
       "amendedContractCount": 0,
@@ -749,25 +773,25 @@
       "meanDiscountPct": null
     },
     "distinctBuyers": 6,
-    "distinctSuppliers": 62,
+    "distinctSuppliers": 65,
     "topBuyers": [
       {
+        "nif": "501345361",
+        "name": "Universidade de Trás-os-Montes e Alto Douro",
+        "count": 3,
+        "valueEUR": 65885.25
+      },
+      {
         "nif": "501559094",
-        "name": "Universidade Nova de Lisboa",
+        "name": "Universidade Nova de Lisboa - Reitoria",
         "count": 2,
         "valueEUR": 39140
       },
       {
         "nif": "501373357",
-        "name": "IAPMEI - Agência para a Competitividade e Inovação, I. P.",
+        "name": "IAPMEI, I.P., Agência para a Competitividade e Inovação, I.P.",
         "count": 1,
         "valueEUR": 36999
-      },
-      {
-        "nif": "501345361",
-        "name": "Universidade de Trás-os-Montes e Alto Douro",
-        "count": 1,
-        "valueEUR": 24390.25
       },
       {
         "nif": "505931192",
@@ -777,7 +801,7 @@
       },
       {
         "nif": "508184509",
-        "name": "Agência para a Modernização Administrativa, I. P.",
+        "name": "ARTE - Agência para a Reforma Tecnológica do Estado",
         "count": 1,
         "valueEUR": 6600
       },

@@ -2,9 +2,21 @@
   "schemaVersion": 1,
   "holderId": 8055,
   "name": "Firmino Marques Ferreira",
-  "nif": "186065345",
+  "nif": null,
   "oppositionKeys": [],
   "declarations": [
+    {
+      "declarationId": 14222,
+      "natureType": 16,
+      "natureTypeLabel": "Replace",
+      "year": 2026,
+      "startDate": "2025-06-02T23:00:00.000Z",
+      "endDate": null,
+      "entity": "Assembleia da República - XVII Legislatura",
+      "board": "Assembleia da República",
+      "role": "Deputado",
+      "deliveryDate": "2026-07-02T14:52:40.883Z"
+    },
     {
       "declarationId": 6746,
       "natureType": 1,
@@ -18,8 +30,123 @@
       "deliveryDate": "2025-07-29T15:56:45.573Z"
     }
   ],
-  "mostRecentDeclarationId": 6746,
+  "mostRecentDeclarationId": 14222,
   "content": [
+    {
+      "declarationId": 14222,
+      "fields": [
+        {
+          "uuid": "d34723dc-dc8f-4515-abc3-eb2a16d58ed1",
+          "label": "Outro Titular",
+          "type": "Text",
+          "value": "Firmino Marques Ferreira"
+        },
+        {
+          "uuid": "b8de313d-cc0d-445d-b211-368794d7a2df",
+          "label": "Exercício de funções em regime de exclusividade",
+          "type": "RadioBtn",
+          "value": "0"
+        },
+        {
+          "uuid": "54854c64-5845-40bb-a536-8c03da55420a",
+          "label": "Sexo",
+          "type": "RadioBtn",
+          "value": "M"
+        },
+        {
+          "uuid": "a5bf96eb-8af0-4c05-bb76-a15f57f8490d",
+          "label": "Naturalidade",
+          "type": "Text",
+          "value": "REQUEIXO"
+        },
+        {
+          "uuid": "25fa81a1-70d2-4fca-8292-4717ba2e8cdb",
+          "label": "Data nascimento",
+          "type": "DatePicker",
+          "value": "1966-08-01T00:00:00"
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826211",
+          "label": "Estado Civil",
+          "type": "Multiselect",
+          "value": 2
+        },
+        {
+          "uuid": "2b75bfd8-392e-49d7-866f-1353a5e765c3",
+          "label": "Concelho",
+          "type": "Text",
+          "value": "ÍLHAVO"
+        }
+      ],
+      "lists": [
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 0,
+          "cells": {
+            "col1": "Presidente Secção PSD Aveiro",
+            "col2": "PSD",
+            "col3": "Partido Politico",
+            "col4": "Aveiro",
+            "col5": "0",
+            "col6": "2025-04-01T17:36:00Z",
+            "col7": null,
+            "col8": null,
+            "col9": "500835012"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 1,
+          "cells": {
+            "col1": "Presidente de Junta de Freguesia",
+            "col2": "Junta de Freguesia de Oliveirinha",
+            "col3": "Administração Local",
+            "col4": "Oliveirinha",
+            "col5": "1",
+            "col6": "2013-10-18T23:00:00Z",
+            "col7": "2025-10-24T23:00:00Z",
+            "col8": null,
+            "col9": "507099230"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 2,
+          "cells": {
+            "col1": "Presidente da Assembleia de Freguesia",
+            "col2": "Junta de Freguesia de Oliveirinha",
+            "col3": "Administração local",
+            "col4": "Rotunda 2 de maio, 1 - 3810-923 Oliveirinha",
+            "col5": "0",
+            "col6": "2025-10-25T13:49:00Z",
+            "col7": null,
+            "col8": null,
+            "col9": "507099230"
+          }
+        },
+        {
+          "templateUuid": "62fb0107-a68d-4ba2-822b-bc8adc54369b",
+          "rowIndex": 0,
+          "cells": {
+            "col1": "Senha de presença",
+            "col2": "Junta de Freguesia de Oliveirinha",
+            "col3": "Administração Local",
+            "col4": "Presidente de Junta de Freguesia",
+            "col5": "2025-06-02T23:00:00Z",
+            "col6": "507099230",
+            "col7": null,
+            "col8": 0,
+            "col9": null
+          }
+        }
+      ],
+      "hiddenByReason": {
+        "0": 224,
+        "1": 116,
+        "4": 11,
+        "5": 1
+      }
+    },
     {
       "declarationId": 6746,
       "fields": [
@@ -124,7 +251,7 @@
   "provenance": {
     "sourceId": "entidade_transparencia",
     "sourceUrl": "https://entidadetransparencia.pt/titularidades/holder-8055/declaracoes",
-    "fetchedAt": "2026-04-22T16:13:35.549Z",
+    "fetchedAt": "2026-12-16T15:54:31.318Z",
     "extractorVersion": "ept-declarations@0.2.0"
   }
 }

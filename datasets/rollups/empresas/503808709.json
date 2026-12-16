@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
   "nif": "503808709",
-  "canonicalName": "Mercentro - Comércio de Automóveis, S.A.",
+  "canonicalName": "Mercentro – Comércio de Automóveis, S.A.",
   "declaredNames": [
     "Mercentro SA"
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 5,
-    "supplierCount": 5,
-    "supplierTotalEUR": 268213.03,
+    "totalContracts": 6,
+    "supplierCount": 6,
+    "supplierTotalEUR": 274041.06,
     "buyerCount": 0,
     "buyerTotalEUR": 0
   },
@@ -29,15 +29,15 @@
       ],
       "ongoing": true,
       "exposure": {
-        "contractCount": 5,
-        "totalValueEUR": 268213.03,
-        "ajusteDiretoCount": 2,
-        "ajusteDiretoValueEUR": 94380.49,
-        "distinctBuyers": 3,
+        "contractCount": 6,
+        "totalValueEUR": 274041.06,
+        "ajusteDiretoCount": 3,
+        "ajusteDiretoValueEUR": 100208.52,
+        "distinctBuyers": 4,
         "firstYear": 2017,
         "lastYear": 2026,
-        "duringLinkCount": 5,
-        "duringLinkValueEUR": 268213.03
+        "duringLinkCount": 6,
+        "duringLinkValueEUR": 274041.06
       }
     }
   ],
@@ -118,8 +118,8 @@
       {
         "year": 2026,
         "supplier": {
-          "count": 1,
-          "valueEUR": 39450.41
+          "count": 2,
+          "valueEUR": 45278.44
         },
         "buyer": {
           "count": 0,
@@ -130,8 +130,8 @@
     ],
     "byProcedureType": {
       "Ajuste Direto Regime Geral": {
-        "count": 2,
-        "valueEUR": 94380.49
+        "count": 3,
+        "valueEUR": 100208.52
       },
       "Concurso público": {
         "count": 1,
@@ -188,6 +188,15 @@
         "otherPartyNif": "505002892",
         "otherPartyName": "INOV - Instituto de Engenharia de Sistemas e Computadores Inovação",
         "object": "CP_BM 004/2026 - Aquisição de um veículo automóvel ligeiro de passageiros (híbrido plug-in)"
+      },
+      {
+        "id": 15467707,
+        "date": "2026-08-07",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 5828.03,
+        "otherPartyNif": "501090436",
+        "otherPartyName": "Município de Águeda",
+        "object": "Fornecimento e aplicação de material para reparação de viatura Mercedes eVito com matricula AH-03-JF"
       }
     ],
     "buyerTop": [],
@@ -208,7 +217,7 @@
         "valueEUR": 66115,
         "discountPct": 0.0086,
         "otherPartyNif": "511244681",
-        "otherPartyName": "Câmara Municipal de Santa Cruz",
+        "otherPartyName": "Município de Santa Cruz",
         "object": "Ambulância de Socorro Tipo B (ABSC)"
       },
       {
@@ -275,7 +284,7 @@
         0
       ]
     },
-    "distinctBuyers": 3,
+    "distinctBuyers": 4,
     "distinctSuppliers": 0,
     "topBuyers": [
       {
@@ -295,6 +304,12 @@
         "name": "Município de Sever do Vouga",
         "count": 1,
         "valueEUR": 45600
+      },
+      {
+        "nif": "501090436",
+        "name": "Município de Águeda",
+        "count": 1,
+        "valueEUR": 5828.03
       }
     ],
     "topSuppliers": []

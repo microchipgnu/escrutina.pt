@@ -1,21 +1,21 @@
 {
   "schemaVersion": 1,
   "nif": "500976104",
-  "canonicalName": "ASSOCIAÇÃO HUMANITÁRIA DOS BOMBEIROS VOLUNTÁRIOS DE PORTEL",
+  "canonicalName": "Associação dos Bombeiros Voluntários de Portel",
   "declaredNames": [
     "Associação Humanitária dos Bombeiros Voluntários de Portel",
     "Bombeiros Voluntários de Portel"
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 13,
-    "supplierCount": 12,
-    "supplierTotalEUR": 166896.58,
-    "buyerCount": 1,
-    "buyerTotalEUR": 8790
+    "totalContracts": 15,
+    "supplierCount": 13,
+    "supplierTotalEUR": 195910.58,
+    "buyerCount": 2,
+    "buyerTotalEUR": 277790
   },
   "politicians": [
     {
@@ -30,15 +30,15 @@
       ],
       "ongoing": false,
       "exposure": {
-        "contractCount": 12,
-        "totalValueEUR": 166896.58,
+        "contractCount": 13,
+        "totalValueEUR": 195910.58,
         "ajusteDiretoCount": 9,
         "ajusteDiretoValueEUR": 123978.91,
         "distinctBuyers": 4,
         "firstYear": 2012,
-        "lastYear": 2025,
-        "duringLinkCount": 3,
-        "duringLinkValueEUR": 42917.67
+        "lastYear": 2026,
+        "duringLinkCount": 4,
+        "duringLinkValueEUR": 71931.67
       }
     },
     {
@@ -53,15 +53,15 @@
       ],
       "ongoing": true,
       "exposure": {
-        "contractCount": 12,
-        "totalValueEUR": 166896.58,
+        "contractCount": 13,
+        "totalValueEUR": 195910.58,
         "ajusteDiretoCount": 9,
         "ajusteDiretoValueEUR": 123978.91,
         "distinctBuyers": 4,
         "firstYear": 2012,
-        "lastYear": 2025,
-        "duringLinkCount": 10,
-        "duringLinkValueEUR": 95893.7
+        "lastYear": 2026,
+        "duringLinkCount": 11,
+        "duringLinkValueEUR": 124907.7
       }
     }
   ],
@@ -186,6 +186,18 @@
           "valueEUR": 0
         },
         "competitorCount": 27
+      },
+      {
+        "year": 2026,
+        "supplier": {
+          "count": 1,
+          "valueEUR": 29014
+        },
+        "buyer": {
+          "count": 1,
+          "valueEUR": 269000
+        },
+        "competitorCount": 2
       }
     ],
     "byProcedureType": {
@@ -194,8 +206,8 @@
         "valueEUR": 123978.91
       },
       "Consulta Prévia": {
-        "count": 2,
-        "valueEUR": 37800
+        "count": 3,
+        "valueEUR": 66814
       },
       "Contratação excluída II": {
         "count": 1,
@@ -209,8 +221,17 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 65500,
         "otherPartyNif": "508085888",
-        "otherPartyName": "Hospital do Espírito Santo de Évora, E.P.E.",
+        "otherPartyName": "Unidade Local de Saúde do Alentejo Central, EPE",
         "object": "Transporte de doentes em ambulancia"
+      },
+      {
+        "id": 15941081,
+        "date": "2026-11-10",
+        "procedureType": "Consulta Prévia",
+        "valueEUR": 29014,
+        "otherPartyNif": "506196445",
+        "otherPartyName": "Município de Portel",
+        "object": "Fornecimento de serviços para transporte escolares para o ano letivo de 2026/2027"
       },
       {
         "id": 10947941,
@@ -236,7 +257,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 16250,
         "otherPartyNif": "508085888",
-        "otherPartyName": "Hospital do Espírito Santo de Évora, E. P. E.",
+        "otherPartyName": "Unidade Local de Saúde do Alentejo Central, EPE",
         "object": "Transporte de dontes"
       },
       {
@@ -254,7 +275,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 7211.03,
         "otherPartyNif": "508085888",
-        "otherPartyName": "Hospital do Espírito Santo de Évora, E. P. E.",
+        "otherPartyName": "Unidade Local de Saúde do Alentejo Central, EPE",
         "object": "Transporte de doentes"
       },
       {
@@ -290,7 +311,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 5502.88,
         "otherPartyNif": "508085888",
-        "otherPartyName": "Hospital do Espírito Santo de Évora, E.P.E.",
+        "otherPartyName": "Unidade Local de Saúde do Alentejo Central, EPE",
         "object": "Transporte de doentes de 2012"
       },
       {
@@ -308,11 +329,20 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 600,
         "otherPartyNif": "501442600",
-        "otherPartyName": "Instituto do Emprego e da Formação Profissional, I. P.",
+        "otherPartyName": "Centro de Formação e Reabilitação Profissional de Alcoitão",
         "object": "CEDÊNCIA DE INSTALAÇÕES A. H. B. V. DE PORTEL"
       }
     ],
     "buyerTop": [
+      {
+        "id": 15721759,
+        "date": "2026-09-22",
+        "procedureType": "Consulta Prévia",
+        "valueEUR": 269000,
+        "otherPartyNif": "509067883",
+        "otherPartyName": "Luís Alberto Martins de Figueiredo, S.A.",
+        "object": "Aquisição de Veículo Tanque Tático Florestal (VTTF)"
+      },
       {
         "id": 624386,
         "date": "2012-08-27",
@@ -397,6 +427,15 @@
         "object": "Fornecimento de serviços para transporte escolares para o ano letivo de 2025/2026"
       },
       {
+        "id": 15941079,
+        "date": "2026-11-10",
+        "procedureType": "Consulta Prévia",
+        "valueEUR": 28316.24,
+        "otherPartyNif": "506196445",
+        "otherPartyName": "Município de Portel",
+        "object": "Fornecimento de serviços para transporte escolares para o ano letivo de 2026/2027"
+      },
+      {
         "id": 11787392,
         "date": "2025-09-03",
         "procedureType": "Contratação excluída II",
@@ -422,6 +461,15 @@
         "otherPartyNif": "506196445",
         "otherPartyName": "Município de Portel",
         "object": "Transporte de alunos a frequentar a escolaridade básica obrigatória, do secundário e educação pré-escolar, residentes em montes e freguesias"
+      },
+      {
+        "id": 15941077,
+        "date": "2026-11-10",
+        "procedureType": "Consulta Prévia",
+        "valueEUR": 15578.56,
+        "otherPartyNif": "506196445",
+        "otherPartyName": "Município de Portel",
+        "object": "Fornecimento de serviços para transporte escolares para o ano letivo de 2026/2027"
       },
       {
         "id": 11787586,
@@ -530,24 +578,6 @@
         "otherPartyNif": "508481287",
         "otherPartyName": "Unidade Local de Saúde de Santa Maria, E. P. E.",
         "object": "Prestação de serviços de transporte em ambulância (junho de 2025)"
-      },
-      {
-        "id": 11787382,
-        "date": "2025-09-03",
-        "procedureType": "Contratação excluída II",
-        "valueEUR": 6987.51,
-        "otherPartyNif": "508481287",
-        "otherPartyName": "Unidade Local de Saúde de Santa Maria, E. P. E.",
-        "object": "Prestação de serviços de transporte em ambulância (junho de 2025)"
-      },
-      {
-        "id": 11787366,
-        "date": "2025-09-03",
-        "procedureType": "Contratação excluída II",
-        "valueEUR": 6526.35,
-        "otherPartyNif": "508481287",
-        "otherPartyName": "Unidade Local de Saúde de Santa Maria, E. P. E.",
-        "object": "Prestação de serviços de transporte em ambulância (junho de 2025)"
       }
     ],
     "supplierNotShown": {
@@ -567,19 +597,19 @@
       "meanDiscountPct": null
     },
     "distinctBuyers": 4,
-    "distinctSuppliers": 1,
+    "distinctSuppliers": 2,
     "topBuyers": [
-      {
-        "nif": "508085888",
-        "name": "Hospital do Espírito Santo de Évora, E.P.E.",
-        "count": 4,
-        "valueEUR": 94463.91
-      },
       {
         "nif": "506196445",
         "name": "Município de Portel",
-        "count": 6,
-        "valueEUR": 66715
+        "count": 7,
+        "valueEUR": 95729
+      },
+      {
+        "nif": "508085888",
+        "name": "Unidade Local de Saúde do Alentejo Central, EPE",
+        "count": 4,
+        "valueEUR": 94463.91
       },
       {
         "nif": "508481287",
@@ -589,12 +619,18 @@
       },
       {
         "nif": "501442600",
-        "name": "Instituto do Emprego e da Formação Profissional, I. P.",
+        "name": "Centro de Formação e Reabilitação Profissional de Alcoitão",
         "count": 1,
         "valueEUR": 600
       }
     ],
     "topSuppliers": [
+      {
+        "nif": "509067883",
+        "name": "Luís Alberto Martins de Figueiredo, S.A.",
+        "count": 1,
+        "valueEUR": 269000
+      },
       {
         "nif": "501117393",
         "name": "MIC Renováveis II Lda.",

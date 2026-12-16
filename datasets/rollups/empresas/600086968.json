@@ -1,20 +1,20 @@
 {
   "schemaVersion": 1,
   "nif": "600086968",
-  "canonicalName": "Instituto das Florestas e Conservação da Natureza",
+  "canonicalName": "Instituto das Florestas e Conservação da natureza, IP-RAM",
   "declaredNames": [
     "Instituto das Florestas e Conservação da Natureza, IP-RAM"
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 382,
+    "totalContracts": 404,
     "supplierCount": 0,
     "supplierTotalEUR": 0,
-    "buyerCount": 382,
-    "buyerTotalEUR": 28028392.28
+    "buyerCount": 404,
+    "buyerTotalEUR": 30772938.14
   },
   "politicians": [
     {
@@ -160,8 +160,8 @@
           "valueEUR": 0
         },
         "buyer": {
-          "count": 26,
-          "valueEUR": 3006152.18
+          "count": 39,
+          "valueEUR": 5189758.04
         },
         "competitorCount": 0
       }
@@ -179,6 +179,15 @@
         "otherPartyNif": "511023723",
         "otherPartyName": "Afavias - Engenharia e Construções, S.A.",
         "object": "Empreitada para construção de reservatório e rede de incêndios no Caminho dos Pretos, Funchal"
+      },
+      {
+        "id": 15741569,
+        "date": "2026-10-08",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 1468902.7,
+        "otherPartyNif": "511265794",
+        "otherPartyName": "Gomes & Corte Construções Unipessoal, Lda",
+        "object": "Empreitada da rede de incêndio e calcetamento do Caminho Florestal de acesso entre a Camacha e a Estada Florestal do Pico do Facho  Porto S"
       },
       {
         "id": 9625302,
@@ -339,9 +348,20 @@
         "date": "2026-04-28",
         "procedureType": "Ao abrigo de acordo-quadro (art.º 259.º)",
         "valueEUR": 320000,
+        "valueAmendedEUR": 360350,
         "otherPartyNif": "503257567",
         "otherPartyName": "STRONG CHARON, SOLUÇÕES DE SEGURANÇA, S.A.",
         "object": "Aquisição de serviços combinados de vigilância e segurança humana e de ligação a central de receção e monitorização de alarmes para percurso"
+      },
+      {
+        "id": 15849563,
+        "date": "2026-10-22",
+        "procedureType": "Concurso público",
+        "valueEUR": 313500,
+        "discountPct": 0.3714,
+        "otherPartyNif": "507901894",
+        "otherPartyName": "Critério de Escolha,Lda.",
+        "object": "Aquisição de serviços para a limpeza de 285 quilómetros de rede viária florestal na Ilha da Madeira"
       },
       {
         "id": 11549982,
@@ -637,25 +657,6 @@
         "otherPartyNif": "500726531",
         "otherPartyName": "CIMERTEX - Sociedade de Máquinas e Equipamentos, S.A.",
         "object": "Aquisição de duas mini escavadoras hidráulicas de rastos para operar em ações do âmbito da defesa da Floresta contra incêndios (DFCI) nas Se"
-      },
-      {
-        "id": 3973798,
-        "date": "2017-07-24",
-        "procedureType": "Ajuste Direto Regime Geral",
-        "valueEUR": 129991.95,
-        "otherPartyNif": "511032781",
-        "otherPartyName": "Edimade - Edificadora da madeira SA",
-        "object": "Recuperação das Vereda : Ponta de São Lourenço, Rabaçal e Caminho Real do Paul do Mar"
-      },
-      {
-        "id": 11340812,
-        "date": "2025-04-09",
-        "procedureType": "Concurso público",
-        "valueEUR": 129617.16,
-        "discountPct": 0.1729,
-        "otherPartyNif": "508227283",
-        "otherPartyName": "Floema, Lda.",
-        "object": "Aquisição e montagem de uma casa de abrigo e de um passadiço na selvagem pequena, reserva natural das ilhas selvagens, no ãmbito do projeto "
       }
     ],
     "competitorTop": [],
@@ -664,8 +665,8 @@
       "valueEUR": 0
     },
     "buyerNotShown": {
-      "count": 341,
-      "valueEUR": 11805291.26
+      "count": 354,
+      "valueEUR": 12466103.53
     },
     "amendments": {
       "amendedContractCount": 0,
@@ -676,14 +677,14 @@
       "meanDiscountPct": null
     },
     "distinctBuyers": 0,
-    "distinctSuppliers": 164,
+    "distinctSuppliers": 169,
     "topBuyers": [],
     "topSuppliers": [
       {
         "nif": "511265794",
         "name": "Gomes&Corte - Construções Unipessoal, Lda",
-        "count": 14,
-        "valueEUR": 1833705.5
+        "count": 15,
+        "valueEUR": 3302608.2
       },
       {
         "nif": "511023723",
@@ -722,6 +723,12 @@
         "valueEUR": 1045807.53
       },
       {
+        "nif": "507901894",
+        "name": "Critério de Escolha, Lda",
+        "count": 11,
+        "valueEUR": 926264.71
+      },
+      {
         "nif": "511104642",
         "name": "RIM - Engenharia e Construções, S.A.",
         "count": 2,
@@ -732,12 +739,6 @@
         "name": "SILVICORGO, TRANSPORTES E SERVIÇOS, LDA.",
         "count": 2,
         "valueEUR": 652629.48
-      },
-      {
-        "nif": "514034718",
-        "name": "FLORESTURIS UNIPESSOAL LDA",
-        "count": 4,
-        "valueEUR": 624419.85
       }
     ]
   }

@@ -1,12 +1,22 @@
 {
   "schemaVersion": 1,
   "nif": "507280237",
-  "canonicalName": null,
+  "canonicalName": "CAISIDIS - SOCIEDADE DE DISTRIBUIÇÃO, S.A.",
   "declaredNames": [
     "CAISDIS - Sociedade de Distribuição, S.A.",
     "Caisdis - Sociedade de Distribuição, S.A."
   ],
-  "lifetime": null,
+  "country": {
+    "name": "Portugal",
+    "code": "PRT"
+  },
+  "lifetime": {
+    "totalContracts": 1,
+    "supplierCount": 1,
+    "supplierTotalEUR": 34320.15,
+    "buyerCount": 0,
+    "buyerTotalEUR": 0
+  },
   "politicians": [
     {
       "holderId": 5923,
@@ -19,7 +29,17 @@
         "Presidente da Mesa da Assembleia Geral"
       ],
       "ongoing": false,
-      "exposure": null
+      "exposure": {
+        "contractCount": 1,
+        "totalValueEUR": 34320.15,
+        "ajusteDiretoCount": 1,
+        "ajusteDiretoValueEUR": 34320.15,
+        "distinctBuyers": 1,
+        "firstYear": 2026,
+        "lastYear": 2026,
+        "duringLinkCount": 0,
+        "duringLinkValueEUR": 0
+      }
     },
     {
       "holderId": 9079,
@@ -33,13 +53,51 @@
         "Secretária da Mesa da Assembleia Geral"
       ],
       "ongoing": false,
-      "exposure": null
+      "exposure": {
+        "contractCount": 1,
+        "totalValueEUR": 34320.15,
+        "ajusteDiretoCount": 1,
+        "ajusteDiretoValueEUR": 34320.15,
+        "distinctBuyers": 1,
+        "firstYear": 2026,
+        "lastYear": 2026,
+        "duringLinkCount": 0,
+        "duringLinkValueEUR": 0
+      }
     }
   ],
   "activity": {
-    "perYear": [],
-    "byProcedureType": {},
-    "supplierTop": [],
+    "perYear": [
+      {
+        "year": 2026,
+        "supplier": {
+          "count": 1,
+          "valueEUR": 34320.15
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
+      }
+    ],
+    "byProcedureType": {
+      "Ajuste Direto Regime Geral": {
+        "count": 1,
+        "valueEUR": 34320.15
+      }
+    },
+    "supplierTop": [
+      {
+        "id": 16064436,
+        "date": "2026-12-03",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 34320.15,
+        "otherPartyNif": "600021610",
+        "otherPartyName": "Estado-Maior do Exército",
+        "object": "Aquisição faseada de bens alimentares e de higiene, entre novembro de 2026 e dezembro de 2028, disponíveis em\nestabelecimento de supermercad"
+      }
+    ],
     "buyerTop": [],
     "competitorTop": [],
     "supplierNotShown": {
@@ -58,9 +116,16 @@
       "withAnuncioCount": 0,
       "meanDiscountPct": null
     },
-    "distinctBuyers": 0,
+    "distinctBuyers": 1,
     "distinctSuppliers": 0,
-    "topBuyers": [],
+    "topBuyers": [
+      {
+        "nif": "600021610",
+        "name": "Estado-Maior do Exército",
+        "count": 1,
+        "valueEUR": 34320.15
+      }
+    ],
     "topSuppliers": []
   }
 }

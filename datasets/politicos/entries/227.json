@@ -2,9 +2,21 @@
   "schemaVersion": 1,
   "holderId": 227,
   "name": "José Carlos Capucho Queimado",
-  "nif": "214082903",
+  "nif": null,
   "oppositionKeys": [],
   "declarations": [
+    {
+      "declarationId": 14521,
+      "natureType": 4,
+      "natureTypeLabel": "Cessação",
+      "year": 2026,
+      "startDate": "2023-03-06T14:04:00.000Z",
+      "endDate": "2026-07-10T13:05:00.000Z",
+      "entity": "Unidade Local de Saúde do Baixo Alentejo, E.P.E.",
+      "board": "Conselho de Administração",
+      "role": "Presidente",
+      "deliveryDate": "2026-08-05T15:03:15.267Z"
+    },
     {
       "declarationId": 4742,
       "natureType": 1,
@@ -18,8 +30,85 @@
       "deliveryDate": "2025-03-14T09:01:14.180Z"
     }
   ],
-  "mostRecentDeclarationId": 4742,
+  "mostRecentDeclarationId": 14521,
   "content": [
+    {
+      "declarationId": 14521,
+      "fields": [
+        {
+          "uuid": "b8de313d-cc0d-445d-b211-368794d7a2df",
+          "label": "Exercício de funções em regime de exclusividade",
+          "type": "RadioBtn",
+          "value": "0"
+        },
+        {
+          "uuid": "54854c64-5845-40bb-a536-8c03da55420a",
+          "label": "Sexo",
+          "type": "RadioBtn",
+          "value": "M"
+        },
+        {
+          "uuid": "a5bf96eb-8af0-4c05-bb76-a15f57f8490d",
+          "label": "Naturalidade",
+          "type": "Text",
+          "value": "Português"
+        },
+        {
+          "uuid": "25fa81a1-70d2-4fca-8292-4717ba2e8cdb",
+          "label": "Data nascimento",
+          "type": "DatePicker",
+          "value": "1975-06-25T00:00:00"
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826211",
+          "label": "Estado Civil",
+          "type": "Multiselect",
+          "value": 0
+        },
+        {
+          "uuid": "2b75bfd8-392e-49d7-866f-1353a5e765c3",
+          "label": "Concelho",
+          "type": "Text",
+          "value": "FARO"
+        }
+      ],
+      "lists": [
+        {
+          "templateUuid": "b1f8c095-fe0c-4bb3-b493-902dc0c31232",
+          "rowIndex": 0,
+          "cells": {
+            "col1": "ENSINO/FORMAÇÃO",
+            "col2": "UNIVERSIDADE DO ALGARVE",
+            "col3": "ENSINO SUPERIOR PÚBLICO",
+            "col4": "FARO",
+            "col5": "2025-03-29T00:00:00Z",
+            "col6": "505387271",
+            "col7": "2025-06-17T23:00:00Z",
+            "col8": "false"
+          }
+        },
+        {
+          "templateUuid": "b1f8c095-fe0c-4bb3-b493-902dc0c31232",
+          "rowIndex": 1,
+          "cells": {
+            "col1": "Ensino",
+            "col2": "ISEG/IDEFE,SA",
+            "col3": "ENSINO SUPERIOR PÚBLICO",
+            "col4": "LISBOA",
+            "col5": "2025-04-15T23:00:00Z",
+            "col6": "503227382",
+            "col7": "2025-04-15T23:00:00Z",
+            "col8": "false"
+          }
+        }
+      ],
+      "hiddenByReason": {
+        "0": 208,
+        "1": 83,
+        "4": 10,
+        "5": 1
+      }
+    },
     {
       "declarationId": 4742,
       "fields": [
@@ -99,7 +188,7 @@
   "provenance": {
     "sourceId": "entidade_transparencia",
     "sourceUrl": "https://entidadetransparencia.pt/titularidades/holder-227/declaracoes",
-    "fetchedAt": "2026-04-22T16:53:54.481Z",
+    "fetchedAt": "2026-12-16T15:59:53.963Z",
     "extractorVersion": "ept-declarations@0.2.0"
   }
 }

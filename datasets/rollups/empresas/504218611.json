@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
   "nif": "504218611",
-  "canonicalName": "EGAS MONIZ - COOPERATIVA DE ENSINO SUPERIOR CRL",
+  "canonicalName": "Egas Moniz Coop de Ensino Superior CRL",
   "declaredNames": [
     "IUEM"
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 5,
-    "supplierCount": 5,
-    "supplierTotalEUR": 117356.52,
+    "totalContracts": 6,
+    "supplierCount": 6,
+    "supplierTotalEUR": 125356.52,
     "buyerCount": 0,
     "buyerTotalEUR": 0
   },
@@ -29,15 +29,15 @@
       ],
       "ongoing": false,
       "exposure": {
-        "contractCount": 5,
-        "totalValueEUR": 117356.52,
+        "contractCount": 6,
+        "totalValueEUR": 125356.52,
         "ajusteDiretoCount": 4,
         "ajusteDiretoValueEUR": 29781,
-        "distinctBuyers": 5,
+        "distinctBuyers": 6,
         "firstYear": 2013,
         "lastYear": 2026,
-        "duringLinkCount": 3,
-        "duringLinkValueEUR": 108476.52
+        "duringLinkCount": 4,
+        "duringLinkValueEUR": 116476.52
       }
     }
   ],
@@ -70,8 +70,8 @@
       {
         "year": 2023,
         "supplier": {
-          "count": 1,
-          "valueEUR": 87575.52
+          "count": 2,
+          "valueEUR": 95575.52
         },
         "buyer": {
           "count": 0,
@@ -112,6 +112,10 @@
       "Ajuste Direto Regime Geral": {
         "count": 4,
         "valueEUR": 29781
+      },
+      "Setores especiais – isenção parte II": {
+        "count": 1,
+        "valueEUR": 8000
       }
     },
     "supplierTop": [
@@ -132,7 +136,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 12401,
         "otherPartyNif": "600010180",
-        "otherPartyName": "Estado-Maior-General das Forças Armadas (EMGFA)",
+        "otherPartyName": "ESTADO-MAIOR-GENERAL DAS FORÇAS ARMADAS",
         "object": "2022011203 - CURSO DE PÓS-GRADUAÇÃO DE ESPECIALIZAÇÃOEM ORTODONCIA"
       },
       {
@@ -145,12 +149,21 @@
         "object": "Prestação de serviços de apoio à implementação de Sistemas de Gestão"
       },
       {
+        "id": 15733184,
+        "date": "2023-07-28",
+        "procedureType": "Setores especiais – isenção parte II",
+        "valueEUR": 8000,
+        "otherPartyNif": "501208950",
+        "otherPartyName": "APS - Administração dos Portos de Sines e do Algarve, SA",
+        "object": "Formação extraplano 2023 - Pós-Graduação em Gestão do Bem-estar e Felicidade Organizacional - RHC"
+      },
+      {
         "id": 11049159,
         "date": "2024-11-27",
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 6000,
         "otherPartyNif": "500051054",
-        "otherPartyName": "CÂMARA MUNICIPAL DE ALMADA",
+        "otherPartyName": "Município de Almada",
         "object": "Serviços de avaliação da carga de doença atribuída à exposição crónica à poluição atmosférica no concelho de Almada"
       },
       {
@@ -190,7 +203,7 @@
         0
       ]
     },
-    "distinctBuyers": 5,
+    "distinctBuyers": 6,
     "distinctSuppliers": 0,
     "topBuyers": [
       {
@@ -201,7 +214,7 @@
       },
       {
         "nif": "600010180",
-        "name": "Estado-Maior-General das Forças Armadas (EMGFA)",
+        "name": "ESTADO-MAIOR-GENERAL DAS FORÇAS ARMADAS",
         "count": 1,
         "valueEUR": 12401
       },
@@ -212,8 +225,14 @@
         "valueEUR": 8500
       },
       {
+        "nif": "501208950",
+        "name": "APS - Administração dos Portos de Sines e do Algarve, SA",
+        "count": 1,
+        "valueEUR": 8000
+      },
+      {
         "nif": "500051054",
-        "name": "CÂMARA MUNICIPAL DE ALMADA",
+        "name": "Município de Almada",
         "count": 1,
         "valueEUR": 6000
       },

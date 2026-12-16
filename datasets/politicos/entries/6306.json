@@ -2,9 +2,21 @@
   "schemaVersion": 1,
   "holderId": 6306,
   "name": "João Diogo Santos Moura",
-  "nif": "224688731",
+  "nif": null,
   "oppositionKeys": [],
   "declarations": [
+    {
+      "declarationId": 14454,
+      "natureType": 2,
+      "natureTypeLabel": "Substituição",
+      "year": 2026,
+      "startDate": "2025-11-10T00:00:00.000Z",
+      "endDate": null,
+      "entity": "Câmara Municipal de Lisboa",
+      "board": "Câmara Municipal",
+      "role": "Vereador",
+      "deliveryDate": "2026-07-29T16:42:41.867Z"
+    },
     {
       "declarationId": 13885,
       "natureType": 2,
@@ -102,8 +114,190 @@
       "deliveryDate": "2024-06-19T10:09:13.277Z"
     }
   ],
-  "mostRecentDeclarationId": 13885,
+  "mostRecentDeclarationId": 14454,
   "content": [
+    {
+      "declarationId": 14454,
+      "fields": [
+        {
+          "uuid": "6a4b3e2d-c82c-49f8-a1c0-5ad86ddb0d67",
+          "label": "Outro Cargo/Função",
+          "type": "Text",
+          "value": "VEREADOR"
+        },
+        {
+          "uuid": "d34723dc-dc8f-4515-abc3-eb2a16d58ed1",
+          "label": "Outro Titular",
+          "type": "Text",
+          "value": "JOÃO DIOGO SANTOS MOURA"
+        },
+        {
+          "uuid": "b8de313d-cc0d-445d-b211-368794d7a2df",
+          "label": "Exercício de funções em regime de exclusividade",
+          "type": "RadioBtn",
+          "value": "1"
+        },
+        {
+          "uuid": "54854c64-5845-40bb-a536-8c03da55420a",
+          "label": "Sexo",
+          "type": "RadioBtn",
+          "value": "M"
+        },
+        {
+          "uuid": "a5bf96eb-8af0-4c05-bb76-a15f57f8490d",
+          "label": "Naturalidade",
+          "type": "Text",
+          "value": "Alvalade - Lisboa"
+        },
+        {
+          "uuid": "25fa81a1-70d2-4fca-8292-4717ba2e8cdb",
+          "label": "Data nascimento",
+          "type": "DatePicker",
+          "value": "1981-05-05T00:00:00"
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826211",
+          "label": "Estado Civil",
+          "type": "Multiselect",
+          "value": 0
+        },
+        {
+          "uuid": "2b75bfd8-392e-49d7-866f-1353a5e765c3",
+          "label": "Concelho",
+          "type": "Text",
+          "value": "Lisboa"
+        }
+      ],
+      "lists": [
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 1,
+          "cells": {
+            "col1": "Presidente da Direção",
+            "col2": "AMEC - Associação Música, Educação e Cultura",
+            "col3": "Associação",
+            "col4": "Travessa da Galé",
+            "col5": "0",
+            "col6": "2025-01-22T00:00:00Z",
+            "col7": null,
+            "col8": "false",
+            "col9": "502741481"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 2,
+          "cells": {
+            "col1": "Vice-presidente da Direção",
+            "col2": "Artemrede - Teatros Associados",
+            "col3": "Associação",
+            "col4": "Rua João Afonso, 7, Santarém",
+            "col5": "0",
+            "col6": "2022-02-03T00:00:00Z",
+            "col7": "2024-06-16T23:00:00Z",
+            "col8": "false",
+            "col9": "513798773"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 3,
+          "cells": {
+            "col1": "Presidente da Direção",
+            "col2": "PORPAV",
+            "col3": "Associação",
+            "col4": "Rua Aristides de Sousa Mendes, 36, Lisboa",
+            "col5": "0",
+            "col6": "2023-12-20T00:00:00Z",
+            "col7": "2024-06-16T23:00:00Z",
+            "col8": "false",
+            "col9": "514670142"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 4,
+          "cells": {
+            "col1": "Presidente da Mesa da Assembleia Geral",
+            "col2": "Centro Arbitragem Conflitos Consumo de Lisboa",
+            "col3": "Centro de Arbitragem",
+            "col4": "Rua dos Douradores, 108, Lisboa",
+            "col5": "0",
+            "col6": "2025-01-22T00:00:00Z",
+            "col7": null,
+            "col8": "false",
+            "col9": "502902345"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 5,
+          "cells": {
+            "col1": "Secretário da Mesa da Assembleia Geral",
+            "col2": "MARL - Mercado Abastecedor da Região de Lisboa",
+            "col3": "Sociedade Anónima",
+            "col4": "Quintanilho, Loures",
+            "col5": "0",
+            "col6": "2025-02-05T00:00:00Z",
+            "col7": "2026-07-07T23:00:00Z",
+            "col8": "false",
+            "col9": "503157562"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 6,
+          "cells": {
+            "col1": "Secretário da Mesa da Assembleia Geral",
+            "col2": "LISPOLIS - Associação Polo Tecnológico Lisboa",
+            "col3": "Associação",
+            "col4": "Estrada do Paço do Lumiar, 44, Lisboa",
+            "col5": "0",
+            "col6": "2025-02-05T00:00:00Z",
+            "col7": "2025-12-09T00:00:00Z",
+            "col8": "false",
+            "col9": "502603933"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 7,
+          "cells": {
+            "col1": "Vogal do Conselho de Administração",
+            "col2": "Fundação Arpad Szenes-Vieira da Silva",
+            "col3": "Fundação",
+            "col4": "Praça das Amoreiras, 58, Lisboa",
+            "col5": "0",
+            "col6": "2025-03-19T00:00:00Z",
+            "col7": null,
+            "col8": "false",
+            "col9": "502697628"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 8,
+          "cells": {
+            "col1": "Vice-Presidente",
+            "col2": "ARTEMREDE, Teatros Associados",
+            "col3": "Associação",
+            "col4": "Rua Miguel Bombarda, 4 R/C, 2000-080 Santarém",
+            "col5": "0",
+            "col6": "2026-02-23T00:00:00Z",
+            "col7": "2028-02-23T16:55:00Z",
+            "col8": null,
+            "col9": "513798773"
+          }
+        }
+      ],
+      "hiddenByReason": {
+        "0": 246,
+        "1": 120,
+        "3": 9,
+        "4": 12,
+        "5": 1
+      }
+    },
     {
       "declarationId": 13885,
       "fields": [
@@ -1089,7 +1283,7 @@
   "provenance": {
     "sourceId": "entidade_transparencia",
     "sourceUrl": "https://entidadetransparencia.pt/titularidades/holder-6306/declaracoes",
-    "fetchedAt": "2026-07-27T06:23:27.791Z",
+    "fetchedAt": "2026-12-16T15:57:34.267Z",
     "extractorVersion": "ept-declarations@0.2.0"
   }
 }

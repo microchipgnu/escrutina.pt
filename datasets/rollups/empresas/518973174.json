@@ -7,12 +7,12 @@
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 1,
-    "supplierCount": 1,
-    "supplierTotalEUR": 7500,
+    "totalContracts": 2,
+    "supplierCount": 2,
+    "supplierTotalEUR": 27230,
     "buyerCount": 0,
     "buyerTotalEUR": 0
   },
@@ -27,15 +27,15 @@
       "roles": [],
       "ongoing": true,
       "exposure": {
-        "contractCount": 1,
-        "totalValueEUR": 7500,
-        "ajusteDiretoCount": 0,
-        "ajusteDiretoValueEUR": 0,
-        "distinctBuyers": 1,
+        "contractCount": 2,
+        "totalValueEUR": 27230,
+        "ajusteDiretoCount": 1,
+        "ajusteDiretoValueEUR": 19730,
+        "distinctBuyers": 2,
         "firstYear": 2026,
         "lastYear": 2026,
-        "duringLinkCount": 1,
-        "duringLinkValueEUR": 7500
+        "duringLinkCount": 2,
+        "duringLinkValueEUR": 27230
       }
     }
   ],
@@ -56,8 +56,8 @@
       {
         "year": 2026,
         "supplier": {
-          "count": 1,
-          "valueEUR": 7500
+          "count": 2,
+          "valueEUR": 27230
         },
         "buyer": {
           "count": 0,
@@ -67,6 +67,10 @@
       }
     ],
     "byProcedureType": {
+      "Ajuste Direto Regime Geral": {
+        "count": 1,
+        "valueEUR": 19730
+      },
       "Setores especiais – isenção parte II": {
         "count": 1,
         "valueEUR": 7500
@@ -74,12 +78,21 @@
     },
     "supplierTop": [
       {
+        "id": 15877327,
+        "date": "2026-10-29",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 19730,
+        "otherPartyNif": "516150359",
+        "otherPartyName": "TML - Transportes Metropolitanos de Lisboa, EMT, SA",
+        "object": "AD52/2026 Aquisição de serviços para execução e avaliação de exercício de simulação em cibersegurança e gestão de crises"
+      },
+      {
         "id": 12566435,
         "date": "2026-01-14",
         "procedureType": "Setores especiais – isenção parte II",
         "valueEUR": 7500,
         "otherPartyNif": "505246473",
-        "otherPartyName": "STCP Serviços - Transportes Urbanos, Consultoria e Participações, Unipessoal, Lda.",
+        "otherPartyName": "STCP SERVIÇOS - TRANSPORTES URBANOS, CONSULTORIA E PARTICIPAÇÕES, UNIPESSOAL, LDA",
         "object": "Solução para pagamentos digitais para parcómetros da ZEDL Não Concessionada"
       }
     ],
@@ -121,12 +134,18 @@
       "withAnuncioCount": 0,
       "meanDiscountPct": null
     },
-    "distinctBuyers": 1,
+    "distinctBuyers": 2,
     "distinctSuppliers": 0,
     "topBuyers": [
       {
+        "nif": "516150359",
+        "name": "TML - Transportes Metropolitanos de Lisboa, EMT, SA",
+        "count": 1,
+        "valueEUR": 19730
+      },
+      {
         "nif": "505246473",
-        "name": "STCP Serviços - Transportes Urbanos, Consultoria e Participações, Unipessoal, Lda.",
+        "name": "STCP SERVIÇOS - TRANSPORTES URBANOS, CONSULTORIA E PARTICIPAÇÕES, UNIPESSOAL, LDA",
         "count": 1,
         "valueEUR": 7500
       }

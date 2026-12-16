@@ -7,14 +7,14 @@
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 13,
-    "supplierCount": 9,
-    "supplierTotalEUR": 1731835.3,
-    "buyerCount": 4,
-    "buyerTotalEUR": 1628203.29
+    "totalContracts": 17,
+    "supplierCount": 10,
+    "supplierTotalEUR": 2274819.3,
+    "buyerCount": 7,
+    "buyerTotalEUR": 3598245.67
   },
   "politicians": [
     {
@@ -29,15 +29,15 @@
       ],
       "ongoing": true,
       "exposure": {
-        "contractCount": 9,
-        "totalValueEUR": 1731835.3,
+        "contractCount": 10,
+        "totalValueEUR": 2274819.3,
         "ajusteDiretoCount": 5,
         "ajusteDiretoValueEUR": 43515.7,
         "distinctBuyers": 5,
         "firstYear": 2013,
-        "lastYear": 2025,
-        "duringLinkCount": 4,
-        "duringLinkValueEUR": 1688319.6
+        "lastYear": 2026,
+        "duringLinkCount": 5,
+        "duringLinkValueEUR": 2231303.6
       }
     }
   ],
@@ -130,20 +130,20 @@
       {
         "year": 2026,
         "supplier": {
-          "count": 0,
-          "valueEUR": 0
+          "count": 1,
+          "valueEUR": 542984
         },
         "buyer": {
-          "count": 1,
-          "valueEUR": 433778.82
+          "count": 4,
+          "valueEUR": 2403821.2
         },
         "competitorCount": 0
       }
     ],
     "byProcedureType": {
       "Contratação excluída II": {
-        "count": 1,
-        "valueEUR": 867594
+        "count": 2,
+        "valueEUR": 1410578
       },
       "Concurso público": {
         "count": 2,
@@ -165,7 +165,7 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 867594,
         "otherPartyNif": "510103448",
-        "otherPartyName": "Unidade Local de Saúde de Coimbra, E. P. E.",
+        "otherPartyName": "CENTRO HOSPITALAR E UNIVERSITÁRIO DE COIMBRA, EPE",
         "object": "Aquisição de serviços de Saúde com internamento destinado a doentes agudos e não agudos da ULS Coimbra"
       },
       {
@@ -175,8 +175,17 @@
         "valueEUR": 687933.6,
         "discountPct": 0.0602,
         "otherPartyNif": "510103448",
-        "otherPartyName": "Centro Hospitalar e Universitário de Coimbra, E. P. E.",
+        "otherPartyName": "CENTRO HOSPITALAR E UNIVERSITÁRIO DE COIMBRA, EPE",
         "object": "Aquisição de serviços para internamento temporário de utentes do Centro Hospitalar Universitário de Coimbra, E.P.E.. (Ano 2024)"
+      },
+      {
+        "id": 15511929,
+        "date": "2026-08-19",
+        "procedureType": "Contratação excluída II",
+        "valueEUR": 542984,
+        "otherPartyNif": "510103448",
+        "otherPartyName": "CENTRO HOSPITALAR E UNIVERSITÁRIO DE COIMBRA, EPE",
+        "object": "Contrato de aquisição de serviços para internamento temporário de doentes agudos e não agudos da Unidade Local de Saúde de Coimbra, E.P.E."
       },
       {
         "id": 11021114,
@@ -185,7 +194,7 @@
         "valueEUR": 78936,
         "discountPct": 0.8935,
         "otherPartyNif": "510103448",
-        "otherPartyName": "Unidade Local de Saúde de Coimbra, E. P. E.",
+        "otherPartyName": "CENTRO HOSPITALAR E UNIVERSITÁRIO DE COIMBRA, EPE",
         "object": "Aquisição de serviços para internamento temporário de doentes agudos e não agudos da Unidade Local de Saúde de Coimbra, E.P.E."
       },
       {
@@ -239,11 +248,31 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 375,
         "otherPartyNif": "501442600",
-        "otherPartyName": "Instituto do Emprego e da Formação Profissional, I. P.",
+        "otherPartyName": "Centro de Formação e Reabilitação Profissional de Alcoitão",
         "object": "C-EFPI - AJUSTE DIRETO Nº20164420174 - Aquisição de serviços de cedência temporária de instalações para o desenvolvimento da ação de formaçã"
       }
     ],
     "buyerTop": [
+      {
+        "id": 16065722,
+        "date": "2026-09-24",
+        "procedureType": "Concurso público",
+        "valueEUR": 939842.01,
+        "discountPct": 0.0055,
+        "otherPartyNif": "502564580",
+        "otherPartyName": "Construções Luciano & Filhos, L.da",
+        "object": "Trabalhos de construção civil e climatização"
+      },
+      {
+        "id": 16064326,
+        "date": "2026-09-24",
+        "procedureType": "Concurso público",
+        "valueEUR": 938213.02,
+        "discountPct": 0.0227,
+        "otherPartyNif": "502564580",
+        "otherPartyName": "Construções Luciano & Filhos, L.da",
+        "object": "Trabalhos de construção civil e climatização"
+      },
       {
         "id": 11193552,
         "date": "2024-11-04",
@@ -271,10 +300,21 @@
         "date": "2026-03-25",
         "procedureType": "Concurso público",
         "valueEUR": 433778.82,
+        "valueAmendedEUR": 555133.32,
         "discountPct": 0.0028,
         "otherPartyNif": "502564580",
         "otherPartyName": "Construções Luciano & Filhos, L.da",
         "object": "Alteração de Layout – Entrada/Saída, Esplanada & interior do Picadeiro”"
+      },
+      {
+        "id": 15363503,
+        "date": "2026-01-23",
+        "procedureType": "Consulta Prévia",
+        "valueEUR": 91987.35,
+        "valueAmendedEUR": 91987.35,
+        "otherPartyNif": "507273702",
+        "otherPartyName": "Piclima Projectos e Instalações de Climatização, Lda",
+        "object": "Empreitada de remodelação do sistema de aquecimento e produção de água quente sanitária no edifício Senhor da Serra, Miranda do Corvo."
       },
       {
         "id": 11796335,
@@ -296,7 +336,7 @@
         "valueEUR": 76440,
         "discountPct": 0.8969,
         "otherPartyNif": "510103448",
-        "otherPartyName": "Unidade Local de Saúde de Coimbra, E. P. E.",
+        "otherPartyName": "CENTRO HOSPITALAR E UNIVERSITÁRIO DE COIMBRA, EPE",
         "object": "Aquisição de serviços para internamento temporário de doentes agudos e não agudos da Unidade Local de Saúde de Coimbra, E.P.E."
       },
       {
@@ -335,13 +375,13 @@
       ]
     },
     "distinctBuyers": 5,
-    "distinctSuppliers": 3,
+    "distinctSuppliers": 4,
     "topBuyers": [
       {
         "nif": "510103448",
-        "name": "Centro Hospitalar e Universitário de Coimbra, E. P. E.",
-        "count": 3,
-        "valueEUR": 1634463.6
+        "name": "CENTRO HOSPITALAR E UNIVERSITÁRIO DE COIMBRA, EPE",
+        "count": 4,
+        "valueEUR": 2177447.6
       },
       {
         "nif": "501711554",
@@ -363,7 +403,7 @@
       },
       {
         "nif": "501442600",
-        "name": "Instituto do Emprego e da Formação Profissional, I. P.",
+        "name": "Centro de Formação e Reabilitação Profissional de Alcoitão",
         "count": 1,
         "valueEUR": 375
       }
@@ -372,14 +412,20 @@
       {
         "nif": "502564580",
         "name": "Construções Luciano & Filhos, L.da",
-        "count": 2,
-        "valueEUR": 1062372.96
+        "count": 4,
+        "valueEUR": 2940427.99
       },
       {
         "nif": "501517227",
         "name": "Odraude - Construção Civil e Obras Publicas, Lda",
         "count": 1,
         "valueEUR": 475000
+      },
+      {
+        "nif": "507273702",
+        "name": "Piclima Projectos e Instalações de Climatização, Lda",
+        "count": 1,
+        "valueEUR": 91987.35
       },
       {
         "nif": "506470113",

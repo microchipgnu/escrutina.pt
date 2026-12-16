@@ -10,19 +10,37 @@
       "board": "Junta de Freguesia",
       "startDate": "2025-10-30T00:00:00.000Z",
       "endDate": null,
+      "natureTypeLabel": "Substituição",
+      "year": 2026
+    },
+    {
+      "role": "Presidente",
+      "entity": "Junta de Freguesia de Fânzeres e São Pedro da Cova",
+      "board": "Junta de Freguesia",
+      "startDate": "2025-10-30T00:00:00.000Z",
+      "endDate": null,
       "natureTypeLabel": "ReElection",
       "year": 2026
     }
   ],
-  "declarationCount": 1,
-  "mostRecentDeclarationId": 12298,
+  "declarationCount": 2,
+  "mostRecentDeclarationId": 14827,
   "parliamentary": null,
   "companies": [
     {
       "nif": "510836690",
       "displayName": "UNIÃO DE FREGUESIAS DE FÂNZERES E SÃO PEDRO DA COVA",
-      "canonicalName": "União de Freguesias de Fânzeres e S. Pedro da Cova",
+      "canonicalName": "União das Freguesias de Fânzeres e São Pedro da Cova",
       "links": [
+        {
+          "kind": "activity",
+          "declarationId": 14827,
+          "ongoing": false,
+          "declaredRole": "PRESIDENTE",
+          "declaredStartDate": "2021-10-19T18:18:00Z",
+          "declaredEndDate": "2025-11-29T19:29:00Z",
+          "declarationYear": 2026
+        },
         {
           "kind": "activity",
           "declarationId": 12298,
@@ -42,6 +60,14 @@
       "links": [
         {
           "kind": "shareholding",
+          "declarationId": 14827,
+          "ongoing": true,
+          "declaredSharePercent": 0.25,
+          "declaredSocialValueEUR": 25000,
+          "declarationYear": 2026
+        },
+        {
+          "kind": "shareholding",
           "declarationId": 12298,
           "ongoing": true,
           "declaredSharePercent": 0.25,
@@ -51,11 +77,27 @@
       ],
       "tier": "A",
       "exposure": null
+    },
+    {
+      "nif": "519623908",
+      "displayName": "Ágia Hub Centro de Alta Performance A Lda",
+      "links": [
+        {
+          "kind": "shareholding",
+          "declarationId": 14827,
+          "ongoing": true,
+          "declaredSharePercent": 0.5,
+          "declaredSocialValueEUR": 250000,
+          "declarationYear": 2026
+        }
+      ],
+      "tier": "A",
+      "exposure": null
     }
   ],
   "selfContracting": null,
   "totals": {
-    "linkedCompanies": 2,
+    "linkedCompanies": 3,
     "companiesWithContracts": 0,
     "totalExposureEUR": 0
   }

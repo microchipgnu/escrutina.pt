@@ -1,20 +1,20 @@
 {
   "schemaVersion": 1,
   "nif": "501775501",
-  "canonicalName": "ANJE - Associação Nacional de Jovens Empresários",
+  "canonicalName": "ANJE",
   "declaredNames": [
     "ANJE"
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 716,
-    "supplierCount": 30,
-    "supplierTotalEUR": 1027384.66,
-    "buyerCount": 686,
-    "buyerTotalEUR": 54478310.7
+    "totalContracts": 728,
+    "supplierCount": 32,
+    "supplierTotalEUR": 1111384.66,
+    "buyerCount": 696,
+    "buyerTotalEUR": 56618173.5
   },
   "politicians": [
     {
@@ -29,11 +29,11 @@
       ],
       "ongoing": false,
       "exposure": {
-        "contractCount": 29,
-        "totalValueEUR": 878416.48,
-        "ajusteDiretoCount": 22,
-        "ajusteDiretoValueEUR": 617025.34,
-        "distinctBuyers": 16,
+        "contractCount": 30,
+        "totalValueEUR": 953416.48,
+        "ajusteDiretoCount": 23,
+        "ajusteDiretoValueEUR": 692025.34,
+        "distinctBuyers": 17,
         "firstYear": 2012,
         "lastYear": 2026,
         "duringLinkCount": 3,
@@ -206,28 +206,28 @@
           "valueEUR": 49415
         },
         "buyer": {
-          "count": 29,
-          "valueEUR": 2401224.07
+          "count": 24,
+          "valueEUR": 1775948.07
         },
         "competitorCount": 0
       },
       {
         "year": 2026,
         "supplier": {
-          "count": 1,
-          "valueEUR": 9000
+          "count": 2,
+          "valueEUR": 84000
         },
         "buyer": {
-          "count": 14,
-          "valueEUR": 1353386
+          "count": 18,
+          "valueEUR": 2334135.8
         },
         "competitorCount": 0
       }
     ],
     "byProcedureType": {
       "Ajuste Direto Regime Geral": {
-        "count": 22,
-        "valueEUR": 617025.34
+        "count": 23,
+        "valueEUR": 692025.34
       },
       "Consulta Prévia": {
         "count": 6,
@@ -247,6 +247,15 @@
         "otherPartyNif": "506848957",
         "otherPartyName": "Município de Gondomar",
         "object": "AD 119/22 - Aquisição de serviços de capacitação no âmbito dos projetos exclusivos da ANJE"
+      },
+      {
+        "id": 15990052,
+        "date": "2026-11-17",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 75000,
+        "otherPartyNif": "501306099",
+        "otherPartyName": "Município do Porto",
+        "object": "Serviços de comunicação, ativação institucional e promoção territorial da marca Porto., a desenvolver no âmbito do plano de ação do Portugal"
       },
       {
         "id": 5494769,
@@ -298,6 +307,7 @@
         "date": "2025-10-27",
         "procedureType": "Consulta Prévia",
         "valueEUR": 38815,
+        "valueAmendedEUR": 38815,
         "otherPartyNif": "502772271",
         "otherPartyName": "APCTP - Associação do Parque de Ciência e Tecnologia do Porto",
         "object": "Esta ação centra-se na realização de quatro Roteiros Internacionais, que permitirão à PortusPark visitar empresas/ instituições de referênci"
@@ -317,7 +327,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 33880,
         "otherPartyNif": "501442600",
-        "otherPartyName": "Instituto do Emprego e da Formação Profissional, I. P.",
+        "otherPartyName": "Centro de Formação e Reabilitação Profissional de Alcoitão",
         "object": "Cedência de Espaço Formativo para ações de Vida Ativa - Faro - SEFPFARO"
       },
       {
@@ -326,7 +336,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 28455,
         "otherPartyNif": "505387271",
-        "otherPartyName": "Universidade do Algarve - Centro de Investigação Marinha e Ambiental",
+        "otherPartyName": "Universidade do Algarve",
         "object": "Aquisição de serviços para apoio à preparação de um programa de Pré-Incubação, Incubação, e Pós-Incubação"
       },
       {
@@ -353,7 +363,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 19990,
         "otherPartyNif": "508184258",
-        "otherPartyName": "Instituto dos Registos e do Notariado, I. P.",
+        "otherPartyName": "iRN - Instituto dos Registos e Notariado",
         "object": "2023-04-14-AS-PRR-2346-CD-Ronda-ANJE Aquisição de prestação de consultoria de avaliação de serviços complementares a ser prestados pelo Inst"
       },
       {
@@ -362,7 +372,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 19200,
         "otherPartyNif": "506741400",
-        "otherPartyName": "Município da Póvoa de Varzim",
+        "otherPartyName": "Município de Póvoa de Varzim",
         "object": "Programa de Intervenção Integrada de Resiliência e Sustentabilidade Empresarial"
       },
       {
@@ -398,7 +408,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 11470,
         "otherPartyNif": "501442600",
-        "otherPartyName": "Instituto do Emprego e da Formação Profissional, I. P.",
+        "otherPartyName": "Centro de Formação e Reabilitação Profissional de Alcoitão",
         "object": "G-EFFA - Cedência de Espaço Formativo para ações de Vida Ativa - Faro"
       },
       {
@@ -434,7 +444,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 10000,
         "otherPartyNif": "506741400",
-        "otherPartyName": "Município da Póvoa de Varzim",
+        "otherPartyName": "Município de Póvoa de Varzim",
         "object": "Participação do Município no evento Local Goes Global - Paris"
       },
       {
@@ -443,7 +453,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 9625,
         "otherPartyNif": "504236091",
-        "otherPartyName": "ADRAL - Agência de Desenvolvimento Regional do Alentejo, S. A.",
+        "otherPartyName": "ADRAL - Agência de Desenvolvimento Regional do Alentejo, SA",
         "object": "Organização e Divulgação da Feira Transnacional e Seminário EMMA"
       },
       {
@@ -470,7 +480,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 5757.5,
         "otherPartyNif": "501442600",
-        "otherPartyName": "Instituto do Emprego e da Formação Profissional, I. P.",
+        "otherPartyName": "Centro de Formação e Reabilitação Profissional de Alcoitão",
         "object": "Processo nº 20187510001 - Cedência de espaço formativo - Faro"
       },
       {
@@ -479,7 +489,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 5000,
         "otherPartyNif": "501442600",
-        "otherPartyName": "Instituto do Emprego e da Formação Profissional, I. P.",
+        "otherPartyName": "Centro de Formação e Reabilitação Profissional de Alcoitão",
         "object": "aluguer de espaço e outros serviços - Feira do Empreendedor"
       },
       {
@@ -488,7 +498,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 1380,
         "otherPartyNif": "501442600",
-        "otherPartyName": "Instituto do Emprego e da Formação Profissional, I. P.",
+        "otherPartyName": "Centro de Formação e Reabilitação Profissional de Alcoitão",
         "object": "Proc. nº. 20167510014 - Cedência de Espaço Formativo para ações de Vida Ativa em Faro"
       },
       {
@@ -518,8 +528,8 @@
         "procedureType": "Concurso limitado por prévia qualificação",
         "valueEUR": 2048187.5,
         "discountPct": 0,
-        "otherPartyNif": "508084300",
-        "otherPartyName": "Academia da Emoções – Soluções Criativas e de Desempenho, Lda.",
+        "otherPartyNif": "505055120",
+        "otherPartyName": "Telheiro & Gonçalves, Lda.",
         "object": "Aquisição de serviços de consultoria formativa no âmbito das candidaturas com o n.º POCI-03-3560-FSE-000559 e POCI-03-3560-FSE-000560, Tipol"
       },
       {
@@ -528,8 +538,8 @@
         "procedureType": "Concurso limitado por prévia qualificação",
         "valueEUR": 1125619.75,
         "discountPct": 0,
-        "otherPartyNif": "505055120",
-        "otherPartyName": "Telheiro & Gonçalves, Lda",
+        "otherPartyNif": "506337626",
+        "otherPartyName": "LUSOQUAL – Qualidade Industrial e Serviços, Lda.",
         "object": "Aquisição de serviços de consultoria formativa"
       },
       {
@@ -593,6 +603,16 @@
         "otherPartyNif": "502635010",
         "otherPartyName": "Eusébio & Rodrigues, Lda",
         "object": "Fornecimento de serviços para participação em Semana de Moda Nacional - Desfiles Portugal Fashion, Jovens Criadores e Bloom (2º semestre 201"
+      },
+      {
+        "id": 15679923,
+        "date": "2026-09-25",
+        "procedureType": "Concurso público",
+        "valueEUR": 623800,
+        "discountPct": 0.006,
+        "otherPartyNif": "514042079",
+        "otherPartyName": "MPR STUDIOFASHION - COMMUNICATION & EVENTS, UNIPESSOAL LDA",
+        "object": "Procedimento Por Concurso Público Internacional  Para a Realização da Atividade 02  From Making To Market  Ação 02: International Roadsho"
       },
       {
         "id": 1287204,
@@ -784,7 +804,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 326000,
         "otherPartyNif": "502635010",
-        "otherPartyName": "Eusébio & Rodrigues",
+        "otherPartyName": "Eusébio & Rodrigues; lda",
         "object": "Prestação de serviços no âmbito do PF Nacional - Produção e organização de eventos de moda - 2ª Edição 2013"
       },
       {
@@ -883,6 +903,16 @@
         "object": "Aquisição de serviços para participação em Semana de Moda Internacional - Reino Unido"
       },
       {
+        "id": 15615061,
+        "date": "2026-09-11",
+        "procedureType": "Concurso público",
+        "valueEUR": 287409.8,
+        "discountPct": 0.0001,
+        "otherPartyNif": "510892060",
+        "otherPartyName": "Montenegro Reis & Coelho Silva",
+        "object": "Procedimento Por Concurso Público Internacional para a realização do Lote 01: Atividade 02  From Making to  Market  Ação 02: Interrnationa"
+      },
+      {
         "id": 1283249,
         "date": "2012-10-31",
         "procedureType": "Ajuste Direto Regime Geral",
@@ -909,22 +939,6 @@
         "otherPartyNif": "505055120",
         "otherPartyName": "Telheiro & Gonçalves, Lda",
         "object": "Contratação de serviços de consultoria formativa e formação."
-      },
-      {
-        "id": 781674,
-        "date": "2012-11-30",
-        "procedureType": "Ajuste Direto Regime Geral",
-        "valueEUR": 251000,
-        "object": "PF MADRID DEZEMBRO 2012 - Serviços"
-      },
-      {
-        "id": 1954495,
-        "date": "2014-10-07",
-        "procedureType": "Ajuste Direto Regime Geral",
-        "valueEUR": 213750,
-        "otherPartyNif": "506265013",
-        "otherPartyName": "NETIMPACT, LDA.",
-        "object": "PF SERVIÇOS TRANSVERSAIS 14.15 - REVISTA FASHION MAG"
       }
     ],
     "competitorTop": [
@@ -935,7 +949,7 @@
         "valueEUR": 167160,
         "discountPct": 0.2,
         "otherPartyNif": "510089224",
-        "otherPartyName": "Instituto Português do Desporto e Juventude, I. P.",
+        "otherPartyName": "Instituto Português do Desporto e Juventude, I.P.",
         "object": "DAP 2017.0082 – EJÁ: Aquisição de serviços de formação especializada e de tutoria, a adquirir pelo IPDJ, IP, para as duas edições (2017 e 20"
       },
       {
@@ -980,7 +994,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 72000,
         "otherPartyNif": "600023265",
-        "otherPartyName": "Instituto Politécnico da Guarda",
+        "otherPartyName": "Universidade Politécnica da Guarda",
         "object": "Aquisição de serviços de assessoria na dinamização interna, participação e gestão de projetos de Financiamento Nacional e Europeu de Investi"
       },
       {
@@ -1050,7 +1064,7 @@
         "procedureType": "Concurso público",
         "valueEUR": 0,
         "otherPartyNif": "507718640",
-        "otherPartyName": "CMPL - Porto Lazer - Empresa de Desporto e Lazer do Município do Porto, E. E. M.",
+        "otherPartyName": "Ágora - Cultura e Desporto do Porto, E.M., S.A.",
         "object": "Reabilitação, requalificação e exploração do Pavilhão Rosa Mota/Palácio de Cristal"
       }
     ],
@@ -1059,18 +1073,18 @@
       "valueEUR": 0
     },
     "buyerNotShown": {
-      "count": 507,
-      "valueEUR": 21852879.25
+      "count": 506,
+      "valueEUR": 21761893.25
     },
     "amendments": {
-      "amendedContractCount": 0,
+      "amendedContractCount": 1,
       "amendmentDeltaEUR": 0
     },
     "discounts": {
       "withAnuncioCount": 0,
       "meanDiscountPct": null
     },
-    "distinctBuyers": 16,
+    "distinctBuyers": 17,
     "distinctSuppliers": 167,
     "topBuyers": [
       {
@@ -1080,8 +1094,14 @@
         "valueEUR": 472365.78
       },
       {
+        "nif": "501306099",
+        "name": "Município do Porto",
+        "count": 1,
+        "valueEUR": 75000
+      },
+      {
         "nif": "501442600",
-        "name": "Instituto do Emprego e da Formação Profissional, I. P.",
+        "name": "Centro de Formação e Reabilitação Profissional de Alcoitão",
         "count": 5,
         "valueEUR": 57487.5
       },
@@ -1111,13 +1131,13 @@
       },
       {
         "nif": "506741400",
-        "name": "Município da Póvoa de Varzim",
+        "name": "Município de Póvoa de Varzim",
         "count": 2,
         "valueEUR": 29200
       },
       {
         "nif": "505387271",
-        "name": "Universidade do Algarve - Centro de Investigação Marinha e Ambiental",
+        "name": "Universidade do Algarve",
         "count": 1,
         "valueEUR": 28455
       },
@@ -1126,12 +1146,6 @@
         "name": "Associação Porto Digital",
         "count": 1,
         "valueEUR": 25000
-      },
-      {
-        "nif": "508184258",
-        "name": "Instituto dos Registos e do Notariado, I. P.",
-        "count": 1,
-        "valueEUR": 19990
       }
     ],
     "topSuppliers": [
@@ -1178,10 +1192,10 @@
         "valueEUR": 3173807.25
       },
       {
-        "nif": "508449600",
-        "name": "Fun Addict - Organização de Eventos, Lda",
-        "count": 8,
-        "valueEUR": 1452500
+        "nif": "514042079",
+        "name": "MPR STUDIOFASHION - COMMUNICATION & EVENTS, UNIPESSOAL LDA",
+        "count": 5,
+        "valueEUR": 1300090
       },
       {
         "nif": "506337626",

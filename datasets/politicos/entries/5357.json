@@ -2,9 +2,21 @@
   "schemaVersion": 1,
   "holderId": 5357,
   "name": "João Paulo de Loureiro Rebelo",
-  "nif": "211970174",
+  "nif": null,
   "oppositionKeys": [],
   "declarations": [
+    {
+      "declarationId": 14966,
+      "natureType": 1,
+      "natureTypeLabel": "Inicial",
+      "year": 2026,
+      "startDate": "2025-04-30T23:00:00.000Z",
+      "endDate": null,
+      "entity": "Partido Socialista",
+      "board": "Secretariado Nacional",
+      "role": "Secretário Nacional",
+      "deliveryDate": "2026-10-13T16:58:00.610Z"
+    },
     {
       "declarationId": 4920,
       "natureType": 8,
@@ -42,8 +54,226 @@
       "deliveryDate": "2024-05-24T15:37:55.390Z"
     }
   ],
-  "mostRecentDeclarationId": 4920,
+  "mostRecentDeclarationId": 14966,
   "content": [
+    {
+      "declarationId": 14966,
+      "fields": [
+        {
+          "uuid": "d34723dc-dc8f-4515-abc3-eb2a16d58ed1",
+          "label": "Outro Titular",
+          "type": "Text",
+          "value": "João Paulo de Loureiro Rebelo"
+        },
+        {
+          "uuid": "b8de313d-cc0d-445d-b211-368794d7a2df",
+          "label": "Exercício de funções em regime de exclusividade",
+          "type": "RadioBtn",
+          "value": "1"
+        },
+        {
+          "uuid": "54854c64-5845-40bb-a536-8c03da55420a",
+          "label": "Sexo",
+          "type": "RadioBtn",
+          "value": "M"
+        },
+        {
+          "uuid": "a5bf96eb-8af0-4c05-bb76-a15f57f8490d",
+          "label": "Naturalidade",
+          "type": "Text",
+          "value": "MOÇAMBIQUE"
+        },
+        {
+          "uuid": "25fa81a1-70d2-4fca-8292-4717ba2e8cdb",
+          "label": "Data nascimento",
+          "type": "DatePicker",
+          "value": "1974-08-18T00:00:00"
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826211",
+          "label": "Estado Civil",
+          "type": "Multiselect",
+          "value": 5
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826213",
+          "label": "Nome do cônjuge ou unido/a de facto",
+          "type": "Text",
+          "value": "Catarina Isabel Martins Duarte"
+        },
+        {
+          "uuid": "2b75bfd8-392e-49d7-866f-1353a5e765c3",
+          "label": "Concelho",
+          "type": "Text",
+          "value": "Viseu"
+        }
+      ],
+      "lists": [
+        {
+          "templateUuid": "70fdd906-58d5-4682-967d-90ae90805436",
+          "rowIndex": 0,
+          "cells": {
+            "col4": 1,
+            "col17": null
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 0,
+          "cells": {
+            "col1": "Secretário de Estado da Juventude e Desporto",
+            "col2": "Governo da República",
+            "col3": "Governo",
+            "col4": "Lisboa",
+            "col5": "1",
+            "col6": "2016-04-20T14:17:00Z",
+            "col7": "2022-03-29T14:18:00Z",
+            "col8": "false",
+            "col9": "600087760"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 1,
+          "cells": {
+            "col1": "Deputado na XV Legislatura",
+            "col2": "Assembleia da República",
+            "col3": "Órgão de Soberania",
+            "col4": "Lisboa",
+            "col5": "1",
+            "col6": "2022-03-30T23:00:00Z",
+            "col7": "2024-03-25T00:00:00Z",
+            "col8": "false",
+            "col9": "600054128"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 2,
+          "cells": {
+            "col1": "Membro da Assembleia Municipal",
+            "col2": "Assembleia Municipal de Viseu",
+            "col3": "Autárquica",
+            "col4": "Viseu",
+            "col5": "1",
+            "col6": "2021-09-25T23:00:00Z",
+            "col7": null,
+            "col8": "false",
+            "col9": "506697320"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 3,
+          "cells": {
+            "col1": "Membro da Assembleia Intermunicipal",
+            "col2": "Assembleia Intermunicipal Viseu Dão Lafões",
+            "col3": "Intermunicipal",
+            "col4": "Tondela",
+            "col5": "1",
+            "col6": "2021-09-25T23:00:00Z",
+            "col7": null,
+            "col8": "false",
+            "col9": "508047790"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 4,
+          "cells": {
+            "col1": "Membro da Mesa da Assembleia Geral  ",
+            "col2": "Federação Portuguesa de Futebol",
+            "col3": "Desportiva",
+            "col4": "Oeiras",
+            "col5": "1",
+            "col6": "2025-02-24T17:19:00Z",
+            "col7": null,
+            "col8": "false",
+            "col9": "500110387"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 5,
+          "cells": {
+            "col1": "Diretor Geral",
+            "col2": "Partido Socialista",
+            "col3": "Partido Político",
+            "col4": "Lisboa",
+            "col5": "1",
+            "col6": "2025-05-01T15:57:00Z",
+            "col7": null,
+            "col8": null,
+            "col9": "501312188"
+          }
+        },
+        {
+          "templateUuid": "62fb0107-a68d-4ba2-822b-bc8adc54369b",
+          "rowIndex": 0,
+          "cells": {
+            "col1": "Senha de presença",
+            "col2": "Assembleia Municipal de Viseu",
+            "col3": "Autárquica",
+            "col4": "Senhas de presença",
+            "col5": "2025-10-11T23:00:00Z",
+            "col6": "506697320",
+            "col7": null,
+            "col8": 0,
+            "col9": null
+          }
+        },
+        {
+          "templateUuid": "62fb0107-a68d-4ba2-822b-bc8adc54369b",
+          "rowIndex": 1,
+          "cells": {
+            "col1": "Senha de presença",
+            "col2": "CIM Viseu Dão Lafões",
+            "col3": "Intermunicipal",
+            "col4": "senhas de presença",
+            "col5": "2025-10-11T23:00:00Z",
+            "col6": "508047790",
+            "col7": null,
+            "col8": 0,
+            "col9": null
+          }
+        },
+        {
+          "templateUuid": "62fb0107-a68d-4ba2-822b-bc8adc54369b",
+          "rowIndex": 2,
+          "cells": {
+            "col1": "Senha de presença",
+            "col2": "Federação Portuguesa de Futebol",
+            "col3": "Desportiva",
+            "col4": "senhas de presença",
+            "col5": "2025-02-24T17:20:00Z",
+            "col6": "500110387",
+            "col7": null,
+            "col8": 0,
+            "col9": null
+          }
+        },
+        {
+          "templateUuid": "9b58c917-b14c-4eed-9b3c-40c3d99d45da",
+          "rowIndex": 0,
+          "cells": {
+            "col1": "João Paulo Rebelo Unipessoal, Lda.",
+            "col2": "agrícola",
+            "col3": "Viseu",
+            "col4": 2500000,
+            "col5": 1,
+            "col6": 2,
+            "col7": "510495133",
+            "col8": 1
+          }
+        }
+      ],
+      "hiddenByReason": {
+        "0": 276,
+        "1": 182,
+        "4": 15,
+        "5": 1
+      }
+    },
     {
       "declarationId": 4920,
       "fields": [
@@ -512,7 +742,7 @@
   "provenance": {
     "sourceId": "entidade_transparencia",
     "sourceUrl": "https://entidadetransparencia.pt/titularidades/holder-5357/declaracoes",
-    "fetchedAt": "2026-04-22T16:50:50.973Z",
+    "fetchedAt": "2026-12-16T15:58:17.383Z",
     "extractorVersion": "ept-declarations@0.2.0"
   }
 }

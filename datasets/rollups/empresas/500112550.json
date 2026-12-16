@@ -7,12 +7,12 @@
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 20,
-    "supplierCount": 20,
-    "supplierTotalEUR": 92357,
+    "totalContracts": 21,
+    "supplierCount": 21,
+    "supplierTotalEUR": 111187,
     "buyerCount": 0,
     "buyerTotalEUR": 0
   },
@@ -29,15 +29,15 @@
       ],
       "ongoing": true,
       "exposure": {
-        "contractCount": 11,
-        "totalValueEUR": 55880.5,
-        "ajusteDiretoCount": 11,
-        "ajusteDiretoValueEUR": 55880.5,
-        "distinctBuyers": 4,
+        "contractCount": 12,
+        "totalValueEUR": 74710.5,
+        "ajusteDiretoCount": 12,
+        "ajusteDiretoValueEUR": 74710.5,
+        "distinctBuyers": 5,
         "firstYear": 2012,
-        "lastYear": 2025,
-        "duringLinkCount": 1,
-        "duringLinkValueEUR": 81
+        "lastYear": 2026,
+        "duringLinkCount": 2,
+        "duringLinkValueEUR": 18911
       }
     }
   ],
@@ -126,12 +126,24 @@
           "valueEUR": 0
         },
         "competitorCount": 0
+      },
+      {
+        "year": 2026,
+        "supplier": {
+          "count": 1,
+          "valueEUR": 18830
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
       }
     ],
     "byProcedureType": {
       "Ajuste Direto Regime Geral": {
-        "count": 11,
-        "valueEUR": 55880.5
+        "count": 12,
+        "valueEUR": 74710.5
       }
     },
     "supplierTop": [
@@ -141,8 +153,17 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 19455,
         "otherPartyNif": "506697320",
-        "otherPartyName": "Município de Viseu",
+        "otherPartyName": "Municipio de Viseu",
         "object": "Escadas Metálicas e Vedações p/ Estádio do Fontelo"
+      },
+      {
+        "id": 15948992,
+        "date": "2026-07-27",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 18830,
+        "otherPartyNif": "600021610",
+        "otherPartyName": "Estado-Maior do Exército",
+        "object": "Portão para a porta de armas"
       },
       {
         "id": 9327285,
@@ -168,7 +189,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 9282,
         "otherPartyNif": "506697320",
-        "otherPartyName": "Município de Viseu",
+        "otherPartyName": "Municipio de Viseu",
         "object": "PAQ. 162/2014- Fornecimento e montagem de guarda vento para a Biblioteca Municipal D. Miguel da Silva"
       },
       {
@@ -177,7 +198,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 5750,
         "otherPartyNif": "509822940",
-        "otherPartyName": "Centro Hospitalar Tondela-Viseu, E. P. E.",
+        "otherPartyName": "Unidade Local de Saúde de Viseu Dão-Lafões, EPE",
         "object": "AQUISIÇÃO DE PORTÃO DE PORTA RÁPIDA"
       },
       {
@@ -253,14 +274,20 @@
       "withAnuncioCount": 0,
       "meanDiscountPct": null
     },
-    "distinctBuyers": 4,
+    "distinctBuyers": 5,
     "distinctSuppliers": 0,
     "topBuyers": [
       {
         "nif": "506697320",
-        "name": "Município de Viseu",
+        "name": "Municipio de Viseu",
         "count": 2,
         "valueEUR": 28737
+      },
+      {
+        "nif": "600021610",
+        "name": "Estado-Maior do Exército",
+        "count": 1,
+        "valueEUR": 18830
       },
       {
         "nif": "600086550",
@@ -276,7 +303,7 @@
       },
       {
         "nif": "509822940",
-        "name": "Centro Hospitalar Tondela-Viseu, E. P. E.",
+        "name": "Unidade Local de Saúde de Viseu Dão-Lafões, EPE",
         "count": 1,
         "valueEUR": 5750
       }

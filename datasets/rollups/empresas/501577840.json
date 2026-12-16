@@ -4,16 +4,17 @@
   "canonicalName": "CESPU -Cooperativa de Ensino Superior Politécnico e Universitário, CRL",
   "declaredNames": [
     "C.E.S.P.U.",
-    "CESPU - Coop. de Ensino Sup Politécnico e Univ"
+    "CESPU - Coop. de Ensino Sup Politécnico e Univ",
+    "CESPU - Instituto Universitário de Ciências da Saúde"
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 15,
-    "supplierCount": 15,
-    "supplierTotalEUR": 1450052.32,
+    "totalContracts": 16,
+    "supplierCount": 16,
+    "supplierTotalEUR": 1524852.32,
     "buyerCount": 0,
     "buyerTotalEUR": 0
   },
@@ -30,15 +31,15 @@
       ],
       "ongoing": true,
       "exposure": {
-        "contractCount": 14,
-        "totalValueEUR": 1441052.32,
+        "contractCount": 15,
+        "totalValueEUR": 1515852.32,
         "ajusteDiretoCount": 10,
         "ajusteDiretoValueEUR": 1393324.5,
-        "distinctBuyers": 6,
+        "distinctBuyers": 7,
         "firstYear": 2014,
-        "lastYear": 2025,
-        "duringLinkCount": 13,
-        "duringLinkValueEUR": 1438799.72
+        "lastYear": 2026,
+        "duringLinkCount": 14,
+        "duringLinkValueEUR": 1513599.72
       }
     },
     {
@@ -53,15 +54,38 @@
       ],
       "ongoing": false,
       "exposure": {
-        "contractCount": 14,
-        "totalValueEUR": 1441052.32,
+        "contractCount": 15,
+        "totalValueEUR": 1515852.32,
         "ajusteDiretoCount": 10,
         "ajusteDiretoValueEUR": 1393324.5,
-        "distinctBuyers": 6,
+        "distinctBuyers": 7,
         "firstYear": 2014,
-        "lastYear": 2025,
+        "lastYear": 2026,
         "duringLinkCount": 6,
         "duringLinkValueEUR": 1357502.72
+      }
+    },
+    {
+      "holderId": 12703,
+      "name": "Nuno Caetano Lopes de Barros Poiares",
+      "tier": "C",
+      "kinds": [
+        "activity"
+      ],
+      "roles": [
+        "Professor Convidado"
+      ],
+      "ongoing": false,
+      "exposure": {
+        "contractCount": 15,
+        "totalValueEUR": 1515852.32,
+        "ajusteDiretoCount": 10,
+        "ajusteDiretoValueEUR": 1393324.5,
+        "distinctBuyers": 7,
+        "firstYear": 2014,
+        "lastYear": 2026,
+        "duringLinkCount": 0,
+        "duringLinkValueEUR": 0
       }
     }
   ],
@@ -174,6 +198,18 @@
           "valueEUR": 0
         },
         "competitorCount": 0
+      },
+      {
+        "year": 2026,
+        "supplier": {
+          "count": 1,
+          "valueEUR": 74800
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
       }
     ],
     "byProcedureType": {
@@ -182,8 +218,8 @@
         "valueEUR": 1393324.5
       },
       "Consulta Prévia": {
-        "count": 3,
-        "valueEUR": 45475.22
+        "count": 4,
+        "valueEUR": 120275.22
       },
       "Ajuste direto simplificado": {
         "count": 1,
@@ -197,7 +233,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 717920,
         "otherPartyNif": "505305500",
-        "otherPartyName": "Instituto da Segurança Social, I. P.",
+        "otherPartyName": "Instituto da Segurança Social, IP",
         "object": "Aquisição de serviços para realização de Testes PCR em ERPI e Lar Residencial 2022 - CESPU"
       },
       {
@@ -206,8 +242,17 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 598080,
         "otherPartyNif": "505305500",
-        "otherPartyName": "Instituto da Segurança Social, I. P.",
+        "otherPartyName": "Instituto da Segurança Social, IP",
         "object": "Realização de Testes PCR em ERPI e Lar Residencial - 75 Concelhos"
+      },
+      {
+        "id": 15565244,
+        "date": "2026-08-28",
+        "procedureType": "Consulta Prévia",
+        "valueEUR": 74800,
+        "otherPartyNif": "510322506",
+        "otherPartyName": "Camões - Instituto da Cooperação e da Língua, IP",
+        "object": "Aquisição de serviços técnicos de avaliação externa do apoio da Cooperação Portuguesa no Setor da Saúde em São Tomé e Príncipe no período 20"
       },
       {
         "id": 11891292,
@@ -233,7 +278,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 19162.5,
         "otherPartyNif": "501442600",
-        "otherPartyName": "Instituto do Emprego e da Formação Profissional, I. P.",
+        "otherPartyName": "Centro de Formação e Reabilitação Profissional de Alcoitão",
         "object": "Cedência de espaços para formação profissional e serviços conexos para a realização de 2555 horas de formação - Aprendizagem Técnico/a Apoio"
       },
       {
@@ -242,7 +287,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 12660,
         "otherPartyNif": "501442600",
-        "otherPartyName": "Instituto do Emprego e da Formação Profissional, I. P.",
+        "otherPartyName": "Centro de Formação e Reabilitação Profissional de Alcoitão",
         "object": "Processo n.º 20163232019 - aquisição de serviços de cedência de espaços para formação profissional e serviços conexos, destinado ao desenvol"
       },
       {
@@ -251,7 +296,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 7954,
         "otherPartyNif": "501442600",
-        "otherPartyName": "Instituto do Emprego e da Formação Profissional, I. P.",
+        "otherPartyName": "Centro de Formação e Reabilitação Profissional de Alcoitão",
         "object": "PA. 20153211877 - AQUISIÇÃO DE SERVIÇOS DE CEDÊNCIA DE ESPAÇOS PARA FORMAÇÃO PROFISSIONAL E SERVIÇOS CONEXOS PARA A AÇÃO EFA-NS  TÉCNICO ADM"
       },
       {
@@ -260,7 +305,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 7467,
         "otherPartyNif": "501442600",
-        "otherPartyName": "Instituto do Emprego e da Formação Profissional, I. P.",
+        "otherPartyName": "Centro de Formação e Reabilitação Profissional de Alcoitão",
         "object": "Processo n.º 20153231895 - Aquisição de serviços de cedência de espaços para formação profissional e serviços conexos para desenvolvimento d"
       },
       {
@@ -269,7 +314,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 5964.5,
         "otherPartyNif": "501442600",
-        "otherPartyName": "Instituto do Emprego e da Formação Profissional, I. P.",
+        "otherPartyName": "Centro de Formação e Reabilitação Profissional de Alcoitão",
         "object": "PA. 20153211868 - AQUISIÇÃO DE SERVIÇOS DE CEDÊNCIA DE ESPAÇOS PARA FORMAÇÃO PROFISSIONAL E SERVIÇOS CONEXOS PARA AÇÃO DE FRMAÇÃO - EFA B3 -"
       },
       {
@@ -278,7 +323,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 2310,
         "otherPartyNif": "501442600",
-        "otherPartyName": "Instituto do Emprego e Formação Profissional, I. P.",
+        "otherPartyName": "Centro de Formação e Reabilitação Profissional de Alcoitão",
         "object": "AQUISIÇÃO DE SERVIÇOS DE CEDÊNCIA DE ESPAÇOS/INSTALAÇÕES PARA FORMAÇÃO PROFISSIOANL E SERVIÇOS CONEXOS PARA DESENVOLVIMENTO DE UMA AÇÃO DE F"
       },
       {
@@ -295,7 +340,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 1856.5,
         "otherPartyNif": "501442600",
-        "otherPartyName": "Instituto do Emprego e Formação Profissional, I. P.",
+        "otherPartyName": "Centro de Formação e Reabilitação Profissional de Alcoitão",
         "object": "AQUISIÇÃO DE SERVIÇOS DE CEDÊNCIA DE ESPAÇOS/INSTALAÇÕES PARA FORMAÇÃO PROFISSIOANL E SERVIÇOS CONEXOS PARA DESENVOLVIMENTO DE UMA AÇÃO DE F"
       },
       {
@@ -304,7 +349,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 1365.84,
         "otherPartyNif": "503606251",
-        "otherPartyName": "Instituto Politécnico do Porto",
+        "otherPartyName": "Universidade Técnica do Porto",
         "object": "Aquisição de serviço de formadores no âmbito da realização de seminários temáticos específicos nas áreas da Fisioterapia, Radiologia, Farmác"
       },
       {
@@ -313,7 +358,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 1024.38,
         "otherPartyNif": "503606251",
-        "otherPartyName": "Instituto Politécnico do Porto",
+        "otherPartyName": "Universidade Técnica do Porto",
         "object": "Aquisição de serviço de serviço de formadores no âmbito da realização de seminários temáticos específicos nas áreas da Anatomia Patológica, "
       }
     ],
@@ -325,7 +370,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 4700,
         "otherPartyNif": "503606251",
-        "otherPartyName": "Instituto Politécnico do Porto",
+        "otherPartyName": "Universidade Técnica do Porto",
         "object": "Aquisição de serviço de serviço de formadores no âmbito da realização de seminários temáticos específicos nas áreas da Anatomia Patológica, "
       },
       {
@@ -334,7 +379,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 4325.16,
         "otherPartyNif": "503606251",
-        "otherPartyName": "Instituto Politécnico do Porto",
+        "otherPartyName": "Universidade Técnica do Porto",
         "object": "Aquisição de serviço de serviço de formadores no âmbito da realização de seminários temáticos específicos nas áreas da Anatomia Patológica, "
       },
       {
@@ -343,7 +388,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 3983,
         "otherPartyNif": "503606251",
-        "otherPartyName": "Instituto Politécnico do Porto",
+        "otherPartyName": "Universidade Técnica do Porto",
         "object": "Aquisição de serviço de serviço de formadores no âmbito da realização de seminários temáticos específicos nas áreas da Anatomia Patológica, "
       },
       {
@@ -352,7 +397,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 3600,
         "otherPartyNif": "503606251",
-        "otherPartyName": "Instituto Politécnico do Porto",
+        "otherPartyName": "Universidade Técnica do Porto",
         "object": "Aquisição de serviço de formadores no âmbito da realização de seminários temáticos específicos nas áreas da Fisioterapia, Radiologia, Farmác"
       },
       {
@@ -361,7 +406,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 3600,
         "otherPartyNif": "503606251",
-        "otherPartyName": "Instituto Politécnico do Porto",
+        "otherPartyName": "Universidade Técnica do Porto",
         "object": "Aquisição de serviço de serviço de formadores no âmbito da realização de seminários temáticos específicos nas áreas da Anatomia Patológica, "
       },
       {
@@ -370,7 +415,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 3186.96,
         "otherPartyNif": "503606251",
-        "otherPartyName": "Instituto Politécnico do Porto",
+        "otherPartyName": "Universidade Técnica do Porto",
         "object": "Aquisição de serviço de serviço de formadores no âmbito da realização de seminários temáticos específicos nas áreas da Anatomia Patológica, "
       },
       {
@@ -379,7 +424,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 2674.77,
         "otherPartyNif": "503606251",
-        "otherPartyName": "Instituto Politécnico do Porto",
+        "otherPartyName": "Universidade Técnica do Porto",
         "object": "Aquisição de serviço de formadores no âmbito da realização de seminários temáticos específicos nas áreas da Fisioterapia, Radiologia, Farmác"
       },
       {
@@ -388,7 +433,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 2389.8,
         "otherPartyNif": "503606251",
-        "otherPartyName": "Instituto Politécnico do Porto",
+        "otherPartyName": "Universidade Técnica do Porto",
         "object": "Aquisição de serviço de serviço de formadores no âmbito da realização de seminários temáticos específicos nas áreas da Anatomia Patológica, "
       },
       {
@@ -397,7 +442,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 2389.8,
         "otherPartyNif": "503606251",
-        "otherPartyName": "Instituto Politécnico do Porto",
+        "otherPartyName": "Universidade Técnica do Porto",
         "object": "Aquisição de serviço de serviço de formadores no âmbito da realização de seminários temáticos específicos nas áreas da Anatomia Patológica, "
       },
       {
@@ -406,7 +451,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 2000,
         "otherPartyNif": "503606251",
-        "otherPartyName": "Instituto Politécnico do Porto",
+        "otherPartyName": "Universidade Técnica do Porto",
         "object": "Aquisição de serviço de formadores no âmbito da realização de seminários temáticos específicos nas áreas da Fisioterapia, Radiologia, Farmác"
       },
       {
@@ -415,7 +460,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 1800,
         "otherPartyNif": "503606251",
-        "otherPartyName": "Instituto Politécnico do Porto",
+        "otherPartyName": "Universidade Técnica do Porto",
         "object": "Aquisição de serviço de serviço de formadores no âmbito da realização de seminários temáticos específicos nas áreas da Anatomia Patológica, "
       },
       {
@@ -424,7 +469,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 1593.48,
         "otherPartyNif": "503606251",
-        "otherPartyName": "Instituto Politécnico do Porto",
+        "otherPartyName": "Universidade Técnica do Porto",
         "object": "Aquisição de serviço de serviço de formadores no âmbito da realização de seminários temáticos específicos nas áreas da Anatomia Patológica, "
       },
       {
@@ -433,7 +478,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 1252.02,
         "otherPartyNif": "503606251",
-        "otherPartyName": "Instituto Politécnico do Porto",
+        "otherPartyName": "Universidade Técnica do Porto",
         "object": "Aquisição de serviço de serviço de formadores no âmbito da realização de seminários temáticos específicos nas áreas da Anatomia Patológica, "
       },
       {
@@ -442,7 +487,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 1195.11,
         "otherPartyNif": "503606251",
-        "otherPartyName": "Instituto Politécnico do Porto",
+        "otherPartyName": "Universidade Técnica do Porto",
         "object": "Aquisição de serviço de serviço de formadores no âmbito da realização de seminários temáticos específicos nas áreas da Anatomia Patológica, "
       },
       {
@@ -451,7 +496,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 1138.2,
         "otherPartyNif": "503606251",
-        "otherPartyName": "Instituto Politécnico do Porto",
+        "otherPartyName": "Universidade Técnica do Porto",
         "object": "Aquisição de serviço de formadores no âmbito da realização de seminários temáticos específicos nas áreas da Fisioterapia, Radiologia, Farmác"
       },
       {
@@ -460,7 +505,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 1081.3,
         "otherPartyNif": "503606251",
-        "otherPartyName": "Instituto Politécnico do Porto",
+        "otherPartyName": "Universidade Técnica do Porto",
         "object": "Aquisição de serviço de formadores no âmbito da realização de seminários temáticos específicos nas áreas da Fisioterapia, Radiologia, Farmác"
       },
       {
@@ -469,7 +514,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 1024.38,
         "otherPartyNif": "503606251",
-        "otherPartyName": "Instituto Politécnico do Porto",
+        "otherPartyName": "Universidade Técnica do Porto",
         "object": "Aquisição de serviço de serviço de formadores no âmbito da realização de seminários temáticos específicos nas áreas da Anatomia Patológica, "
       },
       {
@@ -478,7 +523,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 967.47,
         "otherPartyNif": "503606251",
-        "otherPartyName": "Instituto Politécnico do Porto",
+        "otherPartyName": "Universidade Técnica do Porto",
         "object": "Aquisição de serviço de formadores no âmbito da realização de seminários temáticos específicos nas áreas da Fisioterapia, Radiologia, Farmác"
       },
       {
@@ -487,7 +532,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 967.47,
         "otherPartyNif": "503606251",
-        "otherPartyName": "Instituto Politécnico do Porto",
+        "otherPartyName": "Universidade Técnica do Porto",
         "object": "Aquisição de serviço de serviço de formadores no âmbito da realização de seminários temáticos específicos nas áreas da Anatomia Patológica, "
       },
       {
@@ -496,7 +541,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 910.56,
         "otherPartyNif": "503606251",
-        "otherPartyName": "Instituto Politécnico do Porto",
+        "otherPartyName": "Universidade Técnica do Porto",
         "object": "Aquisição de serviço de formadores no âmbito da realização de seminários temáticos específicos nas áreas da Fisioterapia, Radiologia, Farmác"
       },
       {
@@ -505,7 +550,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 910.56,
         "otherPartyNif": "503606251",
-        "otherPartyName": "Instituto Politécnico do Porto",
+        "otherPartyName": "Universidade Técnica do Porto",
         "object": "Aquisição de serviço de formadores no âmbito da realização de seminários temáticos específicos nas áreas da Fisioterapia, Radiologia, Farmác"
       },
       {
@@ -514,7 +559,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 682.93,
         "otherPartyNif": "503606251",
-        "otherPartyName": "Instituto Politécnico do Porto",
+        "otherPartyName": "Universidade Técnica do Porto",
         "object": "Aquisição de serviço de formadores no âmbito da realização de seminários temáticos específicos nas áreas da Fisioterapia, Radiologia, Farmác"
       },
       {
@@ -523,7 +568,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 682.92,
         "otherPartyNif": "503606251",
-        "otherPartyName": "Instituto Politécnico do Porto",
+        "otherPartyName": "Universidade Técnica do Porto",
         "object": "Aquisição de serviço de formadores no âmbito da realização de seminários temáticos específicos na Escola Superior de Saúde do Politécnico do"
       },
       {
@@ -532,7 +577,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 682.92,
         "otherPartyNif": "503606251",
-        "otherPartyName": "Instituto Politécnico do Porto",
+        "otherPartyName": "Universidade Técnica do Porto",
         "object": "Aquisição de serviço de formadores no âmbito da realização de seminários temáticos específicos na Escola Superior de Saúde do Politécnico do"
       },
       {
@@ -541,7 +586,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 682.92,
         "otherPartyNif": "503606251",
-        "otherPartyName": "Instituto Politécnico do Porto",
+        "otherPartyName": "Universidade Técnica do Porto",
         "object": "Aquisição de serviço de formadores no âmbito da realização de seminários temáticos específicos na Escola Superior de Saúde do Politécnico do"
       }
     ],
@@ -561,18 +606,24 @@
       "withAnuncioCount": 0,
       "meanDiscountPct": null
     },
-    "distinctBuyers": 6,
+    "distinctBuyers": 7,
     "distinctSuppliers": 0,
     "topBuyers": [
       {
         "nif": "505305500",
-        "name": "Instituto da Segurança Social, I. P.",
+        "name": "Instituto da Segurança Social, IP",
         "count": 2,
         "valueEUR": 1316000
       },
       {
+        "nif": "510322506",
+        "name": "Camões - Instituto da Cooperação e da Língua, IP",
+        "count": 1,
+        "valueEUR": 74800
+      },
+      {
         "nif": "501442600",
-        "name": "Instituto do Emprego e Formação Profissional, I. P.",
+        "name": "Centro de Formação e Reabilitação Profissional de Alcoitão",
         "count": 7,
         "valueEUR": 57374.5
       },
@@ -590,7 +641,7 @@
       },
       {
         "nif": "503606251",
-        "name": "Instituto Politécnico do Porto",
+        "name": "Universidade Técnica do Porto",
         "count": 2,
         "valueEUR": 2390.22
       },

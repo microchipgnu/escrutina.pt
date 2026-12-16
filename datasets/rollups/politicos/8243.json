@@ -14,6 +14,15 @@
       "year": 2026
     },
     {
+      "role": "Subdiretor-Geral",
+      "entity": "Gabinete de Planeamento, Estratégia, Avaliação e Relações Internacionais",
+      "board": "Subdiretor-Geral",
+      "startDate": "2025-06-14T23:00:00.000Z",
+      "endDate": null,
+      "natureTypeLabel": "Inicial",
+      "year": 2026
+    },
+    {
       "role": "Chefe de Gabinete",
       "entity": "Gabinete da Ministra da Administração Interna",
       "board": "Chefe de Gabinete",
@@ -23,15 +32,23 @@
       "year": 2025
     }
   ],
-  "declarationCount": 2,
-  "mostRecentDeclarationId": 13539,
+  "declarationCount": 3,
+  "mostRecentDeclarationId": 14715,
   "parliamentary": null,
   "companies": [
     {
       "nif": "501082522",
-      "displayName": "Univerisidade Católica Portuguesa",
+      "displayName": "Universidade Católica Portuguesa",
       "canonicalName": "Universidade Católica Portuguesa",
       "links": [
+        {
+          "kind": "activity",
+          "declarationId": 14715,
+          "ongoing": true,
+          "declaredRole": "Professor",
+          "declaredStartDate": "2013-09-08T23:00:00Z",
+          "declarationYear": 2026
+        },
         {
           "kind": "activity",
           "declarationId": 13539,
@@ -51,15 +68,15 @@
       ],
       "tier": "C",
       "exposure": {
-        "contractCount": 351,
-        "totalValueEUR": 12523095.93,
-        "ajusteDiretoCount": 271,
-        "ajusteDiretoValueEUR": 7451774.15,
-        "distinctBuyers": 159,
+        "contractCount": 364,
+        "totalValueEUR": 12735136.98,
+        "ajusteDiretoCount": 278,
+        "ajusteDiretoValueEUR": 7526445.49,
+        "distinctBuyers": 164,
         "firstYear": 2012,
         "lastYear": 2026,
-        "duringLinkCount": 325,
-        "duringLinkValueEUR": 11434463.05,
+        "duringLinkCount": 338,
+        "duringLinkValueEUR": 11646504.1,
         "byYear": [
           [
             2012,
@@ -129,12 +146,61 @@
           [
             2025,
             35,
-            879527.67
+            882239.05
           ],
           [
             2026,
-            16,
-            433966.12
+            29,
+            643295.79
+          ]
+        ]
+      }
+    },
+    {
+      "nif": "513319425",
+      "displayName": "Faculdade de Direito da Universidade de Lisboa",
+      "canonicalName": "INSTITUTO DE DIREITO PRIVADO – IDP",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 14715,
+          "ongoing": true,
+          "declaredRole": "Professor",
+          "declaredStartDate": "2016-11-09T00:00:00Z",
+          "declarationYear": 2026
+        }
+      ],
+      "tier": "C",
+      "exposure": {
+        "contractCount": 5,
+        "totalValueEUR": 24448.41,
+        "ajusteDiretoCount": 4,
+        "ajusteDiretoValueEUR": 11578.41,
+        "distinctBuyers": 3,
+        "firstYear": 2016,
+        "lastYear": 2024,
+        "duringLinkCount": 4,
+        "duringLinkValueEUR": 24270.41,
+        "byYear": [
+          [
+            2016,
+            1,
+            178
+          ],
+          [
+            2017,
+            2,
+            1400.41
+          ],
+          [
+            2020,
+            1,
+            10000
+          ],
+          [
+            2024,
+            1,
+            12870
           ]
         ]
       }
@@ -142,8 +208,8 @@
   ],
   "selfContracting": null,
   "totals": {
-    "linkedCompanies": 1,
-    "companiesWithContracts": 1,
-    "totalExposureEUR": 12523095.93
+    "linkedCompanies": 2,
+    "companiesWithContracts": 2,
+    "totalExposureEUR": 12759585.39
   }
 }

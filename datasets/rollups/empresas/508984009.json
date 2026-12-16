@@ -7,14 +7,14 @@
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 20,
+    "totalContracts": 22,
     "supplierCount": 0,
     "supplierTotalEUR": 0,
-    "buyerCount": 20,
-    "buyerTotalEUR": 455815.5
+    "buyerCount": 22,
+    "buyerTotalEUR": 514767.5
   },
   "politicians": [
     {
@@ -112,8 +112,8 @@
           "valueEUR": 0
         },
         "buyer": {
-          "count": 3,
-          "valueEUR": 72854
+          "count": 4,
+          "valueEUR": 89356
         },
         "competitorCount": 0
       }
@@ -209,9 +209,20 @@
         "date": "2026-03-28",
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 20154,
+        "valueAmendedEUR": 20994,
         "otherPartyNif": "513922695",
         "otherPartyName": "Tiago Silva, Unipessoal, Lda",
         "object": "Alargamento da Rua do Hospital e drenagem de águas pluviais na Rua da Agrinha"
+      },
+      {
+        "id": 15731641,
+        "date": "2026-10-03",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 16502,
+        "valueAmendedEUR": 18525.58,
+        "otherPartyNif": "505807530",
+        "otherPartyName": "Afonso Costa & Amorim, Lda.",
+        "object": "Empreitada para requalificação do interior da sede da Junta de Freguesia de Aborim"
       },
       {
         "id": 7796936,
@@ -331,7 +342,7 @@
       "meanDiscountPct": null
     },
     "distinctBuyers": 0,
-    "distinctSuppliers": 8,
+    "distinctSuppliers": 9,
     "topBuyers": [],
     "topSuppliers": [
       {
@@ -369,6 +380,12 @@
         "name": "Bugalho & Cunha Construções, Lda.",
         "count": 1,
         "valueEUR": 20670
+      },
+      {
+        "nif": "505807530",
+        "name": "Afonso Costa & Amorim, Lda.",
+        "count": 1,
+        "valueEUR": 16502
       },
       {
         "nif": "516058843",

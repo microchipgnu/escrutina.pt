@@ -21,6 +21,7 @@
     {
       "nif": "518246590",
       "displayName": "AGROTINTAS COMERCIO DE TINTAS E PRODUTOS AGRICOLAS LDA",
+      "canonicalName": "AGROTINTAS-COMERCIO DE TINTAS E PRODUTOS AGRICOLAS, LDA",
       "links": [
         {
           "kind": "shareholding",
@@ -32,13 +33,30 @@
         }
       ],
       "tier": "A",
-      "exposure": null
+      "exposure": {
+        "contractCount": 1,
+        "totalValueEUR": 20252.8,
+        "ajusteDiretoCount": 0,
+        "ajusteDiretoValueEUR": 0,
+        "distinctBuyers": 1,
+        "firstYear": 2026,
+        "lastYear": 2026,
+        "duringLinkCount": 1,
+        "duringLinkValueEUR": 20252.8,
+        "byYear": [
+          [
+            2026,
+            1,
+            20252.8
+          ]
+        ]
+      }
     }
   ],
   "selfContracting": null,
   "totals": {
     "linkedCompanies": 1,
-    "companiesWithContracts": 0,
-    "totalExposureEUR": 0
+    "companiesWithContracts": 1,
+    "totalExposureEUR": 20252.8
   }
 }

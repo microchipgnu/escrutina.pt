@@ -3,20 +3,21 @@
   "nif": "505377802",
   "canonicalName": "Município de Proença-a-Nova",
   "declaredNames": [
+    "Assembleia Municipal de Proença-a-Nova",
     "Município Proença a Nova",
     "Município de Proença-a-Nova",
     "publica"
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 1342,
+    "totalContracts": 1416,
     "supplierCount": 0,
     "supplierTotalEUR": 0,
-    "buyerCount": 1342,
-    "buyerTotalEUR": 64340020.65
+    "buyerCount": 1416,
+    "buyerTotalEUR": 66657630.11
   },
   "politicians": [
     {
@@ -54,6 +55,19 @@
       ],
       "roles": [
         "Presidente Assembleia Municipal Proença a Nova"
+      ],
+      "ongoing": true,
+      "exposure": null
+    },
+    {
+      "holderId": 12491,
+      "name": "Daniela Dias José",
+      "tier": "C",
+      "kinds": [
+        "activity"
+      ],
+      "roles": [
+        "Membro da Assembleia Municipal"
       ],
       "ongoing": true,
       "exposure": null
@@ -236,8 +250,8 @@
           "valueEUR": 0
         },
         "buyer": {
-          "count": 68,
-          "valueEUR": 2490011.15
+          "count": 131,
+          "valueEUR": 4599692.36
         },
         "competitorCount": 0
       }
@@ -382,6 +396,7 @@
         "date": "2026-04-09",
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 468383.36,
+        "valueAmendedEUR": 468383.36,
         "otherPartyNif": "504860798",
         "otherPartyName": "COBERFER - CONSTRUÇÕES, S.A.",
         "object": "Reparações diversas em pavilhões no Parque Empresarial de Proença-a-Nova (PEPA)"
@@ -599,6 +614,15 @@
         "object": "Beneficiação da interseção da 1ª Variante na Corujeira"
       },
       {
+        "id": 15955279,
+        "date": "2026-11-19",
+        "procedureType": "Ao abrigo de acordo-quadro (art.º 258.º)",
+        "valueEUR": 276801.8,
+        "otherPartyNif": "503504564",
+        "otherPartyName": "EDP Comercial - Comercialização de Energia, S.A.",
+        "object": "Aquisição de energia elétrica em regime de Baixa Tensão Especial (BTE)"
+      },
+      {
         "id": 2058053,
         "date": "2016-03-07",
         "procedureType": "Concurso público",
@@ -735,16 +759,6 @@
         "otherPartyNif": "500844321",
         "otherPartyName": "BANCO SANTANDER TOTTA, S.A.",
         "object": "Locação financeira para a aquisição de um veículo pesado de passageiros"
-      },
-      {
-        "id": 2237128,
-        "date": "2016-06-14",
-        "procedureType": "Concurso público",
-        "valueEUR": 198045.42,
-        "discountPct": 0.0386,
-        "otherPartyNif": "500038015",
-        "otherPartyName": "Auto-Sueco, Ldª.",
-        "object": "Aquisição de um veículo pesado de passageiros"
       }
     ],
     "competitorTop": [],
@@ -753,8 +767,8 @@
       "valueEUR": 0
     },
     "buyerNotShown": {
-      "count": 1098,
-      "valueEUR": 30796156.7
+      "count": 1161,
+      "valueEUR": 32827081.53
     },
     "amendments": {
       "amendedContractCount": 0,
@@ -765,7 +779,7 @@
       "meanDiscountPct": null
     },
     "distinctBuyers": 0,
-    "distinctSuppliers": 408,
+    "distinctSuppliers": 422,
     "topBuyers": [],
     "topSuppliers": [
       {
@@ -776,9 +790,9 @@
       },
       {
         "nif": "503504564",
-        "name": "EDP Comercial - Comercialização de Energia, S.A.",
-        "count": 14,
-        "valueEUR": 4503854.78
+        "name": "Edp comercial - Comercialização de Energia, SA",
+        "count": 15,
+        "valueEUR": 4780656.58
       },
       {
         "nif": "507478584",
@@ -824,7 +838,7 @@
       },
       {
         "nif": "505684322",
-        "name": "Duafar  – Construção Civil e Obras públicas, Lda.",
+        "name": "Duafar - Construção Civil e Obras Públicas, Ld.ª",
         "count": 4,
         "valueEUR": 895589.51
       }

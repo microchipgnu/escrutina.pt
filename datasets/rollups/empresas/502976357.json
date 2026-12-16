@@ -7,12 +7,12 @@
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 53,
-    "supplierCount": 53,
-    "supplierTotalEUR": 808317.83,
+    "totalContracts": 58,
+    "supplierCount": 58,
+    "supplierTotalEUR": 958226.83,
     "buyerCount": 0,
     "buyerTotalEUR": 0
   },
@@ -27,15 +27,15 @@
       "roles": [],
       "ongoing": true,
       "exposure": {
-        "contractCount": 50,
-        "totalValueEUR": 761681.83,
-        "ajusteDiretoCount": 36,
-        "ajusteDiretoValueEUR": 375634.66,
-        "distinctBuyers": 15,
+        "contractCount": 54,
+        "totalValueEUR": 876166.83,
+        "ajusteDiretoCount": 38,
+        "ajusteDiretoValueEUR": 407859.66,
+        "distinctBuyers": 19,
         "firstYear": 2012,
         "lastYear": 2026,
-        "duringLinkCount": 50,
-        "duringLinkValueEUR": 761681.83
+        "duringLinkCount": 54,
+        "duringLinkValueEUR": 876166.83
       }
     }
   ],
@@ -212,24 +212,24 @@
       {
         "year": 2026,
         "supplier": {
-          "count": 2,
-          "valueEUR": 41304
+          "count": 6,
+          "valueEUR": 155789
         },
         "buyer": {
           "count": 0,
           "valueEUR": 0
         },
-        "competitorCount": 0
+        "competitorCount": 1
       }
     ],
     "byProcedureType": {
       "Consulta Prévia": {
-        "count": 14,
-        "valueEUR": 386047.17
+        "count": 16,
+        "valueEUR": 468307.17
       },
       "Ajuste Direto Regime Geral": {
-        "count": 36,
-        "valueEUR": 375634.66
+        "count": 38,
+        "valueEUR": 407859.66
       }
     },
     "supplierTop": [
@@ -271,13 +271,31 @@
         "object": "CONSULTA PRÉVIA PARA AQUISIÇÃO DE SERVIÇOS DE AUDITORIA EXTERNA - Procº 158DAP24 - MP/846/CP/S"
       },
       {
+        "id": 15600301,
+        "date": "2026-09-04",
+        "procedureType": "Consulta Prévia",
+        "valueEUR": 42840,
+        "otherPartyNif": "505335018",
+        "otherPartyName": "Município de Vila Nova de Gaia",
+        "object": "Aquisição de serviços de auditoria externa de revisão legal das contas para o Município de Vila Nova de Gaia"
+      },
+      {
         "id": 5942066,
         "date": "2019-10-09",
         "procedureType": "Consulta Prévia",
         "valueEUR": 41250,
         "otherPartyNif": "500965099",
-        "otherPartyName": "ORDEM DOS ADVOGADOS",
+        "otherPartyName": "Ordem dos Advogados",
         "object": "Aquisição de Serviços de Auditoria Externa e Revisão Legal das Contas da Ordem dos Advogados - Anos de 2017, 2018 e 2019"
+      },
+      {
+        "id": 15782217,
+        "date": "2026-10-12",
+        "procedureType": "Consulta Prévia",
+        "valueEUR": 39420,
+        "otherPartyNif": "506841561",
+        "otherPartyName": "Município de Fafe",
+        "object": "Aquisição de serviços de revisão legal de contas (2026-2029)."
       },
       {
         "id": 15235116,
@@ -287,6 +305,15 @@
         "otherPartyNif": "501102752",
         "otherPartyName": "Município de Amarante",
         "object": "Aquisição de Serviços de Certificação Legal das Contas do Município de Amarante  Anos de 2026, 2027 e 2028"
+      },
+      {
+        "id": 15934859,
+        "date": "2026-11-13",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 29880,
+        "otherPartyNif": "504763202",
+        "otherPartyName": "Águas de Gaia, EM, SA",
+        "object": "Aquisição de serviços de auditoria externa de revisão legal das contas da Empresa Municipal Águas de Gaia, EM, S.A"
       },
       {
         "id": 2982167,
@@ -321,7 +348,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 23575,
         "otherPartyNif": "600087689",
-        "otherPartyName": "Serviços Municipalizados de Água e Saneamento do Município de Paredes - SMAS Paredes",
+        "otherPartyName": "Serviços Municipalizados de Águas e Saneamento do Município de Paredes",
         "object": "Contratação de serviços de auditoria externa e revisão de contas Aquisição"
       },
       {
@@ -393,7 +420,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 18950,
         "otherPartyNif": "501091823",
-        "otherPartyName": "Município de Felgueiras",
+        "otherPartyName": "Câmara Municipal de Felgueiras",
         "object": "Avaliação Financeira da Participação Financeira detida pelo Município de Felgueiras na Sociedade “PTT – Parque Tecnológico do Tâmega, S. A.”"
       },
       {
@@ -411,7 +438,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 14280,
         "otherPartyNif": "600087689",
-        "otherPartyName": "Serviços Municipalizados de Água e Saneamento do Município de Paredes",
+        "otherPartyName": "Serviços Municipalizados de Águas e Saneamento do Município de Paredes",
         "object": "REVISÃO LEGAL DAS CONTAS DOS SMAS DE PAREDES"
       },
       {
@@ -456,7 +483,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 10000,
         "otherPartyNif": "503271055",
-        "otherPartyName": "Banco Português de Fomento, S. A.",
+        "otherPartyName": "Banco Português de Fomento, SA",
         "object": "O procedimento por ajuste direto tem por objeto principal a aquisição de serviços de revisão oficial de contas para o Fundo de Capital e Qua"
       },
       {
@@ -546,7 +573,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 5760,
         "otherPartyNif": "505265800",
-        "otherPartyName": "Vallis Habita-Sociedade Municipal de Gestão de Empreendimentos Habitacionais de Valongo, E. M.",
+        "otherPartyName": "Vallis Habita-Sociedade Municipal de Gestão de Empreendimentos Habitacionais de Valongo, EM",
         "object": "Revisor Oficial de Contas para o exercicio de 2025"
       },
       {
@@ -564,7 +591,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 4200,
         "otherPartyNif": "505265800",
-        "otherPartyName": "Vallis Habita-Sociedade Municipal de Gestão de Empreendimentos Habitacionais de Valongo, E. M.",
+        "otherPartyName": "Vallis Habita-Sociedade Municipal de Gestão de Empreendimentos Habitacionais de Valongo, EM",
         "object": "Serviços de Revisor Oficial de Contas Para 2022"
       },
       {
@@ -573,7 +600,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 4200,
         "otherPartyNif": "505265800",
-        "otherPartyName": "Vallis Habita-Sociedade Municipal de Gestão de Empreendimentos Habitacionais de Valongo, E. M.",
+        "otherPartyName": "Vallis Habita-Sociedade Municipal de Gestão de Empreendimentos Habitacionais de Valongo, EM",
         "object": "Serviços de Revisor Oficial de Contas para o exercício económico de 2023"
       },
       {
@@ -582,7 +609,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 4200,
         "otherPartyNif": "505265800",
-        "otherPartyName": "Vallis Habita-Sociedade Municipal de Gestão de Empreendimentos Habitacionais de Valongo, E. M.",
+        "otherPartyName": "Vallis Habita-Sociedade Municipal de Gestão de Empreendimentos Habitacionais de Valongo, EM",
         "object": "Revisor Oficial de Contas - 2024"
       },
       {
@@ -600,7 +627,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 3999.96,
         "otherPartyNif": "505265800",
-        "otherPartyName": "Vallis Habita-Sociedade Municipal de Gestão de Empreendimentos Habitacionais de Valongo, E. M.",
+        "otherPartyName": "Vallis Habita-Sociedade Municipal de Gestão de Empreendimentos Habitacionais de Valongo, EM",
         "object": "Fornecimento de Serviços de Revisor Oficial de Contas para 2020"
       },
       {
@@ -609,7 +636,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 3999.96,
         "otherPartyNif": "505265800",
-        "otherPartyName": "Vallis Habita-Sociedade Municipal de Gestão de Empreendimentos Habitacionais de Valongo, E. M.",
+        "otherPartyName": "Vallis Habita-Sociedade Municipal de Gestão de Empreendimentos Habitacionais de Valongo, EM",
         "object": "Serviços de Revisor Oficial de Contas para 2021"
       },
       {
@@ -618,7 +645,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 3900,
         "otherPartyNif": "505265800",
-        "otherPartyName": "Vallis Habita-Sociedade Municipal de Gestão de Empreendimentos Habitacionais de Valongo, E. M.",
+        "otherPartyName": "Vallis Habita-Sociedade Municipal de Gestão de Empreendimentos Habitacionais de Valongo, EM",
         "object": "Serviços de Revisor Oficial de Contas para 2019"
       },
       {
@@ -667,6 +694,16 @@
         "object": "Aquisição de serviços de Controlador Externo de Despesa para o projeto TechDiversity do programa europeu URBACT"
       },
       {
+        "id": 15465651,
+        "date": "2026-07-30",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 2345,
+        "valueAmendedEUR": 2345,
+        "otherPartyNif": "508354617",
+        "otherPartyName": "Comunidade Intermunicipal da Região de Coimbra",
+        "object": "AD40/2026 - Serviços de verificação pedidos de pagamento  ROC"
+      },
+      {
         "id": 6460635,
         "date": "2020-10-21",
         "procedureType": "Ajuste Direto Regime Geral",
@@ -694,7 +731,7 @@
         "valueEUR": 82026,
         "discountPct": 0.8657,
         "otherPartyNif": "503606251",
-        "otherPartyName": "Instituto Politécnico do Porto",
+        "otherPartyName": "Universidade Técnica do Porto",
         "object": "Aquisição de serviços de lecionação das unidades curriculares (UC) / módulos, no âmbito dos cursos não conferentes de grau do Porto Executiv"
       },
       {
@@ -704,7 +741,7 @@
         "valueEUR": 50841,
         "discountPct": 0.9167,
         "otherPartyNif": "503606251",
-        "otherPartyName": "Instituto Politécnico do Porto",
+        "otherPartyName": "Universidade Técnica do Porto",
         "object": "Aquisição de serviços de lecionação das unidades curriculares (UC) / módulos, no âmbito dos cursos não conferentes de grau do Porto Executiv"
       },
       {
@@ -722,7 +759,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 35964,
         "otherPartyNif": "506829260",
-        "otherPartyName": "Município do Peso da Régua",
+        "otherPartyName": "Município de Peso da Régua",
         "object": "Prestação de Serviço - Revisão Oficial de Contas do Município do Peso da Régua"
       },
       {
@@ -742,6 +779,16 @@
         "otherPartyNif": "506884937",
         "otherPartyName": "Município de Freixo de Espada à Cinta",
         "object": "Aquisição de prestação de serviços de auditoria externa às contas do Município de Freixo de Espada à Cinta para os anos de 2019,2020 e 2021."
+      },
+      {
+        "id": 15718903,
+        "date": "2026-07-10",
+        "procedureType": "Concurso público",
+        "valueEUR": 24300,
+        "discountPct": 0.325,
+        "otherPartyNif": "501091823",
+        "otherPartyName": "Câmara Municipal de Felgueiras",
+        "object": "PRESTAÇÃO DE SERVIÇOS DE AUDITORIA EXTERNA AS CONTAS DO MUNICIPIO (ROC)"
       },
       {
         "id": 11966904,
@@ -786,7 +833,7 @@
         "valueEUR": 8127,
         "discountPct": 0.9867,
         "otherPartyNif": "503606251",
-        "otherPartyName": "Instituto Politécnico do Porto",
+        "otherPartyName": "Universidade Técnica do Porto",
         "object": "Aquisição de serviços de lecionação das unidades curriculares (UC) / módulos, no âmbito dos cursos não conferentes de grau do Porto Executiv"
       },
       {
@@ -805,7 +852,7 @@
         "valueEUR": 6804,
         "discountPct": 0.9889,
         "otherPartyNif": "503606251",
-        "otherPartyName": "Instituto Politécnico do Porto",
+        "otherPartyName": "Universidade Técnica do Porto",
         "object": "Aquisição de serviços de lecionação das unidades curriculares (UC) / módulos, no âmbito dos cursos não conferentes de grau do Porto Executiv"
       },
       {
@@ -891,14 +938,14 @@
       "valueEUR": 0
     },
     "amendments": {
-      "amendedContractCount": 1,
+      "amendedContractCount": 2,
       "amendmentDeltaEUR": 4799.99
     },
     "discounts": {
       "withAnuncioCount": 0,
       "meanDiscountPct": null
     },
-    "distinctBuyers": 15,
+    "distinctBuyers": 19,
     "distinctSuppliers": 0,
     "topBuyers": [
       {
@@ -938,8 +985,14 @@
         "valueEUR": 48000
       },
       {
+        "nif": "505335018",
+        "name": "Município de Vila Nova de Gaia",
+        "count": 1,
+        "valueEUR": 42840
+      },
+      {
         "nif": "500965099",
-        "name": "ORDEM DOS ADVOGADOS",
+        "name": "Ordem dos Advogados",
         "count": 1,
         "valueEUR": 41250
       },
@@ -950,16 +1003,10 @@
         "valueEUR": 39939.92
       },
       {
-        "nif": "600087689",
-        "name": "Serviços Municipalizados de Água e Saneamento do Município de Paredes",
-        "count": 2,
-        "valueEUR": 37855
-      },
-      {
-        "nif": "501091823",
-        "name": "Município de Felgueiras",
+        "nif": "506841561",
+        "name": "Município de Fafe",
         "count": 1,
-        "valueEUR": 18950
+        "valueEUR": 39420
       }
     ],
     "topSuppliers": []

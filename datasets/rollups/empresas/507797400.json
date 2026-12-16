@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
   "nif": "507797400",
-  "canonicalName": "Microchem - Ensaios e Análises Técnicas, Lda.",
+  "canonicalName": "MicroChem - Ensaios e Análises Técnicas Lda.",
   "declaredNames": [
     "Microchem, Lda"
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 146,
-    "supplierCount": 146,
-    "supplierTotalEUR": 1875393.43,
+    "totalContracts": 155,
+    "supplierCount": 155,
+    "supplierTotalEUR": 2202738.09,
     "buyerCount": 0,
     "buyerTotalEUR": 0
   },
@@ -29,15 +29,15 @@
       ],
       "ongoing": true,
       "exposure": {
-        "contractCount": 144,
-        "totalValueEUR": 1861045.05,
-        "ajusteDiretoCount": 82,
-        "ajusteDiretoValueEUR": 694497.32,
-        "distinctBuyers": 38,
+        "contractCount": 152,
+        "totalValueEUR": 2151594.51,
+        "ajusteDiretoCount": 85,
+        "ajusteDiretoValueEUR": 721970.32,
+        "distinctBuyers": 40,
         "firstYear": 2013,
         "lastYear": 2026,
-        "duringLinkCount": 103,
-        "duringLinkValueEUR": 1443100.91
+        "duringLinkCount": 111,
+        "duringLinkValueEUR": 1733650.37
       }
     }
   ],
@@ -202,28 +202,28 @@
       {
         "year": 2026,
         "supplier": {
-          "count": 9,
-          "valueEUR": 172726.1
+          "count": 17,
+          "valueEUR": 463275.56
         },
         "buyer": {
           "count": 0,
           "valueEUR": 0
         },
-        "competitorCount": 4
+        "competitorCount": 9
       }
     ],
     "byProcedureType": {
       "Consulta Prévia": {
-        "count": 53,
-        "valueEUR": 893100.09
+        "count": 54,
+        "valueEUR": 912460.65
       },
       "Ajuste Direto Regime Geral": {
-        "count": 82,
-        "valueEUR": 694497.32
+        "count": 85,
+        "valueEUR": 721970.32
       },
       "Concurso público": {
-        "count": 6,
-        "valueEUR": 241436.64
+        "count": 10,
+        "valueEUR": 485152.54
       },
       "Ao abrigo de acordo-quadro (art.º 258.º)": {
         "count": 2,
@@ -235,6 +235,16 @@
       }
     },
     "supplierTop": [
+      {
+        "id": 15905085,
+        "date": "2026-11-04",
+        "procedureType": "Concurso público",
+        "valueEUR": 162520,
+        "discountPct": 0.02,
+        "otherPartyNif": "517392259",
+        "otherPartyName": "Unidade Local de Saúde de Santo António, E. P. E.",
+        "object": "Concurso Público nº538/2026 - Serviços para Realização de Análises Microbiológicas na Unidades de Produção de Estéreis"
+      },
       {
         "id": 14890834,
         "date": "2026-05-14",
@@ -288,7 +298,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 49035,
         "otherPartyNif": "506361390",
-        "otherPartyName": "Unidade Local de Saúde de Matosinhos, E. P. E.",
+        "otherPartyName": "Unidade Local de Saúde de Matosinhos, EPE",
         "object": "Prestação de Serviços de Manutenção de Avaliação Microbiológica das Mãos dos Operadores"
       },
       {
@@ -302,13 +312,33 @@
         "object": "Prestação de serviços de análise laboratoriais nas Piscinas Municipais e da Legionella SP nos Equipamentos Desportivos"
       },
       {
+        "id": 15882563,
+        "date": "2026-10-29",
+        "procedureType": "Concurso público",
+        "valueEUR": 40052,
+        "discountPct": 0,
+        "otherPartyNif": "505335018",
+        "otherPartyName": "Município de Vila Nova de Gaia",
+        "object": "Aquisição de serviços de análises laboratoriais para os equipamentos desportivos do Município de Vila Nova de Gaia"
+      },
+      {
         "id": 9594155,
         "date": "2021-12-02",
         "procedureType": "Consulta Prévia",
         "valueEUR": 39879,
         "otherPartyNif": "508878462",
-        "otherPartyName": "Centro Hospitalar de Entre o Douro e Vouga, E.P.E.",
+        "otherPartyName": "Unidade Local de Saúde de Entre O Douro e Vouga, E.P.E",
         "object": "Aq. Ser. Man. e Controlo Analítico das Piscinas, Tanques Terapêuticos, Central de Tratamento de água para a Farmácia, Reservatorio de água P"
+      },
+      {
+        "id": 15578354,
+        "date": "2026-06-11",
+        "procedureType": "Concurso público",
+        "valueEUR": 38296.9,
+        "discountPct": 0.0027,
+        "otherPartyNif": "508142156",
+        "otherPartyName": "Unidade Local de Saúde de Gaia\\/Espinho, EPE",
+        "object": "Aquisição de Serviços de Controlo Analítico de Água para Consumo Humano na ULSG/E – Ano 2026"
       },
       {
         "id": 10833023,
@@ -370,6 +400,7 @@
         "date": "2024-03-21",
         "procedureType": "Consulta Prévia",
         "valueEUR": 27217.07,
+        "valueAmendedEUR": 35955.57,
         "otherPartyNif": "501138960",
         "otherPartyName": "Município de Valongo",
         "object": "Aquisição de serviços para realização de análises à Legionella, bacteriológicas e químicas, pelo período de 36 meses"
@@ -474,12 +505,21 @@
         "object": "PROCEDIMENTO N.º 856/2021 - AQUISIÇÃO DE SERVIÇOS DE CONTROLO ANALÍTICO - QUIMICO, BACTERIOLOGICO E LEGIONELLA - PARA A ÁGUA DOS TANQUES DE "
       },
       {
+        "id": 15930561,
+        "date": "2026-11-10",
+        "procedureType": "Consulta Prévia",
+        "valueEUR": 19360.56,
+        "otherPartyNif": "509574513",
+        "otherPartyName": "ARM - Águas e Resíduos da Madeira, S.A.",
+        "object": "Serviços de Monitorização Microbiológica da Autoclave da ETRS - 2026"
+      },
+      {
         "id": 9722538,
         "date": "2022-12-27",
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 19286.15,
         "otherPartyNif": "510089224",
-        "otherPartyName": "Instituto Português do Desporto e Juventude, I. P.",
+        "otherPartyName": "Instituto Português do Desporto e Juventude, I.P.",
         "object": "DAP 2022.0175 - Aquisição de serviços para realização de diversas análises à qualidade da água no Centro Desportivo Nacional do Jamor, para "
       },
       {
@@ -489,7 +529,7 @@
         "valueEUR": 19006,
         "discountPct": 0.4116,
         "otherPartyNif": "506697320",
-        "otherPartyName": "Município de Viseu",
+        "otherPartyName": "Municipio de Viseu",
         "object": "Prestação de serviços de monitorização de refeições escolares para as escolas do 1º. CEB e J.I. do Ensino Básico do Concelho de Viseu - ano "
       },
       {
@@ -498,7 +538,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 18705.24,
         "otherPartyNif": "506361390",
-        "otherPartyName": "Unidade Local de Saúde de Matosinhos, E. P. E.",
+        "otherPartyName": "Unidade Local de Saúde de Matosinhos, EPE",
         "object": "Prestação de Serviços de Manutenção de Vigilância da Qualidade da Água da ULSM"
       },
       {
@@ -507,7 +547,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 18690.12,
         "otherPartyNif": "509821197",
-        "otherPartyName": "Centro Hospitalar São João, EPE",
+        "otherPartyName": "Unidade Local de Saúde de São João, EPE",
         "object": "Serviços de Análises e Avaliação para o CHUSJ, EPE."
       },
       {
@@ -534,7 +574,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 17535.85,
         "otherPartyNif": "509574513",
-        "otherPartyName": "A. R. M. - Águas e Resíduos da Madeira, S. A.",
+        "otherPartyName": "ARM - Águas e Resíduos da Madeira, S.A.",
         "object": "Aquisição de serviços de monitorização microbiológica da autoclave da Estação de Tratamento de Resíduos Sólidos (ETRS) da Meia Serra, nomead"
       },
       {
@@ -552,7 +592,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 17014,
         "otherPartyNif": "506817997",
-        "otherPartyName": "Termalistur Termas de S. Pedro do Sul, E.M, S.A.",
+        "otherPartyName": "Termalistur - Termas de S. Pedro do Sul, EM, SA",
         "object": "Aquisição de Serviços Laboratoriais para o Controlo da qualidade da Água das Termas de S. Pedro do Sul"
       },
       {
@@ -570,7 +610,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 16900.38,
         "otherPartyNif": "509574513",
-        "otherPartyName": "A. R. M. - Águas e Resíduos da Madeira, S. A.",
+        "otherPartyName": "ARM - Águas e Resíduos da Madeira, S.A.",
         "object": "Prestação de serviços de monitorização microbiológica da autoclave, da Estação de Tratamento de Resíduos Sólidos (ETRS) da Meia Serra, nomea"
       },
       {
@@ -579,7 +619,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 16069,
         "otherPartyNif": "506817997",
-        "otherPartyName": "Termalistur - Termas de São Pedro do Sul, E.M, S.A.",
+        "otherPartyName": "Termalistur - Termas de S. Pedro do Sul, EM, SA",
         "object": "SERVIÇO DE ANÁLISES EM PONTOS DE TRATAMENTOS E PISCINAS"
       },
       {
@@ -588,7 +628,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 15921.5,
         "otherPartyNif": "506817997",
-        "otherPartyName": "Termalistur - Termas de S. Pedro do Sul, E. M., S. A.",
+        "otherPartyName": "Termalistur - Termas de S. Pedro do Sul, EM, SA",
         "object": "Serviços de Controlo Analítico de Águas Minerais Naturais Sulfúreas e Águas de Piscinas"
       },
       {
@@ -606,7 +646,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 15420,
         "otherPartyNif": "506817997",
-        "otherPartyName": "Termalistur - Termas de São Pedro do Sul, E.M, S.A.",
+        "otherPartyName": "Termalistur - Termas de S. Pedro do Sul, EM, SA",
         "object": "Serviços de Controlo Analítico de Águas Termais Sulfúreas e Águas de Piscinas"
       },
       {
@@ -624,7 +664,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 15161,
         "otherPartyNif": "510089224",
-        "otherPartyName": "Instituto Português do Desporto e Juventude, I. P.",
+        "otherPartyName": "Instituto Português do Desporto e Juventude, I.P.",
         "object": "DAP 2021.0180 - Aquisição de Aquisição de serviços para realização de diversas análises à qualidade da água no Centro Desportivo Nacional do"
       },
       {
@@ -642,7 +682,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 12390.24,
         "otherPartyNif": "501305912",
-        "otherPartyName": "Município de Matosinhos",
+        "otherPartyName": "Câmara Municipal de Matosinhos",
         "object": "Acompanhamento da Empreitada de Prolongamento do Quebra-Mar Exterior e das Acessibilidade Marítimas do Porto de Leixões – Monitorização da Q"
       },
       {
@@ -651,7 +691,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 12188.25,
         "otherPartyNif": "508142156",
-        "otherPartyName": "Centro Hospitalar Vila Nova de Gaia (CHNVG)",
+        "otherPartyName": "Unidade Local de Saúde de Gaia\\/Espinho, EPE",
         "object": "Serviços de Controlo Analítico da Água nas 4 Unidades do Centro Hospitalar de Vila Nova de Gaia/ Espinho, EPE"
       },
       {
@@ -688,7 +728,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 11499.6,
         "otherPartyNif": "506361390",
-        "otherPartyName": "Unidade Local de Saúde de Matosinhos, EPE (ULSM)",
+        "otherPartyName": "Unidade Local de Saúde de Matosinhos, EPE",
         "object": "Prestação de Serviços de Manutenção Avaliação das Mãos Operadoras da Farmácia"
       },
       {
@@ -706,7 +746,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 11425.82,
         "otherPartyNif": "505335018",
-        "otherPartyName": "MUNICIPIO DE VILA NOVA DE GAIA",
+        "otherPartyName": "Município de Vila Nova de Gaia",
         "object": "Prestação de serviços de análises laboratoriais (programadas e extra plano) nas Piscinas Municipais e análises da Legionella sp nos Equipame"
       },
       {
@@ -715,7 +755,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 11408.84,
         "otherPartyNif": "509822940",
-        "otherPartyName": "Centro Hospitalar Tondela-Viseu, E. P. E.",
+        "otherPartyName": "Unidade Local de Saúde de Viseu Dão-Lafões, EPE",
         "object": "SERVIÇOS DE ANÁLISES DE ÁGUA"
       },
       {
@@ -724,7 +764,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 11310.1,
         "otherPartyNif": "501305912",
-        "otherPartyName": "Município de Matosinhos",
+        "otherPartyName": "Câmara Municipal de Matosinhos",
         "object": "PC 716/CP/S - PRESTAÇÃO DE SERVIÇOS PARA REALIZAÇÃO DE ANÁLISES DIVERSAS"
       },
       {
@@ -733,7 +773,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 10978.5,
         "otherPartyNif": "510089224",
-        "otherPartyName": "Instituto Português do Desporto e Juventude, I. P.",
+        "otherPartyName": "Instituto Português do Desporto e Juventude, I.P.",
         "object": "Aquisição de serviços para realização de diversas análises à qualidade da água no Centro Desportivo Nacional do Jamor, para o ano de 2019"
       },
       {
@@ -751,7 +791,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 10193.4,
         "otherPartyNif": "510089224",
-        "otherPartyName": "Instituto Português do Desporto e Juventude, I. P.",
+        "otherPartyName": "Instituto Português do Desporto e Juventude, I.P.",
         "object": "Aquisição de Serviços para Realização de Diversas Análises no Centro Desportivo Nacional do Jamor, para o ano de 2017"
       },
       {
@@ -760,8 +800,26 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 10137.4,
         "otherPartyNif": "510089224",
-        "otherPartyName": "Instituto Português do Desporto e Juventude, I. P.",
+        "otherPartyName": "Instituto Português do Desporto e Juventude, I.P.",
         "object": "Aquisição de Serviços para Realização de Diversas Análises no Centro Desportivo Nacional do Jamor, para o ano de 2018"
+      },
+      {
+        "id": 15521381,
+        "date": "2026-08-21",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 10041,
+        "otherPartyNif": "506848957",
+        "otherPartyName": "Município de Gondomar",
+        "object": "AD 139/26 Aquisição de serviços para a realização de várias análises bacteriológicas e físico-químicas para as Piscinas Municipais"
+      },
+      {
+        "id": 15477467,
+        "date": "2026-08-04",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 9950,
+        "otherPartyNif": "501394192",
+        "otherPartyName": "LIPOR - Associação de Municípios para a Gestão Sustentável de Resíduos do Grande Porto",
+        "object": "Aquisição de serviços de Colheita, Transporte e Análise de Água no Âmbito do Plano de Controle de Legionella"
       },
       {
         "id": 1958701,
@@ -850,7 +908,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 8909.24,
         "otherPartyNif": "509822940",
-        "otherPartyName": "Centro Hospitalar Tondela-Viseu, E. P. E.",
+        "otherPartyName": "Unidade Local de Saúde de Viseu Dão-Lafões, EPE",
         "object": "SERVIÇOS DE ANÁLISES DE ÁGUAS"
       },
       {
@@ -859,7 +917,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 8837,
         "otherPartyNif": "508878462",
-        "otherPartyName": "Unidade Local de Saúde de Entre o Douro e Vouga, E. P. E.",
+        "otherPartyName": "Unidade Local de Saúde de Entre O Douro e Vouga, E.P.E",
         "object": "Aquisição de Serviços de Manutenção e Controlo Analítico das Piscinas, Tanques Terapêuticos, Central de Tratamento de água para a Farmácia, "
       },
       {
@@ -868,7 +926,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 8483.2,
         "otherPartyNif": "505120151",
-        "otherPartyName": "Feira Viva - Cultura e Desporto, E. M.",
+        "otherPartyName": "FEIRA VIVA - CULTURA E DESPORTO, E.M.",
         "object": "35_2025_CPA_BS - Prestação de Serviços de Análise e Controlo de Águas"
       },
       {
@@ -913,7 +971,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 7785.45,
         "otherPartyNif": "506197174",
-        "otherPartyName": "MS - Matosinhos Sport - Empresa Municipal de Gestão e Equipamentos Desportivos e de Lazer, E. M.",
+        "otherPartyName": "MS - Matosinhos Sport - Empresa Municipal de Gestão e Equipamentos Desportivos e de Lazer, EM",
         "object": "Aquisição de serviços de análises físico-químicas e bacteriológicas à água das piscinas municipais e controlo de Legionella nas piscinas e  "
       },
       {
@@ -944,12 +1002,21 @@
         "object": "AD 30/21 - Aquisição de serviços para a realização de várias análises bacteriológicas e físico-químicas para as Piscinas Municipais"
       },
       {
+        "id": 15869157,
+        "date": "2026-10-28",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 7482,
+        "otherPartyNif": "505387131",
+        "otherPartyName": "Município da Maia",
+        "object": "PROCEDIMENTO Nº 863/2026 - AQUISIÇÃO DE SERVIÇOS DE CONTROLO ANALÍTICO-QUÍMICO, BACTERIOLOGICO E LEGIONELLA, PARA COMPLEXOS MUNICIPAIS DE PI"
+      },
+      {
         "id": 8915263,
         "date": "2022-01-28",
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 6785.68,
         "otherPartyNif": "509822940",
-        "otherPartyName": "Centro Hospitalar Tondela-Viseu, E. P. E.",
+        "otherPartyName": "Unidade Local de Saúde de Viseu Dão-Lafões, EPE",
         "object": "SERVIÇOS DE ANÁLISES DE ÁGUA"
       },
       {
@@ -976,7 +1043,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 6618.18,
         "otherPartyNif": "508093937",
-        "otherPartyName": "Centro Hospitalar Médio Ave, E.P.E..",
+        "otherPartyName": "Unidade Local de Saúde do Médio Ave, EPE",
         "object": "Aquisição de serviço de controlo de água, ar e limpeza, bem como a desinfeção de reservatórios de água"
       },
       {
@@ -1004,7 +1071,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 6300,
         "otherPartyNif": "508878462",
-        "otherPartyName": "Centro Hospitalar de Entre o Douro e Vouga, E.P.E.",
+        "otherPartyName": "Unidade Local de Saúde de Entre O Douro e Vouga, E.P.E",
         "object": "LS_03/00041.62/2017 - Contrato de Manutenção e Controlo Analítico das Piscinas, Tanques Terapêuticos, Central de tratamento de água para a F"
       },
       {
@@ -1013,7 +1080,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 6157.02,
         "otherPartyNif": "509821197",
-        "otherPartyName": "Unidade Local de Saúde de São João E.P.E.",
+        "otherPartyName": "Unidade Local de Saúde de São João, EPE",
         "object": "Aquisição de Serviços de Análises e Avaliação"
       },
       {
@@ -1067,7 +1134,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 5654.35,
         "otherPartyNif": "508318262",
-        "otherPartyName": "Centro Hospitalar do Tâmega e Sousa, E.P.E.",
+        "otherPartyName": "Unidade Local de Saúde Tâmega e Sousa, E.P.E.",
         "object": "08/Cpr.18.302 - Assistência Tecn. e Controlo Água"
       },
       {
@@ -1078,69 +1145,6 @@
         "otherPartyNif": "506656128",
         "otherPartyName": "Município de Paredes",
         "object": "AQUISIÇÃO DE SERVIÇOS CONTÍNUA DE CPNTROLO ANALÍTICO DAS ÁGUAS DAS PISCINAS MUNICIPAIS"
-      },
-      {
-        "id": 9927241,
-        "date": "2023-04-13",
-        "procedureType": "Ajuste Direto Regime Geral",
-        "valueEUR": 5484.12,
-        "otherPartyNif": "503879614",
-        "otherPartyName": "Esposende 2000 - Actividades Desportivas e Recreativas",
-        "object": "Aquisição de serviços laboratoriais – análises aos parâmetros físico-químicos e microbiológicos da água das piscinas"
-      },
-      {
-        "id": 10722408,
-        "date": "2024-05-17",
-        "procedureType": "Ajuste Direto Regime Geral",
-        "valueEUR": 5484.12,
-        "otherPartyNif": "503879614",
-        "otherPartyName": "Esposende 2000 - Actividades Desportivas e Recreativas",
-        "object": "Aquisição de serviços laboratoriais"
-      },
-      {
-        "id": 8743936,
-        "date": "2022-01-19",
-        "procedureType": "Ajuste Direto Regime Geral",
-        "valueEUR": 5394.36,
-        "otherPartyNif": "503879614",
-        "otherPartyName": "Esposende 2000 - Actividades Desportivas e Recreativas",
-        "object": "Aquisição de serviços laboratoriais - análises aos parâmetros químicos e bacteriológicos da água das piscinas."
-      },
-      {
-        "id": 1647581,
-        "date": "2015-10-06",
-        "procedureType": "Ajuste Direto Regime Geral",
-        "valueEUR": 5360,
-        "otherPartyNif": "506901173",
-        "otherPartyName": "Município de Braga",
-        "object": "Serviços de monitorização e análise das águas de piscinas, pelo período de doze meses."
-      },
-      {
-        "id": 3838261,
-        "date": "2016-10-10",
-        "procedureType": "Ajuste Direto Regime Geral",
-        "valueEUR": 5356,
-        "otherPartyNif": "505351064",
-        "otherPartyName": "Oeiras Viva - Gestão de Equipamentos Sócio Culturais e Desportivos, E. M.",
-        "object": "Análises Fisico Quimicas e Microbiologicas"
-      },
-      {
-        "id": 1812490,
-        "date": "2015-11-13",
-        "procedureType": "Ajuste Direto Regime Geral",
-        "valueEUR": 5248.19,
-        "otherPartyNif": "505335018",
-        "otherPartyName": "Município de Vila Nova de Gaia",
-        "object": "Prestação de serviços de projeto de execução da reformulação dos acessos ao Km 288-000 ( Nó da Feiteira)"
-      },
-      {
-        "id": 5186421,
-        "date": "2019-01-25",
-        "procedureType": "Ajuste Direto Regime Geral",
-        "valueEUR": 4975,
-        "otherPartyNif": "503879614",
-        "otherPartyName": "Esposende 2000 - Actividades Desportivas e Recreativas",
-        "object": "Aquisição de serviços laboratoriais - análises aos parâmetros físico-químicos e microbiológicos da água das piscinas."
       }
     ],
     "buyerTop": [],
@@ -1151,7 +1155,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 74596.8,
         "otherPartyNif": "514993871",
-        "otherPartyName": "Unidade Local de Saúde do Oeste, E. P. E.",
+        "otherPartyName": "Unidade Local de Saúde do Oeste, EPE",
         "object": "Aquisição de Análises aos Sistemas de Distribuição Predial de Água para a ULSO, E.P.E (36 Meses)"
       },
       {
@@ -1164,6 +1168,16 @@
         "otherPartyNif": "506579425",
         "otherPartyName": "Município de Faro",
         "object": "Concurso Público para prestação de serviços de análises químicas/bacteriológicas aos circuitos de água das Piscinas Municipais e instalações"
+      },
+      {
+        "id": 15800517,
+        "date": "2026-10-14",
+        "procedureType": "Concurso público",
+        "valueEUR": 65000,
+        "discountPct": 0,
+        "otherPartyNif": "501394192",
+        "otherPartyName": "LIPOR - Associação de Municípios para a Gestão Sustentável de Resíduos do Grande Porto",
+        "object": "Prestação de Serviços de Colheita, Transporte e Análise de Água no Âmbito do Plano de Prevenção e Controlo da Legionella"
       },
       {
         "id": 15235367,
@@ -1190,7 +1204,7 @@
         "valueEUR": 35508,
         "discountPct": 0.3587,
         "otherPartyNif": "680020063",
-        "otherPartyName": "Serviços Municipalizados de Viseu",
+        "otherPartyName": "Serviços Municipalizados de Água e Saneamento de Viseu",
         "object": "Realização de Análises a Águas Residuais e ao Meio Recetor para 2026 acordo com o D.L. 152/97 e D.L. 238/98, para os Serviços Municipalizado"
       },
       {
@@ -1210,7 +1224,7 @@
         "valueEUR": 34976.4,
         "discountPct": 0.0007,
         "otherPartyNif": "500086826",
-        "otherPartyName": "Docapesca - Portos e Lotas, S. A.",
+        "otherPartyName": "DOCAPESCA - Portos e Lotas, SA",
         "object": "Análises no âmbito da Segurança Alimentar"
       },
       {
@@ -1219,7 +1233,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 32483.65,
         "otherPartyNif": "500086826",
-        "otherPartyName": "DOCAPESCA - Portos e Lotas SA.",
+        "otherPartyName": "DOCAPESCA - Portos e Lotas, SA",
         "object": "Serviço Análises no Âmbito Segurança Alimentar"
       },
       {
@@ -1229,7 +1243,7 @@
         "valueEUR": 30039.35,
         "discountPct": 0.3996,
         "otherPartyNif": "508142156",
-        "otherPartyName": "Centro Hospitalar Vila Nova de Gaia - Espinho, E. P. E.",
+        "otherPartyName": "Unidade Local de Saúde de Gaia\\/Espinho, EPE",
         "object": "8432623 - Contratação de prestação de serviços de controlo analítico da água para consumo\r humano durante o ano de 2023"
       },
       {
@@ -1238,7 +1252,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 29206.8,
         "otherPartyNif": "506697320",
-        "otherPartyName": "Município de Viseu",
+        "otherPartyName": "Municipio de Viseu",
         "object": "Monitorização refeições escolares - ano letivo 2023-2024"
       },
       {
@@ -1247,7 +1261,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 29106,
         "otherPartyNif": "506697320",
-        "otherPartyName": "Município de Viseu",
+        "otherPartyName": "Municipio de Viseu",
         "object": "PAQ 201/2021-Monitorização das refeições escolares  ano letivo 2021/2022"
       },
       {
@@ -1256,7 +1270,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 27821.25,
         "otherPartyNif": "506697320",
-        "otherPartyName": "Município de Viseu",
+        "otherPartyName": "Municipio de Viseu",
         "object": "PAQ 155/2022 - Monotorização das Refeições Escolares"
       },
       {
@@ -1265,7 +1279,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 24170.76,
         "otherPartyNif": "680015124",
-        "otherPartyName": "Serviços Municipalizados de Electricidade Águas e Saneamento Câmara Municipal da Maia",
+        "otherPartyName": "Serviços Municipalizados de Eletricidade, Água e Saneamento da Câmara Municipal da Maia",
         "object": "PRESTAÇÃO DO SERVIÇO DE ANÁLISES LABORATORIAIS DE ÁGUA DE ABASTECIMENTO"
       },
       {
@@ -1275,7 +1289,7 @@
         "valueEUR": 22526,
         "discountPct": 0,
         "otherPartyNif": "514993871",
-        "otherPartyName": "Centro Hospitalar do Oeste, E. P. E.",
+        "otherPartyName": "Unidade Local de Saúde do Oeste, EPE",
         "object": "Prestação de Serviços para Analises aos Sistemas de Distribuição Predial de Agua das 3 unidades do CHO, E.P.E."
       },
       {
@@ -1285,7 +1299,7 @@
         "valueEUR": 21541.95,
         "discountPct": 0.3072,
         "otherPartyNif": "506697320",
-        "otherPartyName": "Município de Viseu",
+        "otherPartyName": "Municipio de Viseu",
         "object": "Monitorização da qualidade das refeições escolaresnos J.I. e escolas do 1º. ciclo do ensino Básico do Concelho de Viseu"
       },
       {
@@ -1294,7 +1308,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 20834.1,
         "otherPartyNif": "508080827",
-        "otherPartyName": "Hospital da Senhora da Oliveira Guimarães, E. P. E.",
+        "otherPartyName": "Unidade Local de Saúde do Alto Ave, EPE",
         "object": "Prestação de Serviços de Elaboração de Plano de Prevenção e Controlo da Legionella"
       },
       {
@@ -1303,7 +1317,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 20592,
         "otherPartyNif": "509821197",
-        "otherPartyName": "Centro Hospitalar São João, EPE",
+        "otherPartyName": "Unidade Local de Saúde de São João, EPE",
         "object": "Serviços de Análises e Avaliação para o CHUSJ, EPE."
       },
       {
@@ -1313,7 +1327,7 @@
         "valueEUR": 20415,
         "discountPct": 0.302,
         "otherPartyNif": "508184509",
-        "otherPartyName": "Agência para a Modernização Administrativa, I. P.",
+        "otherPartyName": "ARTE - Agência para a Reforma Tecnológica do Estado",
         "object": "AQUISIÇÃO DE SERVIÇOS PARA ANÁLISE DE PREVENÇÃO DA LEGIONELLA para diversas Lojas de Cidadão"
       },
       {
@@ -1322,7 +1336,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 20000,
         "otherPartyNif": "501305912",
-        "otherPartyName": "Município de Matosinhos",
+        "otherPartyName": "Câmara Municipal de Matosinhos",
         "object": "PRESTAÇÃO DE SERVIÇOS PARA A MONITORIZAÇÃO DA QUALIDADE DA ÁGUA DO MAR - 2024/2026"
       },
       {
@@ -1371,45 +1385,42 @@
         "otherPartyNif": "506415082",
         "otherPartyName": "Município de Coimbra",
         "object": "Aquisição de serviços de análises químicas"
-      },
-      {
-        "id": 9529249,
-        "date": "2022-02-15",
-        "procedureType": "Consulta Prévia",
-        "valueEUR": 12952.8,
-        "otherPartyNif": "506361390",
-        "otherPartyName": "Unidade Local de Saúde de Matosinhos, E. P. E.",
-        "object": "Prestação de Serviços de Manutenção de Vigilância da Qualidade da Água da ULSM"
       }
     ],
     "supplierNotShown": {
-      "count": 44,
-      "valueEUR": 122021.54
+      "count": 52,
+      "valueEUR": 162170.33
     },
     "buyerNotShown": {
       "count": 0,
       "valueEUR": 0
     },
     "amendments": {
-      "amendedContractCount": 2,
-      "amendmentDeltaEUR": 35808
+      "amendedContractCount": 3,
+      "amendmentDeltaEUR": 44546.5
     },
     "discounts": {
-      "withAnuncioCount": 6,
-      "meanDiscountPct": 0.3481,
+      "withAnuncioCount": 10,
+      "meanDiscountPct": 0.3059,
       "histogram": [
         0,
-        1,
-        1,
+        3,
+        2,
         0,
         0,
         1,
-        3
+        4
       ]
     },
-    "distinctBuyers": 38,
+    "distinctBuyers": 40,
     "distinctSuppliers": 0,
     "topBuyers": [
+      {
+        "nif": "517392259",
+        "name": "Unidade Local de Saúde de Santo António, E. P. E.",
+        "count": 2,
+        "valueEUR": 244235
+      },
       {
         "nif": "506656128",
         "name": "Município de Paredes",
@@ -1419,24 +1430,30 @@
       {
         "nif": "505335018",
         "name": "Município de Vila Nova de Gaia",
-        "count": 5,
-        "valueEUR": 148893.05
-      },
-      {
-        "nif": "506697320",
-        "name": "Município de Viseu",
-        "count": 5,
-        "valueEUR": 121642.2
+        "count": 6,
+        "valueEUR": 188945.05
       },
       {
         "nif": "505387131",
         "name": "Município da Maia",
-        "count": 4,
-        "valueEUR": 120960.36
+        "count": 5,
+        "valueEUR": 128442.36
+      },
+      {
+        "nif": "506697320",
+        "name": "Municipio de Viseu",
+        "count": 5,
+        "valueEUR": 121642.2
+      },
+      {
+        "nif": "506848957",
+        "name": "Município de Gondomar",
+        "count": 10,
+        "valueEUR": 93075.52
       },
       {
         "nif": "506361390",
-        "name": "Unidade Local de Saúde de Matosinhos, EPE (ULSM)",
+        "name": "Unidade Local de Saúde de Matosinhos, EPE",
         "count": 6,
         "valueEUR": 91885.04
       },
@@ -1445,18 +1462,6 @@
         "name": "Município de Braga",
         "count": 6,
         "valueEUR": 89874.6
-      },
-      {
-        "nif": "506848957",
-        "name": "Município de Gondomar",
-        "count": 9,
-        "valueEUR": 83034.52
-      },
-      {
-        "nif": "517392259",
-        "name": "Unidade Local de Saúde de Santo António, E. P. E.",
-        "count": 1,
-        "valueEUR": 81715
       },
       {
         "nif": "501073663",

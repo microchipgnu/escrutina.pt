@@ -8,12 +8,12 @@
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 23,
-    "supplierCount": 23,
-    "supplierTotalEUR": 372522.03,
+    "totalContracts": 25,
+    "supplierCount": 25,
+    "supplierTotalEUR": 402073.26,
     "buyerCount": 0,
     "buyerTotalEUR": 0
   },
@@ -30,15 +30,15 @@
       ],
       "ongoing": true,
       "exposure": {
-        "contractCount": 23,
-        "totalValueEUR": 372522.03,
-        "ajusteDiretoCount": 21,
-        "ajusteDiretoValueEUR": 287841.61,
+        "contractCount": 25,
+        "totalValueEUR": 402073.26,
+        "ajusteDiretoCount": 22,
+        "ajusteDiretoValueEUR": 308433.19,
         "distinctBuyers": 17,
         "firstYear": 2016,
-        "lastYear": 2025,
-        "duringLinkCount": 5,
-        "duringLinkValueEUR": 113863.34
+        "lastYear": 2026,
+        "duringLinkCount": 7,
+        "duringLinkValueEUR": 143414.57
       }
     },
     {
@@ -54,15 +54,15 @@
       ],
       "ongoing": true,
       "exposure": {
-        "contractCount": 23,
-        "totalValueEUR": 372522.03,
-        "ajusteDiretoCount": 21,
-        "ajusteDiretoValueEUR": 287841.61,
+        "contractCount": 25,
+        "totalValueEUR": 402073.26,
+        "ajusteDiretoCount": 22,
+        "ajusteDiretoValueEUR": 308433.19,
         "distinctBuyers": 17,
         "firstYear": 2016,
-        "lastYear": 2025,
-        "duringLinkCount": 17,
-        "duringLinkValueEUR": 246359.35
+        "lastYear": 2026,
+        "duringLinkCount": 19,
+        "duringLinkValueEUR": 275910.58
       }
     }
   ],
@@ -187,16 +187,28 @@
           "valueEUR": 0
         },
         "competitorCount": 0
+      },
+      {
+        "year": 2026,
+        "supplier": {
+          "count": 2,
+          "valueEUR": 29551.23
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
       }
     ],
     "byProcedureType": {
       "Ajuste Direto Regime Geral": {
-        "count": 21,
-        "valueEUR": 287841.61
+        "count": 22,
+        "valueEUR": 308433.19
       },
       "Contratação excluída II": {
-        "count": 2,
-        "valueEUR": 84680.42
+        "count": 3,
+        "valueEUR": 93640.07
       }
     },
     "supplierTop": [
@@ -237,12 +249,21 @@
         "object": "Prestação de serviços de consultadoria para formação e acompanhamento de uma equipa de mediadores escolares."
       },
       {
+        "id": 15707313,
+        "date": "2026-09-21",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 20591.58,
+        "otherPartyNif": "505763621",
+        "otherPartyName": "Município do Cadaval",
+        "object": "Aquisição de serviços de assessoria técnica e assessoria no terreno para acompanhamento da implementação do Programa EPIS  Promoção do Suce"
+      },
+      {
         "id": 2325135,
         "date": "2016-07-08",
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 20445,
         "otherPartyNif": "672002515",
-        "otherPartyName": "Secretaria Regional da Educação e Cultura",
+        "otherPartyName": "Secretaria Regional da Educação, Cultura e Desporto",
         "object": "Implementação do programa de prevenção da violência e de promoção da cidadania em meio escolar"
       },
       {
@@ -270,7 +291,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 13046.4,
         "otherPartyNif": "671000497",
-        "otherPartyName": "Secretaria Regional de Educação",
+        "otherPartyName": "Secretaria Regional de Educação, Ciência e Tecnologia",
         "object": "Aquisição pela Direção Regional de Educação da Secretaria Regional de Educação da Região Autónoma da Madeira, de serviços de formação e resp"
       },
       {
@@ -279,7 +300,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 11964.9,
         "otherPartyNif": "506673626",
-        "otherPartyName": "Câmara Municipal do Barreiro",
+        "otherPartyName": "Município do Barreiro",
         "object": "Aquisição de serviços de consultadoria para formação e acompanhamento de uma equipa de mediadores escolares"
       },
       {
@@ -317,6 +338,15 @@
         "otherPartyNif": "506608972",
         "otherPartyName": "Município de Torres Novas",
         "object": "Procº 49P/2018 - Implementação do programa de mediadores para o sucesso escolar do concelho de Torres Novas para os anos letivos 2018/2019 e"
+      },
+      {
+        "id": 15632634,
+        "date": "2026-09-16",
+        "procedureType": "Contratação excluída II",
+        "valueEUR": 8959.65,
+        "otherPartyNif": "501144218",
+        "otherPartyName": "Município de Sesimbra",
+        "object": "formação Especializada para os programas EPI's Geração de Sucesso"
       },
       {
         "id": 7313860,
@@ -451,14 +481,20 @@
       {
         "nif": "501144218",
         "name": "Município de Sesimbra",
-        "count": 2,
-        "valueEUR": 57049.51
+        "count": 3,
+        "valueEUR": 66009.16
       },
       {
         "nif": "506823318",
         "name": "Município de Grândola",
         "count": 1,
         "valueEUR": 31769
+      },
+      {
+        "nif": "505763621",
+        "name": "Município do Cadaval",
+        "count": 2,
+        "valueEUR": 29269.07
       },
       {
         "nif": "506800580",
@@ -474,7 +510,7 @@
       },
       {
         "nif": "672002515",
-        "name": "Secretaria Regional da Educação e Cultura",
+        "name": "Secretaria Regional da Educação, Cultura e Desporto",
         "count": 1,
         "valueEUR": 20445
       },
@@ -495,12 +531,6 @@
         "name": "Município do Entroncamento",
         "count": 2,
         "valueEUR": 16503.06
-      },
-      {
-        "nif": "503203580",
-        "name": "Associação para o Desenvolvimento Integrado de Matosinhos- ADEIMA",
-        "count": 1,
-        "valueEUR": 14210.99
       }
     ],
     "topSuppliers": []

@@ -7,14 +7,14 @@
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 11,
+    "totalContracts": 13,
     "supplierCount": 0,
     "supplierTotalEUR": 0,
-    "buyerCount": 11,
-    "buyerTotalEUR": 311832.49
+    "buyerCount": 13,
+    "buyerTotalEUR": 400672.49
   },
   "politicians": [
     {
@@ -128,6 +128,18 @@
           "valueEUR": 7887
         },
         "competitorCount": 0
+      },
+      {
+        "year": 2026,
+        "supplier": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "buyer": {
+          "count": 2,
+          "valueEUR": 88840
+        },
+        "competitorCount": 0
       }
     ],
     "byProcedureType": {},
@@ -143,6 +155,15 @@
         "object": "Empreitada com vista à ampliação do Cemitério de A-dos-Negros, compreendendo os seguintes trabalhos:\n- Construção do cemitério e casa de apo"
       },
       {
+        "id": 16039309,
+        "date": "2026-11-25",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 59150,
+        "otherPartyNif": "501859047",
+        "otherPartyName": "Tractorusseira - Tractorres da Useeira, Lda.",
+        "object": "AQUISIÇÃO DE TRATOR AGRÍCOLA COM EQUIPAMENTO ACESSÓRIO"
+      },
+      {
         "id": 9653200,
         "date": "2022-11-14",
         "procedureType": "Ajuste Direto Regime Geral",
@@ -150,6 +171,15 @@
         "otherPartyNif": "505471450",
         "otherPartyName": "Duóbidos Construções, Lda",
         "object": "CONSTRUÇÃO DE ARRUAMENTOS SUBJACENTES À AMPLIAÇÃO DO CEMITÉRIO DE A-DOS-NEGROS"
+      },
+      {
+        "id": 15808644,
+        "date": "2026-10-22",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 29690,
+        "otherPartyNif": "510574556",
+        "otherPartyName": "Areicosta Construções, lda",
+        "object": "Empreitada com vista à Reabilitação do Jardim de Infância de A dos Negros."
       },
       {
         "id": 10435907,
@@ -251,7 +281,7 @@
       "meanDiscountPct": null
     },
     "distinctBuyers": 0,
-    "distinctSuppliers": 8,
+    "distinctSuppliers": 9,
     "topBuyers": [],
     "topSuppliers": [
       {
@@ -259,6 +289,18 @@
         "name": "DUÓBIDOS CONSTRUÇÕES, LDA",
         "count": 3,
         "valueEUR": 192022.16
+      },
+      {
+        "nif": "501859047",
+        "name": "Tractorusseira - Tractores da Usseira, Lda",
+        "count": 2,
+        "valueEUR": 67037
+      },
+      {
+        "nif": "510574556",
+        "name": "Areicosta Construções, lda",
+        "count": 1,
+        "valueEUR": 29690
       },
       {
         "nif": "501464301",
@@ -289,12 +331,6 @@
         "name": "J. Matos e Matos, Soc. Construção, Lda.",
         "count": 1,
         "valueEUR": 17747.75
-      },
-      {
-        "nif": "501859047",
-        "name": "Tractorusseira - Tractores da Usseira, Lda",
-        "count": 1,
-        "valueEUR": 7887
       },
       {
         "nif": "507717759",

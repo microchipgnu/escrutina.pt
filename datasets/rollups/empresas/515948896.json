@@ -7,12 +7,12 @@
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 26,
-    "supplierCount": 26,
-    "supplierTotalEUR": 3369480,
+    "totalContracts": 30,
+    "supplierCount": 30,
+    "supplierTotalEUR": 3621270,
     "buyerCount": 0,
     "buyerTotalEUR": 0
   },
@@ -32,11 +32,11 @@
       ],
       "ongoing": false,
       "exposure": {
-        "contractCount": 27,
-        "totalValueEUR": 3389470,
-        "ajusteDiretoCount": 14,
-        "ajusteDiretoValueEUR": 1690025,
-        "distinctBuyers": 17,
+        "contractCount": 30,
+        "totalValueEUR": 3621270,
+        "ajusteDiretoCount": 16,
+        "ajusteDiretoValueEUR": 1721825,
+        "distinctBuyers": 18,
         "firstYear": 2020,
         "lastYear": 2026,
         "duringLinkCount": 5,
@@ -92,7 +92,7 @@
           "count": 0,
           "valueEUR": 0
         },
-        "competitorCount": 7
+        "competitorCount": 6
       },
       {
         "year": 2024,
@@ -121,24 +121,24 @@
       {
         "year": 2026,
         "supplier": {
-          "count": 3,
-          "valueEUR": 102190
+          "count": 6,
+          "valueEUR": 333990
         },
         "buyer": {
           "count": 0,
           "valueEUR": 0
         },
-        "competitorCount": 1
+        "competitorCount": 2
       }
     ],
     "byProcedureType": {
       "Ajuste Direto Regime Geral": {
-        "count": 14,
-        "valueEUR": 1690025
+        "count": 16,
+        "valueEUR": 1721825
       },
       "Concurso limitado por prévia qualificação": {
-        "count": 2,
-        "valueEUR": 1030000
+        "count": 3,
+        "valueEUR": 1230000
       },
       "Consulta Prévia": {
         "count": 9,
@@ -161,7 +161,7 @@
         "valueEUR": 830000,
         "discountPct": 0,
         "otherPartyNif": "503271055",
-        "otherPartyName": "Banco Português de Fomento, S. A.",
+        "otherPartyName": "Banco Português de Fomento, SA",
         "object": "Aquisição de serviços de suporte aos modelos de risco"
       },
       {
@@ -171,7 +171,7 @@
         "valueEUR": 645000,
         "valueAmendedEUR": 967000,
         "otherPartyNif": "503271055",
-        "otherPartyName": "Banco Português de Fomento, S. A.",
+        "otherPartyName": "Banco Português de Fomento, SA",
         "object": "SERVIÇOS DE APOIO À IMPLEMENTAÇÃO DAS MEDIDAS DO AVISO Nº 3/2020 DO BANCO DE PORTUGAL"
       },
       {
@@ -180,7 +180,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 388000,
         "otherPartyNif": "503271055",
-        "otherPartyName": "S. P. G. M. - Sociedade de Investimento, S. A.",
+        "otherPartyName": "Banco Português de Fomento, SA",
         "object": "SUPORTE AO DESENVOLVIMENTO E ATUALIZAÇÃO DE MODELOS DE RISCO DEFINIÇÃO E AUTOMATIZAÇÃO DE PROCESSOS E EXECUÇÃO OPERACIONAL"
       },
       {
@@ -189,7 +189,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 230000,
         "otherPartyNif": "503271055",
-        "otherPartyName": "Banco Português de Fomento, S. A.",
+        "otherPartyName": "Banco Português de Fomento, SA",
         "object": "Aquisição de serviços de suporte aos modelos de risco"
       },
       {
@@ -197,10 +197,21 @@
         "date": "2025-08-06",
         "procedureType": "Concurso limitado por prévia qualificação",
         "valueEUR": 200000,
+        "valueAmendedEUR": 219990,
         "discountPct": 0,
         "otherPartyNif": "503271055",
-        "otherPartyName": "Banco Português de Fomento, S. A.",
+        "otherPartyName": "Banco Português de Fomento, SA",
         "object": "Serviços de suporte aos modelos de risco"
+      },
+      {
+        "id": 15750967,
+        "date": "2026-10-02",
+        "procedureType": "Concurso limitado por prévia qualificação",
+        "valueEUR": 200000,
+        "discountPct": 0,
+        "otherPartyNif": "503271055",
+        "otherPartyName": "Banco Português de Fomento, SA",
+        "object": "Aquisição de Serviços de Suporte aos Modelos de Risco"
       },
       {
         "id": 9978933,
@@ -209,7 +220,7 @@
         "valueEUR": 189490,
         "discountPct": 0.1761,
         "otherPartyNif": "503271055",
-        "otherPartyName": "Banco Português de Fomento, S. A.",
+        "otherPartyName": "Banco Português de Fomento, SA",
         "object": "Contrato de Seviços de reforço do sistema de controlo interno"
       },
       {
@@ -219,7 +230,7 @@
         "valueEUR": 149800,
         "valueAmendedEUR": 184600,
         "otherPartyNif": "503271055",
-        "otherPartyName": "Banco Português de Fomento, S. A.",
+        "otherPartyName": "Banco Português de Fomento, SA",
         "object": "Aquisição de Serviços de Assessoria, Orientação e Apoio Operacional, Planeamento, Estruturação e Controlo"
       },
       {
@@ -228,7 +239,7 @@
         "procedureType": "Consulta Prévia Simplificada",
         "valueEUR": 149000,
         "otherPartyNif": "501328599",
-        "otherPartyName": "Autoridade de Supervisão de Seguros e Fundos de Pensões (ASF)",
+        "otherPartyName": "Autoridade de Supervisão de Seguros e Fundos de Pensões",
         "object": "Consultoria de apoio metodológico ao desenho conceptual do Modelo Integrado de Supervisão a implementar na ASF"
       },
       {
@@ -237,7 +248,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 69600,
         "otherPartyNif": "503271055",
-        "otherPartyName": "Banco Português de Fomento, S. A.",
+        "otherPartyName": "Banco Português de Fomento, SA",
         "object": "Serviços de assessoria, orientação e apoio operacional, planeamento, estruturação e controlo"
       },
       {
@@ -246,7 +257,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 65600,
         "otherPartyNif": "503311332",
-        "otherPartyName": "EMEL - EMPRESA MUNICIPAL DE MOBILIDADE E ESTACIONAMENTO DE LISBOA, E.M., S.A",
+        "otherPartyName": "EMEL - Empresa Municipal de Mobilidade e Estacionamento de Lisboa, EM, SA",
         "object": "Prestação de serviços de auditoria da receita do estacionamento da via pública (parquímetros e recebimentos digitais, via APP)"
       },
       {
@@ -273,7 +284,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 45000,
         "otherPartyNif": "503093742",
-        "otherPartyName": "AdP - Águas de Portugal, SGPS, S. A.",
+        "otherPartyName": "AdP - Águas de Portugal, SGPS, SA",
         "object": "2022_095PR - Aquisição de serviços de consultoria no âmbito da revisão do modelo de gestão do risco empresarial do Grupo Águas de Portugal"
       },
       {
@@ -291,7 +302,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 33500,
         "otherPartyNif": "503271055",
-        "otherPartyName": "Banco Português de Fomento, S. A.",
+        "otherPartyName": "Banco Português de Fomento, SA",
         "object": "Serviços de radar regulatório"
       },
       {
@@ -328,7 +339,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 19985,
         "otherPartyNif": "501328599",
-        "otherPartyName": "Autoridade de Supervisão de Seguros e Fundos de Pensões (ASF)",
+        "otherPartyName": "Autoridade de Supervisão de Seguros e Fundos de Pensões",
         "object": "Aquisição de serviços de consultoria informática com vista à implementação de um Modelo Integrado de Supervisão na ASF"
       },
       {
@@ -337,7 +348,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 19950,
         "otherPartyNif": "505296950",
-        "otherPartyName": "AdP Valor - Serviços Ambientais, S. A.",
+        "otherPartyName": "AdP Valor - Serviços Ambientais, SA",
         "object": "2022_147AD - Aquisição de Serviços de Suporte ao desenvolvimento da Estratégia de Circularidade do Grupo AdP"
       },
       {
@@ -346,7 +357,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 19900,
         "otherPartyNif": "500792887",
-        "otherPartyName": "Imprensa Nacional - Casa da Moeda, S. A.",
+        "otherPartyName": "INCM - Imprensa Nacional - Casa da Moeda, S.A.",
         "object": "AD 513/2021 - Serviços de auditoria ao processo de alienação de subprodutos"
       },
       {
@@ -369,6 +380,15 @@
         "object": "Aquisição de serviços de auditoria forense"
       },
       {
+        "id": 15480356,
+        "date": "2026-08-04",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 19800,
+        "otherPartyNif": "502106506",
+        "otherPartyName": "Comunidade Intermunicipal do Médio Tejo",
+        "object": "Aquisição de serviços de manutenção, operação e monitorização do canal de denúncia interna| Início do Procedimento | Critérios Materiais"
+      },
+      {
         "id": 11485463,
         "date": "2025-06-04",
         "procedureType": "Ajuste Direto Regime Geral",
@@ -383,8 +403,17 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 18500,
         "otherPartyNif": "504763202",
-        "otherPartyName": "Águas de Gaia, E. M., S. A.",
+        "otherPartyName": "Águas de Gaia, EM, SA",
         "object": "Elaboração do Plano de Ação do Município de Gaia – PAPERSU 2030"
+      },
+      {
+        "id": 15899595,
+        "date": "2026-11-01",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 12000,
+        "otherPartyNif": "503271055",
+        "otherPartyName": "Banco Português de Fomento, SA",
+        "object": "Serviços de radar regulatório"
       },
       {
         "id": 11281228,
@@ -392,7 +421,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 11500,
         "otherPartyNif": "508136644",
-        "otherPartyName": "Instituto de Financiamento da Agricultura e Pescas - IFAP, I. P.",
+        "otherPartyName": "Instituto de Financiamento da Agricultura e Pescas, IP",
         "object": "Serviços especializados para AIPD, no âmbito do plano de ação para a transformação digital - 2ªfase"
       },
       {
@@ -401,7 +430,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 8805,
         "otherPartyNif": "503966908",
-        "otherPartyName": "Teatro Nacional de São João, E. P. E.",
+        "otherPartyName": "Teatro Nacional de São João, EPE",
         "object": "PRESTAÇÃO DE SERVIÇOS PARA REVISÃO E ATUALIZAÇÃO DO PLANO DE PREVENÇÃO DE RISCOS DE CORRUPÇÃO E INFRAÇÕES CONEXAS"
       }
     ],
@@ -415,7 +444,7 @@
         "valueAmendedEUR": 4135379.23,
         "discountPct": 0.35,
         "otherPartyNif": "508136644",
-        "otherPartyName": "Instituto de Financiamento da Agricultura e Pescas, Instituto Público - I.F.A.P. - I.P.",
+        "otherPartyName": "Instituto de Financiamento da Agricultura e Pescas, IP",
         "object": "Aquisição de serviços para a implementação da fase 2 do Plano de Ação para a Transformação Digital, entre 2024 e 2026"
       },
       {
@@ -425,7 +454,7 @@
         "valueEUR": 1640610.08,
         "discountPct": 0.1554,
         "otherPartyNif": "504322915",
-        "otherPartyName": "Instituto de Informática, I. P.",
+        "otherPartyName": "Instituto de Informática, I.P.",
         "object": "3001/22/0000137 - Aquisição de bens e serviços para operacionalização do Centro de Operações de Segurança (SOC) - no âmbito do Plano de Recu"
       },
       {
@@ -445,7 +474,7 @@
         "valueEUR": 124070,
         "discountPct": 0.3515,
         "otherPartyNif": "600085880",
-        "otherPartyName": "Direção Regional do Ambiente e Alterações Climáticas",
+        "otherPartyName": "Direção Regional do Ambiente e Ação Climática",
         "object": "elaboração e publicação de guias de boas práticas sectoriais e territoriais para a neutralidade carbónica dos açores"
       },
       {
@@ -476,7 +505,7 @@
         "valueAmendedEUR": 91728,
         "discountPct": 0.3114,
         "otherPartyNif": "510928374",
-        "otherPartyName": "Agência para o Desenvolvimento e Coesão, I.P.",
+        "otherPartyName": "Agência para o Desenvolvimento e Coesão, IP",
         "object": "Aquisição de serviços de consultoria de apoio à atividade do Encarregado de Proteção de Dados da Agência, I.P."
       },
       {
@@ -487,7 +516,7 @@
         "valueAmendedEUR": 88400,
         "discountPct": 0.4365,
         "otherPartyNif": "501394192",
-        "otherPartyName": "Associação de Municípios para a Gestão Sustentável de Resíduos do Grande Porto - LIPOR",
+        "otherPartyName": "LIPOR - Associação de Municípios para a Gestão Sustentável de Resíduos do Grande Porto",
         "object": "Concurso Público para a Prestação de Serviços de um Estudo do Modelo de Gestão para o Calçado Pós-Consumo e Resíduos de Calçado Pós-Consumo"
       },
       {
@@ -507,7 +536,7 @@
         "valueEUR": 76800,
         "discountPct": 0.3323,
         "otherPartyNif": "508184509",
-        "otherPartyName": "Agência para a Modernização Administrativa, I.P.",
+        "otherPartyName": "ARTE - Agência para a Reforma Tecnológica do Estado",
         "object": "PROCEDIMENTO CONCURSO PÚBLICO N.º\r 162/21/DCP/DSI/NIVEIS SERVICO COMPONENTES TRANSVERSAIS DA ADMINISTRAÇÃO PÚBLICA"
       },
       {
@@ -517,17 +546,7 @@
         "valueEUR": 74000,
         "discountPct": 0.075,
         "otherPartyNif": "501394192",
-        "otherPartyName": "Associação de Municípios para a Gestão Sustentável de Resíduos do Grande Porto - LIPOR",
-        "object": "Concurso Público para a Prestação de Serviços de Elaboração dos PAPERSU LIPOR e Municipais no Âmbito do PERSU 2030"
-      },
-      {
-        "id": 10188043,
-        "date": "2023-08-11",
-        "procedureType": "Concurso público",
-        "valueEUR": 74000,
-        "discountPct": 0.075,
-        "otherPartyNif": "501394192",
-        "otherPartyName": "Associação de Municípios para a Gestão Sustentável de Resíduos do Grande Porto - LIPOR",
+        "otherPartyName": "LIPOR - Associação de Municípios para a Gestão Sustentável de Resíduos do Grande Porto",
         "object": "Concurso Público para a Prestação de Serviços de Elaboração dos PAPERSU LIPOR e Municipais no Âmbito do PERSU 2030"
       },
       {
@@ -536,7 +555,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 73600,
         "otherPartyNif": "503271055",
-        "otherPartyName": "Banco Português de Fomento, S. A.",
+        "otherPartyName": "Banco Português de Fomento, SA",
         "object": "Serviços de consultadoria em Remediação da Carteira em matéria de PBCFT e Sanções"
       },
       {
@@ -546,7 +565,7 @@
         "valueEUR": 69890,
         "discountPct": 0.0681,
         "otherPartyNif": "503271055",
-        "otherPartyName": "Banco Português de Fomento, S. A.",
+        "otherPartyName": "Banco Português de Fomento, SA",
         "object": "Aquisição de serviços de consultoria de validação de modelos"
       },
       {
@@ -560,13 +579,22 @@
         "object": "aquisição de serviços de auditora económico-financeira e análise de conformidade processual"
       },
       {
+        "id": 15572344,
+        "date": "2026-07-28",
+        "procedureType": "Consulta Prévia",
+        "valueEUR": 53900,
+        "otherPartyNif": "511280521",
+        "otherPartyName": "Instituto de Desenvolvimento Regional",
+        "object": "Aquisição de serviços para a realização da autoavaliação do risco de fraude do Madeira 2030 e elaboração do documento estratégico Antifraude"
+      },
+      {
         "id": 10519480,
         "date": "2023-07-04",
         "procedureType": "Consulta Prévia",
         "valueEUR": 53000,
         "valueAmendedEUR": 53000,
         "otherPartyNif": "508136644",
-        "otherPartyName": "Instituto de Financiamento da Agricultura e Pescas - IFAP, I. P.",
+        "otherPartyName": "Instituto de Financiamento da Agricultura e Pescas, IP",
         "object": "Serviços especializados de Formação / Coaching para implementação de um Sistema de Gestão do Risco em 2023"
       },
       {
@@ -586,7 +614,7 @@
         "valueEUR": 45120,
         "discountPct": 0.0943,
         "otherPartyNif": "510306624",
-        "otherPartyName": "Agência Portuguesa do Ambiente, I. P.",
+        "otherPartyName": "Agência Portuguesa do Ambiente, IP",
         "object": "Aquisição de Serviços para a realização de um Estudo com recomendações para a definição do modelo económico e regulatório do futuro sistema "
       },
       {
@@ -595,7 +623,7 @@
         "procedureType": "Setores especiais – isenção parte II",
         "valueEUR": 42700,
         "otherPartyNif": "500906840",
-        "otherPartyName": "EPAL - Empresa Portuguesa das Águas Livres, SA",
+        "otherPartyName": "EPAL, Empresa Portuguesa das Águas Livres S.A.",
         "object": "Aquisição de serviços de realização de uma auditoria de procedimentos aos sistemas da EPAL e Águas do Vale do Tejo, S.A."
       },
       {
@@ -622,7 +650,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 21187,
         "otherPartyNif": "501413197",
-        "otherPartyName": "Universidade do Porto",
+        "otherPartyName": "Universidade do Porto - Escola Superior de Enfermagem (ESEP)",
         "object": "Consulta Prévia Nº SCGC_REIT_CPR_00025_2025 Serviços de consultoria, formação, auditoria interna e acompanhamento da auditoria de certificaç"
       },
       {
@@ -640,7 +668,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 7628,
         "otherPartyNif": "503966908",
-        "otherPartyName": "Teatro Nacional de São João, E. P. E.",
+        "otherPartyName": "Teatro Nacional de São João, EPE",
         "object": "PRESTAÇÃO DE SERVIÇOS PARA IMPLEMENTAÇÃO E CONFIGURAÇÃO DO CANAL DE DENÚNCIA E TRAMITAÇÃO DE DENÚNCIAS"
       }
     ],
@@ -653,15 +681,15 @@
       "valueEUR": 0
     },
     "amendments": {
-      "amendedContractCount": 4,
-      "amendmentDeltaEUR": 357800
+      "amendedContractCount": 5,
+      "amendmentDeltaEUR": 377790
     },
     "discounts": {
-      "withAnuncioCount": 3,
-      "meanDiscountPct": 0.0587,
+      "withAnuncioCount": 4,
+      "meanDiscountPct": 0.044,
       "histogram": [
         0,
-        2,
+        3,
         0,
         0,
         1,
@@ -669,30 +697,30 @@
         0
       ]
     },
-    "distinctBuyers": 17,
+    "distinctBuyers": 18,
     "distinctSuppliers": 0,
     "topBuyers": [
       {
         "nif": "503271055",
-        "name": "S. P. G. M. - Sociedade de Investimento, S. A.",
-        "count": 9,
-        "valueEUR": 2735390
+        "name": "Banco Português de Fomento, SA",
+        "count": 11,
+        "valueEUR": 2947390
       },
       {
         "nif": "501328599",
-        "name": "Autoridade de Supervisão de Seguros e Fundos de Pensões (ASF)",
+        "name": "Autoridade de Supervisão de Seguros e Fundos de Pensões",
         "count": 2,
         "valueEUR": 168985
       },
       {
         "nif": "503311332",
-        "name": "EMEL - EMPRESA MUNICIPAL DE MOBILIDADE E ESTACIONAMENTO DE LISBOA, E.M., S.A",
+        "name": "EMEL - Empresa Municipal de Mobilidade e Estacionamento de Lisboa, EM, SA",
         "count": 1,
         "valueEUR": 65600
       },
       {
         "nif": "503093742",
-        "name": "AdP - Águas de Portugal, SGPS, S. A.",
+        "name": "AdP - Águas de Portugal, SGPS, SA",
         "count": 2,
         "valueEUR": 64990
       },
@@ -728,7 +756,7 @@
       },
       {
         "nif": "505296950",
-        "name": "AdP Valor - Serviços Ambientais, S. A.",
+        "name": "AdP Valor - Serviços Ambientais, SA",
         "count": 1,
         "valueEUR": 19950
       }

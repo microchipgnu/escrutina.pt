@@ -2,9 +2,21 @@
   "schemaVersion": 1,
   "holderId": 5212,
   "name": "Pedro Saraiva Gonçalves dos Santos Frazão",
-  "nif": "205711910",
+  "nif": null,
   "oppositionKeys": [],
   "declarations": [
+    {
+      "declarationId": 14922,
+      "natureType": 2,
+      "natureTypeLabel": "Substituição",
+      "year": 2026,
+      "startDate": "2025-05-17T23:00:00.000Z",
+      "endDate": null,
+      "entity": "Assembleia da República - XVII Legislatura",
+      "board": "Assembleia da República",
+      "role": "Deputado",
+      "deliveryDate": "2026-10-06T11:29:18.723Z"
+    },
     {
       "declarationId": 13755,
       "natureType": 1,
@@ -78,8 +90,219 @@
       "deliveryDate": "2024-05-27T20:50:04.493Z"
     }
   ],
-  "mostRecentDeclarationId": 13755,
+  "mostRecentDeclarationId": 14922,
   "content": [
+    {
+      "declarationId": 14922,
+      "fields": [
+        {
+          "uuid": "b8de313d-cc0d-445d-b211-368794d7a2df",
+          "label": "Exercício de funções em regime de exclusividade",
+          "type": "RadioBtn",
+          "value": "0"
+        },
+        {
+          "uuid": "54854c64-5845-40bb-a536-8c03da55420a",
+          "label": "Sexo",
+          "type": "RadioBtn",
+          "value": "M"
+        },
+        {
+          "uuid": "a5bf96eb-8af0-4c05-bb76-a15f57f8490d",
+          "label": "Naturalidade",
+          "type": "Text",
+          "value": "pedro.dossantosfrazao@ch.parlamento.pt"
+        },
+        {
+          "uuid": "25fa81a1-70d2-4fca-8292-4717ba2e8cdb",
+          "label": "Data nascimento",
+          "type": "DatePicker",
+          "value": "1975-04-27T00:00:00"
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826211",
+          "label": "Estado Civil",
+          "type": "Multiselect",
+          "value": 1
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826212",
+          "label": "Regime de Bens",
+          "type": "Multiselect",
+          "value": 2
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826213",
+          "label": "Nome do cônjuge ou unido/a de facto",
+          "type": "Text",
+          "value": "Andreia Sofia Saraiva Gonçalves dos Santos Frazão "
+        },
+        {
+          "uuid": "2b75bfd8-392e-49d7-866f-1353a5e765c3",
+          "label": "Concelho",
+          "type": "Text",
+          "value": "CASCAIS"
+        }
+      ],
+      "lists": [
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 0,
+          "cells": {
+            "col1": "Docente 3º ciclo ",
+            "col2": "Fomento CRL ",
+            "col3": "Ensino",
+            "col4": "Lisboa",
+            "col5": "1",
+            "col6": "2007-08-31T23:00:00Z",
+            "col7": "2022-03-01T00:00:00Z",
+            "col8": "false",
+            "col9": "500783578"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 1,
+          "cells": {
+            "col1": "Secretário da AG da APFN ",
+            "col2": "APFN ",
+            "col3": "Associativismo",
+            "col4": "Lisboa",
+            "col5": "0",
+            "col6": "2012-03-20T00:00:00Z",
+            "col7": "2021-03-25T00:00:00Z",
+            "col8": "false",
+            "col9": "504359851"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 2,
+          "cells": {
+            "col1": "Vereador ",
+            "col2": "CM Santarém ",
+            "col3": "Político Autárquico",
+            "col4": "Santarém",
+            "col5": "0",
+            "col6": "2021-10-24T23:00:00Z",
+            "col7": "2024-10-18T11:52:00Z",
+            "col8": "false",
+            "col9": "505941350"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 3,
+          "cells": {
+            "col1": "Comentador ",
+            "col2": "MEDIA CAPITAL TVI CNN Portugal ",
+            "col3": "Comunicação social",
+            "col4": "Queluz de Baixo ",
+            "col5": "1",
+            "col6": "2024-06-01T08:27:00Z",
+            "col7": "2024-12-31T09:29:00Z",
+            "col8": "false",
+            "col9": "502529750"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 4,
+          "cells": {
+            "col1": "Deputado da nação ",
+            "col2": "Assembleia da República ",
+            "col3": "Orgão de Soberania",
+            "col4": "PRAÇA DE SÃO BENTO, PALÁCIO DE SÃO BENTO",
+            "col5": "1",
+            "col6": "2022-03-29T11:55:00Z",
+            "col7": null,
+            "col8": "false",
+            "col9": "600054128"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 5,
+          "cells": {
+            "col1": "Vereador ",
+            "col2": "Câmara Municipal de Oeiras",
+            "col3": "Administração pública local ",
+            "col4": "Oeiras ",
+            "col5": "0",
+            "col6": "2025-10-31T17:09:00Z",
+            "col7": "2029-10-31T17:09:00Z",
+            "col8": null,
+            "col9": "500745943"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 6,
+          "cells": {
+            "col1": "Comentador ",
+            "col2": "MEDIA CAPITAL TVI CNN Portugal ",
+            "col3": "Comunicação social ",
+            "col4": "Queluz de Baixo ",
+            "col5": "1",
+            "col6": "2026-04-01T14:23:00Z",
+            "col7": null,
+            "col8": null,
+            "col9": "502529750"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 7,
+          "cells": {
+            "col1": "Presidente do Caucus Parlamentar Português da Israel Allies ",
+            "col2": "Caucus Parlamentar Português da Israel Allies ",
+            "col3": "Parlamentar",
+            "col4": "Parlamento ",
+            "col5": "0",
+            "col6": "2024-11-18T00:00:00Z",
+            "col7": null,
+            "col8": null,
+            "col9": "s/"
+          }
+        },
+        {
+          "templateUuid": "62fb0107-a68d-4ba2-822b-bc8adc54369b",
+          "rowIndex": 0,
+          "cells": {
+            "col1": "Senhas de presença ",
+            "col2": "Câmara Municipal de Santarém ",
+            "col3": "Câmara Municipal - Autarquia ",
+            "col4": "Senhas de presença Vereador nas reuniões do executivo",
+            "col5": "2021-10-24T23:00:00Z",
+            "col6": "505941350",
+            "col7": "2024-10-17T23:00:00Z",
+            "col8": 0,
+            "col9": null
+          }
+        },
+        {
+          "templateUuid": "62fb0107-a68d-4ba2-822b-bc8adc54369b",
+          "rowIndex": 1,
+          "cells": {
+            "col1": "Senhas de presença ",
+            "col2": "Câmara Municipal de Oeiras ",
+            "col3": "Administração pública local ",
+            "col4": "Senhas de presença em reuniões ",
+            "col5": "2025-10-31T17:10:00Z",
+            "col6": "500745943",
+            "col7": "2029-10-31T17:10:00Z",
+            "col8": 0,
+            "col9": null
+          }
+        }
+      ],
+      "hiddenByReason": {
+        "0": 205,
+        "1": 84,
+        "4": 10,
+        "5": 1
+      }
+    },
     {
       "declarationId": 13755,
       "fields": [
@@ -1019,7 +1242,7 @@
   "provenance": {
     "sourceId": "entidade_transparencia",
     "sourceUrl": "https://entidadetransparencia.pt/titularidades/holder-5212/declaracoes",
-    "fetchedAt": "2026-07-27T06:33:05.251Z",
+    "fetchedAt": "2026-12-16T16:11:01.221Z",
     "extractorVersion": "ept-declarations@0.2.0"
   }
 }

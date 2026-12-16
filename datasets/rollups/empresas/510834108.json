@@ -1,20 +1,20 @@
 {
   "schemaVersion": 1,
   "nif": "510834108",
-  "canonicalName": "Freguesia de Aldoar Foz do Douro e Nevogilde",
+  "canonicalName": "União das Freguesias de Aldoar, Foz do Douro e Nevogilde",
   "declaredNames": [
     "FREGUESIA NEVOGILDE"
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 87,
-    "supplierCount": 0,
-    "supplierTotalEUR": 0,
-    "buyerCount": 87,
-    "buyerTotalEUR": 2137462.08
+    "totalContracts": 121,
+    "supplierCount": 2,
+    "supplierTotalEUR": 10500,
+    "buyerCount": 119,
+    "buyerTotalEUR": 2805101.03
   },
   "politicians": [
     {
@@ -28,7 +28,17 @@
         "PRESIDENTE JUNTA DE FREGUESIA"
       ],
       "ongoing": true,
-      "exposure": null
+      "exposure": {
+        "contractCount": 2,
+        "totalValueEUR": 10500,
+        "ajusteDiretoCount": 0,
+        "ajusteDiretoValueEUR": 0,
+        "distinctBuyers": 1,
+        "firstYear": 2025,
+        "lastYear": 2026,
+        "duringLinkCount": 2,
+        "duringLinkValueEUR": 10500
+      }
     }
   ],
   "activity": {
@@ -168,18 +178,54 @@
       {
         "year": 2025,
         "supplier": {
-          "count": 0,
-          "valueEUR": 0
+          "count": 1,
+          "valueEUR": 5000
         },
         "buyer": {
-          "count": 10,
-          "valueEUR": 263946.52
+          "count": 12,
+          "valueEUR": 289146.52
         },
         "competitorCount": 0
+      },
+      {
+        "year": 2026,
+        "supplier": {
+          "count": 1,
+          "valueEUR": 5500
+        },
+        "buyer": {
+          "count": 30,
+          "valueEUR": 642438.95
+        },
+        "competitorCount": 6
       }
     ],
-    "byProcedureType": {},
-    "supplierTop": [],
+    "byProcedureType": {
+      "Contratação excluída II": {
+        "count": 2,
+        "valueEUR": 10500
+      }
+    },
+    "supplierTop": [
+      {
+        "id": 15458606,
+        "date": "2026-07-14",
+        "procedureType": "Contratação excluída II",
+        "valueEUR": 5500,
+        "otherPartyNif": "507718640",
+        "otherPartyName": "Ágora - Cultura e Desporto do Porto, E.M., S.A.",
+        "object": "Rugas de São João 2026"
+      },
+      {
+        "id": 15763511,
+        "date": "2025-06-17",
+        "procedureType": "Contratação excluída II",
+        "valueEUR": 5000,
+        "otherPartyNif": "507718640",
+        "otherPartyName": "Ágora - Cultura e Desporto do Porto, E.M., S.A.",
+        "object": "R_844/2025UOE - Rusgas de São João 2025 - Regulamento e Contratação - FREGUESIA DE ALDOAR FOZ DO DOURO E NEVOGILDE"
+      }
+    ],
     "buyerTop": [
       {
         "id": 10109484,
@@ -238,6 +284,15 @@
         "object": "A empreitada da Reabilitação do edifício sede da entidade adjudicante, sito na Rua da Vilarinha, entrada pelo nº 1040, no Porto"
       },
       {
+        "id": 15927239,
+        "date": "2026-01-08",
+        "procedureType": "Consulta Prévia",
+        "valueEUR": 74970,
+        "otherPartyNif": "514944617",
+        "otherPartyName": "Segunor - Segurança Privada, Lda",
+        "object": "Prestação de Serviços de Segurança e Vigilância para o Mercado da Foz. Lavadouro da Ervilha e qualquer outro local indicado pela entidade ad"
+      },
+      {
         "id": 7675554,
         "date": "2021-01-22",
         "procedureType": "Consulta Prévia",
@@ -258,11 +313,45 @@
         "object": "Aquisição equipamento projeção digital de cinema e de vídeo, imagem e tecnologia para cineteatros"
       },
       {
+        "id": 15918275,
+        "date": "2026-01-08",
+        "procedureType": "Consulta Prévia",
+        "valueEUR": 60000,
+        "otherPartyNif": "508418895",
+        "otherPartyName": "ALIAVANTAGENS - LIMPEZAS, LDA",
+        "object": "Prestação de serviços de Limpeza e Higienização para o Mercado da Foz (MDF) e Lavadouro da Ervilha (LE) e qualquer outro local indicado pela"
+      },
+      {
+        "id": 15993315,
+        "date": "2026-10-16",
+        "procedureType": "Consulta Prévia",
+        "valueEUR": 59574.83,
+        "otherPartyNif": "504221442",
+        "otherPartyName": "ALFIBRAGA- INSTALAÇÕES MECÂNICAS, LDA",
+        "object": "Empreitada de Obras Públicas de Reabilitação do Edifício Trajetórias - Especialidades: trabalhos das especialidades de Instalações Elétricas"
+      },
+      {
         "id": 11775219,
         "date": "2024-03-22",
         "procedureType": "Consulta Prévia",
         "valueEUR": 52910,
         "object": "Prestação de Serviços para a Criação, Dinamização e Gestão do Atelier de São Bartolomeu"
+      },
+      {
+        "id": 15942994,
+        "date": "2026-02-28",
+        "procedureType": "Consulta Prévia",
+        "valueEUR": 52800,
+        "object": "Prestação de Serviços para criação, dinamização e gestão do Atelier de S. Bartolomeu: Criação de programa de cooperação criativa com os agru"
+      },
+      {
+        "id": 15989840,
+        "date": "2026-09-02",
+        "procedureType": "Consulta Prévia",
+        "valueEUR": 51001,
+        "otherPartyNif": "516678116",
+        "otherPartyName": "DDS Engenharia, Lda.",
+        "object": "Empreitada de Reconstrução de Edifício de 50 ossários no Cemitério de Aldoar"
       },
       {
         "id": 7675575,
@@ -365,6 +454,13 @@
         "object": "Aquisição de serviços de Segurança e Vigilância aos equipamentos públicos e geridos pela UFAFDN com a colocação de 1 RH em local a designar "
       },
       {
+        "id": 15917098,
+        "date": "2026-01-08",
+        "procedureType": "Consulta Prévia",
+        "valueEUR": 24855.12,
+        "object": "Prestação  de serviços de apoio aos serviços administrativos das secretarias e ao projeto Trajetórias da união das Freguesias de Aldoar, Foz"
+      },
+      {
         "id": 4848757,
         "date": "2018-09-12",
         "procedureType": "Consulta Prévia",
@@ -415,6 +511,31 @@
         "object": "Prestação de Serviços de Segurança e Vigilância"
       },
       {
+        "id": 16006979,
+        "date": "2026-04-22",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 19990,
+        "otherPartyNif": "503867250",
+        "otherPartyName": "COMERCIALTEC COMERCIALIZAÇÃO E ASSISTENCIA EQUIPAMENTOS ESCR",
+        "object": "Prestação de serviços de aluguer/renting de impressoras multifunções, assistência técnica e serviços de cópia e digitalização para 4 impress"
+      },
+      {
+        "id": 15953998,
+        "date": "2026-06-17",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 19980,
+        "otherPartyNif": "502508434",
+        "otherPartyName": "Serrano & Teixeira, Lda.",
+        "object": "Fenecimento de vestuário de trabalho (fardamento) para os funcionários/colaboradores da União das Freguesias de Aldoar, Foz do Douro e Nevog"
+      },
+      {
+        "id": 15932218,
+        "date": "2026-02-16",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 19900,
+        "object": "Prestação de Serviços de apoio á área operacional, cultural e administrativa"
+      },
+      {
         "id": 9742916,
         "date": "2022-09-20",
         "procedureType": "Ajuste Direto Regime Geral",
@@ -422,6 +543,13 @@
         "otherPartyNif": "503022640",
         "otherPartyName": "Modula C-Consultadoria e Software Lda",
         "object": "Procedimento de Ajuste Direto com vista o contrato de serviços de utilização CLOUD promovido pela UFAFDN e nos termos da cláusula 4ª do cade"
+      },
+      {
+        "id": 15941739,
+        "date": "2026-03-25",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 19800,
+        "object": "Prestação de Serviços Consultadoria e assessoria jurídica"
       },
       {
         "id": 11469534,
@@ -440,6 +568,24 @@
         "otherPartyNif": "501863150",
         "otherPartyName": "CENTROQUIMICA - S. P. QUIM. CENT., LDA",
         "object": "Procedimento de Ajuste Direto com vista ao Contrato de Aquisição de serviços de Fornecimento de produtos de Higiene"
+      },
+      {
+        "id": 15980176,
+        "date": "2025-11-28",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 18500,
+        "otherPartyNif": "504790404",
+        "otherPartyName": "COLDSMART",
+        "object": "Prestação de serviços Informáticos: apoio técnico em servidores, computadores portáteis, impressoras,  rede de dados e todas as aplicações d"
+      },
+      {
+        "id": 15948419,
+        "date": "2026-05-07",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 17700,
+        "otherPartyNif": "518042022",
+        "otherPartyName": "RC Prime, Unipessoal, Lda.",
+        "object": "Prestação de serviços para a realização de 3 espetáculos de música ao vivo e 2 DJ's no âmbito das Festas de S. João - 2026. Montar e instala"
       },
       {
         "id": 10659654,
@@ -461,6 +607,13 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 17000,
         "object": "Prestação de Serviços para Lecionar Aulas de Conservação e Restauro"
+      },
+      {
+        "id": 15938404,
+        "date": "2026-02-16",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 16560,
+        "object": "Prestação de serviços de fotografia e vídeo para a União das Freguesias de Aldoar, Foz do Douro e Nevogilde desde a preparação, planeamento,"
       },
       {
         "id": 10658427,
@@ -488,141 +641,85 @@
         "object": "Serviços de limpeza de telhados, caleiras, grelhas, caixas e caixas de bombagem de todos os edifícios e cemitérios da UFAFDN nos termos da c"
       },
       {
-        "id": 10659215,
-        "date": "2024-01-31",
-        "procedureType": "Consulta Prévia",
-        "valueEUR": 14700,
-        "object": "Aquisição de Serviços de Instrutor/Professor de Exercício Físico"
-      },
-      {
-        "id": 9221161,
-        "date": "2022-03-07",
-        "procedureType": "Consulta Prévia",
-        "valueEUR": 14400,
-        "otherPartyNif": "509773664",
-        "otherPartyName": "Patrícia & Serra - Contabilidade e Gestão, Lda",
-        "object": "Aquisição de serviços de Consultoria de Contabilidade, Processamento de Salários, Inventário e Consultoria à União das Freguesias de Aldoar,"
-      },
-      {
-        "id": 1368513,
-        "date": "2014-03-22",
+        "id": 15932466,
+        "date": "2026-02-20",
         "procedureType": "Ajuste Direto Regime Geral",
-        "valueEUR": 14000,
-        "valueAmendedEUR": 12600,
-        "otherPartyNif": "502101210",
-        "otherPartyName": "Cuatrecasas, Gonçalves Pereira, RL",
-        "object": "Aquisição de Serviços Jurídicos e Advocacia"
+        "valueEUR": 15450,
+        "otherPartyNif": "510847226",
+        "otherPartyName": "Frenétikódigo - Software, Lda.",
+        "object": "Prestação de serviços de gestão autárquica e utilização cloud"
       },
       {
-        "id": 1849861,
-        "date": "2015-10-15",
+        "id": 15931231,
+        "date": "2026-02-16",
         "procedureType": "Ajuste Direto Regime Geral",
-        "valueEUR": 13880.64,
-        "valueAmendedEUR": 12240,
-        "otherPartyNif": "501718540",
-        "otherPartyName": "Charon-Prestação de Serviços de Segurança e Vigilância, SA",
-        "object": "Prestação de Serviços de Segurança e Vigilância"
-      },
-      {
-        "id": 7812961,
-        "date": "2021-08-09",
-        "procedureType": "Ajuste Direto Regime Geral",
-        "valueEUR": 13767.09,
-        "otherPartyNif": "507847121",
-        "otherPartyName": "REDE INDUCAR, CRL",
-        "object": "O presente contrato contém cláusulas a celebrar na sequência do Procedimento de actividades de Ajuste Directo com vista à Aquisição de activ"
-      },
-      {
-        "id": 4848771,
-        "date": "2018-06-18",
-        "procedureType": "Consulta Prévia",
-        "valueEUR": 13200,
-        "otherPartyNif": "513458697",
-        "otherPartyName": "Polignóvio, Unipessoal, Lda",
-        "object": "Empreitada de Requalificação das fachadas das lojas 4, 6 e 10 do Mercado da Foz"
-      },
-      {
-        "id": 10753257,
-        "date": "2024-04-01",
-        "procedureType": "Consulta Prévia",
-        "valueEUR": 12960,
-        "otherPartyNif": "517585359",
-        "otherPartyName": "QUEBRADA 478, UNIPESSOAL, LDA",
-        "object": "Aquisição de Serviços de Consultoria Estratégica de Assessoria de Design, Comunicação, Gestão Mediática e Gestão de Redes Sociais"
-      },
-      {
-        "id": 10893922,
-        "date": "2024-02-01",
-        "procedureType": "Ajuste Direto Regime Geral",
-        "valueEUR": 12000,
-        "object": "Prestação de Serviços para a Dinamização e Gestão, Sob Direção da Responsável do Atelier de São Bartolomeu"
-      },
-      {
-        "id": 2169413,
-        "date": "2016-04-01",
-        "procedureType": "Ajuste Direto Regime Geral",
-        "valueEUR": 11700,
-        "otherPartyNif": "508174627",
-        "otherPartyName": "Duas Folhas, Ldª",
-        "object": "1. Preparação, planeamento, coordenação e execução de todos os trabalhos necessários para a prossecução final no âmbito da assessoria de des"
-      },
-      {
-        "id": 4488166,
-        "date": "2018-03-01",
-        "procedureType": "Consulta Prévia",
-        "valueEUR": 11635.25,
-        "otherPartyNif": "501718540",
-        "otherPartyName": "Charon, Prestação de Serviços de Segurança e Vigilância Lda",
-        "object": "Procedimento Concursal de Consulta Previa para Aquisição de Serviços e Segurança e Vigilância"
-      },
-      {
-        "id": 10659382,
-        "date": "2024-01-01",
-        "procedureType": "Ajuste Direto Regime Geral",
-        "valueEUR": 11600,
-        "object": "Prestação de Serviços para a instrução/lecionação de aulas de ioga de grupo no âmbito do Projeto Trajetórias"
-      },
-      {
-        "id": 10814569,
-        "date": "2024-01-01",
-        "procedureType": "Ajuste Direto Regime Geral",
-        "valueEUR": 11600,
-        "object": "Prestação de Serviços de Instrução de Aulas de Pilates de Grupo no Âmbito Projecto Trajetórias"
-      },
-      {
-        "id": 1612872,
-        "date": "2015-04-29",
-        "procedureType": "Ajuste Direto Regime Geral",
-        "valueEUR": 11472,
-        "otherPartyNif": "500301522",
-        "otherPartyName": "SIVA SOCIEDADE DE IMPORTAÇÃO VEICULOS AUTOMOVEIS SA",
-        "object": "Aquisição de uma viatura Volkswagen, Move, up, 1,0 60cv"
-      },
-      {
-        "id": 11463769,
-        "date": "2025-01-02",
-        "procedureType": "Ajuste Direto Regime Geral",
-        "valueEUR": 11200,
-        "object": "Prestação de Serviços para a Dinamização e Gestão Sob Direção da Responsável do Atelier de São Bartolomeu"
-      },
-      {
-        "id": 2169109,
-        "date": "2016-04-01",
-        "procedureType": "Ajuste Direto Regime Geral",
-        "valueEUR": 11000,
-        "otherPartyNif": "513396748",
-        "otherPartyName": "KICAB - Companhia de Comunicação e Consultadoria do Porto, Lda",
-        "object": "Aquisição de Serviços de Assessoria de Comunicação em que incluem: a) Manter a população informada das atividades que vão sendo desenvolvida"
+        "valueEUR": 15000,
+        "object": "Prestação de Serviços de Streaming das Assembleias de Freguesia, Missa de S. Bartolomeu e cobertura do Cortejo de do Traje de Papel"
       }
     ],
-    "competitorTop": [],
+    "competitorTop": [
+      {
+        "id": 15458660,
+        "date": "2026-07-14",
+        "procedureType": "Contratação excluída II",
+        "valueEUR": 5500,
+        "otherPartyNif": "507718640",
+        "otherPartyName": "Ágora - Cultura e Desporto do Porto, E.M., S.A.",
+        "object": "Rugas de São João 2026"
+      },
+      {
+        "id": 15458678,
+        "date": "2026-07-14",
+        "procedureType": "Contratação excluída II",
+        "valueEUR": 5500,
+        "otherPartyNif": "507718640",
+        "otherPartyName": "Ágora - Cultura e Desporto do Porto, E.M., S.A.",
+        "object": "Rugas de São João 2026"
+      },
+      {
+        "id": 15458687,
+        "date": "2026-07-14",
+        "procedureType": "Contratação excluída II",
+        "valueEUR": 5500,
+        "otherPartyNif": "507718640",
+        "otherPartyName": "Ágora - Cultura e Desporto do Porto, E.M., S.A.",
+        "object": "Rugas de São João 2026"
+      },
+      {
+        "id": 15458704,
+        "date": "2026-07-14",
+        "procedureType": "Contratação excluída II",
+        "valueEUR": 5500,
+        "otherPartyNif": "507718640",
+        "otherPartyName": "Ágora - Cultura e Desporto do Porto, E.M., S.A.",
+        "object": "Rugas de São João 2026"
+      },
+      {
+        "id": 15458715,
+        "date": "2026-07-14",
+        "procedureType": "Contratação excluída II",
+        "valueEUR": 5500,
+        "otherPartyNif": "507718640",
+        "otherPartyName": "Ágora - Cultura e Desporto do Porto, E.M., S.A.",
+        "object": "Rugas de São João 2026"
+      },
+      {
+        "id": 15458738,
+        "date": "2026-07-14",
+        "procedureType": "Contratação excluída II",
+        "valueEUR": 5500,
+        "otherPartyNif": "507718640",
+        "otherPartyName": "Ágora - Cultura e Desporto do Porto, E.M., S.A.",
+        "object": "Rugas de São João 2026"
+      }
+    ],
     "supplierNotShown": {
       "count": 0,
       "valueEUR": 0
     },
     "buyerNotShown": {
-      "count": 37,
-      "valueEUR": 234730.82
+      "count": 69,
+      "valueEUR": 605403.8
     },
     "amendments": {
       "amendedContractCount": 0,
@@ -632,9 +729,16 @@
       "withAnuncioCount": 0,
       "meanDiscountPct": null
     },
-    "distinctBuyers": 0,
-    "distinctSuppliers": 51,
-    "topBuyers": [],
+    "distinctBuyers": 1,
+    "distinctSuppliers": 60,
+    "topBuyers": [
+      {
+        "nif": "507718640",
+        "name": "Ágora - Cultura e Desporto do Porto, E.M., S.A.",
+        "count": 2,
+        "valueEUR": 10500
+      }
+    ],
     "topSuppliers": [
       {
         "nif": "507088190",
@@ -673,28 +777,28 @@
         "valueEUR": 113486
       },
       {
+        "nif": "514944617",
+        "name": "Segunor-Segurança Privada, Lda.",
+        "count": 2,
+        "valueEUR": 94960
+      },
+      {
         "nif": "503013692",
         "name": "SAP - Sociedade de Construções, Lda",
         "count": 3,
         "valueEUR": 93440.69
       },
       {
+        "nif": "508418895",
+        "name": "ALIAVANTAGENS - LIMPEZAS, LDA",
+        "count": 3,
+        "valueEUR": 79190.8
+      },
+      {
         "nif": "516070614",
         "name": "Reabitarte-Reabilitação, Restauro e Conservação, Lda.",
         "count": 1,
         "valueEUR": 70894.5
-      },
-      {
-        "nif": "503517119",
-        "name": "NAN Audiovisuais - Representação e Distribuição de Equipamentos Audiovisuais, Lda",
-        "count": 1,
-        "valueEUR": 66497.23
-      },
-      {
-        "nif": "509693210",
-        "name": "AYSA - PRODUTOS E EQUIPAMENTOS PARA A CONSTRUÇÃO LDA",
-        "count": 1,
-        "valueEUR": 42923.97
       }
     ]
   }

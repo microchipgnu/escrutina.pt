@@ -5,6 +5,15 @@
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-6407/declaracoes",
   "offices": [
     {
+      "role": "Vogal",
+      "entity": "Instituto da Conservação da Natureza e das Florestas, I.P.",
+      "board": "Conselho Diretivo",
+      "startDate": "2025-02-17T20:59:00.000Z",
+      "endDate": null,
+      "natureTypeLabel": "Inicial",
+      "year": 2026
+    },
+    {
       "role": "Vereador",
       "entity": "Câmara Municipal de Alcoutim",
       "board": "Câmara Municipal",
@@ -14,15 +23,65 @@
       "year": 2025
     }
   ],
-  "declarationCount": 1,
-  "mostRecentDeclarationId": 7433,
+  "declarationCount": 2,
+  "mostRecentDeclarationId": 14973,
   "parliamentary": null,
   "companies": [
+    {
+      "nif": "510342647",
+      "displayName": "ICNF",
+      "canonicalName": "Instituto da Conservação da Natureza e das Florestas, IP",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 14973,
+          "ongoing": true,
+          "declaredRole": "Diretor Regional da Conservação e Florestas do Algarve",
+          "declaredStartDate": "2025-02-17T21:46:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "activity",
+          "declarationId": 7433,
+          "ongoing": true,
+          "declaredRole": "Diretor Regional da Conservação e Florestas do Algarve",
+          "declaredStartDate": "2025-02-17T21:46:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "B",
+      "exposure": {
+        "contractCount": 1,
+        "totalValueEUR": 1494818.08,
+        "ajusteDiretoCount": 0,
+        "ajusteDiretoValueEUR": 0,
+        "distinctBuyers": 1,
+        "firstYear": 2025,
+        "lastYear": 2025,
+        "duringLinkCount": 1,
+        "duringLinkValueEUR": 1494818.08,
+        "byYear": [
+          [
+            2025,
+            1,
+            1494818.08
+          ]
+        ]
+      }
+    },
     {
       "nif": "506772446",
       "displayName": "Câmara Municipal de Alcoutim",
       "canonicalName": "Município de Alcoutim",
       "links": [
+        {
+          "kind": "activity",
+          "declarationId": 14973,
+          "ongoing": true,
+          "declaredRole": "Vereador",
+          "declaredStartDate": "2025-10-24T20:49:00Z",
+          "declarationYear": 2026
+        },
         {
           "kind": "activity",
           "declarationId": 7433,
@@ -34,29 +93,12 @@
       ],
       "tier": "C",
       "exposure": null
-    },
-    {
-      "nif": "510342647",
-      "displayName": "ICNF",
-      "canonicalName": "Instituto da Conservação da Natureza e das Florestas, IP",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 7433,
-          "ongoing": true,
-          "declaredRole": "Diretor Regional da Conservação e Florestas do Algarve",
-          "declaredStartDate": "2025-02-17T21:46:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "B",
-      "exposure": null
     }
   ],
   "selfContracting": null,
   "totals": {
     "linkedCompanies": 2,
-    "companiesWithContracts": 0,
-    "totalExposureEUR": 0
+    "companiesWithContracts": 1,
+    "totalExposureEUR": 1494818.08
   }
 }

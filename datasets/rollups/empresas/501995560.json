@@ -1,0 +1,155 @@
+{
+  "schemaVersion": 1,
+  "nif": "501995560",
+  "canonicalName": "AGROENO",
+  "declaredNames": [
+    "Agroeno, Lda"
+  ],
+  "country": {
+    "name": "Portugal",
+    "code": "PRT"
+  },
+  "lifetime": {
+    "totalContracts": 3,
+    "supplierCount": 3,
+    "supplierTotalEUR": 7923.6,
+    "buyerCount": 0,
+    "buyerTotalEUR": 0
+  },
+  "politicians": [
+    {
+      "holderId": 12750,
+      "name": "Vasco Filipe Rodrigues Tomás",
+      "tier": "A",
+      "kinds": [
+        "activity",
+        "shareholding"
+      ],
+      "roles": [
+        "Assistente Administrativo"
+      ],
+      "ongoing": true,
+      "exposure": {
+        "contractCount": 3,
+        "totalValueEUR": 7923.6,
+        "ajusteDiretoCount": 3,
+        "ajusteDiretoValueEUR": 7923.6,
+        "distinctBuyers": 2,
+        "firstYear": 2012,
+        "lastYear": 2018,
+        "duringLinkCount": 3,
+        "duringLinkValueEUR": 7923.6
+      }
+    }
+  ],
+  "activity": {
+    "perYear": [
+      {
+        "year": 2012,
+        "supplier": {
+          "count": 1,
+          "valueEUR": 5723.6
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
+      },
+      {
+        "year": 2017,
+        "supplier": {
+          "count": 1,
+          "valueEUR": 1200
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
+      },
+      {
+        "year": 2018,
+        "supplier": {
+          "count": 1,
+          "valueEUR": 1000
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
+      }
+    ],
+    "byProcedureType": {
+      "Ajuste Direto Regime Geral": {
+        "count": 3,
+        "valueEUR": 7923.6
+      }
+    },
+    "supplierTop": [
+      {
+        "id": 1054501,
+        "date": "2012-05-08",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 5723.6,
+        "otherPartyNif": "505908093",
+        "otherPartyName": "SIMTEJO Saneamento Integrado dos Municípios do Tejo e Trancão, S.A.",
+        "object": "Serviços de controlo analítico para a monitorização da qualidade das lamas produzidas nas instalações da SimTejo-Meses de Abril e Maio de 20"
+      },
+      {
+        "id": 3291210,
+        "date": "2017-03-03",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 1200,
+        "otherPartyNif": "510345271",
+        "otherPartyName": "Instituto Nacional de Investigação Agrária e Veterinária, IP",
+        "object": "Análises de chumbo em vinho"
+      },
+      {
+        "id": 4969285,
+        "date": "2018-10-11",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 1000,
+        "otherPartyNif": "510345271",
+        "otherPartyName": "Instituto Nacional de Investigação Agrária e Veterinária, IP",
+        "object": "Análises de chumbo"
+      }
+    ],
+    "buyerTop": [],
+    "competitorTop": [],
+    "supplierNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "buyerNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "amendments": {
+      "amendedContractCount": 0,
+      "amendmentDeltaEUR": 0
+    },
+    "discounts": {
+      "withAnuncioCount": 0,
+      "meanDiscountPct": null
+    },
+    "distinctBuyers": 2,
+    "distinctSuppliers": 0,
+    "topBuyers": [
+      {
+        "nif": "505908093",
+        "name": "SIMTEJO Saneamento Integrado dos Municípios do Tejo e Trancão, S.A.",
+        "count": 1,
+        "valueEUR": 5723.6
+      },
+      {
+        "nif": "510345271",
+        "name": "Instituto Nacional de Investigação Agrária e Veterinária, IP",
+        "count": 2,
+        "valueEUR": 2200
+      }
+    ],
+    "topSuppliers": []
+  }
+}

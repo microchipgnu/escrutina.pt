@@ -2,9 +2,33 @@
   "schemaVersion": 1,
   "holderId": 5880,
   "name": "Francisco Sérgio Covelinhas Lopes",
-  "nif": "211173690",
+  "nif": null,
   "oppositionKeys": [],
   "declarations": [
+    {
+      "declarationId": 14788,
+      "natureType": 2,
+      "natureTypeLabel": "Substituição",
+      "year": 2026,
+      "startDate": "2024-03-26T15:34:00.000Z",
+      "endDate": "2028-03-26T00:00:00.000Z",
+      "entity": "Assembleia da República",
+      "board": "Assembleia da República",
+      "role": "Deputado",
+      "deliveryDate": "2026-09-10T22:46:10.127Z"
+    },
+    {
+      "declarationId": 14490,
+      "natureType": 2,
+      "natureTypeLabel": "Substituição",
+      "year": 2026,
+      "startDate": "2024-03-26T15:34:00.000Z",
+      "endDate": "2028-03-26T00:00:00.000Z",
+      "entity": "Assembleia da República",
+      "board": "Assembleia da República",
+      "role": "Deputado",
+      "deliveryDate": "2026-08-01T13:46:37.590Z"
+    },
     {
       "declarationId": 13243,
       "natureType": 16,
@@ -54,8 +78,408 @@
       "deliveryDate": "2024-05-26T19:11:37.130Z"
     }
   ],
-  "mostRecentDeclarationId": 13243,
+  "mostRecentDeclarationId": 14788,
   "content": [
+    {
+      "declarationId": 14788,
+      "fields": [
+        {
+          "uuid": "b8de313d-cc0d-445d-b211-368794d7a2df",
+          "label": "Exercício de funções em regime de exclusividade",
+          "type": "RadioBtn",
+          "value": "1"
+        },
+        {
+          "uuid": "54854c64-5845-40bb-a536-8c03da55420a",
+          "label": "Sexo",
+          "type": "RadioBtn",
+          "value": "M"
+        },
+        {
+          "uuid": "a5bf96eb-8af0-4c05-bb76-a15f57f8490d",
+          "label": "Naturalidade",
+          "type": "Text",
+          "value": "Portuguesa"
+        },
+        {
+          "uuid": "25fa81a1-70d2-4fca-8292-4717ba2e8cdb",
+          "label": "Data nascimento",
+          "type": "DatePicker",
+          "value": "1974-04-09T00:00:00"
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826211",
+          "label": "Estado Civil",
+          "type": "Multiselect",
+          "value": 5
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826213",
+          "label": "Nome do cônjuge ou unido/a de facto",
+          "type": "Text",
+          "value": "Ana Sofia Ferreira Leal"
+        },
+        {
+          "uuid": "2b75bfd8-392e-49d7-866f-1353a5e765c3",
+          "label": "Concelho",
+          "type": "Text",
+          "value": "Matosinhos"
+        }
+      ],
+      "lists": [
+        {
+          "templateUuid": "70fdd906-58d5-4682-967d-90ae90805436",
+          "rowIndex": 0,
+          "cells": {
+            "col4": 0.05,
+            "col17": null
+          }
+        },
+        {
+          "templateUuid": "70fdd906-58d5-4682-967d-90ae90805436",
+          "rowIndex": 1,
+          "cells": {
+            "col4": 0.5,
+            "col17": null
+          }
+        },
+        {
+          "templateUuid": "70fdd906-58d5-4682-967d-90ae90805436",
+          "rowIndex": 2,
+          "cells": {
+            "col4": 0.5,
+            "col17": null
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 0,
+          "cells": {
+            "col1": "Gerente",
+            "col2": "Portugal Agora 360, Lda.",
+            "col3": "Mediação Imobiliária",
+            "col4": "Porto",
+            "col5": "0",
+            "col6": "2020-07-22T15:31:00Z",
+            "col7": null,
+            "col8": "false",
+            "col9": "514462892"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 1,
+          "cells": {
+            "col1": "Diretor Financeiro",
+            "col2": "Th1nk Mate, Lda.",
+            "col3": "Consultoria em Turismo",
+            "col4": "Porto",
+            "col5": "1",
+            "col6": "2022-08-26T15:58:00Z",
+            "col7": "2026-07-31T12:45:00Z",
+            "col8": "false",
+            "col9": "515742392"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 2,
+          "cells": {
+            "col1": "Deputado na Assembleia Municipal de Matosinhos",
+            "col2": "Câmara Municipal de Matosinhos",
+            "col3": "Autarquia Local",
+            "col4": "Matosinhos",
+            "col5": "0",
+            "col6": "2025-10-15T23:00:00Z",
+            "col7": null,
+            "col8": "false",
+            "col9": "501305912"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 3,
+          "cells": {
+            "col1": "Membro da Assembleia de Freguesia",
+            "col2": "União de Freguesias de São Mamede Infesta e Senhora da Hora",
+            "col3": "Autarquia Local",
+            "col4": "Senhora da Hora, Matosinhos",
+            "col5": "0",
+            "col6": "2017-09-30T23:00:00Z",
+            "col7": "2021-09-26T16:18:00Z",
+            "col8": "false",
+            "col9": "510839843"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 4,
+          "cells": {
+            "col1": "Empresário em Nome Individual",
+            "col2": "Empresário em Nome Individual",
+            "col3": "Consultoria em Marketing, Comunicação e Eventos",
+            "col4": "Matosinhos",
+            "col5": "0",
+            "col6": "2013-11-13T00:00:00Z",
+            "col7": null,
+            "col8": null,
+            "col9": "211173690"
+          }
+        },
+        {
+          "templateUuid": "62fb0107-a68d-4ba2-822b-bc8adc54369b",
+          "rowIndex": 0,
+          "cells": {
+            "col1": "Senhas de Presença",
+            "col2": "Município de Matosinhos",
+            "col3": "Autarquia Local - Administração Pública Local",
+            "col4": "Senhas de presença de participação em Assembleias Municipais",
+            "col5": "2025-10-25T16:58:00Z",
+            "col6": "501305912",
+            "col7": null,
+            "col8": 0,
+            "col9": null
+          }
+        },
+        {
+          "templateUuid": "9b58c917-b14c-4eed-9b3c-40c3d99d45da",
+          "rowIndex": 0,
+          "cells": {
+            "col1": "Perfect Reference Consultoria Marketing e Eventos Lda",
+            "col2": "Consultoria e Eventos",
+            "col3": "Rua Almirante Leote do Rego, 308, R/C Esq 4250-259 Porto",
+            "col4": 50000,
+            "col5": 0.5,
+            "col6": 2,
+            "col7": "513862706"
+          }
+        },
+        {
+          "templateUuid": "9b58c917-b14c-4eed-9b3c-40c3d99d45da",
+          "rowIndex": 1,
+          "cells": {
+            "col1": "Portugal Agora 360, Lda.",
+            "col2": "Mediação Imobiliária",
+            "col3": "Rua do Covelo, 223, 2D - 4200-239 Porto",
+            "col4": 50000,
+            "col5": 0.5,
+            "col6": 2,
+            "col7": "514462892"
+          }
+        },
+        {
+          "templateUuid": "9b58c917-b14c-4eed-9b3c-40c3d99d45da",
+          "rowIndex": 2,
+          "cells": {
+            "col1": "Th1nk Mate, Lda.",
+            "col2": "Consultoria e Turismo",
+            "col3": "Rua do Covelo, 223, 2D - 4200-239 Porto",
+            "col4": 15000,
+            "col5": 0.05,
+            "col6": 2,
+            "col7": "515742392",
+            "col8": 1
+          }
+        },
+        {
+          "templateUuid": "fd85f91f-2803-41bc-b315-ede3a4a66d4e",
+          "rowIndex": 0,
+          "cells": {
+            "col1": 6,
+            "col2": "2024-03-24T00:00:00Z",
+            "col3": null,
+            "col4": "Não existe qualquer atividade como Empresário em Nome Individual, desde 2019, e manter-se-à assim.",
+            "col5": "Outra situação",
+            "col6": "false"
+          }
+        }
+      ],
+      "hiddenByReason": {
+        "0": 260,
+        "1": 98,
+        "4": 16,
+        "5": 3
+      }
+    },
+    {
+      "declarationId": 14490,
+      "fields": [
+        {
+          "uuid": "b8de313d-cc0d-445d-b211-368794d7a2df",
+          "label": "Exercício de funções em regime de exclusividade",
+          "type": "RadioBtn",
+          "value": "1"
+        },
+        {
+          "uuid": "54854c64-5845-40bb-a536-8c03da55420a",
+          "label": "Sexo",
+          "type": "RadioBtn",
+          "value": "M"
+        },
+        {
+          "uuid": "a5bf96eb-8af0-4c05-bb76-a15f57f8490d",
+          "label": "Naturalidade",
+          "type": "Text",
+          "value": "Portuguesa"
+        },
+        {
+          "uuid": "25fa81a1-70d2-4fca-8292-4717ba2e8cdb",
+          "label": "Data nascimento",
+          "type": "DatePicker",
+          "value": "1974-04-09T00:00:00"
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826211",
+          "label": "Estado Civil",
+          "type": "Multiselect",
+          "value": 5
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826213",
+          "label": "Nome do cônjuge ou unido/a de facto",
+          "type": "Text",
+          "value": "Ana Sofia Ferreira Leal"
+        },
+        {
+          "uuid": "2b75bfd8-392e-49d7-866f-1353a5e765c3",
+          "label": "Concelho",
+          "type": "Text",
+          "value": "Matosinhos"
+        }
+      ],
+      "lists": [
+        {
+          "templateUuid": "70fdd906-58d5-4682-967d-90ae90805436",
+          "rowIndex": 0,
+          "cells": {
+            "col4": 0.05,
+            "col17": null
+          }
+        },
+        {
+          "templateUuid": "70fdd906-58d5-4682-967d-90ae90805436",
+          "rowIndex": 1,
+          "cells": {
+            "col4": 0.5,
+            "col17": null
+          }
+        },
+        {
+          "templateUuid": "70fdd906-58d5-4682-967d-90ae90805436",
+          "rowIndex": 2,
+          "cells": {
+            "col4": 0.5,
+            "col17": null
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 0,
+          "cells": {
+            "col1": "Gerente",
+            "col2": "Portugal Agora 360, Lda.",
+            "col3": "Mediação Imobiliária",
+            "col4": "Porto",
+            "col5": "0",
+            "col6": "2020-07-22T15:31:00Z",
+            "col7": null,
+            "col8": "false",
+            "col9": "514462892"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 1,
+          "cells": {
+            "col1": "Diretor Financeiro",
+            "col2": "Th1nk Mate, Lda.",
+            "col3": "Consultoria em Turismo",
+            "col4": "Porto",
+            "col5": "1",
+            "col6": "2022-08-26T15:58:00Z",
+            "col7": "2026-07-31T12:45:00Z",
+            "col8": "false",
+            "col9": "515742392"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 2,
+          "cells": {
+            "col1": "Deputado na Assembleia Municipal de Matosinhos",
+            "col2": "Câmara Municipal de Matosinhos",
+            "col3": "Autarquia Local",
+            "col4": "Matosinhos",
+            "col5": "1",
+            "col6": "2021-10-16T16:09:00Z",
+            "col7": null,
+            "col8": "false",
+            "col9": "501305912"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 3,
+          "cells": {
+            "col1": "Membro da Assembleia de Freguesia",
+            "col2": "União de Freguesias de São Mamede Infesta e Senhora da Hora",
+            "col3": "Autarquia Local",
+            "col4": "Senhora da Hora, Matosinhos",
+            "col5": "1",
+            "col6": "2017-09-30T23:00:00Z",
+            "col7": "2021-09-26T16:18:00Z",
+            "col8": "false",
+            "col9": "510839843"
+          }
+        },
+        {
+          "templateUuid": "9b58c917-b14c-4eed-9b3c-40c3d99d45da",
+          "rowIndex": 0,
+          "cells": {
+            "col1": "Perfect Reference Consultoria Marketing e Eventos Lda",
+            "col2": "Consultoria e Eventos",
+            "col3": "Rua Almirante Leote do Rego, 308, R/C Esq 4250-259 Porto",
+            "col4": 50000,
+            "col5": 0.5,
+            "col6": 2,
+            "col7": "513862706"
+          }
+        },
+        {
+          "templateUuid": "9b58c917-b14c-4eed-9b3c-40c3d99d45da",
+          "rowIndex": 1,
+          "cells": {
+            "col1": "Portugal Agora 360, Lda.",
+            "col2": "Mediação Imobiliária",
+            "col3": "Rua do Covelo, 223, 2D - 4200-239 Porto",
+            "col4": 50000,
+            "col5": 0.5,
+            "col6": 2,
+            "col7": "514462892"
+          }
+        },
+        {
+          "templateUuid": "9b58c917-b14c-4eed-9b3c-40c3d99d45da",
+          "rowIndex": 2,
+          "cells": {
+            "col1": "Th1nk Mate, Lda.",
+            "col2": "Consultoria e Turismo",
+            "col3": "Rua do Covelo, 223, 2D - 4200-239 Porto",
+            "col4": 15000,
+            "col5": 0.05,
+            "col6": 2,
+            "col7": "515742392",
+            "col8": 1
+          }
+        }
+      ],
+      "hiddenByReason": {
+        "0": 260,
+        "1": 98,
+        "4": 16,
+        "5": 3
+      }
+    },
     {
       "declarationId": 13243,
       "fields": [
@@ -768,7 +1192,7 @@
   "provenance": {
     "sourceId": "entidade_transparencia",
     "sourceUrl": "https://entidadetransparencia.pt/titularidades/holder-5880/declaracoes",
-    "fetchedAt": "2026-04-22T16:13:37.373Z",
+    "fetchedAt": "2026-12-16T15:55:00.286Z",
     "extractorVersion": "ept-declarations@0.2.0"
   }
 }

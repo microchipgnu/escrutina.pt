@@ -1,20 +1,20 @@
 {
   "schemaVersion": 1,
   "nif": "502618418",
-  "canonicalName": "Faculdade de Ciências da Universidade de Lisboa",
+  "canonicalName": "Faculdade de Ciências (FCULisboa)",
   "declaredNames": [
     "Faculdade de Ciências da Universidade de Lisboa"
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 1024,
-    "supplierCount": 26,
-    "supplierTotalEUR": 1018954.07,
-    "buyerCount": 998,
-    "buyerTotalEUR": 49399308.51
+    "totalContracts": 1080,
+    "supplierCount": 29,
+    "supplierTotalEUR": 1222154.07,
+    "buyerCount": 1051,
+    "buyerTotalEUR": 52042442.54
   },
   "politicians": [
     {
@@ -29,15 +29,15 @@
       ],
       "ongoing": true,
       "exposure": {
-        "contractCount": 16,
-        "totalValueEUR": 765788.96,
-        "ajusteDiretoCount": 11,
-        "ajusteDiretoValueEUR": 306108.96,
-        "distinctBuyers": 13,
+        "contractCount": 19,
+        "totalValueEUR": 968988.96,
+        "ajusteDiretoCount": 12,
+        "ajusteDiretoValueEUR": 325308.96,
+        "distinctBuyers": 15,
         "firstYear": 2015,
-        "lastYear": 2025,
-        "duringLinkCount": 3,
-        "duringLinkValueEUR": 93000
+        "lastYear": 2026,
+        "duringLinkCount": 6,
+        "duringLinkValueEUR": 296200
       }
     }
   ],
@@ -74,8 +74,8 @@
           "valueEUR": 0
         },
         "buyer": {
-          "count": 81,
-          "valueEUR": 1291231.13
+          "count": 79,
+          "valueEUR": 1229231.13
         },
         "competitorCount": 0
       },
@@ -194,8 +194,8 @@
           "valueEUR": 31000
         },
         "buyer": {
-          "count": 37,
-          "valueEUR": 3835926.81
+          "count": 38,
+          "valueEUR": 3892789.77
         },
         "competitorCount": 0
       },
@@ -206,36 +206,40 @@
           "valueEUR": 80000
         },
         "buyer": {
-          "count": 79,
-          "valueEUR": 7843457.79
+          "count": 72,
+          "valueEUR": 7641193.57
         },
         "competitorCount": 1
       },
       {
         "year": 2026,
         "supplier": {
-          "count": 0,
-          "valueEUR": 0
+          "count": 3,
+          "valueEUR": 203200
         },
         "buyer": {
-          "count": 40,
-          "valueEUR": 2542637.2
+          "count": 71,
+          "valueEUR": 4034707.48
         },
         "competitorCount": 0
       }
     ],
     "byProcedureType": {
-      "Ajuste Direto Regime Geral": {
-        "count": 11,
-        "valueEUR": 306108.96
-      },
       "Consulta Prévia": {
-        "count": 4,
-        "valueEUR": 293150
+        "count": 5,
+        "valueEUR": 337150
+      },
+      "Ajuste Direto Regime Geral": {
+        "count": 12,
+        "valueEUR": 325308.96
       },
       "Contratação excluída II": {
         "count": 1,
         "valueEUR": 166530
+      },
+      "Concurso público": {
+        "count": 1,
+        "valueEUR": 140000
       }
     },
     "supplierTop": [
@@ -244,8 +248,9 @@
         "date": "2023-08-11",
         "procedureType": "Consulta Prévia",
         "valueEUR": 188150,
+        "valueAmendedEUR": 90450,
         "otherPartyNif": "600056120",
-        "otherPartyName": "Gabinete Nacional de Segurança (GNS)",
+        "otherPartyName": "Gabinete Nacional de Segurança",
         "object": "C-Academy - Aquisição de conteúdos científico-pedagógicos e aquisição de serviços de formação conexos"
       },
       {
@@ -255,8 +260,18 @@
         "valueEUR": 166530,
         "valueAmendedEUR": 166530,
         "otherPartyNif": "510306624",
-        "otherPartyName": "Agência Portuguesa do Ambiente, I. P.",
+        "otherPartyName": "Agência Portuguesa do Ambiente, IP",
         "object": "Aquisição de serviços para monitorização dos ecossistemas terrestres"
+      },
+      {
+        "id": 15614816,
+        "date": "2026-09-11",
+        "procedureType": "Concurso público",
+        "valueEUR": 140000,
+        "discountPct": 0.0667,
+        "otherPartyNif": "505309939",
+        "otherPartyName": "Município de Portimão",
+        "object": "ESTUDO GEOARQUEOLÓGICO COM RECOLHA INTEGRAL DE SEDIMENTOS E ANÁLISE PALEOAMBIENTAL NO RIO ARADE"
       },
       {
         "id": 1890564,
@@ -264,7 +279,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 72800,
         "otherPartyNif": "510306624",
-        "otherPartyName": "Agência Portuguesa do Ambiente, I. P.",
+        "otherPartyName": "Agência Portuguesa do Ambiente, IP",
         "object": "Aquisição de serviços para desenvolvimento e implementação de Metodologias para avaliação da evolução da qualidade das massas de água subter"
       },
       {
@@ -273,7 +288,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 70000,
         "otherPartyNif": "503024260",
-        "otherPartyName": "ANI - Agência Nacional de Inovação, S. A.",
+        "otherPartyName": "Agência para a Investigação e Inovação - AI², EPE",
         "object": "\"Aquisição de serviços de Consultoria técnica especializada a realizar no âmbito do Tema Segurança / Defesa do Programa-Quadro de Investigaç"
       },
       {
@@ -282,7 +297,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 62800,
         "otherPartyNif": "510265600",
-        "otherPartyName": "Instituto Português do Mar e da Atmosfera, I. P.",
+        "otherPartyName": "Instituto Português do Mar e da Atmosfera, IP",
         "object": "Aquisição de serviços para instrução de levantamentos sanitários no âmbito do Sistema Nacional de Monitorização de Bivalves"
       },
       {
@@ -295,12 +310,21 @@
         "object": "Aquisição de serviços de atualização de cartografia de uso e ocupação do solo e de novos edifícios com recurso a inteligência artificial"
       },
       {
+        "id": 15860540,
+        "date": "2026-10-27",
+        "procedureType": "Consulta Prévia",
+        "valueEUR": 44000,
+        "otherPartyNif": "508136644",
+        "otherPartyName": "Instituto de Financiamento da Agricultura e Pescas, IP",
+        "object": "Aquisição de serviços especializados de Investigação e Desenvolvimento (I&D) destinados à conceção, desenvolvimento, implementação, validaçã"
+      },
+      {
         "id": 11727229,
         "date": "2025-08-06",
         "procedureType": "Consulta Prévia",
         "valueEUR": 30000,
         "otherPartyNif": "503681490",
-        "otherPartyName": "Entidade Reguladora dos Serviços Energético (ERSE)",
+        "otherPartyName": "Entidade Reguladora dos Serviços Energéticos",
         "object": "Aquisição de serviços para a criação de indicadores que permitam monetizar impactos ambientais, sociais e económicos para a determinação do "
       },
       {
@@ -309,7 +333,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 25000,
         "otherPartyNif": "508184509",
-        "otherPartyName": "Agência para a Modernização Administrativa, I. P.",
+        "otherPartyName": "ARTE - Agência para a Reforma Tecnológica do Estado",
         "object": "Serviços de desenho e implementação do Sistema de Certificação de Auditores para atribuição do Selo de Usabilidade e Acessibilidade"
       },
       {
@@ -322,12 +346,21 @@
         "object": "Levantamento e divulgação da diversidade de insetos, líquenes e briófitos no Município de Lisboa."
       },
       {
+        "id": 15474888,
+        "date": "2026-06-22",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 19200,
+        "otherPartyNif": "506802698",
+        "otherPartyName": "Município de Óbidos",
+        "object": "Aquisição de Serviços para a Direção Técnica da Exploração da Concessão de Água Mineral Natural - Termas das Gaeiras"
+      },
+      {
         "id": 6461269,
         "date": "2020-03-31",
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 18063.5,
         "otherPartyNif": "600084906",
-        "otherPartyName": "Direção -Geral de Estatisticas da Educação e Ciência",
+        "otherPartyName": "Direção-Geral de Estatísticas da Educação e Ciência",
         "object": "Aquisição de serviços de desenvolvimento de um modelo de “Antecipação de necessidades de docentes”"
       },
       {
@@ -364,7 +397,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 7990,
         "otherPartyNif": "510265600",
-        "otherPartyName": "Instituto Português do Mar e da Atmosfera, I. P.",
+        "otherPartyName": "Instituto Português do Mar e da Atmosfera, IP",
         "object": "Aquisição de serviços de Análise se Isótopos estáveis (C e N) para estudo cadeia trófica pelágica"
       },
       {
@@ -373,7 +406,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 5920.25,
         "otherPartyNif": "600015955",
-        "otherPartyName": "Serviço Estrangeiros e Fronteiras",
+        "otherPartyName": "Agência para a Integração, Migrações e Asilo, IP",
         "object": "Aluguer de salas para a realização de provas de conhecimentos gerais no âmbito do concurso externo para admissão de estagiários para provime"
       },
       {
@@ -382,7 +415,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 5555.21,
         "otherPartyNif": "510265600",
-        "otherPartyName": "Instituto Português do Mar e da Atmosfera, I. P.",
+        "otherPartyName": "Instituto Português do Mar e da Atmosfera, IP",
         "object": "Aquisição de Serviços de apoio a trabalhos científicos"
       }
     ],
@@ -467,6 +500,7 @@
         "date": "2025-02-13",
         "procedureType": "Ao abrigo de acordo-quadro (art.º 259.º)",
         "valueEUR": 1182052.24,
+        "valueAmendedEUR": 1290795.94,
         "otherPartyNif": "508170710",
         "otherPartyName": "PSG - Segurança Privada SA",
         "object": "Aquisição, por lotes, de serviços de Vigilância e Segurança Humana para a Universidade de Lisboa"
@@ -537,6 +571,16 @@
         "otherPartyNif": "980079659",
         "otherPartyName": "INETUM ESPAÑA, S.A. - SUCURSAL EM PORTUGAL",
         "object": "Licenciamento do software Microsoft para as plataformas de servidor e estação de trabalho do pessoal Docente e de Serviços da Universidade d"
+      },
+      {
+        "id": 15999695,
+        "date": "2026-10-13",
+        "procedureType": "Concurso público",
+        "valueEUR": 370760,
+        "discountPct": 0.0047,
+        "otherPartyNif": "501802401",
+        "otherPartyName": "J. Loureiro & Filhos Lda",
+        "object": "Empreitada de requalificação das coberturas dos edifícios C5, IBEB e TECLABS"
       },
       {
         "id": 11320368,
@@ -676,11 +720,27 @@
         "object": "Concessão da exploração do Lounge Ciências ULisboa destinado à comercialização de bens alimentares e similares e oferta de áreas de lazer as"
       },
       {
+        "id": 15657280,
+        "date": "2026-09-22",
+        "procedureType": "Contratação excluída II",
+        "valueEUR": 160200,
+        "otherPartyNif": "519161165",
+        "otherPartyName": "Eden Meadow Serviços Médicos, Lda.",
+        "object": "Aquisição de serviços de medicina do trabalho"
+      },
+      {
         "id": 15213232,
         "date": "2026-04-16",
         "procedureType": "Contratação excluída II",
         "valueEUR": 158770,
         "object": "OptoDAS C -01 interrogator (Fibre-optic DAS interrogator)"
+      },
+      {
+        "id": 15840802,
+        "date": "2026-08-14",
+        "procedureType": "Contratação excluída II",
+        "valueEUR": 158444.38,
+        "object": "A aquisição da plataforma TraitFinder, desenvolvida pela empresa Phenospex, representa um investimento estratégico na modernização da infrae"
       },
       {
         "id": 15001082,
@@ -700,6 +760,13 @@
         "otherPartyNif": "508622069",
         "otherPartyName": "Openline Facility Services, S.A.",
         "object": "Aquisição de serviços de manutenção preventiva e assistência técnica a sistemas de AVAC"
+      },
+      {
+        "id": 15838003,
+        "date": "2026-08-14",
+        "procedureType": "Contratação excluída II",
+        "valueEUR": 143811,
+        "object": "A aquisição da plataforma PlantExplorerPro+, desenvolvida pela empresa Phenovation, representa um investimento estratégico na modernização d"
       },
       {
         "id": 784436,
@@ -744,6 +811,7 @@
         "date": "2025-11-24",
         "procedureType": "Concurso público",
         "valueEUR": 133329.74,
+        "valueAmendedEUR": 133329.74,
         "discountPct": 0.4557,
         "otherPartyNif": "502022469",
         "otherPartyName": "OMEP- OBRAS, MEDIÇÕES E PROJECTOS, LDA",
@@ -817,46 +885,6 @@
         "otherPartyNif": "509766749",
         "otherPartyName": "TECNIPRISMA Engenharia, Lda",
         "object": "Empreitada de substituição de puxadores de portas nas instalações dos edifícios C3, C4 e C5 do Campus da Faculdade de Ciências da Universida"
-      },
-      {
-        "id": 8553645,
-        "date": "2021-12-13",
-        "procedureType": "Concurso público",
-        "valueEUR": 120778,
-        "valueAmendedEUR": 120778,
-        "discountPct": 0.1535,
-        "otherPartyNif": "502117249",
-        "otherPartyName": "Infordelta - Equipamentos e Soluções Informáticas, Lda.",
-        "object": "Aquisição de equipamento informático"
-      },
-      {
-        "id": 10955480,
-        "date": "2024-09-24",
-        "procedureType": "Consulta Prévia",
-        "valueEUR": 118988,
-        "otherPartyNif": "501445226",
-        "otherPartyName": "TK Elevadores Portugal, Unipessoal Lda",
-        "object": "Empreitada de beneficiação de elevadores em diversos edifícios da Faculdade de Ciências da Universidade de Lisboa"
-      },
-      {
-        "id": 11740679,
-        "date": "2025-09-23",
-        "procedureType": "Concurso público",
-        "valueEUR": 118715,
-        "discountPct": 0.4994,
-        "otherPartyNif": "501333401",
-        "otherPartyName": "BASE2, LDA",
-        "object": "Aquisição de equipamento e material informático"
-      },
-      {
-        "id": 11740679,
-        "date": "2025-09-23",
-        "procedureType": "Concurso público",
-        "valueEUR": 118715,
-        "discountPct": 0.4994,
-        "otherPartyNif": "501333401",
-        "otherPartyName": "BASE2, LDA",
-        "object": "Aquisição de equipamento e material informático"
       }
     ],
     "competitorTop": [
@@ -866,7 +894,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 381450,
         "otherPartyNif": "600056120",
-        "otherPartyName": "Gabinete Nacional de Segurança (GNS)",
+        "otherPartyName": "Gabinete Nacional de Segurança",
         "object": "C-Academy - Aquisição de conteúdos científico-pedagógicos e aquisição de serviços de formação conexos"
       },
       {
@@ -875,7 +903,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 236350,
         "otherPartyNif": "600056120",
-        "otherPartyName": "Gabinete Nacional de Segurança (GNS)",
+        "otherPartyName": "Gabinete Nacional de Segurança",
         "object": "C-Academy - Aquisição de conteúdos científico-pedagógicos e aquisição de serviços de formação conexos"
       },
       {
@@ -884,7 +912,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 225450,
         "otherPartyNif": "600056120",
-        "otherPartyName": "Gabinete Nacional de Segurança (GNS)",
+        "otherPartyName": "Gabinete Nacional de Segurança",
         "object": "C-Academy - Aquisição de conteúdos científico-pedagógicos e aquisição de serviços de formação conexos"
       },
       {
@@ -893,7 +921,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 220100,
         "otherPartyNif": "600056120",
-        "otherPartyName": "Gabinete Nacional de Segurança (GNS)",
+        "otherPartyName": "Gabinete Nacional de Segurança",
         "object": "C-Academy - Aquisição de conteúdos científico-pedagógicos e aquisição de serviços de formação conexos"
       },
       {
@@ -902,7 +930,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 212600,
         "otherPartyNif": "600056120",
-        "otherPartyName": "Gabinete Nacional de Segurança (GNS)",
+        "otherPartyName": "Gabinete Nacional de Segurança",
         "object": "C-Academy - Aquisição de conteúdos científico-pedagógicos e aquisição de serviços de formação conexos"
       },
       {
@@ -911,7 +939,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 209600,
         "otherPartyNif": "600056120",
-        "otherPartyName": "Gabinete Nacional de Segurança (GNS)",
+        "otherPartyName": "Gabinete Nacional de Segurança",
         "object": "C-Academy - Aquisição de conteúdos científico-pedagógicos e aquisição de serviços de formação conexos"
       },
       {
@@ -920,7 +948,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 202650,
         "otherPartyNif": "600056120",
-        "otherPartyName": "Gabinete Nacional de Segurança (GNS)",
+        "otherPartyName": "Gabinete Nacional de Segurança",
         "object": "C-Academy - Aquisição de conteúdos científico-pedagógicos e aquisição de serviços de formação conexos"
       },
       {
@@ -929,7 +957,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 194000,
         "otherPartyNif": "600056120",
-        "otherPartyName": "Gabinete Nacional de Segurança (GNS)",
+        "otherPartyName": "Gabinete Nacional de Segurança",
         "object": "C-Academy - Aquisição de conteúdos científico-pedagógicos e aquisição de serviços de formação conexos"
       },
       {
@@ -937,8 +965,9 @@
         "date": "2023-08-17",
         "procedureType": "Consulta Prévia",
         "valueEUR": 175650,
+        "valueAmendedEUR": 210950,
         "otherPartyNif": "600056120",
-        "otherPartyName": "Gabinete Nacional de Segurança (GNS)",
+        "otherPartyName": "Gabinete Nacional de Segurança",
         "object": "C-Academy - Aquisição de conteúdos científico-pedagógicos e aquisição de serviços de formação conexos"
       },
       {
@@ -947,7 +976,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 159400,
         "otherPartyNif": "600056120",
-        "otherPartyName": "Gabinete Nacional de Segurança (GNS)",
+        "otherPartyName": "Gabinete Nacional de Segurança",
         "object": "C-Academy - Aquisição de conteúdos científico-pedagógicos e aquisição de serviços de formação conexos"
       },
       {
@@ -955,8 +984,9 @@
         "date": "2023-08-16",
         "procedureType": "Consulta Prévia",
         "valueEUR": 154750,
+        "valueAmendedEUR": 135750,
         "otherPartyNif": "600056120",
-        "otherPartyName": "Gabinete Nacional de Segurança (GNS)",
+        "otherPartyName": "Gabinete Nacional de Segurança",
         "object": "C-Academy - Aquisição de conteúdos científico-pedagógicos e aquisição de serviços de formação conexos"
       },
       {
@@ -965,7 +995,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 154100,
         "otherPartyNif": "600056120",
-        "otherPartyName": "Gabinete Nacional de Segurança (GNS)",
+        "otherPartyName": "Gabinete Nacional de Segurança",
         "object": "C-Academy - Aquisição de conteúdos científico-pedagógicos e aquisição de serviços de formação conexos"
       },
       {
@@ -974,7 +1004,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 149850,
         "otherPartyNif": "600056120",
-        "otherPartyName": "Gabinete Nacional de Segurança (GNS)",
+        "otherPartyName": "Gabinete Nacional de Segurança",
         "object": "C-Academy - Aquisição de conteúdos científico-pedagógicos e aquisição de serviços de formação conexos"
       },
       {
@@ -983,7 +1013,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 129250,
         "otherPartyNif": "600056120",
-        "otherPartyName": "Gabinete Nacional de Segurança (GNS)",
+        "otherPartyName": "Gabinete Nacional de Segurança",
         "object": "C-Academy - Aquisição de conteúdos científico-pedagógicos e aquisição de serviços de formação conexos"
       },
       {
@@ -992,7 +1022,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 103400,
         "otherPartyNif": "600056120",
-        "otherPartyName": "Gabinete Nacional de Segurança (GNS)",
+        "otherPartyName": "Gabinete Nacional de Segurança",
         "object": "C-Academy - Aquisição de conteúdos científico-pedagógicos e aquisição de serviços de formação conexos"
       },
       {
@@ -1001,7 +1031,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 103400,
         "otherPartyNif": "600056120",
-        "otherPartyName": "Gabinete Nacional de Segurança (GNS)",
+        "otherPartyName": "Gabinete Nacional de Segurança",
         "object": "C-Academy - Aquisição de conteúdos científico-pedagógicos e aquisição de serviços de formação conexos"
       },
       {
@@ -1009,8 +1039,9 @@
         "date": "2023-08-09",
         "procedureType": "Consulta Prévia",
         "valueEUR": 103050,
+        "valueAmendedEUR": 15200,
         "otherPartyNif": "600056120",
-        "otherPartyName": "Gabinete Nacional de Segurança (GNS)",
+        "otherPartyName": "Gabinete Nacional de Segurança",
         "object": "C-Academy - Aquisição de conteúdos científico-pedagógicos e aquisição de serviços de formação conexos"
       },
       {
@@ -1019,7 +1050,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 90000,
         "otherPartyNif": "600056120",
-        "otherPartyName": "Gabinete Nacional de Segurança (GNS)",
+        "otherPartyName": "Gabinete Nacional de Segurança",
         "object": "C-Academy - Aquisição de conteúdos científico-pedagógicos e aquisição de serviços de formação conexos"
       },
       {
@@ -1028,7 +1059,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 63000,
         "otherPartyNif": "600056120",
-        "otherPartyName": "Gabinete Nacional de Segurança (GNS)",
+        "otherPartyName": "Gabinete Nacional de Segurança",
         "object": "C-Academy - Aquisição de conteúdos científico-pedagógicos e aquisição de serviços de formação conexos"
       },
       {
@@ -1046,7 +1077,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 30400,
         "otherPartyNif": "600056120",
-        "otherPartyName": "Gabinete Nacional de Segurança (GNS)",
+        "otherPartyName": "Gabinete Nacional de Segurança",
         "object": "C-Academy - Aquisição de conteúdos científico-pedagógicos e aquisição de serviços de formação conexos"
       },
       {
@@ -1064,41 +1095,56 @@
       "valueEUR": 0
     },
     "buyerNotShown": {
-      "count": 915,
-      "valueEUR": 15625174.84
+      "count": 938,
+      "valueEUR": 16553824.48
     },
     "amendments": {
-      "amendedContractCount": 2,
-      "amendmentDeltaEUR": 0
+      "amendedContractCount": 3,
+      "amendmentDeltaEUR": -97700
     },
     "discounts": {
-      "withAnuncioCount": 0,
-      "meanDiscountPct": null
+      "withAnuncioCount": 1,
+      "meanDiscountPct": 0.0667,
+      "histogram": [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ]
     },
-    "distinctBuyers": 13,
-    "distinctSuppliers": 356,
+    "distinctBuyers": 15,
+    "distinctSuppliers": 367,
     "topBuyers": [
       {
         "nif": "510306624",
-        "name": "Agência Portuguesa do Ambiente, I. P.",
+        "name": "Agência Portuguesa do Ambiente, IP",
         "count": 2,
         "valueEUR": 239330
       },
       {
         "nif": "600056120",
-        "name": "Gabinete Nacional de Segurança (GNS)",
+        "name": "Gabinete Nacional de Segurança",
         "count": 1,
         "valueEUR": 188150
       },
       {
+        "nif": "505309939",
+        "name": "Município de Portimão",
+        "count": 1,
+        "valueEUR": 140000
+      },
+      {
         "nif": "510265600",
-        "name": "Instituto Português do Mar e da Atmosfera, I. P.",
+        "name": "Instituto Português do Mar e da Atmosfera, IP",
         "count": 3,
         "valueEUR": 76345.21
       },
       {
         "nif": "503024260",
-        "name": "ANI - Agência Nacional de Inovação, S. A.",
+        "name": "Agência para a Investigação e Inovação - AI², EPE",
         "count": 1,
         "valueEUR": 70000
       },
@@ -1109,34 +1155,28 @@
         "valueEUR": 50000
       },
       {
+        "nif": "508136644",
+        "name": "Instituto de Financiamento da Agricultura e Pescas, IP",
+        "count": 1,
+        "valueEUR": 44000
+      },
+      {
+        "nif": "506802698",
+        "name": "Município de Óbidos",
+        "count": 2,
+        "valueEUR": 37200
+      },
+      {
         "nif": "503681490",
-        "name": "Entidade Reguladora dos Serviços Energético (ERSE)",
+        "name": "Entidade Reguladora dos Serviços Energéticos",
         "count": 1,
         "valueEUR": 30000
       },
       {
         "nif": "508184509",
-        "name": "Agência para a Modernização Administrativa, I. P.",
+        "name": "ARTE - Agência para a Reforma Tecnológica do Estado",
         "count": 1,
         "valueEUR": 25000
-      },
-      {
-        "nif": "500051070",
-        "name": "Município de Lisboa",
-        "count": 1,
-        "valueEUR": 19800
-      },
-      {
-        "nif": "600084906",
-        "name": "Direção -Geral de Estatisticas da Educação e Ciência",
-        "count": 1,
-        "valueEUR": 18063.5
-      },
-      {
-        "nif": "506802698",
-        "name": "Município de Óbidos",
-        "count": 1,
-        "valueEUR": 18000
       }
     ],
     "topSuppliers": [
@@ -1183,6 +1223,12 @@
         "valueEUR": 1484385.83
       },
       {
+        "nif": "501802401",
+        "name": "J.Loureiro & Filhos, Lda",
+        "count": 18,
+        "valueEUR": 1084165.33
+      },
+      {
         "nif": "507857542",
         "name": "Goldenergy - Comercializadora de Energia SA",
         "count": 4,
@@ -1193,12 +1239,6 @@
         "name": "Divultec - Serviços de Informática, Lda",
         "count": 22,
         "valueEUR": 862699.51
-      },
-      {
-        "nif": "980079659",
-        "name": "Inetum España, S.A. - Sucursal em Portugal",
-        "count": 8,
-        "valueEUR": 799495.27
       }
     ]
   }

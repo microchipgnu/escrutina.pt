@@ -69,6 +69,41 @@
       }
     },
     {
+      "nif": "500075140",
+      "displayName": "Cooperativa Agrícola do Bombarral, CRL",
+      "canonicalName": "COOPERATIVA AGRICOLA BOMBARRAL",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 11671,
+          "ongoing": false,
+          "declaredRole": "Operador de empilhador",
+          "declaredStartDate": "2025-08-17T23:00:00Z",
+          "declaredEndDate": "2025-09-03T23:00:00Z",
+          "declarationYear": 2026
+        }
+      ],
+      "tier": "C",
+      "exposure": {
+        "contractCount": 1,
+        "totalValueEUR": 11600,
+        "ajusteDiretoCount": 1,
+        "ajusteDiretoValueEUR": 11600,
+        "distinctBuyers": 1,
+        "firstYear": 2026,
+        "lastYear": 2026,
+        "duringLinkCount": 0,
+        "duringLinkValueEUR": 0,
+        "byYear": [
+          [
+            2026,
+            1,
+            11600
+          ]
+        ]
+      }
+    },
+    {
       "nif": "118406388",
       "displayName": "JR - José Francisco Pereira Ribeiro",
       "links": [
@@ -83,29 +118,12 @@
       ],
       "tier": "C",
       "exposure": null
-    },
-    {
-      "nif": "500075140",
-      "displayName": "Cooperativa Agrícola do Bombarral, CRL",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 11671,
-          "ongoing": false,
-          "declaredRole": "Operador de empilhador",
-          "declaredStartDate": "2025-08-17T23:00:00Z",
-          "declaredEndDate": "2025-09-03T23:00:00Z",
-          "declarationYear": 2026
-        }
-      ],
-      "tier": "C",
-      "exposure": null
     }
   ],
   "selfContracting": null,
   "totals": {
     "linkedCompanies": 3,
-    "companiesWithContracts": 1,
-    "totalExposureEUR": 22865.64
+    "companiesWithContracts": 2,
+    "totalExposureEUR": 34465.64
   }
 }

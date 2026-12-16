@@ -10,6 +10,15 @@
       "board": "Assembleia da República",
       "startDate": "2025-06-03T11:28:00.000Z",
       "endDate": null,
+      "natureTypeLabel": "Substituição",
+      "year": 2026
+    },
+    {
+      "role": "Deputado",
+      "entity": "Assembleia da República",
+      "board": "Assembleia da República",
+      "startDate": "2025-06-03T11:28:00.000Z",
+      "endDate": null,
       "natureTypeLabel": "ReElection",
       "year": 2025
     },
@@ -23,8 +32,8 @@
       "year": 2024
     }
   ],
-  "declarationCount": 2,
-  "mostRecentDeclarationId": 6822,
+  "declarationCount": 3,
+  "mostRecentDeclarationId": 14779,
   "parliamentary": {
     "matched": true,
     "ambiguous": false,
@@ -37,16 +46,24 @@
       "XVI",
       "XVII"
     ],
-    "initiativeCount": 630,
-    "interventionCount": 190,
-    "committeeCount": 8
+    "initiativeCount": 815,
+    "interventionCount": 205,
+    "committeeCount": 9
   },
   "companies": [
     {
       "nif": "502801034",
       "displayName": "Medialivre, S.A.",
-      "canonicalName": "Medialivre, S.A.",
+      "canonicalName": "Medialivre SA",
       "links": [
+        {
+          "kind": "other_activity",
+          "declarationId": 14779,
+          "ongoing": true,
+          "declaredRole": "Comentador Político",
+          "declaredStartDate": "2024-05-01T17:18:00Z",
+          "declarationYear": 2026
+        },
         {
           "kind": "other_activity",
           "declarationId": 6822,
@@ -66,15 +83,15 @@
       ],
       "tier": "C",
       "exposure": {
-        "contractCount": 438,
-        "totalValueEUR": 13812588.58,
-        "ajusteDiretoCount": 380,
-        "ajusteDiretoValueEUR": 7835068.27,
-        "distinctBuyers": 151,
+        "contractCount": 463,
+        "totalValueEUR": 15017752.13,
+        "ajusteDiretoCount": 402,
+        "ajusteDiretoValueEUR": 8351166.82,
+        "distinctBuyers": 155,
         "firstYear": 2013,
         "lastYear": 2026,
-        "duringLinkCount": 113,
-        "duringLinkValueEUR": 6058495.96,
+        "duringLinkCount": 138,
+        "duringLinkValueEUR": 7263659.51,
         "byYear": [
           [
             2013,
@@ -143,8 +160,8 @@
           ],
           [
             2026,
-            25,
-            1570491.03
+            50,
+            2775654.58
           ]
         ]
       }
@@ -231,6 +248,6 @@
   "totals": {
     "linkedCompanies": 3,
     "companiesWithContracts": 2,
-    "totalExposureEUR": 15021452.36
+    "totalExposureEUR": 16226615.91
   }
 }

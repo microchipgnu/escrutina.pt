@@ -5,6 +5,7 @@
   "declaredNames": [
     "Assembleia Municipal",
     "Assembleia Municipal de Almada",
+    "CAMARA MUNICIPAL DE ALMADA",
     "CM Almada",
     "CMA",
     "Camara Municipal de ALmada",
@@ -14,14 +15,14 @@
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 6158,
+    "totalContracts": 6363,
     "supplierCount": 2,
     "supplierTotalEUR": 139.38,
-    "buyerCount": 6156,
-    "buyerTotalEUR": 435770727.77
+    "buyerCount": 6361,
+    "buyerTotalEUR": 454513895.75
   },
   "politicians": [
     {
@@ -395,6 +396,29 @@
         "duringLinkCount": 1,
         "duringLinkValueEUR": 23.15
       }
+    },
+    {
+      "holderId": 12447,
+      "name": "José Pedro Ribeiro Gomes da Silva",
+      "tier": "C",
+      "kinds": [
+        "activity"
+      ],
+      "roles": [
+        "VEREADOR"
+      ],
+      "ongoing": false,
+      "exposure": {
+        "contractCount": 1,
+        "totalValueEUR": 23.15,
+        "ajusteDiretoCount": 1,
+        "ajusteDiretoValueEUR": 23.15,
+        "distinctBuyers": 1,
+        "firstYear": 2019,
+        "lastYear": 2019,
+        "duringLinkCount": 0,
+        "duringLinkValueEUR": 0
+      }
     }
   ],
   "activity": {
@@ -574,8 +598,8 @@
           "valueEUR": 0
         },
         "buyer": {
-          "count": 172,
-          "valueEUR": 16104556.94
+          "count": 321,
+          "valueEUR": 29997962.86
         },
         "competitorCount": 0
       }
@@ -593,7 +617,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 23.15,
         "otherPartyNif": "600012662",
-        "otherPartyName": "DGAM",
+        "otherPartyName": "Superintendência do Material - Direção de Infraestruturas",
         "object": "NPD-3019014409-DMC-ENCARGOS DAS INSTALAÇÕES"
       }
     ],
@@ -633,6 +657,7 @@
         "date": "2024-10-03",
         "procedureType": "Concurso público",
         "valueEUR": 7760011.3,
+        "valueAmendedEUR": 7919036.58,
         "discountPct": 0.1215,
         "otherPartyNif": "503864960",
         "otherPartyName": "Teixeira, Pinto & Soares, S.A.",
@@ -643,7 +668,7 @@
         "date": "2025-04-16",
         "procedureType": "Concurso público",
         "valueEUR": 6729998.66,
-        "valueAmendedEUR": 7098506.32,
+        "valueAmendedEUR": 7198197.07,
         "discountPct": 0,
         "otherPartyNif": "513799362",
         "otherPartyName": "OPTIBUILDING LDA",
@@ -663,6 +688,7 @@
         "date": "2025-07-11",
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 4187855.25,
+        "valueAmendedEUR": 4382333.18,
         "otherPartyNif": "515766011",
         "otherPartyName": "SOMA FUTURE CONSTRUÇÃO S.A",
         "object": "O Procedimento refere-se ao projeto de execução do Centro de Saúde na Costa da Caparica, que contempla a construção de um edifício, destinad"
@@ -714,6 +740,7 @@
         "date": "2024-10-23",
         "procedureType": "Concurso público",
         "valueEUR": 2955595.44,
+        "valueAmendedEUR": 3172308.31,
         "discountPct": 0.1066,
         "otherPartyNif": "502438878",
         "otherPartyName": "DECOVERDI, S.A.",
@@ -724,7 +751,7 @@
         "date": "2024-09-11",
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 2933829.22,
-        "valueAmendedEUR": 2933829.22,
+        "valueAmendedEUR": 3178314.99,
         "otherPartyNif": "500918880",
         "otherPartyName": "Fidelidade Companhia de Seguros, S.A.",
         "object": "Aquisição de serviços de seguro para o Município de Almada pelo prazo de 12 meses, renovável por 12 meses"
@@ -772,6 +799,15 @@
         "object": "Reperfilamento da Estrada Florestal na Costa de Caparica, no Lanço Praça N.ª Sr.ª dos Navegantes-Giramar"
       },
       {
+        "id": 15544612,
+        "date": "2026-08-27",
+        "procedureType": "Ao abrigo de acordo-quadro (art.º 258.º)",
+        "valueEUR": 2380803.61,
+        "otherPartyNif": "503504564",
+        "otherPartyName": "EDP Comercial - Comercialização de Energia, S.A.",
+        "object": "fornecimento de Energia Elétrica às instalações Municipais, Equipamentos Escolares e Equipamentos de Saúde do Município de Almada, pelo praz"
+      },
+      {
         "id": 7374051,
         "date": "2020-11-26",
         "procedureType": "Concurso público",
@@ -814,6 +850,16 @@
         "otherPartyNif": "502519533",
         "otherPartyName": "TECNORÉM - Engenharia e Construções, S.A",
         "object": "Construção do Lote 7 - Loteamento 493 - Vale do Linhoso/Sobreda/9 Fogos de Habitação a Custos Controlados, em Almada."
+      },
+      {
+        "id": 15575067,
+        "date": "2026-09-02",
+        "procedureType": "Concurso público",
+        "valueEUR": 2055166,
+        "discountPct": 0.543,
+        "otherPartyNif": "517143550",
+        "otherPartyName": "LF Facility Services, Lda.",
+        "object": "aquisição de serviços de limpeza para as Instalações Municipais, Equipamentos de Saúde e Escolares, por lotes, pelo prazo de 24 meses"
       },
       {
         "id": 10659956,
@@ -892,8 +938,8 @@
         "date": "2014-12-23",
         "procedureType": "Ao abrigo de acordo-quadro (art.º 259.º)",
         "valueEUR": 1597008.82,
-        "otherPartyNif": "504215965",
-        "otherPartyName": "SOCIGEST – Serviços, Indústria e Comércio de Refeições, Lda.",
+        "otherPartyNif": "500142858",
+        "otherPartyName": "ITAU – Instituto Técnico de Alimentação Humana, SA",
         "object": "Fornecimento de refeições em estabelecimentos escolares do 1º ciclo do ensino básico e pré-escolar do Concelho de Almada"
       },
       {
@@ -1086,26 +1132,6 @@
         "otherPartyNif": "500316066",
         "otherPartyName": "Armando Cunha, S.A.",
         "object": "Espaços Exteriores do Caramujo/Romeira - Cova da Piedade"
-      },
-      {
-        "id": 15275150,
-        "date": "2026-07-10",
-        "procedureType": "Ajuste Direto Regime Geral",
-        "valueEUR": 1129356.32,
-        "otherPartyNif": "513799362",
-        "otherPartyName": "Optibuilding, lda",
-        "object": "A empreitada, denominada por: “MUSEU VIVO DA ARTE XÁVEGA-COSTA DA CAPARICA-REQUALIFICAÇÃO DOS APOIOS DE PESCA E ENVOLVENTE”, tem por objeto "
-      },
-      {
-        "id": 7587159,
-        "date": "2021-03-16",
-        "procedureType": "Concurso público",
-        "valueEUR": 1076900.5,
-        "valueAmendedEUR": 1117046,
-        "discountPct": 0.7843,
-        "otherPartyNif": "503715450",
-        "otherPartyName": "ISPT-Industria lServices, S.A.",
-        "object": "Remoção de coberturas em chapas de fibrocimento com amianto em Edifícios Escolares - Lotes A, B, C, D e E"
       }
     ],
     "competitorTop": [],
@@ -1114,8 +1140,8 @@
       "valueEUR": 0
     },
     "buyerNotShown": {
-      "count": 5270,
-      "valueEUR": 259397493.67
+      "count": 5419,
+      "valueEUR": 271061186.8
     },
     "amendments": {
       "amendedContractCount": 0,
@@ -1126,11 +1152,11 @@
       "meanDiscountPct": null
     },
     "distinctBuyers": 1,
-    "distinctSuppliers": 1650,
+    "distinctSuppliers": 1685,
     "topBuyers": [
       {
         "nif": "600012662",
-        "name": "DGAM",
+        "name": "Superintendência do Material - Direção de Infraestruturas",
         "count": 1,
         "valueEUR": 23.15
       }
@@ -1163,8 +1189,14 @@
       {
         "nif": "513799362",
         "name": "OPTIBUILDING, LDA",
-        "count": 13,
-        "valueEUR": 10989067.29
+        "count": 14,
+        "valueEUR": 12098487.3
+      },
+      {
+        "nif": "503504564",
+        "name": "EDP Comercial - Comercialização de Energia, SA",
+        "count": 27,
+        "valueEUR": 9359546.8
       },
       {
         "nif": "500940231",
@@ -1173,28 +1205,22 @@
         "valueEUR": 8244029.19
       },
       {
-        "nif": "500697370",
-        "name": "Petróleos de Portugal, SA",
-        "count": 20,
-        "valueEUR": 7535114.4
-      },
-      {
         "nif": "503210560",
         "name": "SUMA - SERVIÇOS URBANOS E MEIO AMBIENTE, SA",
-        "count": 22,
-        "valueEUR": 7201419.59
+        "count": 23,
+        "valueEUR": 8046248.09
       },
       {
-        "nif": "503504564",
-        "name": "EDP Comercial - Comercialização de Energia, SA",
-        "count": 26,
-        "valueEUR": 6978743.19
+        "nif": "500697370",
+        "name": "Petróleos de Portugal, SA",
+        "count": 21,
+        "valueEUR": 7603407.08
       },
       {
         "nif": "501461396",
         "name": "PROTECNIL - Sociedade Técnica de Construções, S.A.",
-        "count": 6,
-        "valueEUR": 6953801.77
+        "count": 7,
+        "valueEUR": 7103220.47
       }
     ]
   }

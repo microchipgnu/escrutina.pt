@@ -11,14 +11,14 @@
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 8,
+    "totalContracts": 10,
     "supplierCount": 0,
     "supplierTotalEUR": 0,
-    "buyerCount": 8,
-    "buyerTotalEUR": 101628.38
+    "buyerCount": 10,
+    "buyerTotalEUR": 123991.18
   },
   "politicians": [
     {
@@ -62,6 +62,19 @@
       "exposure": null
     },
     {
+      "holderId": 6034,
+      "name": "Marina Sola Gonçalves",
+      "tier": "C",
+      "kinds": [
+        "activity"
+      ],
+      "roles": [
+        "Ministra da Habitação"
+      ],
+      "ongoing": false,
+      "exposure": null
+    },
+    {
       "holderId": 6124,
       "name": "Gustavo André Esteves Alves Madeira",
       "tier": "C",
@@ -69,7 +82,8 @@
         "activity"
       ],
       "roles": [
-        "Chefe de Gabinete"
+        "Chefe de Gabinete",
+        "Chefe do Gabinete"
       ],
       "ongoing": false,
       "exposure": null
@@ -122,8 +136,8 @@
           "valueEUR": 0
         },
         "buyer": {
-          "count": 5,
-          "valueEUR": 69515.8
+          "count": 7,
+          "valueEUR": 91878.6
         },
         "competitorCount": 0
       }
@@ -155,8 +169,17 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 19500,
         "otherPartyNif": "504193279",
-        "otherPartyName": "PricewaterhouseCoopers/ AG - Assessoria de Gestão, Lda",
+        "otherPartyName": "PricewaterhouseCoopers\\/ AG - Assessoria de Gestão, Lda",
         "object": "Aquisição de Serviços de Consultoria de Gestão, para o Gabinete do Ministro das Infraestruturas e da Habitação."
+      },
+      {
+        "id": 15945835,
+        "date": "2026-11-06",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 15774.9,
+        "otherPartyNif": "501782230",
+        "otherPartyName": "Normática, Serviços de Informática e Organização, S.A.",
+        "object": "Computadores portáteis e respetivos acessórios"
       },
       {
         "id": 14184589,
@@ -175,6 +198,15 @@
         "otherPartyNif": "501349073",
         "otherPartyName": "Barreiros da Silva, Lda",
         "object": "Aquisição de equipamento fotográfico"
+      },
+      {
+        "id": 16075232,
+        "date": "2026-12-02",
+        "procedureType": "Concurso público",
+        "valueEUR": 6587.9,
+        "otherPartyNif": "502650230",
+        "otherPartyName": "VALPI Rent",
+        "object": "CP/3545/2026 - Aluguer de viaturas através da modalidade de rent-a-car"
       },
       {
         "id": 12214958,
@@ -222,7 +254,7 @@
       "meanDiscountPct": null
     },
     "distinctBuyers": 0,
-    "distinctSuppliers": 7,
+    "distinctSuppliers": 8,
     "topBuyers": [],
     "topSuppliers": [
       {
@@ -232,8 +264,14 @@
         "valueEUR": 34000
       },
       {
+        "nif": "502650230",
+        "name": "VALPI RENT, LDA",
+        "count": 3,
+        "valueEUR": 21023.7
+      },
+      {
         "nif": "504193279",
-        "name": "PricewaterhouseCoopers/ AG - Assessoria de Gestão, Lda",
+        "name": "PricewaterhouseCoopers\\/ AG - Assessoria de Gestão, Lda",
         "count": 1,
         "valueEUR": 19500
       },
@@ -244,10 +282,10 @@
         "valueEUR": 19500
       },
       {
-        "nif": "502650230",
-        "name": "VALPI RENT, LDA",
-        "count": 2,
-        "valueEUR": 14435.8
+        "nif": "501782230",
+        "name": "Normática, Serviços de Informática e Organização, S.A.",
+        "count": 1,
+        "valueEUR": 15774.9
       },
       {
         "nif": "501349073",

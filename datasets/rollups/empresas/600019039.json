@@ -7,14 +7,14 @@
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 513,
+    "totalContracts": 526,
     "supplierCount": 0,
     "supplierTotalEUR": 0,
-    "buyerCount": 513,
-    "buyerTotalEUR": 12435286.08
+    "buyerCount": 526,
+    "buyerTotalEUR": 12684822.71
   },
   "politicians": [
     {
@@ -56,6 +56,19 @@
         "Presidente do Supremo Tribunal de Justiça"
       ],
       "ongoing": true,
+      "exposure": null
+    },
+    {
+      "holderId": 12368,
+      "name": "Maria Gabriela Abrantes Leal da Cunha Rodrigues",
+      "tier": "C",
+      "kinds": [
+        "activity"
+      ],
+      "roles": [
+        "Chefe de Gabinete"
+      ],
+      "ongoing": false,
       "exposure": null
     }
   ],
@@ -176,8 +189,8 @@
           "valueEUR": 0
         },
         "buyer": {
-          "count": 29,
-          "valueEUR": 442034.04
+          "count": 28,
+          "valueEUR": 426334.04
         },
         "competitorCount": 0
       },
@@ -188,8 +201,8 @@
           "valueEUR": 0
         },
         "buyer": {
-          "count": 40,
-          "valueEUR": 632698.28
+          "count": 39,
+          "valueEUR": 589274.58
         },
         "competitorCount": 0
       },
@@ -200,8 +213,8 @@
           "valueEUR": 0
         },
         "buyer": {
-          "count": 52,
-          "valueEUR": 765498.6
+          "count": 53,
+          "valueEUR": 768077.9
         },
         "competitorCount": 0
       },
@@ -224,8 +237,8 @@
           "valueEUR": 0
         },
         "buyer": {
-          "count": 17,
-          "valueEUR": 383006.74
+          "count": 21,
+          "valueEUR": 454125.43
         },
         "competitorCount": 0
       }
@@ -266,6 +279,7 @@
         "date": "2019-12-23",
         "procedureType": "Concurso público",
         "valueEUR": 139359.41,
+        "discountPct": 0.9923,
         "otherPartyNif": "509418627",
         "otherPartyName": "Fine Facility Services, Lda.",
         "object": "Aquisição centralizada de serviços de limpeza para 24 meses (2020 e 2021) - STJ"
@@ -471,6 +485,15 @@
         "object": "Licenciamento Microsoft"
       },
       {
+        "id": 15989602,
+        "date": "2026-11-03",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 50549.59,
+        "otherPartyNif": "502167610",
+        "otherPartyName": "Lease Plan, Lda",
+        "object": "1287/ADRG/2026 – Decisão de Contratar – Aquisição de Viatura Mercedes-\nBenz, Classe V"
+      },
+      {
         "id": 6620055,
         "date": "2019-12-23",
         "procedureType": "Concurso público",
@@ -523,15 +546,6 @@
         "otherPartyNif": "514699990",
         "otherPartyName": "ASP - FORMAÇÃO E CONSULTORIA, UNIPESSOAL LDA",
         "object": "1253/CPREV/2026 - Encarregado de Proteção de Dados"
-      },
-      {
-        "id": 10734937,
-        "date": "2023-12-18",
-        "procedureType": "Ao abrigo de acordo-quadro (art.º 259.º)",
-        "valueEUR": 43423.7,
-        "otherPartyNif": "980245974",
-        "otherPartyName": "Endesa Energia, S.A. – Sucursal Portugal",
-        "object": "Fornecimento de eletricidade em regime de mercado livre para Portugal Continental"
       },
       {
         "id": 10734937,
@@ -702,8 +716,8 @@
       "valueEUR": 0
     },
     "buyerNotShown": {
-      "count": 470,
-      "valueEUR": 2842311.3
+      "count": 473,
+      "valueEUR": 2849759.7
     },
     "amendments": {
       "amendedContractCount": 0,
@@ -714,7 +728,7 @@
       "meanDiscountPct": null
     },
     "distinctBuyers": 0,
-    "distinctSuppliers": 151,
+    "distinctSuppliers": 152,
     "topBuyers": [],
     "topSuppliers": [
       {
@@ -754,6 +768,12 @@
         "valueEUR": 225259.4
       },
       {
+        "nif": "502167610",
+        "name": "LeasePlan",
+        "count": 5,
+        "valueEUR": 200232.79
+      },
+      {
         "nif": "506164454",
         "name": "VADECA SERVIÇOS",
         "count": 41,
@@ -770,12 +790,6 @@
         "name": "FINLOG - ALUGUER E COMERCIO DE AUTOMÓVEIS S.A.",
         "count": 4,
         "valueEUR": 158144.64
-      },
-      {
-        "nif": "508569974",
-        "name": "Cops-Companhia Operacional de Segurança, Unipessoal Lda",
-        "count": 5,
-        "valueEUR": 156485.46
       }
     ]
   }

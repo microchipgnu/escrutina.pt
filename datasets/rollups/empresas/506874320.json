@@ -5,18 +5,19 @@
   "declaredNames": [
     "Assembleia Municipal de Valpaços",
     "CPCJ Valpaços",
+    "Câmara Municipal de Valpaços",
     "Município de Valpaços"
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 4024,
+    "totalContracts": 4130,
     "supplierCount": 0,
     "supplierTotalEUR": 0,
-    "buyerCount": 4024,
-    "buyerTotalEUR": 105752933.27
+    "buyerCount": 4130,
+    "buyerTotalEUR": 111211251.09
   },
   "politicians": [
     {
@@ -43,6 +44,19 @@
         "Presidente da Assembleia Municipal de Valpaços"
       ],
       "ongoing": true,
+      "exposure": null
+    },
+    {
+      "holderId": 5822,
+      "name": "Amílcar Rodrigues Alves Castro de Almeida",
+      "tier": "B",
+      "kinds": [
+        "activity"
+      ],
+      "roles": [
+        "Presidente de Câmara"
+      ],
+      "ongoing": false,
       "exposure": null
     },
     {
@@ -236,8 +250,8 @@
           "valueEUR": 0
         },
         "buyer": {
-          "count": 217,
-          "valueEUR": 6732205.83
+          "count": 285,
+          "valueEUR": 9032828.2
         },
         "competitorCount": 0
       }
@@ -390,8 +404,8 @@
         "procedureType": "Concurso público",
         "valueEUR": 610000,
         "discountPct": 0.1286,
-        "otherPartyNif": "507173295",
-        "otherPartyName": "Campo d'Água - Engenharia e Gestão, Lda.",
+        "otherPartyNif": "503696536",
+        "otherPartyName": "Aqualogus - Engenharia e Ambiente, Lda",
         "object": "Elaboração do projeto de execução da 1ªfase do aproveitamento Hidroagricola de Maceiras"
       },
       {
@@ -693,10 +707,21 @@
         "object": "Beneficiação de Estradas e Caminhos Municipais – Beneficiação da EM 544 na ligação à EM 213-1 e Beneficiação do CM 544-1 de Valpaços a Vale "
       },
       {
+        "id": 15548104,
+        "date": "2026-08-28",
+        "procedureType": "Concurso público",
+        "valueEUR": 209802,
+        "discountPct": 0.0988,
+        "otherPartyNif": "516287338",
+        "otherPartyName": "Custódio Pereira Areias Tender, S.A.",
+        "object": "Beneficiação da Av.ª Francisco Sá Carneiro, em Valpaços"
+      },
+      {
         "id": 11587500,
         "date": "2025-07-14",
         "procedureType": "Concurso público",
         "valueEUR": 209042,
+        "valueAmendedEUR": 209042,
         "discountPct": 0.285,
         "otherPartyNif": "516287338",
         "otherPartyName": "Custódio Pereira Areias Tender, S.A.",
@@ -731,16 +756,6 @@
         "otherPartyNif": "516287338",
         "otherPartyName": "Custódio Pereira Areias Tender, S.A.",
         "object": "Requalificação das ruas com piso danificado em Santa Maria de Émeres (2.ª Fase)"
-      },
-      {
-        "id": 10954182,
-        "date": "2024-10-04",
-        "procedureType": "Concurso público",
-        "valueEUR": 198500,
-        "discountPct": 0.0025,
-        "otherPartyNif": "513495576",
-        "otherPartyName": "SOMA - Environmental Solutions Lda",
-        "object": "Aquisição de uma viatura e respetivo equipamento para limpeza e desobstrução de coletores."
       }
     ],
     "competitorTop": [],
@@ -749,8 +764,8 @@
       "valueEUR": 0
     },
     "buyerNotShown": {
-      "count": 3670,
-      "valueEUR": 64981568.81
+      "count": 3738,
+      "valueEUR": 67270889.18
     },
     "amendments": {
       "amendedContractCount": 0,
@@ -761,7 +776,7 @@
       "meanDiscountPct": null
     },
     "distinctBuyers": 0,
-    "distinctSuppliers": 387,
+    "distinctSuppliers": 398,
     "topBuyers": [],
     "topSuppliers": [
       {
@@ -779,8 +794,8 @@
       {
         "nif": "516287338",
         "name": "Custódio Pereira Areias Tender, S.A",
-        "count": 62,
-        "valueEUR": 4332582.67
+        "count": 64,
+        "valueEUR": 4612552.67
       },
       {
         "nif": "503056820",
@@ -803,8 +818,14 @@
       {
         "nif": "503472069",
         "name": "Higino Pinheiro & Irmão, S.A.",
-        "count": 29,
-        "valueEUR": 2344804.66
+        "count": 30,
+        "valueEUR": 2514312.78
+      },
+      {
+        "nif": "503149403",
+        "name": "NCX - Construção, Engenharia e Gestão, Lda.",
+        "count": 28,
+        "valueEUR": 2163595.64
       },
       {
         "nif": "980245974",
@@ -813,16 +834,10 @@
         "valueEUR": 2060675.76
       },
       {
-        "nif": "507811585",
-        "name": "ENGIVALMENDES - Construção Civil e Soluções de Engenharia",
-        "count": 23,
-        "valueEUR": 2011380.21
-      },
-      {
         "nif": "504383728",
         "name": "Conceição Cardoso & Filhos - Construção Civil e Obras Públicas Lda.",
-        "count": 21,
-        "valueEUR": 1998887.76
+        "count": 22,
+        "valueEUR": 2016845.31
       }
     ]
   }

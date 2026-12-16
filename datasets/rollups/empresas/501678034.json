@@ -1,11 +1,21 @@
 {
   "schemaVersion": 1,
   "nif": "501678034",
-  "canonicalName": null,
+  "canonicalName": "ATEVA - Associação Técnica de Viticultores do Alentejo",
   "declaredNames": [
     "ATEVA - Associação Técnica dos Viticultores do Alentejo"
   ],
-  "lifetime": null,
+  "country": {
+    "name": "Portugal",
+    "code": "PRT"
+  },
+  "lifetime": {
+    "totalContracts": 1,
+    "supplierCount": 1,
+    "supplierTotalEUR": 46500,
+    "buyerCount": 0,
+    "buyerTotalEUR": 0
+  },
   "politicians": [
     {
       "holderId": 7070,
@@ -19,15 +29,105 @@
         "Vogal do Conselho Fiscal"
       ],
       "ongoing": true,
-      "exposure": null
+      "exposure": {
+        "contractCount": 1,
+        "totalValueEUR": 46500,
+        "ajusteDiretoCount": 0,
+        "ajusteDiretoValueEUR": 0,
+        "distinctBuyers": 1,
+        "firstYear": 2026,
+        "lastYear": 2026,
+        "duringLinkCount": 1,
+        "duringLinkValueEUR": 46500
+      }
     }
   ],
   "activity": {
-    "perYear": [],
-    "byProcedureType": {},
-    "supplierTop": [],
+    "perYear": [
+      {
+        "year": 2026,
+        "supplier": {
+          "count": 1,
+          "valueEUR": 46500
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 5
+      }
+    ],
+    "byProcedureType": {
+      "Concurso público": {
+        "count": 1,
+        "valueEUR": 46500
+      }
+    },
+    "supplierTop": [
+      {
+        "id": 15885135,
+        "date": "2026-11-02",
+        "procedureType": "Concurso público",
+        "valueEUR": 46500,
+        "discountPct": 0.9022,
+        "otherPartyNif": "510345271",
+        "otherPartyName": "Instituto Nacional de Investigação Agrária e Veterinária, IP",
+        "object": "AQUISIÇÃO DE SERVIÇOS ESPECIALIZADOS DE APOIO TERRITORIAL À INSTALAÇÃO, OPERAÇÃO E MANUTENÇÃO DE ARMADILHAS NO ÂMBITO DO PROJETO OHVENET"
+      }
+    ],
     "buyerTop": [],
-    "competitorTop": [],
+    "competitorTop": [
+      {
+        "id": 15796814,
+        "date": "2026-10-20",
+        "procedureType": "Concurso público",
+        "valueEUR": 139721.4,
+        "discountPct": 0.706,
+        "otherPartyNif": "510345271",
+        "otherPartyName": "Instituto Nacional de Investigação Agrária e Veterinária, IP",
+        "object": "AQUISIÇÃO DE SERVIÇOS ESPECIALIZADOS DE APOIO TERRITORIAL À INSTALAÇÃO, OPERAÇÃO E MANUTENÇÃO DE ARMADILHAS NO ÂMBITO DO PROJETO OHVENET"
+      },
+      {
+        "id": 15885075,
+        "date": "2026-11-02",
+        "procedureType": "Concurso público",
+        "valueEUR": 80000,
+        "discountPct": 0.8317,
+        "otherPartyNif": "510345271",
+        "otherPartyName": "Instituto Nacional de Investigação Agrária e Veterinária, IP",
+        "object": "AQUISIÇÃO DE SERVIÇOS ESPECIALIZADOS DE APOIO TERRITORIAL À INSTALAÇÃO, OPERAÇÃO E MANUTENÇÃO DE ARMADILHAS NO ÂMBITO DO PROJETO OHVENET"
+      },
+      {
+        "id": 15797028,
+        "date": "2026-10-20",
+        "procedureType": "Concurso público",
+        "valueEUR": 50650,
+        "discountPct": 0.8934,
+        "otherPartyNif": "510345271",
+        "otherPartyName": "Instituto Nacional de Investigação Agrária e Veterinária, IP",
+        "object": "AQUISIÇÃO DE SERVIÇOS ESPECIALIZADOS DE APOIO TERRITORIAL À INSTALAÇÃO, OPERAÇÃO E MANUTENÇÃO DE ARMADILHAS NO ÂMBITO DO PROJETO OHVENET"
+      },
+      {
+        "id": 15885172,
+        "date": "2026-11-02",
+        "procedureType": "Concurso público",
+        "valueEUR": 40000,
+        "discountPct": 0.9158,
+        "otherPartyNif": "510345271",
+        "otherPartyName": "Instituto Nacional de Investigação Agrária e Veterinária, IP",
+        "object": "AQUISIÇÃO DE SERVIÇOS ESPECIALIZADOS DE APOIO TERRITORIAL À INSTALAÇÃO, OPERAÇÃO E MANUTENÇÃO DE ARMADILHAS NO ÂMBITO DO PROJETO OHVENET"
+      },
+      {
+        "id": 15885157,
+        "date": "2026-11-02",
+        "procedureType": "Concurso público",
+        "valueEUR": 25650,
+        "discountPct": 0.946,
+        "otherPartyNif": "510345271",
+        "otherPartyName": "Instituto Nacional de Investigação Agrária e Veterinária, IP",
+        "object": "AQUISIÇÃO DE SERVIÇOS ESPECIALIZADOS DE APOIO TERRITORIAL À INSTALAÇÃO, OPERAÇÃO E MANUTENÇÃO DE ARMADILHAS NO ÂMBITO DO PROJETO OHVENET"
+      }
+    ],
     "supplierNotShown": {
       "count": 0,
       "valueEUR": 0
@@ -41,12 +141,28 @@
       "amendmentDeltaEUR": 0
     },
     "discounts": {
-      "withAnuncioCount": 0,
-      "meanDiscountPct": null
+      "withAnuncioCount": 1,
+      "meanDiscountPct": 0.9022,
+      "histogram": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ]
     },
-    "distinctBuyers": 0,
+    "distinctBuyers": 1,
     "distinctSuppliers": 0,
-    "topBuyers": [],
+    "topBuyers": [
+      {
+        "nif": "510345271",
+        "name": "Instituto Nacional de Investigação Agrária e Veterinária, IP",
+        "count": 1,
+        "valueEUR": 46500
+      }
+    ],
     "topSuppliers": []
   }
 }

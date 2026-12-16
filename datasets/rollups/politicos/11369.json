@@ -34,20 +34,62 @@
       ],
       "tier": "A",
       "exposure": {
+        "contractCount": 2,
+        "totalValueEUR": 34075.66,
+        "ajusteDiretoCount": 1,
+        "ajusteDiretoValueEUR": 17405.66,
+        "distinctBuyers": 2,
+        "firstYear": 2026,
+        "lastYear": 2026,
+        "duringLinkCount": 2,
+        "duringLinkValueEUR": 34075.66,
+        "byYear": [
+          [
+            2026,
+            2,
+            34075.66
+          ]
+        ]
+      }
+    },
+    {
+      "nif": "517147890",
+      "displayName": "Lopes Andrade",
+      "canonicalName": "Lopes Andrade, Lda.",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 11186,
+          "ongoing": true,
+          "declaredRole": "Sócio Gerente",
+          "declaredStartDate": "2024-11-01T21:06:00Z",
+          "declarationYear": 2025
+        },
+        {
+          "kind": "shareholding",
+          "declarationId": 11186,
+          "ongoing": true,
+          "declaredSharePercent": 0.5,
+          "declaredSocialValueEUR": 500000,
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "A",
+      "exposure": {
         "contractCount": 1,
-        "totalValueEUR": 16670,
-        "ajusteDiretoCount": 0,
-        "ajusteDiretoValueEUR": 0,
+        "totalValueEUR": 13860,
+        "ajusteDiretoCount": 1,
+        "ajusteDiretoValueEUR": 13860,
         "distinctBuyers": 1,
         "firstYear": 2026,
         "lastYear": 2026,
         "duringLinkCount": 1,
-        "duringLinkValueEUR": 16670,
+        "duringLinkValueEUR": 13860,
         "byYear": [
           [
             2026,
             1,
-            16670
+            13860
           ]
         ]
       }
@@ -86,36 +128,12 @@
       ],
       "tier": "C",
       "exposure": null
-    },
-    {
-      "nif": "517147890",
-      "displayName": "Lopes Andrade",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 11186,
-          "ongoing": true,
-          "declaredRole": "Sócio Gerente",
-          "declaredStartDate": "2024-11-01T21:06:00Z",
-          "declarationYear": 2025
-        },
-        {
-          "kind": "shareholding",
-          "declarationId": 11186,
-          "ongoing": true,
-          "declaredSharePercent": 0.5,
-          "declaredSocialValueEUR": 500000,
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "A",
-      "exposure": null
     }
   ],
   "selfContracting": null,
   "totals": {
     "linkedCompanies": 4,
-    "companiesWithContracts": 1,
-    "totalExposureEUR": 16670
+    "companiesWithContracts": 2,
+    "totalExposureEUR": 47935.66
   }
 }

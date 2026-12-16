@@ -10,6 +10,15 @@
       "board": "Conselho de Administração",
       "startDate": "2025-03-10T17:46:00.000Z",
       "endDate": "2025-12-31T17:47:00.000Z",
+      "natureTypeLabel": "ReElection",
+      "year": 2026
+    },
+    {
+      "role": "Vogal Executiva",
+      "entity": "AdP - Águas de Portugal, SGPS, S.A.",
+      "board": "Conselho de Administração",
+      "startDate": "2025-03-10T17:46:00.000Z",
+      "endDate": "2025-12-31T17:47:00.000Z",
       "natureTypeLabel": "Inicial",
       "year": 2025
     },
@@ -32,15 +41,24 @@
       "year": 2025
     }
   ],
-  "declarationCount": 3,
-  "mostRecentDeclarationId": 7036,
+  "declarationCount": 4,
+  "mostRecentDeclarationId": 14727,
   "parliamentary": null,
   "companies": [
     {
       "nif": "500906840",
       "displayName": "EPAL-Empresa Portuguesa das Águas Livres, S.A.",
-      "canonicalName": "EPAL - Empresa Portuguesa das Águas Livres, SA",
+      "canonicalName": "EPAL, Empresa Portuguesa das Águas Livres S.A.",
       "links": [
+        {
+          "kind": "activity",
+          "declarationId": 14727,
+          "ongoing": false,
+          "declaredRole": "Vogal Executiva do Conselho de Administração",
+          "declaredStartDate": "2023-04-17T14:28:00Z",
+          "declaredEndDate": "2025-06-24T11:48:00Z",
+          "declarationYear": 2026
+        },
         {
           "kind": "activity",
           "declarationId": 7036,
@@ -68,15 +86,15 @@
       ],
       "tier": "B",
       "exposure": {
-        "contractCount": 439,
-        "totalValueEUR": 34099438.33,
-        "ajusteDiretoCount": 374,
-        "ajusteDiretoValueEUR": 22985113.82,
-        "distinctBuyers": 101,
+        "contractCount": 452,
+        "totalValueEUR": 34776711.23,
+        "ajusteDiretoCount": 379,
+        "ajusteDiretoValueEUR": 23073134.63,
+        "distinctBuyers": 104,
         "firstYear": 2012,
         "lastYear": 2026,
-        "duringLinkCount": 111,
-        "duringLinkValueEUR": 12141562.77,
+        "duringLinkCount": 124,
+        "duringLinkValueEUR": 12818835.67,
         "byYear": [
           [
             2012,
@@ -125,8 +143,8 @@
           ],
           [
             2021,
-            19,
-            2997886.11
+            18,
+            2944286.11
           ],
           [
             2022,
@@ -150,8 +168,48 @@
           ],
           [
             2026,
-            35,
-            3842252.29
+            48,
+            4519525.19
+          ]
+        ]
+      }
+    },
+    {
+      "nif": "503093742",
+      "displayName": "AdP - Águas de Portugal, SGPS",
+      "canonicalName": "AdP - Águas de Portugal, SGPS, SA",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 14727,
+          "ongoing": false,
+          "declaredRole": "Vogal Executivo do Conselho de Administração",
+          "declaredStartDate": "2025-03-10T12:51:00Z",
+          "declaredEndDate": "2026-07-15T11:52:00Z",
+          "declarationYear": 2026
+        }
+      ],
+      "tier": "B",
+      "exposure": {
+        "contractCount": 2,
+        "totalValueEUR": 539936.79,
+        "ajusteDiretoCount": 0,
+        "ajusteDiretoValueEUR": 0,
+        "distinctBuyers": 1,
+        "firstYear": 2024,
+        "lastYear": 2025,
+        "duringLinkCount": 0,
+        "duringLinkValueEUR": 0,
+        "byYear": [
+          [
+            2024,
+            1,
+            289936.79
+          ],
+          [
+            2025,
+            1,
+            250000
           ]
         ]
       }
@@ -161,6 +219,15 @@
       "displayName": "Águas do Vale do Tejo, S.A.",
       "canonicalName": "Águas do Vale do Tejo, SA",
       "links": [
+        {
+          "kind": "activity",
+          "declarationId": 14727,
+          "ongoing": false,
+          "declaredRole": "Vogal Executiva do Conselho de Administração",
+          "declaredStartDate": "2023-04-17T14:32:00Z",
+          "declaredEndDate": "2025-06-24T11:49:00Z",
+          "declarationYear": 2026
+        },
         {
           "kind": "activity",
           "declarationId": 7036,
@@ -209,8 +276,8 @@
   ],
   "selfContracting": null,
   "totals": {
-    "linkedCompanies": 2,
-    "companiesWithContracts": 2,
-    "totalExposureEUR": 34107978.33
+    "linkedCompanies": 3,
+    "companiesWithContracts": 3,
+    "totalExposureEUR": 35325188.02
   }
 }

@@ -9,6 +9,15 @@
       "entity": "Assembleia da República",
       "board": "Assembleia da República",
       "startDate": "2024-04-02T13:40:00.000Z",
+      "endDate": null,
+      "natureTypeLabel": "Replace",
+      "year": 2026
+    },
+    {
+      "role": "Deputada",
+      "entity": "Assembleia da República - XVII Legislatura",
+      "board": "Assembleia da República",
+      "startDate": "2024-04-02T13:40:00.000Z",
       "endDate": "2025-06-03T14:17:00.000Z",
       "natureTypeLabel": "ReElection",
       "year": 2025
@@ -23,7 +32,7 @@
       "year": 2025
     },
     {
-      "role": "Ministra da Presidência",
+      "role": "Ministra de Estado e da Presidência",
       "entity": "Governo",
       "board": "Governo da República",
       "startDate": "2019-10-26T13:40:00.000Z",
@@ -59,8 +68,8 @@
       "year": 2024
     }
   ],
-  "declarationCount": 6,
-  "mostRecentDeclarationId": 6826,
+  "declarationCount": 7,
+  "mostRecentDeclarationId": 14570,
   "parliamentary": {
     "matched": true,
     "ambiguous": false,
@@ -73,15 +82,15 @@
       "XVI",
       "XVII"
     ],
-    "initiativeCount": 62,
-    "interventionCount": 46,
+    "initiativeCount": 78,
+    "interventionCount": 66,
     "committeeCount": 7
   },
   "companies": [
     {
       "nif": "502801034",
       "displayName": "Media Livre S.A",
-      "canonicalName": "Medialivre, S.A.",
+      "canonicalName": "Medialivre SA",
       "links": [
         {
           "kind": "activity",
@@ -118,15 +127,15 @@
       ],
       "tier": "C",
       "exposure": {
-        "contractCount": 438,
-        "totalValueEUR": 13812588.58,
-        "ajusteDiretoCount": 380,
-        "ajusteDiretoValueEUR": 7835068.27,
-        "distinctBuyers": 151,
+        "contractCount": 463,
+        "totalValueEUR": 15017752.13,
+        "ajusteDiretoCount": 402,
+        "ajusteDiretoValueEUR": 8351166.82,
+        "distinctBuyers": 155,
         "firstYear": 2013,
         "lastYear": 2026,
-        "duringLinkCount": 102,
-        "duringLinkValueEUR": 5692495.96,
+        "duringLinkCount": 127,
+        "duringLinkValueEUR": 6897659.51,
         "byYear": [
           [
             2013,
@@ -195,8 +204,8 @@
           ],
           [
             2026,
-            25,
-            1570491.03
+            50,
+            2775654.58
           ]
         ]
       }
@@ -206,6 +215,14 @@
       "displayName": "Rádio Renascença",
       "canonicalName": "Rádio Renascença Limitada",
       "links": [
+        {
+          "kind": "activity",
+          "declarationId": 14570,
+          "ongoing": true,
+          "declaredRole": "Comentadora",
+          "declaredStartDate": "2024-05-15T16:08:00Z",
+          "declarationYear": 2026
+        },
         {
           "kind": "activity",
           "declarationId": 6826,
@@ -321,6 +338,14 @@
       "links": [
         {
           "kind": "activity",
+          "declarationId": 14570,
+          "ongoing": true,
+          "declaredRole": "Membro do Secretariado",
+          "declaredStartDate": "2018-06-03T23:00:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "activity",
           "declarationId": 6826,
           "ongoing": false,
           "declaredRole": "Membro do Secretariado",
@@ -405,10 +430,45 @@
       "exposure": null
     },
     {
+      "nif": "600054128",
+      "displayName": "Assmbleia da República",
+      "canonicalName": "Assembleia da República",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 14570,
+          "ongoing": true,
+          "declaredRole": "Deputada à XVI Legislatura",
+          "declaredStartDate": "2024-04-01T23:00:00Z",
+          "declarationYear": 2026
+        }
+      ],
+      "tier": "C",
+      "exposure": null
+    },
+    {
       "nif": "600087700",
       "displayName": "Presidência do Conselho de Ministros",
       "canonicalName": "Gabinete do Ministro da Presidência",
       "links": [
+        {
+          "kind": "activity",
+          "declarationId": 14570,
+          "ongoing": false,
+          "declaredRole": "Ministra de Estado e da Presidência",
+          "declaredStartDate": "2019-10-26T09:45:00Z",
+          "declaredEndDate": "2022-03-30T09:46:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "activity",
+          "declarationId": 14570,
+          "ongoing": false,
+          "declaredRole": "Ministra da Presidência",
+          "declaredStartDate": "2022-03-30T09:57:00Z",
+          "declaredEndDate": "2024-04-02T09:57:00Z",
+          "declarationYear": 2026
+        },
         {
           "kind": "activity",
           "declarationId": 6826,
@@ -524,8 +584,8 @@
   ],
   "selfContracting": null,
   "totals": {
-    "linkedCompanies": 5,
+    "linkedCompanies": 6,
     "companiesWithContracts": 2,
-    "totalExposureEUR": 14607612.41
+    "totalExposureEUR": 15812775.96
   }
 }

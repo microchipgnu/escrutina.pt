@@ -5,6 +5,15 @@
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-1874/declaracoes",
   "offices": [
     {
+      "role": "Vogal",
+      "entity": "Conselho Superior da Magistratura",
+      "board": "Vogais do Conselho Superior da Magistratura",
+      "startDate": "2026-05-05T09:23:00.000Z",
+      "endDate": null,
+      "natureTypeLabel": "Inicial",
+      "year": 2026
+    },
+    {
       "role": "Chefe de Gabinete",
       "entity": "Gabinete do Ministro da Administração Interna",
       "board": "Chefe de Gabinete",
@@ -14,13 +23,31 @@
       "year": 2024
     }
   ],
-  "declarationCount": 1,
-  "mostRecentDeclarationId": 819,
+  "declarationCount": 2,
+  "mostRecentDeclarationId": 14214,
   "parliamentary": null,
-  "companies": [],
+  "companies": [
+    {
+      "nif": "600025861",
+      "displayName": "XXIII Governo Constitucional",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 14214,
+          "ongoing": false,
+          "declaredRole": "Chefe do Gabinete do Ministro da Administração Interna",
+          "declaredStartDate": "2022-04-05T11:42:00Z",
+          "declaredEndDate": "2024-04-02T11:43:00Z",
+          "declarationYear": 2026
+        }
+      ],
+      "tier": "B",
+      "exposure": null
+    }
+  ],
   "selfContracting": null,
   "totals": {
-    "linkedCompanies": 0,
+    "linkedCompanies": 1,
     "companiesWithContracts": 0,
     "totalExposureEUR": 0
   }

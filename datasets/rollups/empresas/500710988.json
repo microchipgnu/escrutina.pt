@@ -1,0 +1,106 @@
+{
+  "schemaVersion": 1,
+  "nif": "500710988",
+  "canonicalName": "BASF PORTUGUESA, S.A.",
+  "declaredNames": [
+    "BASF Portuguesa S.A."
+  ],
+  "country": {
+    "name": "Portugal",
+    "code": "PRT"
+  },
+  "lifetime": {
+    "totalContracts": 1,
+    "supplierCount": 1,
+    "supplierTotalEUR": 7264.29,
+    "buyerCount": 0,
+    "buyerTotalEUR": 0
+  },
+  "politicians": [
+    {
+      "holderId": 12235,
+      "name": "Paulo Manuel Filipe Santos de Matos",
+      "tier": "C",
+      "kinds": [
+        "activity"
+      ],
+      "roles": [
+        "Delegado de vendas"
+      ],
+      "ongoing": true,
+      "exposure": {
+        "contractCount": 1,
+        "totalValueEUR": 7264.29,
+        "ajusteDiretoCount": 1,
+        "ajusteDiretoValueEUR": 7264.29,
+        "distinctBuyers": 1,
+        "firstYear": 2025,
+        "lastYear": 2025,
+        "duringLinkCount": 1,
+        "duringLinkValueEUR": 7264.29
+      }
+    }
+  ],
+  "activity": {
+    "perYear": [
+      {
+        "year": 2025,
+        "supplier": {
+          "count": 1,
+          "valueEUR": 7264.29
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
+      }
+    ],
+    "byProcedureType": {
+      "Ajuste Direto Regime Geral": {
+        "count": 1,
+        "valueEUR": 7264.29
+      }
+    },
+    "supplierTop": [
+      {
+        "id": 12010940,
+        "date": "2025-12-03",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 7264.29,
+        "otherPartyNif": "500900469",
+        "otherPartyName": "Serviço de Utilização Comum dos Hospitais - SUCH",
+        "object": "Aquisição de Equipamento Mobiliário para os Escritórios de Prior Velho"
+      }
+    ],
+    "buyerTop": [],
+    "competitorTop": [],
+    "supplierNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "buyerNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "amendments": {
+      "amendedContractCount": 0,
+      "amendmentDeltaEUR": 0
+    },
+    "discounts": {
+      "withAnuncioCount": 0,
+      "meanDiscountPct": null
+    },
+    "distinctBuyers": 1,
+    "distinctSuppliers": 0,
+    "topBuyers": [
+      {
+        "nif": "500900469",
+        "name": "Serviço de Utilização Comum dos Hospitais - SUCH",
+        "count": 1,
+        "valueEUR": 7264.29
+      }
+    ],
+    "topSuppliers": []
+  }
+}

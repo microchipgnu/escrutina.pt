@@ -9,6 +9,15 @@
       "entity": "Secretaria-Geral do Governo",
       "board": "Secretário-Geral",
       "startDate": "2025-01-01T00:00:00.000Z",
+      "endDate": "2026-05-17T08:12:00.000Z",
+      "natureTypeLabel": "Cessação",
+      "year": 2026
+    },
+    {
+      "role": "Secretário-Geral Adjunto",
+      "entity": "Secretaria-Geral do Governo",
+      "board": "Secretário-Geral",
+      "startDate": "2025-01-01T00:00:00.000Z",
       "endDate": null,
       "natureTypeLabel": "Inicial",
       "year": 2025
@@ -23,15 +32,23 @@
       "year": 2025
     }
   ],
-  "declarationCount": 2,
-  "mostRecentDeclarationId": 4620,
+  "declarationCount": 3,
+  "mostRecentDeclarationId": 14322,
   "parliamentary": null,
   "companies": [
     {
       "nif": "504939378",
       "displayName": "Significado, Lda",
-      "canonicalName": "Significado - Consultoria, Formação e Informática Lda",
+      "canonicalName": "Significado - Consultoria, Formação e Informática, Lda",
       "links": [
+        {
+          "kind": "activity",
+          "declarationId": 14322,
+          "ongoing": true,
+          "declaredRole": "Formador",
+          "declaredStartDate": "2005-02-01T00:00:00Z",
+          "declarationYear": 2026
+        },
         {
           "kind": "activity",
           "declarationId": 4620,
@@ -135,10 +152,88 @@
       }
     },
     {
+      "nif": "516480430",
+      "displayName": "INA",
+      "canonicalName": "INA - INSTITUTO NACIONAL DE ADMINISTRAÇÃO, I.P.",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 14322,
+          "ongoing": true,
+          "declaredRole": "Formador",
+          "declaredStartDate": "2022-04-06T23:00:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "activity",
+          "declarationId": 4620,
+          "ongoing": true,
+          "declaredRole": "Formador",
+          "declaredStartDate": "2022-04-06T23:00:00Z",
+          "declarationYear": 2025
+        },
+        {
+          "kind": "activity",
+          "declarationId": 4613,
+          "ongoing": true,
+          "declaredRole": "Formador",
+          "declaredStartDate": "2022-04-06T23:00:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "C",
+      "exposure": {
+        "contractCount": 100,
+        "totalValueEUR": 1631546.84,
+        "ajusteDiretoCount": 13,
+        "ajusteDiretoValueEUR": 109580,
+        "distinctBuyers": 43,
+        "firstYear": 2022,
+        "lastYear": 2026,
+        "duringLinkCount": 100,
+        "duringLinkValueEUR": 1631546.84,
+        "byYear": [
+          [
+            2022,
+            1,
+            210
+          ],
+          [
+            2023,
+            1,
+            5460
+          ],
+          [
+            2024,
+            33,
+            549500
+          ],
+          [
+            2025,
+            34,
+            579837
+          ],
+          [
+            2026,
+            31,
+            496539.84
+          ]
+        ]
+      }
+    },
+    {
       "nif": "600019152",
       "displayName": "ISCSP",
       "canonicalName": "Instituto Superior de Ciências Sociais e Políticas",
       "links": [
+        {
+          "kind": "activity",
+          "declarationId": 14322,
+          "ongoing": true,
+          "declaredRole": "Professor Universitário Convidado",
+          "declaredStartDate": "2018-03-01T00:00:00Z",
+          "declarationYear": 2026
+        },
         {
           "kind": "activity",
           "declarationId": 4620,
@@ -237,68 +332,6 @@
       }
     },
     {
-      "nif": "516480430",
-      "displayName": "INA",
-      "canonicalName": "Instituto Nacional de Administração, IP",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 4620,
-          "ongoing": true,
-          "declaredRole": "Formador",
-          "declaredStartDate": "2022-04-06T23:00:00Z",
-          "declarationYear": 2025
-        },
-        {
-          "kind": "activity",
-          "declarationId": 4613,
-          "ongoing": true,
-          "declaredRole": "Formador",
-          "declaredStartDate": "2022-04-06T23:00:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "C",
-      "exposure": {
-        "contractCount": 87,
-        "totalValueEUR": 1394246.84,
-        "ajusteDiretoCount": 13,
-        "ajusteDiretoValueEUR": 109580,
-        "distinctBuyers": 37,
-        "firstYear": 2022,
-        "lastYear": 2026,
-        "duringLinkCount": 87,
-        "duringLinkValueEUR": 1394246.84,
-        "byYear": [
-          [
-            2022,
-            1,
-            210
-          ],
-          [
-            2023,
-            1,
-            5460
-          ],
-          [
-            2024,
-            33,
-            549500
-          ],
-          [
-            2025,
-            34,
-            579837
-          ],
-          [
-            2026,
-            18,
-            259239.84
-          ]
-        ]
-      }
-    },
-    {
       "nif": "500909534",
       "displayName": "Sindicato dos Quadros Técnicos do Estado",
       "links": [
@@ -320,6 +353,14 @@
       "links": [
         {
           "kind": "activity",
+          "declarationId": 14322,
+          "ongoing": true,
+          "declaredRole": "Formador",
+          "declaredStartDate": "2008-02-01T00:00:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "activity",
           "declarationId": 4620,
           "ongoing": true,
           "declaredRole": "Formador",
@@ -329,12 +370,30 @@
       ],
       "tier": "C",
       "exposure": null
+    },
+    {
+      "nif": "600088103",
+      "displayName": "Secretaria Geral do Governo",
+      "canonicalName": "Secretaria-Geral do Governo",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 14322,
+          "ongoing": false,
+          "declaredRole": "Secretário Geral Adjunto",
+          "declaredStartDate": "2025-01-01T09:33:00Z",
+          "declaredEndDate": "2026-05-17T08:33:00Z",
+          "declarationYear": 2026
+        }
+      ],
+      "tier": "C",
+      "exposure": null
     }
   ],
   "selfContracting": null,
   "totals": {
-    "linkedCompanies": 5,
+    "linkedCompanies": 6,
     "companiesWithContracts": 3,
-    "totalExposureEUR": 5240917.15
+    "totalExposureEUR": 5478217.15
   }
 }

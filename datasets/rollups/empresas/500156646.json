@@ -7,12 +7,12 @@
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 4,
-    "supplierCount": 4,
-    "supplierTotalEUR": 74982.08,
+    "totalContracts": 5,
+    "supplierCount": 5,
+    "supplierTotalEUR": 195535.3,
     "buyerCount": 0,
     "buyerTotalEUR": 0
   },
@@ -29,15 +29,15 @@
       ],
       "ongoing": false,
       "exposure": {
-        "contractCount": 4,
-        "totalValueEUR": 74982.08,
+        "contractCount": 5,
+        "totalValueEUR": 195535.3,
         "ajusteDiretoCount": 3,
         "ajusteDiretoValueEUR": 34495,
-        "distinctBuyers": 4,
+        "distinctBuyers": 5,
         "firstYear": 2013,
-        "lastYear": 2023,
-        "duringLinkCount": 0,
-        "duringLinkValueEUR": 0
+        "lastYear": 2026,
+        "duringLinkCount": 1,
+        "duringLinkValueEUR": 120553.22
       }
     }
   ],
@@ -78,9 +78,25 @@
           "valueEUR": 0
         },
         "competitorCount": 0
+      },
+      {
+        "year": 2026,
+        "supplier": {
+          "count": 1,
+          "valueEUR": 120553.22
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
       }
     ],
     "byProcedureType": {
+      "Concurso público": {
+        "count": 1,
+        "valueEUR": 120553.22
+      },
       "Consulta Prévia": {
         "count": 1,
         "valueEUR": 40487.08
@@ -91,6 +107,16 @@
       }
     },
     "supplierTop": [
+      {
+        "id": 15384331,
+        "date": "2026-07-18",
+        "procedureType": "Concurso público",
+        "valueEUR": 120553.22,
+        "discountPct": 0.9202,
+        "otherPartyNif": "600082490",
+        "otherPartyName": "Autoridade Nacional de Emergência e Proteção Civil",
+        "object": "Aquisição de maquinaria, para a Força Especial de Proteção Civil, no âmbito do PRR"
+      },
       {
         "id": 9892841,
         "date": "2023-03-02",
@@ -106,7 +132,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 19995,
         "otherPartyNif": "506087000",
-        "otherPartyName": "Município de Cantanhede",
+        "otherPartyName": "MUNICIPIO DE CANTANHEDE",
         "object": "Fornecimento e montagem de carroçaria basculante na viatura Volvo FM 12-46 de matrícula 53-60-XC - AD-CCP-ABS n.º 74/2022"
       },
       {
@@ -115,7 +141,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 8500,
         "otherPartyNif": "500051062",
-        "otherPartyName": "Municipio de Sintra",
+        "otherPartyName": "Município de Sintra",
         "object": "Aquisição de coberturas para carroçarias"
       },
       {
@@ -143,12 +169,27 @@
       "amendmentDeltaEUR": 0
     },
     "discounts": {
-      "withAnuncioCount": 0,
-      "meanDiscountPct": null
+      "withAnuncioCount": 1,
+      "meanDiscountPct": 0.9202,
+      "histogram": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ]
     },
-    "distinctBuyers": 4,
+    "distinctBuyers": 5,
     "distinctSuppliers": 0,
     "topBuyers": [
+      {
+        "nif": "600082490",
+        "name": "Autoridade Nacional de Emergência e Proteção Civil",
+        "count": 1,
+        "valueEUR": 120553.22
+      },
       {
         "nif": "501144218",
         "name": "Município de Sesimbra",
@@ -157,13 +198,13 @@
       },
       {
         "nif": "506087000",
-        "name": "Município de Cantanhede",
+        "name": "MUNICIPIO DE CANTANHEDE",
         "count": 1,
         "valueEUR": 19995
       },
       {
         "nif": "500051062",
-        "name": "Municipio de Sintra",
+        "name": "Município de Sintra",
         "count": 1,
         "valueEUR": 8500
       },

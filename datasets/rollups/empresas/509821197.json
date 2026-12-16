@@ -8,14 +8,14 @@
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 11450,
-    "supplierCount": 136,
-    "supplierTotalEUR": 1021318.78,
-    "buyerCount": 11314,
-    "buyerTotalEUR": 1212042174.62
+    "totalContracts": 12093,
+    "supplierCount": 143,
+    "supplierTotalEUR": 1191764.64,
+    "buyerCount": 11950,
+    "buyerTotalEUR": 1257939133.85
   },
   "politicians": [
     {
@@ -30,8 +30,8 @@
       ],
       "ongoing": false,
       "exposure": {
-        "contractCount": 139,
-        "totalValueEUR": 1054980.08,
+        "contractCount": 143,
+        "totalValueEUR": 1191764.64,
         "ajusteDiretoCount": 88,
         "ajusteDiretoValueEUR": 431427.6,
         "distinctBuyers": 11,
@@ -53,8 +53,8 @@
       ],
       "ongoing": false,
       "exposure": {
-        "contractCount": 139,
-        "totalValueEUR": 1054980.08,
+        "contractCount": 143,
+        "totalValueEUR": 1191764.64,
         "ajusteDiretoCount": 88,
         "ajusteDiretoValueEUR": 431427.6,
         "distinctBuyers": 11,
@@ -76,8 +76,8 @@
       ],
       "ongoing": false,
       "exposure": {
-        "contractCount": 139,
-        "totalValueEUR": 1054980.08,
+        "contractCount": 143,
+        "totalValueEUR": 1191764.64,
         "ajusteDiretoCount": 88,
         "ajusteDiretoValueEUR": 431427.6,
         "distinctBuyers": 11,
@@ -181,8 +181,8 @@
           "valueEUR": 0
         },
         "buyer": {
-          "count": 608,
-          "valueEUR": 96958126.62
+          "count": 606,
+          "valueEUR": 96345253.62
         },
         "competitorCount": 0
       },
@@ -229,8 +229,8 @@
           "valueEUR": 37155.3
         },
         "buyer": {
-          "count": 1238,
-          "valueEUR": 123164854.97
+          "count": 1237,
+          "valueEUR": 123037264.97
         },
         "competitorCount": 0
       },
@@ -241,8 +241,8 @@
           "valueEUR": 3655.2
         },
         "buyer": {
-          "count": 1423,
-          "valueEUR": 112031708.81
+          "count": 1424,
+          "valueEUR": 112539492.4
         },
         "competitorCount": 0
       },
@@ -253,32 +253,32 @@
           "valueEUR": 85504.89
         },
         "buyer": {
-          "count": 1395,
-          "valueEUR": 135079663.42
+          "count": 1397,
+          "valueEUR": 135088219.32
         },
         "competitorCount": 55
       },
       {
         "year": 2026,
         "supplier": {
-          "count": 4,
-          "valueEUR": 48936.3
+          "count": 8,
+          "valueEUR": 185720.86
         },
         "buyer": {
-          "count": 1148,
-          "valueEUR": 225067065.21
+          "count": 1559,
+          "valueEUR": 246575560.97
         },
-        "competitorCount": 8
+        "competitorCount": 27
       }
     ],
     "byProcedureType": {
+      "Contratação excluída II": {
+        "count": 21,
+        "valueEUR": 558659.69
+      },
       "Ajuste Direto Regime Geral": {
         "count": 88,
         "valueEUR": 431427.6
-      },
-      "Contratação excluída II": {
-        "count": 17,
-        "valueEUR": 421875.13
       },
       "Concurso público": {
         "count": 1,
@@ -296,7 +296,7 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 262160.78,
         "otherPartyNif": "517246171",
-        "otherPartyName": "Direção Executiva do Serviço Nacional de Saúde, I. P.",
+        "otherPartyName": "Direção Executiva do Serviço Nacional de Saúde, IP",
         "object": "Protocolo de cedência excecional e temporária do espaço."
       },
       {
@@ -306,7 +306,7 @@
         "valueEUR": 198750,
         "discountPct": 0,
         "otherPartyNif": "508318262",
-        "otherPartyName": "Centro Hospitalar do Tâmega e Sousa, E. P. E.",
+        "otherPartyName": "Unidade Local de Saúde Tâmega e Sousa, E.P.E.",
         "object": "Serviços globais na especialidade de Cardiologia de Intervenção"
       },
       {
@@ -319,12 +319,30 @@
         "object": "Análises clínicas - Pesquisa RNA SARS-Cov 2 no CHUSJ"
       },
       {
+        "id": 15730874,
+        "date": "2026-05-28",
+        "procedureType": "Contratação excluída II",
+        "valueEUR": 71614.46,
+        "otherPartyNif": "506362299",
+        "otherPartyName": "Instituto Português de Oncologia do Porto Francisco Gentil, EPE",
+        "object": "CE 1245/26 - MCDT´s 2026"
+      },
+      {
+        "id": 15739876,
+        "date": "2026-09-28",
+        "procedureType": "Contratação excluída II",
+        "valueEUR": 55000,
+        "otherPartyNif": "508142156",
+        "otherPartyName": "Unidade Local de Saúde de Gaia\\/Espinho, EPE",
+        "object": "MCDT - Área Laboratorial - Necessidades 2026 - Entidades Públicas"
+      },
+      {
         "id": 1377032,
         "date": "2015-01-29",
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 54000,
         "otherPartyNif": "501510150",
-        "otherPartyName": "Hospital Dr. Francisco Zagalo",
+        "otherPartyName": "Hospital Dr. Francisco Zagalo - Ovar",
         "object": "Fornecimento de Unidades de Sangue"
       },
       {
@@ -333,7 +351,7 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 50000,
         "otherPartyNif": "508142156",
-        "otherPartyName": "Unidade Local de Saúde de Gaia/Espinho, E. P. E.",
+        "otherPartyName": "Unidade Local de Saúde de Gaia\\/Espinho, EPE",
         "object": "Aquisição de MCDT’s Patologia – Ano 2025"
       },
       {
@@ -342,7 +360,7 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 36825,
         "otherPartyNif": "507880803",
-        "otherPartyName": "Escola Superior de Enfermagem do Porto",
+        "otherPartyName": "Escola Superior de Enfermagem da Universidade do Porto",
         "object": "Prestação de Serviços de Segurança Higiene e Saúde no Trabalho (SSHST)"
       },
       {
@@ -351,7 +369,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 36000,
         "otherPartyNif": "501510150",
-        "otherPartyName": "Hospital Dr. Francisco Zagalo",
+        "otherPartyName": "Hospital Dr. Francisco Zagalo - Ovar",
         "object": "Unidades Terapeuticas de Sangue"
       },
       {
@@ -360,7 +378,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 26400,
         "otherPartyNif": "501510150",
-        "otherPartyName": "Hospital Dr. Francisco Zagalo",
+        "otherPartyName": "Hospital Dr. Francisco Zagalo - Ovar",
         "object": "49007116-Unidades de Sangue"
       },
       {
@@ -369,7 +387,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 21805.8,
         "otherPartyNif": "501510150",
-        "otherPartyName": "Hospital Dr. Francisco Zagalo",
+        "otherPartyName": "Hospital Dr. Francisco Zagalo - Ovar",
         "object": "AD49007116-Unidades de Sangue"
       },
       {
@@ -387,7 +405,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 18868.78,
         "otherPartyNif": "508142156",
-        "otherPartyName": "Centro Hospitalar Vila Nova de Gaia - Espinho, E. P. E.",
+        "otherPartyName": "Unidade Local de Saúde de Gaia\\/Espinho, EPE",
         "object": "Serviços de MCDT's realizados ao Exterior  na área de Patologia Clinica - 3º e 4º Trimestre (72844)"
       },
       {
@@ -396,7 +414,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 18000,
         "otherPartyNif": "508142156",
-        "otherPartyName": "Centro Hospitalar Vila Nova de Gaia - Espinho, E. P. E.",
+        "otherPartyName": "Unidade Local de Saúde de Gaia\\/Espinho, EPE",
         "object": "MCDT'S realizados Exterior na Àrea de Patologia Clinica-1º Semestre 2015"
       },
       {
@@ -405,7 +423,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 18000,
         "otherPartyNif": "508142156",
-        "otherPartyName": "Centro Hospitalar Vila Nova de Gaia - Espinho, E. P. E.",
+        "otherPartyName": "Unidade Local de Saúde de Gaia\\/Espinho, EPE",
         "object": "MCDT Centro Hosp. São João"
       },
       {
@@ -414,7 +432,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 17820,
         "otherPartyNif": "504441361",
-        "otherPartyName": "INESC Porto - Instituto de Engenharia de Sistemas e Computadores do Porto",
+        "otherPartyName": "INESC TEC - Instituto de Engenharia de Sistemas e Computadores, Tecnologia e Ciência",
         "object": "AS 0003/2015 Contrato de Aquisição de Serviços de Imagem Médica para Ressonância Magnética (RMN) funcional, no âmbito do projeto intitulado "
       },
       {
@@ -423,7 +441,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 15991.7,
         "otherPartyNif": "501510150",
-        "otherPartyName": "HOSPITAL DR FRANCISCO ZAGALO",
+        "otherPartyName": "Hospital Dr. Francisco Zagalo - Ovar",
         "object": "Fornecimento de Unidades de sangue para doentes"
       },
       {
@@ -432,7 +450,7 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 15275,
         "otherPartyNif": "501413197",
-        "otherPartyName": "Faculdade de Medicina da Universidade do Porto",
+        "otherPartyName": "Universidade do Porto - Escola Superior de Enfermagem (ESEP)",
         "object": "AQUISIÇÃO DE CUIDADOS DE SAÚDE"
       },
       {
@@ -441,7 +459,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 15000,
         "otherPartyNif": "501399003",
-        "otherPartyName": "Escola Nacional de Saúde Pública",
+        "otherPartyName": "Escola de Saúde Pública -  Universidade Nova de Lisboa",
         "object": "Prestação de serviço de recolha, criação, validação e análise de dados relativamente a um estudo"
       },
       {
@@ -450,7 +468,7 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 12996.7,
         "otherPartyNif": "508142156",
-        "otherPartyName": "Unidade Local de Saúde de Gaia/Espinho, E. P. E.",
+        "otherPartyName": "Unidade Local de Saúde de Gaia\\/Espinho, EPE",
         "object": "Regularização de MCDT's"
       },
       {
@@ -468,7 +486,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 10000,
         "otherPartyNif": "506362299",
-        "otherPartyName": "Instituto Português de Oncologia do Porto Francisco Gentil, E. P. E.",
+        "otherPartyName": "Instituto Português de Oncologia do Porto Francisco Gentil, EPE",
         "object": "70491625 - Preservação do potencial reprodutivo masculino. Código da portaria: 57772"
       },
       {
@@ -477,8 +495,17 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 8529.3,
         "otherPartyNif": "501510150",
-        "otherPartyName": "HOSPITAL DR FRANCISCO ZAGALO",
+        "otherPartyName": "Hospital Dr. Francisco Zagalo - Ovar",
         "object": "Fornecimento de Unidades de Sangue"
+      },
+      {
+        "id": 16010356,
+        "date": "2026-11-27",
+        "procedureType": "Contratação excluída II",
+        "valueEUR": 7701,
+        "otherPartyNif": "501413197",
+        "otherPartyName": "Universidade do Porto - Escola Superior de Enfermagem (ESEP)",
+        "object": "SERVIÇOS PARA A REALIZAÇÃO DE 17 EXAMES PET/CT"
       },
       {
         "id": 15196046,
@@ -495,7 +522,7 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 7000,
         "otherPartyNif": "508142156",
-        "otherPartyName": "Unidade Local de Saúde de Gaia/Espinho, EPE",
+        "otherPartyName": "Unidade Local de Saúde de Gaia\\/Espinho, EPE",
         "object": "Aquisição de Serviços de MCDT´S – Genética"
       },
       {
@@ -504,7 +531,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 5624.8,
         "otherPartyNif": "501510150",
-        "otherPartyName": "Hospital Dr. Francisco Zagalo",
+        "otherPartyName": "Hospital Dr. Francisco Zagalo - Ovar",
         "object": "Aquisição de unidades de sangue"
       },
       {
@@ -513,7 +540,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 4500.43,
         "otherPartyNif": "501510150",
-        "otherPartyName": "Hospital Dr. Francisco Zagalo",
+        "otherPartyName": "Hospital Dr. Francisco Zagalo - Ovar",
         "object": "49002417-Exames MCDT-anos anteriores"
       },
       {
@@ -522,8 +549,17 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 2700,
         "otherPartyNif": "508142156",
-        "otherPartyName": "Unidade Local de Saúde de Gaia/Espinho, E. P. E.",
+        "otherPartyName": "Unidade Local de Saúde de Gaia\\/Espinho, EPE",
         "object": "Anatomia Patológica 2025"
+      },
+      {
+        "id": 15670590,
+        "date": "2026-09-22",
+        "procedureType": "Contratação excluída II",
+        "valueEUR": 2469.1,
+        "otherPartyNif": "508142156",
+        "otherPartyName": "Unidade Local de Saúde de Gaia\\/Espinho, EPE",
+        "object": "8562326-Regularização de despesa com prestação de serviços de MCDT’s patologia clinica_entidades públicas"
       },
       {
         "id": 6751030,
@@ -540,7 +576,7 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 2170.6,
         "otherPartyNif": "508142156",
-        "otherPartyName": "Unidade Local de Saúde de Gaia/Espinho, EPE",
+        "otherPartyName": "Unidade Local de Saúde de Gaia\\/Espinho, EPE",
         "object": "Regularização MCDT's Anatomia Pub"
       },
       {
@@ -549,7 +585,7 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 1773.6,
         "otherPartyNif": "508142156",
-        "otherPartyName": "Unidade Local de Saúde de Gaia/Espinho, E. P. E.",
+        "otherPartyName": "Unidade Local de Saúde de Gaia\\/Espinho, EPE",
         "object": "Serviços de MCDT´S"
       },
       {
@@ -558,7 +594,7 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 1558.9,
         "otherPartyNif": "508142156",
-        "otherPartyName": "Unidade Local de Saúde de Gaia/Espinho, E. P. E.",
+        "otherPartyName": "Unidade Local de Saúde de Gaia\\/Espinho, EPE",
         "object": "MCDT's"
       },
       {
@@ -567,7 +603,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 1287.2,
         "otherPartyNif": "501510150",
-        "otherPartyName": "Hospital Dr. Francisco Zagalo",
+        "otherPartyName": "Hospital Dr. Francisco Zagalo - Ovar",
         "object": "MCDT-Analises a utentes"
       },
       {
@@ -576,7 +612,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 1200,
         "otherPartyNif": "501510150",
-        "otherPartyName": "Hospital Dr. Francisco Zagalo",
+        "otherPartyName": "Hospital Dr. Francisco Zagalo - Ovar",
         "object": "49003817-Exames de MCDT Analises clinicas"
       },
       {
@@ -585,7 +621,7 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 1053.05,
         "otherPartyNif": "508142156",
-        "otherPartyName": "Unidade Local de Saúde de Gaia/Espinho, E. P. E.",
+        "otherPartyName": "Unidade Local de Saúde de Gaia\\/Espinho, EPE",
         "object": "Regularização de despesa com prestação de serviços de MCDT’s"
       },
       {
@@ -594,7 +630,7 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 644.6,
         "otherPartyNif": "508142156",
-        "otherPartyName": "Unidade Local de Saúde de Gaia/Espinho, E. P. E.",
+        "otherPartyName": "Unidade Local de Saúde de Gaia\\/Espinho, EPE",
         "object": "MCDT's"
       },
       {
@@ -603,7 +639,7 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 528.6,
         "otherPartyNif": "508142156",
-        "otherPartyName": "Unidade Local de Saúde de Gaia/Espinho, E. P. E.",
+        "otherPartyName": "Unidade Local de Saúde de Gaia\\/Espinho, EPE",
         "object": "Regularização de Despesa MCDT´S"
       },
       {
@@ -612,7 +648,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 463.7,
         "otherPartyNif": "506362299",
-        "otherPartyName": "Instituto Português de Oncologia do Porto Francisco Gentil, E. P. E.",
+        "otherPartyName": "Instituto Português de Oncologia do Porto Francisco Gentil, EPE",
         "object": "DIVERSOS TC"
       },
       {
@@ -621,7 +657,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 419.8,
         "otherPartyNif": "506362299",
-        "otherPartyName": "Instituto Português de Oncologia do Porto Francisco Gentil, E. P. E.",
+        "otherPartyName": "Instituto Português de Oncologia do Porto Francisco Gentil, EPE",
         "object": "PC 71261021 - RM CARDIACA MORFOLOGICA E FUNCIONAL,  SUPLEMENTO DE ANGIO-RM COM GADOLINIO"
       },
       {
@@ -630,7 +666,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 419.8,
         "otherPartyNif": "506362299",
-        "otherPartyName": "Instituto Português de Oncologia do Porto Francisco Gentil, E. P. E.",
+        "otherPartyName": "Instituto Português de Oncologia do Porto Francisco Gentil, EPE",
         "object": "000609/21 - RM CARDIACA MORFOLOGICA E FUNCIONAL,  SUPLEMENTO DE ANGIO-RM COM GADOLINIO"
       },
       {
@@ -639,7 +675,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 285.3,
         "otherPartyNif": "506362299",
-        "otherPartyName": "Instituto Português de Oncologia do Porto Francisco Gentil, E. P. E.",
+        "otherPartyName": "Instituto Português de Oncologia do Porto Francisco Gentil, EPE",
         "object": "PC0571/21 - TC CARDIACA 6885837"
       },
       {
@@ -648,7 +684,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 284.5,
         "otherPartyNif": "506362299",
-        "otherPartyName": "Instituto Português de Oncologia do Porto Francisco Gentil, E. P. E.",
+        "otherPartyName": "Instituto Português de Oncologia do Porto Francisco Gentil, EPE",
         "object": "Deteção e identificação molecular de agente infeccioso, cada agente ."
       },
       {
@@ -657,7 +693,7 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 264,
         "otherPartyNif": "508142156",
-        "otherPartyName": "Unidade Local de Saúde de Gaia/Espinho, E. P. E.",
+        "otherPartyName": "Unidade Local de Saúde de Gaia\\/Espinho, EPE",
         "object": "Regularização de MCDT's"
       },
       {
@@ -666,7 +702,7 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 263,
         "otherPartyNif": "508142156",
-        "otherPartyName": "Unidade Local de Saúde de Gaia/Espinho, E. P. E.",
+        "otherPartyName": "Unidade Local de Saúde de Gaia\\/Espinho, EPE",
         "object": "Serviços de MCDT´S"
       },
       {
@@ -675,7 +711,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 226,
         "otherPartyNif": "506362299",
-        "otherPartyName": "Instituto Português de Oncologia do Porto Francisco Gentil, E. P. E.",
+        "otherPartyName": "Instituto Português de Oncologia do Porto Francisco Gentil, EPE",
         "object": "Chlamydia trachomatis / Neisseria gonorrhoeae; Deteção e identificação molecular de agente infeccioso, cada agente ."
       },
       {
@@ -684,7 +720,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 217.3,
         "otherPartyNif": "506362299",
-        "otherPartyName": "Instituto Português de Oncologia do Porto Francisco Gentil, E. P. E.",
+        "otherPartyName": "Instituto Português de Oncologia do Porto Francisco Gentil, EPE",
         "object": "PC0795/21 - CONGELAÇÃO DE ESPERMA 91399706"
       },
       {
@@ -693,7 +729,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 217.3,
         "otherPartyNif": "506362299",
-        "otherPartyName": "Instituto Português de Oncologia do Porto Francisco Gentil, E. P. E.",
+        "otherPartyName": "Instituto Português de Oncologia do Porto Francisco Gentil, EPE",
         "object": "PC0762/21 - EXAMES AO EXTERIOR"
       },
       {
@@ -702,7 +738,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 217.3,
         "otherPartyNif": "506362299",
-        "otherPartyName": "Instituto Português de Oncologia do Porto Francisco Gentil, E. P. E.",
+        "otherPartyName": "Instituto Português de Oncologia do Porto Francisco Gentil, EPE",
         "object": "PC 0761/21 - MCDT´s"
       },
       {
@@ -711,7 +747,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 217.3,
         "otherPartyNif": "506362299",
-        "otherPartyName": "Instituto Português de Oncologia do Porto Francisco Gentil, E. P. E.",
+        "otherPartyName": "Instituto Português de Oncologia do Porto Francisco Gentil, EPE",
         "object": "Congelação de esperma."
       },
       {
@@ -720,7 +756,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 217.3,
         "otherPartyNif": "506362299",
-        "otherPartyName": "Instituto Português de Oncologia do Porto Francisco Gentil, E. P. E.",
+        "otherPartyName": "Instituto Português de Oncologia do Porto Francisco Gentil, EPE",
         "object": "Congelação de esperma"
       },
       {
@@ -729,7 +765,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 217.3,
         "otherPartyNif": "506362299",
-        "otherPartyName": "Instituto Português de Oncologia do Porto Francisco Gentil, E. P. E.",
+        "otherPartyName": "Instituto Português de Oncologia do Porto Francisco Gentil, EPE",
         "object": "Congelação de esperma."
       },
       {
@@ -738,7 +774,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 210.7,
         "otherPartyNif": "506362299",
-        "otherPartyName": "Instituto Português de Oncologia do Porto Francisco Gentil, E. P. E.",
+        "otherPartyName": "Instituto Português de Oncologia do Porto Francisco Gentil, EPE",
         "object": "TC, coronariografia (Angio-TC)."
       },
       {
@@ -747,7 +783,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 204.7,
         "otherPartyNif": "506362299",
-        "otherPartyName": "Instituto Português de Oncologia do Porto Francisco Gentil, E. P. E.",
+        "otherPartyName": "Instituto Português de Oncologia do Porto Francisco Gentil, EPE",
         "object": "921/21 - PROVA DE ESFORÇO"
       },
       {
@@ -756,7 +792,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 204.7,
         "otherPartyNif": "506362299",
-        "otherPartyName": "Instituto Português de Oncologia do Porto Francisco Gentil, E. P. E.",
+        "otherPartyName": "Instituto Português de Oncologia do Porto Francisco Gentil, EPE",
         "object": "821/21 - PROVA DE ESFORÇO"
       },
       {
@@ -765,7 +801,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 204.7,
         "otherPartyNif": "506362299",
-        "otherPartyName": "Instituto Português de Oncologia do Porto Francisco Gentil, E. P. E.",
+        "otherPartyName": "Instituto Português de Oncologia do Porto Francisco Gentil, EPE",
         "object": "Prova de esforço"
       },
       {
@@ -774,7 +810,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 196,
         "otherPartyNif": "506362299",
-        "otherPartyName": "Instituto Português de Oncologia do Porto Francisco Gentil, E. P. E.",
+        "otherPartyName": "Instituto Português de Oncologia do Porto Francisco Gentil, EPE",
         "object": "ANÁLISES DIVERSAS"
       },
       {
@@ -783,7 +819,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 186,
         "otherPartyNif": "506362299",
-        "otherPartyName": "Instituto Português de Oncologia do Porto Francisco Gentil, E. P. E.",
+        "otherPartyName": "Instituto Português de Oncologia do Porto Francisco Gentil, EPE",
         "object": "VHC (vírus hepatite C)"
       },
       {
@@ -792,7 +828,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 186,
         "otherPartyNif": "506362299",
-        "otherPartyName": "Instituto Português de Oncologia do Porto Francisco Gentil, E. P. E.",
+        "otherPartyName": "Instituto Português de Oncologia do Porto Francisco Gentil, EPE",
         "object": "VHC (vírus hepatite C) - genotipagem ; VHC (vírus hepatite C) - RNA qualitativo."
       },
       {
@@ -801,7 +837,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 183.9,
         "otherPartyNif": "506362299",
-        "otherPartyName": "Instituto Português de Oncologia do Porto Francisco Gentil, E. P. E.",
+        "otherPartyName": "Instituto Português de Oncologia do Porto Francisco Gentil, EPE",
         "object": "SERVIÇOS DIVERSOS"
       },
       {
@@ -810,7 +846,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 159.1,
         "otherPartyNif": "506362299",
-        "otherPartyName": "Instituto Português de Oncologia do Porto Francisco Gentil, E. P. E.",
+        "otherPartyName": "Instituto Português de Oncologia do Porto Francisco Gentil, EPE",
         "object": "Deteção e identificação molecular de agente infeccioso, cada agente ."
       },
       {
@@ -819,7 +855,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 139.3,
         "otherPartyNif": "506362299",
-        "otherPartyName": "Instituto Português de Oncologia do Porto Francisco Gentil, E. P. E.",
+        "otherPartyName": "Instituto Português de Oncologia do Porto Francisco Gentil, EPE",
         "object": "RNA viral - pesquisa não especificada."
       },
       {
@@ -828,7 +864,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 139.3,
         "otherPartyNif": "506362299",
-        "otherPartyName": "Instituto Português de Oncologia do Porto Francisco Gentil, E. P. E.",
+        "otherPartyName": "Instituto Português de Oncologia do Porto Francisco Gentil, EPE",
         "object": "RNA viral - pesquisa não especificada."
       },
       {
@@ -837,7 +873,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 139.2,
         "otherPartyNif": "506362299",
-        "otherPartyName": "Instituto Português de Oncologia do Porto Francisco Gentil, E. P. E.",
+        "otherPartyName": "Instituto Português de Oncologia do Porto Francisco Gentil, EPE",
         "object": "Broncoscopia rígida"
       },
       {
@@ -846,7 +882,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 139.2,
         "otherPartyNif": "506362299",
-        "otherPartyName": "Instituto Português de Oncologia do Porto Francisco Gentil, E. P. E.",
+        "otherPartyName": "Instituto Português de Oncologia do Porto Francisco Gentil, EPE",
         "object": "Broncoscopia rígida"
       },
       {
@@ -855,7 +891,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 139.2,
         "otherPartyNif": "506362299",
-        "otherPartyName": "Instituto Português de Oncologia do Porto Francisco Gentil, E. P. E.",
+        "otherPartyName": "Instituto Português de Oncologia do Porto Francisco Gentil, EPE",
         "object": "70174225 - Broncoscopia rígida . Código da portaria: 81920"
       },
       {
@@ -864,7 +900,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 125.6,
         "otherPartyNif": "506362299",
-        "otherPartyName": "Instituto Português de Oncologia do Porto Francisco Gentil, E. P. E.",
+        "otherPartyName": "Instituto Português de Oncologia do Porto Francisco Gentil, EPE",
         "object": "Hemocromatose - estudo do gene HFE"
       },
       {
@@ -873,7 +909,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 116.2,
         "otherPartyNif": "506362299",
-        "otherPartyName": "Instituto Português de Oncologia do Porto Francisco Gentil, E. P. E.",
+        "otherPartyName": "Instituto Português de Oncologia do Porto Francisco Gentil, EPE",
         "object": "Deteção e identificação molecular de agente infeccioso, cada agente . Código da portaria: 26250"
       },
       {
@@ -882,7 +918,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 116.07,
         "otherPartyNif": "506362299",
-        "otherPartyName": "Instituto Português de Oncologia do Porto Francisco Gentil, E. P. E.",
+        "otherPartyName": "Instituto Português de Oncologia do Porto Francisco Gentil, EPE",
         "object": "episódio de urgência nº 25013079"
       },
       {
@@ -891,7 +927,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 116.07,
         "otherPartyNif": "506362299",
-        "otherPartyName": "Instituto Português de Oncologia do Porto Francisco Gentil, E. P. E.",
+        "otherPartyName": "Instituto Português de Oncologia do Porto Francisco Gentil, EPE",
         "object": "EPISODIO DE URGENCIA"
       },
       {
@@ -899,7 +935,7 @@
         "procedureType": "Ajuste direto simplificado",
         "valueEUR": 112.95,
         "otherPartyNif": "506362299",
-        "otherPartyName": "Instituto Português de Oncologia do Porto Francisco Gentil, E. P. E.",
+        "otherPartyName": "Instituto Português de Oncologia do Porto Francisco Gentil, EPE",
         "object": "IMPLANTAÇÃO DE CARDIOVERSOR-DESFIBRILHADOR AUTOMÁTICO DE CÂMARA ÚNICA (ACRESCE CUSTO DA PRÓTESE); PRIMEIRA CONSULTA COM A PRESENÇA DO UTENTE"
       },
       {
@@ -908,7 +944,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 107.8,
         "otherPartyNif": "506362299",
-        "otherPartyName": "Instituto Português de Oncologia do Porto Francisco Gentil, E. P. E.",
+        "otherPartyName": "Instituto Português de Oncologia do Porto Francisco Gentil, EPE",
         "object": "PCR CHLAMYDIA. Código da portaria: 26183 Anticorpos para Coxiella burnetii fase 1¿ IgG. Código da portaria: 26419"
       },
       {
@@ -917,7 +953,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 102.5,
         "otherPartyNif": "506362299",
-        "otherPartyName": "Instituto Português de Oncologia do Porto Francisco Gentil, E. P. E.",
+        "otherPartyName": "Instituto Português de Oncologia do Porto Francisco Gentil, EPE",
         "object": "PC0318/21 - DNA VIRAL 87937097"
       },
       {
@@ -926,7 +962,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 102.5,
         "otherPartyNif": "506362299",
-        "otherPartyName": "Instituto Português de Oncologia do Porto Francisco Gentil, E. P. E.",
+        "otherPartyName": "Instituto Português de Oncologia do Porto Francisco Gentil, EPE",
         "object": "DNA viral - pesquisa não especificada"
       },
       {
@@ -935,7 +971,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 102.5,
         "otherPartyNif": "506362299",
-        "otherPartyName": "Instituto Português de Oncologia do Porto Francisco Gentil, E. P. E.",
+        "otherPartyName": "Instituto Português de Oncologia do Porto Francisco Gentil, EPE",
         "object": "DNA viral - pesquisa não especificada."
       },
       {
@@ -944,7 +980,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 102.5,
         "otherPartyNif": "506362299",
-        "otherPartyName": "Instituto Português de Oncologia do Porto Francisco Gentil, E. P. E.",
+        "otherPartyName": "Instituto Português de Oncologia do Porto Francisco Gentil, EPE",
         "object": "DNA viral - pesquisa não especificada."
       },
       {
@@ -953,7 +989,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 102.5,
         "otherPartyNif": "506362299",
-        "otherPartyName": "Instituto Português de Oncologia do Porto Francisco Gentil, E. P. E.",
+        "otherPartyName": "Instituto Português de Oncologia do Porto Francisco Gentil, EPE",
         "object": "DNA viral - pesquisa não especificada."
       },
       {
@@ -962,7 +998,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 100,
         "otherPartyNif": "506362299",
-        "otherPartyName": "Instituto Português de Oncologia do Porto Francisco Gentil, E. P. E.",
+        "otherPartyName": "Instituto Português de Oncologia do Porto Francisco Gentil, EPE",
         "object": "Código da portaria: 57772"
       },
       {
@@ -971,7 +1007,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 100,
         "otherPartyNif": "506362299",
-        "otherPartyName": "Instituto Português de Oncologia do Porto Francisco Gentil, E. P. E.",
+        "otherPartyName": "Instituto Português de Oncologia do Porto Francisco Gentil, EPE",
         "object": "EXAME"
       },
       {
@@ -980,7 +1016,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 93.1,
         "otherPartyNif": "508142156",
-        "otherPartyName": "Centro Hospitalar Vila Nova de Gaia - Espinho, E. P. E.",
+        "otherPartyName": "Unidade Local de Saúde de Gaia\\/Espinho, EPE",
         "object": "Aquisição de MCDT's de Dezembro 2014"
       },
       {
@@ -989,7 +1025,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 93.1,
         "otherPartyNif": "508142156",
-        "otherPartyName": "Centro Hospitalar Vila Nova de Gaia - Espinho, E. P. E.",
+        "otherPartyName": "Unidade Local de Saúde de Gaia\\/Espinho, EPE",
         "object": "Aquisição de MCDT's de Dezembro 2014"
       },
       {
@@ -997,7 +1033,7 @@
         "procedureType": "Ajuste direto simplificado",
         "valueEUR": 87.95,
         "otherPartyNif": "506362299",
-        "otherPartyName": "Instituto Português de Oncologia do Porto Francisco Gentil, E. P. E.",
+        "otherPartyName": "Instituto Português de Oncologia do Porto Francisco Gentil, EPE",
         "object": "MICROCITOSES ATÍPICAS - PESQUISA DE MUTAÇÕES DO GENE DMT1. CÓDIGO DA PORTARIA: 36228 - 70484820"
       },
       {
@@ -1005,7 +1041,7 @@
         "procedureType": "Ajuste direto simplificado",
         "valueEUR": 87.95,
         "otherPartyNif": "506362299",
-        "otherPartyName": "Instituto Português de Oncologia do Porto Francisco Gentil, E. P. E.",
+        "otherPartyName": "Instituto Português de Oncologia do Porto Francisco Gentil, EPE",
         "object": "MICROCITOSES ATÍPICAS - PESQUISA DE MUTAÇÕES DO GENE DMT1. CÓDIGO DA PORTARIA: 36228 - 70485320"
       },
       {
@@ -1013,7 +1049,7 @@
         "procedureType": "Ajuste direto simplificado",
         "valueEUR": 87.95,
         "otherPartyNif": "506362299",
-        "otherPartyName": "Instituto Português de Oncologia do Porto Francisco Gentil, E. P. E.",
+        "otherPartyName": "Instituto Português de Oncologia do Porto Francisco Gentil, EPE",
         "object": "RNA VIRAL - PESQUISA NÃO ESPECIFICADA. CÓDIGO DA PORTARIA: 26338 - 70501520"
       },
       {
@@ -1021,7 +1057,7 @@
         "procedureType": "Ajuste direto simplificado",
         "valueEUR": 87.95,
         "otherPartyNif": "506362299",
-        "otherPartyName": "Instituto Português de Oncologia do Porto Francisco Gentil, E. P. E.",
+        "otherPartyName": "Instituto Português de Oncologia do Porto Francisco Gentil, EPE",
         "object": "RNA VIRAL - PESQUISA NÃO ESPECIFICADA. CÓDIGO DA PORTARIA: 26338 - 70484720"
       },
       {
@@ -1029,7 +1065,7 @@
         "procedureType": "Ajuste direto simplificado",
         "valueEUR": 87.95,
         "otherPartyNif": "506362299",
-        "otherPartyName": "Instituto Português de Oncologia do Porto Francisco Gentil, E. P. E.",
+        "otherPartyName": "Instituto Português de Oncologia do Porto Francisco Gentil, EPE",
         "object": "RNA VIRAL - PESQUISA NÃO ESPECIFICADA. CÓDIGO DA PORTARIA: 26338 - 70496820"
       },
       {
@@ -1037,7 +1073,7 @@
         "procedureType": "Ajuste direto simplificado",
         "valueEUR": 87.95,
         "otherPartyNif": "506362299",
-        "otherPartyName": "Instituto Português de Oncologia do Porto Francisco Gentil, E. P. E.",
+        "otherPartyName": "Instituto Português de Oncologia do Porto Francisco Gentil, EPE",
         "object": "RNA VIRAL - PESQUISA NÃO ESPECIFICADA. CÓDIGO DA PORTARIA: 26338 - 70496220"
       },
       {
@@ -1045,7 +1081,7 @@
         "procedureType": "Ajuste direto simplificado",
         "valueEUR": 87.95,
         "otherPartyNif": "506362299",
-        "otherPartyName": "Instituto Português de Oncologia do Porto Francisco Gentil, E. P. E.",
+        "otherPartyName": "Instituto Português de Oncologia do Porto Francisco Gentil, EPE",
         "object": "RNA VIRAL - PESQUISA NÃO ESPECIFICADA. CÓDIGO DA PORTARIA: 26338 - 70485820"
       },
       {
@@ -1053,7 +1089,7 @@
         "procedureType": "Ajuste direto simplificado",
         "valueEUR": 87.95,
         "otherPartyNif": "506362299",
-        "otherPartyName": "Instituto Português de Oncologia do Porto Francisco Gentil, E. P. E.",
+        "otherPartyName": "Instituto Português de Oncologia do Porto Francisco Gentil, EPE",
         "object": "RNA VIRAL - PESQUISA NÃO ESPECIFICADA. CÓDIGO DA PORTARIA: 26338 - 70477220"
       },
       {
@@ -1061,7 +1097,7 @@
         "procedureType": "Ajuste direto simplificado",
         "valueEUR": 87.95,
         "otherPartyNif": "506362299",
-        "otherPartyName": "Instituto Português de Oncologia do Porto Francisco Gentil, E. P. E.",
+        "otherPartyName": "Instituto Português de Oncologia do Porto Francisco Gentil, EPE",
         "object": "MICROCITOSES ATÍPICAS - PESQUISA DE MUTAÇÕES DO GENE DMT1. CÓDIGO DA PORTARIA: 36228 - 70523120"
       },
       {
@@ -1069,7 +1105,7 @@
         "procedureType": "Ajuste direto simplificado",
         "valueEUR": 87.95,
         "otherPartyNif": "506362299",
-        "otherPartyName": "Instituto Português de Oncologia do Porto Francisco Gentil, E. P. E.",
+        "otherPartyName": "Instituto Português de Oncologia do Porto Francisco Gentil, EPE",
         "object": "MICROCITOSES ATÍPICAS - PESQUISA DE MUTAÇÕES DO GENE DMT1. CÓDIGO DA PORTARIA: 36228 - 70523920"
       },
       {
@@ -1077,7 +1113,7 @@
         "procedureType": "Ajuste direto simplificado",
         "valueEUR": 87.95,
         "otherPartyNif": "506362299",
-        "otherPartyName": "Instituto Português de Oncologia do Porto Francisco Gentil, E. P. E.",
+        "otherPartyName": "Instituto Português de Oncologia do Porto Francisco Gentil, EPE",
         "object": "MICROCITOSES ATÍPICAS - PESQUISA DE MUTAÇÕES DO GENE DMT1. CÓDIGO DA PORTARIA: 36228 - 70522920"
       },
       {
@@ -1085,7 +1121,7 @@
         "procedureType": "Ajuste direto simplificado",
         "valueEUR": 87.95,
         "otherPartyNif": "506362299",
-        "otherPartyName": "Instituto Português de Oncologia do Porto Francisco Gentil, E. P. E.",
+        "otherPartyName": "Instituto Português de Oncologia do Porto Francisco Gentil, EPE",
         "object": "MICROCITOSES ATÍPICAS - PESQUISA DE MUTAÇÕES DO GENE DMT1. CÓDIGO DA PORTARIA: 36228 - 70522720"
       },
       {
@@ -1093,7 +1129,7 @@
         "procedureType": "Ajuste direto simplificado",
         "valueEUR": 87.95,
         "otherPartyNif": "506362299",
-        "otherPartyName": "Instituto Português de Oncologia do Porto Francisco Gentil, E. P. E.",
+        "otherPartyName": "Instituto Português de Oncologia do Porto Francisco Gentil, EPE",
         "object": "70504521 - RNA VIRAL"
       },
       {
@@ -1101,7 +1137,7 @@
         "procedureType": "Ajuste direto simplificado",
         "valueEUR": 87.95,
         "otherPartyNif": "506362299",
-        "otherPartyName": "Instituto Português de Oncologia do Porto Francisco Gentil, E. P. E.",
+        "otherPartyName": "Instituto Português de Oncologia do Porto Francisco Gentil, EPE",
         "object": "70504421 - RNA VIRAL"
       },
       {
@@ -1109,7 +1145,7 @@
         "procedureType": "Ajuste direto simplificado",
         "valueEUR": 87.95,
         "otherPartyNif": "506362299",
-        "otherPartyName": "Instituto Português de Oncologia do Porto Francisco Gentil, E. P. E.",
+        "otherPartyName": "Instituto Português de Oncologia do Porto Francisco Gentil, EPE",
         "object": "70504321 - RNA VIRAL"
       },
       {
@@ -1117,7 +1153,7 @@
         "procedureType": "Ajuste direto simplificado",
         "valueEUR": 87.95,
         "otherPartyNif": "506362299",
-        "otherPartyName": "Instituto Português de Oncologia do Porto Francisco Gentil, E. P. E.",
+        "otherPartyName": "Instituto Português de Oncologia do Porto Francisco Gentil, EPE",
         "object": "MICROCITOSES ATIPICAS"
       },
       {
@@ -1125,7 +1161,7 @@
         "procedureType": "Ajuste direto simplificado",
         "valueEUR": 87.95,
         "otherPartyNif": "506362299",
-        "otherPartyName": "Instituto Português de Oncologia do Porto Francisco Gentil, E. P. E.",
+        "otherPartyName": "Instituto Português de Oncologia do Porto Francisco Gentil, EPE",
         "object": "70485520 - RNA VIRAL"
       },
       {
@@ -1133,40 +1169,8 @@
         "procedureType": "Ajuste direto simplificado",
         "valueEUR": 87.95,
         "otherPartyNif": "506362299",
-        "otherPartyName": "Instituto Português de Oncologia do Porto Francisco Gentil, E. P. E.",
+        "otherPartyName": "Instituto Português de Oncologia do Porto Francisco Gentil, EPE",
         "object": "70483620 - RNA VIRAL"
-      },
-      {
-        "id": 9150680,
-        "procedureType": "Ajuste direto simplificado",
-        "valueEUR": 87.95,
-        "otherPartyNif": "506362299",
-        "otherPartyName": "Instituto Português de Oncologia do Porto Francisco Gentil, E. P. E.",
-        "object": "70467120 - RNA VIRAL"
-      },
-      {
-        "id": 9150698,
-        "procedureType": "Ajuste direto simplificado",
-        "valueEUR": 87.95,
-        "otherPartyNif": "506362299",
-        "otherPartyName": "Instituto Português de Oncologia do Porto Francisco Gentil, E. P. E.",
-        "object": "70473420 - RNA VIRAL"
-      },
-      {
-        "id": 9150732,
-        "procedureType": "Ajuste direto simplificado",
-        "valueEUR": 87.95,
-        "otherPartyNif": "506362299",
-        "otherPartyName": "Instituto Português de Oncologia do Porto Francisco Gentil, E. P. E.",
-        "object": "70476820 - RNA VIRAL"
-      },
-      {
-        "id": 9150762,
-        "procedureType": "Ajuste direto simplificado",
-        "valueEUR": 87.95,
-        "otherPartyNif": "506362299",
-        "otherPartyName": "Instituto Português de Oncologia do Porto Francisco Gentil, E. P. E.",
-        "object": "70476720 - RNA VIRAL"
       }
     ],
     "buyerTop": [
@@ -1175,6 +1179,7 @@
         "date": "2021-12-31",
         "procedureType": "Concurso público",
         "valueEUR": 38954396.16,
+        "discountPct": 0.0085,
         "otherPartyNif": "500900469",
         "otherPartyName": "SUCH | Serviço de Utilização Comum dos Hospitais",
         "object": "Aquisição de Serviços de Alimentação com Remodelação das Instalações de Cozinha e Refeitório e\r Fornecimento de Cozinha Temporária para o Ce"
@@ -1204,8 +1209,8 @@
         "valueEUR": 8838039.3,
         "valueAmendedEUR": 9946657.32,
         "discountPct": 0,
-        "otherPartyNif": "500646791",
-        "otherPartyName": "Fujitsu Technology Solutions, Lda.",
+        "otherPartyNif": "509235689",
+        "otherPartyName": "SNL IBÉRICA SOCIEDADE DE LAVANDARIAS LDA",
         "object": "Prestação de Serviços de Lavandaria ao Centro Hospitalar de S. João, E.P.E. com instalação de sistema de rastreabilidade têxtil"
       },
       {
@@ -1533,8 +1538,8 @@
         "procedureType": "Concurso público",
         "valueEUR": 3463619.07,
         "discountPct": 0.1341,
-        "otherPartyNif": "500058806",
-        "otherPartyName": "CARI Construtores, S.A.",
+        "otherPartyNif": "501489126",
+        "otherPartyName": "DST DOMINGOS DA SILVA TEIXEIRA, S.A",
         "object": "Empreitada de Construção de Centro de Endoscopia Digestiva"
       },
       {
@@ -1631,12 +1636,21 @@
     ],
     "competitorTop": [
       {
+        "id": 15589981,
+        "date": "2026-09-03",
+        "procedureType": "Contratação excluída II",
+        "valueEUR": 588286.7,
+        "otherPartyNif": "508481287",
+        "otherPartyName": "Unidade Local de Saúde de Santa Maria, E. P. E.",
+        "object": "Prestação de serviços de MCDT´s referentes a análises clínicas relativos a Termos de Responsabilidade emitidos pelo Gabinete de Termos de Re"
+      },
+      {
         "id": 11370004,
         "date": "2025-04-17",
         "procedureType": "Contratação excluída II",
         "valueEUR": 288000,
         "otherPartyNif": "508142156",
-        "otherPartyName": "Unidade Local de Saúde de Gaia/Espinho, E. P. E.",
+        "otherPartyName": "Unidade Local de Saúde de Gaia\\/Espinho, EPE",
         "object": "Aquisição de MCDT’s Patologia – Ano 2025"
       },
       {
@@ -1645,7 +1659,7 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 184744.1,
         "otherPartyNif": "508142156",
-        "otherPartyName": "Unidade Local de Saúde de Gaia/Espinho, E. P. E.",
+        "otherPartyName": "Unidade Local de Saúde de Gaia\\/Espinho, EPE",
         "object": "Regularização de MCDT's"
       },
       {
@@ -1654,7 +1668,7 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 178008.4,
         "otherPartyNif": "508142156",
-        "otherPartyName": "Unidade Local de Saúde de Gaia/Espinho, E. P. E.",
+        "otherPartyName": "Unidade Local de Saúde de Gaia\\/Espinho, EPE",
         "object": "Serviços de MCDT´S"
       },
       {
@@ -1663,7 +1677,7 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 140000,
         "otherPartyNif": "508142156",
-        "otherPartyName": "Unidade Local de Saúde de Gaia/Espinho, EPE",
+        "otherPartyName": "Unidade Local de Saúde de Gaia\\/Espinho, EPE",
         "object": "Aquisição de Serviços de MCDT´S – Genética"
       },
       {
@@ -1672,7 +1686,7 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 139433.7,
         "otherPartyNif": "508142156",
-        "otherPartyName": "Unidade Local de Saúde de Gaia/Espinho, E. P. E.",
+        "otherPartyName": "Unidade Local de Saúde de Gaia\\/Espinho, EPE",
         "object": "MCDT's"
       },
       {
@@ -1681,8 +1695,17 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 117743.64,
         "otherPartyNif": "508142156",
-        "otherPartyName": "Unidade Local de Saúde de Gaia/Espinho, E. P. E.",
+        "otherPartyName": "Unidade Local de Saúde de Gaia\\/Espinho, EPE",
         "object": "Serviços de MCDT´S"
+      },
+      {
+        "id": 15739881,
+        "date": "2026-09-28",
+        "procedureType": "Contratação excluída II",
+        "valueEUR": 100000,
+        "otherPartyNif": "508142156",
+        "otherPartyName": "Unidade Local de Saúde de Gaia\\/Espinho, EPE",
+        "object": "MCDT - Área Laboratorial - Necessidades 2026 - Entidades Públicas"
       },
       {
         "id": 11370024,
@@ -1690,7 +1713,7 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 79000,
         "otherPartyNif": "508142156",
-        "otherPartyName": "Unidade Local de Saúde de Gaia/Espinho, E. P. E.",
+        "otherPartyName": "Unidade Local de Saúde de Gaia\\/Espinho, EPE",
         "object": "Aquisição de MCDT’s Patologia – Ano 2025"
       },
       {
@@ -1699,7 +1722,7 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 78000,
         "otherPartyNif": "508142156",
-        "otherPartyName": "Unidade Local de Saúde de Gaia/Espinho, E. P. E.",
+        "otherPartyName": "Unidade Local de Saúde de Gaia\\/Espinho, EPE",
         "object": "Aquisição de MCDT’s Patologia – Ano 2025"
       },
       {
@@ -1708,7 +1731,7 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 73451.05,
         "otherPartyNif": "508142156",
-        "otherPartyName": "Unidade Local de Saúde de Gaia/Espinho, E. P. E.",
+        "otherPartyName": "Unidade Local de Saúde de Gaia\\/Espinho, EPE",
         "object": "Serviços de MCDT´S"
       },
       {
@@ -1717,8 +1740,17 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 72006.4,
         "otherPartyNif": "508142156",
-        "otherPartyName": "Unidade Local de Saúde de Gaia/Espinho, E. P. E.",
+        "otherPartyName": "Unidade Local de Saúde de Gaia\\/Espinho, EPE",
         "object": "Serviços de MCDT´S"
+      },
+      {
+        "id": 15670593,
+        "date": "2026-09-22",
+        "procedureType": "Contratação excluída II",
+        "valueEUR": 70926.15,
+        "otherPartyNif": "508142156",
+        "otherPartyName": "Unidade Local de Saúde de Gaia\\/Espinho, EPE",
+        "object": "8562326-Regularização de despesa com prestação de serviços de MCDT’s patologia clinica_entidades públicas"
       },
       {
         "id": 11577609,
@@ -1726,7 +1758,7 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 57966,
         "otherPartyNif": "508142156",
-        "otherPartyName": "Unidade Local de Saúde de Gaia/Espinho, E. P. E.",
+        "otherPartyName": "Unidade Local de Saúde de Gaia\\/Espinho, EPE",
         "object": "Serviços de MCDT´S"
       },
       {
@@ -1735,7 +1767,7 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 54046.24,
         "otherPartyNif": "508142156",
-        "otherPartyName": "Unidade Local de Saúde de Gaia/Espinho, E. P. E.",
+        "otherPartyName": "Unidade Local de Saúde de Gaia\\/Espinho, EPE",
         "object": "Regularização de MCDT's"
       },
       {
@@ -1744,7 +1776,7 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 50000,
         "otherPartyNif": "508142156",
-        "otherPartyName": "Unidade Local de Saúde de Gaia/Espinho, E. P. E.",
+        "otherPartyName": "Unidade Local de Saúde de Gaia\\/Espinho, EPE",
         "object": "Anatomia Patológica 2025"
       },
       {
@@ -1753,7 +1785,7 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 39085,
         "otherPartyNif": "508142156",
-        "otherPartyName": "Unidade Local de Saúde de Gaia/Espinho, E. P. E.",
+        "otherPartyName": "Unidade Local de Saúde de Gaia\\/Espinho, EPE",
         "object": "Serviços de MCDT´S"
       },
       {
@@ -1762,7 +1794,7 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 38922.4,
         "otherPartyNif": "508142156",
-        "otherPartyName": "Unidade Local de Saúde de Gaia/Espinho, E. P. E.",
+        "otherPartyName": "Unidade Local de Saúde de Gaia\\/Espinho, EPE",
         "object": "Serviços de MCDT´S"
       },
       {
@@ -1771,7 +1803,7 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 38000,
         "otherPartyNif": "508142156",
-        "otherPartyName": "Unidade Local de Saúde de Gaia/Espinho, EPE",
+        "otherPartyName": "Unidade Local de Saúde de Gaia\\/Espinho, EPE",
         "object": "Aquisição de Serviços de MCDT´S – Genética"
       },
       {
@@ -1780,7 +1812,7 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 35112.54,
         "otherPartyNif": "508142156",
-        "otherPartyName": "Unidade Local de Saúde de Gaia/Espinho, E. P. E.",
+        "otherPartyName": "Unidade Local de Saúde de Gaia\\/Espinho, EPE",
         "object": "Serviços de MCDT´S"
       },
       {
@@ -1789,8 +1821,26 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 35095,
         "otherPartyNif": "508142156",
-        "otherPartyName": "Unidade Local de Saúde de Gaia/Espinho, E. P. E.",
+        "otherPartyName": "Unidade Local de Saúde de Gaia\\/Espinho, EPE",
         "object": "MCDT's"
+      },
+      {
+        "id": 15590468,
+        "date": "2026-09-03",
+        "procedureType": "Contratação excluída II",
+        "valueEUR": 30766.7,
+        "otherPartyNif": "508481287",
+        "otherPartyName": "Unidade Local de Saúde de Santa Maria, E. P. E.",
+        "object": "Prestação de serviços de MCDT´s referentes a análises clínicas relativos a Termos de Responsabilidade emitidos pelo Gabinete de Termos de Re"
+      },
+      {
+        "id": 15589993,
+        "date": "2026-09-03",
+        "procedureType": "Contratação excluída II",
+        "valueEUR": 27315.33,
+        "otherPartyNif": "508481287",
+        "otherPartyName": "Unidade Local de Saúde de Santa Maria, E. P. E.",
+        "object": "Prestação de serviços de MCDT´s referentes a análises clínicas relativos a Termos de Responsabilidade emitidos pelo Gabinete de Termos de Re"
       },
       {
         "id": 11577593,
@@ -1798,7 +1848,7 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 25529.97,
         "otherPartyNif": "508142156",
-        "otherPartyName": "Unidade Local de Saúde de Gaia/Espinho, E. P. E.",
+        "otherPartyName": "Unidade Local de Saúde de Gaia\\/Espinho, EPE",
         "object": "Serviços de MCDT´S"
       },
       {
@@ -1807,62 +1857,17 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 25000,
         "otherPartyNif": "508142156",
-        "otherPartyName": "Unidade Local de Saúde de Gaia/Espinho, EPE",
+        "otherPartyName": "Unidade Local de Saúde de Gaia\\/Espinho, EPE",
         "object": "Aquisição de Serviços de MCDT´S – Genética"
-      },
-      {
-        "id": 11370018,
-        "date": "2025-04-17",
-        "procedureType": "Contratação excluída II",
-        "valueEUR": 23000,
-        "otherPartyNif": "508142156",
-        "otherPartyName": "Unidade Local de Saúde de Gaia/Espinho, E. P. E.",
-        "object": "Aquisição de MCDT’s Patologia – Ano 2025"
-      },
-      {
-        "id": 11577632,
-        "date": "2025-05-06",
-        "procedureType": "Contratação excluída II",
-        "valueEUR": 22595.05,
-        "otherPartyNif": "508142156",
-        "otherPartyName": "Unidade Local de Saúde de Gaia/Espinho, E. P. E.",
-        "object": "Serviços de MCDT´S"
-      },
-      {
-        "id": 11370030,
-        "date": "2025-04-17",
-        "procedureType": "Contratação excluída II",
-        "valueEUR": 16000,
-        "otherPartyNif": "508142156",
-        "otherPartyName": "Unidade Local de Saúde de Gaia/Espinho, E. P. E.",
-        "object": "Aquisição de MCDT’s Patologia – Ano 2025"
-      },
-      {
-        "id": 11582079,
-        "date": "2025-07-08",
-        "procedureType": "Contratação excluída II",
-        "valueEUR": 13000,
-        "otherPartyNif": "508142156",
-        "otherPartyName": "Unidade Local de Saúde de Gaia/Espinho, E. P. E.",
-        "object": "Anatomia Patológica 2025"
-      },
-      {
-        "id": 11822305,
-        "date": "2025-03-28",
-        "procedureType": "Contratação excluída II",
-        "valueEUR": 9950,
-        "otherPartyNif": "508142156",
-        "otherPartyName": "Unidade Local de Saúde de Gaia/Espinho, E. P. E.",
-        "object": "Regularização de despesa com prestação de serviços de MCDT’s"
       }
     ],
     "supplierNotShown": {
-      "count": 39,
-      "valueEUR": 2034.1
+      "count": 43,
+      "valueEUR": 2385.9
     },
     "buyerNotShown": {
-      "count": 11482,
-      "valueEUR": 930338627.25
+      "count": 11893,
+      "valueEUR": 951622999.5
     },
     "amendments": {
       "amendedContractCount": 0,
@@ -1882,59 +1887,59 @@
       ]
     },
     "distinctBuyers": 11,
-    "distinctSuppliers": 906,
+    "distinctSuppliers": 924,
     "topBuyers": [
       {
         "nif": "501510150",
-        "name": "HOSPITAL DR FRANCISCO ZAGALO",
+        "name": "Hospital Dr. Francisco Zagalo - Ovar",
         "count": 13,
         "valueEUR": 322911.43
       },
       {
         "nif": "517246171",
-        "name": "Direção Executiva do Serviço Nacional de Saúde, I. P.",
+        "name": "Direção Executiva do Serviço Nacional de Saúde, IP",
         "count": 1,
         "valueEUR": 262160.78
       },
       {
         "nif": "508318262",
-        "name": "Centro Hospitalar do Tâmega e Sousa, E. P. E.",
+        "name": "Unidade Local de Saúde Tâmega e Sousa, E.P.E.",
         "count": 1,
         "valueEUR": 198750
       },
       {
         "nif": "508142156",
-        "name": "Centro Hospitalar Vila Nova de Gaia - Espinho, E. P. E.",
-        "count": 17,
-        "valueEUR": 136008.03
+        "name": "Unidade Local de Saúde de Gaia\\/Espinho, EPE",
+        "count": 19,
+        "valueEUR": 193477.13
       },
       {
         "nif": "506362299",
-        "name": "Instituto Português de Oncologia do Porto Francisco Gentil, E. P. E.",
-        "count": 101,
-        "valueEUR": 40855.19
+        "name": "Instituto Português de Oncologia do Porto Francisco Gentil, EPE",
+        "count": 102,
+        "valueEUR": 112469.65
       },
       {
         "nif": "507880803",
-        "name": "Escola Superior de Enfermagem do Porto",
+        "name": "Escola Superior de Enfermagem da Universidade do Porto",
         "count": 1,
         "valueEUR": 36825
       },
       {
+        "nif": "501413197",
+        "name": "Universidade do Porto - Escola Superior de Enfermagem (ESEP)",
+        "count": 2,
+        "valueEUR": 22976
+      },
+      {
         "nif": "504441361",
-        "name": "INESC Porto - Instituto de Engenharia de Sistemas e Computadores do Porto",
+        "name": "INESC TEC - Instituto de Engenharia de Sistemas e Computadores, Tecnologia e Ciência",
         "count": 1,
         "valueEUR": 17820
       },
       {
-        "nif": "501413197",
-        "name": "Faculdade de Medicina da Universidade do Porto",
-        "count": 1,
-        "valueEUR": 15275
-      },
-      {
         "nif": "501399003",
-        "name": "Escola Nacional de Saúde Pública",
+        "name": "Escola de Saúde Pública -  Universidade Nova de Lisboa",
         "count": 1,
         "valueEUR": 15000
       },
@@ -1955,26 +1960,32 @@
       {
         "nif": "500189412",
         "name": "JANSSEN-CILAG FARMACEUTICA, LDA",
-        "count": 118,
-        "valueEUR": 54441984.77
+        "count": 124,
+        "valueEUR": 55764348.75
       },
       {
         "nif": "500233810",
-        "name": "Roche Farmacêutica Química, Lda.",
-        "count": 120,
-        "valueEUR": 52532008.27
+        "name": "ROCHE FARMACÊUTICA QUIMICA, LDA.",
+        "count": 124,
+        "valueEUR": 52946638.83
       },
       {
         "nif": "500134960",
         "name": "Sanofi - Produtos Farmacêuticos, Lda",
-        "count": 160,
-        "valueEUR": 48145059.65
+        "count": 161,
+        "valueEUR": 48260525.85
       },
       {
         "nif": "509117961",
-        "name": "VIIVHIV HEALTHCARE, UNIPESSOAL. LDA",
+        "name": "VIIV HEALTHCARE, UNIPESSOAL LDA",
         "count": 26,
         "valueEUR": 46482604.76
+      },
+      {
+        "nif": "504223933",
+        "name": "Medtronic Portugal, Lda.",
+        "count": 926,
+        "valueEUR": 42092109.88
       },
       {
         "nif": "513481613",
@@ -1983,22 +1994,16 @@
         "valueEUR": 41139465.2
       },
       {
-        "nif": "504223933",
-        "name": "Medtronic Portugal, Lda.",
-        "count": 884,
-        "valueEUR": 41016015.17
-      },
-      {
         "nif": "500063524",
         "name": "NOVARTIS FARMA-PRODUT.FARMACEUTICOS, SA",
-        "count": 106,
-        "valueEUR": 36437272.95
+        "count": 110,
+        "valueEUR": 36680709.81
       },
       {
         "nif": "500191360",
         "name": "Merck Sharp & Dohme, Lda",
-        "count": 89,
-        "valueEUR": 35489250.81
+        "count": 92,
+        "valueEUR": 35775286.79
       },
       {
         "nif": "500023875",

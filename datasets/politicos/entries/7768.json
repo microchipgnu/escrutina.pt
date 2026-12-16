@@ -2,9 +2,21 @@
   "schemaVersion": 1,
   "holderId": 7768,
   "name": "Jean Paulo Gil Barroca",
-  "nif": "225899329",
+  "nif": null,
   "oppositionKeys": [],
   "declarations": [
+    {
+      "declarationId": 14460,
+      "natureType": 2,
+      "natureTypeLabel": "Substituição",
+      "year": 2026,
+      "startDate": "2025-06-05T23:00:00.000Z",
+      "endDate": null,
+      "entity": "XXV Governo Constitucional",
+      "board": "Governo da República",
+      "role": "Secretário de Estado Adjunto e da Energia",
+      "deliveryDate": "2026-07-29T22:22:00.973Z"
+    },
     {
       "declarationId": 6891,
       "natureType": 1,
@@ -12,7 +24,7 @@
       "year": 2025,
       "startDate": "2025-06-05T23:00:00.000Z",
       "endDate": null,
-      "entity": "Governo",
+      "entity": "XXV Governo Constitucional",
       "board": "Governo da República",
       "role": "Secretário de Estado Adjunto e da Energia",
       "deliveryDate": "2025-08-04T11:31:10.280Z"
@@ -42,8 +54,165 @@
       "deliveryDate": "2025-03-18T13:28:10.697Z"
     }
   ],
-  "mostRecentDeclarationId": 6891,
+  "mostRecentDeclarationId": 14460,
   "content": [
+    {
+      "declarationId": 14460,
+      "fields": [
+        {
+          "uuid": "6a4b3e2d-c82c-49f8-a1c0-5ad86ddb0d67",
+          "label": "Outro Cargo/Função",
+          "type": "Text",
+          "value": "Secretário de Estado Adjunto e da Energia"
+        },
+        {
+          "uuid": "d34723dc-dc8f-4515-abc3-eb2a16d58ed1",
+          "label": "Outro Titular",
+          "type": "Text",
+          "value": "Jean Paulo Gil Barroca"
+        },
+        {
+          "uuid": "b8de313d-cc0d-445d-b211-368794d7a2df",
+          "label": "Exercício de funções em regime de exclusividade",
+          "type": "RadioBtn",
+          "value": "1"
+        },
+        {
+          "uuid": "54854c64-5845-40bb-a536-8c03da55420a",
+          "label": "Sexo",
+          "type": "RadioBtn",
+          "value": "M"
+        },
+        {
+          "uuid": "a5bf96eb-8af0-4c05-bb76-a15f57f8490d",
+          "label": "Naturalidade",
+          "type": "Text",
+          "value": "VENEZUELA"
+        },
+        {
+          "uuid": "25fa81a1-70d2-4fca-8292-4717ba2e8cdb",
+          "label": "Data nascimento",
+          "type": "DatePicker",
+          "value": "1983-08-24T00:00:00"
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826211",
+          "label": "Estado Civil",
+          "type": "Multiselect",
+          "value": 1
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826212",
+          "label": "Regime de Bens",
+          "type": "Multiselect",
+          "value": 0
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826213",
+          "label": "Nome do cônjuge ou unido/a de facto",
+          "type": "Text",
+          "value": "ANA RITA MACHADO PIRES CALMEIRO BARROCA"
+        },
+        {
+          "uuid": "2b75bfd8-392e-49d7-866f-1353a5e765c3",
+          "label": "Concelho",
+          "type": "Text",
+          "value": "LISBOA"
+        }
+      ],
+      "lists": [
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 1,
+          "cells": {
+            "col1": "Sócio Gerente",
+            "col2": "Bag Consulting lda",
+            "col3": "Empresa consultoria",
+            "col4": "Castelo Branco",
+            "col5": "0",
+            "col6": "2012-01-23T00:00:00Z",
+            "col7": "2025-02-12T00:00:00Z",
+            "col8": "false",
+            "col9": "510043380"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 2,
+          "cells": {
+            "col1": "Gerente",
+            "col2": "Luis Ramos Gil & João Barroca - Construções lda",
+            "col3": "Empresa Construção Civil",
+            "col4": "Fundão",
+            "col5": "0",
+            "col6": "2013-03-12T00:00:00Z",
+            "col7": "2025-01-14T00:00:00Z",
+            "col8": "false",
+            "col9": "504339931"
+          }
+        },
+        {
+          "templateUuid": "b1f8c095-fe0c-4bb3-b493-902dc0c31232",
+          "rowIndex": 0,
+          "cells": {
+            "col1": "Consultoria - como funcionário da Deloitte ",
+            "col2": "PIF - Fundo Soberano Saudita",
+            "col3": "Fundo Soberano",
+            "col4": "Riyadh",
+            "col5": "2020-08-31T23:00:00Z",
+            "col6": "N/A",
+            "col7": "2025-02-12T00:00:00Z"
+          }
+        },
+        {
+          "templateUuid": "b1f8c095-fe0c-4bb3-b493-902dc0c31232",
+          "rowIndex": 1,
+          "cells": {
+            "col1": "Consultoria - como funcionário da Deloitte ",
+            "col2": "Fidelidade",
+            "col3": "Companhia de Seguros",
+            "col4": "Lisboa",
+            "col5": "2020-08-31T23:00:00Z",
+            "col6": "500918880",
+            "col7": "2025-02-12T00:00:00Z"
+          }
+        },
+        {
+          "templateUuid": "b1f8c095-fe0c-4bb3-b493-902dc0c31232",
+          "rowIndex": 2,
+          "cells": {
+            "col1": "Consultoria - como funcionário da Deloitte",
+            "col2": "Telenet ",
+            "col3": "Empresa de Telecomunicaçoes",
+            "col4": "Bélgica",
+            "col5": "2025-01-13T13:17:00Z",
+            "col6": "BE0462925669",
+            "col7": "2025-02-12T13:17:00Z"
+          }
+        },
+        {
+          "templateUuid": "9b58c917-b14c-4eed-9b3c-40c3d99d45da",
+          "rowIndex": 0,
+          "cells": {
+            "col1": "Ferreteria El Llano SA",
+            "col2": "Comércio de Ferragens",
+            "col3": "Barinas - Venezuela",
+            "col4": 100,
+            "col5": 0.125,
+            "col6": 2,
+            "col7": "J-00043219-2",
+            "col8": 1
+          }
+        }
+      ],
+      "hiddenByReason": {
+        "0": 294,
+        "1": 130,
+        "3": 9,
+        "4": 11,
+        "5": 1
+      }
+    },
     {
       "declarationId": 6891,
       "fields": [
@@ -557,7 +726,7 @@
   "provenance": {
     "sourceId": "entidade_transparencia",
     "sourceUrl": "https://entidadetransparencia.pt/titularidades/holder-7768/declaracoes",
-    "fetchedAt": "2026-04-22T16:48:37.578Z",
+    "fetchedAt": "2026-12-16T15:56:57.480Z",
     "extractorVersion": "ept-declarations@0.2.0"
   }
 }

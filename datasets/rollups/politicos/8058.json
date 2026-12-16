@@ -10,6 +10,15 @@
       "board": "Assembleia da República",
       "startDate": "2025-06-03T17:42:00.000Z",
       "endDate": null,
+      "natureTypeLabel": "Replace",
+      "year": 2026
+    },
+    {
+      "role": "Deputada",
+      "entity": "Assembleia da República - XVII Legislatura",
+      "board": "Assembleia da República",
+      "startDate": "2025-06-03T17:42:00.000Z",
+      "endDate": null,
       "natureTypeLabel": "Substituição",
       "year": 2026
     },
@@ -32,8 +41,8 @@
       "year": 2025
     }
   ],
-  "declarationCount": 3,
-  "mostRecentDeclarationId": 13711,
+  "declarationCount": 6,
+  "mostRecentDeclarationId": 14855,
   "parliamentary": {
     "matched": true,
     "ambiguous": false,
@@ -46,8 +55,8 @@
       "XVI",
       "XVII"
     ],
-    "initiativeCount": 226,
-    "interventionCount": 8,
+    "initiativeCount": 411,
+    "interventionCount": 13,
     "committeeCount": 2
   },
   "companies": [
@@ -55,6 +64,30 @@
       "nif": "179029207",
       "displayName": "Conta Própria",
       "links": [
+        {
+          "kind": "activity",
+          "declarationId": 14855,
+          "ongoing": true,
+          "declaredRole": "Advogada",
+          "declaredStartDate": "2006-09-07T10:44:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "activity",
+          "declarationId": 14854,
+          "ongoing": true,
+          "declaredRole": "Advogada",
+          "declaredStartDate": "2006-09-07T10:44:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "activity",
+          "declarationId": 14778,
+          "ongoing": true,
+          "declaredRole": "Advogada",
+          "declaredStartDate": "2026-04-01T10:44:00Z",
+          "declarationYear": 2026
+        },
         {
           "kind": "activity",
           "declarationId": 13711,
@@ -82,11 +115,60 @@
       ],
       "tier": "C",
       "exposure": null
+    },
+    {
+      "nif": "516369342",
+      "displayName": "Luísa Durães, Lda",
+      "links": [
+        {
+          "kind": "shareholding",
+          "declarationId": 14854,
+          "ongoing": true,
+          "declaredSharePercent": 0.75,
+          "declaredSocialValueEUR": 175000,
+          "declarationYear": 2026
+        }
+      ],
+      "tier": "A",
+      "exposure": null
+    },
+    {
+      "nif": "600054128",
+      "displayName": "Assembleia da República",
+      "canonicalName": "Assembleia da República",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 14855,
+          "ongoing": true,
+          "declaredRole": "Deputada",
+          "declaredStartDate": "2025-06-03T09:31:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "activity",
+          "declarationId": 14854,
+          "ongoing": true,
+          "declaredRole": "Deputada",
+          "declaredStartDate": "2025-06-03T09:20:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "activity",
+          "declarationId": 14778,
+          "ongoing": true,
+          "declaredRole": "Deputada",
+          "declaredStartDate": "2025-06-03T09:35:00Z",
+          "declarationYear": 2026
+        }
+      ],
+      "tier": "C",
+      "exposure": null
     }
   ],
   "selfContracting": null,
   "totals": {
-    "linkedCompanies": 1,
+    "linkedCompanies": 3,
     "companiesWithContracts": 0,
     "totalExposureEUR": 0
   }

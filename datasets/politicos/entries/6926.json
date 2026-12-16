@@ -2,9 +2,21 @@
   "schemaVersion": 1,
   "holderId": 6926,
   "name": "Sara Lucy Leal de Matos Powell",
-  "nif": "241714699",
+  "nif": null,
   "oppositionKeys": [],
   "declarations": [
+    {
+      "declarationId": 14877,
+      "natureType": 4,
+      "natureTypeLabel": "Cessação",
+      "year": 2026,
+      "startDate": "2024-09-09T11:36:00.000Z",
+      "endDate": "2026-09-06T11:36:00.000Z",
+      "entity": "Volt Portugal",
+      "board": "Comissão Política Nacional",
+      "role": "Vogal",
+      "deliveryDate": "2026-09-28T23:10:57.937Z"
+    },
     {
       "declarationId": 2662,
       "natureType": 1,
@@ -18,8 +30,68 @@
       "deliveryDate": "2024-10-06T12:38:38.530Z"
     }
   ],
-  "mostRecentDeclarationId": 2662,
+  "mostRecentDeclarationId": 14877,
   "content": [
+    {
+      "declarationId": 14877,
+      "fields": [
+        {
+          "uuid": "6a4b3e2d-c82c-49f8-a1c0-5ad86ddb0d67",
+          "label": "Outro Cargo/Função",
+          "type": "Text",
+          "value": "Comunicação e Media"
+        },
+        {
+          "uuid": "d34723dc-dc8f-4515-abc3-eb2a16d58ed1",
+          "label": "Outro Titular",
+          "type": "Text",
+          "value": "Sara Lucy Leal de Matos Powell"
+        },
+        {
+          "uuid": "b8de313d-cc0d-445d-b211-368794d7a2df",
+          "label": "Exercício de funções em regime de exclusividade",
+          "type": "RadioBtn",
+          "value": "0"
+        },
+        {
+          "uuid": "54854c64-5845-40bb-a536-8c03da55420a",
+          "label": "Sexo",
+          "type": "RadioBtn",
+          "value": "F"
+        },
+        {
+          "uuid": "a5bf96eb-8af0-4c05-bb76-a15f57f8490d",
+          "label": "Naturalidade",
+          "type": "Text",
+          "value": "Bruxelas"
+        },
+        {
+          "uuid": "25fa81a1-70d2-4fca-8292-4717ba2e8cdb",
+          "label": "Data nascimento",
+          "type": "DatePicker",
+          "value": "2001-06-18T00:00:00"
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826211",
+          "label": "Estado Civil",
+          "type": "Multiselect",
+          "value": 0
+        },
+        {
+          "uuid": "2b75bfd8-392e-49d7-866f-1353a5e765c3",
+          "label": "Concelho",
+          "type": "Text",
+          "value": "Bruxelas"
+        }
+      ],
+      "lists": [],
+      "hiddenByReason": {
+        "0": 200,
+        "1": 82,
+        "4": 10,
+        "5": 1
+      }
+    },
     {
       "declarationId": 2662,
       "fields": [
@@ -84,7 +156,7 @@
   "provenance": {
     "sourceId": "entidade_transparencia",
     "sourceUrl": "https://entidadetransparencia.pt/titularidades/holder-6926/declaracoes",
-    "fetchedAt": "2026-04-22T17:16:04.095Z",
+    "fetchedAt": "2026-12-16T16:13:21.376Z",
     "extractorVersion": "ept-declarations@0.2.0"
   }
 }

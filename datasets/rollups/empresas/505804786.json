@@ -4,6 +4,7 @@
   "canonicalName": "Município de Vila do Conde",
   "declaredNames": [
     "Camara Municipal de Vila do Conde",
+    "CamaraMunicipal de Vila do Conde",
     "Câmara Municipal de Vila do Conde",
     "Municipio de Vila do Conde",
     "Município de Vila do Conde",
@@ -11,14 +12,14 @@
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 5695,
+    "totalContracts": 5998,
     "supplierCount": 2,
     "supplierTotalEUR": 89247,
-    "buyerCount": 5693,
-    "buyerTotalEUR": 320799295.88
+    "buyerCount": 5996,
+    "buyerTotalEUR": 344747477.49
   },
   "politicians": [
     {
@@ -170,6 +171,29 @@
       ],
       "roles": [
         "Senha de Presença na Reunião da Assembleia Municipal"
+      ],
+      "ongoing": true,
+      "exposure": {
+        "contractCount": 1,
+        "totalValueEUR": 24647,
+        "ajusteDiretoCount": 1,
+        "ajusteDiretoValueEUR": 24647,
+        "distinctBuyers": 1,
+        "firstYear": 2014,
+        "lastYear": 2014,
+        "duringLinkCount": 0,
+        "duringLinkValueEUR": 0
+      }
+    },
+    {
+      "holderId": 12360,
+      "name": "Rúben Manuel da Silva",
+      "tier": "C",
+      "kinds": [
+        "activity"
+      ],
+      "roles": [
+        "Funcionário público"
       ],
       "ongoing": true,
       "exposure": {
@@ -338,8 +362,8 @@
           "valueEUR": 0
         },
         "buyer": {
-          "count": 633,
-          "valueEUR": 49507596.24
+          "count": 631,
+          "valueEUR": 49165576.24
         },
         "competitorCount": 0
       },
@@ -350,8 +374,8 @@
           "valueEUR": 0
         },
         "buyer": {
-          "count": 615,
-          "valueEUR": 38273394.64
+          "count": 612,
+          "valueEUR": 38198894.64
         },
         "competitorCount": 0
       },
@@ -362,8 +386,8 @@
           "valueEUR": 0
         },
         "buyer": {
-          "count": 248,
-          "valueEUR": 18893884.12
+          "count": 484,
+          "valueEUR": 35380365.15
         },
         "competitorCount": 0
       }
@@ -381,7 +405,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 24647,
         "otherPartyNif": "503858765",
-        "otherPartyName": "Curtas Metragens - Cooperativa de Produção Cultural, C. R. L.",
+        "otherPartyName": "Curtas Metragens - Cooperativa de Produção Cultural, CRL",
         "object": "Aquisição de serviços relativos ao aluguer de instalações para realização de actividades, no âmbito do Projecto “CAMPUS”"
       }
     ],
@@ -410,7 +434,7 @@
         "date": "2024-07-16",
         "procedureType": "Concurso público",
         "valueEUR": 4944990.55,
-        "valueAmendedEUR": 5846376.57,
+        "valueAmendedEUR": 7013156.39,
         "discountPct": 0.011,
         "otherPartyNif": "513204571",
         "otherPartyName": "Cálculos & Títulos Construções Unipessoal Lda",
@@ -438,6 +462,16 @@
         "object": "CONSTRUÇÃO DO CENTRO COMUNITÁRIO DAS CAXINAS, VILA DO CONDE"
       },
       {
+        "id": 15569125,
+        "date": "2026-08-27",
+        "procedureType": "Concurso público",
+        "valueEUR": 3939999.8,
+        "discountPct": 0.0357,
+        "otherPartyNif": "509094686",
+        "otherPartyName": "Vierominho II, Construção e Reabilitação, Lda",
+        "object": "REQUALIFICAÇÃO E AMPLIAÇÃO DA EB1 GONÇALO MENDES DA MAIA, GUILHABREU"
+      },
+      {
         "id": 9721194,
         "date": "2023-01-03",
         "procedureType": "Ao abrigo de acordo-quadro (art.º 259.º)",
@@ -452,6 +486,7 @@
         "date": "2024-08-23",
         "procedureType": "Concurso público",
         "valueEUR": 3597798.95,
+        "valueAmendedEUR": 3725722.07,
         "discountPct": 0.0775,
         "otherPartyNif": "514129000",
         "otherPartyName": "DIZconstrução Lda",
@@ -462,7 +497,7 @@
         "date": "2023-05-27",
         "procedureType": "Concurso público",
         "valueEUR": 3395205,
-        "valueAmendedEUR": 4180239.25,
+        "valueAmendedEUR": 4707363.18,
         "discountPct": 0.0299,
         "otherPartyNif": "509094686",
         "otherPartyName": "Vierominho II - Construção E reabilitação, Lda",
@@ -473,7 +508,7 @@
         "date": "2023-01-30",
         "procedureType": "Concurso limitado por prévia qualificação",
         "valueEUR": 3199800,
-        "valueAmendedEUR": 11545864.4,
+        "valueAmendedEUR": 11872614.78,
         "discountPct": 0.68,
         "otherPartyNif": "503210560",
         "otherPartyName": "SUMA - SERVIÇOS URBANOS E MEIO AMBIENTE, S.A.",
@@ -577,7 +612,7 @@
         "date": "2024-03-26",
         "procedureType": "Concurso público",
         "valueEUR": 2489898.69,
-        "valueAmendedEUR": 2748362.82,
+        "valueAmendedEUR": 2730083.54,
         "discountPct": 0.008,
         "otherPartyNif": "507391160",
         "otherPartyName": "Construções Corte Recto - Engenharia & Construção, S.A.",
@@ -698,18 +733,28 @@
         "date": "2024-10-24",
         "procedureType": "Concurso público",
         "valueEUR": 2079958.48,
-        "valueAmendedEUR": 2514754.51,
+        "valueAmendedEUR": 2520026.85,
         "discountPct": 0.0379,
         "otherPartyNif": "509094686",
         "otherPartyName": "Vierominho II, Construção e Reabilitação, Lda",
         "object": "REQUALIFICAÇÃO DO PAVILHÃO DESPORTIVO DA EB 2/3 D. PEDRO IV"
       },
       {
+        "id": 15794501,
+        "date": "2026-10-16",
+        "procedureType": "Concurso público",
+        "valueEUR": 2049893.37,
+        "discountPct": 0.4143,
+        "otherPartyNif": "508559871",
+        "otherPartyName": "Edilages, S.A.",
+        "object": "REQUALIFICAÇÃO DA MARGEM ESQUERDA DO AVE  PARQUE RIBEIRINHO DE VILA DO CONDE"
+      },
+      {
         "id": 10887731,
         "date": "2024-08-17",
         "procedureType": "Concurso público",
         "valueEUR": 1949520.42,
-        "valueAmendedEUR": 2114246.41,
+        "valueAmendedEUR": 2162783.99,
         "discountPct": 0.0002,
         "otherPartyNif": "504213709",
         "otherPartyName": "M. Couto Alves S.A.",
@@ -731,6 +776,7 @@
         "date": "2025-03-26",
         "procedureType": "Concurso público",
         "valueEUR": 1826350.49,
+        "valueAmendedEUR": 1939578.78,
         "discountPct": 0.0131,
         "otherPartyNif": "501600051",
         "otherPartyName": "J. da Silva Faria, Lda",
@@ -782,17 +828,28 @@
         "date": "2024-10-25",
         "procedureType": "Concurso público",
         "valueEUR": 1349680.04,
-        "valueAmendedEUR": 1248239.64,
+        "valueAmendedEUR": 1251341.27,
         "discountPct": 0.5718,
         "otherPartyNif": "513042806",
         "otherPartyName": "GMFaria Unipessoal, Lda",
         "object": "REQUALIFICAÇÃO DOS BAIRROS DE HABITAÇÃO SOCIAL DA JUNQUEIRA, MACIEIRA E LABRUGE"
       },
       {
+        "id": 15998358,
+        "date": "2026-11-23",
+        "procedureType": "Concurso público",
+        "valueEUR": 1294056.26,
+        "discountPct": 0.1392,
+        "otherPartyNif": "509094686",
+        "otherPartyName": "Vierominho II, Construção e Reabilitação, Lda",
+        "object": "REQUALIFICAÇÃO DA ESCOLA DO 1º CEB DAS CAXINAS NO ÂMBITO DO AVISO NORTE 2030  EFICIÊNCIA ENERGÉTICA"
+      },
+      {
         "id": 11634290,
         "date": "2025-08-08",
         "procedureType": "Concurso público",
         "valueEUR": 1247751.81,
+        "valueAmendedEUR": 1534250.69,
         "discountPct": 0.1087,
         "otherPartyNif": "500589593",
         "otherPartyName": "AOF-Augusto de Oliveira Ferreira, Lda.,",
@@ -803,7 +860,7 @@
         "date": "2025-12-29",
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 1178007.51,
-        "valueAmendedEUR": 1275982.31,
+        "valueAmendedEUR": 1463442.25,
         "otherPartyNif": "510974945",
         "otherPartyName": "Artur Peixoto, Lda",
         "object": "REFORÇO DO MURO SUL E PAVIMENTOS ADJACENTES NA PRAÇA DA REPÚBLICA EM VILA DO CONDE"
@@ -822,6 +879,7 @@
         "date": "2025-07-16",
         "procedureType": "Concurso público",
         "valueEUR": 1114921.17,
+        "valueAmendedEUR": 1298283.14,
         "discountPct": 0.0973,
         "otherPartyNif": "509094686",
         "otherPartyName": "Vierominho II, Construção e Reabilitação, Lda",
@@ -856,34 +914,6 @@
         "otherPartyNif": "500126623",
         "otherPartyName": "Gertal - Companhia Geral de Restaurantes e Alimentação, S.A.",
         "object": "FORNECIMENTO DE REFEIÇÕES ESCOLARES AOS ALUNOS DO 1.º CICLO DO ENSINO BÁSICO E DA EDUCAÇÃO PRÉ-ESCOLAR PARA O ANO LETIVO 2015/2016"
-      },
-      {
-        "id": 3613696,
-        "date": "2017-07-17",
-        "procedureType": "Concurso público",
-        "valueEUR": 901170,
-        "otherPartyNif": "500126623",
-        "otherPartyName": "GERTAL - COMPANHIA GERAL DE RESTAURANTES E ALIMENTAÇÃO, S.A.",
-        "object": "FORNECIMENTO DE REFEIÇÕES ESCOLARES AOS ALUNOS DO 1.º CICLO DO ENSINO BÁSICO E DA EDUCAÇÃO PRÉ-ESCOLAR - RENOVAÇÃO DO CONTRATO"
-      },
-      {
-        "id": 7412179,
-        "date": "2021-01-05",
-        "procedureType": "Concurso público",
-        "valueEUR": 885696.8,
-        "discountPct": 0.0159,
-        "otherPartyNif": "500126623",
-        "otherPartyName": "GERTAL - Companhia Geral de Restaurantes e Alimentação, S.A.,",
-        "object": "FORNECIMENTO DE REFEIÇÕES ESCOLARES AOS ALUNOS DO 1º CICLO DO ENSINO BÁSICO E DA EDUCAÇÃO PRÉ-ESCOLAR PARA O 2º E 3º PERÍODOS DO ANO LETIVO "
-      },
-      {
-        "id": 2897082,
-        "date": "2016-09-21",
-        "procedureType": "Ajuste Direto Regime Geral",
-        "valueEUR": 882852.4,
-        "otherPartyNif": "504426974",
-        "otherPartyName": "ARRIVA PORTUGAL-TRANSPORTES, LDA.",
-        "object": "TRANSPORTES ESCOLARES-CIRCUITOS GERAIS/REGULARES-ANO LETIVO 2016/2017"
       }
     ],
     "competitorTop": [],
@@ -892,8 +922,8 @@
       "valueEUR": 0
     },
     "buyerNotShown": {
-      "count": 4977,
-      "valueEUR": 179242445.92
+      "count": 5208,
+      "valueEUR": 190698176.72
     },
     "amendments": {
       "amendedContractCount": 0,
@@ -904,11 +934,11 @@
       "meanDiscountPct": null
     },
     "distinctBuyers": 1,
-    "distinctSuppliers": 1213,
+    "distinctSuppliers": 1261,
     "topBuyers": [
       {
         "nif": "503858765",
-        "name": "Curtas Metragens - Cooperativa de Produção Cultural, C. R. L.",
+        "name": "Curtas Metragens - Cooperativa de Produção Cultural, CRL",
         "count": 1,
         "valueEUR": 24647
       }
@@ -917,20 +947,20 @@
       {
         "nif": "503210560",
         "name": "SUMA - SERVIÇOS URBANOS E MEIO AMBIENTE, S.A.",
-        "count": 56,
-        "valueEUR": 19697790.6
+        "count": 59,
+        "valueEUR": 20678041.74
+      },
+      {
+        "nif": "509094686",
+        "name": "Vierominho II - Construção e Reabilitação, Lda.",
+        "count": 12,
+        "valueEUR": 14824893.1
       },
       {
         "nif": "980245974",
         "name": "Endesa Energia, S.A. - Sucursal Portugal",
         "count": 5,
         "valueEUR": 13938670.74
-      },
-      {
-        "nif": "509094686",
-        "name": "Vierominho II - Construção e Reabilitação, Lda.",
-        "count": 10,
-        "valueEUR": 9590837.04
       },
       {
         "nif": "507513908",
@@ -969,10 +999,10 @@
         "valueEUR": 8246233.85
       },
       {
-        "nif": "503504564",
-        "name": "EDP COMERCIAL-COMERCIALIZAÇÃO,SA",
-        "count": 19,
-        "valueEUR": 7178499.51
+        "nif": "500347506",
+        "name": "EUREST - SOCIEDADE EUROPEIA DE RESTAURANTES, LDA.",
+        "count": 12,
+        "valueEUR": 8018165.31
       }
     ]
   }

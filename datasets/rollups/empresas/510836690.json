@@ -1,20 +1,20 @@
 {
   "schemaVersion": 1,
   "nif": "510836690",
-  "canonicalName": "União de Freguesias de Fânzeres e S. Pedro da Cova",
+  "canonicalName": "União das Freguesias de Fânzeres e São Pedro da Cova",
   "declaredNames": [
     "UNIÃO DE FREGUESIAS DE FÂNZERES E SÃO PEDRO DA COVA"
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 10,
+    "totalContracts": 31,
     "supplierCount": 0,
     "supplierTotalEUR": 0,
-    "buyerCount": 10,
-    "buyerTotalEUR": 129129.47
+    "buyerCount": 31,
+    "buyerTotalEUR": 472628.33
   },
   "politicians": [
     {
@@ -52,8 +52,20 @@
           "valueEUR": 0
         },
         "buyer": {
-          "count": 14,
-          "valueEUR": 177380.81
+          "count": 18,
+          "valueEUR": 303018.86
+        },
+        "competitorCount": 0
+      },
+      {
+        "year": 2025,
+        "supplier": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "buyer": {
+          "count": 3,
+          "valueEUR": 40480
         },
         "competitorCount": 0
       }
@@ -61,6 +73,42 @@
     "byProcedureType": {},
     "supplierTop": [],
     "buyerTop": [
+      {
+        "id": 15521186,
+        "date": "2024-07-01",
+        "procedureType": "Consulta Prévia",
+        "valueEUR": 39000,
+        "otherPartyNif": "505683393",
+        "otherPartyName": "FIELMURO - CONSTRUÇÕES, LDA.",
+        "object": "EMPREITADA - OBRAS DE AMPLIAÇÃO DO CEMITÉRIO DA MÓ"
+      },
+      {
+        "id": 15521187,
+        "date": "2024-07-26",
+        "procedureType": "Consulta Prévia",
+        "valueEUR": 38500,
+        "otherPartyNif": "500048894",
+        "otherPartyName": "CAM Camiões Automóveis e Motores SA",
+        "object": "AQUISIÇÃO DE VIATURA COM BASCULA"
+      },
+      {
+        "id": 15521184,
+        "date": "2024-03-12",
+        "procedureType": "Consulta Prévia",
+        "valueEUR": 28609.75,
+        "otherPartyNif": "500513295",
+        "otherPartyName": "Moeve Comercial Portuguesa Unipessoal, Lda.",
+        "object": "Fornecimento continuado de Combustíveis Rodoviários em posto de abastecimento público (Gasolina simples e Gasóleo simples)"
+      },
+      {
+        "id": 15646235,
+        "date": "2025-03-11",
+        "procedureType": "Consulta Prévia",
+        "valueEUR": 27100,
+        "otherPartyNif": "517766116",
+        "otherPartyName": "ECOFLUXO - VIAGENS E TURISMO UNIPESSOAL LDA",
+        "object": "ALUGUER DE AUTOCARROS COM MOTORISTA PARA TRANSPORTE DE PASSAGEIROS"
+      },
       {
         "id": 15302704,
         "date": "2024-12-03",
@@ -105,6 +153,15 @@
         "otherPartyNif": "508485657",
         "otherPartyName": "Rede Ambiente, S.A.",
         "object": "Limpeza no Conjunto Habitacional do Bairro Mineiro - 11 meses"
+      },
+      {
+        "id": 15521185,
+        "date": "2024-04-10",
+        "procedureType": "Consulta Prévia",
+        "valueEUR": 19528.3,
+        "otherPartyNif": "517766116",
+        "otherPartyName": "ECOFLUXO - VIAGENS E TURISMO UNIPESSOAL LDA",
+        "object": "ALUGUER DE AUTOCARROS COM MOTORISTA PARA TRANSPORTE DE PASSAGEIROS"
       },
       {
         "id": 15253895,
@@ -216,6 +273,13 @@
         "object": "Prestação de serviços em regime de avença para apoio jurídico e contencioso."
       },
       {
+        "id": 15523614,
+        "date": "2025-01-20",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 7380,
+        "object": "Assessoria jurídica e de contencioso - Aquisição de serviços em regime de avença"
+      },
+      {
         "id": 10581576,
         "date": "2023-01-16",
         "procedureType": "Ajuste Direto Regime Geral",
@@ -250,6 +314,15 @@
         "otherPartyNif": "515819948",
         "otherPartyName": "Israel Modesto Unipessoal, Lda",
         "object": "BILHETES PARA O CIRCO PARA FESTA DE NATAL DAS CRIANÇAS E SÉNIORES"
+      },
+      {
+        "id": 15523613,
+        "date": "2025-01-20",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 6000,
+        "otherPartyNif": "508039274",
+        "otherPartyName": "SIGI - Sistemas Integrados de Gestão da Informação Lda",
+        "object": "AQUISIÇÃO DE SERVIÇOS EM REGIME DE AVENÇA, DE ASSESSORIA CONTABILÍSTICA, FINANCEIRA E ADMINISTRATIVA"
       },
       {
         "id": 10584312,
@@ -288,14 +361,38 @@
       "meanDiscountPct": null
     },
     "distinctBuyers": 0,
-    "distinctSuppliers": 17,
+    "distinctSuppliers": 21,
     "topBuyers": [],
     "topSuppliers": [
+      {
+        "nif": "517766116",
+        "name": "ECOFLUXO - VIAGENS E TURISMO UNIPESSOAL LDA",
+        "count": 2,
+        "valueEUR": 46628.3
+      },
+      {
+        "nif": "505683393",
+        "name": "FIELMURO - CONSTRUÇÕES, LDA.",
+        "count": 1,
+        "valueEUR": 39000
+      },
       {
         "nif": "514780355",
         "name": "Purgest Serviços Ambientais, Lda",
         "count": 2,
         "valueEUR": 38512.92
+      },
+      {
+        "nif": "500048894",
+        "name": "CAM Camiões Automóveis e Motores SA",
+        "count": 1,
+        "valueEUR": 38500
+      },
+      {
+        "nif": "500513295",
+        "name": "Moeve Comercial Portuguesa Unipessoal, Lda.",
+        "count": 1,
+        "valueEUR": 28609.75
       },
       {
         "nif": "514035900",
@@ -326,30 +423,6 @@
         "name": "Rede Ambiente, S.A.",
         "count": 1,
         "valueEUR": 19559.98
-      },
-      {
-        "nif": "500035121",
-        "name": "Caetano Fórmula, S.A",
-        "count": 1,
-        "valueEUR": 16500
-      },
-      {
-        "nif": "515373575",
-        "name": "Graump Maquinaria Industrial, U., Lda",
-        "count": 1,
-        "valueEUR": 16290
-      },
-      {
-        "nif": "507759451",
-        "name": "Traço Ideal - Construçoes, Lda",
-        "count": 1,
-        "valueEUR": 15500
-      },
-      {
-        "nif": "508039274",
-        "name": "Sigi - Sistemas Integrados de Gestão da Informação, Lda",
-        "count": 2,
-        "valueEUR": 12000
       }
     ]
   }

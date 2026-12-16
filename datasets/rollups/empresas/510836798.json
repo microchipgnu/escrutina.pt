@@ -7,14 +7,14 @@
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 1,
+    "totalContracts": 4,
     "supplierCount": 0,
     "supplierTotalEUR": 0,
-    "buyerCount": 1,
-    "buyerTotalEUR": 104072.05
+    "buyerCount": 4,
+    "buyerTotalEUR": 134072.05
   },
   "politicians": [
     {
@@ -44,6 +44,18 @@
           "valueEUR": 104072.05
         },
         "competitorCount": 0
+      },
+      {
+        "year": 2026,
+        "supplier": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "buyer": {
+          "count": 3,
+          "valueEUR": 30000
+        },
+        "competitorCount": 0
       }
     ],
     "byProcedureType": {},
@@ -57,6 +69,33 @@
         "otherPartyNif": "502205962",
         "otherPartyName": "SEBASTIÃO DA ROCHA BARBOSA, LDA",
         "object": "Pavimentação na Rua das Pousadelas e Rua dos Moleiros em Prozelo"
+      },
+      {
+        "id": 15442688,
+        "date": "2026-07-27",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 17000,
+        "otherPartyNif": "505395649",
+        "otherPartyName": "Simultaneo de Ideias e Música Produção de Eventos Culturais, Ld.ª",
+        "object": "Fornecimento e montagem, em regime de aluguer, de equipamentos e materiais diversos para realização do evento “Amares A’Gosto 2026” entre os"
+      },
+      {
+        "id": 15442766,
+        "date": "2026-07-30",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 7000,
+        "otherPartyNif": "519342127",
+        "otherPartyName": "AVCORUM-Audiovisual & Events Technology",
+        "object": "Fornecimento e montagem de equipamentos audiovisuais, em regime de aluguer para realização do evento Amares A'Gosto 2026."
+      },
+      {
+        "id": 15442835,
+        "date": "2026-07-29",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 6000,
+        "otherPartyNif": "510345956",
+        "otherPartyName": "Ruela Music Management, Ld.ª",
+        "object": "Concerto em modo acústico, a realizar pela cantora Rita Guerra pelas 22:00 horas do dia 31-07-2026, inserido no evento “Amares A’Gosto 2026”"
       }
     ],
     "competitorTop": [],
@@ -77,7 +116,7 @@
       "meanDiscountPct": null
     },
     "distinctBuyers": 0,
-    "distinctSuppliers": 1,
+    "distinctSuppliers": 4,
     "topBuyers": [],
     "topSuppliers": [
       {
@@ -85,6 +124,24 @@
         "name": "SEBASTIÃO DA ROCHA BARBOSA, LDA",
         "count": 1,
         "valueEUR": 104072.05
+      },
+      {
+        "nif": "505395649",
+        "name": "Simultaneo de Ideias e Música Produção de Eventos Culturais, Ld.ª",
+        "count": 1,
+        "valueEUR": 17000
+      },
+      {
+        "nif": "519342127",
+        "name": "AVCORUM-Audiovisual & Events Technology",
+        "count": 1,
+        "valueEUR": 7000
+      },
+      {
+        "nif": "510345956",
+        "name": "Ruela Music Management, Ld.ª",
+        "count": 1,
+        "valueEUR": 6000
       }
     ]
   }

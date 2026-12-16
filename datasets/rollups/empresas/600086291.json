@@ -8,20 +8,21 @@
     "Governo de Portugal",
     "Ministério do Ambiente e Energia",
     "Ministério do Ambiente e da Ação Climática",
+    "Secretaria de Estado para a Conservação da Natureza e Flores",
     "XXII Governo",
     "XXII governo constitucional",
     "XXIII governo constitucional"
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 91,
+    "totalContracts": 93,
     "supplierCount": 0,
     "supplierTotalEUR": 0,
-    "buyerCount": 91,
-    "buyerTotalEUR": 8434099.69
+    "buyerCount": 93,
+    "buyerTotalEUR": 8467421.69
   },
   "politicians": [
     {
@@ -115,6 +116,19 @@
         "Adjunto do Ministro do Ambiente e da Ação Climática"
       ],
       "ongoing": false,
+      "exposure": null
+    },
+    {
+      "holderId": 11913,
+      "name": "Blandina Maria da Silva Soares",
+      "tier": "C",
+      "kinds": [
+        "activity"
+      ],
+      "roles": [
+        "Técnica Especialista"
+      ],
+      "ongoing": true,
       "exposure": null
     }
   ],
@@ -271,8 +285,8 @@
           "valueEUR": 0
         },
         "buyer": {
-          "count": 1,
-          "valueEUR": 59840
+          "count": 3,
+          "valueEUR": 93162
         },
         "competitorCount": 0
       }
@@ -446,6 +460,15 @@
         "object": "Fornecimento de combustíveis rodoviários"
       },
       {
+        "id": 15514218,
+        "date": "2026-08-14",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 19990,
+        "otherPartyNif": "518196852",
+        "otherPartyName": "Motionmiles - Viagens e Turismo Unipessoal, Lda",
+        "object": "Aquisição de serviços de viagens, transportes aéreos e alojamento"
+      },
+      {
         "id": 1080657,
         "date": "2014-01-15",
         "procedureType": "Ajuste Direto Regime Geral",
@@ -561,6 +584,15 @@
         "otherPartyNif": "502650230",
         "otherPartyName": "VALPI RENT, LDA",
         "object": "Aluguer de veículo através da modalidade de rent-a-car para o Gabinete da Ministra do Ambiente e Energia"
+      },
+      {
+        "id": 16038776,
+        "date": "2026-11-26",
+        "procedureType": "Concurso público",
+        "valueEUR": 13332,
+        "otherPartyNif": "502650230",
+        "otherPartyName": "VALPI Rent",
+        "object": "CP/3545/2026 - Aluguer de viaturas através da modalidade de rent-a-car"
       },
       {
         "id": 10712257,
@@ -714,24 +746,6 @@
         "otherPartyNif": "506019608",
         "otherPartyName": "SMILE - VIAGENS E TURISMO, UNIPESSOAL LDA.",
         "object": "Serviços de viagens e alojamento - APQ383/2024"
-      },
-      {
-        "id": 10857750,
-        "date": "2024-08-07",
-        "procedureType": "Ao abrigo de acordo-quadro (art.º 259.º)",
-        "valueEUR": 1792.04,
-        "otherPartyNif": "500297177",
-        "otherPartyName": "VIAGENS ABREU S.A.",
-        "object": "Serviços de viagens e Alojamento - HSU741/2024"
-      },
-      {
-        "id": 10841495,
-        "date": "2024-07-26",
-        "procedureType": "Ao abrigo de acordo-quadro (art.º 259.º)",
-        "valueEUR": 1736,
-        "otherPartyNif": "506019608",
-        "otherPartyName": "SMILE - VIAGENS E TURISMO, UNIPESSOAL LDA.",
-        "object": "Serviços de Viagens e Alojamento - GDW933/2024"
       }
     ],
     "competitorTop": [],
@@ -740,8 +754,8 @@
       "valueEUR": 0
     },
     "buyerNotShown": {
-      "count": 29,
-      "valueEUR": 19814.01
+      "count": 31,
+      "valueEUR": 23342.05
     },
     "amendments": {
       "amendedContractCount": 0,
@@ -762,6 +776,12 @@
         "valueEUR": 221118.79
       },
       {
+        "nif": "518196852",
+        "name": "Motionmiles - Viagens e Turismo Unipessoal, Lda",
+        "count": 2,
+        "valueEUR": 79830
+      },
+      {
         "nif": "509842739",
         "name": "Doiseco, Unipessoal, Lda.",
         "count": 1,
@@ -778,12 +798,6 @@
         "name": "TQ Travel Quality - Viagens e Turismo, S.A.",
         "count": 1,
         "valueEUR": 70000
-      },
-      {
-        "nif": "518196852",
-        "name": "Motionmiles - Viagens e Turismo Unipessoal, Lda",
-        "count": 1,
-        "valueEUR": 59840
       },
       {
         "nif": "500886113",

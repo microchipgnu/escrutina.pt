@@ -10,6 +10,15 @@
       "board": "Assembleia da República",
       "startDate": "2024-03-26T15:34:00.000Z",
       "endDate": "2028-03-26T00:00:00.000Z",
+      "natureTypeLabel": "Substituição",
+      "year": 2026
+    },
+    {
+      "role": "Deputado",
+      "entity": "Assembleia da República",
+      "board": "Assembleia da República",
+      "startDate": "2024-03-26T15:34:00.000Z",
+      "endDate": "2028-03-26T00:00:00.000Z",
       "natureTypeLabel": "Replace",
       "year": 2026
     },
@@ -41,8 +50,8 @@
       "year": 2024
     }
   ],
-  "declarationCount": 4,
-  "mostRecentDeclarationId": 13243,
+  "declarationCount": 6,
+  "mostRecentDeclarationId": 14788,
   "parliamentary": {
     "matched": true,
     "ambiguous": false,
@@ -55,8 +64,8 @@
       "XVI",
       "XVII"
     ],
-    "initiativeCount": 57,
-    "interventionCount": 12,
+    "initiativeCount": 61,
+    "interventionCount": 14,
     "committeeCount": 6
   },
   "companies": [
@@ -65,6 +74,40 @@
       "displayName": "Th1nk Mate, Lda.",
       "canonicalName": "Th1nk Mate, Lda.",
       "links": [
+        {
+          "kind": "activity",
+          "declarationId": 14788,
+          "ongoing": false,
+          "declaredRole": "Diretor Financeiro",
+          "declaredStartDate": "2022-08-26T15:58:00Z",
+          "declaredEndDate": "2026-07-31T12:45:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "shareholding",
+          "declarationId": 14788,
+          "ongoing": true,
+          "declaredSharePercent": 0.05,
+          "declaredSocialValueEUR": 15000,
+          "declarationYear": 2026
+        },
+        {
+          "kind": "activity",
+          "declarationId": 14490,
+          "ongoing": false,
+          "declaredRole": "Diretor Financeiro",
+          "declaredStartDate": "2022-08-26T15:58:00Z",
+          "declaredEndDate": "2026-07-31T12:45:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "shareholding",
+          "declarationId": 14490,
+          "ongoing": true,
+          "declaredSharePercent": 0.05,
+          "declaredSocialValueEUR": 15000,
+          "declarationYear": 2026
+        },
         {
           "kind": "activity",
           "declarationId": 13243,
@@ -177,6 +220,22 @@
       "links": [
         {
           "kind": "shareholding",
+          "declarationId": 14788,
+          "ongoing": true,
+          "declaredSharePercent": 0.5,
+          "declaredSocialValueEUR": 50000,
+          "declarationYear": 2026
+        },
+        {
+          "kind": "shareholding",
+          "declarationId": 14490,
+          "ongoing": true,
+          "declaredSharePercent": 0.5,
+          "declaredSocialValueEUR": 50000,
+          "declarationYear": 2026
+        },
+        {
+          "kind": "shareholding",
           "declarationId": 13243,
           "ongoing": true,
           "declaredSharePercent": 0.5,
@@ -243,6 +302,38 @@
       "displayName": "Portugal Agora 360, Lda.",
       "canonicalName": "Portugal Agora 360,Lda",
       "links": [
+        {
+          "kind": "activity",
+          "declarationId": 14788,
+          "ongoing": true,
+          "declaredRole": "Gerente",
+          "declaredStartDate": "2020-07-22T15:31:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "shareholding",
+          "declarationId": 14788,
+          "ongoing": true,
+          "declaredSharePercent": 0.5,
+          "declaredSocialValueEUR": 50000,
+          "declarationYear": 2026
+        },
+        {
+          "kind": "activity",
+          "declarationId": 14490,
+          "ongoing": true,
+          "declaredRole": "Gerente",
+          "declaredStartDate": "2020-07-22T15:31:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "shareholding",
+          "declarationId": 14490,
+          "ongoing": true,
+          "declaredSharePercent": 0.5,
+          "declaredSocialValueEUR": 50000,
+          "declarationYear": 2026
+        },
         {
           "kind": "activity",
           "declarationId": 13243,
@@ -334,10 +425,50 @@
       }
     },
     {
+      "nif": "211173690",
+      "displayName": "Empresário em Nome Individual",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 14788,
+          "ongoing": true,
+          "declaredRole": "Empresário em Nome Individual",
+          "declaredStartDate": "2013-11-13T00:00:00Z",
+          "declarationYear": 2026
+        }
+      ],
+      "tier": "C",
+      "exposure": null
+    },
+    {
       "nif": "501305912",
       "displayName": "Câmara Municipal de Matosinhos",
-      "canonicalName": "Município de Matosinhos",
+      "canonicalName": "Câmara Municipal de Matosinhos",
       "links": [
+        {
+          "kind": "activity",
+          "declarationId": 14788,
+          "ongoing": true,
+          "declaredRole": "Deputado na Assembleia Municipal de Matosinhos",
+          "declaredStartDate": "2025-10-15T23:00:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "support",
+          "declarationId": 14788,
+          "ongoing": true,
+          "declaredRole": "Senhas de Presença",
+          "declaredStartDate": "2025-10-25T16:58:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "activity",
+          "declarationId": 14490,
+          "ongoing": true,
+          "declaredRole": "Deputado na Assembleia Municipal de Matosinhos",
+          "declaredStartDate": "2021-10-16T16:09:00Z",
+          "declarationYear": 2026
+        },
         {
           "kind": "activity",
           "declarationId": 13243,
@@ -381,6 +512,24 @@
       "links": [
         {
           "kind": "activity",
+          "declarationId": 14788,
+          "ongoing": false,
+          "declaredRole": "Membro da Assembleia de Freguesia",
+          "declaredStartDate": "2017-09-30T23:00:00Z",
+          "declaredEndDate": "2021-09-26T16:18:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "activity",
+          "declarationId": 14490,
+          "ongoing": false,
+          "declaredRole": "Membro da Assembleia de Freguesia",
+          "declaredStartDate": "2017-09-30T23:00:00Z",
+          "declaredEndDate": "2021-09-26T16:18:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "activity",
           "declarationId": 13243,
           "ongoing": false,
           "declaredRole": "Membro da Assembleia de Freguesia",
@@ -422,7 +571,7 @@
   ],
   "selfContracting": null,
   "totals": {
-    "linkedCompanies": 5,
+    "linkedCompanies": 6,
     "companiesWithContracts": 3,
     "totalExposureEUR": 745700
   }

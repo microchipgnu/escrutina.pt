@@ -7,12 +7,12 @@
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 2,
-    "supplierCount": 2,
-    "supplierTotalEUR": 17004,
+    "totalContracts": 3,
+    "supplierCount": 3,
+    "supplierTotalEUR": 22829,
     "buyerCount": 0,
     "buyerTotalEUR": 0
   },
@@ -29,13 +29,13 @@
       ],
       "ongoing": false,
       "exposure": {
-        "contractCount": 2,
-        "totalValueEUR": 17004,
-        "ajusteDiretoCount": 1,
-        "ajusteDiretoValueEUR": 9900,
-        "distinctBuyers": 2,
+        "contractCount": 3,
+        "totalValueEUR": 22829,
+        "ajusteDiretoCount": 2,
+        "ajusteDiretoValueEUR": 15725,
+        "distinctBuyers": 3,
         "firstYear": 2019,
-        "lastYear": 2020,
+        "lastYear": 2026,
         "duringLinkCount": 0,
         "duringLinkValueEUR": 0
       }
@@ -66,12 +66,24 @@
           "valueEUR": 0
         },
         "competitorCount": 0
+      },
+      {
+        "year": 2026,
+        "supplier": {
+          "count": 1,
+          "valueEUR": 5825
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
       }
     ],
     "byProcedureType": {
       "Ajuste Direto Regime Geral": {
-        "count": 1,
-        "valueEUR": 9900
+        "count": 2,
+        "valueEUR": 15725
       },
       "Consulta Prévia": {
         "count": 1,
@@ -85,7 +97,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 9900,
         "otherPartyNif": "514280956",
-        "otherPartyName": "Empresa Municipal de Ambiente do Porto, E. M., S. A.",
+        "otherPartyName": "Empresa Municipal de Ambiente do Porto, EM, SA",
         "object": "Aquisição de máscaras sociais e cirúrgicas para fornecer aos colaboradores"
       },
       {
@@ -96,6 +108,15 @@
         "otherPartyNif": "680015019",
         "otherPartyName": "Serviços Intermunicipalizados de Água e Saneamento dos Municípios de Oeiras e Amadora",
         "object": "Aquisição de serviços de enfermagem e exames complementares de diagnóstico"
+      },
+      {
+        "id": 15988493,
+        "date": "2026-11-20",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 5825,
+        "otherPartyNif": "500051070",
+        "otherPartyName": "Município de Lisboa",
+        "object": "Aquisição de vacinas anti-gripe"
       }
     ],
     "buyerTop": [],
@@ -116,12 +137,12 @@
       "withAnuncioCount": 0,
       "meanDiscountPct": null
     },
-    "distinctBuyers": 2,
+    "distinctBuyers": 3,
     "distinctSuppliers": 0,
     "topBuyers": [
       {
         "nif": "514280956",
-        "name": "Empresa Municipal de Ambiente do Porto, E. M., S. A.",
+        "name": "Empresa Municipal de Ambiente do Porto, EM, SA",
         "count": 1,
         "valueEUR": 9900
       },
@@ -130,6 +151,12 @@
         "name": "Serviços Intermunicipalizados de Água e Saneamento dos Municípios de Oeiras e Amadora",
         "count": 1,
         "valueEUR": 7104
+      },
+      {
+        "nif": "500051070",
+        "name": "Município de Lisboa",
+        "count": 1,
+        "valueEUR": 5825
       }
     ],
     "topSuppliers": []

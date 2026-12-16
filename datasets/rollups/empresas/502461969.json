@@ -7,12 +7,12 @@
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 9,
-    "supplierCount": 9,
-    "supplierTotalEUR": 278710,
+    "totalContracts": 10,
+    "supplierCount": 10,
+    "supplierTotalEUR": 321210,
     "buyerCount": 0,
     "buyerTotalEUR": 0
   },
@@ -29,13 +29,13 @@
       ],
       "ongoing": false,
       "exposure": {
-        "contractCount": 8,
-        "totalValueEUR": 270710,
+        "contractCount": 9,
+        "totalValueEUR": 313210,
         "ajusteDiretoCount": 5,
         "ajusteDiretoValueEUR": 97410,
-        "distinctBuyers": 6,
+        "distinctBuyers": 7,
         "firstYear": 2013,
-        "lastYear": 2022,
+        "lastYear": 2026,
         "duringLinkCount": 0,
         "duringLinkValueEUR": 0
       }
@@ -114,12 +114,24 @@
           "valueEUR": 0
         },
         "competitorCount": 0
+      },
+      {
+        "year": 2026,
+        "supplier": {
+          "count": 1,
+          "valueEUR": 42500
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
       }
     ],
     "byProcedureType": {
       "Consulta Prévia": {
-        "count": 3,
-        "valueEUR": 173300
+        "count": 4,
+        "valueEUR": 215800
       },
       "Ajuste Direto Regime Geral": {
         "count": 5,
@@ -142,7 +154,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 59500,
         "otherPartyNif": "514797240",
-        "otherPartyName": "Agência para a Gestão Integrada de Fogos Rurais, I.P. (AGIF, I.P.)",
+        "otherPartyName": "Agência para a Gestão Integrada de Fogos Rurais I.P.",
         "object": "Serviços de consultoria para elaboração do manual de processos de gestão integrada de fogos rurais"
       },
       {
@@ -151,8 +163,17 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 54910,
         "otherPartyNif": "600082717",
-        "otherPartyName": "Gabinete de Estratégia e Planeamento",
+        "otherPartyName": "Direção-Geral de Coordenação e Planeamento",
         "object": "Prestação de serviços"
+      },
+      {
+        "id": 15481704,
+        "date": "2026-07-30",
+        "procedureType": "Consulta Prévia",
+        "valueEUR": 42500,
+        "otherPartyNif": "501202021",
+        "otherPartyName": "APL - Administração do Porto de Lisboa, SA",
+        "object": "62-CP-2026 Estudo sobre o Impacto Económico e Socioeconómico do Sistema Portuário de Lisboa e Setúbal"
       },
       {
         "id": 9237449,
@@ -169,7 +190,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 16000,
         "otherPartyNif": "671000527",
-        "otherPartyName": "Secretaria Regional da Economia, Turismo e Cultura",
+        "otherPartyName": "Secretaria Regional de Turismo, Ambiente e Cultura",
         "object": "Proced. aquisição de serviços \"Análise sobre a reestruturação da APRAM e da operação portuária na Madeira"
       },
       {
@@ -209,7 +230,7 @@
         "valueEUR": 184725,
         "discountPct": 0.2611,
         "otherPartyNif": "501208950",
-        "otherPartyName": "APS - Administração dos Portos de Sines e do Algarve, S. A.",
+        "otherPartyName": "APS - Administração dos Portos de Sines e do Algarve, SA",
         "object": "Elaboração do Plano Estratégico da APS - Administração dos Portos de Sines e do Algarve, S.A."
       },
       {
@@ -219,7 +240,7 @@
         "valueEUR": 44700,
         "valueAmendedEUR": 44700,
         "otherPartyNif": "600086330",
-        "otherPartyName": "Secretaria-Geral do Ambiente e da Ação Climática",
+        "otherPartyName": "Secretaria-Geral do Ministério do Ambiente e Energia",
         "object": "Aquisição de serviços para a realização de Estudo de Avaliação Intercalar da Estratégia de Comunicação do POSEUR"
       }
     ],
@@ -239,7 +260,7 @@
       "withAnuncioCount": 0,
       "meanDiscountPct": null
     },
-    "distinctBuyers": 6,
+    "distinctBuyers": 7,
     "distinctSuppliers": 0,
     "topBuyers": [
       {
@@ -250,15 +271,21 @@
       },
       {
         "nif": "514797240",
-        "name": "Agência para a Gestão Integrada de Fogos Rurais, I.P. (AGIF, I.P.)",
+        "name": "Agência para a Gestão Integrada de Fogos Rurais I.P.",
         "count": 1,
         "valueEUR": 59500
       },
       {
         "nif": "600082717",
-        "name": "Gabinete de Estratégia e Planeamento",
+        "name": "Direção-Geral de Coordenação e Planeamento",
         "count": 1,
         "valueEUR": 54910
+      },
+      {
+        "nif": "501202021",
+        "name": "APL - Administração do Porto de Lisboa, SA",
+        "count": 1,
+        "valueEUR": 42500
       },
       {
         "nif": "503681490",
@@ -274,7 +301,7 @@
       },
       {
         "nif": "671000527",
-        "name": "Secretaria Regional da Economia, Turismo e Cultura",
+        "name": "Secretaria Regional de Turismo, Ambiente e Cultura",
         "count": 1,
         "valueEUR": 16000
       }

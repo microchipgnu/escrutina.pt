@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
   "nif": "508663580",
-  "canonicalName": "BIOPOWER, LDA",
+  "canonicalName": "Biopower, Lda.",
   "declaredNames": [
     "Biopower, Lda"
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 12,
-    "supplierCount": 12,
-    "supplierTotalEUR": 819992.18,
+    "totalContracts": 17,
+    "supplierCount": 17,
+    "supplierTotalEUR": 1673272.51,
     "buyerCount": 0,
     "buyerTotalEUR": 0
   },
@@ -27,15 +27,15 @@
       "roles": [],
       "ongoing": true,
       "exposure": {
-        "contractCount": 12,
-        "totalValueEUR": 819992.18,
-        "ajusteDiretoCount": 4,
-        "ajusteDiretoValueEUR": 484156.94,
-        "distinctBuyers": 7,
+        "contractCount": 17,
+        "totalValueEUR": 1673272.51,
+        "ajusteDiretoCount": 7,
+        "ajusteDiretoValueEUR": 1104437.27,
+        "distinctBuyers": 8,
         "firstYear": 2016,
         "lastYear": 2026,
-        "duringLinkCount": 12,
-        "duringLinkValueEUR": 819992.18
+        "duringLinkCount": 17,
+        "duringLinkValueEUR": 1673272.51
       }
     }
   ],
@@ -152,8 +152,8 @@
       {
         "year": 2026,
         "supplier": {
-          "count": 3,
-          "valueEUR": 190785.5
+          "count": 8,
+          "valueEUR": 1044065.83
         },
         "buyer": {
           "count": 0,
@@ -164,12 +164,12 @@
     ],
     "byProcedureType": {
       "Ajuste Direto Regime Geral": {
-        "count": 4,
-        "valueEUR": 484156.94
+        "count": 7,
+        "valueEUR": 1104437.27
       },
       "Setores especiais – isenção parte II": {
-        "count": 3,
-        "valueEUR": 190785.5
+        "count": 5,
+        "valueEUR": 423785.5
       },
       "Concurso público": {
         "count": 2,
@@ -182,6 +182,15 @@
     },
     "supplierTop": [
       {
+        "id": 15533661,
+        "date": "2026-08-25",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 575254,
+        "otherPartyNif": "507103742",
+        "otherPartyName": "Município de Soure",
+        "object": "Ambiente e Economia Circular - Ambiente - Regularização do Rio Arunca - Troço Soure Urbano a Vila Nova de Anços - Execução de Trabalhos de D"
+      },
+      {
         "id": 10261306,
         "date": "2023-09-15",
         "procedureType": "Ajuste Direto Regime Geral",
@@ -191,13 +200,33 @@
         "object": "Obras de remodelação das copas, instalações sanitárias, salas de estudo e lavandaria da Residência de Estudantes – Pólo C"
       },
       {
+        "id": 15506967,
+        "date": "2026-08-17",
+        "procedureType": "Setores especiais – isenção parte II",
+        "valueEUR": 150000,
+        "valueAmendedEUR": 150000,
+        "otherPartyNif": "503671320",
+        "otherPartyName": "Metro Mondego, S.A.",
+        "object": "Aquisição de serviços de manutenção e piquete de prevenção do canal do Sistema Mobilidade do Mondego"
+      },
+      {
         "id": 13729282,
         "date": "2026-02-26",
         "procedureType": "Setores especiais – isenção parte II",
         "valueEUR": 100000,
         "otherPartyNif": "503671320",
-        "otherPartyName": "Metro Mondego, SA",
+        "otherPartyName": "Metro Mondego, S.A.",
         "object": "Aquisição de serviços urgentes de manutenção nos taludes do Sistema Mobilidade do Mondego"
+      },
+      {
+        "id": 15419614,
+        "date": "2026-05-13",
+        "procedureType": "Setores especiais – isenção parte II",
+        "valueEUR": 83000,
+        "valueAmendedEUR": 83000,
+        "otherPartyNif": "503671320",
+        "otherPartyName": "Metro Mondego, S.A.",
+        "object": "Aquisição de serviços de manutenção preventiva e corretiva da via do Sistema de Mobilidade do Mondego"
       },
       {
         "id": 3627471,
@@ -206,7 +235,7 @@
         "valueEUR": 51881.53,
         "discountPct": 0.0023,
         "otherPartyNif": "501617582",
-        "otherPartyName": "Universidade de Coimbra",
+        "otherPartyName": "Universidade de Coimbra (OE)",
         "object": "Empreitada de obra pública para instalação de Oficina e Arrumos no Edifício do Departamento de Engenharia Química da Universidade de Coimbra"
       },
       {
@@ -215,7 +244,7 @@
         "procedureType": "Setores especiais – isenção parte II",
         "valueEUR": 51500,
         "otherPartyNif": "503671320",
-        "otherPartyName": "Metro Mondego, SA",
+        "otherPartyName": "Metro Mondego, S.A.",
         "object": "Aquisição de serviços urgentes de manutenção e desimpedimento da via do Sistema Mobilidade do Mondego"
       },
       {
@@ -224,7 +253,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 45079.41,
         "otherPartyNif": "501617582",
-        "otherPartyName": "Universidade de Coimbra",
+        "otherPartyName": "Universidade de Coimbra (OE)",
         "object": "Aquisição de empreitada de obras públicas para alteração do Laboratório de Biocinética da Faculdade de Ciências do Desporto e Educação Físic"
       },
       {
@@ -233,8 +262,17 @@
         "procedureType": "Setores especiais – isenção parte II",
         "valueEUR": 39285.5,
         "otherPartyNif": "503671320",
-        "otherPartyName": "Metro Mondego, SA",
+        "otherPartyName": "Metro Mondego, S.A.",
         "object": "Aquisição de serviços urgentes de desimpedimento de via e intervenções corretivas no canal do Sistema Mobilidade do Mondego"
+      },
+      {
+        "id": 15897346,
+        "date": "2026-10-30",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 36952.02,
+        "otherPartyNif": "507103742",
+        "otherPartyName": "Município de Soure",
+        "object": "Espaço Público Municipal - Conservação/Reparação de Espaços Públicos - Requalificação da Praça Heróis Coutinho e Cabral em Soure"
       },
       {
         "id": 11063432,
@@ -242,7 +280,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 29450,
         "otherPartyNif": "501617582",
-        "otherPartyName": "Universidade de Coimbra",
+        "otherPartyName": "Universidade de Coimbra (OE)",
         "object": "24L00229 - Empreitada para alteração de espaços da Faculdade de Ciências do Desporto e Educação Física da UC."
       },
       {
@@ -265,12 +303,21 @@
         "object": "Recuperação de Habitats e Espaços Florestais: Conversão de Áreas de Pinheiro Bravo em Medronhal"
       },
       {
+        "id": 15695267,
+        "date": "2026-09-28",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 8074.31,
+        "otherPartyNif": "501617582",
+        "otherPartyName": "Universidade de Coimbra (OE)",
+        "object": "26L00267 - Serviços de manutenção e reparação de diversas infraestruturas da Faculdade de Economia da Universidade de Coimbra."
+      },
+      {
         "id": 9598063,
         "date": "2022-11-28",
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 5857.37,
         "otherPartyNif": "501617582",
-        "otherPartyName": "Universidade de Coimbra",
+        "otherPartyName": "Universidade de Coimbra (OE)",
         "object": "22L00138 - L  aquisição de serviços de pintura, reparações e instalações elétricas, de acordo com a seguintes especificações:\n1) Pinturas e "
       },
       {
@@ -279,7 +326,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 5500,
         "otherPartyNif": "503450189",
-        "otherPartyName": "EDIA - Empresa de Desenvolvimento e Infra Estruturas do Alqueva, S. A.",
+        "otherPartyName": "Edia - Empresa de Desenvolvimento e Infra-Estruturas do Alqueva, SA",
         "object": "Execução da limpeza das zonas das faixas de combustível, desbaste, abate de árvores e poda do restante Pinhal na Herdade dos Bravos, fregues"
       },
       {
@@ -302,7 +349,7 @@
         "valueAmendedEUR": 686943.46,
         "discountPct": 0.1497,
         "otherPartyNif": "501617582",
-        "otherPartyName": "Universidade de Coimbra",
+        "otherPartyName": "Universidade de Coimbra (OE)",
         "object": "25A00015 - 5117.0660E.03OBRA - Empreitada reabilitação e conservação do Pavilhão 3 do Estádio Universitário  Universidade de Coimbra"
       },
       {
@@ -313,7 +360,7 @@
         "valueAmendedEUR": 417042.88,
         "discountPct": 0.2,
         "otherPartyNif": "501617582",
-        "otherPartyName": "Universidade de Coimbra",
+        "otherPartyName": "Universidade de Coimbra (OE)",
         "object": "22A00021 - Empreitada de alteração da Sala Desportiva para Sala de Leitura no Pavilhão 2 no Estádio Universitário"
       },
       {
@@ -333,7 +380,7 @@
         "valueEUR": 149000,
         "discountPct": 0.1722,
         "otherPartyNif": "501617582",
-        "otherPartyName": "Universidade de Coimbra",
+        "otherPartyName": "Universidade de Coimbra (OE)",
         "object": "Empreitada para a execução dos trabalhos de conservação do edifício da tribuna do Estádio Universitário da Universidade de Coimbra"
       },
       {
@@ -362,7 +409,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 5242,
         "otherPartyNif": "600027350",
-        "otherPartyName": "Instituto Politécnico de Coimbra",
+        "otherPartyName": "Universidade Politécnica de Coimbra",
         "object": "Empreitada para instalação de teto acústico no Gabinete de Apoio à Investigação, Ensino, e Internacionalização (GAIEI) da Escola Superior de"
       },
       {
@@ -371,7 +418,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 2968.5,
         "otherPartyNif": "600027350",
-        "otherPartyName": "Instituto Politécnico de Coimbra",
+        "otherPartyName": "Universidade Politécnica de Coimbra",
         "object": "serviços de execução de uma cobertura no acesso à Sala dos Novos Secretariados"
       }
     ],
@@ -384,7 +431,7 @@
       "valueEUR": 0
     },
     "amendments": {
-      "amendedContractCount": 0,
+      "amendedContractCount": 2,
       "amendmentDeltaEUR": 0
     },
     "discounts": {
@@ -400,9 +447,15 @@
         0
       ]
     },
-    "distinctBuyers": 7,
+    "distinctBuyers": 8,
     "distinctSuppliers": 0,
     "topBuyers": [
+      {
+        "nif": "507103742",
+        "name": "Município de Soure",
+        "count": 2,
+        "valueEUR": 612206.02
+      },
       {
         "nif": "600081583",
         "name": "Escola Superior de Enfermagem de Coimbra",
@@ -411,15 +464,15 @@
       },
       {
         "nif": "503671320",
-        "name": "Metro Mondego, SA",
-        "count": 3,
-        "valueEUR": 190785.5
+        "name": "Metro Mondego, S.A.",
+        "count": 5,
+        "valueEUR": 423785.5
       },
       {
         "nif": "501617582",
-        "name": "Universidade de Coimbra",
-        "count": 4,
-        "valueEUR": 132268.31
+        "name": "Universidade de Coimbra (OE)",
+        "count": 5,
+        "valueEUR": 140342.62
       },
       {
         "nif": "501272976",
@@ -435,7 +488,7 @@
       },
       {
         "nif": "503450189",
-        "name": "EDIA - Empresa de Desenvolvimento e Infra Estruturas do Alqueva, S. A.",
+        "name": "Edia - Empresa de Desenvolvimento e Infra-Estruturas do Alqueva, SA",
         "count": 1,
         "valueEUR": 5500
       },

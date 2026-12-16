@@ -7,14 +7,14 @@
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 17,
+    "totalContracts": 18,
     "supplierCount": 5,
     "supplierTotalEUR": 231733.64,
-    "buyerCount": 12,
-    "buyerTotalEUR": 326282.35
+    "buyerCount": 13,
+    "buyerTotalEUR": 352022.35
   },
   "politicians": [
     {
@@ -138,6 +138,18 @@
           "valueEUR": 18295
         },
         "competitorCount": 1
+      },
+      {
+        "year": 2026,
+        "supplier": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "buyer": {
+          "count": 1,
+          "valueEUR": 25740
+        },
+        "competitorCount": 0
       }
     ],
     "byProcedureType": {
@@ -200,7 +212,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 13543.64,
         "otherPartyNif": "600086640",
-        "otherPartyName": "Direção-Geral de Recursos de Defesa Nacional",
+        "otherPartyName": "Direção-Geral de Recursos da Defesa Nacional",
         "object": "AQUISIÇÃO DE SERVIÇOS DE OPERAÇÃO DO CENTRO DE OPERAÇÕES ESPACIAIS, NO ÂMBITO DO PROGRAMA SPACE SURVEILLANCE AND TRACKING (SST)"
       }
     ],
@@ -267,6 +279,15 @@
         "object": "PRESTAÇÃO DE SERVIÇOS DE INSTALAÇÃO DE SENSOR ÓTICO E RESPETIVO SOFTWARE DE CONTROLO NA ESTAÇÃO RAEGE DE SANTA MARIA, FORMAÇÃO DE RECURSOS H"
       },
       {
+        "id": 15762027,
+        "date": "2026-07-31",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 25740,
+        "otherPartyNif": "512077126",
+        "otherPartyName": "Manuel Pereira Leite, Pedro Nascimento Cabral, Ricardo Nascimento Cabral, Nuno Goulart Almeida, Paula Tavares & Associados-Sociedade de Advogados, SPRL",
+        "object": "contratação de serviços de consultoria jurídica para a RAEGE-Az"
+      },
+      {
         "id": 7006785,
         "date": "2020-09-25",
         "procedureType": "Ajuste Direto Regime Geral",
@@ -330,7 +351,7 @@
         "valueEUR": 55250,
         "discountPct": 0.2107,
         "otherPartyNif": "515388211",
-        "otherPartyName": "Agência Espacial Portuguesa - Portugal Space",
+        "otherPartyName": "Agência Espacial Portuguesa",
         "object": "O objeto do presente concurso insere-se no CPV com o CPV 72000000-5, Serviço de TI, de acordo com o Regulamento (CE) nº 213/2008, da Comissã"
       }
     ],
@@ -360,7 +381,7 @@
       ]
     },
     "distinctBuyers": 1,
-    "distinctSuppliers": 8,
+    "distinctSuppliers": 9,
     "topBuyers": [
       {
         "nif": "600086640",
@@ -384,7 +405,7 @@
       },
       {
         "nif": "512047707",
-        "name": "SEGMA - Serviços de Engenharia, Gestão e Manutenção, Lda.",
+        "name": "SEGMA - Serviço de Engenharia Gestão e Manutenção Lda.",
         "count": 3,
         "valueEUR": 61405
       },
@@ -399,6 +420,12 @@
         "name": "Deimos Engenharia S.A.",
         "count": 1,
         "valueEUR": 28800
+      },
+      {
+        "nif": "512077126",
+        "name": "Manuel Pereira Leite, Pedro Nascimento Cabral, Ricardo Nascimento Cabral, Nuno Goulart Almeida, Paula Tavares & Associados-Sociedade de Advogados, SPRL",
+        "count": 1,
+        "valueEUR": 25740
       },
       {
         "nif": "514555548",

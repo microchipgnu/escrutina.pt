@@ -3,20 +3,35 @@
   "nif": "600088103",
   "canonicalName": "Secretaria-Geral do Governo",
   "declaredNames": [
+    "FAMI 2030",
+    "Secretaria Geral do Governo",
     "Secretaria-Geral do Governo"
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 197,
+    "totalContracts": 330,
     "supplierCount": 0,
     "supplierTotalEUR": 0,
-    "buyerCount": 197,
-    "buyerTotalEUR": 31095612.63
+    "buyerCount": 330,
+    "buyerTotalEUR": 40678725.84
   },
   "politicians": [
+    {
+      "holderId": 1342,
+      "name": "João Manuel Domingos da Silva Rolo",
+      "tier": "C",
+      "kinds": [
+        "activity"
+      ],
+      "roles": [
+        "Secretário Geral Adjunto"
+      ],
+      "ongoing": false,
+      "exposure": null
+    },
     {
       "holderId": 8601,
       "name": "José Bernardo Vilhena Júlio Marques Vidal",
@@ -29,10 +44,35 @@
       ],
       "ongoing": true,
       "exposure": null
+    },
+    {
+      "holderId": 12454,
+      "name": "Fernando Miguel Machado Pereira da Silva Araújo",
+      "tier": "B",
+      "kinds": [
+        "activity"
+      ],
+      "roles": [
+        "Presidente da Comissão Diretiva"
+      ],
+      "ongoing": true,
+      "exposure": null
     }
   ],
   "activity": {
     "perYear": [
+      {
+        "year": 2023,
+        "supplier": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "buyer": {
+          "count": 1,
+          "valueEUR": 20912.6
+        },
+        "competitorCount": 0
+      },
       {
         "year": 2024,
         "supplier": {
@@ -52,8 +92,8 @@
           "valueEUR": 0
         },
         "buyer": {
-          "count": 140,
-          "valueEUR": 24673525.82
+          "count": 141,
+          "valueEUR": 24693472.25
         },
         "competitorCount": 0
       },
@@ -64,8 +104,8 @@
           "valueEUR": 0
         },
         "buyer": {
-          "count": 77,
-          "valueEUR": 8063942.41
+          "count": 186,
+          "valueEUR": 15925720.99
         },
         "competitorCount": 0
       }
@@ -78,6 +118,7 @@
         "date": "2025-11-24",
         "procedureType": "Concurso público",
         "valueEUR": 13400000,
+        "valueAmendedEUR": 13625953.2,
         "discountPct": 0.0012,
         "otherPartyNif": "500058806",
         "otherPartyName": "CARI Construtores, S.A.",
@@ -92,6 +133,16 @@
         "otherPartyNif": "502544180",
         "otherPartyName": "Vodafone Portugal, Comunicações Pessoais, S.A.",
         "object": "CP/2035/2026 - Aquisição de licenciamento de software Microsoft, serviços conexos e serviços Azure para a Secretaria-Geral do Governo, Progr"
+      },
+      {
+        "id": 15668203,
+        "date": "2026-09-24",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 1575000,
+        "valueAmendedEUR": 1575000,
+        "otherPartyNif": "504193279",
+        "otherPartyName": "PricewaterhouseCoopers - Assessoria de Gestão, Lda.",
+        "object": "Serviços de desenvolvimento da PERT, incluindo os serviços de manutenção preventiva, corretiva e evolutiva, bem como de suporte técnico"
       },
       {
         "id": 11588029,
@@ -124,10 +175,29 @@
         "id": 15322537,
         "date": "2026-07-21",
         "procedureType": "Ao abrigo de acordo-quadro (art.º 259.º)",
-        "valueEUR": 595151.35,
+        "valueEUR": 589211.35,
         "otherPartyNif": "503653179",
         "otherPartyName": "NAUTILUS, S.A",
         "object": "Aquisição de mobiliário"
+      },
+      {
+        "id": 16010336,
+        "date": "2026-11-20",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 495282,
+        "otherPartyNif": "500646791",
+        "otherPartyName": "Fujitsu Technology Solutions, Lda",
+        "object": "Prestação de serviços para a evolução da solução de Gestão Documental do Governo, no âmbito do PRR (investimento TD - C19 - i04.01 - Transiç"
+      },
+      {
+        "id": 15797074,
+        "date": "2026-10-19",
+        "procedureType": "Concurso público",
+        "valueEUR": 491767.4,
+        "discountPct": 0.344,
+        "otherPartyNif": "502670355",
+        "otherPartyName": "DIGIBÉRIA INFORMATION TECHNOLOGIES, S.A.",
+        "object": "Equipamentos informáticos"
       },
       {
         "id": 15227598,
@@ -149,6 +219,15 @@
         "otherPartyNif": "502307242",
         "otherPartyName": "Ecociaf - Construção Civil e Obras Publicas, Lda",
         "object": "Empreitada de remodelação de espaços do edifício do Campus XXI"
+      },
+      {
+        "id": 15575375,
+        "date": "2026-09-02",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 411641.82,
+        "otherPartyNif": "500243719",
+        "otherPartyName": "Securitas",
+        "object": "Serviços de vigilância e segurança humana no Campus XXI"
       },
       {
         "id": 11466435,
@@ -174,6 +253,7 @@
         "date": "2026-02-03",
         "procedureType": "Concurso público",
         "valueEUR": 383424,
+        "valueAmendedEUR": 383424,
         "discountPct": 0.2212,
         "otherPartyNif": "502650230",
         "otherPartyName": "VALPI RENT, LDA",
@@ -198,6 +278,16 @@
         "object": "Aquisição de uma empreitada para reabilitação de espaços no Campus XXI"
       },
       {
+        "id": 15522449,
+        "date": "2026-08-10",
+        "procedureType": "Concurso público",
+        "valueEUR": 299662.4,
+        "discountPct": 0.7394,
+        "otherPartyNif": "510098711",
+        "otherPartyName": "Binomial - Sistemas de Informação, Lda",
+        "object": "Aquisição de serviços de desenvolvimento aplicacional e de manutenção das aplicações e ferramentas informáticas que suportam os Sistemas de "
+      },
+      {
         "id": 11525022,
         "date": "2025-04-30",
         "procedureType": "Ao abrigo de acordo-quadro (art.º 259.º)",
@@ -214,6 +304,16 @@
         "otherPartyNif": "500646791",
         "otherPartyName": "Fujitsu Technology Solutions, Lda",
         "object": "Aquisição da subscrição do licenciamento e suporte da solução de Gestão Documental do Governo - SmartDocs"
+      },
+      {
+        "id": 15917965,
+        "date": "2026-10-30",
+        "procedureType": "Concurso público",
+        "valueEUR": 275462.1,
+        "discountPct": 0.4102,
+        "otherPartyNif": "500246530",
+        "otherPartyName": "Servisan - Produtos de Higiene, S.A.",
+        "object": "CP/2952/2026 Aquisição de bens de higiene em regime de bolsa"
       },
       {
         "id": 14424935,
@@ -236,6 +336,35 @@
         "object": "Bolsa de horas de administração de sistemas, bases de dados e middleware em especial aos sistemas legacy"
       },
       {
+        "id": 15456287,
+        "date": "2026-07-31",
+        "procedureType": "Concurso público",
+        "valueEUR": 250000,
+        "discountPct": 0,
+        "otherPartyNif": "503160300",
+        "otherPartyName": "NOVA EXPRESSÃO- Planeamento de Meios e Publicidade , S.A.",
+        "object": "Aquisição de serviços de planeamento, reserva de espaço, publicação e acompanhamento de campanhas de publicidade institucional do Programa C"
+      },
+      {
+        "id": 15880796,
+        "date": "2026-10-14",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 249000,
+        "otherPartyNif": "504995634",
+        "otherPartyName": "OutSystems - Software em Rede, S.A.",
+        "object": "Aquisição da subscrição da licença da plataforma OutSystems"
+      },
+      {
+        "id": 15522477,
+        "date": "2026-08-10",
+        "procedureType": "Concurso público",
+        "valueEUR": 246924.32,
+        "discountPct": 0.7853,
+        "otherPartyNif": "507025229",
+        "otherPartyName": "Babel Ibérica, S.A",
+        "object": "Aquisição de serviços de desenvolvimento aplicacional e de manutenção das aplicações e ferramentas informáticas que suportam os Sistemas de "
+      },
+      {
         "id": 11952971,
         "date": "2025-10-30",
         "procedureType": "Ajuste Direto Regime Geral",
@@ -253,6 +382,16 @@
         "otherPartyNif": "502650230",
         "otherPartyName": "Valpi Rent S.A.",
         "object": "CP/1126/2025 - Aluguer de veículos através da modalidade de rent-a-car- LP  Médio Superior III  Híbrido plug-in"
+      },
+      {
+        "id": 16038758,
+        "date": "2026-11-30",
+        "procedureType": "Concurso público",
+        "valueEUR": 233507.5,
+        "discountPct": 0.6738,
+        "otherPartyNif": "506492613",
+        "otherPartyName": "Marco Sousa Santos, Unip., Lda.",
+        "object": "Mobiliário"
       },
       {
         "id": 11786606,
@@ -289,6 +428,16 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 182300,
         "object": "Aquisição de leitores de impressões digitais e capas protetoras,\ncompatíveis com o sistema mobile, no âmbito do Projeto Smart Borders"
+      },
+      {
+        "id": 15522424,
+        "date": "2026-08-10",
+        "procedureType": "Concurso público",
+        "valueEUR": 177044.8,
+        "discountPct": 0.846,
+        "otherPartyNif": "510098711",
+        "otherPartyName": "WINNING, LDA",
+        "object": "Aquisição de serviços de desenvolvimento aplicacional e de manutenção das aplicações e ferramentas informáticas que suportam os Sistemas de "
       },
       {
         "id": 11757338,
@@ -397,6 +546,16 @@
         "object": "Aquisição de serviços de suporte e manutenção evolutiva e corretiva da nova versão da plataforma para o intercâmbio de informação criminal ("
       },
       {
+        "id": 15522492,
+        "date": "2026-08-10",
+        "procedureType": "Concurso público",
+        "valueEUR": 132158,
+        "discountPct": 0.8851,
+        "otherPartyNif": "501774360",
+        "otherPartyName": "AXIANSEU II DIGITAL CONSULTING, S.A",
+        "object": "Aquisição de serviços de desenvolvimento aplicacional e de manutenção das aplicações e ferramentas informáticas que suportam os Sistemas de "
+      },
+      {
         "id": 11536281,
         "date": "2025-06-09",
         "procedureType": "Contratação excluída II",
@@ -424,129 +583,14 @@
         "object": "Aquisição da subscrição da licença da plataforma OutSystems"
       },
       {
-        "id": 14304056,
-        "date": "2026-03-20",
-        "procedureType": "Ajuste Direto Regime Geral",
-        "valueEUR": 112350,
-        "otherPartyNif": "500646791",
-        "otherPartyName": "Fujitsu Technology Solutions, Lda",
-        "object": "ADM/1169/2025 Evolução e estabilização da base tecnológica e aplicacional da solução SmartLegis, já existente na Secretaria-Geral do Governo"
-      },
-      {
-        "id": 11976217,
-        "date": "2025-11-19",
+        "id": 15798227,
+        "date": "2026-09-09",
         "procedureType": "Concurso público",
-        "valueEUR": 108088.05,
-        "discountPct": 0.0869,
-        "otherPartyNif": "504520296",
-        "otherPartyName": "CTT EXPRESSO - SERVIÇOS POSTAIS E LOGÍSTICA S.A.",
-        "object": "CP/1032/2025- Serviços de Recolha e Distribuição Logística para 24 meses - SGGOV - MN 17124"
-      },
-      {
-        "id": 11875137,
-        "date": "2025-10-31",
-        "procedureType": "Concurso público",
-        "valueEUR": 106900.87,
-        "discountPct": 0.0006,
-        "otherPartyNif": "502544180",
-        "otherPartyName": "Vodafone Portugal, Comunicações Pessoais, S.A.",
-        "object": "Proc: CP/937/2025 - Aquisição de software e serviços conexos para o Programa Ação Climática e Sustentabilidade Sustentável 2030."
-      },
-      {
-        "id": 11766280,
-        "date": "2025-10-02",
-        "procedureType": "Ajuste Direto Regime Geral",
-        "valueEUR": 106100,
-        "otherPartyNif": "504995634",
-        "otherPartyName": "OutSystems - Software em Rede, S.A.",
-        "object": "Subscrição da licença da plataforma OutSystems"
-      },
-      {
-        "id": 13217012,
-        "date": "2026-02-05",
-        "procedureType": "Concurso público",
-        "valueEUR": 98280,
-        "discountPct": 0.449,
-        "otherPartyNif": "513959327",
-        "otherPartyName": "Pmt - coordenação e gestão de projectos",
-        "object": "Aquisição de serviços de assessoria técnica, fiscalização e coordenação de segurança e saúde em obra da empreitada de reabilitação dos pisos"
-      },
-      {
-        "id": 11541155,
-        "date": "2025-06-16",
-        "procedureType": "Concurso público",
-        "valueEUR": 91462.46,
-        "discountPct": 0,
-        "otherPartyNif": "513719687",
-        "otherPartyName": "Flamingo Mistério Unipessoal, Lda.",
-        "object": "Aquisição de serviços de mudanças, com recurso a mão-de-obra e viaturas"
-      },
-      {
-        "id": 14407539,
-        "date": "2026-03-30",
-        "procedureType": "Concurso público",
-        "valueEUR": 89957.87,
-        "discountPct": 0.1013,
-        "otherPartyNif": "509418627",
-        "otherPartyName": "Fine Facility Services, Lda",
-        "object": "Serviços de higiene e limpeza para a Autoridade de Gestão do Sustentável 2030"
-      },
-      {
-        "id": 11893585,
-        "date": "2025-08-07",
-        "procedureType": "Contratação excluída II",
-        "valueEUR": 86131.58,
-        "otherPartyNif": "500589593",
-        "otherPartyName": "AOF-Augusto de Oliveira Ferreira, Lda.,",
-        "object": "Reparação dos vãos exteriores e interiores do Palacete de São Bento, bem como a reparação das guardas exteriores"
-      },
-      {
-        "id": 14061072,
-        "date": "2026-02-27",
-        "procedureType": "Concurso público",
-        "valueEUR": 84308.32,
-        "discountPct": 0.1638,
-        "otherPartyNif": "517640112",
-        "otherPartyName": "TMLJ - FACILITY SERVICES, UNIPESSOAL LDA",
-        "object": "Serviços de higiene e limpeza para ROPM & GMAP"
-      },
-      {
-        "id": 12094848,
-        "date": "2025-11-24",
-        "procedureType": "Concurso público",
-        "valueEUR": 83212.8,
-        "discountPct": 0.0024,
-        "otherPartyNif": "502650230",
-        "otherPartyName": "Valpi Rent, Lda.",
-        "object": "Aluguer de viaturas através da modalidade de rent-a-car  LP- Superior I"
-      },
-      {
-        "id": 11738545,
-        "date": "2025-09-23",
-        "procedureType": "Ajuste Direto Regime Geral",
-        "valueEUR": 81442,
-        "otherPartyNif": "504208187",
-        "otherPartyName": "CRITICAL Software, S.A.",
-        "object": "Bolsa de horas para serviços de manutenção, suporte e consultoria para a solução PROCLEGIS"
-      },
-      {
-        "id": 15227647,
-        "date": "2026-06-30",
-        "procedureType": "Concurso público",
-        "valueEUR": 76000,
-        "discountPct": 0.8837,
-        "otherPartyNif": "513291180",
-        "otherPartyName": "Mymanagement, Lda",
-        "object": "Aquisição de serviços de apoio técnico e apoio administrativo e operacional à Autoridade de Gestão do COMPETE 2030 para os anos de 2026 e 20"
-      },
-      {
-        "id": 11640581,
-        "date": "2025-08-08",
-        "procedureType": "Ajuste Direto Regime Geral",
-        "valueEUR": 74999,
-        "otherPartyNif": "503847674",
-        "otherPartyName": "KPMG Advisory - Consultores de Gestão, S.A.",
-        "object": "Aquisição de serviços para avaliação do processo de controlo de fronteiras no aeroporto de Lisboa e no aeroporto de Faro"
+        "valueEUR": 112590.97,
+        "discountPct": 0.0458,
+        "otherPartyNif": "510728189",
+        "otherPartyName": "Claranet II Solutions, S.A.",
+        "object": "Aquisição de serviços de suporte Microsoft para a Secretaria-Geral do Governo"
       }
     ],
     "competitorTop": [],
@@ -555,8 +599,8 @@
       "valueEUR": 0
     },
     "buyerNotShown": {
-      "count": 169,
-      "valueEUR": 3850096.26
+      "count": 280,
+      "valueEUR": 8007865.51
     },
     "amendments": {
       "amendedContractCount": 0,
@@ -567,7 +611,7 @@
       "meanDiscountPct": null
     },
     "distinctBuyers": 0,
-    "distinctSuppliers": 141,
+    "distinctSuppliers": 192,
     "topBuyers": [],
     "topSuppliers": [
       {
@@ -585,8 +629,8 @@
       {
         "nif": "502544180",
         "name": "Vodafone Portugal, Comunicações Pessoais, S.A.",
-        "count": 7,
-        "valueEUR": 3555528.18
+        "count": 9,
+        "valueEUR": 3603528.18
       },
       {
         "nif": "505350173",
@@ -595,40 +639,40 @@
         "valueEUR": 2684425
       },
       {
+        "nif": "504193279",
+        "name": "PricewaterhouseCoopers - Assessoria de Gestão, Lda.",
+        "count": 3,
+        "valueEUR": 1614495
+      },
+      {
         "nif": "500697370",
-        "name": "PETROGAL, S.A",
-        "count": 6,
-        "valueEUR": 1035777.17
+        "name": "PETROGAL, S.A.",
+        "count": 8,
+        "valueEUR": 1065972.29
+      },
+      {
+        "nif": "500646791",
+        "name": "Fujitsu Technology Solutions, Lda",
+        "count": 3,
+        "valueEUR": 889460.25
       },
       {
         "nif": "502650230",
         "name": "VALPI RENT, LDA",
-        "count": 7,
-        "valueEUR": 754991
+        "count": 10,
+        "valueEUR": 812934.56
+      },
+      {
+        "nif": "504995634",
+        "name": "OutSystems - Software em Rede, S.A.",
+        "count": 4,
+        "valueEUR": 714685
       },
       {
         "nif": "980079659",
         "name": "Inetum Espanha S.A. - Sucursal em Portugal",
         "count": 2,
         "valueEUR": 674972.25
-      },
-      {
-        "nif": "503653179",
-        "name": "NAUTILUS, S.A",
-        "count": 1,
-        "valueEUR": 595151.35
-      },
-      {
-        "nif": "500792887",
-        "name": "Imprensa Nacional - Casa da Moeda, S. A.",
-        "count": 2,
-        "valueEUR": 480000
-      },
-      {
-        "nif": "504995634",
-        "name": "OutSystems - Software em Rede, S.A.",
-        "count": 3,
-        "valueEUR": 465685
       }
     ]
   }

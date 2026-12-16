@@ -7,14 +7,14 @@
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 552,
-    "supplierCount": 11,
-    "supplierTotalEUR": 137676.53,
-    "buyerCount": 541,
-    "buyerTotalEUR": 48625298.98
+    "totalContracts": 583,
+    "supplierCount": 12,
+    "supplierTotalEUR": 1632494.61,
+    "buyerCount": 571,
+    "buyerTotalEUR": 49763370.13
   },
   "politicians": [
     {
@@ -29,13 +29,13 @@
       ],
       "ongoing": false,
       "exposure": {
-        "contractCount": 11,
-        "totalValueEUR": 137676.53,
+        "contractCount": 12,
+        "totalValueEUR": 1632494.61,
         "ajusteDiretoCount": 11,
         "ajusteDiretoValueEUR": 137676.53,
-        "distinctBuyers": 9,
+        "distinctBuyers": 10,
         "firstYear": 2013,
-        "lastYear": 2017,
+        "lastYear": 2025,
         "duringLinkCount": 7,
         "duringLinkValueEUR": 100407.25
       }
@@ -55,15 +55,15 @@
       ],
       "ongoing": true,
       "exposure": {
-        "contractCount": 11,
-        "totalValueEUR": 137676.53,
+        "contractCount": 12,
+        "totalValueEUR": 1632494.61,
         "ajusteDiretoCount": 11,
         "ajusteDiretoValueEUR": 137676.53,
-        "distinctBuyers": 9,
+        "distinctBuyers": 10,
         "firstYear": 2013,
-        "lastYear": 2017,
-        "duringLinkCount": 0,
-        "duringLinkValueEUR": 0
+        "lastYear": 2025,
+        "duringLinkCount": 1,
+        "duringLinkValueEUR": 1494818.08
       }
     }
   ],
@@ -88,8 +88,8 @@
           "valueEUR": 25329.28
         },
         "buyer": {
-          "count": 23,
-          "valueEUR": 889704.44
+          "count": 25,
+          "valueEUR": 4585481.54
         },
         "competitorCount": 0
       },
@@ -208,8 +208,8 @@
           "valueEUR": 0
         },
         "buyer": {
-          "count": 50,
-          "valueEUR": 8229011.4
+          "count": 48,
+          "valueEUR": 8116651.1
         },
         "competitorCount": 0
       },
@@ -228,12 +228,12 @@
       {
         "year": 2025,
         "supplier": {
-          "count": 0,
-          "valueEUR": 0
+          "count": 1,
+          "valueEUR": 1494818.08
         },
         "buyer": {
-          "count": 40,
-          "valueEUR": 5182727.81
+          "count": 41,
+          "valueEUR": 5200727.81
         },
         "competitorCount": 0
       },
@@ -244,19 +244,33 @@
           "valueEUR": 0
         },
         "buyer": {
-          "count": 42,
-          "valueEUR": 3393183.55
+          "count": 61,
+          "valueEUR": 4130516.4
         },
         "competitorCount": 0
       }
     ],
     "byProcedureType": {
+      "Contratação excluída II": {
+        "count": 1,
+        "valueEUR": 1494818.08
+      },
       "Ajuste Direto Regime Geral": {
         "count": 11,
         "valueEUR": 137676.53
       }
     },
     "supplierTop": [
+      {
+        "id": 15430350,
+        "date": "2025-12-21",
+        "procedureType": "Contratação excluída II",
+        "valueEUR": 1494818.08,
+        "valueAmendedEUR": 1494818.08,
+        "otherPartyNif": "508184509",
+        "otherPartyName": "ARTE - Agência para a Reforma Tecnológica do Estado",
+        "object": "tem por objeto o desenvolvimento de um gémeo digital da Floresta, FOREST DIGITAL TWIN, com capacidade para ser, em fase posterior, reutiliza"
+      },
       {
         "id": 1324070,
         "date": "2014-12-03",
@@ -344,7 +358,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 6158.15,
         "otherPartyNif": "509133843",
-        "otherPartyName": "AgdA - Águas Públicas do Alentejo, S. A.",
+        "otherPartyName": "AgdA - Águas Públicas do Alentejo, SA",
         "object": "Plantas Cadastro Geométrico_Pr. Rústica"
       },
       {
@@ -353,11 +367,20 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 6040,
         "otherPartyNif": "510957579",
-        "otherPartyName": "Comunidade Intermunicipal do Alto Tâmega",
+        "otherPartyName": "Comunidade Intermunicipal do Alto Tâmega e Barroso",
         "object": "Fornecimento de Ortofotocartografia homologada RGB digital 50cm do ano de 2015 da Região do Alto Tâmega"
       }
     ],
     "buyerTop": [
+      {
+        "id": 948904,
+        "date": "2013-08-29",
+        "procedureType": "Ao abrigo de acordo-quadro (art.º 259.º)",
+        "valueEUR": 3588042.5,
+        "otherPartyNif": "500243719",
+        "otherPartyName": "Securitas, S.A.",
+        "object": "Aquisição de serviços de vigilância e segurança para as instalações da entidades vinculadas do ex-MAMAOT"
+      },
       {
         "id": 11110683,
         "date": "2024-12-13",
@@ -438,6 +461,15 @@
         "otherPartyNif": "500676020",
         "otherPartyName": "Socarto - Sociedade de Levantamentos Topo Cartográficos Lda",
         "object": "Aquisição de informação geográfica com tecnologia LiDAR para o Território de Portugal Continental"
+      },
+      {
+        "id": 15656756,
+        "date": "2026-09-21",
+        "procedureType": "Consulta Prévia Simplificada",
+        "valueEUR": 548478,
+        "otherPartyNif": "510138993",
+        "otherPartyName": "Neves & Ferrão, Lda",
+        "object": "Empreitada de obra pública para as instalações elétricas - iluminação no Edifício sede da DGT"
       },
       {
         "id": 13154382,
@@ -831,25 +863,6 @@
         "otherPartyNif": "504302744",
         "otherPartyName": "BLOM - Portugal, Lda.",
         "object": "Obtenção de Cobertura Aerofotogramétrica, de Modelo Digital do Terreno e de Ortofotos para as Zonas Costeiras de Portugal Continental."
-      },
-      {
-        "id": 2168498,
-        "date": "2016-04-01",
-        "procedureType": "Ao abrigo de acordo-quadro (art.º 259.º)",
-        "valueEUR": 144635.6,
-        "otherPartyNif": "500243719",
-        "otherPartyName": "Securitas - Serviços e Tecnologia de Segurança, SA",
-        "object": "Serviços de vigilância e segurança"
-      },
-      {
-        "id": 1368593,
-        "date": "2014-09-23",
-        "procedureType": "Concurso público",
-        "valueEUR": 143838.01,
-        "discountPct": 0.8875,
-        "otherPartyNif": "505648032",
-        "otherPartyName": "InfoPortugal, Sistemas de Informação e Conteúdos, S.A.",
-        "object": "Obtenção de Cobertura Aerofotogramétrica, de Modelo Digital do Terreno e de Ortofotos para as Zonas Costeiras de Portugal Continental."
       }
     ],
     "competitorTop": [],
@@ -858,20 +871,26 @@
       "valueEUR": 0
     },
     "buyerNotShown": {
-      "count": 487,
-      "valueEUR": 14783283.9
+      "count": 507,
+      "valueEUR": 15273986.66
     },
     "amendments": {
-      "amendedContractCount": 0,
+      "amendedContractCount": 1,
       "amendmentDeltaEUR": 0
     },
     "discounts": {
       "withAnuncioCount": 0,
       "meanDiscountPct": null
     },
-    "distinctBuyers": 9,
-    "distinctSuppliers": 201,
+    "distinctBuyers": 10,
+    "distinctSuppliers": 209,
     "topBuyers": [
+      {
+        "nif": "508184509",
+        "name": "ARTE - Agência para a Reforma Tecnológica do Estado",
+        "count": 1,
+        "valueEUR": 1494818.08
+      },
       {
         "nif": "510957544",
         "name": "Comunidade Intermunicipal das Terras de Trás-os-Montes",
@@ -916,13 +935,13 @@
       },
       {
         "nif": "509133843",
-        "name": "AgdA - Águas Públicas do Alentejo, S. A.",
+        "name": "AgdA - Águas Públicas do Alentejo, SA",
         "count": 1,
         "valueEUR": 6158.15
       },
       {
         "nif": "510957579",
-        "name": "Comunidade Intermunicipal do Alto Tâmega",
+        "name": "Comunidade Intermunicipal do Alto Tâmega e Barroso",
         "count": 1,
         "valueEUR": 6040
       }
@@ -933,6 +952,12 @@
         "name": "Socarto - Sociedade de Levantamentos Topo - Cartográficos, Lda",
         "count": 9,
         "valueEUR": 5456049.93
+      },
+      {
+        "nif": "500243719",
+        "name": "Securitas S.A.",
+        "count": 8,
+        "valueEUR": 4184239.42
       },
       {
         "nif": "505648032",
@@ -981,12 +1006,6 @@
         "name": "INFORGEO – Sistemas de Informação Geográfica, Lda.",
         "count": 2,
         "valueEUR": 844700
-      },
-      {
-        "nif": "501941231",
-        "name": "ESRI Portugal, SA",
-        "count": 13,
-        "valueEUR": 828209.28
       }
     ]
   }

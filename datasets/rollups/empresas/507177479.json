@@ -7,12 +7,12 @@
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 3,
-    "supplierCount": 3,
-    "supplierTotalEUR": 88333.79,
+    "totalContracts": 4,
+    "supplierCount": 4,
+    "supplierTotalEUR": 110502.49,
     "buyerCount": 0,
     "buyerTotalEUR": 0
   },
@@ -29,15 +29,15 @@
       ],
       "ongoing": true,
       "exposure": {
-        "contractCount": 3,
-        "totalValueEUR": 88333.79,
-        "ajusteDiretoCount": 1,
-        "ajusteDiretoValueEUR": 14340.3,
-        "distinctBuyers": 3,
+        "contractCount": 4,
+        "totalValueEUR": 110502.49,
+        "ajusteDiretoCount": 2,
+        "ajusteDiretoValueEUR": 36509,
+        "distinctBuyers": 4,
         "firstYear": 2014,
         "lastYear": 2025,
-        "duringLinkCount": 3,
-        "duringLinkValueEUR": 88333.79
+        "duringLinkCount": 4,
+        "duringLinkValueEUR": 110502.49
       }
     }
   ],
@@ -82,8 +82,8 @@
       {
         "year": 2025,
         "supplier": {
-          "count": 1,
-          "valueEUR": 50515.14
+          "count": 2,
+          "valueEUR": 72683.84
         },
         "buyer": {
           "count": 0,
@@ -98,8 +98,8 @@
         "valueEUR": 73993.49
       },
       "Ajuste Direto Regime Geral": {
-        "count": 1,
-        "valueEUR": 14340.3
+        "count": 2,
+        "valueEUR": 36509
       }
     },
     "supplierTop": [
@@ -120,6 +120,15 @@
         "otherPartyNif": "510838596",
         "otherPartyName": "União das Freguesias de Paredes de Coura e Resende",
         "object": "Requalificação do Edifício da Antiga Sede da JF de Resende para Casa Mortuária."
+      },
+      {
+        "id": 15797175,
+        "date": "2025-12-17",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 22168.7,
+        "otherPartyNif": "507991290",
+        "otherPartyName": "Freguesia de Infesta",
+        "object": "Alterações de instalações sanitárias públicas – Travessa da Capela - Infesta"
       },
       {
         "id": 1278054,
@@ -168,7 +177,7 @@
       "withAnuncioCount": 0,
       "meanDiscountPct": null
     },
-    "distinctBuyers": 3,
+    "distinctBuyers": 4,
     "distinctSuppliers": 0,
     "topBuyers": [
       {
@@ -182,6 +191,12 @@
         "name": "União das Freguesias de Paredes de Coura e Resende",
         "count": 1,
         "valueEUR": 23478.35
+      },
+      {
+        "nif": "507991290",
+        "name": "Freguesia de Infesta",
+        "count": 1,
+        "valueEUR": 22168.7
       },
       {
         "nif": "506632938",

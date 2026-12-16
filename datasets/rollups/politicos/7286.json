@@ -9,19 +9,63 @@
       "entity": "Câmara Municipal do Porto",
       "board": "Direção Municipal de Cultura e Património",
       "startDate": "2024-10-14T18:07:00.000Z",
+      "endDate": "2026-05-12T18:21:00.000Z",
+      "natureTypeLabel": "Cessação",
+      "year": 2026
+    },
+    {
+      "role": "Diretor Municipal",
+      "entity": "Câmara Municipal do Porto",
+      "board": "Direção Municipal de Cultura e Património",
+      "startDate": "2024-10-14T18:07:00.000Z",
       "endDate": "2029-10-13T18:21:00.000Z",
       "natureTypeLabel": "Inicial",
       "year": 2024
     }
   ],
-  "declarationCount": 1,
-  "mostRecentDeclarationId": 3066,
+  "declarationCount": 2,
+  "mostRecentDeclarationId": 14528,
   "parliamentary": null,
-  "companies": [],
+  "companies": [
+    {
+      "nif": "510342647",
+      "displayName": "Instituto de Conservação da Natureza e das Florestas",
+      "canonicalName": "Instituto da Conservação da Natureza e das Florestas, IP",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 14528,
+          "ongoing": true,
+          "declaredRole": "Técnico Superior",
+          "declaredStartDate": "2026-05-13T11:18:00Z",
+          "declarationYear": 2026
+        }
+      ],
+      "tier": "C",
+      "exposure": {
+        "contractCount": 1,
+        "totalValueEUR": 1494818.08,
+        "ajusteDiretoCount": 0,
+        "ajusteDiretoValueEUR": 0,
+        "distinctBuyers": 1,
+        "firstYear": 2025,
+        "lastYear": 2025,
+        "duringLinkCount": 0,
+        "duringLinkValueEUR": 0,
+        "byYear": [
+          [
+            2025,
+            1,
+            1494818.08
+          ]
+        ]
+      }
+    }
+  ],
   "selfContracting": null,
   "totals": {
-    "linkedCompanies": 0,
-    "companiesWithContracts": 0,
-    "totalExposureEUR": 0
+    "linkedCompanies": 1,
+    "companiesWithContracts": 1,
+    "totalExposureEUR": 1494818.08
   }
 }

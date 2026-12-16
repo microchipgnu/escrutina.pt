@@ -1,11 +1,21 @@
 {
   "schemaVersion": 1,
   "nif": "516428527",
-  "canonicalName": null,
+  "canonicalName": "NEURALSHIFT, DEEP LEARNING SERVICES, LDA.",
   "declaredNames": [
     "Neuralshift"
   ],
-  "lifetime": null,
+  "country": {
+    "name": "Portugal",
+    "code": "PRT"
+  },
+  "lifetime": {
+    "totalContracts": 2,
+    "supplierCount": 2,
+    "supplierTotalEUR": 91999.99,
+    "buyerCount": 0,
+    "buyerTotalEUR": 0
+  },
   "politicians": [
     {
       "holderId": 4361,
@@ -17,15 +27,15 @@
       "roles": [],
       "ongoing": true,
       "exposure": {
-        "contractCount": 1,
-        "totalValueEUR": 72000,
-        "ajusteDiretoCount": 0,
-        "ajusteDiretoValueEUR": 0,
-        "distinctBuyers": 1,
+        "contractCount": 2,
+        "totalValueEUR": 91999.99,
+        "ajusteDiretoCount": 1,
+        "ajusteDiretoValueEUR": 19999.99,
+        "distinctBuyers": 2,
         "firstYear": 2026,
         "lastYear": 2026,
-        "duringLinkCount": 1,
-        "duringLinkValueEUR": 72000
+        "duringLinkCount": 2,
+        "duringLinkValueEUR": 91999.99
       }
     }
   ],
@@ -34,8 +44,8 @@
       {
         "year": 2026,
         "supplier": {
-          "count": 1,
-          "valueEUR": 72000
+          "count": 2,
+          "valueEUR": 91999.99
         },
         "buyer": {
           "count": 0,
@@ -48,6 +58,10 @@
       "Consulta Prévia": {
         "count": 1,
         "valueEUR": 72000
+      },
+      "Ajuste Direto Regime Geral": {
+        "count": 1,
+        "valueEUR": 19999.99
       }
     },
     "supplierTop": [
@@ -59,6 +73,15 @@
         "otherPartyNif": "600018709",
         "otherPartyName": "Direção-Geral do Tribunal de Contas",
         "object": "Solução de software e serviços técnicos para a gestão do conhecimento e pesquisa jurídica baseada em inteligência artificial"
+      },
+      {
+        "id": 15506616,
+        "date": "2026-08-11",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 19999.99,
+        "otherPartyNif": "504322915",
+        "otherPartyName": "Instituto de Informática, I.P.",
+        "object": "2326000109 - Aquisição de licenciamento, na modalidade de subscrição, de uma Solução de Inteligência Artificial especializada na área jurídi"
       }
     ],
     "buyerTop": [],
@@ -79,7 +102,7 @@
       "withAnuncioCount": 0,
       "meanDiscountPct": null
     },
-    "distinctBuyers": 1,
+    "distinctBuyers": 2,
     "distinctSuppliers": 0,
     "topBuyers": [
       {
@@ -87,6 +110,12 @@
         "name": "Direção-Geral do Tribunal de Contas",
         "count": 1,
         "valueEUR": 72000
+      },
+      {
+        "nif": "504322915",
+        "name": "Instituto de Informática, I.P.",
+        "count": 1,
+        "valueEUR": 19999.99
       }
     ],
     "topSuppliers": []

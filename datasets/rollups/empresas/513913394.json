@@ -4,11 +4,12 @@
   "canonicalName": "Associação Geopark Estrela",
   "declaredNames": [
     "Associação Geopark Estrela",
+    "GEOPARK ESTRELA",
     "Geopark Estrela"
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
     "totalContracts": 2,
@@ -18,6 +19,29 @@
     "buyerTotalEUR": 0
   },
   "politicians": [
+    {
+      "holderId": 655,
+      "name": "Vítor Manuel Pinheiro Pereira",
+      "tier": "B",
+      "kinds": [
+        "activity"
+      ],
+      "roles": [
+        "Vice-Presidente"
+      ],
+      "ongoing": false,
+      "exposure": {
+        "contractCount": 2,
+        "totalValueEUR": 42000,
+        "ajusteDiretoCount": 1,
+        "ajusteDiretoValueEUR": 16000,
+        "distinctBuyers": 2,
+        "firstYear": 2018,
+        "lastYear": 2018,
+        "duringLinkCount": 0,
+        "duringLinkValueEUR": 0
+      }
+    },
     {
       "holderId": 8234,
       "name": "João Carlos Correia Leitão",
@@ -106,7 +130,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 16000,
         "otherPartyNif": "506510476",
-        "otherPartyName": "Município de Gouveia",
+        "otherPartyName": "Municipio de Gouveia",
         "object": "Aquisição de Serviços para Organização do Observaestrela 2018"
       }
     ],
@@ -139,7 +163,7 @@
       },
       {
         "nif": "506510476",
-        "name": "Município de Gouveia",
+        "name": "Municipio de Gouveia",
         "count": 1,
         "valueEUR": 16000
       }

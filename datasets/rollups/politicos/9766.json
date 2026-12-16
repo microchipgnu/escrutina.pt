@@ -19,9 +19,44 @@
   "parliamentary": null,
   "companies": [
     {
+      "nif": "500923957",
+      "displayName": "CRIPS",
+      "canonicalName": "CRIPS – Centro de Reabilitação e Inclusão de Ponte de Sor",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 9613,
+          "ongoing": false,
+          "declaredRole": "Presidente Conselho Fiscal",
+          "declaredStartDate": "2020-01-01T00:00:00Z",
+          "declaredEndDate": "2025-10-12T20:37:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "B",
+      "exposure": {
+        "contractCount": 1,
+        "totalValueEUR": 65000,
+        "ajusteDiretoCount": 0,
+        "ajusteDiretoValueEUR": 0,
+        "distinctBuyers": 1,
+        "firstYear": 2026,
+        "lastYear": 2026,
+        "duringLinkCount": 0,
+        "duringLinkValueEUR": 0,
+        "byYear": [
+          [
+            2026,
+            1,
+            65000
+          ]
+        ]
+      }
+    },
+    {
       "nif": "510519199",
       "displayName": "ASSPS-Casa dos Avós",
-      "canonicalName": "Associação Solidariedade Social de Ponte de Sor",
+      "canonicalName": "Associação de Solidariedade Social de Ponte de Sor, ASSPS",
       "links": [
         {
           "kind": "activity",
@@ -51,30 +86,12 @@
           ]
         ]
       }
-    },
-    {
-      "nif": "500923957",
-      "displayName": "CRIPS",
-      "canonicalName": "CRIPS Centro de Recuperação Infantil de Ponte de Sor",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 9613,
-          "ongoing": false,
-          "declaredRole": "Presidente Conselho Fiscal",
-          "declaredStartDate": "2020-01-01T00:00:00Z",
-          "declaredEndDate": "2025-10-12T20:37:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "B",
-      "exposure": null
     }
   ],
   "selfContracting": null,
   "totals": {
     "linkedCompanies": 2,
-    "companiesWithContracts": 1,
-    "totalExposureEUR": 15741.8
+    "companiesWithContracts": 2,
+    "totalExposureEUR": 80741.8
   }
 }

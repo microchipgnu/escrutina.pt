@@ -1,20 +1,20 @@
 {
   "schemaVersion": 1,
   "nif": "512028176",
-  "canonicalName": "Freguesia de Santo António (Ponta Delgada)",
+  "canonicalName": "Freguesia de Santo António",
   "declaredNames": [
     "FREGUESIA DE SANTO ANTÓNIO, PONTA DELGADA"
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 3,
+    "totalContracts": 4,
     "supplierCount": 0,
     "supplierTotalEUR": 0,
-    "buyerCount": 3,
-    "buyerTotalEUR": 190660.76
+    "buyerCount": 4,
+    "buyerTotalEUR": 265553.98
   },
   "politicians": [
     {
@@ -44,6 +44,18 @@
           "valueEUR": 190660.76
         },
         "competitorCount": 0
+      },
+      {
+        "year": 2026,
+        "supplier": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "buyer": {
+          "count": 1,
+          "valueEUR": 74893.22
+        },
+        "competitorCount": 0
       }
     ],
     "byProcedureType": {},
@@ -57,6 +69,15 @@
         "otherPartyNif": "512030235",
         "otherPartyName": "Filipe & Filipe, Lda",
         "object": "Empreitada de Execução de Pavilhão em Estrutura Metálica para a Freguesia de Santo António"
+      },
+      {
+        "id": 15996263,
+        "date": "2026-11-11",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 74893.22,
+        "otherPartyNif": "512017182",
+        "otherPartyName": "ALMÉRIO E CORDEIRO Cª. LDA.",
+        "object": "Empreitada de Conclusão da Casa Mortuária de Santo António"
       },
       {
         "id": 1408529,
@@ -95,7 +116,7 @@
       "meanDiscountPct": null
     },
     "distinctBuyers": 0,
-    "distinctSuppliers": 2,
+    "distinctSuppliers": 3,
     "topBuyers": [],
     "topSuppliers": [
       {
@@ -105,8 +126,14 @@
         "valueEUR": 136592.61
       },
       {
+        "nif": "512017182",
+        "name": "ALMÉRIO E CORDEIRO Cª. LDA.",
+        "count": 1,
+        "valueEUR": 74893.22
+      },
+      {
         "nif": "512006237",
-        "name": "Mont`Alverne & Ca., SA",
+        "name": "Mont`Alverne & Ca, SA",
         "count": 2,
         "valueEUR": 54068.15
       }

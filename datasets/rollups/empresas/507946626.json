@@ -9,12 +9,12 @@
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 8,
-    "supplierCount": 6,
-    "supplierTotalEUR": 78192,
+    "totalContracts": 9,
+    "supplierCount": 7,
+    "supplierTotalEUR": 85692,
     "buyerCount": 2,
     "buyerTotalEUR": 33000
   },
@@ -31,15 +31,15 @@
       ],
       "ongoing": true,
       "exposure": {
-        "contractCount": 5,
-        "totalValueEUR": 68192,
+        "contractCount": 6,
+        "totalValueEUR": 75692,
         "ajusteDiretoCount": 5,
         "ajusteDiretoValueEUR": 68192,
-        "distinctBuyers": 4,
+        "distinctBuyers": 5,
         "firstYear": 2015,
-        "lastYear": 2021,
-        "duringLinkCount": 1,
-        "duringLinkValueEUR": 19950
+        "lastYear": 2026,
+        "duringLinkCount": 2,
+        "duringLinkValueEUR": 27450
       }
     },
     {
@@ -54,15 +54,15 @@
       ],
       "ongoing": true,
       "exposure": {
-        "contractCount": 5,
-        "totalValueEUR": 68192,
+        "contractCount": 6,
+        "totalValueEUR": 75692,
         "ajusteDiretoCount": 5,
         "ajusteDiretoValueEUR": 68192,
-        "distinctBuyers": 4,
+        "distinctBuyers": 5,
         "firstYear": 2015,
-        "lastYear": 2021,
-        "duringLinkCount": 1,
-        "duringLinkValueEUR": 19950
+        "lastYear": 2026,
+        "duringLinkCount": 2,
+        "duringLinkValueEUR": 27450
       }
     },
     {
@@ -77,15 +77,38 @@
       ],
       "ongoing": true,
       "exposure": {
-        "contractCount": 5,
-        "totalValueEUR": 68192,
+        "contractCount": 6,
+        "totalValueEUR": 75692,
         "ajusteDiretoCount": 5,
         "ajusteDiretoValueEUR": 68192,
-        "distinctBuyers": 4,
+        "distinctBuyers": 5,
         "firstYear": 2015,
-        "lastYear": 2021,
-        "duringLinkCount": 0,
-        "duringLinkValueEUR": 0
+        "lastYear": 2026,
+        "duringLinkCount": 1,
+        "duringLinkValueEUR": 7500
+      }
+    },
+    {
+      "holderId": 6933,
+      "name": "Jorge Eduardo Ferreira Sampaio ",
+      "tier": "B",
+      "kinds": [
+        "activity"
+      ],
+      "roles": [
+        "Presidente Assembleia Municipal"
+      ],
+      "ongoing": true,
+      "exposure": {
+        "contractCount": 6,
+        "totalValueEUR": 75692,
+        "ajusteDiretoCount": 5,
+        "ajusteDiretoValueEUR": 68192,
+        "distinctBuyers": 5,
+        "firstYear": 2015,
+        "lastYear": 2026,
+        "duringLinkCount": 2,
+        "duringLinkValueEUR": 27450
       }
     }
   ],
@@ -162,12 +185,28 @@
           "valueEUR": 18000
         },
         "competitorCount": 0
+      },
+      {
+        "year": 2026,
+        "supplier": {
+          "count": 1,
+          "valueEUR": 7500
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
       }
     ],
     "byProcedureType": {
       "Ajuste Direto Regime Geral": {
         "count": 5,
         "valueEUR": 68192
+      },
+      "Contratação excluída II": {
+        "count": 1,
+        "valueEUR": 7500
       }
     },
     "supplierTop": [
@@ -177,7 +216,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 25600,
         "otherPartyNif": "600086330",
-        "otherPartyName": "Secretaria-Geral do Ministério do Ambiente, Ordenamento do Território e Energia",
+        "otherPartyName": "Secretaria-Geral do Ministério do Ambiente e Energia",
         "object": "Aquisição de serviços de organização do evento “Valorizar o Território. Sete anos de POVT”, para o Programa Operacional Valorização do Terri"
       },
       {
@@ -206,6 +245,15 @@
         "otherPartyNif": "501294163",
         "otherPartyName": "Município de Anadia",
         "object": "AQUISIÇÃO DE SERVIÇOS DE APOIO LOGISTICO E ORGANIZATIVO À COMITIVA DE JURADOS DO CONCURSO “PORTUGAL WINE TROPHY” A REALIZAR EM ANADIA, DE 05"
+      },
+      {
+        "id": 15717379,
+        "date": "2026-09-22",
+        "procedureType": "Contratação excluída II",
+        "valueEUR": 7500,
+        "otherPartyNif": "501090436",
+        "otherPartyName": "Município de Águeda",
+        "object": "PAQ 2236/26 - Serviços diversos prestados por organizações associativas"
       },
       {
         "id": 4069358,
@@ -254,12 +302,12 @@
       "withAnuncioCount": 0,
       "meanDiscountPct": null
     },
-    "distinctBuyers": 4,
+    "distinctBuyers": 5,
     "distinctSuppliers": 2,
     "topBuyers": [
       {
         "nif": "600086330",
-        "name": "Secretaria-Geral do Ministério do Ambiente, Ordenamento do Território e Energia",
+        "name": "Secretaria-Geral do Ministério do Ambiente e Energia",
         "count": 1,
         "valueEUR": 25600
       },
@@ -280,6 +328,12 @@
         "name": "Município de Anadia",
         "count": 1,
         "valueEUR": 9000
+      },
+      {
+        "nif": "501090436",
+        "name": "Município de Águeda",
+        "count": 1,
+        "valueEUR": 7500
       }
     ],
     "topSuppliers": [

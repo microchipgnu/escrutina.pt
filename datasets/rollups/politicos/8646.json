@@ -10,12 +10,21 @@
       "board": "Câmara Municipal",
       "startDate": "2025-11-03T11:47:00.000Z",
       "endDate": null,
+      "natureTypeLabel": "Substituição",
+      "year": 2026
+    },
+    {
+      "role": "Vereador",
+      "entity": "Câmara Municipal de Aljezur",
+      "board": "Câmara Municipal",
+      "startDate": "2025-11-03T11:47:00.000Z",
+      "endDate": null,
       "natureTypeLabel": "Inicial",
       "year": 2025
     }
   ],
-  "declarationCount": 1,
-  "mostRecentDeclarationId": 8816,
+  "declarationCount": 2,
+  "mostRecentDeclarationId": 14474,
   "parliamentary": null,
   "companies": [
     {
@@ -23,6 +32,15 @@
       "displayName": "Câmara Municipal de Aljezur",
       "canonicalName": "Município de Aljezur",
       "links": [
+        {
+          "kind": "activity",
+          "declarationId": 14474,
+          "ongoing": false,
+          "declaredRole": "Secretário da Vereação",
+          "declaredStartDate": "2022-04-05T10:51:00Z",
+          "declaredEndDate": "2025-11-03T11:51:00Z",
+          "declarationYear": 2026
+        },
         {
           "kind": "activity",
           "declarationId": 8816,
@@ -35,11 +53,27 @@
       ],
       "tier": "C",
       "exposure": null
+    },
+    {
+      "nif": "510066607",
+      "displayName": "IMMO MOSQUETEIROS",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 14474,
+          "ongoing": true,
+          "declaredRole": "Responsável de expansão",
+          "declaredStartDate": "2026-02-02T17:16:00Z",
+          "declarationYear": 2026
+        }
+      ],
+      "tier": "C",
+      "exposure": null
     }
   ],
   "selfContracting": null,
   "totals": {
-    "linkedCompanies": 1,
+    "linkedCompanies": 2,
     "companiesWithContracts": 0,
     "totalExposureEUR": 0
   }

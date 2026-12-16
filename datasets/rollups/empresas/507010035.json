@@ -9,14 +9,14 @@
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 9,
+    "totalContracts": 10,
     "supplierCount": 3,
     "supplierTotalEUR": 345999.45,
-    "buyerCount": 6,
-    "buyerTotalEUR": 151872.32
+    "buyerCount": 7,
+    "buyerTotalEUR": 163872.32
   },
   "politicians": [
     {
@@ -152,6 +152,18 @@
           "valueEUR": 25250
         },
         "competitorCount": 0
+      },
+      {
+        "year": 2026,
+        "supplier": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "buyer": {
+          "count": 1,
+          "valueEUR": 12000
+        },
+        "competitorCount": 0
       }
     ],
     "byProcedureType": {
@@ -243,6 +255,15 @@
         "object": "Criação, desenvolvimento, produção, pós-produção e edição de conteúdos para divulgação científica e tecnológica"
       },
       {
+        "id": 16064573,
+        "date": "2026-11-25",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 12000,
+        "otherPartyNif": "514584041",
+        "otherPartyName": "VOUVIAJAR, LDA.",
+        "object": "Aquisição de serviços de agência de viagens (transporte, alojamento, aluguer de viaturas e serviços complementares) para as deslocações em s"
+      },
+      {
         "id": 1122440,
         "date": "2014-07-02",
         "procedureType": "Ajuste Direto Regime Geral",
@@ -279,7 +300,7 @@
       ]
     },
     "distinctBuyers": 2,
-    "distinctSuppliers": 5,
+    "distinctSuppliers": 6,
     "topBuyers": [
       {
         "nif": "510957544",
@@ -318,6 +339,12 @@
         "name": "Enredo Radical Unipessoal, Lda.",
         "count": 1,
         "valueEUR": 12134.7
+      },
+      {
+        "nif": "514584041",
+        "name": "VOUVIAJAR, LDA.",
+        "count": 1,
+        "valueEUR": 12000
       },
       {
         "nif": "510475957",

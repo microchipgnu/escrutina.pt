@@ -5,6 +5,15 @@
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-958/declaracoes",
   "offices": [
     {
+      "role": "Vogal da Executiva",
+      "entity": "CDS - Partido Popular",
+      "board": "Comissão Executiva",
+      "startDate": "2026-05-16T23:00:00.000Z",
+      "endDate": null,
+      "natureTypeLabel": "Inicial",
+      "year": 2026
+    },
+    {
       "role": "Presidente",
       "entity": "Câmara Municipal de Vale de Cambra",
       "board": "Câmara Municipal",
@@ -14,13 +23,32 @@
       "year": 2025
     }
   ],
-  "declarationCount": 1,
-  "mostRecentDeclarationId": 10630,
+  "declarationCount": 2,
+  "mostRecentDeclarationId": 14352,
   "parliamentary": null,
-  "companies": [],
+  "companies": [
+    {
+      "nif": "506735524",
+      "displayName": "Municipio de Vale de Cambra",
+      "canonicalName": "Município de Vale de Cambra",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 14352,
+          "ongoing": false,
+          "declaredRole": "Presidente da Câmara Municipal",
+          "declaredStartDate": "2021-10-16T11:14:00Z",
+          "declaredEndDate": "2025-11-02T12:15:00Z",
+          "declarationYear": 2026
+        }
+      ],
+      "tier": "B",
+      "exposure": null
+    }
+  ],
   "selfContracting": null,
   "totals": {
-    "linkedCompanies": 0,
+    "linkedCompanies": 1,
     "companiesWithContracts": 0,
     "totalExposureEUR": 0
   }

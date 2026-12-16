@@ -7,12 +7,12 @@
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 8,
-    "supplierCount": 8,
-    "supplierTotalEUR": 94332.74,
+    "totalContracts": 10,
+    "supplierCount": 10,
+    "supplierTotalEUR": 112851.74,
     "buyerCount": 0,
     "buyerTotalEUR": 0
   },
@@ -29,15 +29,15 @@
       ],
       "ongoing": true,
       "exposure": {
-        "contractCount": 8,
-        "totalValueEUR": 94332.74,
-        "ajusteDiretoCount": 7,
-        "ajusteDiretoValueEUR": 88332.74,
-        "distinctBuyers": 6,
+        "contractCount": 10,
+        "totalValueEUR": 112851.74,
+        "ajusteDiretoCount": 8,
+        "ajusteDiretoValueEUR": 94332.74,
+        "distinctBuyers": 7,
         "firstYear": 2015,
-        "lastYear": 2025,
-        "duringLinkCount": 8,
-        "duringLinkValueEUR": 94332.74
+        "lastYear": 2026,
+        "duringLinkCount": 10,
+        "duringLinkValueEUR": 112851.74
       }
     }
   ],
@@ -114,16 +114,28 @@
           "valueEUR": 0
         },
         "competitorCount": 0
+      },
+      {
+        "year": 2026,
+        "supplier": {
+          "count": 2,
+          "valueEUR": 18519
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
       }
     ],
     "byProcedureType": {
       "Ajuste Direto Regime Geral": {
-        "count": 7,
-        "valueEUR": 88332.74
+        "count": 8,
+        "valueEUR": 94332.74
       },
       "Contratação excluída II": {
-        "count": 1,
-        "valueEUR": 6000
+        "count": 2,
+        "valueEUR": 18519
       }
     },
     "supplierTop": [
@@ -133,7 +145,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 34600,
         "otherPartyNif": "600037100",
-        "otherPartyName": "Direcção-Geral da Saúde (DGS)",
+        "otherPartyName": "Direção-Geral da Saúde",
         "object": "Apoio ao desenvolvimento da extensão do Plano Nacional de Saúde a 2020"
       },
       {
@@ -142,7 +154,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 19900,
         "otherPartyNif": "501559094",
-        "otherPartyName": "Universidade Nova de Lisboa",
+        "otherPartyName": "Universidade Nova de Lisboa - Reitoria",
         "object": "AJUSTE DIRETO – REGIME GERAL N.º 05/AD/2022 - AQUISIÇÃO DE SERVIÇOS DE APOIO, ACOMPANHAMENTO E MONITORIZAÇÃO, NO ÂMBITO DO PROJETO FOGUS III"
       },
       {
@@ -164,13 +176,31 @@
         "object": "Aquisição de serviços de formação no âmbito da execução do Projeto “Cultura e Literacia para a Segurança dos Cuidados de Saúde em Portugal” "
       },
       {
+        "id": 15539976,
+        "date": "2026-08-26",
+        "procedureType": "Contratação excluída II",
+        "valueEUR": 12519,
+        "otherPartyNif": "501559094",
+        "otherPartyName": "Universidade Nova de Lisboa - Reitoria",
+        "object": "Serviços de organização e gestão integral da Visita de Estudo do 56.º Curso de Especialização em Administração Hospitalar"
+      },
+      {
         "id": 11513108,
         "date": "2025-05-19",
         "procedureType": "Contratação excluída II",
         "valueEUR": 6000,
         "otherPartyNif": "501356126",
-        "otherPartyName": "Instituto Nacional de Emergência Médica, I. P.",
+        "otherPartyName": "Instituto Nacional de Emergência Médica, IP",
         "object": "Pagamento da quota e joia, referente à inscrição do INEM na associação Portuguesa de Desenvolvimento Hospitalar."
+      },
+      {
+        "id": 15762960,
+        "date": "2026-10-01",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 6000,
+        "otherPartyNif": "508094461",
+        "otherPartyName": "Unidade Local de Saúde do Alto Alentejo, EPE",
+        "object": "Prestação de serviços de Inscrição da Unidade Local de Saúde do Alto Alentejo, EPE, na Associação Portuguesa para o Desenvolvimento Hospital"
       },
       {
         "id": 1583746,
@@ -178,7 +208,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 628.76,
         "otherPartyNif": "501399003",
-        "otherPartyName": "Escola Nacional de Saúde Pública",
+        "otherPartyName": "Escola de Saúde Pública -  Universidade Nova de Lisboa",
         "object": "Prestação de serviços de preparação, desenvolvimento e tradução de documentos para cursos de formação em gestão."
       },
       {
@@ -187,7 +217,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 80,
         "otherPartyNif": "501510150",
-        "otherPartyName": "Hospital Dr. Francisco Zagalo",
+        "otherPartyName": "Hospital Dr. Francisco Zagalo - Ovar",
         "object": "AD70000416-Formação"
       },
       {
@@ -218,20 +248,20 @@
       "withAnuncioCount": 0,
       "meanDiscountPct": null
     },
-    "distinctBuyers": 6,
+    "distinctBuyers": 7,
     "distinctSuppliers": 0,
     "topBuyers": [
       {
         "nif": "600037100",
-        "name": "Direcção-Geral da Saúde (DGS)",
+        "name": "Direção-Geral da Saúde",
         "count": 2,
         "valueEUR": 50453.66
       },
       {
         "nif": "501559094",
-        "name": "Universidade Nova de Lisboa",
-        "count": 1,
-        "valueEUR": 19900
+        "name": "Universidade Nova de Lisboa - Reitoria",
+        "count": 2,
+        "valueEUR": 32419
       },
       {
         "nif": "600080684",
@@ -241,19 +271,25 @@
       },
       {
         "nif": "501356126",
-        "name": "Instituto Nacional de Emergência Médica, I. P.",
+        "name": "Instituto Nacional de Emergência Médica, IP",
+        "count": 1,
+        "valueEUR": 6000
+      },
+      {
+        "nif": "508094461",
+        "name": "Unidade Local de Saúde do Alto Alentejo, EPE",
         "count": 1,
         "valueEUR": 6000
       },
       {
         "nif": "501399003",
-        "name": "Escola Nacional de Saúde Pública",
+        "name": "Escola de Saúde Pública -  Universidade Nova de Lisboa",
         "count": 1,
         "valueEUR": 628.76
       },
       {
         "nif": "501510150",
-        "name": "Hospital Dr. Francisco Zagalo",
+        "name": "Hospital Dr. Francisco Zagalo - Ovar",
         "count": 2,
         "valueEUR": 140
       }

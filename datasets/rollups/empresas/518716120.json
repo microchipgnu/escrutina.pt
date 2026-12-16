@@ -7,12 +7,12 @@
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 1,
-    "supplierCount": 1,
-    "supplierTotalEUR": 49000,
+    "totalContracts": 2,
+    "supplierCount": 2,
+    "supplierTotalEUR": 98500,
     "buyerCount": 0,
     "buyerTotalEUR": 0
   },
@@ -29,15 +29,15 @@
       ],
       "ongoing": true,
       "exposure": {
-        "contractCount": 1,
-        "totalValueEUR": 49000,
+        "contractCount": 2,
+        "totalValueEUR": 98500,
         "ajusteDiretoCount": 1,
         "ajusteDiretoValueEUR": 49000,
         "distinctBuyers": 1,
         "firstYear": 2025,
-        "lastYear": 2025,
-        "duringLinkCount": 1,
-        "duringLinkValueEUR": 49000
+        "lastYear": 2026,
+        "duringLinkCount": 2,
+        "duringLinkValueEUR": 98500
       }
     }
   ],
@@ -54,15 +54,40 @@
           "valueEUR": 0
         },
         "competitorCount": 0
+      },
+      {
+        "year": 2026,
+        "supplier": {
+          "count": 1,
+          "valueEUR": 49500
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
       }
     ],
     "byProcedureType": {
+      "Contratação excluída II": {
+        "count": 1,
+        "valueEUR": 49500
+      },
       "Ajuste Direto Regime Geral": {
         "count": 1,
         "valueEUR": 49000
       }
     },
     "supplierTop": [
+      {
+        "id": 15535499,
+        "date": "2026-08-17",
+        "procedureType": "Contratação excluída II",
+        "valueEUR": 49500,
+        "otherPartyNif": "600080684",
+        "otherPartyName": "Secretaria-Geral do Ministério da Saúde",
+        "object": "Aquisição de serviços de desenvolvimento de programa de promoção de Recovery e de suporte entre pares"
+      },
       {
         "id": 12003629,
         "date": "2025-11-24",
@@ -97,8 +122,8 @@
       {
         "nif": "600080684",
         "name": "Secretaria-Geral do Ministério da Saúde",
-        "count": 1,
-        "valueEUR": 49000
+        "count": 2,
+        "valueEUR": 98500
       }
     ],
     "topSuppliers": []

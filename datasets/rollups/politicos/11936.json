@@ -10,17 +10,59 @@
       "board": "Junta de Freguesia",
       "startDate": "2025-10-30T10:01:00.000Z",
       "endDate": null,
+      "natureTypeLabel": "Replace",
+      "year": 2026
+    },
+    {
+      "role": "Secretário",
+      "entity": "Junta de Freguesia da Sé e São Lourenço",
+      "board": "Junta de Freguesia",
+      "startDate": "2025-10-30T10:01:00.000Z",
+      "endDate": null,
       "natureTypeLabel": "Inicial",
       "year": 2026
     }
   ],
-  "declarationCount": 1,
-  "mostRecentDeclarationId": 13707,
+  "declarationCount": 2,
+  "mostRecentDeclarationId": 14967,
   "parliamentary": null,
-  "companies": [],
+  "companies": [
+    {
+      "nif": "516717308",
+      "displayName": "WONDERGLASS, LDA",
+      "links": [
+        {
+          "kind": "shareholding",
+          "declarationId": 14967,
+          "ongoing": true,
+          "declaredSharePercent": 0.33,
+          "declaredSocialValueEUR": 3300,
+          "declarationYear": 2026
+        }
+      ],
+      "tier": "A",
+      "exposure": null
+    },
+    {
+      "nif": "516848232",
+      "displayName": "QUINTA DO LÁTEGO - SOCIEDADE AGRÍCOLA, LDA",
+      "links": [
+        {
+          "kind": "shareholding",
+          "declarationId": 14967,
+          "ongoing": true,
+          "declaredSharePercent": 0.3,
+          "declaredSocialValueEUR": 300,
+          "declarationYear": 2026
+        }
+      ],
+      "tier": "A",
+      "exposure": null
+    }
+  ],
   "selfContracting": null,
   "totals": {
-    "linkedCompanies": 0,
+    "linkedCompanies": 2,
     "companiesWithContracts": 0,
     "totalExposureEUR": 0
   }

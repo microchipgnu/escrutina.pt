@@ -19,24 +19,6 @@
   "parliamentary": null,
   "companies": [
     {
-      "nif": "506833224",
-      "displayName": "Município de Vila Real de Santo António",
-      "canonicalName": "Município de Vila Real de Santo António",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 11180,
-          "ongoing": false,
-          "declaredRole": "Prestação de serviços",
-          "declaredStartDate": "2023-05-31T23:00:00Z",
-          "declaredEndDate": "2025-09-14T23:00:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "C",
-      "exposure": null
-    },
-    {
       "nif": "508096707",
       "displayName": "Junta de Freguesia de Vila Real de Santo António",
       "canonicalName": "Freguesia de Vila Real de Santo António",
@@ -52,13 +34,48 @@
         }
       ],
       "tier": "B",
+      "exposure": {
+        "contractCount": 1,
+        "totalValueEUR": 140000,
+        "ajusteDiretoCount": 0,
+        "ajusteDiretoValueEUR": 0,
+        "distinctBuyers": 1,
+        "firstYear": 2026,
+        "lastYear": 2026,
+        "duringLinkCount": 0,
+        "duringLinkValueEUR": 0,
+        "byYear": [
+          [
+            2026,
+            1,
+            140000
+          ]
+        ]
+      }
+    },
+    {
+      "nif": "506833224",
+      "displayName": "Município de Vila Real de Santo António",
+      "canonicalName": "Municipio de Vila Real de Santo António",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 11180,
+          "ongoing": false,
+          "declaredRole": "Prestação de serviços",
+          "declaredStartDate": "2023-05-31T23:00:00Z",
+          "declaredEndDate": "2025-09-14T23:00:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "C",
       "exposure": null
     }
   ],
   "selfContracting": null,
   "totals": {
     "linkedCompanies": 2,
-    "companiesWithContracts": 0,
-    "totalExposureEUR": 0
+    "companiesWithContracts": 1,
+    "totalExposureEUR": 140000
   }
 }

@@ -7,14 +7,14 @@
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 3,
+    "totalContracts": 5,
     "supplierCount": 0,
     "supplierTotalEUR": 0,
-    "buyerCount": 3,
-    "buyerTotalEUR": 122944.21
+    "buyerCount": 5,
+    "buyerTotalEUR": 205032.99
   },
   "politicians": [
     {
@@ -52,8 +52,20 @@
           "valueEUR": 0
         },
         "buyer": {
-          "count": 3,
-          "valueEUR": 74833.01
+          "count": 2,
+          "valueEUR": 50312.69
+        },
+        "competitorCount": 0
+      },
+      {
+        "year": 2026,
+        "supplier": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "buyer": {
+          "count": 2,
+          "valueEUR": 82088.78
         },
         "competitorCount": 0
       }
@@ -69,6 +81,15 @@
         "otherPartyNif": "500870578",
         "otherPartyName": "Matos&Neves, Lda.",
         "object": "Construção de Ecopista"
+      },
+      {
+        "id": 16011692,
+        "date": "2026-11-24",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 69893.66,
+        "otherPartyNif": "501859047",
+        "otherPartyName": "Tractorusseira - Tractorres da Useeira, Lda.",
+        "object": "Aquisição de Máquina Multifunções"
       },
       {
         "id": 10440389,
@@ -89,13 +110,13 @@
         "object": "Aquisição de viatura de 9 Lugares Tipo L1 H1"
       },
       {
-        "id": 10440412,
-        "date": "2018-06-20",
-        "procedureType": "Consulta Prévia",
-        "valueEUR": 24520.32,
-        "otherPartyNif": "500254273",
-        "otherPartyName": "SACEL - SOCIEDADE AUTO CENTRAL LEIRIENSE, LDA.",
-        "object": "Aquisição de viatura de 9 Lugares Tipo L1 H1"
+        "id": 16009556,
+        "date": "2026-11-24",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 12195.12,
+        "otherPartyNif": "515314587",
+        "otherPartyName": "Tafterras Lda",
+        "object": "O contrato tem por objeto a execução de trabalhos de beneficiação e melhoria das condições de circulação dos caminhos florestais situados na"
       }
     ],
     "competitorTop": [],
@@ -116,7 +137,7 @@
       "meanDiscountPct": null
     },
     "distinctBuyers": 0,
-    "distinctSuppliers": 3,
+    "distinctSuppliers": 5,
     "topBuyers": [],
     "topSuppliers": [
       {
@@ -126,16 +147,28 @@
         "valueEUR": 72631.52
       },
       {
-        "nif": "500254273",
-        "name": "SACEL - SOCIEDADE AUTO CENTRAL LEIRIENSE, LDA.",
-        "count": 2,
-        "valueEUR": 49040.64
+        "nif": "501859047",
+        "name": "Tractorusseira - Tractorres da Useeira, Lda.",
+        "count": 1,
+        "valueEUR": 69893.66
       },
       {
         "nif": "501464301",
         "name": "Caixa Central de Crédito Agrícola Mútuo, CRL",
         "count": 1,
         "valueEUR": 25792.37
+      },
+      {
+        "nif": "500254273",
+        "name": "SACEL - SOCIEDADE AUTO CENTRAL LEIRIENSE, LDA.",
+        "count": 1,
+        "valueEUR": 24520.32
+      },
+      {
+        "nif": "515314587",
+        "name": "Tafterras Lda",
+        "count": 1,
+        "valueEUR": 12195.12
       }
     ]
   }

@@ -7,14 +7,14 @@
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 12,
+    "totalContracts": 13,
     "supplierCount": 0,
     "supplierTotalEUR": 0,
-    "buyerCount": 12,
-    "buyerTotalEUR": 110167
+    "buyerCount": 13,
+    "buyerTotalEUR": 113311.92
   },
   "politicians": [
     {
@@ -114,6 +114,18 @@
         "buyer": {
           "count": 1,
           "valueEUR": 9500
+        },
+        "competitorCount": 0
+      },
+      {
+        "year": 2026,
+        "supplier": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "buyer": {
+          "count": 1,
+          "valueEUR": 3144.92
         },
         "competitorCount": 0
       }
@@ -220,6 +232,15 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 5400,
         "object": "Aquisição de serviços de manutenção de espaços verdes da Freguesia"
+      },
+      {
+        "id": 15849471,
+        "date": "2026-10-26",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 3144.92,
+        "otherPartyNif": "501234616",
+        "otherPartyName": "Parapal Materias Primas Equipamentos Industriais, Lda",
+        "object": "Aquisição de Kits Escolares para os alunos da Escola Básica de Caia e da Escola Básica de Urra"
       }
     ],
     "competitorTop": [],
@@ -240,7 +261,7 @@
       "meanDiscountPct": null
     },
     "distinctBuyers": 0,
-    "distinctSuppliers": 6,
+    "distinctSuppliers": 7,
     "topBuyers": [],
     "topSuppliers": [
       {
@@ -278,6 +299,12 @@
         "name": "Temas Pacificos Unipessoal Lda",
         "count": 1,
         "valueEUR": 5999
+      },
+      {
+        "nif": "501234616",
+        "name": "Parapal Materias Primas Equipamentos Industriais, Lda",
+        "count": 1,
+        "valueEUR": 3144.92
       }
     ]
   }

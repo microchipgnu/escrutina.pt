@@ -1,11 +1,21 @@
 {
   "schemaVersion": 1,
   "nif": "515941433",
-  "canonicalName": null,
+  "canonicalName": "Dr. João Carlos Pinto Correia",
   "declaredNames": [
     "LegalBlock"
   ],
-  "lifetime": null,
+  "country": {
+    "name": "Portugal",
+    "code": "PRT"
+  },
+  "lifetime": {
+    "totalContracts": 1,
+    "supplierCount": 1,
+    "supplierTotalEUR": 11000,
+    "buyerCount": 0,
+    "buyerTotalEUR": 0
+  },
   "politicians": [
     {
       "holderId": 6741,
@@ -18,13 +28,51 @@
         "Estágio de Verão"
       ],
       "ongoing": false,
-      "exposure": null
+      "exposure": {
+        "contractCount": 1,
+        "totalValueEUR": 11000,
+        "ajusteDiretoCount": 1,
+        "ajusteDiretoValueEUR": 11000,
+        "distinctBuyers": 1,
+        "firstYear": 2026,
+        "lastYear": 2026,
+        "duringLinkCount": 0,
+        "duringLinkValueEUR": 0
+      }
     }
   ],
   "activity": {
-    "perYear": [],
-    "byProcedureType": {},
-    "supplierTop": [],
+    "perYear": [
+      {
+        "year": 2026,
+        "supplier": {
+          "count": 1,
+          "valueEUR": 11000
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
+      }
+    ],
+    "byProcedureType": {
+      "Ajuste Direto Regime Geral": {
+        "count": 1,
+        "valueEUR": 11000
+      }
+    },
+    "supplierTop": [
+      {
+        "id": 15744069,
+        "date": "2026-03-25",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 11000,
+        "otherPartyNif": "510835635",
+        "otherPartyName": "União das Freguesias de Carcavelos e Parede",
+        "object": "Aquisição de serviços de assistência jurídica para elaboração de Plano de Prevenção de Riscos de Corrupção e Infrações Conexas"
+      }
+    ],
     "buyerTop": [],
     "competitorTop": [],
     "supplierNotShown": {
@@ -43,9 +91,16 @@
       "withAnuncioCount": 0,
       "meanDiscountPct": null
     },
-    "distinctBuyers": 0,
+    "distinctBuyers": 1,
     "distinctSuppliers": 0,
-    "topBuyers": [],
+    "topBuyers": [
+      {
+        "nif": "510835635",
+        "name": "União das Freguesias de Carcavelos e Parede",
+        "count": 1,
+        "valueEUR": 11000
+      }
+    ],
     "topSuppliers": []
   }
 }

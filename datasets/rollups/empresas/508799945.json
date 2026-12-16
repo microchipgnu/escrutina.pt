@@ -8,12 +8,12 @@
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 4,
-    "supplierCount": 4,
-    "supplierTotalEUR": 112354,
+    "totalContracts": 5,
+    "supplierCount": 5,
+    "supplierTotalEUR": 127354,
     "buyerCount": 0,
     "buyerTotalEUR": 0
   },
@@ -31,15 +31,15 @@
       ],
       "ongoing": true,
       "exposure": {
-        "contractCount": 4,
-        "totalValueEUR": 112354,
-        "ajusteDiretoCount": 4,
-        "ajusteDiretoValueEUR": 112354,
+        "contractCount": 5,
+        "totalValueEUR": 127354,
+        "ajusteDiretoCount": 5,
+        "ajusteDiretoValueEUR": 127354,
         "distinctBuyers": 2,
         "firstYear": 2013,
-        "lastYear": 2024,
-        "duringLinkCount": 4,
-        "duringLinkValueEUR": 112354
+        "lastYear": 2026,
+        "duringLinkCount": 5,
+        "duringLinkValueEUR": 127354
       }
     }
   ],
@@ -80,12 +80,24 @@
           "valueEUR": 0
         },
         "competitorCount": 0
+      },
+      {
+        "year": 2026,
+        "supplier": {
+          "count": 1,
+          "valueEUR": 15000
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
       }
     ],
     "byProcedureType": {
       "Ajuste Direto Regime Geral": {
-        "count": 4,
-        "valueEUR": 112354
+        "count": 5,
+        "valueEUR": 127354
       }
     },
     "supplierTop": [
@@ -95,7 +107,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 49000,
         "otherPartyNif": "501460888",
-        "otherPartyName": "Instituto da Habitação e da Reabilitação Urbana, I. P.",
+        "otherPartyName": "Instituto da Habitação e da Reabilitação Urbana, IP",
         "object": "PC.108.2014.0000416 - Aquisição de serviços jurídicos de representação e patrocínio judiciário do IHRU em até 90 processos cautelares e açõe"
       },
       {
@@ -104,7 +116,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 27054,
         "otherPartyNif": "501460888",
-        "otherPartyName": "Instituto da Habitação e da Reabilitação Urbana, I.P.",
+        "otherPartyName": "Instituto da Habitação e da Reabilitação Urbana, IP",
         "object": "Patrocínio judiciário dos processos de insolvência e de revitalização em que estejam envolvidos créditos do IHRU de montante elevado"
       },
       {
@@ -112,6 +124,7 @@
         "date": "2024-12-06",
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 19500,
+        "valueAmendedEUR": 19500,
         "otherPartyNif": "516857274",
         "otherPartyName": "SEAPOWER - Associação para o Desenvolvimento da Economia do Mar",
         "object": "AQUISIÇÃO DE SERVIÇOS DE ELABORAÇÃO E IMPLEMENTAÇÃO DO\nREPORTE DE SUSTENTABILIDADE"
@@ -122,8 +135,17 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 16800,
         "otherPartyNif": "501460888",
-        "otherPartyName": "Instituto da Habitação e da Reabilitação Urbana, I. P.",
+        "otherPartyName": "Instituto da Habitação e da Reabilitação Urbana, IP",
         "object": "PC.108.2014.0000074 - Aquisição de serviços jurídicos para representação do IHRU, em processos de insolvência."
+      },
+      {
+        "id": 15890793,
+        "date": "2026-10-25",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 15000,
+        "otherPartyNif": "516857274",
+        "otherPartyName": "SEAPOWER - Associação para o Desenvolvimento da Economia do Mar",
+        "object": "AD/194/2026-“AQUISIÇÃO DE SERVIÇOS JURÍDICOS EM MATÉRIA DE TRANSPARÊNCIA SALARIAL”"
       }
     ],
     "buyerTop": [],
@@ -137,7 +159,7 @@
       "valueEUR": 0
     },
     "amendments": {
-      "amendedContractCount": 0,
+      "amendedContractCount": 1,
       "amendmentDeltaEUR": 0
     },
     "discounts": {
@@ -149,15 +171,15 @@
     "topBuyers": [
       {
         "nif": "501460888",
-        "name": "Instituto da Habitação e da Reabilitação Urbana, I.P.",
+        "name": "Instituto da Habitação e da Reabilitação Urbana, IP",
         "count": 3,
         "valueEUR": 92854
       },
       {
         "nif": "516857274",
         "name": "SEAPOWER - Associação para o Desenvolvimento da Economia do Mar",
-        "count": 1,
-        "valueEUR": 19500
+        "count": 2,
+        "valueEUR": 34500
       }
     ],
     "topSuppliers": []

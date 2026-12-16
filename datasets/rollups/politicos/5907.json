@@ -8,6 +8,15 @@
       "role": "Deputado",
       "entity": "Assembleia da República - XVII Legislatura",
       "board": "Assembleia da República",
+      "startDate": "2025-05-18T13:10:00.000Z",
+      "endDate": null,
+      "natureTypeLabel": "Substituição",
+      "year": 2026
+    },
+    {
+      "role": "Deputado",
+      "entity": "Assembleia da República - XVII Legislatura",
+      "board": "Assembleia da República",
       "startDate": "2024-03-26T14:10:00.000Z",
       "endDate": null,
       "natureTypeLabel": "ReElection",
@@ -32,8 +41,8 @@
       "year": 2024
     }
   ],
-  "declarationCount": 3,
-  "mostRecentDeclarationId": 6800,
+  "declarationCount": 4,
+  "mostRecentDeclarationId": 14517,
   "parliamentary": {
     "matched": true,
     "ambiguous": false,
@@ -46,16 +55,25 @@
       "XVI",
       "XVII"
     ],
-    "initiativeCount": 36,
-    "interventionCount": 33,
+    "initiativeCount": 55,
+    "interventionCount": 46,
     "committeeCount": 11
   },
   "companies": [
     {
       "nif": "500792615",
       "displayName": "CAIXA ECONÓMICA MONTEPIO GERAL, CAIXA ECONÓMICA BANCÁRIA, S.",
-      "canonicalName": "Caixa Económica Montepio Geral, Caixa Económica Bancária, S.A.",
+      "canonicalName": "Caixa Econômica Montepio Geral",
       "links": [
+        {
+          "kind": "activity",
+          "declarationId": 14517,
+          "ongoing": false,
+          "declaredRole": "Promotor",
+          "declaredStartDate": "2020-06-30T23:00:00Z",
+          "declaredEndDate": "2024-04-08T14:58:00Z",
+          "declarationYear": 2026
+        },
         {
           "kind": "activity",
           "declarationId": 6800,
@@ -86,11 +104,11 @@
       ],
       "tier": "C",
       "exposure": {
-        "contractCount": 80,
-        "totalValueEUR": 11108748.6,
+        "contractCount": 93,
+        "totalValueEUR": 12422261.15,
         "ajusteDiretoCount": 9,
         "ajusteDiretoValueEUR": 523702.5,
-        "distinctBuyers": 29,
+        "distinctBuyers": 32,
         "firstYear": 2013,
         "lastYear": 2026,
         "duringLinkCount": 9,
@@ -133,13 +151,13 @@
           ],
           [
             2025,
-            12,
-            1816473.88
+            13,
+            1840859.26
           ],
           [
             2026,
-            44,
-            3303590.81
+            56,
+            4592717.98
           ]
         ]
       }
@@ -149,6 +167,15 @@
       "displayName": "Associação Humanitária dos Bombeiros Voluntários de Pombal",
       "canonicalName": "ASSOCIACAO HUMANITARIA BOMBEIROS VOLUNTARIOS DE Pombal",
       "links": [
+        {
+          "kind": "activity",
+          "declarationId": 14517,
+          "ongoing": false,
+          "declaredRole": "Vice-Presidente da Direção",
+          "declaredStartDate": "2021-03-01T00:00:00Z",
+          "declaredEndDate": "2024-03-31T00:00:00Z",
+          "declarationYear": 2026
+        },
         {
           "kind": "activity",
           "declarationId": 6800,
@@ -206,9 +233,51 @@
       }
     },
     {
+      "nif": "506334562",
+      "displayName": "Assembleia Municipal de Pombal",
+      "canonicalName": "Município de Pombal",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 14517,
+          "ongoing": true,
+          "declaredRole": "Membro Assembleia Municipal",
+          "declaredStartDate": "2017-09-30T23:00:00Z",
+          "declarationYear": 2026
+        }
+      ],
+      "tier": "C",
+      "exposure": {
+        "contractCount": 1,
+        "totalValueEUR": 7800,
+        "ajusteDiretoCount": 1,
+        "ajusteDiretoValueEUR": 7800,
+        "distinctBuyers": 1,
+        "firstYear": 2024,
+        "lastYear": 2024,
+        "duringLinkCount": 1,
+        "duringLinkValueEUR": 7800,
+        "byYear": [
+          [
+            2024,
+            1,
+            7800
+          ]
+        ]
+      }
+    },
+    {
       "nif": "251918041",
       "displayName": "Próprio",
       "links": [
+        {
+          "kind": "activity",
+          "declarationId": 14517,
+          "ongoing": true,
+          "declaredRole": "Advogado",
+          "declaredStartDate": "2016-05-31T23:00:00Z",
+          "declarationYear": 2026
+        },
         {
           "kind": "activity",
           "declarationId": 6800,
@@ -233,6 +302,30 @@
       "nif": "500835012",
       "displayName": "PSD Distrital Leiria",
       "links": [
+        {
+          "kind": "activity",
+          "declarationId": 14517,
+          "ongoing": true,
+          "declaredRole": "Secretário e Vice-Presidente",
+          "declaredStartDate": "2021-11-01T00:00:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "activity",
+          "declarationId": 14517,
+          "ongoing": true,
+          "declaredRole": "Presidente",
+          "declaredStartDate": "2024-06-30T23:00:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "activity",
+          "declarationId": 14517,
+          "ongoing": true,
+          "declaredRole": "Conselheiro Nacional",
+          "declaredStartDate": "2022-07-02T23:00:00Z",
+          "declarationYear": 2026
+        },
         {
           "kind": "activity",
           "declarationId": 6800,
@@ -308,6 +401,23 @@
       "links": [
         {
           "kind": "activity",
+          "declarationId": 14517,
+          "ongoing": false,
+          "declaredRole": "Presidente de Direção",
+          "declaredStartDate": "2021-09-03T23:00:00Z",
+          "declaredEndDate": "2024-04-05T23:00:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "activity",
+          "declarationId": 14517,
+          "ongoing": true,
+          "declaredRole": "Presidente do Conselho Fiscal",
+          "declaredStartDate": "2024-04-06T14:37:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "activity",
           "declarationId": 6800,
           "ongoing": false,
           "declaredRole": "Presidente de Direção",
@@ -367,6 +477,15 @@
       "links": [
         {
           "kind": "activity",
+          "declarationId": 14517,
+          "ongoing": false,
+          "declaredRole": "Vogal de Direção",
+          "declaredStartDate": "2018-07-27T23:00:00Z",
+          "declaredEndDate": "2023-07-27T23:00:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "activity",
           "declarationId": 6800,
           "ongoing": false,
           "declaredRole": "Vogal de Direção",
@@ -402,6 +521,14 @@
       "links": [
         {
           "kind": "activity",
+          "declarationId": 14517,
+          "ongoing": true,
+          "declaredRole": "Secretário e Vice-Presidente",
+          "declaredStartDate": "2023-06-30T23:00:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "activity",
           "declarationId": 6800,
           "ongoing": true,
           "declaredRole": "Secretário e Vice-Presidente",
@@ -434,6 +561,14 @@
       "links": [
         {
           "kind": "shareholding",
+          "declarationId": 14517,
+          "ongoing": true,
+          "declaredSharePercent": 0.19,
+          "declaredSocialValueEUR": 190000,
+          "declarationYear": 2026
+        },
+        {
+          "kind": "shareholding",
           "declarationId": 6800,
           "ongoing": true,
           "declaredSharePercent": 0.19,
@@ -463,8 +598,8 @@
   ],
   "selfContracting": null,
   "totals": {
-    "linkedCompanies": 8,
-    "companiesWithContracts": 2,
-    "totalExposureEUR": 11126132.6
+    "linkedCompanies": 9,
+    "companiesWithContracts": 3,
+    "totalExposureEUR": 12447445.15
   }
 }

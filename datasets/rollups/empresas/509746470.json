@@ -7,12 +7,12 @@
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 7,
-    "supplierCount": 7,
-    "supplierTotalEUR": 157594.06,
+    "totalContracts": 10,
+    "supplierCount": 10,
+    "supplierTotalEUR": 313953.62,
     "buyerCount": 0,
     "buyerTotalEUR": 0
   },
@@ -29,15 +29,15 @@
       ],
       "ongoing": true,
       "exposure": {
-        "contractCount": 7,
-        "totalValueEUR": 157594.06,
-        "ajusteDiretoCount": 5,
-        "ajusteDiretoValueEUR": 116072.06,
-        "distinctBuyers": 5,
+        "contractCount": 10,
+        "totalValueEUR": 313953.62,
+        "ajusteDiretoCount": 6,
+        "ajusteDiretoValueEUR": 160070.85,
+        "distinctBuyers": 7,
         "firstYear": 2020,
         "lastYear": 2026,
-        "duringLinkCount": 7,
-        "duringLinkValueEUR": 157594.06
+        "duringLinkCount": 10,
+        "duringLinkValueEUR": 313953.62
       }
     }
   ],
@@ -106,8 +106,8 @@
       {
         "year": 2026,
         "supplier": {
-          "count": 1,
-          "valueEUR": 16760
+          "count": 4,
+          "valueEUR": 173119.56
         },
         "buyer": {
           "count": 0,
@@ -118,12 +118,12 @@
     ],
     "byProcedureType": {
       "Ajuste Direto Regime Geral": {
-        "count": 5,
-        "valueEUR": 116072.06
+        "count": 6,
+        "valueEUR": 160070.85
       },
       "Consulta Prévia": {
-        "count": 2,
-        "valueEUR": 41522
+        "count": 4,
+        "valueEUR": 153882.77
       }
     },
     "supplierTop": [
@@ -133,8 +133,35 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 74556,
         "otherPartyNif": "508047790",
-        "otherPartyName": "Comunidade Intermunicipal Viseu Dão Lafões",
+        "otherPartyName": "Comunidade Intermunicipal Viseu Dão Lafões-CIMRDL",
         "object": "Aquisição de serviços para realização de concertos encenados \"Bandas Filarmónicas LAB\""
+      },
+      {
+        "id": 15713395,
+        "date": "2026-09-28",
+        "procedureType": "Consulta Prévia",
+        "valueEUR": 64030.77,
+        "otherPartyNif": "506806944",
+        "otherPartyName": "Município de Tábua",
+        "object": "Consulta Prévia N.º 109-S/2026 – Aquisição de Serviços de Educação e Expressão Musical, nas Atividades de Enriquecimento Curricular no 1.º C"
+      },
+      {
+        "id": 15667071,
+        "date": "2026-09-09",
+        "procedureType": "Consulta Prévia",
+        "valueEUR": 48330,
+        "otherPartyNif": "506855368",
+        "otherPartyName": "Município de Mortágua",
+        "object": "Parceria para a coordenação, formação e apresentações públicas para as AEC na área da Educação e Expressão Musical, para o 1º Ciclo e ensino"
+      },
+      {
+        "id": 15627349,
+        "date": "2026-09-14",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 43998.79,
+        "otherPartyNif": "506684920",
+        "otherPartyName": "Município de Carregal do Sal",
+        "object": "Aquisição de prestação de serviços de atividades de enriquecimento curricular na àrea da educação e expressão musical, para o 1.º ciclo  an"
       },
       {
         "id": 11784215,
@@ -209,14 +236,26 @@
       "withAnuncioCount": 0,
       "meanDiscountPct": null
     },
-    "distinctBuyers": 5,
+    "distinctBuyers": 7,
     "distinctSuppliers": 0,
     "topBuyers": [
       {
         "nif": "508047790",
-        "name": "Comunidade Intermunicipal Viseu Dão Lafões",
+        "name": "Comunidade Intermunicipal Viseu Dão Lafões-CIMRDL",
         "count": 1,
         "valueEUR": 74556
+      },
+      {
+        "nif": "506806944",
+        "name": "Município de Tábua",
+        "count": 1,
+        "valueEUR": 64030.77
+      },
+      {
+        "nif": "506684920",
+        "name": "Município de Carregal do Sal",
+        "count": 2,
+        "valueEUR": 60758.79
       },
       {
         "nif": "506637441",
@@ -225,10 +264,10 @@
         "valueEUR": 51328.06
       },
       {
-        "nif": "506684920",
-        "name": "Município de Carregal do Sal",
+        "nif": "506855368",
+        "name": "Município de Mortágua",
         "count": 1,
-        "valueEUR": 16760
+        "valueEUR": 48330
       },
       {
         "nif": "506833232",

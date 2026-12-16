@@ -3,20 +3,34 @@
   "nif": "600087557",
   "canonicalName": "Centro de Planeamento e de Avaliação de Políticas Públicas",
   "declaredNames": [
-    "PlanAPP"
+    "PlanAPP",
+    "PlanAPP — Centro de Competências de Planeamento, de Política"
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 97,
+    "totalContracts": 110,
     "supplierCount": 0,
     "supplierTotalEUR": 0,
-    "buyerCount": 97,
-    "buyerTotalEUR": 5140228.27
+    "buyerCount": 110,
+    "buyerTotalEUR": 5327866.43
   },
   "politicians": [
+    {
+      "holderId": 6723,
+      "name": "Rui Alexandre dos Santos Inácio",
+      "tier": "C",
+      "kinds": [
+        "activity"
+      ],
+      "roles": [
+        "Subdiretor-Geral"
+      ],
+      "ongoing": false,
+      "exposure": null
+    },
     {
       "holderId": 10892,
       "name": "Eduardo Polena Pacheco Araújo Costa",
@@ -64,8 +78,8 @@
           "valueEUR": 0
         },
         "buyer": {
-          "count": 28,
-          "valueEUR": 1198634.23
+          "count": 27,
+          "valueEUR": 1195474.23
         },
         "competitorCount": 0
       },
@@ -100,8 +114,8 @@
           "valueEUR": 0
         },
         "buyer": {
-          "count": 12,
-          "valueEUR": 1498380.94
+          "count": 20,
+          "valueEUR": 1640993.1
         },
         "competitorCount": 0
       }
@@ -134,6 +148,8 @@
         "date": "2023-03-07",
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 259635,
+        "otherPartyNif": "980079659",
+        "otherPartyName": "INETUM España - Sucursal PORTUGAL",
         "object": "Aquisição de licenças MS Office 365, aquisição de produtos adicionais e serviços cloud"
       },
       {
@@ -521,6 +537,15 @@
         "object": "Aquisição de serviços de investigação e desenvolvimento e serviços de consultoria conexos para a \nrealização de um estudo sobre medir a circ"
       },
       {
+        "id": 15628386,
+        "date": "2026-09-14",
+        "procedureType": "Consulta Prévia",
+        "valueEUR": 45600,
+        "otherPartyNif": "505807343",
+        "otherPartyName": "Iberdigital Serviços de Informática Lda",
+        "object": "Subscrição de licenciamento Adobe: Adobe Acrobat Pro, Adobe Stock e Adobe Creative Cloud ou equivalente"
+      },
+      {
         "id": 12022105,
         "date": "2025-11-06",
         "procedureType": "Contratação excluída II",
@@ -555,15 +580,6 @@
         "otherPartyNif": "501201920",
         "otherPartyName": "Universidade de Évora",
         "object": "Aquisição de serviços de investigação e desenvolvimento e serviços de consultoria conexos para a realização de um estudo sobre promoção e In"
-      },
-      {
-        "id": 12022094,
-        "date": "2025-11-04",
-        "procedureType": "Contratação excluída II",
-        "valueEUR": 40000,
-        "otherPartyNif": "600019152",
-        "otherPartyName": "Instituto Superior de Ciências Sociais e Políticas",
-        "object": "Aquisição de serviços de investigação e desenvolvimento e serviços de consultoria conexos para a realização\nde um estudo sobre necessidades "
       }
     ],
     "competitorTop": [],
@@ -572,8 +588,8 @@
       "valueEUR": 0
     },
     "buyerNotShown": {
-      "count": 53,
-      "valueEUR": 739456.38
+      "count": 60,
+      "valueEUR": 873308.54
     },
     "amendments": {
       "amendedContractCount": 0,
@@ -584,7 +600,7 @@
       "meanDiscountPct": null
     },
     "distinctBuyers": 0,
-    "distinctSuppliers": 65,
+    "distinctSuppliers": 69,
     "topBuyers": [],
     "topSuppliers": [
       {
@@ -592,6 +608,12 @@
         "name": "Vodafone Portugal Comunicações Pessoais, S.A.",
         "count": 1,
         "valueEUR": 979900.2
+      },
+      {
+        "nif": "980079659",
+        "name": "INETUM ESPAÑA SA - SECURSAL EM PORTUGAL",
+        "count": 4,
+        "valueEUR": 501875.05
       },
       {
         "nif": "501507930",
@@ -610,12 +632,6 @@
         "name": "Associação ISCTE Conhecimento e Inovação - Centro de Valorização e Transferência de Tecnologias",
         "count": 5,
         "valueEUR": 244828.24
-      },
-      {
-        "nif": "980079659",
-        "name": "INETUM ESPAÑA SA - SECURSAL EM PORTUGAL",
-        "count": 3,
-        "valueEUR": 242240.05
       },
       {
         "nif": "506210855",

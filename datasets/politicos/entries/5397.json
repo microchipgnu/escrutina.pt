@@ -2,9 +2,21 @@
   "schemaVersion": 1,
   "holderId": 5397,
   "name": "Sofia Felício Caseiro",
-  "nif": "248457462",
+  "nif": null,
   "oppositionKeys": [],
   "declarations": [
+    {
+      "declarationId": 14266,
+      "natureType": 4,
+      "natureTypeLabel": "Cessação",
+      "year": 2026,
+      "startDate": "2025-10-24T11:20:00.000Z",
+      "endDate": "2026-03-31T23:00:00.000Z",
+      "entity": "Junta de Freguesia de Marrazes e Barosa",
+      "board": "Junta de Freguesia",
+      "role": "Vogal",
+      "deliveryDate": "2026-07-08T10:04:59.743Z"
+    },
     {
       "declarationId": 7396,
       "natureType": 1,
@@ -18,8 +30,68 @@
       "deliveryDate": "2025-10-31T12:56:01.827Z"
     }
   ],
-  "mostRecentDeclarationId": 7396,
+  "mostRecentDeclarationId": 14266,
   "content": [
+    {
+      "declarationId": 14266,
+      "fields": [
+        {
+          "uuid": "6a4b3e2d-c82c-49f8-a1c0-5ad86ddb0d67",
+          "label": "Outro Cargo/Função",
+          "type": "Text",
+          "value": "Vogal"
+        },
+        {
+          "uuid": "d34723dc-dc8f-4515-abc3-eb2a16d58ed1",
+          "label": "Outro Titular",
+          "type": "Text",
+          "value": "Sofia Felício Caseiro"
+        },
+        {
+          "uuid": "b8de313d-cc0d-445d-b211-368794d7a2df",
+          "label": "Exercício de funções em regime de exclusividade",
+          "type": "RadioBtn",
+          "value": "0"
+        },
+        {
+          "uuid": "54854c64-5845-40bb-a536-8c03da55420a",
+          "label": "Sexo",
+          "type": "RadioBtn",
+          "value": "F"
+        },
+        {
+          "uuid": "a5bf96eb-8af0-4c05-bb76-a15f57f8490d",
+          "label": "Naturalidade",
+          "type": "Text",
+          "value": "Leiria"
+        },
+        {
+          "uuid": "25fa81a1-70d2-4fca-8292-4717ba2e8cdb",
+          "label": "Data nascimento",
+          "type": "DatePicker",
+          "value": "1992-09-30T00:00:00"
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826211",
+          "label": "Estado Civil",
+          "type": "Multiselect",
+          "value": 0
+        },
+        {
+          "uuid": "2b75bfd8-392e-49d7-866f-1353a5e765c3",
+          "label": "Concelho",
+          "type": "Text",
+          "value": "Leiria"
+        }
+      ],
+      "lists": [],
+      "hiddenByReason": {
+        "0": 200,
+        "1": 82,
+        "4": 10,
+        "5": 1
+      }
+    },
     {
       "declarationId": 7396,
       "fields": [
@@ -84,7 +156,7 @@
   "provenance": {
     "sourceId": "entidade_transparencia",
     "sourceUrl": "https://entidadetransparencia.pt/titularidades/holder-5397/declaracoes",
-    "fetchedAt": "2026-04-22T17:17:02.871Z",
+    "fetchedAt": "2026-12-16T16:13:53.678Z",
     "extractorVersion": "ept-declarations@0.2.0"
   }
 }

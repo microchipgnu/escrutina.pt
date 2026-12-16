@@ -1,11 +1,21 @@
 {
   "schemaVersion": 1,
   "nif": "506893049",
-  "canonicalName": null,
+  "canonicalName": "Freguesia de Lama de Arcos",
   "declaredNames": [
     "Junta de Freguesia"
   ],
-  "lifetime": null,
+  "country": {
+    "name": "Portugal",
+    "code": "PRT"
+  },
+  "lifetime": {
+    "totalContracts": 1,
+    "supplierCount": 0,
+    "supplierTotalEUR": 0,
+    "buyerCount": 1,
+    "buyerTotalEUR": 36429
+  },
   "politicians": [
     {
       "holderId": 3261,
@@ -22,10 +32,33 @@
     }
   ],
   "activity": {
-    "perYear": [],
+    "perYear": [
+      {
+        "year": 2026,
+        "supplier": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "buyer": {
+          "count": 1,
+          "valueEUR": 36429
+        },
+        "competitorCount": 0
+      }
+    ],
     "byProcedureType": {},
     "supplierTop": [],
-    "buyerTop": [],
+    "buyerTop": [
+      {
+        "id": 15482144,
+        "date": "2026-07-23",
+        "procedureType": "Consulta Prévia",
+        "valueEUR": 36429,
+        "otherPartyNif": "505632896",
+        "otherPartyName": "TERRAPLANAGENS RIGUEIRAL LDA",
+        "object": "ARRANJOS EXTERIORES NA RUA DA CALHEIA EM LAMA DE ARCOS"
+      }
+    ],
     "competitorTop": [],
     "supplierNotShown": {
       "count": 0,
@@ -44,8 +77,15 @@
       "meanDiscountPct": null
     },
     "distinctBuyers": 0,
-    "distinctSuppliers": 0,
+    "distinctSuppliers": 1,
     "topBuyers": [],
-    "topSuppliers": []
+    "topSuppliers": [
+      {
+        "nif": "505632896",
+        "name": "TERRAPLANAGENS RIGUEIRAL LDA",
+        "count": 1,
+        "valueEUR": 36429
+      }
+    ]
   }
 }

@@ -10,14 +10,14 @@
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 58,
+    "totalContracts": 60,
     "supplierCount": 0,
     "supplierTotalEUR": 0,
-    "buyerCount": 58,
-    "buyerTotalEUR": 970155.66
+    "buyerCount": 60,
+    "buyerTotalEUR": 1005155.66
   },
   "politicians": [
     {
@@ -231,6 +231,18 @@
           "valueEUR": 35000
         },
         "competitorCount": 0
+      },
+      {
+        "year": 2026,
+        "supplier": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "buyer": {
+          "count": 2,
+          "valueEUR": 35000
+        },
+        "competitorCount": 0
       }
     ],
     "byProcedureType": {},
@@ -328,6 +340,15 @@
         "valueEUR": 24000,
         "otherPartyNif": "516475860",
         "otherPartyName": "Emerald Media Corporation",
+        "object": "Prestação de serviços de Media e Divulgação no âmbito da realização da Conferência anual do CAAD"
+      },
+      {
+        "id": 15950737,
+        "date": "2026-11-17",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 24000,
+        "otherPartyNif": "517031558",
+        "otherPartyName": "Media9Par, SA",
         "object": "Prestação de serviços de Media e Divulgação no âmbito da realização da Conferência anual do CAAD"
       },
       {
@@ -518,6 +539,15 @@
         "object": "Prestação de serviços para a organização da Conferência anual do CAAD"
       },
       {
+        "id": 15956035,
+        "date": "2026-11-17",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 11000,
+        "otherPartyNif": "517031558",
+        "otherPartyName": "Media9Par, SA",
+        "object": "Prestação de serviços para a organização da Conferência anual do CAAD"
+      },
+      {
         "id": 8389170,
         "date": "2021-10-29",
         "procedureType": "Consulta Prévia",
@@ -628,24 +658,6 @@
         "otherPartyNif": "506871711",
         "otherPartyName": "Newsengage, SA",
         "object": "Edição integral e impressão da revista \"Arbitragem Tributária n.º 4\""
-      },
-      {
-        "id": 2825558,
-        "date": "2016-04-29",
-        "procedureType": "Ajuste Direto Regime Geral",
-        "valueEUR": 6000,
-        "otherPartyNif": "506871711",
-        "otherPartyName": "Newsengage, SA",
-        "object": "Edição integral e impressão da revista \"Arbitragem Tributária n.º 5\""
-      },
-      {
-        "id": 2825890,
-        "date": "2016-08-09",
-        "procedureType": "Ajuste Direto Regime Geral",
-        "valueEUR": 6000,
-        "otherPartyNif": "506871711",
-        "otherPartyName": "Newsengage, SA",
-        "object": "Edição integral e impressão da revista \"Arbitragem Administrativa n.º 2\""
       }
     ],
     "competitorTop": [],
@@ -654,8 +666,8 @@
       "valueEUR": 0
     },
     "buyerNotShown": {
-      "count": 6,
-      "valueEUR": 36000
+      "count": 8,
+      "valueEUR": 48000
     },
     "amendments": {
       "amendedContractCount": 0,
@@ -666,7 +678,7 @@
       "meanDiscountPct": null
     },
     "distinctBuyers": 0,
-    "distinctSuppliers": 12,
+    "distinctSuppliers": 13,
     "topBuyers": [],
     "topSuppliers": [
       {
@@ -706,6 +718,12 @@
         "valueEUR": 47250
       },
       {
+        "nif": "517031558",
+        "name": "Media9Par, SA",
+        "count": 2,
+        "valueEUR": 35000
+      },
+      {
         "nif": "502117281",
         "name": "Iberlim - Soceidade Tecnica Limpezas SA",
         "count": 2,
@@ -722,12 +740,6 @@
         "name": "GARRETT, SA",
         "count": 1,
         "valueEUR": 19444.15
-      },
-      {
-        "nif": "509574025",
-        "name": "MC # Mercados da Capital, Lda",
-        "count": 2,
-        "valueEUR": 15190
       }
     ]
   }

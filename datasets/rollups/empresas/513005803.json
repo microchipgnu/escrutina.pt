@@ -7,12 +7,12 @@
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 37,
-    "supplierCount": 37,
-    "supplierTotalEUR": 5751883.02,
+    "totalContracts": 38,
+    "supplierCount": 38,
+    "supplierTotalEUR": 5875893.42,
     "buyerCount": 0,
     "buyerTotalEUR": 0
   },
@@ -29,8 +29,8 @@
       ],
       "ongoing": false,
       "exposure": {
-        "contractCount": 37,
-        "totalValueEUR": 5751883.02,
+        "contractCount": 38,
+        "totalValueEUR": 5875893.42,
         "ajusteDiretoCount": 11,
         "ajusteDiretoValueEUR": 520535.51,
         "distinctBuyers": 7,
@@ -190,8 +190,8 @@
       {
         "year": 2026,
         "supplier": {
-          "count": 1,
-          "valueEUR": 142574
+          "count": 2,
+          "valueEUR": 266584.4
         },
         "buyer": {
           "count": 0,
@@ -202,8 +202,8 @@
     ],
     "byProcedureType": {
       "Concurso público": {
-        "count": 10,
-        "valueEUR": 2720259
+        "count": 11,
+        "valueEUR": 2844269.4
       },
       "Concurso limitado por prévia qualificação": {
         "count": 8,
@@ -236,7 +236,7 @@
         "valueEUR": 719712,
         "discountPct": 0.0004,
         "otherPartyNif": "501222634",
-        "otherPartyName": "Município de Caldas da Rainha",
+        "otherPartyName": "Município das Caldas da Rainha",
         "object": "Prestação de Serviços de Saúde na Área do Termalismo para as Termas das Caldas da Rainha"
       },
       {
@@ -389,6 +389,16 @@
         "object": "PRESTAÇÃO DE SERVIÇOS TÉCNICOS E DE GESTÃO DO COMPLEXO TERMAL DAS TERMAS  DE NISA - ÉPOCA 2026"
       },
       {
+        "id": 15672282,
+        "date": "2026-07-01",
+        "procedureType": "Concurso público",
+        "valueEUR": 124010.4,
+        "discountPct": 0,
+        "otherPartyNif": "506627888",
+        "otherPartyName": "Município de Vimioso",
+        "object": "PRESTAÇÃO DE SERVIÇOS DE EXPLORAÇÃO ÀS TERMAS DA TERRONHA DE VIMIOSO (2026/2027)"
+      },
+      {
         "id": 12070124,
         "date": "2025-09-19",
         "procedureType": "Concurso público",
@@ -405,7 +415,7 @@
         "valueEUR": 83550,
         "discountPct": 0.0054,
         "otherPartyNif": "501222634",
-        "otherPartyName": "Município de Caldas da Rainha",
+        "otherPartyName": "Município das Caldas da Rainha",
         "object": "Prestação de Serviços de Saúde na Área do Termalismo para o Hospital Termal das Caldas da Rainha"
       },
       {
@@ -495,7 +505,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 51998,
         "otherPartyNif": "501222634",
-        "otherPartyName": "Município de Caldas da Rainha",
+        "otherPartyName": "Município das Caldas da Rainha",
         "object": "Prestação de Serviços de Manutenção, Higienização, Consultoria e Enfermagem para a Estância Termal das Caldas da Rainha"
       },
       {
@@ -504,7 +514,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 51996.8,
         "otherPartyNif": "501222634",
-        "otherPartyName": "Município de Caldas da Rainha",
+        "otherPartyName": "Município das Caldas da Rainha",
         "object": "Prestação de Serviços de Manutenção, Higienização, Consultoria e Enfermagem para a Estância Termal das Caldas da Rainha"
       },
       {
@@ -513,7 +523,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 26760,
         "otherPartyNif": "506829260",
-        "otherPartyName": "Município do Peso da Régua",
+        "otherPartyName": "Município de Peso da Régua",
         "object": "Aquisição de Serviços- Gestão das Termas das Caldas do Moledo, dado tratar-se na região de uma fonte de Turismo de Saúde & Bem-Estar, com no"
       },
       {
@@ -522,7 +532,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 19500,
         "otherPartyNif": "501222634",
-        "otherPartyName": "Município de Caldas da Rainha",
+        "otherPartyName": "Município das Caldas da Rainha",
         "object": "Prestação de Serviços de Manutenção, Higienização e Consultoria - Estância Termal"
       },
       {
@@ -531,7 +541,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 15000,
         "otherPartyNif": "501222634",
-        "otherPartyName": "Município de Caldas da Rainha",
+        "otherPartyName": "Município das Caldas da Rainha",
         "object": "Prestação de Serviços de Manutenção, Higienização e Consultadoria - Estância Termal"
       },
       {
@@ -586,11 +596,11 @@
       "amendmentDeltaEUR": 0
     },
     "discounts": {
-      "withAnuncioCount": 18,
+      "withAnuncioCount": 19,
       "meanDiscountPct": 0.0007,
       "histogram": [
         0,
-        18,
+        19,
         0,
         0,
         0,
@@ -602,20 +612,20 @@
     "distinctSuppliers": 0,
     "topBuyers": [
       {
+        "nif": "506627888",
+        "name": "Município de Vimioso",
+        "count": 9,
+        "valueEUR": 1763657.4
+      },
+      {
         "nif": "501102752",
         "name": "Município de Amarante",
         "count": 7,
         "valueEUR": 1744664.47
       },
       {
-        "nif": "506627888",
-        "name": "Município de Vimioso",
-        "count": 8,
-        "valueEUR": 1639647
-      },
-      {
         "nif": "501222634",
-        "name": "Município de Caldas da Rainha",
+        "name": "Município das Caldas da Rainha",
         "count": 7,
         "valueEUR": 1161756.8
       },
@@ -627,7 +637,7 @@
       },
       {
         "nif": "506829260",
-        "name": "Município do Peso da Régua",
+        "name": "Município de Peso da Régua",
         "count": 1,
         "valueEUR": 26760
       },

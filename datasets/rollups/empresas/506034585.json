@@ -8,12 +8,12 @@
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 51,
-    "supplierCount": 51,
-    "supplierTotalEUR": 745705.45,
+    "totalContracts": 55,
+    "supplierCount": 55,
+    "supplierTotalEUR": 778045.45,
     "buyerCount": 0,
     "buyerTotalEUR": 0
   },
@@ -30,15 +30,15 @@
       ],
       "ongoing": true,
       "exposure": {
-        "contractCount": 40,
-        "totalValueEUR": 508620,
-        "ajusteDiretoCount": 40,
-        "ajusteDiretoValueEUR": 508620,
-        "distinctBuyers": 17,
+        "contractCount": 43,
+        "totalValueEUR": 533460,
+        "ajusteDiretoCount": 42,
+        "ajusteDiretoValueEUR": 524460,
+        "distinctBuyers": 18,
         "firstYear": 2012,
         "lastYear": 2026,
-        "duringLinkCount": 37,
-        "duringLinkValueEUR": 463970
+        "duringLinkCount": 40,
+        "duringLinkValueEUR": 488810
       }
     },
     {
@@ -53,15 +53,15 @@
       ],
       "ongoing": true,
       "exposure": {
-        "contractCount": 40,
-        "totalValueEUR": 508620,
-        "ajusteDiretoCount": 40,
-        "ajusteDiretoValueEUR": 508620,
-        "distinctBuyers": 17,
+        "contractCount": 43,
+        "totalValueEUR": 533460,
+        "ajusteDiretoCount": 42,
+        "ajusteDiretoValueEUR": 524460,
+        "distinctBuyers": 18,
         "firstYear": 2012,
         "lastYear": 2026,
-        "duringLinkCount": 29,
-        "duringLinkValueEUR": 350790
+        "duringLinkCount": 32,
+        "duringLinkValueEUR": 375630
       }
     }
   ],
@@ -178,8 +178,8 @@
       {
         "year": 2026,
         "supplier": {
-          "count": 6,
-          "valueEUR": 75000
+          "count": 9,
+          "valueEUR": 99840
         },
         "buyer": {
           "count": 0,
@@ -190,8 +190,12 @@
     ],
     "byProcedureType": {
       "Ajuste Direto Regime Geral": {
-        "count": 40,
-        "valueEUR": 508620
+        "count": 42,
+        "valueEUR": 524460
+      },
+      "Contratação excluída II": {
+        "count": 1,
+        "valueEUR": 9000
       }
     },
     "supplierTop": [
@@ -201,7 +205,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 40950,
         "otherPartyNif": "505170876",
-        "otherPartyName": "Município de Lagos",
+        "otherPartyName": "MUNICIPIO DE LAGOS",
         "object": "Aquisição de serviços para espetáculos musicais: Gala de Ópera e Orquestra Clássica do Sul com Pedro Abrunhosa + Comité Caviar"
       },
       {
@@ -210,7 +214,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 30500,
         "otherPartyNif": "505170876",
-        "otherPartyName": "Município de Lagos",
+        "otherPartyName": "MUNICIPIO DE LAGOS",
         "object": "Aquisição de serviços - Concertos da Orquestra do Algarve"
       },
       {
@@ -228,7 +232,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 22350,
         "otherPartyNif": "508180457",
-        "otherPartyName": "OPART - Organismo de Produção Artística, E. P. E",
+        "otherPartyName": "OPART - Organismo de Produção Artística, EPE",
         "object": "Prestação de serviços de realização de três concertos, nos locais, datas e horários indicados, no âmbito da realização do Festival Grande Or"
       },
       {
@@ -255,7 +259,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 19475,
         "otherPartyNif": "600086305",
-        "otherPartyName": "Teatro Municipal de Faro - Serviços Municipalizados",
+        "otherPartyName": "TEATRO MUNICIPAL DE FARO-SM",
         "object": "Prestação de Serviços Artísticos da Associação Musical do Algarve"
       },
       {
@@ -327,7 +331,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 13800,
         "otherPartyNif": "502857145",
-        "otherPartyName": "Fundação Centro Cultural de Belém",
+        "otherPartyName": "FUNDAÇÃO CENTRO CULTURAL DE BELÉM",
         "object": "Prestação de serviços de natureza artística para o Festival Dias da Música em Belém 2018"
       },
       {
@@ -336,7 +340,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 12000,
         "otherPartyNif": "506804240",
-        "otherPartyName": "Municipio de Lagoa",
+        "otherPartyName": "Município de Lagoa",
         "object": "Protocolo referente à apresentação de um Ciclo de Concertos Promenade pela Orquestra do Algarve"
       },
       {
@@ -412,6 +416,15 @@
         "object": "Ajuste direto (critério material) para o espetáculo \"Fora da Caixa: Orquestra do Algarve com BUBBA BROTHERS."
       },
       {
+        "id": 15567324,
+        "date": "2026-03-18",
+        "procedureType": "Contratação excluída II",
+        "valueEUR": 9000,
+        "otherPartyNif": "506833224",
+        "otherPartyName": "Municipio de Vila Real de Santo António",
+        "object": "Aquisição de serviço no âmbito do Protocolo de Colaboração entre o Município e Orquestra do Algarve para 2026."
+      },
+      {
         "id": 5488305,
         "date": "2019-02-20",
         "procedureType": "Ajuste Direto Regime Geral",
@@ -435,7 +448,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 8000,
         "otherPartyNif": "500463964",
-        "otherPartyName": "Faz Cultura - Empresa Municipal de Cultura de Braga, E. M.",
+        "otherPartyName": "Faz Cultura - Empresa Municipal de Cultura de Braga, EM",
         "object": "Aquisição de serviços para a coprodução e apresentação do espetáculo da ORQUESTRA DO ALGARVE, inserido no ciclo Contraponto"
       },
       {
@@ -446,6 +459,24 @@
         "otherPartyNif": "500997519",
         "otherPartyName": "Companhia de Teatro de Almada C. R. L.",
         "object": "CONCERTO DE NATAL 2024"
+      },
+      {
+        "id": 15877624,
+        "date": "2026-10-16",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 7920,
+        "otherPartyNif": "502098139",
+        "otherPartyName": "Município de Loulé",
+        "object": "Ajuste direto (critério material) para a contratação de prestação de serviços para a realização do espetáculo “Redescobrir Álvaro Cassuto” p"
+      },
+      {
+        "id": 15932029,
+        "date": "2026-10-16",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 7920,
+        "otherPartyNif": "502098139",
+        "otherPartyName": "Município de Loulé",
+        "object": "Ajuste direto (critério material) para a contratação de prestação de serviços para a realização do espetáculo “Redescobrir Álvaro Cassuto” p"
       },
       {
         "id": 9752559,
@@ -489,7 +520,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 7200,
         "otherPartyNif": "505170876",
-        "otherPartyName": "Município de Lagos",
+        "otherPartyName": "MUNICIPIO DE LAGOS",
         "object": "Aquisição de espetáculos musicais: Edição 2023 - Concertos de Verão 2023 | Concertos Orquestra do Algarve"
       },
       {
@@ -552,7 +583,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 3250,
         "otherPartyNif": "600086305",
-        "otherPartyName": "Teatro Municipal de Faro - Serviços Municipalizados",
+        "otherPartyName": "TEATRO MUNICIPAL DE FARO-SM",
         "object": "Contratação de serviços artísticos - Concertos comemorativos do 250º aniversário do nascimento de Beethoven"
       }
     ],
@@ -574,12 +605,12 @@
       "withAnuncioCount": 0,
       "meanDiscountPct": null
     },
-    "distinctBuyers": 17,
+    "distinctBuyers": 18,
     "distinctSuppliers": 0,
     "topBuyers": [
       {
         "nif": "600086305",
-        "name": "Teatro Municipal de Faro - Serviços Municipalizados",
+        "name": "TEATRO MUNICIPAL DE FARO-SM",
         "count": 6,
         "valueEUR": 89325
       },
@@ -591,19 +622,19 @@
       },
       {
         "nif": "505170876",
-        "name": "Município de Lagos",
+        "name": "MUNICIPIO DE LAGOS",
         "count": 3,
         "valueEUR": 78650
       },
       {
         "nif": "502098139",
         "name": "Município de Loulé",
-        "count": 6,
-        "valueEUR": 61650
+        "count": 8,
+        "valueEUR": 77490
       },
       {
         "nif": "506804240",
-        "name": "Municipio de Lagoa",
+        "name": "Município de Lagoa",
         "count": 4,
         "valueEUR": 36700
       },
@@ -615,7 +646,7 @@
       },
       {
         "nif": "508180457",
-        "name": "OPART - Organismo de Produção Artística, E. P. E",
+        "name": "OPART - Organismo de Produção Artística, EPE",
         "count": 1,
         "valueEUR": 22350
       },

@@ -1,20 +1,20 @@
 {
   "schemaVersion": 1,
   "nif": "500900469",
-  "canonicalName": "SUCH | Serviço de Utilização Comum dos Hospitais",
+  "canonicalName": "Serviço de Utilização Comum dos Hospitais - SUCH",
   "declaredNames": [
     "Serviço de Utilização Comum dos Hospitais"
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 43,
-    "supplierCount": 43,
-    "supplierTotalEUR": 1792130.16,
-    "buyerCount": 0,
-    "buyerTotalEUR": 0
+    "totalContracts": 6195,
+    "supplierCount": 2691,
+    "supplierTotalEUR": 482916307.95,
+    "buyerCount": 3504,
+    "buyerTotalEUR": 533818120.64
   },
   "politicians": [
     {
@@ -29,15 +29,15 @@
       ],
       "ongoing": false,
       "exposure": {
-        "contractCount": 2211,
-        "totalValueEUR": 412944265.61,
-        "ajusteDiretoCount": 1221,
-        "ajusteDiretoValueEUR": 73495024.46,
-        "distinctBuyers": 119,
+        "contractCount": 2396,
+        "totalValueEUR": 469788990.34,
+        "ajusteDiretoCount": 1265,
+        "ajusteDiretoValueEUR": 75411745.45,
+        "distinctBuyers": 126,
         "firstYear": 2012,
         "lastYear": 2026,
-        "duringLinkCount": 657,
-        "duringLinkValueEUR": 59640438.84
+        "duringLinkCount": 666,
+        "duringLinkValueEUR": 60755495.21
       }
     }
   ],
@@ -86,8 +86,8 @@
           "valueEUR": 18670542.93
         },
         "buyer": {
-          "count": 0,
-          "valueEUR": 0
+          "count": 1,
+          "valueEUR": 807437.59
         },
         "competitorCount": 13
       },
@@ -130,68 +130,68 @@
       {
         "year": 2019,
         "supplier": {
-          "count": 84,
-          "valueEUR": 13444592.65
+          "count": 85,
+          "valueEUR": 13519592.65
         },
         "buyer": {
           "count": 154,
           "valueEUR": 22757404.58
         },
-        "competitorCount": 28
+        "competitorCount": 27
       },
       {
         "year": 2020,
         "supplier": {
-          "count": 231,
-          "valueEUR": 4003756.94
+          "count": 241,
+          "valueEUR": 4651958.61
         },
         "buyer": {
           "count": 173,
           "valueEUR": 10241181.8
         },
-        "competitorCount": 65
+        "competitorCount": 64
       },
       {
         "year": 2021,
         "supplier": {
-          "count": 108,
-          "valueEUR": 44137089.1
+          "count": 114,
+          "valueEUR": 44555155.19
         },
         "buyer": {
           "count": 227,
           "valueEUR": 34824175.86
         },
-        "competitorCount": 51
+        "competitorCount": 50
       },
       {
         "year": 2022,
         "supplier": {
-          "count": 78,
-          "valueEUR": 4431377.13
+          "count": 87,
+          "valueEUR": 4642986.83
         },
         "buyer": {
           "count": 289,
           "valueEUR": 36888713.14
         },
-        "competitorCount": 48
+        "competitorCount": 47
       },
       {
         "year": 2023,
         "supplier": {
-          "count": 68,
-          "valueEUR": 5770855.33
+          "count": 77,
+          "valueEUR": 6167545.32
         },
         "buyer": {
           "count": 401,
           "valueEUR": 51293599.72
         },
-        "competitorCount": 50
+        "competitorCount": 47
       },
       {
         "year": 2024,
         "supplier": {
-          "count": 130,
-          "valueEUR": 12428796.35
+          "count": 138,
+          "valueEUR": 12436803.35
         },
         "buyer": {
           "count": 504,
@@ -202,8 +202,8 @@
       {
         "year": 2025,
         "supplier": {
-          "count": 410,
-          "valueEUR": 135112377.13
+          "count": 415,
+          "valueEUR": 136241921.99
         },
         "buyer": {
           "count": 823,
@@ -214,36 +214,36 @@
       {
         "year": 2026,
         "supplier": {
-          "count": 255,
-          "valueEUR": 117416714.32
+          "count": 392,
+          "valueEUR": 171374319.74
         },
         "buyer": {
-          "count": 355,
-          "valueEUR": 63725192.23
+          "count": 599,
+          "valueEUR": 114170856.45
         },
-        "competitorCount": 8
+        "competitorCount": 20
       }
     ],
     "byProcedureType": {
       "Contratação excluída II": {
-        "count": 594,
-        "valueEUR": 258765547.42
+        "count": 717,
+        "valueEUR": 312292182.48
       },
       "Concurso público": {
-        "count": 167,
-        "valueEUR": 78242392.36
+        "count": 174,
+        "valueEUR": 79519167.25
       },
       "Ajuste Direto Regime Geral": {
-        "count": 1221,
-        "valueEUR": 73495024.46
+        "count": 1265,
+        "valueEUR": 75411745.45
       },
       "Consulta Prévia": {
-        "count": 65,
-        "valueEUR": 1620977.67
+        "count": 67,
+        "valueEUR": 1717164.07
       },
       "Ajuste direto simplificado": {
-        "count": 160,
-        "valueEUR": 762183.87
+        "count": 169,
+        "valueEUR": 790591.26
       },
       "Ao abrigo de acordo-quadro (art.º 258.º)": {
         "count": 2,
@@ -260,8 +260,9 @@
         "date": "2021-12-31",
         "procedureType": "Concurso público",
         "valueEUR": 38954396.16,
+        "discountPct": 0.0085,
         "otherPartyNif": "509821197",
-        "otherPartyName": "Centro Hospitalar Universitário de São João, E. P. E.",
+        "otherPartyName": "Unidade Local de Saúde de São João, EPE",
         "object": "Aquisição de Serviços de Alimentação com Remodelação das Instalações de Cozinha e Refeitório e\r Fornecimento de Cozinha Temporária para o Ce"
       },
       {
@@ -270,7 +271,7 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 13067463.58,
         "otherPartyNif": "510103448",
-        "otherPartyName": "Unidade Local de Saúde de Coimbra, EPE",
+        "otherPartyName": "CENTRO HOSPITALAR E UNIVERSITÁRIO DE COIMBRA, EPE",
         "object": "Prestação de Serviços de Alimentação para o ano de 2026"
       },
       {
@@ -279,7 +280,7 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 12766256.03,
         "otherPartyNif": "510103448",
-        "otherPartyName": "Unidade Local de Saúde de Coimbra, E. P. E.",
+        "otherPartyName": "CENTRO HOSPITALAR E UNIVERSITÁRIO DE COIMBRA, EPE",
         "object": "Prestação de Serviços de Fornecimento de Alimentação para a Unidade Local de Saúde de Coimbra, E.P.E."
       },
       {
@@ -290,7 +291,7 @@
         "valueAmendedEUR": 9946657.32,
         "discountPct": 0,
         "otherPartyNif": "509821197",
-        "otherPartyName": "Centro Hospitalar Universitário de São João, E. P. E.",
+        "otherPartyName": "Unidade Local de Saúde de São João, EPE",
         "object": "Prestação de Serviços de Lavandaria ao Centro Hospitalar de S. João, E.P.E. com instalação de sistema de rastreabilidade têxtil"
       },
       {
@@ -299,7 +300,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 6920468.8,
         "otherPartyNif": "510745997",
-        "otherPartyName": "Centro Hospitalar do Algarve, E. P. E.",
+        "otherPartyName": "Unidade Local de Saúde do Algarve, E.P.E",
         "object": "Prestação de Serviços de Alimentação para Utentes e Profissionais do Centro Hospitalar do Algarve, EPE de Maio a Dezembro de 2017"
       },
       {
@@ -308,7 +309,7 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 5142348.2,
         "otherPartyNif": "508786193",
-        "otherPartyName": "Unidade Local de Saúde do Alto Minho, EPE",
+        "otherPartyName": "Unidade Local de Saúde do Alto Minho, EPE (ULSAM)",
         "object": "Protocolo de Locação e Tratamento de Roupa Hospitalar – 2026-2028"
       },
       {
@@ -317,7 +318,7 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 5123952.5,
         "otherPartyNif": "507618319",
-        "otherPartyName": "Unidade Local de Saúde de Lisboa Ocidental, EPE",
+        "otherPartyName": "Unidade Local de Saúde de Lisboa Ocidental, E. P. E.",
         "object": "Prestação de Serviços de Assistência Técnica aos Equipamentos Médicos e não Médicos da Unidade Local de Saúde de Lisboa Ocidental E.P.E., pa"
       },
       {
@@ -325,8 +326,9 @@
         "date": "2025-02-06",
         "procedureType": "Contratação excluída II",
         "valueEUR": 4900270.7,
+        "valueAmendedEUR": 4873795.21,
         "otherPartyNif": "514993871",
-        "otherPartyName": "Unidade Local de Saúde do Oeste, E. P. E.",
+        "otherPartyName": "Unidade Local de Saúde do Oeste, EPE",
         "object": "Prestação de Serviços de Alimentação à Unidade Local de Saúde do Oeste, EPE"
       },
       {
@@ -335,7 +337,7 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 4749985.03,
         "otherPartyNif": "508318262",
-        "otherPartyName": "Unidade Local de Saúde do Tâmega e Sousa, EPE",
+        "otherPartyName": "Unidade Local de Saúde Tâmega e Sousa, E.P.E.",
         "object": "Fornecimento de Refeições"
       },
       {
@@ -344,7 +346,7 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 4568007.34,
         "otherPartyNif": "509821197",
-        "otherPartyName": "Unidade Local de Saúde de São João, E. P. E.",
+        "otherPartyName": "Unidade Local de Saúde de São João, EPE",
         "object": "Prestação de serviços de lavandaria março a dezembro 2025"
       },
       {
@@ -362,7 +364,7 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 4138782.76,
         "otherPartyNif": "506361470",
-        "otherPartyName": "Unidade Local de Saúde de Almada-Seixal, E. P. E.",
+        "otherPartyName": "Unidade Local de Saúde de Almada-Seixal, EPE",
         "object": "Aquisição de Serviços de Higiene e Limpeza das Instalações do Edifício Hospitalar e dos Cuidados de Saúde Primários para o ano de 2025"
       },
       {
@@ -371,7 +373,7 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 4098400,
         "otherPartyNif": "508080142",
-        "otherPartyName": "Unidade Local de Saúde de São José, E. P. E.",
+        "otherPartyName": "Unidade Local de Saúde de São José, EPE",
         "object": "Prestação de Serviços de Assistência Técnica às Instalações e Equipamentos da Unidade Local de Saúde de São José, durante os meses de Abril "
       },
       {
@@ -389,7 +391,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 3915688.96,
         "otherPartyNif": "508080142",
-        "otherPartyName": "Centro Hospitalar de Lisboa Central, E. P. E.",
+        "otherPartyName": "Unidade Local de Saúde de São José, EPE",
         "object": "Prestações de Serviços de Assistência e Manutenção Técnica as Instalações Eléctricas e Instalações Mecanicas"
       },
       {
@@ -398,8 +400,17 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 3909516,
         "otherPartyNif": "508080142",
-        "otherPartyName": "Centro Hospitalar Universitário Lisboa Central, E. P. E.",
+        "otherPartyName": "Unidade Local de Saúde de São José, EPE",
         "object": "Prestação de Serviços de Assistência Técnica às Instalações  Electricas e instalações mecânicas do CHULC,  para 2018"
+      },
+      {
+        "id": 15566994,
+        "date": "2026-01-31",
+        "procedureType": "Contratação excluída II",
+        "valueEUR": 3895833.37,
+        "otherPartyNif": "506361616",
+        "otherPartyName": "Instituto Português de Oncologia de Lisboa FG, E.P.E.",
+        "object": "ASSISTÊNCIA TÉCNICA PARA MANUTENÇÃO PREVENTIVA A EQUIPAMENTOS"
       },
       {
         "id": 11684956,
@@ -407,7 +418,7 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 3625358.38,
         "otherPartyNif": "509822940",
-        "otherPartyName": "Unidade Local de Saúde de Viseu Dão-Lafões, E. P. E.",
+        "otherPartyName": "Unidade Local de Saúde de Viseu Dão-Lafões, EPE",
         "object": "Prestação de serviços de alimentação - Março a Dezembro"
       },
       {
@@ -425,8 +436,17 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 3522152.2,
         "otherPartyNif": "507618319",
-        "otherPartyName": "Unidade Local de Saúde de Lisboa Ocidental, EPE",
+        "otherPartyName": "Unidade Local de Saúde de Lisboa Ocidental, E. P. E.",
         "object": "Protocolo de Prestação de Serviços de Alimentação à Unidade Local de Saúde Lisboa Ocidental (ULSLO), para o período de março a dezembro de 2"
+      },
+      {
+        "id": 15806884,
+        "date": "2026-10-21",
+        "procedureType": "Contratação excluída II",
+        "valueEUR": 3450660.47,
+        "otherPartyNif": "506362299",
+        "otherPartyName": "Instituto Português de Oncologia do Porto Francisco Gentil, EPE",
+        "object": "CE 2759-26 - Prestação de Serviços de Lavandaria para o IPO-Porto, para o período compreendido entre outubro de 2026 e dezembro de 2028"
       },
       {
         "id": 15086867,
@@ -461,7 +481,7 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 2919694.8,
         "otherPartyNif": "507606787",
-        "otherPartyName": "Unidade Local de Saúde da Arrábida, E. P. E.",
+        "otherPartyName": "Unidade Local de Saúde da Arrábida, EPE",
         "object": "Serviços Alimentação e Dietética"
       },
       {
@@ -470,8 +490,17 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 2905548.22,
         "otherPartyNif": "508318262",
-        "otherPartyName": "Unidade Local de Saúde do Tâmega e Sousa, E. P. E.",
+        "otherPartyName": "Unidade Local de Saúde Tâmega e Sousa, E.P.E.",
         "object": "Protocolo de Prestação de Serviços de Fornecimento de Refeições para Unidade Local de Saúde Tâmega e Sousa (ULSTS)"
+      },
+      {
+        "id": 15925333,
+        "date": "2026-06-11",
+        "procedureType": "Contratação excluída II",
+        "valueEUR": 2897755.52,
+        "otherPartyNif": "508318262",
+        "otherPartyName": "Unidade Local de Saúde Tâmega e Sousa, E.P.E.",
+        "object": "PS Protocolo Higiene e Limpeza"
       },
       {
         "id": 12855558,
@@ -483,12 +512,21 @@
         "object": "Aquisição de Prestação de Serviços de Higiene e Limpeza às Unidades Hospitalares e Unidades de Cuidados de Saúde Primários da ULSO - Anos 20"
       },
       {
+        "id": 15821848,
+        "date": "2026-10-22",
+        "procedureType": "Contratação excluída II",
+        "valueEUR": 2633821.86,
+        "otherPartyNif": "516487493",
+        "otherPartyName": "Unidade Local de Saúde do Estuário do Tejo, EPE",
+        "object": "10/00014284/2026_Prestação de Serviços de Higiene e Limpeza no Hospital de Vila Franca de Xira, da Unidade Local de Saúde do Estuário do Tej"
+      },
+      {
         "id": 11240397,
         "date": "2025-01-02",
         "procedureType": "Contratação excluída II",
         "valueEUR": 2576330.28,
         "otherPartyNif": "514993871",
-        "otherPartyName": "Unidade Local de Saúde do Oeste, E. P. E.",
+        "otherPartyName": "Unidade Local de Saúde do Oeste, EPE",
         "object": "Aquisição de Serviços de Higiene e Limpeza às Unidades Hospitalares e Unidades de Cuidados de Saúde Primários da ULSO, EPE"
       },
       {
@@ -498,7 +536,7 @@
         "valueEUR": 2493671.28,
         "discountPct": 0.009,
         "otherPartyNif": "508331471",
-        "otherPartyName": "Centro Hospitalar Universitário do Porto, E. P. E.",
+        "otherPartyName": "Centro Hospitalar Universitário do Porto, EPE",
         "object": "Concurso Público nº 825/2022 - Contratação Serviços de Lavagem e Tratamento de Roupa Hospitalar no CHUPorto"
       },
       {
@@ -507,7 +545,7 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 2476857.1,
         "otherPartyNif": "517392259",
-        "otherPartyName": "Unidade Local de Saúde de Santo António, EPE",
+        "otherPartyName": "Unidade Local de Saúde de Santo António, E. P. E.",
         "object": "Prestação de serviços de Tratamento da Roupa e Gestão de Rouparia, para a ULS de Santo António, EPE"
       },
       {
@@ -516,7 +554,7 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 2416813.07,
         "otherPartyNif": "516487493",
-        "otherPartyName": "Unidade Local de Saúde do Estuário do Tejo, E.P.E.",
+        "otherPartyName": "Unidade Local de Saúde do Estuário do Tejo, EPE",
         "object": "77011225 - Prestação de Serviços de Higiene e Limpeza no Hospital de Vila Franca de Xira, da Unidade Local de Saúde do Estuário do Tejo, EPE"
       },
       {
@@ -525,7 +563,7 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 2185823.58,
         "otherPartyNif": "508142156",
-        "otherPartyName": "Unidade Local de Saúde de Gaia/Espinho, EPE",
+        "otherPartyName": "Unidade Local de Saúde de Gaia\\/Espinho, EPE",
         "object": "Aquisição de Serviços de Tratamento de Roupa – Ano 2026"
       },
       {
@@ -543,7 +581,7 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 2067086.51,
         "otherPartyNif": "506361616",
-        "otherPartyName": "Instituto Português de Oncologia de Lisboa Francisco Gentil, EPE",
+        "otherPartyName": "Instituto Português de Oncologia de Lisboa FG, E.P.E.",
         "object": "EX/614/2026 - Fornecimento Distribuição de Bens e Serviços de Alimentação de Doentes Acompanhantes e Colaboradores"
       },
       {
@@ -552,8 +590,26 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 1971015.49,
         "otherPartyNif": "508080827",
-        "otherPartyName": "Unidade Local de Saúde do Alto Ave, E. P. E.",
+        "otherPartyName": "Unidade Local de Saúde do Alto Ave, EPE",
         "object": "Alimentação aos utentes e funcionários - Abril a Dezembro 2025"
+      },
+      {
+        "id": 15392191,
+        "date": "2026-06-23",
+        "procedureType": "Contratação excluída II",
+        "valueEUR": 1928312.72,
+        "otherPartyNif": "508318262",
+        "otherPartyName": "Unidade Local de Saúde Tâmega e Sousa, E.P.E.",
+        "object": "Prestação de Serviços de Tratamento De Roupa Hospitalar, Gestão De Rouparia E Central de Fardamento para a Unidade Local do Tâmega e Sousa, "
+      },
+      {
+        "id": 15919059,
+        "date": "2026-06-23",
+        "procedureType": "Contratação excluída II",
+        "valueEUR": 1928312.72,
+        "otherPartyNif": "508318262",
+        "otherPartyName": "Unidade Local de Saúde Tâmega e Sousa, E.P.E.",
+        "object": "PS protocolo Tratamento Roupa"
       },
       {
         "id": 14626117,
@@ -570,7 +626,7 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 1836287.6,
         "otherPartyNif": "508481287",
-        "otherPartyName": "Unidade Local de Saúde de Santa Maria, EPE",
+        "otherPartyName": "Unidade Local de Saúde de Santa Maria, E. P. E.",
         "object": "Procedimento n.º 269X000298 “Prestação de serviços de assistência técnica às instalações e equipamentos, exploração das instalações elétrica"
       },
       {
@@ -579,7 +635,7 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 1767438.22,
         "otherPartyNif": "508786193",
-        "otherPartyName": "Unidade Local de Saúde do Alto Minho, E. P. E.",
+        "otherPartyName": "Unidade Local de Saúde do Alto Minho, EPE (ULSAM)",
         "object": "Protocolo de Locação e Tratamento de Roupa – 2025"
       },
       {
@@ -606,8 +662,17 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 1683228,
         "otherPartyNif": "507618319",
-        "otherPartyName": "Centro Hospitalar de Lisboa Ocidental, EPE (CHLO)",
+        "otherPartyName": "Unidade Local de Saúde de Lisboa Ocidental, E. P. E.",
         "object": "PRESTAÇAO DE SERVIÇOS DE MANUTENÇAO E CONSULTORIA PARA EQUIPAMENTOS MÉDICOS COM PEÇAS, NO CHLO, NO ANO 2015"
+      },
+      {
+        "id": 15428722,
+        "date": "2026-07-30",
+        "procedureType": "Contratação excluída II",
+        "valueEUR": 1657722.44,
+        "otherPartyNif": "508100496",
+        "otherPartyName": "Unidade Local de Saúde de Trás-os-Montes e Alto Douro, E. P. E.",
+        "object": "CE 1284-2026 Protocolo para prestação de serviços de higiene e limpeza para a ULSTMAD, EPE. (VP2500925)"
       },
       {
         "id": 2046257,
@@ -615,8 +680,26 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 1552768.1,
         "otherPartyNif": "506361608",
-        "otherPartyName": "Centro Hospitalar do Médio Tejo, E.P.E. (CHMT)",
+        "otherPartyName": "Unidade Local de Saúde do Médio Tejo, EPE",
         "object": "Aquisição de Serviços de Tratamento de Roupa"
+      },
+      {
+        "id": 15545348,
+        "date": "2026-08-20",
+        "procedureType": "Contratação excluída II",
+        "valueEUR": 1548716.42,
+        "otherPartyNif": "503035416",
+        "otherPartyName": "Unidade Local de Saude Amadora\\/Sintra, E.P.E.",
+        "object": "Serviços de Recolha e Tratamento de Resíduos"
+      },
+      {
+        "id": 15518978,
+        "date": "2026-08-20",
+        "procedureType": "Contratação excluída II",
+        "valueEUR": 1469720.24,
+        "otherPartyNif": "503035416",
+        "otherPartyName": "Unidade Local de Saude Amadora\\/Sintra, E.P.E.",
+        "object": "Prestação de Serviços de Tratamento de Roupa da Unidade Local de Saúde de Amadora/Sintra, E.P.E., para o ano de 2026"
       },
       {
         "id": 14369387,
@@ -624,7 +707,7 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 1453878.24,
         "otherPartyNif": "508786193",
-        "otherPartyName": "Unidade Local de Saúde do Alto Minho, EPE",
+        "otherPartyName": "Unidade Local de Saúde do Alto Minho, EPE (ULSAM)",
         "object": "Protocolo para Prestação de Serviços de Higiene e Limpeza – 2026-2028"
       },
       {
@@ -643,7 +726,7 @@
         "valueEUR": 1440390.28,
         "discountPct": 0.0066,
         "otherPartyNif": "510103448",
-        "otherPartyName": "Centro Hospitalar e Universitário de Coimbra, E. P. E.",
+        "otherPartyName": "CENTRO HOSPITALAR E UNIVERSITÁRIO DE COIMBRA, EPE",
         "object": "Contratação de Serviços de Gestão Integrada de Resíduos necessária ao Centro Hospitalar e Universitário de Coimbra, EPE"
       },
       {
@@ -653,7 +736,7 @@
         "valueEUR": 1366501.86,
         "valueAmendedEUR": 1366501.86,
         "otherPartyNif": "508481287",
-        "otherPartyName": "Unidade Local de Saúde de Santa Maria, EPE",
+        "otherPartyName": "Unidade Local de Saúde de Santa Maria, E. P. E.",
         "object": "Prestação de serviços de lavagem e tratamento de roupa hospitalar da Unidade Local de Saúde de Santa Maria, E.P.E, e para os serviços das Un"
       },
       {
@@ -671,7 +754,7 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 1352460,
         "otherPartyNif": "510123210",
-        "otherPartyName": "Unidade Local de Saúde da Região de Aveiro, E. P. E.",
+        "otherPartyName": "Unidade Local de Saúde da Região de Aveiro, EPE",
         "object": "Aquisição de Serviços de Recolha, Transporte, Lavagem, Tratamento e Distribuição de Roupa e Fardamento Hospitalar"
       },
       {
@@ -680,7 +763,7 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 1343415,
         "otherPartyNif": "510123210",
-        "otherPartyName": "Unidade Local de Saúde da Região de Aveiro, E. P. E.",
+        "otherPartyName": "Unidade Local de Saúde da Região de Aveiro, EPE",
         "object": "Aquisição de Serviços de Recolha, Transporte, Lavagem, Tratamento e Distribuição de Roupa e Fardamento Hospitalar"
       },
       {
@@ -707,7 +790,7 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 1292390.74,
         "otherPartyNif": "507618319",
-        "otherPartyName": "Unidade Local de Saúde de Lisboa Ocidental, EPE",
+        "otherPartyName": "Unidade Local de Saúde de Lisboa Ocidental, E. P. E.",
         "object": "Prestação de Serviços de Tratamento de Resíduos Hospitalares da Unidade Local de Saúde Lisboa Ocidental (ULSLO), para o período de abril a d"
       },
       {
@@ -716,8 +799,17 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 1291125.33,
         "otherPartyNif": "508331471",
-        "otherPartyName": "Centro Hospitalar do Porto, E.P.E. (CHP)",
+        "otherPartyName": "Centro Hospitalar Universitário do Porto, EPE",
         "object": "SERVIÇOS TRATAMENTO ROUPA E FARDAMENTO HOSPITALAR  E GESTÃO DA ROUPARIA"
+      },
+      {
+        "id": 15466601,
+        "date": "2026-07-27",
+        "procedureType": "Contratação excluída II",
+        "valueEUR": 1289487.79,
+        "otherPartyNif": "507606787",
+        "otherPartyName": "Unidade Local de Saúde da Arrábida, EPE",
+        "object": "Serviços Lavagem e Tratamento de Roupa"
       },
       {
         "id": 11294139,
@@ -725,7 +817,7 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 1281789.05,
         "otherPartyNif": "507606787",
-        "otherPartyName": "Unidade Local de Saúde da Arrábida, E. P. E.",
+        "otherPartyName": "Unidade Local de Saúde da Arrábida, EPE",
         "object": "Serviços Lavagem e Tratamento Roupa"
       },
       {
@@ -734,8 +826,17 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 1263944.29,
         "otherPartyNif": "501356126",
-        "otherPartyName": "Instituto Nacional de Emergência Médica, I. P.",
+        "otherPartyName": "Instituto Nacional de Emergência Médica, IP",
         "object": "Prestação de serviço de Higiene e Limpeza, para as Instalações do INEM.IP., para 30 meses de 2025 a 2027"
+      },
+      {
+        "id": 15825995,
+        "date": "2026-10-22",
+        "procedureType": "Contratação excluída II",
+        "valueEUR": 1256993,
+        "otherPartyNif": "516487493",
+        "otherPartyName": "Unidade Local de Saúde do Estuário do Tejo, EPE",
+        "object": "10/00014349/2026_Prestação de Serviços de Assistência Técnica aos Equipamentos e Sistemas Médicos do Hospital de Vila Franca de Xira e Prest"
       },
       {
         "id": 3742647,
@@ -748,13 +849,22 @@
         "object": "Ano 2017_prestação de serviços de tratamento de roupa dos Centros de Infância (Creches, CAIS, Jardins de Infância, Lares de Crianças e Joven"
       },
       {
+        "id": 15522948,
+        "date": "2026-08-18",
+        "procedureType": "Contratação excluída II",
+        "valueEUR": 1220875.92,
+        "otherPartyNif": "506361390",
+        "otherPartyName": "Unidade Local de Saúde de Matosinhos, EPE",
+        "object": "PRESTAÇÃO DE SERVIÇOS DE ALIMENTAÇÃO À ULSM"
+      },
+      {
         "id": 11289013,
         "date": "2025-03-03",
         "procedureType": "Contratação excluída II",
         "valueEUR": 1185176.15,
         "valueAmendedEUR": 1185176.15,
         "otherPartyNif": "503035416",
-        "otherPartyName": "Unidade Local de Saúde de Amadora/Sintra, E. P. E.",
+        "otherPartyName": "Unidade Local de Saude Amadora\\/Sintra, E.P.E.",
         "object": "Serviços de Recolha e Tratamento de Resíduos Hospitalares"
       },
       {
@@ -764,7 +874,7 @@
         "valueEUR": 1181903.84,
         "valueAmendedEUR": 1181903.84,
         "otherPartyNif": "503035416",
-        "otherPartyName": "Unidade Local de Saúde de Amadora/Sintra, E. P. E.",
+        "otherPartyName": "Unidade Local de Saude Amadora\\/Sintra, E.P.E.",
         "object": "Serviços de Tratamento de Roupa"
       },
       {
@@ -773,7 +883,7 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 1179984.78,
         "otherPartyNif": "506361659",
-        "otherPartyName": "Unidade Local de Saúde da Cova da Beira, E. P. E.",
+        "otherPartyName": "Unidade Local de Saúde da Cova da Beira, EPE",
         "object": "Fornecimento de refeições de abril a dezembro de 2025"
       },
       {
@@ -782,8 +892,17 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 1176616.16,
         "otherPartyNif": "509932584",
-        "otherPartyName": "Unidade Local de Saúde do Nordeste, E. P. E.",
+        "otherPartyName": "Unidade Local de Saúde do Nordeste, EPE",
         "object": "72250005 - Aquisição de serviços de fornecimento de refeições confecionas"
+      },
+      {
+        "id": 15494153,
+        "date": "2026-08-12",
+        "procedureType": "Contratação excluída II",
+        "valueEUR": 1155281.18,
+        "otherPartyNif": "508318262",
+        "otherPartyName": "Unidade Local de Saúde Tâmega e Sousa, E.P.E.",
+        "object": "08/CE.26.0835 PS Protocolo Tratamento Roupa Rastreabilidade"
       },
       {
         "id": 14699758,
@@ -800,7 +919,7 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 1132687.56,
         "otherPartyNif": "510103448",
-        "otherPartyName": "Unidade Local de Saúde de Coimbra, E. P. E.",
+        "otherPartyName": "CENTRO HOSPITALAR E UNIVERSITÁRIO DE COIMBRA, EPE",
         "object": "Assistência técnica às redes e sistemas eletromecânicos - Ano 2025"
       },
       {
@@ -809,7 +928,7 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 1131247.72,
         "otherPartyNif": "506361608",
-        "otherPartyName": "Unidade Local de Saúde do Médio Tejo, E. P. E.",
+        "otherPartyName": "Unidade Local de Saúde do Médio Tejo, EPE",
         "object": "Aquisição de Serviço de Lavagem, Tratamento e Locação de Roupa nas Unidades Hospitalares e CSP da ULSMT"
       },
       {
@@ -818,7 +937,7 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 1116928.77,
         "otherPartyNif": "510445152",
-        "otherPartyName": "Unidade Local de Saúde do Litoral Alentejano, EPE",
+        "otherPartyName": "Unidade Local de Saúde do Litoral Alentejano EPE",
         "object": "Prestação de Serviços de Fornecimento de Refeições Confecionadas para Alimentação de Utentes, Acompanhantes e Colaboradores da Unidade Local"
       },
       {
@@ -827,7 +946,7 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 1100146,
         "otherPartyNif": "508786193",
-        "otherPartyName": "Unidade Local de Saúde do Alto Minho, EPE",
+        "otherPartyName": "Unidade Local de Saúde do Alto Minho, EPE (ULSAM)",
         "object": "Prestação de Serviços de Assistência Técnica de Primeira Intervenção (preventiva/corretiva ligeira) às Instalações e Equipamentos da ULSAM, "
       },
       {
@@ -846,7 +965,7 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 1063737.87,
         "otherPartyNif": "510445152",
-        "otherPartyName": "Unidade Local de Saúde do Litoral Alentejano, E. P. E.",
+        "otherPartyName": "Unidade Local de Saúde do Litoral Alentejano EPE",
         "object": "Prestação Serviços de fornecimento de Refeições Confecionadas para alimentação de utentes,  acompanhantes e colaboradores da Unidade Local d"
       },
       {
@@ -855,7 +974,7 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 1043463.49,
         "otherPartyNif": "506361470",
-        "otherPartyName": "Unidade Local de Saúde de Almada-Seixal, E. P. E.",
+        "otherPartyName": "Unidade Local de Saúde de Almada-Seixal, EPE",
         "object": "Prestação de Serviços de Reprocessamento de Dispositivos Médicos de Uso Múltiplo"
       },
       {
@@ -864,7 +983,7 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 1028710.5,
         "otherPartyNif": "509822940",
-        "otherPartyName": "Unidade Local de Saúde de Viseu Dão-Lafões, E. P. E.",
+        "otherPartyName": "Unidade Local de Saúde de Viseu Dão-Lafões, EPE",
         "object": "Cessão da Exploração da Lavandaria instalada no Hospital São Teotónio - Mar a Dez"
       },
       {
@@ -873,7 +992,7 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 1027637.27,
         "otherPartyNif": "507618319",
-        "otherPartyName": "Unidade Local de Saúde de Lisboa Ocidental, EPE",
+        "otherPartyName": "Unidade Local de Saúde de Lisboa Ocidental, E. P. E.",
         "object": "Serviços de Lavagem e Tratamento de Roupa da Unidade Local de Saúde Lisboa Ocidental, E.P.E., para o período de abril a dezembro de 2026"
       },
       {
@@ -882,7 +1001,7 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 992417.4,
         "otherPartyNif": "506362299",
-        "otherPartyName": "IPO Porto FG, EPE",
+        "otherPartyName": "Instituto Português de Oncologia do Porto Francisco Gentil, EPE",
         "object": "Prestação de Serviços de Lavandaria com Lavagem e Tratamento de Roupa"
       },
       {
@@ -895,12 +1014,21 @@
         "object": "Aquisição de Serviços de tratament de roupa, de 01 de abril a 31 de dezembro"
       },
       {
+        "id": 15461502,
+        "date": "2026-07-28",
+        "procedureType": "Contratação excluída II",
+        "valueEUR": 960264.86,
+        "otherPartyNif": "507606787",
+        "otherPartyName": "Unidade Local de Saúde da Arrábida, EPE",
+        "object": "Fornecimento de Serviços de Gestão Integrada de Tratamento de Resíduos, ano 2026"
+      },
+      {
         "id": 11294847,
         "date": "2025-02-24",
         "procedureType": "Contratação excluída II",
         "valueEUR": 934921.72,
         "otherPartyNif": "514993871",
-        "otherPartyName": "Unidade Local de Saúde do Oeste, E. P. E.",
+        "otherPartyName": "Unidade Local de Saúde do Oeste, EPE",
         "object": "Prestação de Serviço de Lavagem, Tratamento e Fornecimento de Roupa em Regime de Locação à Unidade Local de Saúde do Oeste, EPE"
       },
       {
@@ -909,7 +1037,7 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 934823.04,
         "otherPartyNif": "516487493",
-        "otherPartyName": "Unidade Local de Saúde do Estuário do Tejo, E.P.E.",
+        "otherPartyName": "Unidade Local de Saúde do Estuário do Tejo, EPE",
         "object": "Prestação de Serviços de Alimentação da Unidade Hospitalar de Vila Franca de Xira, da Unidade Local de Saúde do Estuário do Tejo, EPE"
       },
       {
@@ -927,7 +1055,7 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 925110.24,
         "otherPartyNif": "516487493",
-        "otherPartyName": "Unidade Local de Saúde do Estuário do Tejo, E.P.E.",
+        "otherPartyName": "Unidade Local de Saúde do Estuário do Tejo, EPE",
         "object": "10/00070628/2025_Prestação de Serviços de Assistência Técnica aos Equipamentos e Sistemas Médicos do Hospital de Vila Franca de Xira da Unid"
       },
       {
@@ -936,7 +1064,7 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 918000,
         "otherPartyNif": "501356126",
-        "otherPartyName": "Instituto Nacional de Emergência Médica, I. P.",
+        "otherPartyName": "Instituto Nacional de Emergência Médica, IP",
         "object": "Prestação de Serviço de Gestão Integrada para Assistência Técnica e Manutenção a Redes, instalações, Equipamentos Elétricos, Sistemas AVAC e"
       },
       {
@@ -945,7 +1073,7 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 905084.19,
         "otherPartyNif": "507618319",
-        "otherPartyName": "Unidade Local de Saúde de Lisboa Ocidental, EPE",
+        "otherPartyName": "Unidade Local de Saúde de Lisboa Ocidental, E. P. E.",
         "object": "Protocolo de Prestação de Serviços de Reprocessamento de Dispositivos Médicos da Unidade Local de Saúde de Lisboa Ocidental, E.P.E., na Cent"
       },
       {
@@ -955,7 +1083,7 @@
         "valueEUR": 903727.5,
         "discountPct": 0.0001,
         "otherPartyNif": "506361616",
-        "otherPartyName": "Instituto Português de Oncologia de Lisboa Francisco Gentil, E. P. E.",
+        "otherPartyName": "Instituto Português de Oncologia de Lisboa FG, E.P.E.",
         "object": "AD22-2018PRESTAÇÃO DE SERVIÇOS DE GESTÃO INTERNA DE TODOS OS RESIDUOS, SUA RECOLHA TRANSPORTE DEPOSIÇÃO, TRATAMENTOE ENCAMINHAMENTO PARA DES"
       },
       {
@@ -973,7 +1101,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 887990.64,
         "otherPartyNif": "510745997",
-        "otherPartyName": "Centro Hospitalar do Algarve, E. P. E.",
+        "otherPartyName": "Unidade Local de Saúde do Algarve, E.P.E",
         "object": "Prestação de Serviços de Alimentação - Unidade de Faro - 1.º Semestre de 2014"
       },
       {
@@ -986,6 +1114,15 @@
         "object": "10/00007203/2026_Prestação de Serviços de Alimentação da Unidade Hospitalar de Vila Franca de Xira, da Unidade Local de Saúde do Estuário do"
       },
       {
+        "id": 15517722,
+        "date": "2026-07-29",
+        "procedureType": "Contratação excluída II",
+        "valueEUR": 885184.51,
+        "otherPartyNif": "516487493",
+        "otherPartyName": "Unidade Local de Saúde do Estuário do Tejo, EPE",
+        "object": "10/00007240/2026_Prestação de Serviços de Alimentação da Unidade Hospitalar de Vila Franca de Xira, da Unidade Local de Saúde do Estuário do"
+      },
+      {
         "id": 15353954,
         "date": "2026-06-30",
         "procedureType": "Contratação excluída II",
@@ -995,12 +1132,21 @@
         "object": "Prestação Serviços de Assistência Técnica às Instalações e Equipamentos de Electromecânica da ULS São José, E.P.E.-julho e Agosto de 2026"
       },
       {
+        "id": 15567125,
+        "date": "2026-08-28",
+        "procedureType": "Contratação excluída II",
+        "valueEUR": 881156,
+        "otherPartyNif": "508080142",
+        "otherPartyName": "Unidade Local de Saúde de São José, EPE",
+        "object": "Prestação de Serviços de Assistência Técnica às Instalações e Equipamentos de Electromecânica da ULS São José, para os meses de Setembro e O"
+      },
+      {
         "id": 11258319,
         "date": "2025-03-03",
         "procedureType": "Contratação excluída II",
         "valueEUR": 874196.88,
         "otherPartyNif": "510103448",
-        "otherPartyName": "Unidade Local de Saúde de Coimbra, E. P. E.",
+        "otherPartyName": "CENTRO HOSPITALAR E UNIVERSITÁRIO DE COIMBRA, EPE",
         "object": "Assistências técnicas às redes elétricas e sistemas adstritos - Ano 2025"
       },
       {
@@ -1009,7 +1155,7 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 871949.4,
         "otherPartyNif": "508080142",
-        "otherPartyName": "Unidade Local de Saúde de São José, E. P. E.",
+        "otherPartyName": "Unidade Local de Saúde de São José, EPE",
         "object": "60007224 - Aquisição de serviços de Gestão Integrada de Resíduos Hospitalares da Unidade Local de Saúde S. José, E.P.E., durante o período d"
       },
       {
@@ -1018,154 +1164,8 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 871026,
         "otherPartyNif": "508080142",
-        "otherPartyName": "Centro Hospitalar de Lisboa Central, E. P. E.",
+        "otherPartyName": "Unidade Local de Saúde de São José, EPE",
         "object": "Prestações de Serviços de Assistência e Manutenção Técnica ás Instalações e Equipamentos representados pela ELETROMEDIC"
-      },
-      {
-        "id": 9389499,
-        "date": "2018-04-18",
-        "procedureType": "Ajuste Direto Regime Geral",
-        "valueEUR": 871026,
-        "otherPartyNif": "508080142",
-        "otherPartyName": "Centro Hospitalar Universitário Lisboa Central, E. P. E.",
-        "object": "Prestação de Serviços de Assistência Técnica a Instalações e Equipamentos de electromedicina do CHULC,  para 2018"
-      },
-      {
-        "id": 14092590,
-        "date": "2026-01-08",
-        "procedureType": "Contratação excluída II",
-        "valueEUR": 868012.53,
-        "otherPartyNif": "508754275",
-        "otherPartyName": "Unidade Local de Saúde do Baixo Alentejo, EPE",
-        "object": "Prestação do Serviço de Recolha, Tratamento, Entrega, Locação de Roupa Hospitalar e Gestão de Rouparia à Unidade Local de Saúde do Baixo Ale"
-      },
-      {
-        "id": 13795219,
-        "date": "2026-02-24",
-        "procedureType": "Contratação excluída II",
-        "valueEUR": 856734.37,
-        "otherPartyNif": "506361470",
-        "otherPartyName": "Unidade Local de Saúde de Almada-Seixal, EPE",
-        "object": "Aquisição de Serviços de Lavagem e Tratamento de Roupa para a Unidade Local de Saúde de Almada-Seixal, EPE, por um período estimado de 10 (d"
-      },
-      {
-        "id": 11463755,
-        "date": "2025-04-21",
-        "procedureType": "Contratação excluída II",
-        "valueEUR": 853724.12,
-        "otherPartyNif": "508085888",
-        "otherPartyName": "Unidade Local de Saúde do Alentejo Central, E. P. E.",
-        "object": "Aquisição de Prestação de Serviços de Lavandaria"
-      },
-      {
-        "id": 11733508,
-        "date": "2025-06-03",
-        "procedureType": "Contratação excluída II",
-        "valueEUR": 840661.2,
-        "otherPartyNif": "508094461",
-        "otherPartyName": "Unidade Local de Saúde do Alto Alentejo, E. P. E.",
-        "object": "Prestação de Serviços de Lavagem, Tratamento e Fornecimento de Roupa em Regime de Aluguer- Ano 2025"
-      },
-      {
-        "id": 11204110,
-        "date": "2025-02-03",
-        "procedureType": "Contratação excluída II",
-        "valueEUR": 840399.35,
-        "otherPartyNif": "506361462",
-        "otherPartyName": "Hospital Distrital de Santarém, E. P. E.",
-        "object": "Protocolo N.º DCS/0767/02/2025\nPrestação de Serviços de Lavagem, Tratamento e Locação de Roupa Hospitalar da Unidade Local de Saúde da Lezír"
-      },
-      {
-        "id": 11322919,
-        "date": "2025-03-21",
-        "procedureType": "Contratação excluída II",
-        "valueEUR": 822451.57,
-        "otherPartyNif": "506361470",
-        "otherPartyName": "Unidade Local de Saúde de Almada-Seixal, E. P. E.",
-        "object": "Aquisição de Serviços de Lavagem e Tratamento de roupa para a Unidade Local de Saúde de Almada-Seixal, E.P.E., para o ano de 2025"
-      },
-      {
-        "id": 1751774,
-        "date": "2014-01-16",
-        "procedureType": "Ajuste Direto Regime Geral",
-        "valueEUR": 820325.22,
-        "otherPartyNif": "503767336",
-        "otherPartyName": "Centro de Medicina de Reabilitação da Região Centro - Rovisco Pais",
-        "object": "Prestação de serviços de alimentação"
-      },
-      {
-        "id": 4541595,
-        "date": "2018-06-05",
-        "procedureType": "Concurso público",
-        "valueEUR": 807578,
-        "discountPct": 0.525,
-        "otherPartyNif": "510103448",
-        "otherPartyName": "Centro Hospitalar e Universitário de Coimbra, E.P.",
-        "object": "Contrato de aquisição de serviços para assegurar a Gestão Integrada de Resíduos Necessária ao CHUC, EPE"
-      },
-      {
-        "id": 11654025,
-        "date": "2025-02-13",
-        "procedureType": "Contratação excluída II",
-        "valueEUR": 791475,
-        "otherPartyNif": "516487493",
-        "otherPartyName": "Unidade Local de Saúde do Estuário do Tejo, E. P. E.",
-        "object": "Prestação de Serviços de Lavagem e Tratamento de Roupa na Unidade Local de Saúde do Estuário do Tejo, E.P.E."
-      },
-      {
-        "id": 11688455,
-        "date": "2025-07-22",
-        "procedureType": "Contratação excluída II",
-        "valueEUR": 786691.81,
-        "otherPartyNif": "506361470",
-        "otherPartyName": "Unidade Local de Saúde de Almada-Seixal, E. P. E.",
-        "object": "PRESTAÇÃO DE SERVIÇOS DE TRATAMENTO DE RESIDUOS P/ HGO E POLOS HOSPITALARES 2024 - PRESTAÇÃO DE SERVIÇOS DE TRATAMENTO DE RESIDUOS P/ HGO E "
-      },
-      {
-        "id": 15059909,
-        "date": "2026-05-05",
-        "procedureType": "Contratação excluída II",
-        "valueEUR": 785984.26,
-        "otherPartyNif": "506361462",
-        "otherPartyName": "Unidade Local de Saúde da Lezíria, EPE",
-        "object": "Protocolo N.º DCS/0767/01/2026\nPrestação de Serviços de Lavagem, Tratamento e Locação de Roupa Hospitalar\nda Unidade Local de Saúde da Lezír"
-      },
-      {
-        "id": 2836976,
-        "date": "2016-01-04",
-        "procedureType": "Ajuste Direto Regime Geral",
-        "valueEUR": 751182.92,
-        "otherPartyNif": "508080142",
-        "otherPartyName": "Centro Hospitalar de Lisboa Central, E. P. E.",
-        "object": "PRESTAÇÃO DE SERVIÇOS DE GESTÃO DE RESÍDUOS SÓLIDOS E LÍQUIDOS HOSPITALARES DO CHLC, EPE - DURANTE O PERÍODO DE JANEIRO A JUNHO, RENOVÁVEL M"
-      },
-      {
-        "id": 15259474,
-        "date": "2026-07-09",
-        "procedureType": "Contratação excluída II",
-        "valueEUR": 749991.6,
-        "otherPartyNif": "517392259",
-        "otherPartyName": "Unidade Local de Saúde de Santo António, EPE",
-        "object": "Contratação Excluída n.º 53/2026 - prestação de serviços de Assistência Técnica por equipas destacadas"
-      },
-      {
-        "id": 11655739,
-        "date": "2025-06-24",
-        "procedureType": "Contratação excluída II",
-        "valueEUR": 749500,
-        "otherPartyNif": "516487493",
-        "otherPartyName": "Unidade Local de Saúde do Estuário do Tejo, E.P.E.",
-        "object": "10/00006805/2025_Prestação de Serviços de Alimentação da Unidade Hospitalar de Vila Franca de Xira, da Unidade Local de Saúde do Estuário do"
-      },
-      {
-        "id": 9737892,
-        "date": "2023-01-24",
-        "procedureType": "Concurso público",
-        "valueEUR": 747613.86,
-        "discountPct": 0,
-        "otherPartyNif": "508754275",
-        "otherPartyName": "Unidade Local de Saúde do Baixo Alentejo, E. P. E.",
-        "object": "PRESTAÇÃO DE SERVIÇOS DE TRATAMENTO E LOCAÇÃO DE ROUPA E FARDAMENTO HOSPITALAR"
       }
     ],
     "buyerTop": [
@@ -1187,6 +1187,16 @@
         "otherPartyNif": "508653479",
         "otherPartyName": "SOMOS AMBIENTE, A.C.E.",
         "object": "AQUISIÇÃO DE SERVIÇOS DE TRATAMENTO E DESTINO FINAL DE RESÍDUOS HOSPITALARESGRUPO III, GRUPO IV E RESÍDUOS HOSPITALARES ESPECIAIS PERIGOSOS"
+      },
+      {
+        "id": 15887993,
+        "date": "2026-11-02",
+        "procedureType": "Concurso público",
+        "valueEUR": 7449316.99,
+        "discountPct": 0.0688,
+        "otherPartyNif": "500326517",
+        "otherPartyName": "Cândido José Rodrigues,S.A.",
+        "object": "Execução de Empreitada para Construção de Silo de Estacionamento Vertical para Veículos Ligeiros"
       },
       {
         "id": 11245330,
@@ -1225,6 +1235,15 @@
         "object": "Fornecimento de Gás Natural"
       },
       {
+        "id": 15611526,
+        "date": "2026-09-14",
+        "procedureType": "Ao abrigo de acordo-quadro (art.º 258.º)",
+        "valueEUR": 4986386.96,
+        "otherPartyNif": "518254828",
+        "otherPartyName": "Somos Ambiente - Tratamento e Valorização de Resíduos Perigosos, Lda.",
+        "object": "Aquisição de serviços de tratamento e destino final de Resíduos Hospitalares GR III, GR IV, Líquidos Biológicos, Líquidos Perigosos e restan"
+      },
+      {
         "id": 9856681,
         "date": "2023-02-27",
         "procedureType": "Ajuste Direto Regime Geral",
@@ -1241,6 +1260,16 @@
         "otherPartyNif": "502897279",
         "otherPartyName": "Recheio Masterchef, Lda",
         "object": "PR2024/7652- Aquisição refeições e alimentos confecionados 180 dias"
+      },
+      {
+        "id": 15517277,
+        "date": "2026-08-20",
+        "procedureType": "Concurso público",
+        "valueEUR": 4764646.8,
+        "discountPct": 0.0392,
+        "otherPartyNif": "501759441",
+        "otherPartyName": "Meilex, Lda",
+        "object": "Aquisição de Roupa Hospitalar e Serviços de Costura"
       },
       {
         "id": 5436863,
@@ -1265,8 +1294,8 @@
         "date": "2024-05-07",
         "procedureType": "Ao abrigo de acordo-quadro (art.º 258.º)",
         "valueEUR": 4231726.01,
-        "otherPartyNif": "505488400",
-        "otherPartyName": "Neovalor - Serviços Em Ambiente e Saúde, S.A.",
+        "otherPartyNif": "506111148",
+        "otherPartyName": "KNOWER PROJECTS, S.A.",
         "object": "Prestação de serviços de apoio operacional no âmbito da prestação de Serviços de Higiene e Limpeza ao Serviço de Utilização Comum dos Hospit"
       },
       {
@@ -1274,6 +1303,8 @@
         "date": "2023-03-01",
         "procedureType": "Concurso público",
         "valueEUR": 4196983.5,
+        "otherPartyNif": "500697370",
+        "otherPartyName": "PETROGAL, S.A.",
         "object": "Aquisição de Gás Natural - 2023"
       },
       {
@@ -1545,6 +1576,15 @@
         "object": "ADAQ PR2024/5939 - Apoio Oper Nutriç ULSArábida"
       },
       {
+        "id": 15472340,
+        "date": "2026-07-30",
+        "procedureType": "Concurso limitado por prévia qualificação",
+        "valueEUR": 2495351.7,
+        "otherPartyNif": "502897279",
+        "otherPartyName": "Recheio Masterchef, Lda",
+        "object": "PR2026/2624 - Ref Alimt Confc e Liofz ago_dez"
+      },
+      {
         "id": 12485724,
         "date": "2025-12-19",
         "procedureType": "Concurso público",
@@ -1580,49 +1620,13 @@
         "object": "Apoio operacional à prestação de serviços de lavagem e tratamento de roupa hospitalar ao Serviço de Utilização Comum dos Hospitais – SUCH"
       },
       {
-        "id": 11255966,
-        "date": "2025-02-28",
+        "id": 15454480,
+        "date": "2026-08-04",
         "procedureType": "Ao abrigo de acordo-quadro (art.º 258.º)",
-        "valueEUR": 2130038.64,
-        "otherPartyNif": "506111148",
-        "otherPartyName": "KNOWER PROJECTS, S.A.",
-        "object": "Prestação de serviços de apoio operacional no âmbito da prestação de Serviços de Higiene e Limpeza ao Serviço de Utilização Comum dos Hospit"
-      },
-      {
-        "id": 9329449,
-        "date": "2022-06-27",
-        "procedureType": "Ao abrigo de acordo-quadro (art.º 258.º)",
-        "valueEUR": 2124356.58,
-        "otherPartyNif": "507818547",
-        "otherPartyName": "Christeyns Portugal, S.A.",
-        "object": "Fornecimento, instalação e manutenção de diversas centrais doseadoras, respetivos detergentes e aditivos para o âmbito da roupa hospitalar e"
-      },
-      {
-        "id": 11481020,
-        "date": "2025-06-04",
-        "procedureType": "Ao abrigo de acordo-quadro (art.º 258.º)",
-        "valueEUR": 2048383.96,
-        "valueAmendedEUR": 3048383.96,
-        "otherPartyNif": "508653479",
-        "otherPartyName": "Somos Ambiente, A.C.E.",
-        "object": "AQUISIÇÃO DE SERVIÇOS DE TRATAMENTO E DESTINO FINAL DE RESÍDUOS HOSPITALARESGRUPO III, GRUPO IV E RESÍDUOS HOSPITALARES ESPECIAIS PERIGOSOS"
-      },
-      {
-        "id": 9203435,
-        "date": "2022-04-20",
-        "procedureType": "Ajuste Direto Regime Geral",
-        "valueEUR": 2041354.89,
-        "object": "Aquisição de Gás Natural para 4 meses"
-      },
-      {
-        "id": 13200206,
-        "date": "2025-04-23",
-        "procedureType": "Ao abrigo de acordo-quadro (art.º 259.º)",
-        "valueEUR": 1972619.65,
-        "valueAmendedEUR": 2071250.63,
-        "otherPartyNif": "500142858",
-        "otherPartyName": "ITAU, SA",
-        "object": "PR2025-2853 - Júlio de Matos 2025"
+        "valueEUR": 2157752.2,
+        "otherPartyNif": "516094254",
+        "otherPartyName": "ASPB-Associação de Serviços Partilhados das Beiras",
+        "object": "Apoio operacional à prestação de serviços de lavagem e tratamento de roupa hospitalar ao Serviço de Utilização Comum dos Hospitais – SUCH"
       }
     ],
     "competitorTop": [
@@ -1633,7 +1637,7 @@
         "valueEUR": 8434662.1,
         "discountPct": -26.7822,
         "otherPartyNif": "508080142",
-        "otherPartyName": "Centro Hospitalar Universitário Lisboa Central, E. P. E.",
+        "otherPartyName": "Unidade Local de Saúde de São José, EPE",
         "object": "Prestação de Serviços de Fornecimento de Alimentação a Doentes e Pessoal do Centro Hospitalar Universitário de Lisboa Central, EPE, Pólos HS"
       },
       {
@@ -1643,7 +1647,7 @@
         "valueEUR": 8284497.6,
         "discountPct": 0.1727,
         "otherPartyNif": "508481287",
-        "otherPartyName": "Centro Hospitalar Universitário de Lisboa Norte, E. P. E.",
+        "otherPartyName": "Unidade Local de Saúde de Santa Maria, E. P. E.",
         "object": "CP n.º 219A000005 - Prestação de serviços de fornecimento de alimentação a doentes e colaboradores do Centro Hospitalar Universitário de Lis"
       },
       {
@@ -1653,7 +1657,7 @@
         "valueEUR": 7446629.87,
         "discountPct": 0,
         "otherPartyNif": "508786193",
-        "otherPartyName": "Unidade Local de Saúde do Alto Minho, E. P. E.",
+        "otherPartyName": "Unidade Local de Saúde do Alto Minho, EPE (ULSAM)",
         "object": "Serviços de Confeção, Fornecimento e Distribuição de Alimentação na ULSAM"
       },
       {
@@ -1664,7 +1668,7 @@
         "valueAmendedEUR": 8090398.21,
         "discountPct": 0.0048,
         "otherPartyNif": "506361470",
-        "otherPartyName": "Hospital Garcia de Orta, E.P.E.",
+        "otherPartyName": "Unidade Local de Saúde de Almada-Seixal, EPE",
         "object": "AQUISIÇÃO DE REFEIÇÕES CONFECIONADAS E PRESTAÇÃO DE SERVIÇOS ASSOCIADOS PARA O HOSPITAL GARCIA DE ORTA E.P.E"
       },
       {
@@ -1675,7 +1679,7 @@
         "valueAmendedEUR": 7694603.14,
         "discountPct": 0.0678,
         "otherPartyNif": "506361470",
-        "otherPartyName": "Hospital Garcia de Orta, E.P.E.",
+        "otherPartyName": "Unidade Local de Saúde de Almada-Seixal, EPE",
         "object": "Aquisição de serviços de manutenção geral para o Hospital Garcia de Orta, E.P.E., pelo período de 5 (cinco) anos"
       },
       {
@@ -1685,7 +1689,7 @@
         "valueEUR": 6558819.9,
         "discountPct": 0.0077,
         "otherPartyNif": "508100496",
-        "otherPartyName": "Centro Hospitalar de Trás-os-Montes e Alto Douro, E. P. E.",
+        "otherPartyName": "Unidade Local de Saúde de Trás-os-Montes e Alto Douro, E. P. E.",
         "object": "Fornecimento de alimentação a utentes e colaboradores do CHTMAD"
       },
       {
@@ -1696,7 +1700,7 @@
         "valueAmendedEUR": 6189201.4,
         "discountPct": 0.169,
         "otherPartyNif": "510103448",
-        "otherPartyName": "Centro Hospitalar e Universitário de Coimbra, E. P. E.",
+        "otherPartyName": "CENTRO HOSPITALAR E UNIVERSITÁRIO DE COIMBRA, EPE",
         "object": "Aquisição de serviços para assegurar a Gestão Integrada de Resíduos do CHUC, EPE"
       },
       {
@@ -1706,7 +1710,7 @@
         "valueEUR": 5757010.95,
         "discountPct": 0.0004,
         "otherPartyNif": "509822932",
-        "otherPartyName": "Centro Hospitalar de Leiria, E. P. E.",
+        "otherPartyName": "Unidade Local de Saúde da Região de Leiria, EPE",
         "object": "A0/853/2022 Fornecimento de alimentação em sistema diferido"
       },
       {
@@ -1716,7 +1720,7 @@
         "valueEUR": 5391540,
         "discountPct": 0.0001,
         "otherPartyNif": "508080142",
-        "otherPartyName": "Centro Hospitalar Universitário de Lisboa Central, E.P.E. (CHULC)",
+        "otherPartyName": "Unidade Local de Saúde de São José, EPE",
         "object": "Aquisição Prestação de Serviços de Assistência Técnica às Instalações e Equipamentos de Electromedicina do Centro Hospitalar Universitário d"
       },
       {
@@ -1727,7 +1731,7 @@
         "valueAmendedEUR": 5470617.16,
         "discountPct": 0.0006,
         "otherPartyNif": "503035416",
-        "otherPartyName": "Hospital Prof. Doutor Fernando Fonseca E.P.E.",
+        "otherPartyName": "Unidade Local de Saude Amadora\\/Sintra, E.P.E.",
         "object": "Serviços de fornecimento de alimentação a doentes e colaboradores do Hospital Professor Doutor Fernando Fonseca, EPE"
       },
       {
@@ -1737,7 +1741,7 @@
         "valueEUR": 5163457.44,
         "discountPct": 0.5036,
         "otherPartyNif": "510103448",
-        "otherPartyName": "Centro Hospitalar e Universitário de Coimbra, E. P. E.",
+        "otherPartyName": "CENTRO HOSPITALAR E UNIVERSITÁRIO DE COIMBRA, EPE",
         "object": "Prestação de serviços de higiene e limpeza de superfícies para o CHUC, EPE"
       },
       {
@@ -1747,7 +1751,7 @@
         "valueEUR": 4722647.25,
         "discountPct": 0.083,
         "otherPartyNif": "508754275",
-        "otherPartyName": "Unidade Local de Saúde do Baixo Alentejo, E. P. E.",
+        "otherPartyName": "Unidade Local de Saúde do Baixo Alentejo, E.P.E.",
         "object": "PRESTAÇÃO DE SERVIÇOS DE ALIMENTAÇÃO"
       },
       {
@@ -1758,7 +1762,7 @@
         "valueAmendedEUR": 1379822.25,
         "discountPct": 0,
         "otherPartyNif": "508085888",
-        "otherPartyName": "Hospital do Espírito Santo de Évora, EPE",
+        "otherPartyName": "Unidade Local de Saúde do Alentejo Central, EPE",
         "object": "190064/23 - PS Alimentação"
       },
       {
@@ -1769,7 +1773,7 @@
         "valueAmendedEUR": 4061707.69,
         "discountPct": 0.0377,
         "otherPartyNif": "510123210",
-        "otherPartyName": "Centro Hospitalar do Baixo Vouga, E. P. E.",
+        "otherPartyName": "Unidade Local de Saúde da Região de Aveiro, EPE",
         "object": "Aquisição de Serviços de Confeção, Fornecimento e Distribuição de Alimentação aos Doentes e Funcionários do CHBV e Atribuição da Exploração "
       },
       {
@@ -1780,7 +1784,7 @@
         "valueAmendedEUR": 1435886.19,
         "discountPct": 0.0531,
         "otherPartyNif": "508754275",
-        "otherPartyName": "Unidade Local de Saúde do Baixo Alentejo, E. P. E.",
+        "otherPartyName": "Unidade Local de Saúde do Baixo Alentejo, E.P.E.",
         "object": "Prestação de Serviços de Alimentação da ULSBA, EPE"
       },
       {
@@ -1790,7 +1794,7 @@
         "valueEUR": 3595953,
         "discountPct": 0.012,
         "otherPartyNif": "508142156",
-        "otherPartyName": "Centro Hospitalar Vila Nova de Gaia - Espinho, E. P. E.",
+        "otherPartyName": "Unidade Local de Saúde de Gaia\\/Espinho, EPE",
         "object": "SERVIÇOS DE ALIMENTAÇÃO DE UTENTES E PROFISSIONAIS DO CHVNG/E, E.P.E."
       },
       {
@@ -1800,7 +1804,7 @@
         "valueEUR": 3435516.6,
         "discountPct": 0.0508,
         "otherPartyNif": "509821197",
-        "otherPartyName": "Centro Hospitalar Universitário de São João, E. P. E.",
+        "otherPartyName": "Unidade Local de Saúde de São João, EPE",
         "object": "Aquisição de Serviços de Gestão de Resíduos Grupo III e IV para o CHUSJ e FMUP"
       },
       {
@@ -1809,7 +1813,7 @@
         "procedureType": "Concurso público",
         "valueEUR": 3427120.76,
         "otherPartyNif": "508093937",
-        "otherPartyName": "Centro Hospitalar Médio Ave, E.P.E..",
+        "otherPartyName": "Unidade Local de Saúde do Médio Ave, EPE",
         "object": "00263_2019 Concurso Público Internacional para Fornecimento de Refeições Confecionadas e Prestação de Serviços Acessórios para o Centro Hosp"
       },
       {
@@ -1819,7 +1823,7 @@
         "valueEUR": 3321737.04,
         "discountPct": 0.0372,
         "otherPartyNif": "508094461",
-        "otherPartyName": "Unidade Local de Saúde do Norte Alentejano, E. P. E.",
+        "otherPartyName": "Unidade Local de Saúde do Alto Alentejo, EPE",
         "object": "Prestação de Serviços de Alimentação para as Instituições da \r Unidade Local de Saúde do Norte Alentejano, EPE, 36 meses"
       },
       {
@@ -1828,7 +1832,7 @@
         "procedureType": "Concurso público",
         "valueEUR": 3032646.39,
         "otherPartyNif": "508318262",
-        "otherPartyName": "Centro Hospitalar do Tâmega e Sousa, E.P.E.",
+        "otherPartyName": "Unidade Local de Saúde Tâmega e Sousa, E.P.E.",
         "object": "00270_2019 Concurso Público Internacional para Fornecimento de Refeições Confecionadas e serviços associados para o Centro Hospitalar do Tâm"
       },
       {
@@ -1838,7 +1842,7 @@
         "valueEUR": 2988207.8,
         "discountPct": 0.7127,
         "otherPartyNif": "510103448",
-        "otherPartyName": "Centro Hospitalar e Universitário de Coimbra, E. P. E.",
+        "otherPartyName": "CENTRO HOSPITALAR E UNIVERSITÁRIO DE COIMBRA, EPE",
         "object": "Prestação de serviços de higiene e limpeza de superfícies para o CHUC, EPE"
       },
       {
@@ -1858,7 +1862,7 @@
         "valueEUR": 2218656.93,
         "discountPct": 0.1754,
         "otherPartyNif": "508481287",
-        "otherPartyName": "Centro Hospitalar Universitário de Lisboa Norte, E. P. E.",
+        "otherPartyName": "Unidade Local de Saúde de Santa Maria, E. P. E.",
         "object": "CP n.º 219A000006 - Prestação de serviços de recolha, armazenamento, transporte, deposição, tratamento e encaminhamento para destino final d"
       },
       {
@@ -1868,7 +1872,7 @@
         "valueEUR": 2194088.88,
         "discountPct": 0.0027,
         "otherPartyNif": "509186998",
-        "otherPartyName": "Centro Hospitalar Barreiro Montijo, E. P. E.",
+        "otherPartyName": "Unidade Local de Saúde do Arco Ribeirinho, EPE",
         "object": "C.P. nº 1900019/2021 - Fornecimento de Alimentação a Doentes e Funcionários do CHBM, EPE"
       },
       {
@@ -1878,105 +1882,111 @@
         "valueEUR": 2110050,
         "discountPct": 0.118,
         "otherPartyNif": "510745997",
-        "otherPartyName": "Centro Hospitalar Universitário do Algarve, E. P. E.",
+        "otherPartyName": "Unidade Local de Saúde do Algarve, E.P.E",
         "object": "Concurso Público Internacional n.º 18/196/2020 - Prestação de Serviços de Manutenção dos Equipamentos Médicos, com Peças e Consumíveis, do C"
       }
     ],
     "supplierNotShown": {
-      "count": 2111,
-      "valueEUR": 162659176.05
+      "count": 2296,
+      "valueEUR": 203387153.57
     },
     "buyerNotShown": {
-      "count": 3205,
-      "valueEUR": 275678321.12
+      "count": 3450,
+      "valueEUR": 315394722
     },
     "amendments": {
-      "amendedContractCount": 43,
-      "amendmentDeltaEUR": 2123227.88
+      "amendedContractCount": 53,
+      "amendmentDeltaEUR": 2521694.79
     },
     "discounts": {
-      "withAnuncioCount": 148,
-      "meanDiscountPct": 0.7043,
+      "withAnuncioCount": 156,
+      "meanDiscountPct": 0.6819,
       "histogram": [
         0,
-        43,
+        45,
+        9,
+        17,
+        19,
         8,
-        16,
-        18,
-        7,
-        56
+        58
       ]
     },
-    "distinctBuyers": 119,
-    "distinctSuppliers": 697,
+    "distinctBuyers": 126,
+    "distinctSuppliers": 731,
     "topBuyers": [
       {
         "nif": "509821197",
-        "name": "Centro Hospitalar de São João, E. P. E.",
+        "name": "Unidade Local de Saúde de São João, EPE",
         "count": 22,
         "valueEUR": 57822366.16
       },
       {
         "nif": "508080142",
-        "name": "Centro Hospitalar de Lisboa Central E.P.E.",
-        "count": 117,
-        "valueEUR": 36887723.65
+        "name": "Unidade Local de Saúde de São José, EPE",
+        "count": 127,
+        "valueEUR": 40572456.4
       },
       {
         "nif": "510103448",
-        "name": "Centro Hospitalar e Universitário de Coimbra, E.P.E.",
-        "count": 34,
-        "valueEUR": 31579045.83
+        "name": "CENTRO HOSPITALAR E UNIVERSITÁRIO DE COIMBRA, EPE",
+        "count": 36,
+        "valueEUR": 31646928.44
       },
       {
         "nif": "507618319",
-        "name": "Centro Hospitalar de Lisboa Ocidental, EPE",
-        "count": 191,
-        "valueEUR": 22182173.92
+        "name": "Unidade Local de Saúde de Lisboa Ocidental, E. P. E.",
+        "count": 196,
+        "valueEUR": 22192450.21
+      },
+      {
+        "nif": "508318262",
+        "name": "Unidade Local de Saúde Tâmega e Sousa, E.P.E.",
+        "count": 40,
+        "valueEUR": 21628962.37
       },
       {
         "nif": "506361470",
-        "name": "Hospital Garcia de Orta, E. P. E.",
-        "count": 27,
-        "valueEUR": 17414758.01
+        "name": "Unidade Local de Saúde de Almada-Seixal, EPE",
+        "count": 31,
+        "valueEUR": 17674846.34
+      },
+      {
+        "nif": "516487493",
+        "name": "Unidade Local de Saúde do Estuário do Tejo, EPE",
+        "count": 33,
+        "valueEUR": 16835860.15
       },
       {
         "nif": "510745997",
-        "name": "Centro Hospitalar do Algarve, E. P. E.",
-        "count": 134,
-        "valueEUR": 16385377.83
+        "name": "Unidade Local de Saúde do Algarve, E.P.E",
+        "count": 135,
+        "valueEUR": 16386912.22
       },
       {
         "nif": "509822940",
-        "name": "Centro Hospitalar Tondela-Viseu, E. P. E.",
-        "count": 28,
-        "valueEUR": 14848919.74
+        "name": "Unidade Local de Saúde de Viseu Dão-Lafões, EPE",
+        "count": 29,
+        "valueEUR": 14857184.13
       },
       {
         "nif": "514993871",
-        "name": "Centro Hospitalar do Oeste, E. P. E.",
-        "count": 25,
-        "valueEUR": 13485787.47
-      },
-      {
-        "nif": "508786193",
-        "name": "Unidade Local de Saúde do Alto Minho, EPE (ULSAM)",
-        "count": 34,
-        "valueEUR": 12938138.89
-      },
-      {
-        "nif": "509932584",
-        "name": "Unidade Local de Saúde do Nordeste, E. P. E.",
-        "count": 50,
-        "valueEUR": 10505178.84
+        "name": "Unidade Local de Saúde do Oeste, EPE",
+        "count": 29,
+        "valueEUR": 14433344.96
       }
     ],
     "topSuppliers": [
       {
         "nif": "505488400",
         "name": "Neovalor - Serviços Em Ambiente e Saúde, S.A.",
-        "count": 214,
-        "valueEUR": 76007817.14
+        "count": 264,
+        "valueEUR": 81946005.82
+      },
+      {
+        "nif": "500142858",
+        "name": "ITAU-Instituto Técnico Alimentação Humana,S.A",
+        "count": 34,
+        "valueEUR": 38542223.74
       },
       {
         "nif": "508653479",
@@ -1985,14 +1995,14 @@
         "valueEUR": 37226299.42
       },
       {
-        "nif": "500142858",
-        "name": "Itau, SA",
-        "count": 28,
-        "valueEUR": 35885544.79
+        "nif": "500697370",
+        "name": "Petróleos de Portugal- Petrogal SA",
+        "count": 33,
+        "valueEUR": 33299287.98
       },
       {
         "nif": "506111148",
-        "name": "Talenter - Gestão de Projetos, S.A.",
+        "name": "Knower Projects, S.A.",
         "count": 17,
         "valueEUR": 31626715.77
       },
@@ -2003,10 +2013,16 @@
         "valueEUR": 28378387.79
       },
       {
-        "nif": "500697370",
-        "name": "Petróleis de Portugal-Petrogal SA",
-        "count": 28,
-        "valueEUR": 25922444.28
+        "nif": "504154265",
+        "name": "Ambipombal",
+        "count": 35,
+        "valueEUR": 14590030.17
+      },
+      {
+        "nif": "501759441",
+        "name": "MEILEX LDA.",
+        "count": 26,
+        "valueEUR": 13982656.42
       },
       {
         "nif": "507818547",
@@ -2019,18 +2035,6 @@
         "name": "Reilimpa - Limpeza e Serviços, S. A.",
         "count": 11,
         "valueEUR": 12896053.9
-      },
-      {
-        "nif": "504154265",
-        "name": "AMBIPOMBAL - RECOLHA DE RESÍDUOS INDUSTRIAIS, SA",
-        "count": 31,
-        "valueEUR": 10104366.09
-      },
-      {
-        "nif": "514668458",
-        "name": "ERTES Sociedade de Representações Tecnicas Lda",
-        "count": 29,
-        "valueEUR": 8952335.09
       }
     ]
   }

@@ -5,6 +5,15 @@
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-4996/declaracoes",
   "offices": [
     {
+      "role": "Reitor",
+      "entity": "Universidade do Porto",
+      "board": "Reitor",
+      "startDate": "2026-06-22T12:31:00.000Z",
+      "endDate": null,
+      "natureTypeLabel": "Inicial",
+      "year": 2026
+    },
+    {
       "role": "Secretário de Estado do Ensino Superior",
       "entity": "Governo",
       "board": "Governo da República",
@@ -14,14 +23,14 @@
       "year": 2024
     }
   ],
-  "declarationCount": 1,
-  "mostRecentDeclarationId": 978,
+  "declarationCount": 2,
+  "mostRecentDeclarationId": 14395,
   "parliamentary": null,
   "companies": [
     {
       "nif": "503904040",
       "displayName": "FCT",
-      "canonicalName": "Fundação para a Ciência e a Tecnologia, IP",
+      "canonicalName": "Fundação para a Ciência e a Tecnologia I.P.",
       "links": [
         {
           "kind": "other_activity",
@@ -35,11 +44,11 @@
       ],
       "tier": "C",
       "exposure": {
-        "contractCount": 104,
-        "totalValueEUR": 3864604.71,
-        "ajusteDiretoCount": 81,
-        "ajusteDiretoValueEUR": 2424818.47,
-        "distinctBuyers": 30,
+        "contractCount": 112,
+        "totalValueEUR": 4125693.95,
+        "ajusteDiretoCount": 85,
+        "ajusteDiretoValueEUR": 2534405.71,
+        "distinctBuyers": 32,
         "firstYear": 2013,
         "lastYear": 2026,
         "duringLinkCount": 2,
@@ -107,13 +116,13 @@
           ],
           [
             2025,
-            15,
-            747009.07
+            16,
+            765009.07
           ],
           [
             2026,
-            8,
-            327341.9
+            15,
+            570431.14
           ]
         ]
       }
@@ -121,7 +130,7 @@
     {
       "nif": "507779835",
       "displayName": "CIPES - Centro de Investigação de Políticas do Ensino Superi",
-      "canonicalName": "CIPES - Centro de Investigação de Políticas do Ensino Superior",
+      "canonicalName": "CENTRO DE INVESTIGAÇÃO DE POLÍTICAS DO ENSINO SUPERIOR",
       "links": [
         {
           "kind": "activity",
@@ -134,15 +143,15 @@
       ],
       "tier": "B",
       "exposure": {
-        "contractCount": 8,
-        "totalValueEUR": 219578.17,
-        "ajusteDiretoCount": 6,
-        "ajusteDiretoValueEUR": 85578.17,
+        "contractCount": 10,
+        "totalValueEUR": 315638.17,
+        "ajusteDiretoCount": 7,
+        "ajusteDiretoValueEUR": 114138.17,
         "distinctBuyers": 6,
         "firstYear": 2015,
-        "lastYear": 2025,
-        "duringLinkCount": 8,
-        "duringLinkValueEUR": 219578.17,
+        "lastYear": 2026,
+        "duringLinkCount": 10,
+        "duringLinkValueEUR": 315638.17,
         "byYear": [
           [
             2015,
@@ -173,6 +182,56 @@
             2025,
             2,
             134000
+          ],
+          [
+            2026,
+            2,
+            96060
+          ]
+        ]
+      }
+    },
+    {
+      "nif": "600027554",
+      "displayName": "Faculdade de Economia - Universidade do Porto",
+      "canonicalName": "Faculdade de economia da Universidade do Porto",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 14395,
+          "ongoing": false,
+          "declaredRole": "Professor Catedrático",
+          "declaredStartDate": "2024-04-02T14:59:00Z",
+          "declaredEndDate": "2026-06-22T14:59:00Z",
+          "declarationYear": 2026
+        }
+      ],
+      "tier": "C",
+      "exposure": {
+        "contractCount": 3,
+        "totalValueEUR": 43200,
+        "ajusteDiretoCount": 3,
+        "ajusteDiretoValueEUR": 43200,
+        "distinctBuyers": 3,
+        "firstYear": 2020,
+        "lastYear": 2022,
+        "duringLinkCount": 0,
+        "duringLinkValueEUR": 0,
+        "byYear": [
+          [
+            2020,
+            1,
+            17500
+          ],
+          [
+            2021,
+            1,
+            19400
+          ],
+          [
+            2022,
+            1,
+            6300
           ]
         ]
       }
@@ -193,12 +252,30 @@
       ],
       "tier": "B",
       "exposure": null
+    },
+    {
+      "nif": "600015467",
+      "displayName": "Secretaria Geral Educação e Ciência",
+      "canonicalName": "Secretaria-Geral da Educação e Ciência",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 14395,
+          "ongoing": false,
+          "declaredRole": "Secretário de Estado do Ensino Superior",
+          "declaredStartDate": "2022-03-30T15:01:00Z",
+          "declaredEndDate": "2024-04-02T15:01:00Z",
+          "declarationYear": 2026
+        }
+      ],
+      "tier": "C",
+      "exposure": null
     }
   ],
   "selfContracting": null,
   "totals": {
-    "linkedCompanies": 3,
-    "companiesWithContracts": 2,
-    "totalExposureEUR": 4084182.88
+    "linkedCompanies": 5,
+    "companiesWithContracts": 3,
+    "totalExposureEUR": 4484532.12
   }
 }

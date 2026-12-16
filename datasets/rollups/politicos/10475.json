@@ -21,7 +21,7 @@
     {
       "nif": "501617582",
       "displayName": "Universidade de Coimbra",
-      "canonicalName": "Universidade de Coimbra",
+      "canonicalName": "Universidade de Coimbra (OE)",
       "links": [
         {
           "kind": "activity",
@@ -43,15 +43,15 @@
       ],
       "tier": "C",
       "exposure": {
-        "contractCount": 218,
-        "totalValueEUR": 16790068.17,
-        "ajusteDiretoCount": 151,
-        "ajusteDiretoValueEUR": 4755882.25,
-        "distinctBuyers": 114,
+        "contractCount": 235,
+        "totalValueEUR": 17811336.74,
+        "ajusteDiretoCount": 157,
+        "ajusteDiretoValueEUR": 4874143.39,
+        "distinctBuyers": 120,
         "firstYear": 2012,
         "lastYear": 2026,
-        "duringLinkCount": 81,
-        "duringLinkValueEUR": 11137617.17,
+        "duringLinkCount": 98,
+        "duringLinkValueEUR": 12158885.74,
         "byYear": [
           [
             2012,
@@ -125,8 +125,47 @@
           ],
           [
             2026,
-            12,
-            902522.36
+            29,
+            1923790.93
+          ]
+        ]
+      }
+    },
+    {
+      "nif": "518376419",
+      "displayName": "Agência Gestão do Sist. Intermodal da Região de Coimbra",
+      "canonicalName": "Agit - Agência Para a Gestão do Sistema Intermodal da Região de Coimbra, E.I.M., S.A",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 12217,
+          "ongoing": true,
+          "declaredRole": "Vogal do Conselho de Administração da AGIT",
+          "declaredStartDate": "2024-12-20T00:00:00Z",
+          "declarationYear": 2026
+        }
+      ],
+      "tier": "B",
+      "exposure": {
+        "contractCount": 5,
+        "totalValueEUR": 291750,
+        "ajusteDiretoCount": 2,
+        "ajusteDiretoValueEUR": 76410,
+        "distinctBuyers": 2,
+        "firstYear": 2025,
+        "lastYear": 2026,
+        "duringLinkCount": 5,
+        "duringLinkValueEUR": 291750,
+        "byYear": [
+          [
+            2025,
+            2,
+            84310
+          ],
+          [
+            2026,
+            3,
+            207440
           ]
         ]
       }
@@ -185,45 +224,6 @@
             2024,
             1,
             15021.5
-          ]
-        ]
-      }
-    },
-    {
-      "nif": "518376419",
-      "displayName": "Agência Gestão do Sist. Intermodal da Região de Coimbra",
-      "canonicalName": "Agit - Agência Para a Gestão do Sistema Intermodal da Região de Coimbra, E.I.M., S.A",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 12217,
-          "ongoing": true,
-          "declaredRole": "Vogal do Conselho de Administração da AGIT",
-          "declaredStartDate": "2024-12-20T00:00:00Z",
-          "declarationYear": 2026
-        }
-      ],
-      "tier": "B",
-      "exposure": {
-        "contractCount": 4,
-        "totalValueEUR": 208590,
-        "ajusteDiretoCount": 2,
-        "ajusteDiretoValueEUR": 76410,
-        "distinctBuyers": 2,
-        "firstYear": 2025,
-        "lastYear": 2026,
-        "duringLinkCount": 4,
-        "duringLinkValueEUR": 208590,
-        "byYear": [
-          [
-            2025,
-            2,
-            84310
-          ],
-          [
-            2026,
-            2,
-            124280
           ]
         ]
       }
@@ -293,6 +293,6 @@
   "totals": {
     "linkedCompanies": 4,
     "companiesWithContracts": 4,
-    "totalExposureEUR": 17358155.46
+    "totalExposureEUR": 18462584.03
   }
 }

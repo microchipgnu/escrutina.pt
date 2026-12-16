@@ -5,6 +5,15 @@
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-3693/declaracoes",
   "offices": [
     {
+      "role": "Presidente",
+      "entity": "FUNDIESTAMO - Sociedade Gestora de Organismos de Investimento Coletivo, S.A.",
+      "board": "Conselho de Administração",
+      "startDate": "2026-09-15T23:00:00.000Z",
+      "endDate": null,
+      "natureTypeLabel": "Inicial",
+      "year": 2026
+    },
+    {
       "role": "Vogal Executivo",
       "entity": "FUNDIESTAMO - Sociedade Gestora de Organismos de Investimento Coletivo, S.A.",
       "board": "Conselho de Administração",
@@ -14,8 +23,8 @@
       "year": 2025
     }
   ],
-  "declarationCount": 1,
-  "mostRecentDeclarationId": 6566,
+  "declarationCount": 2,
+  "mostRecentDeclarationId": 15049,
   "parliamentary": null,
   "companies": [
     {
@@ -23,6 +32,15 @@
       "displayName": "Banco Efisa",
       "canonicalName": "BANCO EFISA SA",
       "links": [
+        {
+          "kind": "activity",
+          "declarationId": 15049,
+          "ongoing": false,
+          "declaredRole": "Vice Presidente Conselho Administração",
+          "declaredStartDate": "2019-11-30T00:00:00Z",
+          "declaredEndDate": "2023-12-31T00:00:00Z",
+          "declarationYear": 2026
+        },
         {
           "kind": "activity",
           "declarationId": 6566,
@@ -54,9 +72,53 @@
       }
     },
     {
+      "nif": "505091500",
+      "displayName": "Fundiestamo",
+      "canonicalName": "Fundiestamo - Sociedade Gestora de Organismos de Investimento Coletivo, S. A.",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 15049,
+          "ongoing": false,
+          "declaredRole": "Vogal Executivo",
+          "declaredStartDate": "2025-06-22T23:00:00Z",
+          "declaredEndDate": "2026-09-15T23:00:00Z",
+          "declarationYear": 2026
+        }
+      ],
+      "tier": "B",
+      "exposure": {
+        "contractCount": 3,
+        "totalValueEUR": 5435.52,
+        "ajusteDiretoCount": 3,
+        "ajusteDiretoValueEUR": 5435.52,
+        "distinctBuyers": 1,
+        "firstYear": 2012,
+        "lastYear": 2012,
+        "duringLinkCount": 0,
+        "duringLinkValueEUR": 0,
+        "byYear": [
+          [
+            2012,
+            3,
+            5435.52
+          ]
+        ]
+      }
+    },
+    {
       "nif": "504801856",
       "displayName": "Imofundos",
       "links": [
+        {
+          "kind": "activity",
+          "declarationId": 15049,
+          "ongoing": false,
+          "declaredRole": "Presidente Conselho Administração",
+          "declaredStartDate": "2019-12-31T00:00:00Z",
+          "declaredEndDate": "2025-05-30T23:00:00Z",
+          "declarationYear": 2026
+        },
         {
           "kind": "activity",
           "declarationId": 6566,
@@ -76,6 +138,15 @@
       "links": [
         {
           "kind": "activity",
+          "declarationId": 15049,
+          "ongoing": false,
+          "declaredRole": "Administrador Executivo",
+          "declaredStartDate": "2019-11-30T00:00:00Z",
+          "declaredEndDate": "2024-11-30T00:00:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "activity",
           "declarationId": 6566,
           "ongoing": false,
           "declaredRole": "Administrador Executivo",
@@ -91,6 +162,15 @@
       "nif": "509519075",
       "displayName": "Parups",
       "links": [
+        {
+          "kind": "activity",
+          "declarationId": 15049,
+          "ongoing": false,
+          "declaredRole": "Administrador Não Executivo",
+          "declaredStartDate": "2019-03-31T00:00:00Z",
+          "declaredEndDate": "2022-08-30T23:00:00Z",
+          "declarationYear": 2026
+        },
         {
           "kind": "activity",
           "declarationId": 6566,
@@ -110,6 +190,15 @@
       "links": [
         {
           "kind": "activity",
+          "declarationId": 15049,
+          "ongoing": false,
+          "declaredRole": "Administrador Executivo",
+          "declaredStartDate": "2019-03-31T00:00:00Z",
+          "declaredEndDate": "2025-01-31T00:00:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "activity",
           "declarationId": 6566,
           "ongoing": false,
           "declaredRole": "Administrador Executivo",
@@ -127,6 +216,15 @@
       "links": [
         {
           "kind": "activity",
+          "declarationId": 15049,
+          "ongoing": false,
+          "declaredRole": "Presidente Conselho Administração",
+          "declaredStartDate": "2019-07-30T23:00:00Z",
+          "declaredEndDate": "2024-05-30T23:00:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "activity",
           "declarationId": 6566,
           "ongoing": false,
           "declaredRole": "Presidente Conselho Administração",
@@ -141,8 +239,8 @@
   ],
   "selfContracting": null,
   "totals": {
-    "linkedCompanies": 6,
-    "companiesWithContracts": 1,
-    "totalExposureEUR": 12500
+    "linkedCompanies": 7,
+    "companiesWithContracts": 2,
+    "totalExposureEUR": 17935.52
   }
 }

@@ -8,14 +8,14 @@
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 30,
+    "totalContracts": 34,
     "supplierCount": 0,
     "supplierTotalEUR": 0,
-    "buyerCount": 30,
-    "buyerTotalEUR": 28852345.53
+    "buyerCount": 34,
+    "buyerTotalEUR": 28946818.53
   },
   "politicians": [
     {
@@ -178,6 +178,30 @@
           "valueEUR": 89081.81
         },
         "competitorCount": 0
+      },
+      {
+        "year": 2025,
+        "supplier": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "buyer": {
+          "count": 2,
+          "valueEUR": 74000
+        },
+        "competitorCount": 0
+      },
+      {
+        "year": 2026,
+        "supplier": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "buyer": {
+          "count": 2,
+          "valueEUR": 20473
+        },
+        "competitorCount": 0
       }
     ],
     "byProcedureType": {},
@@ -189,8 +213,8 @@
         "procedureType": "Concurso público",
         "valueEUR": 25080238.29,
         "discountPct": 0.1261,
-        "otherPartyNif": "501489126",
-        "otherPartyName": "Domingos Silva Teixeira, SA",
+        "otherPartyNif": "500553408",
+        "otherPartyName": "Alexandre Barbosa Borges",
         "object": "Os trabalhos compreendem a execução das infraestruturas necessárias à ampliação e extensão do Sistema Regional do Carvoeiro, nomeadamente o "
       },
       {
@@ -219,8 +243,8 @@
         "procedureType": "Concurso limitado por prévia qualificação",
         "valueEUR": 362906.53,
         "discountPct": 0.2981,
-        "otherPartyNif": "507274067",
-        "otherPartyName": "INOUT-Automação e Controlo, Lda",
+        "otherPartyNif": "507738950",
+        "otherPartyName": "Luságua - Serviços Ambientais, SA",
         "object": "Fornecimento de bens e serviços abrangidos pelo presente Concurso, tendo por objectivo o fornecimento, montagem e colocação em serviço do eq"
       },
       {
@@ -232,6 +256,15 @@
         "otherPartyNif": "503240095",
         "otherPartyName": "E.F.S.-Engenharia, Fiscalização e Serviços, Lda",
         "object": "Os trabalhos compreendem a fiscalização, gestão da qualidade e coordenação de segurança em obra para as Empreitadas de Ampliação do Sistema "
+      },
+      {
+        "id": 15368772,
+        "date": "2025-05-07",
+        "procedureType": "Consulta Prévia",
+        "valueEUR": 69800,
+        "otherPartyNif": "505275970",
+        "otherPartyName": "BDO CONSULTING, Lda.",
+        "object": "Prestação de serviços de consultadoria, no âmbito do processo, para nova concessão do Sistema Regional do Carvoeiro (SRC)"
       },
       {
         "id": 11970809,
@@ -333,6 +366,15 @@
         "object": "Actualização do Estudo de Viabilidade Económica e Financeira apresentado na Operação do POVT da AMC-Vouga, no âmbito do qual será apurado o "
       },
       {
+        "id": 15420897,
+        "date": "2026-04-28",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 10993,
+        "otherPartyNif": "513718737",
+        "otherPartyName": "4Energy - Comércio e Instalações Técnicas, Lda.",
+        "object": "Empreitada de Alteração de quadro elétrico, de comando e controlo na Palhaça"
+      },
+      {
         "id": 3578066,
         "date": "2017-02-02",
         "procedureType": "Ajuste Direto Regime Geral",
@@ -349,6 +391,13 @@
         "otherPartyNif": "505275970",
         "otherPartyName": "BDO - Consulting Lda,",
         "object": "Trabalhos de consultadoria no âmbito da elaboração de nova redação ao segundo aditamento do contrato de concessão e respetivo estudo do reeq"
+      },
+      {
+        "id": 15413760,
+        "date": "2026-03-01",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 9480,
+        "object": "Assessoria jurídica e representação judicial/patrocínio judiciário em processos judiciais"
       },
       {
         "id": 5716877,
@@ -390,6 +439,13 @@
         "otherPartyNif": "503534790",
         "otherPartyName": "XAVISUB - MERGULHADORES PROFISSIONAIS, LDA",
         "object": "Fornecimento de quatro extensões flangeadas e a montagem do aumento dos tubos verticais dos filtros 1,2,3 e 4, da captação superficial do SR"
+      },
+      {
+        "id": 15372627,
+        "date": "2025-07-29",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 4200,
+        "object": "Prestação de serviços contabilidade da AMC-Vouga"
       },
       {
         "id": 7326600,
@@ -460,7 +516,7 @@
       "meanDiscountPct": null
     },
     "distinctBuyers": 0,
-    "distinctSuppliers": 19,
+    "distinctSuppliers": 20,
     "topBuyers": [],
     "topSuppliers": [
       {
@@ -500,6 +556,12 @@
         "valueEUR": 362906.53
       },
       {
+        "nif": "505275970",
+        "name": "BDO Consulting, Lda.",
+        "count": 4,
+        "valueEUR": 101200
+      },
+      {
         "nif": "501387080",
         "name": "Cipriano Pereira de Carvalho e Filhos, Lda",
         "count": 1,
@@ -516,12 +578,6 @@
         "name": "António Guilherme Domingues - Demolições, Unipessoal LDA",
         "count": 1,
         "valueEUR": 35975
-      },
-      {
-        "nif": "505955342",
-        "name": "Caetano Auto",
-        "count": 1,
-        "valueEUR": 35772.36
       }
     ]
   }

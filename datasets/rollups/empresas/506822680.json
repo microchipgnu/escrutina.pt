@@ -10,14 +10,14 @@
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 1373,
+    "totalContracts": 1432,
     "supplierCount": 0,
     "supplierTotalEUR": 0,
-    "buyerCount": 1373,
-    "buyerTotalEUR": 108213815.66
+    "buyerCount": 1432,
+    "buyerTotalEUR": 114638572.99
   },
   "politicians": [
     {
@@ -31,9 +31,10 @@
       "roles": [
         "Deputada",
         "Membro Comissão Alargada",
-        "Senhas de Presença"
+        "Senhas de Presença",
+        "Senhas de presença"
       ],
-      "ongoing": false,
+      "ongoing": true,
       "exposure": null
     },
     {
@@ -245,8 +246,8 @@
           "valueEUR": 0
         },
         "buyer": {
-          "count": 52,
-          "valueEUR": 2268209.24
+          "count": 98,
+          "valueEUR": 7927995.95
         },
         "competitorCount": 0
       }
@@ -328,7 +329,19 @@
         "date": "2020-09-07",
         "procedureType": "Ao abrigo de acordo-quadro (art.º 259.º)",
         "valueEUR": 1715854.25,
+        "otherPartyNif": "980245974",
+        "otherPartyName": "Endesa Ernergia, S.A. - Sucorsal Portugal",
         "object": "Aquisição de energia elétrica ao abrigo do Acordo Quadro AQ_CPI_03/2019"
+      },
+      {
+        "id": 15543467,
+        "date": "2026-08-13",
+        "procedureType": "Concurso público",
+        "valueEUR": 1685340.76,
+        "discountPct": 0.0876,
+        "otherPartyNif": "508223849",
+        "otherPartyName": "António Lopes Pina Unipessoal, Lda",
+        "object": "Reabilitação para fins habitacionais da Pensão Matos"
       },
       {
         "id": 9152624,
@@ -463,12 +476,21 @@
         "object": "Etar da ZIM do Lagedo"
       },
       {
+        "id": 15762013,
+        "date": "2026-10-09",
+        "procedureType": "Ao abrigo de acordo-quadro (art.º 258.º)",
+        "valueEUR": 723621.1,
+        "otherPartyNif": "500126623",
+        "otherPartyName": "Gertal - Companhia Geral de Restaurantes e Alimentação, S.A.",
+        "object": "Refeições Escolares ao abrigo do Acordo Quadro (AQ/80/2025- Lote 82, 83 e 84)"
+      },
+      {
         "id": 9442765,
         "date": "2022-09-08",
         "procedureType": "Ao abrigo de acordo-quadro (art.º 259.º)",
         "valueEUR": 697400,
-        "otherPartyNif": "502176890",
-        "otherPartyName": "Nordigal - Indústria de Transformação Alimentar, S.A.",
+        "otherPartyNif": "501426230",
+        "otherPartyName": "ICA - Industria e Comércio Alimentar, S.A.",
         "object": "Acordo-Quadro para fornecimento de refeições escolares_AQ_CPI_01/2021"
       },
       {
@@ -477,8 +499,8 @@
         "procedureType": "Ao abrigo de acordo-quadro (art.º 259.º)",
         "valueEUR": 690800,
         "valueAmendedEUR": 690800,
-        "otherPartyNif": "501426230",
-        "otherPartyName": "ICA - Industria e Comércio Alimentar, S.A.",
+        "otherPartyNif": "502176890",
+        "otherPartyName": "Nordigal - Indústria de Transformação Alimentar, S.A.",
         "object": "Refeições Escolares  em Cantina ao abrigo do Acordo Quadro (AQ CPI_01/2021)"
       },
       {
@@ -502,6 +524,15 @@
         "object": "Fornecimento de Refeições Escolares e pequenos-almoços, nos 6 refeitórios das escolas Básicas e Secundárias do concelho de Tondela para o an"
       },
       {
+        "id": 15629527,
+        "date": "2026-09-17",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 636601.06,
+        "otherPartyNif": "503504564",
+        "otherPartyName": "EDP Comercial, SA",
+        "object": "Aquisição de energia elétrica em média Tensão, Baixa Tensão Especial e Baixa Tensão Normal(normal) e baixa tensão normal (iluminação pública"
+      },
+      {
         "id": 6174512,
         "date": "2019-11-27",
         "procedureType": "Concurso público",
@@ -517,7 +548,7 @@
         "date": "2023-05-03",
         "procedureType": "Concurso público",
         "valueEUR": 620760.48,
-        "valueAmendedEUR": 752286.94,
+        "valueAmendedEUR": 778389.07,
         "discountPct": 0.1274,
         "otherPartyNif": "509430317",
         "otherPartyName": "EDIBEST ENGENHARIA E CONSTRUÇÃO LDA",
@@ -700,6 +731,16 @@
         "object": "ZIM- Adiça, Requalificação e Ampliação"
       },
       {
+        "id": 15547388,
+        "date": "2026-08-27",
+        "procedureType": "Concurso público",
+        "valueEUR": 351999.99,
+        "discountPct": 0.0881,
+        "otherPartyNif": "505405393",
+        "otherPartyName": "Arquinew - Arquitectura e Projectos, Lda",
+        "object": "Aquisição de Equipamentos Modulares ( Instalações Sanitárias, Sala Atividades e Refeitório) para Escola Primária da Adiça"
+      },
+      {
         "id": 7681473,
         "date": "2021-05-21",
         "procedureType": "Concurso público",
@@ -719,44 +760,6 @@
         "otherPartyNif": "506971546",
         "otherPartyName": "Teaga II Building Solutions, Lda",
         "object": "Requalificação Paços do concelho - 2ª Fase - Bloco B"
-      },
-      {
-        "id": 6059095,
-        "date": "2019-11-21",
-        "procedureType": "Ajuste Direto Regime Geral",
-        "valueEUR": 344444.81,
-        "otherPartyNif": "503335096",
-        "otherPartyName": "IRMÃOS ALMEIDA CABRAL, LDA.",
-        "object": "Reparação do CM 1525, no âmbito do FSUE"
-      },
-      {
-        "id": 3282287,
-        "date": "2017-02-14",
-        "procedureType": "Concurso público",
-        "valueEUR": 344285.28,
-        "discountPct": 0.188,
-        "otherPartyNif": "503496251",
-        "otherPartyName": "Socorpena, Construções e Obras Públicas, Lda",
-        "object": "Recuperação da E.M. 632 troço Muna - Carvalhal da Mulher"
-      },
-      {
-        "id": 797284,
-        "date": "2013-07-17",
-        "procedureType": "Ajuste Direto Regime Geral",
-        "valueEUR": 343242.42,
-        "otherPartyNif": "501208143",
-        "otherPartyName": "Scoprolumba, S.A",
-        "object": "Conceção/construção da ponte"
-      },
-      {
-        "id": 6983571,
-        "date": "2020-09-18",
-        "procedureType": "Concurso público",
-        "valueEUR": 337369.89,
-        "discountPct": 0.713,
-        "otherPartyNif": "503496251",
-        "otherPartyName": "Socorpena - Engenharia e Construção, S.A.",
-        "object": "Recuperação da Frente Ribeirinha do Rio Dinha"
       }
     ],
     "competitorTop": [],
@@ -765,8 +768,8 @@
       "valueEUR": 0
     },
     "buyerNotShown": {
-      "count": 1215,
-      "valueEUR": 51273691.3
+      "count": 1261,
+      "valueEUR": 54905257.5
     },
     "amendments": {
       "amendedContractCount": 0,
@@ -777,7 +780,7 @@
       "meanDiscountPct": null
     },
     "distinctBuyers": 0,
-    "distinctSuppliers": 452,
+    "distinctSuppliers": 469,
     "topBuyers": [],
     "topSuppliers": [
       {
@@ -799,16 +802,16 @@
         "valueEUR": 6126790.77
       },
       {
+        "nif": "503504564",
+        "name": "EDP Comercial - Comercialização de energia, S.A.",
+        "count": 7,
+        "valueEUR": 5371920.98
+      },
+      {
         "nif": "501559914",
         "name": "Embeiral, S.A",
         "count": 9,
         "valueEUR": 5218488.13
-      },
-      {
-        "nif": "503504564",
-        "name": "EDP Comercial - Comercialização de energia, S.A.",
-        "count": 6,
-        "valueEUR": 4735319.92
       },
       {
         "nif": "509796346",
@@ -835,10 +838,10 @@
         "valueEUR": 2266380.07
       },
       {
-        "nif": "513172076",
-        "name": "Território Natural- Unipessoal, Lda",
-        "count": 12,
-        "valueEUR": 2195103.67
+        "nif": "508223849",
+        "name": "António Lopes Pina Unipessoal, Lda",
+        "count": 4,
+        "valueEUR": 2208595.72
       }
     ]
   }

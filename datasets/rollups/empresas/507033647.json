@@ -4,18 +4,19 @@
   "canonicalName": "Freguesia de Braga (São Vítor)",
   "declaredNames": [
     "Junta de Freguesia S. Victor",
-    "Junta de freguesia de S. Victor"
+    "Junta de freguesia de S. Victor",
+    "São Victor"
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 44,
+    "totalContracts": 48,
     "supplierCount": 0,
     "supplierTotalEUR": 0,
-    "buyerCount": 44,
-    "buyerTotalEUR": 736522.96
+    "buyerCount": 48,
+    "buyerTotalEUR": 776880.16
   },
   "politicians": [
     {
@@ -40,6 +41,19 @@
       ],
       "roles": [
         "Tesoureiro"
+      ],
+      "ongoing": false,
+      "exposure": null
+    },
+    {
+      "holderId": 12475,
+      "name": "João Alberto Granja dos Santos Silva",
+      "tier": "C",
+      "kinds": [
+        "activity"
+      ],
+      "roles": [
+        "Membro de Assembleia de Freguesia"
       ],
       "ongoing": false,
       "exposure": null
@@ -186,8 +200,8 @@
           "valueEUR": 0
         },
         "buyer": {
-          "count": 6,
-          "valueEUR": 44285.55
+          "count": 9,
+          "valueEUR": 71013.75
         },
         "competitorCount": 0
       }
@@ -288,6 +302,16 @@
         "otherPartyNif": "501252045",
         "otherPartyName": "Centro de Cultura e Desporto dos Trabalhadores da Segurança Social e Saúde do Distrito de Braga",
         "object": "Prestação de serviços para Colónia de Férias 2026"
+      },
+      {
+        "id": 15656892,
+        "date": "2026-09-14",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 13338.2,
+        "valueAmendedEUR": 11488.2,
+        "otherPartyNif": "503969249",
+        "otherPartyName": "LANICOPIER - ASSISTÊNCIA E EQUIPAMENTOS DE ESCRITÓRIO, LDA.",
+        "object": "Aquisição de 3 impressoras, com retoma, e de serviços de manutenção total de 4 impressoras da Freguesia"
       },
       {
         "id": 10018530,
@@ -473,6 +497,15 @@
         "object": "Contrato de locação 2 fotocopiadoras"
       },
       {
+        "id": 15712267,
+        "date": "2026-09-29",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 7040,
+        "otherPartyNif": "501252045",
+        "otherPartyName": "Centro de Cultura e Desporto dos Trabalhadores da Segurança Social e Saúde de Braga",
+        "object": "Prestação de serviços para a realização de evento para o Dia do Idoso 2026"
+      },
+      {
         "id": 10990258,
         "date": "2024-10-24",
         "procedureType": "Ajuste Direto Regime Geral",
@@ -482,12 +515,19 @@
         "object": "Realização de Festa de Natal – 2024"
       },
       {
+        "id": 15590263,
+        "date": "2026-09-04",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 6350,
+        "object": "Prestação de Serviços no Gabinete de Inserção Profissional"
+      },
+      {
         "id": 14959492,
         "date": "2026-05-20",
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 6178.81,
         "otherPartyNif": "507501888",
-        "otherPartyName": "Abreu &amp",
+        "otherPartyName": "Abreu & Pedra - Higiene e Bem Estar, Lda",
         "object": "Aquisição de produtos de limpeza para as Escolas do 1.ºCiclo de S. Victor"
       },
       {
@@ -532,7 +572,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 5037.74,
         "otherPartyNif": "500100985",
-        "otherPartyName": "ESTEVES, BRAGA &amp",
+        "otherPartyName": "ESTEVES, BRAGA & ANDREA, LDA",
         "object": "Prestação de serviços de transporte de pessoas"
       },
       {
@@ -601,7 +641,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 34640,
         "otherPartyNif": "504600109",
-        "otherPartyName": "Sicó Formação - Sociedade de Ensino Profissional, S. A.",
+        "otherPartyName": "Sicó Formação - Sociedade de Ensino Profissional, SA",
         "object": "CPrev03/2021 - Locação de 2 salas de formação no âmbito do projeto formativo n.ºPOCH-03-5470-FSE-001078 da Região Norte (Braga)"
       }
     ],
@@ -628,8 +668,8 @@
       {
         "nif": "501252045",
         "name": "Centro de Cultura e Desporto dos Trabalhadores da Segurança Social e Saúde de Braga.",
-        "count": 6,
-        "valueEUR": 214006.8
+        "count": 7,
+        "valueEUR": 221046.8
       },
       {
         "nif": "509070604",
@@ -662,6 +702,12 @@
         "valueEUR": 25488
       },
       {
+        "nif": "503969249",
+        "name": "LANICOPIER - ASSIST~ENCIA E EQUIPAMENTO ESCRITÓRIO, LDA",
+        "count": 3,
+        "valueEUR": 24663.2
+      },
+      {
         "nif": "500100985",
         "name": "Esteves Braga & Andreia, Lda",
         "count": 3,
@@ -678,12 +724,6 @@
         "name": "Plurisoluções -Soluções e Consultoria",
         "count": 2,
         "valueEUR": 15840
-      },
-      {
-        "nif": "513207317",
-        "name": "V.A. Tour Operador Unipessoal, Lda",
-        "count": 1,
-        "valueEUR": 13250
       }
     ]
   }

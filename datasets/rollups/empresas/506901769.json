@@ -7,14 +7,14 @@
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 1,
+    "totalContracts": 4,
     "supplierCount": 1,
     "supplierTotalEUR": 6970,
-    "buyerCount": 0,
-    "buyerTotalEUR": 0
+    "buyerCount": 3,
+    "buyerTotalEUR": 27280.74
   },
   "politicians": [
     {
@@ -62,8 +62,8 @@
           "valueEUR": 0
         },
         "buyer": {
-          "count": 2,
-          "valueEUR": 11860.74
+          "count": 3,
+          "valueEUR": 27280.74
         },
         "competitorCount": 0
       }
@@ -81,11 +81,20 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 6970,
         "otherPartyNif": "501442600",
-        "otherPartyName": "Instituto do Emprego e da Formação Profissional, I. P.",
+        "otherPartyName": "Centro de Formação e Reabilitação Profissional de Alcoitão",
         "object": "Processo nº 20163710772 - Aquisição de serviços de cedência de instalações para formação profissional e serviços conexos, em Vila Nova de Ga"
       }
     ],
     "buyerTop": [
+      {
+        "id": 15575411,
+        "date": "2026-09-03",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 15420,
+        "otherPartyNif": "518764370",
+        "otherPartyName": "Quinta do Cruzeiro, Ldª.",
+        "object": "Aquisição de serviços de restauração no âmbito do Passeio Sénior 2026"
+      },
       {
         "id": 15176870,
         "date": "2026-06-19",
@@ -123,16 +132,22 @@
       "meanDiscountPct": null
     },
     "distinctBuyers": 1,
-    "distinctSuppliers": 2,
+    "distinctSuppliers": 3,
     "topBuyers": [
       {
         "nif": "501442600",
-        "name": "Instituto do Emprego e da Formação Profissional, I. P.",
+        "name": "Centro de Formação e Reabilitação Profissional de Alcoitão",
         "count": 1,
         "valueEUR": 6970
       }
     ],
     "topSuppliers": [
+      {
+        "nif": "518764370",
+        "name": "Quinta do Cruzeiro, Ldª.",
+        "count": 1,
+        "valueEUR": 15420
+      },
       {
         "nif": "502264179",
         "name": "Magrimal - Máquinas Agricolas de Mansores, Lda",

@@ -8,12 +8,12 @@
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 2,
-    "supplierCount": 2,
-    "supplierTotalEUR": 20440,
+    "totalContracts": 4,
+    "supplierCount": 4,
+    "supplierTotalEUR": 45940,
     "buyerCount": 0,
     "buyerTotalEUR": 0
   },
@@ -31,15 +31,15 @@
       ],
       "ongoing": true,
       "exposure": {
-        "contractCount": 2,
-        "totalValueEUR": 20440,
-        "ajusteDiretoCount": 0,
-        "ajusteDiretoValueEUR": 0,
-        "distinctBuyers": 1,
+        "contractCount": 4,
+        "totalValueEUR": 45940,
+        "ajusteDiretoCount": 1,
+        "ajusteDiretoValueEUR": 13700,
+        "distinctBuyers": 2,
         "firstYear": 2025,
         "lastYear": 2026,
-        "duringLinkCount": 2,
-        "duringLinkValueEUR": 20440
+        "duringLinkCount": 4,
+        "duringLinkValueEUR": 45940
       }
     }
   ],
@@ -60,8 +60,8 @@
       {
         "year": 2026,
         "supplier": {
-          "count": 1,
-          "valueEUR": 12630
+          "count": 3,
+          "valueEUR": 38130
         },
         "buyer": {
           "count": 0,
@@ -72,11 +72,24 @@
     ],
     "byProcedureType": {
       "Contratação excluída II": {
-        "count": 2,
-        "valueEUR": 20440
+        "count": 3,
+        "valueEUR": 32240
+      },
+      "Ajuste Direto Regime Geral": {
+        "count": 1,
+        "valueEUR": 13700
       }
     },
     "supplierTop": [
+      {
+        "id": 15542712,
+        "date": "2026-08-21",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 13700,
+        "otherPartyNif": "502098139",
+        "otherPartyName": "Município de Loulé",
+        "object": "Ajuste direto (regime geral) para a contratação da prestação de serviços apoio à construção do plano de compras do município de Loulé para o"
+      },
       {
         "id": 13553783,
         "date": "2026-02-23",
@@ -85,6 +98,15 @@
         "otherPartyNif": "502098139",
         "otherPartyName": "Município de Loulé",
         "object": "Contratação de serviços de realização de Ação de Formação para apoio à construção do Plano de Compras do Município de Loulé para o ano de 20"
+      },
+      {
+        "id": 15880422,
+        "date": "2026-10-30",
+        "procedureType": "Contratação excluída II",
+        "valueEUR": 11800,
+        "otherPartyNif": "502177080",
+        "otherPartyName": "Município de Mafra",
+        "object": "Formação em Alterações ao CCP em 2026"
       },
       {
         "id": 12181095,
@@ -114,14 +136,20 @@
       "withAnuncioCount": 0,
       "meanDiscountPct": null
     },
-    "distinctBuyers": 1,
+    "distinctBuyers": 2,
     "distinctSuppliers": 0,
     "topBuyers": [
       {
         "nif": "502098139",
         "name": "Município de Loulé",
-        "count": 2,
-        "valueEUR": 20440
+        "count": 3,
+        "valueEUR": 34140
+      },
+      {
+        "nif": "502177080",
+        "name": "Município de Mafra",
+        "count": 1,
+        "valueEUR": 11800
       }
     ],
     "topSuppliers": []

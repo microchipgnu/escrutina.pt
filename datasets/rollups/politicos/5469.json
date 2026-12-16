@@ -10,6 +10,15 @@
       "board": "Assembleia da República",
       "startDate": "2025-09-23T19:58:00.000Z",
       "endDate": "2025-10-23T19:58:00.000Z",
+      "natureTypeLabel": "Replace",
+      "year": 2026
+    },
+    {
+      "role": "Deputada",
+      "entity": "Assembleia da República",
+      "board": "Assembleia da República",
+      "startDate": "2025-09-23T19:58:00.000Z",
+      "endDate": "2025-10-23T19:58:00.000Z",
       "natureTypeLabel": "Cessação",
       "year": 2025
     },
@@ -23,8 +32,8 @@
       "year": 2025
     }
   ],
-  "declarationCount": 2,
-  "mostRecentDeclarationId": 8237,
+  "declarationCount": 3,
+  "mostRecentDeclarationId": 14787,
   "parliamentary": {
     "matched": true,
     "ambiguous": false,
@@ -37,15 +46,24 @@
       "XVI",
       "XVII"
     ],
-    "initiativeCount": 9,
-    "interventionCount": 19,
-    "committeeCount": 5
+    "initiativeCount": 29,
+    "interventionCount": 38,
+    "committeeCount": 6
   },
   "companies": [
     {
       "nif": "234539283",
       "displayName": "Assembleia da República",
       "links": [
+        {
+          "kind": "activity",
+          "declarationId": 14787,
+          "ongoing": false,
+          "declaredRole": "Deputada",
+          "declaredStartDate": "2025-09-23T20:28:00Z",
+          "declaredEndDate": "2025-10-22T22:00:00Z",
+          "declarationYear": 2026
+        },
         {
           "kind": "activity",
           "declarationId": 8237,
@@ -67,11 +85,43 @@
       ],
       "tier": "C",
       "exposure": null
+    },
+    {
+      "nif": "518549046",
+      "displayName": "Alecrim- Arte e Ativismo Climático",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 14787,
+          "ongoing": true,
+          "declaredRole": "Presidente",
+          "declaredStartDate": "2025-02-07T16:56:00Z",
+          "declarationYear": 2026
+        }
+      ],
+      "tier": "B",
+      "exposure": null
+    },
+    {
+      "nif": "518606732",
+      "displayName": "A Rafeira- Estrutura da Criação",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 14787,
+          "ongoing": true,
+          "declaredRole": "Vice- Presidente",
+          "declaredStartDate": "2025-02-09T16:54:00Z",
+          "declarationYear": 2026
+        }
+      ],
+      "tier": "B",
+      "exposure": null
     }
   ],
   "selfContracting": null,
   "totals": {
-    "linkedCompanies": 1,
+    "linkedCompanies": 3,
     "companiesWithContracts": 0,
     "totalExposureEUR": 0
   }

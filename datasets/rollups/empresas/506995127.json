@@ -7,14 +7,14 @@
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 15,
+    "totalContracts": 17,
     "supplierCount": 0,
     "supplierTotalEUR": 0,
-    "buyerCount": 15,
-    "buyerTotalEUR": 280448.7
+    "buyerCount": 17,
+    "buyerTotalEUR": 364300.7
   },
   "politicians": [
     {
@@ -100,8 +100,8 @@
           "valueEUR": 0
         },
         "buyer": {
-          "count": 2,
-          "valueEUR": 84390.02
+          "count": 1,
+          "valueEUR": 42195.01
         },
         "competitorCount": 0
       },
@@ -128,11 +128,32 @@
           "valueEUR": 54606.05
         },
         "competitorCount": 0
+      },
+      {
+        "year": 2026,
+        "supplier": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "buyer": {
+          "count": 2,
+          "valueEUR": 83852
+        },
+        "competitorCount": 0
       }
     ],
     "byProcedureType": {},
     "supplierTop": [],
     "buyerTop": [
+      {
+        "id": 15693595,
+        "date": "2026-09-15",
+        "procedureType": "Consulta Prévia",
+        "valueEUR": 67862,
+        "otherPartyNif": "503318493",
+        "otherPartyName": "ENQUADRA - CONSTRUÇÃO, COMPRA E VENDA DE IMÓVEIS, LDA",
+        "object": "Obras de reparação, requalificação da Escola José Tavares Lebre, da Escola Sargento Lopes dos Santos, dor armazém e do Memorial da Cerâmica."
+      },
       {
         "id": 7347659,
         "date": "2020-11-02",
@@ -141,15 +162,6 @@
         "otherPartyNif": "501560424",
         "otherPartyName": "SARIFER - Sociedade de Serralharia Mecânica, lda",
         "object": "O presente procedimento tem por objeto a celebração do contrato de empreitada designada por “Empreitada de requalificação do Edifício da ant"
-      },
-      {
-        "id": 10428714,
-        "date": "2023-12-18",
-        "procedureType": "Consulta Prévia",
-        "valueEUR": 42195.01,
-        "otherPartyNif": "505601800",
-        "otherPartyName": "Framegas & Santos, Lda",
-        "object": "Empreitada de Obra pública de requalificação do Parque o Eucalipto, situado no lugar de Aradas, Freguesia de Aradas, Concelho de Aveiro"
       },
       {
         "id": 10428714,
@@ -211,6 +223,15 @@
         "otherPartyNif": "503318493",
         "otherPartyName": "ENQUADRA - CONSTRUÇÃO, COMPRA E VENDA DE IMÓVEIS, LDA",
         "object": "Empreitada de obras públicas de “requalificação de espaço de tanques com vista à criação do memorial da cerâmica”"
+      },
+      {
+        "id": 15692306,
+        "date": "2026-09-15",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 15990,
+        "otherPartyNif": "502790296",
+        "otherPartyName": "FERNANDO FILIPE & SOBRINHO, LOA.",
+        "object": "Obras de requalificação paisagística"
       },
       {
         "id": 11316445,
@@ -290,20 +311,26 @@
       "meanDiscountPct": null
     },
     "distinctBuyers": 0,
-    "distinctSuppliers": 12,
+    "distinctSuppliers": 13,
     "topBuyers": [],
     "topSuppliers": [
       {
-        "nif": "505601800",
-        "name": "Framegas & Santos, Lda",
+        "nif": "503318493",
+        "name": "ENQUADRA - CONSTRUÇÃO, COMPRA E VENDA DE IMÓVEIS, LDA",
         "count": 2,
-        "valueEUR": 84390.02
+        "valueEUR": 86663.2
       },
       {
         "nif": "501560424",
         "name": "SARIFER - Sociedade de Serralharia Mecânica, lda",
         "count": 1,
         "valueEUR": 55500
+      },
+      {
+        "nif": "505601800",
+        "name": "Framegas & Santos, Lda",
+        "count": 1,
+        "valueEUR": 42195.01
       },
       {
         "nif": "514610239",
@@ -330,10 +357,10 @@
         "valueEUR": 18847.5
       },
       {
-        "nif": "503318493",
-        "name": "ENQUADRA - CONSTRUÇÃO, COMPRA E VENDA DE IMÓVEIS, LDA",
+        "nif": "502790296",
+        "name": "FERNANDO FILIPE & SOBRINHO, LOA.",
         "count": 1,
-        "valueEUR": 18801.2
+        "valueEUR": 15990
       },
       {
         "nif": "505070022",
@@ -346,12 +373,6 @@
         "name": "Mcoutinho Porto, Comercio de Automóveis, SA",
         "count": 1,
         "valueEUR": 11911.07
-      },
-      {
-        "nif": "501703616",
-        "name": "SERRALHARIA CARVALHO, LDA.",
-        "count": 1,
-        "valueEUR": 8470
       }
     ]
   }

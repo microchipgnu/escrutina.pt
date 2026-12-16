@@ -5,6 +5,15 @@
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-1909/declaracoes",
   "offices": [
     {
+      "role": "Provedor de Justiça",
+      "entity": "Provedoria de Justiça",
+      "board": "Provedor de Justiça",
+      "startDate": "2026-07-15T16:11:00.000Z",
+      "endDate": "2030-07-15T07:51:00.000Z",
+      "natureTypeLabel": "Inicial",
+      "year": 2026
+    },
+    {
       "role": "Presidente",
       "entity": "Instituto Nacional de Administração, I.P.",
       "board": "Conselho Diretivo",
@@ -23,15 +32,31 @@
       "year": 2025
     }
   ],
-  "declarationCount": 3,
-  "mostRecentDeclarationId": 13724,
+  "declarationCount": 4,
+  "mostRecentDeclarationId": 14388,
   "parliamentary": null,
   "companies": [
     {
       "nif": "501413197",
       "displayName": "FDUP",
-      "canonicalName": "Universidade do Porto - Faculdade de Ciências",
+      "canonicalName": "Universidade do Porto - Escola Superior de Enfermagem (ESEP)",
       "links": [
+        {
+          "kind": "activity",
+          "declarationId": 14388,
+          "ongoing": true,
+          "declaredRole": "Docente universitária",
+          "declaredStartDate": "1995-12-04T21:43:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "activity",
+          "declarationId": 14388,
+          "ongoing": true,
+          "declaredRole": "Investigadora",
+          "declaredStartDate": "2016-02-01T22:45:00Z",
+          "declarationYear": 2026
+        },
         {
           "kind": "activity",
           "declarationId": 13724,
@@ -83,15 +108,15 @@
       ],
       "tier": "C",
       "exposure": {
-        "contractCount": 435,
-        "totalValueEUR": 17913566.86,
-        "ajusteDiretoCount": 328,
-        "ajusteDiretoValueEUR": 7726187.45,
-        "distinctBuyers": 160,
+        "contractCount": 451,
+        "totalValueEUR": 18734807.36,
+        "ajusteDiretoCount": 334,
+        "ajusteDiretoValueEUR": 7816368.45,
+        "distinctBuyers": 162,
         "firstYear": 2012,
         "lastYear": 2026,
-        "duringLinkCount": 424,
-        "duringLinkValueEUR": 17890977.35,
+        "duringLinkCount": 440,
+        "duringLinkValueEUR": 18712217.85,
         "byYear": [
           [
             2012,
@@ -155,18 +180,73 @@
           ],
           [
             2024,
-            31,
-            870863.85
+            30,
+            860863.85
           ],
           [
             2025,
-            38,
-            6367256.63
+            40,
+            6449256.63
           ],
           [
             2026,
-            20,
-            764105.57
+            34,
+            1503346.07
+          ]
+        ]
+      }
+    },
+    {
+      "nif": "516480430",
+      "displayName": "Instituto Nacional de Administração",
+      "canonicalName": "INA - INSTITUTO NACIONAL DE ADMINISTRAÇÃO, I.P.",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 14388,
+          "ongoing": false,
+          "declaredRole": "Presidente",
+          "declaredStartDate": "2021-05-11T16:55:00Z",
+          "declaredEndDate": "2026-07-15T16:56:00Z",
+          "declarationYear": 2026
+        }
+      ],
+      "tier": "B",
+      "exposure": {
+        "contractCount": 100,
+        "totalValueEUR": 1631546.84,
+        "ajusteDiretoCount": 13,
+        "ajusteDiretoValueEUR": 109580,
+        "distinctBuyers": 43,
+        "firstYear": 2022,
+        "lastYear": 2026,
+        "duringLinkCount": 87,
+        "duringLinkValueEUR": 1390146.84,
+        "byYear": [
+          [
+            2022,
+            1,
+            210
+          ],
+          [
+            2023,
+            1,
+            5460
+          ],
+          [
+            2024,
+            33,
+            549500
+          ],
+          [
+            2025,
+            34,
+            579837
+          ],
+          [
+            2026,
+            31,
+            496539.84
           ]
         ]
       }
@@ -174,8 +254,8 @@
   ],
   "selfContracting": null,
   "totals": {
-    "linkedCompanies": 1,
-    "companiesWithContracts": 1,
-    "totalExposureEUR": 17913566.86
+    "linkedCompanies": 2,
+    "companiesWithContracts": 2,
+    "totalExposureEUR": 20366354.2
   }
 }

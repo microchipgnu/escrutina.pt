@@ -7,12 +7,12 @@
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 22,
-    "supplierCount": 22,
-    "supplierTotalEUR": 681693.41,
+    "totalContracts": 23,
+    "supplierCount": 23,
+    "supplierTotalEUR": 699363.41,
     "buyerCount": 0,
     "buyerTotalEUR": 0
   },
@@ -29,13 +29,13 @@
       ],
       "ongoing": false,
       "exposure": {
-        "contractCount": 13,
-        "totalValueEUR": 459420,
-        "ajusteDiretoCount": 12,
-        "ajusteDiretoValueEUR": 425630,
+        "contractCount": 14,
+        "totalValueEUR": 477090,
+        "ajusteDiretoCount": 13,
+        "ajusteDiretoValueEUR": 443300,
         "distinctBuyers": 9,
         "firstYear": 2015,
-        "lastYear": 2024,
+        "lastYear": 2026,
         "duringLinkCount": 0,
         "duringLinkValueEUR": 0
       }
@@ -138,12 +138,24 @@
           "valueEUR": 0
         },
         "competitorCount": 0
+      },
+      {
+        "year": 2026,
+        "supplier": {
+          "count": 1,
+          "valueEUR": 17670
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
       }
     ],
     "byProcedureType": {
       "Ajuste Direto Regime Geral": {
-        "count": 12,
-        "valueEUR": 425630
+        "count": 13,
+        "valueEUR": 443300
       },
       "Consulta Prévia": {
         "count": 1,
@@ -157,7 +169,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 200330,
         "otherPartyNif": "509335640",
-        "otherPartyName": "AFEM - Associação Fórum Empresarial da Economia do Mar",
+        "otherPartyName": "Associação Forum Empresarial da Economia do Mar",
         "object": "Aquisição de serviços de produção e realização de oito documentários de 52 minutos cada, para o Projeto “Regresso ao MAR”, no âmbito do PROM"
       },
       {
@@ -194,7 +206,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 20000,
         "otherPartyNif": "500086826",
-        "otherPartyName": "Docapesca - Portos e Lotas, S. A.",
+        "otherPartyName": "DOCAPESCA - Portos e Lotas, SA",
         "object": "Produção de Dois Vídeos Institucionais"
       },
       {
@@ -214,6 +226,15 @@
         "otherPartyNif": "506796035",
         "otherPartyName": "Município de Castelo de Vide",
         "object": "\"Produção e Realização de Documentário sobre Garcia de Orta\""
+      },
+      {
+        "id": 15986413,
+        "date": "2026-11-23",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 17670,
+        "otherPartyNif": "501073663",
+        "otherPartyName": "Município de Penafiel",
+        "object": "PRESTAÇÃO DE SERVIÇOS DE PRODUÇÃO CINEMATOGRÁFICA DE PROMOÇÃO DA HISTÓRIA, ENTIDADE E MEMÓRIA COLETIVA DA RIQUEZA CULTURAL DE PENAFIEL"
       },
       {
         "id": 9701823,
@@ -239,7 +260,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 11875,
         "otherPartyNif": "500086826",
-        "otherPartyName": "Docapesca - Portos e Lotas, S. A.",
+        "otherPartyName": "DOCAPESCA - Portos e Lotas, SA",
         "object": "Produção de vídeos institucionais"
       },
       {
@@ -293,7 +314,7 @@
     "topBuyers": [
       {
         "nif": "509335640",
-        "name": "AFEM - Associação Fórum Empresarial da Economia do Mar",
+        "name": "Associação Forum Empresarial da Economia do Mar",
         "count": 1,
         "valueEUR": 200330
       },
@@ -311,9 +332,15 @@
       },
       {
         "nif": "500086826",
-        "name": "Docapesca - Portos e Lotas, S. A.",
+        "name": "DOCAPESCA - Portos e Lotas, SA",
         "count": 2,
         "valueEUR": 31875
+      },
+      {
+        "nif": "501073663",
+        "name": "Município de Penafiel",
+        "count": 2,
+        "valueEUR": 27670
       },
       {
         "nif": "502266643",
@@ -338,12 +365,6 @@
         "name": "Município de Grândola",
         "count": 1,
         "valueEUR": 13790
-      },
-      {
-        "nif": "501073663",
-        "name": "Município de Penafiel",
-        "count": 1,
-        "valueEUR": 10000
       }
     ],
     "topSuppliers": []

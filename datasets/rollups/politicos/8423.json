@@ -11,17 +11,152 @@
       "startDate": "2025-11-03T09:58:00.000Z",
       "endDate": null,
       "natureTypeLabel": "ReElection",
+      "year": 2026
+    },
+    {
+      "role": "Vereador",
+      "entity": "Câmara Municipal de Terras de Bouro",
+      "board": "Câmara Municipal",
+      "startDate": "2025-11-03T09:58:00.000Z",
+      "endDate": null,
+      "natureTypeLabel": "ReElection",
       "year": 2025
     }
   ],
-  "declarationCount": 1,
-  "mostRecentDeclarationId": 10963,
+  "declarationCount": 2,
+  "mostRecentDeclarationId": 14964,
   "parliamentary": null,
-  "companies": [],
+  "companies": [
+    {
+      "nif": "507533208",
+      "displayName": "Centro Social Vale do Homem",
+      "canonicalName": "Centro Social do Vale do Homem",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 14964,
+          "ongoing": true,
+          "declaredRole": "1 secretário Assembleia Geral",
+          "declaredStartDate": "2023-01-12T00:00:00Z",
+          "declarationYear": 2026
+        }
+      ],
+      "tier": "C",
+      "exposure": {
+        "contractCount": 1,
+        "totalValueEUR": 49300,
+        "ajusteDiretoCount": 1,
+        "ajusteDiretoValueEUR": 49300,
+        "distinctBuyers": 1,
+        "firstYear": 2017,
+        "lastYear": 2017,
+        "duringLinkCount": 0,
+        "duringLinkValueEUR": 0,
+        "byYear": [
+          [
+            2017,
+            1,
+            49300
+          ]
+        ]
+      }
+    },
+    {
+      "nif": "501754083",
+      "displayName": "AH Bombeiros V. Terras de Bouro",
+      "canonicalName": "ASSOCIAÇAO HUMANITARIA BOMBEIROS VOLUNTARIOS TERRAS DE BOURO",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 14964,
+          "ongoing": true,
+          "declaredRole": "Vice-presidente Direção",
+          "declaredStartDate": "2025-04-04T23:00:00Z",
+          "declarationYear": 2026
+        }
+      ],
+      "tier": "B",
+      "exposure": {
+        "contractCount": 4,
+        "totalValueEUR": 37432.69,
+        "ajusteDiretoCount": 2,
+        "ajusteDiretoValueEUR": 17400,
+        "distinctBuyers": 3,
+        "firstYear": 2022,
+        "lastYear": 2026,
+        "duringLinkCount": 3,
+        "duringLinkValueEUR": 17542.69,
+        "byYear": [
+          [
+            2022,
+            1,
+            19890
+          ],
+          [
+            2025,
+            1,
+            8400
+          ],
+          [
+            2026,
+            2,
+            9142.69
+          ]
+        ]
+      }
+    },
+    {
+      "nif": "503408077",
+      "displayName": "ATAHCA",
+      "canonicalName": "ATAHCA - Associação de Desenvolvimento das Terras Altas do Homem Cávado e Ave",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 14964,
+          "ongoing": true,
+          "declaredRole": "Tesoureiro da direção",
+          "declaredStartDate": "2026-06-30T09:24:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "activity",
+          "declarationId": 14964,
+          "ongoing": true,
+          "declaredRole": "Presidente do órgão de gestão do GAL",
+          "declaredStartDate": "2026-08-03T09:29:00Z",
+          "declarationYear": 2026
+        }
+      ],
+      "tier": "B",
+      "exposure": {
+        "contractCount": 4,
+        "totalValueEUR": 37357.6,
+        "ajusteDiretoCount": 4,
+        "ajusteDiretoValueEUR": 37357.6,
+        "distinctBuyers": 2,
+        "firstYear": 2016,
+        "lastYear": 2023,
+        "duringLinkCount": 0,
+        "duringLinkValueEUR": 0,
+        "byYear": [
+          [
+            2016,
+            3,
+            24207.6
+          ],
+          [
+            2023,
+            1,
+            13150
+          ]
+        ]
+      }
+    }
+  ],
   "selfContracting": null,
   "totals": {
-    "linkedCompanies": 0,
-    "companiesWithContracts": 0,
-    "totalExposureEUR": 0
+    "linkedCompanies": 3,
+    "companiesWithContracts": 3,
+    "totalExposureEUR": 124090.29
   }
 }

@@ -8,12 +8,12 @@
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 2,
-    "supplierCount": 2,
-    "supplierTotalEUR": 65000,
+    "totalContracts": 3,
+    "supplierCount": 3,
+    "supplierTotalEUR": 100000,
     "buyerCount": 0,
     "buyerTotalEUR": 0
   },
@@ -30,13 +30,13 @@
       ],
       "ongoing": false,
       "exposure": {
-        "contractCount": 2,
-        "totalValueEUR": 65000,
+        "contractCount": 3,
+        "totalValueEUR": 100000,
         "ajusteDiretoCount": 1,
         "ajusteDiretoValueEUR": 25000,
-        "distinctBuyers": 2,
+        "distinctBuyers": 3,
         "firstYear": 2021,
-        "lastYear": 2023,
+        "lastYear": 2026,
         "duringLinkCount": 0,
         "duringLinkValueEUR": 0
       }
@@ -53,13 +53,13 @@
       ],
       "ongoing": false,
       "exposure": {
-        "contractCount": 2,
-        "totalValueEUR": 65000,
+        "contractCount": 3,
+        "totalValueEUR": 100000,
         "ajusteDiretoCount": 1,
         "ajusteDiretoValueEUR": 25000,
-        "distinctBuyers": 2,
+        "distinctBuyers": 3,
         "firstYear": 2021,
-        "lastYear": 2023,
+        "lastYear": 2026,
         "duringLinkCount": 2,
         "duringLinkValueEUR": 65000
       }
@@ -90,12 +90,28 @@
           "valueEUR": 0
         },
         "competitorCount": 0
+      },
+      {
+        "year": 2026,
+        "supplier": {
+          "count": 1,
+          "valueEUR": 35000
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
       }
     ],
     "byProcedureType": {
       "Concurso público": {
         "count": 1,
         "valueEUR": 40000
+      },
+      "Contratação excluída II": {
+        "count": 1,
+        "valueEUR": 35000
       },
       "Ajuste Direto Regime Geral": {
         "count": 1,
@@ -110,8 +126,17 @@
         "valueEUR": 40000,
         "discountPct": 0.8227,
         "otherPartyNif": "508786193",
-        "otherPartyName": "Unidade Local de Saúde do Alto Minho, E. P. E.",
+        "otherPartyName": "Unidade Local de Saúde do Alto Minho, EPE (ULSAM)",
         "object": "Serviços de Formação para a ULSAM - Áreas Específicas"
+      },
+      {
+        "id": 15482918,
+        "date": "2026-04-06",
+        "procedureType": "Contratação excluída II",
+        "valueEUR": 35000,
+        "otherPartyNif": "510103448",
+        "otherPartyName": "CENTRO HOSPITALAR E UNIVERSITÁRIO DE COIMBRA, EPE",
+        "object": "Curso \"Medical Response to Major Incidents (MRMI) para o Serviço de Urgência Geral"
       },
       {
         "id": 9940586,
@@ -132,7 +157,7 @@
         "valueEUR": 44000,
         "discountPct": 0.805,
         "otherPartyNif": "508786193",
-        "otherPartyName": "Unidade Local de Saúde do Alto Minho, E. P. E.",
+        "otherPartyName": "Unidade Local de Saúde do Alto Minho, EPE (ULSAM)",
         "object": "Serviços de Formação para a ULSAM - Áreas Específicas"
       },
       {
@@ -142,7 +167,7 @@
         "valueEUR": 26800,
         "discountPct": 0.8812,
         "otherPartyNif": "508786193",
-        "otherPartyName": "Unidade Local de Saúde do Alto Minho, E. P. E.",
+        "otherPartyName": "Unidade Local de Saúde do Alto Minho, EPE (ULSAM)",
         "object": "Serviços de Formação para a ULSAM - Áreas Específicas"
       },
       {
@@ -152,7 +177,7 @@
         "valueEUR": 21600,
         "discountPct": 0.9043,
         "otherPartyNif": "508786193",
-        "otherPartyName": "Unidade Local de Saúde do Alto Minho, E. P. E.",
+        "otherPartyName": "Unidade Local de Saúde do Alto Minho, EPE (ULSAM)",
         "object": "Serviços de Formação para a ULSAM - Áreas Específicas"
       },
       {
@@ -162,7 +187,7 @@
         "valueEUR": 18560,
         "discountPct": 0.9177,
         "otherPartyNif": "508786193",
-        "otherPartyName": "Unidade Local de Saúde do Alto Minho, E. P. E.",
+        "otherPartyName": "Unidade Local de Saúde do Alto Minho, EPE (ULSAM)",
         "object": "Serviços de Formação para a ULSAM - Áreas Específicas"
       }
     ],
@@ -191,14 +216,20 @@
         1
       ]
     },
-    "distinctBuyers": 2,
+    "distinctBuyers": 3,
     "distinctSuppliers": 0,
     "topBuyers": [
       {
         "nif": "508786193",
-        "name": "Unidade Local de Saúde do Alto Minho, E. P. E.",
+        "name": "Unidade Local de Saúde do Alto Minho, EPE (ULSAM)",
         "count": 1,
         "valueEUR": 40000
+      },
+      {
+        "nif": "510103448",
+        "name": "CENTRO HOSPITALAR E UNIVERSITÁRIO DE COIMBRA, EPE",
+        "count": 1,
+        "valueEUR": 35000
       },
       {
         "nif": "500051070",

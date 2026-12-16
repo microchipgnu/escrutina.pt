@@ -7,14 +7,14 @@
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 12,
+    "totalContracts": 15,
     "supplierCount": 0,
     "supplierTotalEUR": 0,
-    "buyerCount": 12,
-    "buyerTotalEUR": 460379.02
+    "buyerCount": 15,
+    "buyerTotalEUR": 649653.52
   },
   "politicians": [
     {
@@ -112,8 +112,8 @@
           "valueEUR": 0
         },
         "buyer": {
-          "count": 2,
-          "valueEUR": 150472
+          "count": 4,
+          "valueEUR": 228424.5
         },
         "competitorCount": 0
       }
@@ -157,6 +157,15 @@
         "object": "Limpeza florestal e construção de ponto de água para combate a incêndios florestais"
       },
       {
+        "id": 15740062,
+        "date": "2026-07-31",
+        "procedureType": "Consulta Prévia",
+        "valueEUR": 51952.5,
+        "otherPartyNif": "505796295",
+        "otherPartyName": "GUMERVIAS - CONSTRUÇÃO CIVIL E OBRAS PÚBLICAS, S.A.",
+        "object": "CPR E 2026/0003 - Reposição e reparação de infraestruturas e equipamentos públicos municipais de suporte às populações destruídos pelos incê"
+      },
+      {
         "id": 7294400,
         "date": "2020-05-25",
         "procedureType": "Consulta Prévia",
@@ -194,6 +203,16 @@
         "otherPartyNif": "510269931",
         "otherPartyName": "Pavisteel, Limitada",
         "object": "Construção de pontão com estrutura metálica e madeira"
+      },
+      {
+        "id": 15721677,
+        "date": "2026-10-01",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 26000,
+        "valueAmendedEUR": 31163.2,
+        "otherPartyNif": "507829409",
+        "otherPartyName": "Mudar D'Ares, Lda.",
+        "object": "Remodelação do Cemitério de Vila Cova do Covelo"
       },
       {
         "id": 7731457,
@@ -244,20 +263,20 @@
       "meanDiscountPct": null
     },
     "distinctBuyers": 0,
-    "distinctSuppliers": 6,
+    "distinctSuppliers": 7,
     "topBuyers": [],
     "topSuppliers": [
+      {
+        "nif": "505796295",
+        "name": "Gumervias - Construção Civil e Obras Públicas, Lda.",
+        "count": 2,
+        "valueEUR": 112597.9
+      },
       {
         "nif": "503335096",
         "name": "Irmãos Almeida Cabral, Lda.",
         "count": 1,
         "valueEUR": 111322
-      },
-      {
-        "nif": "505796295",
-        "name": "Gumervias - Construção Civil e Obras Públicas, Lda.",
-        "count": 1,
-        "valueEUR": 60645.4
       },
       {
         "nif": "507068211",
@@ -276,6 +295,12 @@
         "name": "Pavisteel, Limitada",
         "count": 1,
         "valueEUR": 28608.59
+      },
+      {
+        "nif": "507829409",
+        "name": "Mudar D'Ares, Lda.",
+        "count": 1,
+        "valueEUR": 26000
       },
       {
         "nif": "503020192",

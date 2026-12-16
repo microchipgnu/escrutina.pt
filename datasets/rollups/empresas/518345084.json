@@ -7,12 +7,12 @@
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 1,
-    "supplierCount": 1,
-    "supplierTotalEUR": 16670,
+    "totalContracts": 2,
+    "supplierCount": 2,
+    "supplierTotalEUR": 34075.66,
     "buyerCount": 0,
     "buyerTotalEUR": 0
   },
@@ -27,15 +27,15 @@
       "roles": [],
       "ongoing": true,
       "exposure": {
-        "contractCount": 1,
-        "totalValueEUR": 16670,
-        "ajusteDiretoCount": 0,
-        "ajusteDiretoValueEUR": 0,
-        "distinctBuyers": 1,
+        "contractCount": 2,
+        "totalValueEUR": 34075.66,
+        "ajusteDiretoCount": 1,
+        "ajusteDiretoValueEUR": 17405.66,
+        "distinctBuyers": 2,
         "firstYear": 2026,
         "lastYear": 2026,
-        "duringLinkCount": 1,
-        "duringLinkValueEUR": 16670
+        "duringLinkCount": 2,
+        "duringLinkValueEUR": 34075.66
       }
     }
   ],
@@ -44,8 +44,8 @@
       {
         "year": 2026,
         "supplier": {
-          "count": 1,
-          "valueEUR": 16670
+          "count": 2,
+          "valueEUR": 34075.66
         },
         "buyer": {
           "count": 0,
@@ -55,12 +55,25 @@
       }
     ],
     "byProcedureType": {
+      "Ajuste Direto Regime Geral": {
+        "count": 1,
+        "valueEUR": 17405.66
+      },
       "Consulta Prévia": {
         "count": 1,
         "valueEUR": 16670
       }
     },
     "supplierTop": [
+      {
+        "id": 15645871,
+        "date": "2026-09-02",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 17405.66,
+        "otherPartyNif": "510840825",
+        "otherPartyName": "União das Freguesias de Vale do Seixo e Vila Garcia",
+        "object": "Manutenção e conservação de caminhos, arruamentos e pavimentos pedonais"
+      },
       {
         "id": 14908224,
         "date": "2026-04-20",
@@ -117,9 +130,15 @@
       "withAnuncioCount": 0,
       "meanDiscountPct": null
     },
-    "distinctBuyers": 1,
+    "distinctBuyers": 2,
     "distinctSuppliers": 0,
     "topBuyers": [
+      {
+        "nif": "510840825",
+        "name": "União das Freguesias de Vale do Seixo e Vila Garcia",
+        "count": 1,
+        "valueEUR": 17405.66
+      },
       {
         "nif": "501143726",
         "name": "Município de Trancoso",

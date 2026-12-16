@@ -1,11 +1,21 @@
 {
   "schemaVersion": 1,
   "nif": "510837832",
-  "canonicalName": null,
+  "canonicalName": "União das Freguesias de Maxial e Monte Redondo",
   "declaredNames": [
     "União Freguesias Maxial e Monte Redondo"
   ],
-  "lifetime": null,
+  "country": {
+    "name": "Portugal",
+    "code": "PRT"
+  },
+  "lifetime": {
+    "totalContracts": 2,
+    "supplierCount": 0,
+    "supplierTotalEUR": 0,
+    "buyerCount": 2,
+    "buyerTotalEUR": 22100
+  },
   "politicians": [
     {
       "holderId": 11160,
@@ -22,10 +32,40 @@
     }
   ],
   "activity": {
-    "perYear": [],
+    "perYear": [
+      {
+        "year": 2026,
+        "supplier": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "buyer": {
+          "count": 2,
+          "valueEUR": 22100
+        },
+        "competitorCount": 0
+      }
+    ],
     "byProcedureType": {},
     "supplierTop": [],
-    "buyerTop": [],
+    "buyerTop": [
+      {
+        "id": 15470893,
+        "date": "2026-07-13",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 14600,
+        "otherPartyNif": "513415734",
+        "otherPartyName": "Localgest - Serviços de Contabilidade e Gestão, Unipessoal Lda",
+        "object": "Aquisição de Serviços de Consultoria Autárquica, Financeira, Apoio Técnico aos Procedimentos e Recursos Humanos"
+      },
+      {
+        "id": 15470757,
+        "date": "2026-07-15",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 7500,
+        "object": "Aquisição de Serviços de Retroescavadora"
+      }
+    ],
     "competitorTop": [],
     "supplierNotShown": {
       "count": 0,
@@ -44,8 +84,15 @@
       "meanDiscountPct": null
     },
     "distinctBuyers": 0,
-    "distinctSuppliers": 0,
+    "distinctSuppliers": 1,
     "topBuyers": [],
-    "topSuppliers": []
+    "topSuppliers": [
+      {
+        "nif": "513415734",
+        "name": "Localgest - Serviços de Contabilidade e Gestão, Unipessoal Lda",
+        "count": 1,
+        "valueEUR": 14600
+      }
+    ]
   }
 }

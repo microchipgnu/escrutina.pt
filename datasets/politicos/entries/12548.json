@@ -1,0 +1,125 @@
+{
+  "schemaVersion": 1,
+  "holderId": 12548,
+  "name": "Rogério Duarte Costa",
+  "nif": null,
+  "oppositionKeys": [],
+  "declarations": [
+    {
+      "declarationId": 14903,
+      "natureType": 1,
+      "natureTypeLabel": "Inicial",
+      "year": 2026,
+      "startDate": "2026-03-30T09:50:00.000Z",
+      "endDate": "2028-12-31T10:50:00.000Z",
+      "entity": "Águas do Centro Litoral, S.A.",
+      "board": "Conselho de Administração",
+      "role": "Vogal",
+      "deliveryDate": "2026-10-02T16:28:23.407Z"
+    }
+  ],
+  "mostRecentDeclarationId": 14903,
+  "content": [
+    {
+      "declarationId": 14903,
+      "fields": [
+        {
+          "uuid": "d34723dc-dc8f-4515-abc3-eb2a16d58ed1",
+          "label": "Outro Titular",
+          "type": "Text",
+          "value": "Rogério Duarte Costa"
+        },
+        {
+          "uuid": "b8de313d-cc0d-445d-b211-368794d7a2df",
+          "label": "Exercício de funções em regime de exclusividade",
+          "type": "RadioBtn",
+          "value": "1"
+        },
+        {
+          "uuid": "54854c64-5845-40bb-a536-8c03da55420a",
+          "label": "Sexo",
+          "type": "RadioBtn",
+          "value": "M"
+        },
+        {
+          "uuid": "a5bf96eb-8af0-4c05-bb76-a15f57f8490d",
+          "label": "Naturalidade",
+          "type": "Text",
+          "value": "Coimbra"
+        },
+        {
+          "uuid": "25fa81a1-70d2-4fca-8292-4717ba2e8cdb",
+          "label": "Data nascimento",
+          "type": "DatePicker",
+          "value": "1980-05-31T00:00:00"
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826211",
+          "label": "Estado Civil",
+          "type": "Multiselect",
+          "value": 0
+        },
+        {
+          "uuid": "2b75bfd8-392e-49d7-866f-1353a5e765c3",
+          "label": "Concelho",
+          "type": "Text",
+          "value": "COIMBRA"
+        }
+      ],
+      "lists": [
+        {
+          "templateUuid": "70fdd906-58d5-4682-967d-90ae90805436",
+          "rowIndex": 0,
+          "cells": {
+            "col4": null,
+            "col17": 0.0001,
+            "col18": null,
+            "col19": null
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 0,
+          "cells": {
+            "col1": "Diretor Indústria",
+            "col2": "Applus Portugal",
+            "col3": "74900 - Outras actividades de consultoria, científicas, técn",
+            "col4": "Rua João de Rianho, Nº 33 4480-195 Vila do Conde",
+            "col5": "1",
+            "col6": "2025-03-17T11:24:00Z",
+            "col7": "2026-03-27T11:24:00Z",
+            "col8": null,
+            "col9": "510493858"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 1,
+          "cells": {
+            "col1": "Diretor Geral",
+            "col2": "EISP Qualidade Unipessoal Lda",
+            "col3": "71120 - Engenharia e técnicas afins",
+            "col4": "Rua Joaquim Agostinho, Nº 183 4410-276 Canelas",
+            "col5": "1",
+            "col6": "2016-02-01T11:27:00Z",
+            "col7": "2025-03-14T11:27:00Z",
+            "col8": null,
+            "col9": "513105336"
+          }
+        }
+      ],
+      "hiddenByReason": {
+        "0": 238,
+        "1": 119,
+        "4": 10,
+        "5": 1
+      }
+    }
+  ],
+  "provenance": {
+    "sourceId": "entidade_transparencia",
+    "sourceUrl": "https://entidadetransparencia.pt/titularidades/holder-12548/declaracoes",
+    "fetchedAt": "2026-12-16T16:12:01.252Z",
+    "extractorVersion": "ept-declarations@0.2.0"
+  }
+}

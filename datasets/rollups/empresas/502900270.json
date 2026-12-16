@@ -7,12 +7,12 @@
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 38,
-    "supplierCount": 38,
-    "supplierTotalEUR": 1449591.23,
+    "totalContracts": 41,
+    "supplierCount": 41,
+    "supplierTotalEUR": 1523091.23,
     "buyerCount": 0,
     "buyerTotalEUR": 0
   },
@@ -29,15 +29,15 @@
       ],
       "ongoing": true,
       "exposure": {
-        "contractCount": 38,
-        "totalValueEUR": 1449591.23,
-        "ajusteDiretoCount": 38,
-        "ajusteDiretoValueEUR": 1449591.23,
-        "distinctBuyers": 18,
+        "contractCount": 41,
+        "totalValueEUR": 1523091.23,
+        "ajusteDiretoCount": 40,
+        "ajusteDiretoValueEUR": 1485591.23,
+        "distinctBuyers": 20,
         "firstYear": 2012,
         "lastYear": 2026,
-        "duringLinkCount": 12,
-        "duringLinkValueEUR": 605900
+        "duringLinkCount": 15,
+        "duringLinkValueEUR": 679400
       }
     }
   ],
@@ -202,8 +202,8 @@
       {
         "year": 2026,
         "supplier": {
-          "count": 4,
-          "valueEUR": 178400
+          "count": 7,
+          "valueEUR": 251900
         },
         "buyer": {
           "count": 0,
@@ -214,8 +214,12 @@
     ],
     "byProcedureType": {
       "Ajuste Direto Regime Geral": {
-        "count": 38,
-        "valueEUR": 1449591.23
+        "count": 40,
+        "valueEUR": 1485591.23
+      },
+      "Consulta Prévia": {
+        "count": 1,
+        "valueEUR": 37500
       }
     },
     "supplierTop": [
@@ -387,8 +391,17 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 37500,
         "otherPartyNif": "503093742",
-        "otherPartyName": "AdP - Águas de Portugal, SGPS, S. A.",
+        "otherPartyName": "AdP - Águas de Portugal, SGPS, SA",
         "object": "Consultoria jurídica em parcerias entre o Estado e as autarquias locais para a exploração e gestão de sistemas municipais de abastecimento p"
+      },
+      {
+        "id": 15516844,
+        "date": "2026-08-18",
+        "procedureType": "Consulta Prévia",
+        "valueEUR": 37500,
+        "otherPartyNif": "507023129",
+        "otherPartyName": "Lisboa Ocidental, SRU - Sociedade de Reabilitação Urbana EM, SA",
+        "object": "Aquisição se Serviços"
       },
       {
         "id": 9978713,
@@ -396,7 +409,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 31200,
         "otherPartyNif": "510832806",
-        "otherPartyName": "Freguesia de Alvalade",
+        "otherPartyName": "Freguesia de Alvalade (Lisboa)",
         "object": "Aquisição de serviços de consultoria jurídica e representação judiciária"
       },
       {
@@ -405,7 +418,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 31200,
         "otherPartyNif": "510832806",
-        "otherPartyName": "Freguesia de Alvalade",
+        "otherPartyName": "Freguesia de Alvalade (Lisboa)",
         "object": "“Aquisição de Serviços de consultoria jurídica e representação judiciária” - Processo n.º 13/AJ/JFA/2024"
       },
       {
@@ -414,7 +427,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 31200,
         "otherPartyNif": "510832806",
-        "otherPartyName": "Freguesia de Alvalade",
+        "otherPartyName": "Freguesia de Alvalade (Lisboa)",
         "object": "Aquisição de serviços de consultoria jurídica e representação judiciária - processo n.º 9/AJ/JFA/2025"
       },
       {
@@ -432,7 +445,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 26200,
         "otherPartyNif": "510832806",
-        "otherPartyName": "Freguesia de Alvalade",
+        "otherPartyName": "Freguesia de Alvalade (Lisboa)",
         "object": "Aquisição de serviços de consultoria jurídica e representação judiciaria"
       },
       {
@@ -450,7 +463,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 24132.73,
         "otherPartyNif": "500498601",
-        "otherPartyName": "C.P. Caminhos de Ferro Portugueses, E.P",
+        "otherPartyName": "CP - Comboios de Portugal, E.P.E.",
         "object": "Prestação de serviços jurídicos"
       },
       {
@@ -459,7 +472,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 19950,
         "otherPartyNif": "503271055",
-        "otherPartyName": "Banco Português de Fomento, S. A.",
+        "otherPartyName": "Banco Português de Fomento, SA",
         "object": "O procedimento tem por objeto principal a aquisição de serviços de assessoria jurídica para análise e acompanhamento de operações dos instru"
       },
       {
@@ -468,7 +481,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 19575,
         "otherPartyNif": "503271055",
-        "otherPartyName": "Banco Português de Fomento, S. A.",
+        "otherPartyName": "Banco Português de Fomento, SA",
         "object": "ASSESSORIA JURÍDICA FUNDO DE COINVESTIMENTO 200M (FUNDO 200M)"
       },
       {
@@ -477,7 +490,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 19471.84,
         "otherPartyNif": "501305912",
-        "otherPartyName": "Município de Matosinhos",
+        "otherPartyName": "Câmara Municipal de Matosinhos",
         "object": "PROC. N.º 88/2015 - PATROCÍNIO JUDICIÁRIO"
       },
       {
@@ -486,7 +499,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 18000,
         "otherPartyNif": "504763202",
-        "otherPartyName": "Águas e Parque Biológico de Gaia, E. E. M.",
+        "otherPartyName": "Águas de Gaia, EM, SA",
         "object": "Ajuste Direto nº. 21-C2/2015 - A prestação de serviços em causa tem por objetivo desencadear os meios judiciais adequados contra o processo "
       },
       {
@@ -504,8 +517,26 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 18000,
         "otherPartyNif": "508326567",
-        "otherPartyName": "Águas de São João, E. M., S. A.",
+        "otherPartyName": "Águas de São João, EM, SA",
         "object": "Prestação de Serviços Jurídicos contra o processo de reestruturação do sector das águas"
+      },
+      {
+        "id": 15645781,
+        "date": "2026-03-10",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 18000,
+        "otherPartyNif": "510832873",
+        "otherPartyName": "Freguesia de Areeiro",
+        "object": "Aquisição de serviços Assessoria e apoio Jurídico no âmbito do direito administrativo, com especial enfoque no Apoio ao Executivo e ao Núcle"
+      },
+      {
+        "id": 15651112,
+        "date": "2026-09-10",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 18000,
+        "otherPartyNif": "510832873",
+        "otherPartyName": "Freguesia de Areeiro",
+        "object": "Aquisição, em regime de avença, de serviços de assessoria e apoio jurídico no âmbito do direito administrativo, com especial enfoque no apoi"
       },
       {
         "id": 1966690,
@@ -531,7 +562,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 11500,
         "otherPartyNif": "514387130",
-        "otherPartyName": "Águas do Tejo Atlântico, S. A.",
+        "otherPartyName": "Águas do Tejo Atlântico, SA",
         "object": "Aquisição de Parecer de Direito em matéria de Contratação Pública"
       },
       {
@@ -572,7 +603,7 @@
         "valueAmendedEUR": 269500,
         "discountPct": 0.7255,
         "otherPartyNif": "503271055",
-        "otherPartyName": "Banco Português de Fomento, S. A.",
+        "otherPartyName": "Banco Português de Fomento, SA",
         "object": "Aquisição de serviços jurídicos para patrocínio judiciário para a direção de contencioso do BPF E SGM"
       },
       {
@@ -581,7 +612,7 @@
         "procedureType": "Ao abrigo de acordo-quadro (art.º 259.º)",
         "valueEUR": 149500,
         "otherPartyNif": "508069645",
-        "otherPartyName": "Parque Escolar, E. P. E.",
+        "otherPartyName": "Construção Pública, EPE",
         "object": "PE_15096_AAQ - PRESTAÇÃO DE SERVIÇOS N.º 2 DE PATROCÍNIO JUDICIÁRIO DA PARQUE ESCOLAR, AO ABRIGO DO ACORDO QUADRO N.º 19/2014, CELEBRADO COM"
       },
       {
@@ -590,7 +621,7 @@
         "procedureType": "Ao abrigo de acordo-quadro (art.º 259.º)",
         "valueEUR": 107637,
         "otherPartyNif": "508069645",
-        "otherPartyName": "Parque Escolar, E. P. E.",
+        "otherPartyName": "Construção Pública, EPE",
         "object": "PE_15010_AAQ - PRESTAÇÃO DE SERVIÇOS N.º 1 DE PATROCÍNIO JUDICIÁRIO DA PARQUE ESCOLAR, AO ABRIGO DO ACORDO QUADRO N.º 19/2014, CELEBRADO COM"
       },
       {
@@ -599,7 +630,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 74400,
         "otherPartyNif": "507023129",
-        "otherPartyName": "Lisboa Ocidental, SRU - Sociedade de Reabilitação Urbana E. M., S. A.",
+        "otherPartyName": "Lisboa Ocidental, SRU - Sociedade de Reabilitação Urbana EM, SA",
         "object": "AQUISIÇÃO DE SERVIÇOS DE CONSULTORIA E APOIO NA AREA DO DIREITO DO TRABALHO"
       },
       {
@@ -608,7 +639,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 74000,
         "otherPartyNif": "503271055",
-        "otherPartyName": "Banco Português de Fomento, S. A.",
+        "otherPartyName": "Banco Português de Fomento, SA",
         "object": "Serviços de assessoria jurídica para apoio à Direção de Capital e Dívida"
       },
       {
@@ -619,7 +650,7 @@
         "valueAmendedEUR": 58788,
         "discountPct": 0.9401,
         "otherPartyNif": "503271055",
-        "otherPartyName": "Banco Português de Fomento, S. A.",
+        "otherPartyName": "Banco Português de Fomento, SA",
         "object": "Aquisição de serviços jurídicos para patrocínio judiciário para a direção de contencioso do BPF E SGM"
       },
       {
@@ -630,7 +661,7 @@
         "valueAmendedEUR": 58788,
         "discountPct": 0.9401,
         "otherPartyNif": "503271055",
-        "otherPartyName": "Banco Português de Fomento, S. A.",
+        "otherPartyName": "Banco Português de Fomento, SA",
         "object": "Aquisição de serviços jurídicos para patrocínio judiciário para a direção de contencioso do BPF E SGM"
       },
       {
@@ -639,7 +670,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 40000,
         "otherPartyNif": "503024260",
-        "otherPartyName": "ANI - Agência Nacional de Inovação, S.A.",
+        "otherPartyName": "Agência para a Investigação e Inovação - AI², EPE",
         "object": "Aquisição de serviços de assessoria jurídica e patrocínio judiciário"
       },
       {
@@ -648,7 +679,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 35847,
         "otherPartyNif": "506320120",
-        "otherPartyName": "Agência para o Investimento e Comércio Externo de Portugal, E. P. E.",
+        "otherPartyName": "Agência para o Investimento e Comércio Externo de Portugal, EPE",
         "object": "Aquisição de serviços de consultoria para a execução da medida 5 do Programa Simplex + 2017"
       },
       {
@@ -659,7 +690,7 @@
         "valueAmendedEUR": 23200,
         "discountPct": 0.9764,
         "otherPartyNif": "503271055",
-        "otherPartyName": "Banco Português de Fomento, S. A.",
+        "otherPartyName": "Banco Português de Fomento, SA",
         "object": "Aquisição de serviços jurídicos para patrocínio judiciário para a direção de contencioso do BPF E SGM"
       },
       {
@@ -669,7 +700,7 @@
         "valueEUR": 8500,
         "discountPct": 0.9913,
         "otherPartyNif": "503271055",
-        "otherPartyName": "Banco Português de Fomento, S. A.",
+        "otherPartyName": "Banco Português de Fomento, SA",
         "object": "Aquisição de serviços jurídicos para patrocínio judiciário para a direção de contencioso do BPF E SGM"
       },
       {
@@ -679,7 +710,7 @@
         "valueEUR": 8500,
         "discountPct": 0.9913,
         "otherPartyNif": "503271055",
-        "otherPartyName": "Banco Português de Fomento, S. A.",
+        "otherPartyName": "Banco Português de Fomento, SA",
         "object": "Aquisição de serviços jurídicos para patrocínio judiciário para a direção de contencioso do BPF E SGM"
       },
       {
@@ -689,7 +720,7 @@
         "valueEUR": 8500,
         "discountPct": 0.9913,
         "otherPartyNif": "503271055",
-        "otherPartyName": "Banco Português de Fomento, S. A.",
+        "otherPartyName": "Banco Português de Fomento, SA",
         "object": "Aquisição de serviços jurídicos para patrocínio judiciário para a direção de contencioso do BPF E SGM"
       }
     ],
@@ -709,7 +740,7 @@
       "withAnuncioCount": 0,
       "meanDiscountPct": null
     },
-    "distinctBuyers": 18,
+    "distinctBuyers": 20,
     "distinctSuppliers": 0,
     "topBuyers": [
       {
@@ -726,7 +757,7 @@
       },
       {
         "nif": "510832806",
-        "name": "Freguesia de Alvalade",
+        "name": "Freguesia de Alvalade (Lisboa)",
         "count": 5,
         "valueEUR": 151000
       },
@@ -750,7 +781,7 @@
       },
       {
         "nif": "503271055",
-        "name": "Banco Português de Fomento, S. A.",
+        "name": "Banco Português de Fomento, SA",
         "count": 2,
         "valueEUR": 39525
       },
@@ -762,15 +793,15 @@
       },
       {
         "nif": "503093742",
-        "name": "AdP - Águas de Portugal, SGPS, S. A.",
+        "name": "AdP - Águas de Portugal, SGPS, SA",
         "count": 1,
         "valueEUR": 37500
       },
       {
-        "nif": "500498601",
-        "name": "C.P. Caminhos de Ferro Portugueses, E.P",
+        "nif": "507023129",
+        "name": "Lisboa Ocidental, SRU - Sociedade de Reabilitação Urbana EM, SA",
         "count": 1,
-        "valueEUR": 24132.73
+        "valueEUR": 37500
       }
     ],
     "topSuppliers": []

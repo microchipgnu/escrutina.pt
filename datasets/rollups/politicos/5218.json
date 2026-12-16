@@ -5,6 +5,15 @@
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-5218/declaracoes",
   "offices": [
     {
+      "role": "Vereador",
+      "entity": "Câmara Municipal de Coimbra",
+      "board": "Câmara Municipal",
+      "startDate": "2025-11-04T00:00:00.000Z",
+      "endDate": null,
+      "natureTypeLabel": "Inicial",
+      "year": 2026
+    },
+    {
       "role": "Deputado",
       "entity": "Assembleia da República",
       "board": "Assembleia da República",
@@ -23,14 +32,14 @@
       "year": 2024
     }
   ],
-  "declarationCount": 2,
-  "mostRecentDeclarationId": 4510,
+  "declarationCount": 3,
+  "mostRecentDeclarationId": 14627,
   "parliamentary": null,
   "companies": [
     {
       "nif": "500918880",
       "displayName": "Fidelidade companhia de seguros SA",
-      "canonicalName": "Fidelidade Companhia de Seguros, S.A.",
+      "canonicalName": "Companhia de Seguros Fidelidade SA",
       "links": [
         {
           "kind": "activity",
@@ -53,15 +62,15 @@
       ],
       "tier": "C",
       "exposure": {
-        "contractCount": 3153,
-        "totalValueEUR": 455339348.71,
-        "ajusteDiretoCount": 1145,
-        "ajusteDiretoValueEUR": 53527428.52,
-        "distinctBuyers": 619,
+        "contractCount": 3313,
+        "totalValueEUR": 481138744.59,
+        "ajusteDiretoCount": 1179,
+        "ajusteDiretoValueEUR": 55292189.63,
+        "distinctBuyers": 627,
         "firstYear": 2012,
         "lastYear": 2026,
-        "duringLinkCount": 65,
-        "duringLinkValueEUR": 5838459.95,
+        "duringLinkCount": 69,
+        "duringLinkValueEUR": 6282658.67,
         "byYear": [
           [
             2012,
@@ -85,58 +94,58 @@
           ],
           [
             2016,
-            175,
-            15883488.28
+            179,
+            15952774.97
           ],
           [
             2017,
-            218,
-            20248850.69
+            226,
+            21675637.9
           ],
           [
             2018,
-            211,
-            30233798.5
+            213,
+            30422614.28
           ],
           [
             2019,
-            267,
-            39962260.73
+            270,
+            40117532.93
           ],
           [
             2020,
-            238,
-            24420514.31
+            246,
+            26998158.36
           ],
           [
             2021,
-            235,
-            36854606.22
+            242,
+            38053688.22
           ],
           [
             2022,
-            257,
-            24766877.82
+            272,
+            26276901.98
           ],
           [
             2023,
-            281,
-            52658575.68
+            288,
+            52789341.77
           ],
           [
             2024,
-            335,
-            71663817.16
+            344,
+            75175910.33
           ],
           [
             2025,
             322,
-            52344697.33
+            52430768
           ],
           [
             2026,
-            179,
-            39223604.72
+            270,
+            53843493.54
           ]
         ]
       }
@@ -207,6 +216,24 @@
       "links": [
         {
           "kind": "activity",
+          "declarationId": 14627,
+          "ongoing": false,
+          "declaredRole": "Assembleia de Freguesia",
+          "declaredStartDate": "2021-12-27T00:00:00Z",
+          "declaredEndDate": "2025-10-10T23:00:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "support",
+          "declarationId": 14627,
+          "ongoing": false,
+          "declaredRole": "Senhas de Presença",
+          "declaredStartDate": "2021-12-27T21:52:00Z",
+          "declaredEndDate": "2025-10-10T23:00:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "activity",
           "declarationId": 4510,
           "ongoing": true,
           "declaredRole": "Assembleia de Freguesia",
@@ -232,12 +259,30 @@
       ],
       "tier": "C",
       "exposure": null
+    },
+    {
+      "nif": "600054128",
+      "displayName": "Assembleia da república",
+      "canonicalName": "Assembleia da República",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 14627,
+          "ongoing": false,
+          "declaredRole": "Deputado",
+          "declaredStartDate": "2024-03-26T00:00:00Z",
+          "declaredEndDate": "2025-06-01T23:00:00Z",
+          "declarationYear": 2026
+        }
+      ],
+      "tier": "C",
+      "exposure": null
     }
   ],
   "selfContracting": null,
   "totals": {
-    "linkedCompanies": 3,
+    "linkedCompanies": 4,
     "companiesWithContracts": 2,
-    "totalExposureEUR": 455549574.92
+    "totalExposureEUR": 481348970.8
   }
 }

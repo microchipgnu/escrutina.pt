@@ -7,12 +7,12 @@
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 28,
-    "supplierCount": 28,
-    "supplierTotalEUR": 3546461.52,
+    "totalContracts": 29,
+    "supplierCount": 29,
+    "supplierTotalEUR": 3565991.52,
     "buyerCount": 0,
     "buyerTotalEUR": 0
   },
@@ -29,10 +29,10 @@
       ],
       "ongoing": false,
       "exposure": {
-        "contractCount": 28,
-        "totalValueEUR": 3546461.52,
-        "ajusteDiretoCount": 19,
-        "ajusteDiretoValueEUR": 1192088.35,
+        "contractCount": 29,
+        "totalValueEUR": 3565991.52,
+        "ajusteDiretoCount": 20,
+        "ajusteDiretoValueEUR": 1211618.35,
         "distinctBuyers": 7,
         "firstYear": 2017,
         "lastYear": 2026,
@@ -94,8 +94,8 @@
       {
         "year": 2023,
         "supplier": {
-          "count": 12,
-          "valueEUR": 1574701.53
+          "count": 11,
+          "valueEUR": 1416503.53
         },
         "buyer": {
           "count": 0,
@@ -130,14 +130,14 @@
       {
         "year": 2026,
         "supplier": {
-          "count": 1,
-          "valueEUR": 13145
+          "count": 2,
+          "valueEUR": 32675
         },
         "buyer": {
           "count": 0,
           "valueEUR": 0
         },
-        "competitorCount": 0
+        "competitorCount": 6
       }
     ],
     "byProcedureType": {
@@ -147,7 +147,7 @@
       },
       "Ajuste Direto Regime Geral": {
         "count": 20,
-        "valueEUR": 1350286.35
+        "valueEUR": 1211618.35
       },
       "Consulta Prévia": {
         "count": 3,
@@ -224,15 +224,6 @@
         "object": "P217/2023 - Fornecimento de Matéria Prima Alimentar e Não Alimentar para Confeção de Refeições Escolares (94843/2023)"
       },
       {
-        "id": 10435897,
-        "date": "2023-12-28",
-        "procedureType": "Ajuste Direto Regime Geral",
-        "valueEUR": 158198,
-        "otherPartyNif": "501280740",
-        "otherPartyName": "Município de Ourém",
-        "object": "P217/2023 - Fornecimento de Matéria Prima Alimentar e Não Alimentar para Confeção de Refeições Escolares (94843/2023)"
-      },
-      {
         "id": 10374436,
         "date": "2023-11-22",
         "procedureType": "Ajuste Direto Regime Geral",
@@ -285,7 +276,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 36004.67,
         "otherPartyNif": "600082490",
-        "otherPartyName": "Autoridade Nacional de Protecção Civil",
+        "otherPartyName": "Autoridade Nacional de Emergência e Proteção Civil",
         "object": "Aquisição de serviços para fornecimento de refeições no âmbito de \"Operação Fátima2017\""
       },
       {
@@ -306,6 +297,15 @@
         "otherPartyNif": "501280740",
         "otherPartyName": "Município de Ourém",
         "object": "P149/2022 - Aquisição de refeições para famílias deslocadas da Ucrânia, entre 01 de setembro e 31 de dezembro"
+      },
+      {
+        "id": 15645476,
+        "date": "2026-08-10",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 19530,
+        "otherPartyNif": "501280740",
+        "otherPartyName": "Município de Ourém",
+        "object": "P267/2026 - Fornecimento de Refeições para Equipas de desobstrução da Rede Viária Florestal |no âmbito de danos provocados pela Tempestade K"
       },
       {
         "id": 11455591,
@@ -388,7 +388,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 12240,
         "otherPartyNif": "517638754",
-        "otherPartyName": "Comissão de Coordenação e Desenvolvimento Regional do Centro, I. P.",
+        "otherPartyName": "Comissão de Coordenação e Desenvolvimento Regional do Centro, IP",
         "object": "Catering GAZELA 2024"
       },
       {
@@ -435,10 +435,41 @@
         "date": "2025-08-07",
         "procedureType": "Concurso público",
         "valueEUR": 992801.7,
+        "valueAmendedEUR": 992801.7,
         "discountPct": 0.381,
         "otherPartyNif": "501280740",
         "otherPartyName": "Município de Ourém",
         "object": "P085/2025 - Fornecimento de Matéria Prima e Serviços para as Refeições Escolares - Ano Letivo de 2025-2026 (9771/2025)"
+      },
+      {
+        "id": 15650849,
+        "date": "2026-07-31",
+        "procedureType": "Concurso público",
+        "valueEUR": 507250,
+        "discountPct": 0.6933,
+        "otherPartyNif": "501280740",
+        "otherPartyName": "Município de Ourém",
+        "object": "P180/2026 - Fornecimento de Matéria Prima e Serviços para as Refeições Escolares - 4 Lotes - Ano Letivo de 2026-2027 (34526/2026)"
+      },
+      {
+        "id": 15369947,
+        "date": "2026-07-17",
+        "procedureType": "Concurso público",
+        "valueEUR": 470274.48,
+        "discountPct": 0.2051,
+        "otherPartyNif": "501955151",
+        "otherPartyName": "Centro de estudos de Fátima",
+        "object": "FORNECIMENTO DE REFEIÇÕES ESCOLARES A ALUNOS E COLABORADORES DURANTE O PERIODO DE 01.09.2026 A 31.08.2028"
+      },
+      {
+        "id": 15486375,
+        "date": "2026-07-31",
+        "procedureType": "Concurso público",
+        "valueEUR": 262489,
+        "discountPct": 0.3433,
+        "otherPartyNif": "506605949",
+        "otherPartyName": "Município de Alvaiázere",
+        "object": "Aquisição de serviços de confeção e fornecimento de refeições em contexto educativo e de ocupação de tempos livres"
       },
       {
         "id": 11747936,
@@ -466,6 +497,7 @@
         "date": "2025-08-07",
         "procedureType": "Concurso público",
         "valueEUR": 239641.6,
+        "valueAmendedEUR": 239641.6,
         "discountPct": 0.8506,
         "otherPartyNif": "501280740",
         "otherPartyName": "Município de Ourém",
@@ -483,6 +515,16 @@
         "object": "P058/2024 - Fornecimento de Matéria Prima e Serviços para as Refeições Escolares - Ano Letivo de 2024-2025 (11641/2024)"
       },
       {
+        "id": 15651243,
+        "date": "2026-07-31",
+        "procedureType": "Concurso público",
+        "valueEUR": 227292,
+        "discountPct": 0.8626,
+        "otherPartyNif": "501280740",
+        "otherPartyName": "Município de Ourém",
+        "object": "P180/2026 - Fornecimento de Matéria Prima e Serviços para as Refeições Escolares - 4 Lotes - Ano Letivo de 2026-2027 (34526/2026)"
+      },
+      {
         "id": 10226633,
         "date": "2023-09-05",
         "procedureType": "Concurso público",
@@ -491,6 +533,26 @@
         "otherPartyNif": "501280740",
         "otherPartyName": "Município de Ourém",
         "object": "P115/2023 - Fornecimento de Matéria Prima e Serviços para as Refeições Escolares - Ano Letivo de 2023-2024"
+      },
+      {
+        "id": 15651023,
+        "date": "2026-07-31",
+        "procedureType": "Concurso público",
+        "valueEUR": 212212.53,
+        "discountPct": 0.8717,
+        "otherPartyNif": "501280740",
+        "otherPartyName": "Município de Ourém",
+        "object": "P180/2026 - Fornecimento de Matéria Prima e Serviços para as Refeições Escolares - 4 Lotes - Ano Letivo de 2026-2027 (34526/2026)"
+      },
+      {
+        "id": 15650975,
+        "date": "2026-07-31",
+        "procedureType": "Concurso público",
+        "valueEUR": 208692,
+        "discountPct": 0.8738,
+        "otherPartyNif": "501280740",
+        "otherPartyName": "Município de Ourém",
+        "object": "P180/2026 - Fornecimento de Matéria Prima e Serviços para as Refeições Escolares - 4 Lotes - Ano Letivo de 2026-2027 (34526/2026)"
       },
       {
         "id": 9434207,
@@ -546,7 +608,7 @@
         "nif": "501280740",
         "name": "Município de Ourém",
         "count": 16,
-        "valueEUR": 3251864.6
+        "valueEUR": 3113196.6
       },
       {
         "nif": "501955151",
@@ -556,7 +618,7 @@
       },
       {
         "nif": "600082490",
-        "name": "Autoridade Nacional de Protecção Civil",
+        "name": "Autoridade Nacional de Emergência e Proteção Civil",
         "count": 5,
         "valueEUR": 85356.24
       },
@@ -580,7 +642,7 @@
       },
       {
         "nif": "517638754",
-        "name": "Comissão de Coordenação e Desenvolvimento Regional do Centro, I. P.",
+        "name": "Comissão de Coordenação e Desenvolvimento Regional do Centro, IP",
         "count": 1,
         "valueEUR": 12240
       }

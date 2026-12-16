@@ -7,14 +7,14 @@
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 54,
+    "totalContracts": 56,
     "supplierCount": 0,
     "supplierTotalEUR": 0,
-    "buyerCount": 54,
-    "buyerTotalEUR": 3423285.75
+    "buyerCount": 56,
+    "buyerTotalEUR": 3470858.25
   },
   "politicians": [
     {
@@ -138,8 +138,8 @@
           "valueEUR": 0
         },
         "buyer": {
-          "count": 7,
-          "valueEUR": 183709.44
+          "count": 8,
+          "valueEUR": 231281.94
         },
         "competitorCount": 0
       }
@@ -163,6 +163,8 @@
         "valueEUR": 345000,
         "valueAmendedEUR": 345000,
         "discountPct": 0.25,
+        "otherPartyNif": "980489806",
+        "otherPartyName": "Ryanair DAC",
         "object": "Concurso Público Internacional n.º 1/2020 para promoção turística do destino Açores no mercado externo emissor da Alemanha"
       },
       {
@@ -373,6 +375,15 @@
         "object": "Aquisição de serviços para elaboração do estudo sobre o impacto macroeconómico do turismo na Região Autónoma dos Açores"
       },
       {
+        "id": 15881039,
+        "date": "2026-10-30",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 47572.5,
+        "otherPartyNif": "512025860",
+        "otherPartyName": "ANTERO REGO - AUTO ILHA VERDE,LDA.",
+        "object": "Aquisição de viatura ligeira de mercadorias 4x4 para o Núcleo de Apoio às Atividades e Turismo de Natureza, na ilha de São Miguel"
+      },
+      {
         "id": 8604468,
         "date": "2022-01-04",
         "procedureType": "Ajuste Direto Regime Geral",
@@ -386,7 +397,7 @@
         "date": "2020-09-30",
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 44970.01,
-        "valueAmendedEUR": 44970.01,
+        "valueAmendedEUR": 54341.23,
         "otherPartyNif": "512014647",
         "otherPartyName": "Gabinete 118-Gestão de Obras e Projetos, Lda",
         "object": "Prestação de serviços referentes ao planeamento, coordenação e fiscalização da empreitada de Construção de Edifício de Apoio à Atividades Ma"
@@ -581,15 +592,6 @@
         "otherPartyNif": "508892899",
         "otherPartyName": "TOGUIDE LDA",
         "object": "Contratação se serviços para o fornecimento de 10.000 cartões audioguias, sem equipamentos independentes de APP Stores, e de 10.000 auricula"
-      },
-      {
-        "id": 11208394,
-        "date": "2025-02-04",
-        "procedureType": "Ajuste Direto Regime Geral",
-        "valueEUR": 15096,
-        "otherPartyNif": "509418627",
-        "otherPartyName": "Fine Facility Services, Lda",
-        "object": "Aquisição de serviços de limpeza do edifício da sede da Direção Regional do Turismo e Postos de Turismo da Horta"
       }
     ],
     "competitorTop": [],
@@ -598,8 +600,8 @@
       "valueEUR": 0
     },
     "buyerNotShown": {
-      "count": 5,
-      "valueEUR": 18143.88
+      "count": 6,
+      "valueEUR": 33239.88
     },
     "amendments": {
       "amendedContractCount": 0,
@@ -610,7 +612,7 @@
       "meanDiscountPct": null
     },
     "distinctBuyers": 0,
-    "distinctSuppliers": 34,
+    "distinctSuppliers": 36,
     "topBuyers": [],
     "topSuppliers": [
       {
@@ -618,6 +620,12 @@
         "name": "Expanding World, Lda",
         "count": 1,
         "valueEUR": 350000
+      },
+      {
+        "nif": "980489806",
+        "name": "Ryanair DAC",
+        "count": 1,
+        "valueEUR": 345000
       },
       {
         "nif": "512032840",
@@ -666,12 +674,6 @@
         "name": "Samsic Portugal - Facility Services, S.A.",
         "count": 2,
         "valueEUR": 98498.16
-      },
-      {
-        "nif": "512047235",
-        "name": "TECNOVIA AÇORES - Sociedade de Empreitadas, S.A.",
-        "count": 1,
-        "valueEUR": 96400
       }
     ]
   }

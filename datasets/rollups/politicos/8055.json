@@ -10,12 +10,21 @@
       "board": "Assembleia da República",
       "startDate": "2025-06-02T23:00:00.000Z",
       "endDate": null,
+      "natureTypeLabel": "Replace",
+      "year": 2026
+    },
+    {
+      "role": "Deputado",
+      "entity": "Assembleia da República - XVII Legislatura",
+      "board": "Assembleia da República",
+      "startDate": "2025-06-02T23:00:00.000Z",
+      "endDate": null,
       "natureTypeLabel": "Inicial",
       "year": 2025
     }
   ],
-  "declarationCount": 1,
-  "mostRecentDeclarationId": 6746,
+  "declarationCount": 2,
+  "mostRecentDeclarationId": 14222,
   "parliamentary": {
     "matched": true,
     "ambiguous": false,
@@ -28,8 +37,8 @@
       "XVI",
       "XVII"
     ],
-    "initiativeCount": 8,
-    "interventionCount": 1,
+    "initiativeCount": 11,
+    "interventionCount": 4,
     "committeeCount": 2
   },
   "companies": [
@@ -37,6 +46,14 @@
       "nif": "500835012",
       "displayName": "PSD",
       "links": [
+        {
+          "kind": "activity",
+          "declarationId": 14222,
+          "ongoing": true,
+          "declaredRole": "Presidente Secção PSD Aveiro",
+          "declaredStartDate": "2025-04-01T17:36:00Z",
+          "declarationYear": 2026
+        },
         {
           "kind": "activity",
           "declarationId": 6746,
@@ -54,6 +71,31 @@
       "displayName": "Junta de Freguesia de Oliveirinha",
       "canonicalName": "Freguesia de Oliveirinha",
       "links": [
+        {
+          "kind": "activity",
+          "declarationId": 14222,
+          "ongoing": false,
+          "declaredRole": "Presidente de Junta de Freguesia",
+          "declaredStartDate": "2013-10-18T23:00:00Z",
+          "declaredEndDate": "2025-10-24T23:00:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "activity",
+          "declarationId": 14222,
+          "ongoing": true,
+          "declaredRole": "Presidente da Assembleia de Freguesia",
+          "declaredStartDate": "2025-10-25T13:49:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "support",
+          "declarationId": 14222,
+          "ongoing": true,
+          "declaredRole": "Senha de presença",
+          "declaredStartDate": "2025-06-02T23:00:00Z",
+          "declarationYear": 2026
+        },
         {
           "kind": "activity",
           "declarationId": 6746,

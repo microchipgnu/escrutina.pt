@@ -1,11 +1,12 @@
 {
   "schemaVersion": 1,
   "nif": "501627413",
-  "canonicalName": "Associação Nacional de Municipios Portugueses",
+  "canonicalName": "ANMP - Associação Nacional de Municípios Portugueses",
   "declaredNames": [
     "ANMP",
     "ANMP - ASSOCIAÇÃO NACIONAL DE MUNICÍPIOS  PORTUGUESES",
     "ANMP-Associação Nacional de Municípios Portugueses",
+    "Ass. nac. Municípios Portugueses",
     "Associação Nacional Municípios Portugueses",
     "Associação Nacional de Municipios Portugueses",
     "Associação Nacional de Municípios Portugueses",
@@ -14,14 +15,14 @@
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 113,
+    "totalContracts": 123,
     "supplierCount": 4,
     "supplierTotalEUR": 39991.78,
-    "buyerCount": 109,
-    "buyerTotalEUR": 3988721.18
+    "buyerCount": 119,
+    "buyerTotalEUR": 4197938.64
   },
   "politicians": [
     {
@@ -33,6 +34,52 @@
       ],
       "roles": [
         "Vice-presidente"
+      ],
+      "ongoing": false,
+      "exposure": {
+        "contractCount": 3,
+        "totalValueEUR": 18991.78,
+        "ajusteDiretoCount": 1,
+        "ajusteDiretoValueEUR": 6159.17,
+        "distinctBuyers": 2,
+        "firstYear": 2018,
+        "lastYear": 2025,
+        "duringLinkCount": 0,
+        "duringLinkValueEUR": 0
+      }
+    },
+    {
+      "holderId": 655,
+      "name": "Vítor Manuel Pinheiro Pereira",
+      "tier": "C",
+      "kinds": [
+        "activity"
+      ],
+      "roles": [
+        "Membro da Mesa do Cong. e Conselho Geral da ANM Portugueses"
+      ],
+      "ongoing": false,
+      "exposure": {
+        "contractCount": 3,
+        "totalValueEUR": 18991.78,
+        "ajusteDiretoCount": 1,
+        "ajusteDiretoValueEUR": 6159.17,
+        "distinctBuyers": 2,
+        "firstYear": 2018,
+        "lastYear": 2025,
+        "duringLinkCount": 2,
+        "duringLinkValueEUR": 12832.61
+      }
+    },
+    {
+      "holderId": 944,
+      "name": "António Jorge Fidalgo Martins",
+      "tier": "C",
+      "kinds": [
+        "activity"
+      ],
+      "roles": [
+        "Membro do Conselho fiscal"
       ],
       "ongoing": false,
       "exposure": {
@@ -687,8 +734,8 @@
           "valueEUR": 0
         },
         "buyer": {
-          "count": 7,
-          "valueEUR": 213607.46
+          "count": 11,
+          "valueEUR": 281817.46
         },
         "competitorCount": 0
       }
@@ -719,7 +766,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 6159.17,
         "otherPartyNif": "505170876",
-        "otherPartyName": "Município de Lagos",
+        "otherPartyName": "MUNICIPIO DE LAGOS",
         "object": "Seguros de acidentes pessoais de Bombeiros - anuidade de 2018"
       },
       {
@@ -728,7 +775,7 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 5750.46,
         "otherPartyNif": "505170876",
-        "otherPartyName": "Município de Lagos",
+        "otherPartyName": "MUNICIPIO DE LAGOS",
         "object": "Quota 2025 - Associação Nacional de Municípios Portugueses"
       }
     ],
@@ -739,8 +786,8 @@
         "procedureType": "Concurso público",
         "valueEUR": 901256,
         "discountPct": 0.0249,
-        "otherPartyNif": "505172224",
-        "otherPartyName": "Onesource, Consultoria Informática Lda.",
+        "otherPartyNif": "500912645",
+        "otherPartyName": "Ernst & Young, S.A.",
         "object": "Aquisição de serviços externos, no âmbito do projeto Observatório do Poder Local (OPL)"
       },
       {
@@ -898,6 +945,15 @@
         "otherPartyNif": "501975225",
         "otherPartyName": "CASINO HOTEL DE TROIA, SA",
         "object": "AQUISIÇÃO DE SERVIÇO DE CATERING - COFFEE-BREAK E ALMOÇO NO ÂMBITO DO XXII CONGRESSO DA ANMP - TROIA"
+      },
+      {
+        "id": 15566432,
+        "date": "2026-07-10",
+        "procedureType": "Consulta Prévia",
+        "valueEUR": 35100,
+        "otherPartyNif": "501689168",
+        "otherPartyName": "LUSITANIA-COMPANHIA DE SEGUROS, S.A.",
+        "object": "Aquisição de serviços de Seguro de Saúde para os trabalhadores da ANMP  Associação Nacional de Municípios Portugueses"
       },
       {
         "id": 976814,
@@ -1173,15 +1229,6 @@
         "otherPartyNif": "504402013",
         "otherPartyName": "SILVESTRE FESTAS, LDA",
         "object": "ALUGUER DE TENDAS PARA ALMOÇOS NO ÂMBITO DO XXII CONGRESSO DA ANMP - TROIA"
-      },
-      {
-        "id": 5427585,
-        "date": "2017-05-25",
-        "procedureType": "Ajuste Direto Regime Geral",
-        "valueEUR": 16146,
-        "otherPartyNif": "501689168",
-        "otherPartyName": "LUSITANIA  COMPANHIA DE SEGUROS -SA",
-        "object": "AQUISIÇÃO DOS SERVIÇOS DE SEGURO DE SAÚDE  PARA OS COLABORADORES DA ANMP"
       }
     ],
     "competitorTop": [],
@@ -1190,8 +1237,8 @@
       "valueEUR": 0
     },
     "buyerNotShown": {
-      "count": 51,
-      "valueEUR": 449070.79
+      "count": 55,
+      "valueEUR": 498326.79
     },
     "amendments": {
       "amendedContractCount": 0,
@@ -1202,11 +1249,11 @@
       "meanDiscountPct": null
     },
     "distinctBuyers": 2,
-    "distinctSuppliers": 62,
+    "distinctSuppliers": 64,
     "topBuyers": [
       {
         "nif": "505170876",
-        "name": "Município de Lagos",
+        "name": "MUNICIPIO DE LAGOS",
         "count": 2,
         "valueEUR": 11909.63
       },
@@ -1243,6 +1290,12 @@
         "valueEUR": 439662.44
       },
       {
+        "nif": "501689168",
+        "name": "Lusitania Companhia de Seguros, SA",
+        "count": 5,
+        "valueEUR": 174855.44
+      },
+      {
         "nif": "502600268",
         "name": "TMN telecomunicações móveis nacionais, SA",
         "count": 2,
@@ -1253,12 +1306,6 @@
         "name": "TRÍFIDA - COMÉRCIO DE MATERIAL INFORMÁTICO, LDA",
         "count": 6,
         "valueEUR": 142994.3
-      },
-      {
-        "nif": "501689168",
-        "name": "Lusitania Companhia de Seguros, SA",
-        "count": 4,
-        "valueEUR": 139755.44
       },
       {
         "nif": "508296129",

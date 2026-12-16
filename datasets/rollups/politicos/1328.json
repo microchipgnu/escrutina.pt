@@ -32,8 +32,8 @@
       "year": 2025
     }
   ],
-  "declarationCount": 3,
-  "mostRecentDeclarationId": 12718,
+  "declarationCount": 4,
+  "mostRecentDeclarationId": 15076,
   "parliamentary": {
     "matched": true,
     "ambiguous": false,
@@ -46,16 +46,25 @@
       "XVI",
       "XVII"
     ],
-    "initiativeCount": 36,
-    "interventionCount": 6,
+    "initiativeCount": 47,
+    "interventionCount": 17,
     "committeeCount": 3
   },
   "companies": [
     {
       "nif": "600013758",
       "displayName": "Instituto Politécnico de Bragança",
-      "canonicalName": "Instituto Politécnico de Bragança",
+      "canonicalName": "Universidade Politécnica de Bragança",
       "links": [
+        {
+          "kind": "activity",
+          "declarationId": 15076,
+          "ongoing": false,
+          "declaredRole": "Docente",
+          "declaredStartDate": "2001-08-31T23:00:00Z",
+          "declaredEndDate": "2025-06-01T23:00:00Z",
+          "declarationYear": 2026
+        },
         {
           "kind": "activity",
           "declarationId": 12718,
@@ -172,8 +181,17 @@
     {
       "nif": "503904040",
       "displayName": "Fundação para a Ciência e a Tecnologia",
-      "canonicalName": "Fundação para a Ciência e a Tecnologia, IP",
+      "canonicalName": "Fundação para a Ciência e a Tecnologia I.P.",
       "links": [
+        {
+          "kind": "other_activity",
+          "declarationId": 15076,
+          "ongoing": false,
+          "declaredRole": "Júri de atribuição de bolsas",
+          "declaredStartDate": "2023-06-02T23:00:00Z",
+          "declaredEndDate": "2025-06-02T14:31:00Z",
+          "declarationYear": 2026
+        },
         {
           "kind": "other_activity",
           "declarationId": 12718,
@@ -204,11 +222,11 @@
       ],
       "tier": "C",
       "exposure": {
-        "contractCount": 104,
-        "totalValueEUR": 3864604.71,
-        "ajusteDiretoCount": 81,
-        "ajusteDiretoValueEUR": 2424818.47,
-        "distinctBuyers": 30,
+        "contractCount": 112,
+        "totalValueEUR": 4125693.95,
+        "ajusteDiretoCount": 85,
+        "ajusteDiretoValueEUR": 2534405.71,
+        "distinctBuyers": 32,
         "firstYear": 2013,
         "lastYear": 2026,
         "duringLinkCount": 26,
@@ -276,13 +294,13 @@
           ],
           [
             2025,
-            15,
-            747009.07
+            16,
+            765009.07
           ],
           [
             2026,
-            8,
-            327341.9
+            15,
+            570431.14
           ]
         ]
       }
@@ -292,6 +310,14 @@
       "displayName": "Conselho Estratégico do Turismo do Porto e Norte",
       "canonicalName": "Turismo do Porto e Norte de Portugal",
       "links": [
+        {
+          "kind": "activity",
+          "declarationId": 15076,
+          "ongoing": true,
+          "declaredRole": "Conselheira",
+          "declaredStartDate": "2021-05-10T23:00:00Z",
+          "declarationYear": 2026
+        },
         {
           "kind": "activity",
           "declarationId": 12718,
@@ -386,6 +412,15 @@
       "links": [
         {
           "kind": "activity",
+          "declarationId": 15076,
+          "ongoing": false,
+          "declaredRole": "Presidente do Conselho Diretivo",
+          "declaredStartDate": "2021-03-01T00:00:00Z",
+          "declaredEndDate": "2025-06-01T23:00:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "activity",
           "declarationId": 12718,
           "ongoing": false,
           "declaredRole": "Presidente do Conselho Diretivo",
@@ -440,8 +475,16 @@
     {
       "nif": "517713233",
       "displayName": "Conselho Estratégico da Cultura da CCDR Norte",
-      "canonicalName": "Comissão de Coordenação e Desenvolvimento Regional do Norte, I.P.",
+      "canonicalName": "Comissão de Coordenação e Desenvolvimento Regional do Norte, IP",
       "links": [
+        {
+          "kind": "activity",
+          "declarationId": 15076,
+          "ongoing": true,
+          "declaredRole": "Conselheira",
+          "declaredStartDate": "2024-05-23T23:00:00Z",
+          "declarationYear": 2026
+        },
         {
           "kind": "activity",
           "declarationId": 12718,
@@ -467,6 +510,6 @@
   "totals": {
     "linkedCompanies": 5,
     "companiesWithContracts": 4,
-    "totalExposureEUR": 9674668.52
+    "totalExposureEUR": 9935757.76
   }
 }

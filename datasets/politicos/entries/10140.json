@@ -1,0 +1,106 @@
+{
+  "schemaVersion": 1,
+  "holderId": 10140,
+  "name": "Rodrigo Manuel Antunes Coimbra",
+  "nif": null,
+  "oppositionKeys": [],
+  "declarations": [
+    {
+      "declarationId": 14918,
+      "natureType": 1,
+      "natureTypeLabel": "Inicial",
+      "year": 2026,
+      "startDate": "2025-10-31T10:19:00.000Z",
+      "endDate": null,
+      "entity": "Câmara Municipal de Santa Comba Dão",
+      "board": "Câmara Municipal",
+      "role": "Vereador",
+      "deliveryDate": "2026-10-05T11:03:30.213Z"
+    }
+  ],
+  "mostRecentDeclarationId": 14918,
+  "content": [
+    {
+      "declarationId": 14918,
+      "fields": [
+        {
+          "uuid": "b8de313d-cc0d-445d-b211-368794d7a2df",
+          "label": "Exercício de funções em regime de exclusividade",
+          "type": "RadioBtn",
+          "value": "0"
+        },
+        {
+          "uuid": "54854c64-5845-40bb-a536-8c03da55420a",
+          "label": "Sexo",
+          "type": "RadioBtn",
+          "value": "M"
+        },
+        {
+          "uuid": "a5bf96eb-8af0-4c05-bb76-a15f57f8490d",
+          "label": "Naturalidade",
+          "type": "Text",
+          "value": "São João de Areias"
+        },
+        {
+          "uuid": "25fa81a1-70d2-4fca-8292-4717ba2e8cdb",
+          "label": "Data nascimento",
+          "type": "DatePicker",
+          "value": "1992-09-14T00:00:00"
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826211",
+          "label": "Estado Civil",
+          "type": "Multiselect",
+          "value": 1
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826212",
+          "label": "Regime de Bens",
+          "type": "Multiselect",
+          "value": 0
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826213",
+          "label": "Nome do cônjuge ou unido/a de facto",
+          "type": "Text",
+          "value": "Cláudia Lisandra Nunes Ramos"
+        },
+        {
+          "uuid": "2b75bfd8-392e-49d7-866f-1353a5e765c3",
+          "label": "Concelho",
+          "type": "Text",
+          "value": "Santa Comba Dão"
+        }
+      ],
+      "lists": [
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 0,
+          "cells": {
+            "col1": "Jornalista",
+            "col2": "Livesport",
+            "col3": "Jornalismo",
+            "col4": "Praga",
+            "col5": "1",
+            "col6": "2023-06-05T23:00:00Z",
+            "col7": null,
+            "col8": null,
+            "col9": "27433722"
+          }
+        }
+      ],
+      "hiddenByReason": {
+        "0": 207,
+        "1": 91,
+        "4": 10,
+        "5": 1
+      }
+    }
+  ],
+  "provenance": {
+    "sourceId": "entidade_transparencia",
+    "sourceUrl": "https://entidadetransparencia.pt/titularidades/holder-10140/declaracoes",
+    "fetchedAt": "2026-12-16T16:11:58.365Z",
+    "extractorVersion": "ept-declarations@0.2.0"
+  }
+}

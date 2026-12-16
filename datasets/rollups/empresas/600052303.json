@@ -4,18 +4,19 @@
   "canonicalName": "Gabinete da Ministra da Saúde",
   "declaredNames": [
     "Governo",
+    "Governo de Portugal",
     "Ministério da Saúde"
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 14,
+    "totalContracts": 15,
     "supplierCount": 0,
     "supplierTotalEUR": 0,
-    "buyerCount": 14,
-    "buyerTotalEUR": 3973962.2
+    "buyerCount": 15,
+    "buyerTotalEUR": 4042962.2
   },
   "politicians": [
     {
@@ -40,6 +41,19 @@
       ],
       "roles": [
         "Ministro"
+      ],
+      "ongoing": false,
+      "exposure": null
+    },
+    {
+      "holderId": 5147,
+      "name": "Maria de Fátima de Jesus Fonseca",
+      "tier": "C",
+      "kinds": [
+        "activity"
+      ],
+      "roles": [
+        "Secretária de Estado da Saúde"
       ],
       "ongoing": false,
       "exposure": null
@@ -132,11 +146,32 @@
           "valueEUR": 82000
         },
         "competitorCount": 0
+      },
+      {
+        "year": 2026,
+        "supplier": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "buyer": {
+          "count": 1,
+          "valueEUR": 69000
+        },
+        "competitorCount": 0
       }
     ],
     "byProcedureType": {},
     "supplierTop": [],
     "buyerTop": [
+      {
+        "id": 15718985,
+        "date": "2026-09-25",
+        "procedureType": "Consulta Prévia",
+        "valueEUR": 69000,
+        "otherPartyNif": "517629321",
+        "otherPartyName": "CV & A Europe, Lda",
+        "object": "prestação de serviços de conceção e montagem de projeto de coordenação da comunicação nos Gabinetes dos membros do Governo da área da saúde "
+      },
       {
         "id": 12772412,
         "date": "2025-12-20",
@@ -234,8 +269,8 @@
       {
         "nif": "517629321",
         "name": "CVA Europe, Lda.",
-        "count": 2,
-        "valueEUR": 82000
+        "count": 3,
+        "valueEUR": 151000
       },
       {
         "nif": "504615947",

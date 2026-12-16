@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
   "nif": "501402713",
-  "canonicalName": "Santa Casa da Misericórdia de ALijó",
+  "canonicalName": "Irmandade da Santa Casa da Misericórdia de Alijó",
   "declaredNames": [
     "Santa CAsa da Misericórdia de Alijó"
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 7,
-    "supplierCount": 6,
-    "supplierTotalEUR": 22800.72,
+    "totalContracts": 8,
+    "supplierCount": 7,
+    "supplierTotalEUR": 25720.72,
     "buyerCount": 1,
     "buyerTotalEUR": 15373.31
   },
@@ -29,15 +29,15 @@
       ],
       "ongoing": true,
       "exposure": {
-        "contractCount": 6,
-        "totalValueEUR": 22800.72,
+        "contractCount": 7,
+        "totalValueEUR": 25720.72,
         "ajusteDiretoCount": 1,
         "ajusteDiretoValueEUR": 8325,
         "distinctBuyers": 1,
         "firstYear": 2018,
-        "lastYear": 2025,
-        "duringLinkCount": 0,
-        "duringLinkValueEUR": 0
+        "lastYear": 2026,
+        "duringLinkCount": 1,
+        "duringLinkValueEUR": 2920
       }
     }
   ],
@@ -114,12 +114,24 @@
           "valueEUR": 0
         },
         "competitorCount": 1
+      },
+      {
+        "year": 2026,
+        "supplier": {
+          "count": 1,
+          "valueEUR": 2920
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 1
       }
     ],
     "byProcedureType": {
       "Consulta Prévia": {
-        "count": 4,
-        "valueEUR": 12121
+        "count": 5,
+        "valueEUR": 15041
       },
       "Ajuste Direto Regime Geral": {
         "count": 1,
@@ -157,6 +169,15 @@
         "otherPartyNif": "506859487",
         "otherPartyName": "Município de Alijó",
         "object": "Aquisição de refeições para a Escola 1º CEB de Vilar de Maçada, Jardim de Infância de Vilar de Maçada e Jardim de Infância de Vilarinho de C"
+      },
+      {
+        "id": 15569375,
+        "date": "2026-08-31",
+        "procedureType": "Consulta Prévia",
+        "valueEUR": 2920,
+        "otherPartyNif": "506859487",
+        "otherPartyName": "Município de Alijó",
+        "object": "Fornecimento de refeições escolares para o Jardim de Infância de Vilarinho de Cotas e para a Escola 1º CEB e Jardim de Infância de Vilar de "
       },
       {
         "id": 11666079,
@@ -197,6 +218,15 @@
       }
     ],
     "competitorTop": [
+      {
+        "id": 15587557,
+        "date": "2026-09-06",
+        "procedureType": "Consulta Prévia",
+        "valueEUR": 33099,
+        "otherPartyNif": "506859487",
+        "otherPartyName": "Município de Alijó",
+        "object": "Fornecimento de refeições escolares para o Jardim de Infância de Vilarinho de Cotas e para a Escola 1º CEB e Jardim de Infância de Vilar de "
+      },
       {
         "id": 11666195,
         "date": "2025-08-20",
@@ -247,8 +277,8 @@
       {
         "nif": "506859487",
         "name": "Município de Alijó",
-        "count": 6,
-        "valueEUR": 22800.72
+        "count": 7,
+        "valueEUR": 25720.72
       }
     ],
     "topSuppliers": [

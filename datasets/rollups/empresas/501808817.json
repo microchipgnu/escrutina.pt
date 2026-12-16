@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
   "nif": "501808817",
-  "canonicalName": "Radio Campanario-voz de Vila Vicosa-crl",
+  "canonicalName": "Rádio Campanário Voz de Vila Viçosa, CRL",
   "declaredNames": [
     "Rádio Campanário"
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 20,
-    "supplierCount": 20,
-    "supplierTotalEUR": 89854.04,
+    "totalContracts": 21,
+    "supplierCount": 21,
+    "supplierTotalEUR": 101854.04,
     "buyerCount": 0,
     "buyerTotalEUR": 0
   },
@@ -29,15 +29,15 @@
       ],
       "ongoing": true,
       "exposure": {
-        "contractCount": 19,
-        "totalValueEUR": 85654.04,
-        "ajusteDiretoCount": 16,
-        "ajusteDiretoValueEUR": 74331.46,
-        "distinctBuyers": 6,
+        "contractCount": 20,
+        "totalValueEUR": 97654.04,
+        "ajusteDiretoCount": 17,
+        "ajusteDiretoValueEUR": 86331.46,
+        "distinctBuyers": 7,
         "firstYear": 2012,
         "lastYear": 2026,
-        "duringLinkCount": 4,
-        "duringLinkValueEUR": 22208
+        "duringLinkCount": 5,
+        "duringLinkValueEUR": 34208
       }
     }
   ],
@@ -178,8 +178,8 @@
       {
         "year": 2026,
         "supplier": {
-          "count": 1,
-          "valueEUR": 7208
+          "count": 2,
+          "valueEUR": 19208
         },
         "buyer": {
           "count": 0,
@@ -190,8 +190,8 @@
     ],
     "byProcedureType": {
       "Ajuste Direto Regime Geral": {
-        "count": 16,
-        "valueEUR": 74331.46
+        "count": 17,
+        "valueEUR": 86331.46
       },
       "Ajuste direto simplificado": {
         "count": 3,
@@ -199,6 +199,15 @@
       }
     },
     "supplierTop": [
+      {
+        "id": 15483374,
+        "date": "2026-08-12",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 12000,
+        "otherPartyNif": "508817897",
+        "otherPartyName": "Turismo do Alentejo, ERT",
+        "object": "Serviços de publicidade/difusão rádiofonica de atividades/eventos da Turismo do Alentejo, ERT"
+      },
       {
         "id": 14386873,
         "date": "2026-03-23",
@@ -364,7 +373,7 @@
         "procedureType": "Ajuste direto simplificado",
         "valueEUR": 175.5,
         "otherPartyNif": "600075826",
-        "otherPartyName": "Comissão de Coordenação e Desenvolvimento Regional do Alentejo",
+        "otherPartyName": "Comissão Coordenação D. R. Alentejo-Serviços de Beja",
         "object": "Campanha Publicitária alusiva aos procedimentos adotados pelo PO 2020, com vista a minimizar os efeitos da pandemia COVID-19"
       }
     ],
@@ -386,7 +395,7 @@
       "withAnuncioCount": 0,
       "meanDiscountPct": null
     },
-    "distinctBuyers": 6,
+    "distinctBuyers": 7,
     "distinctSuppliers": 0,
     "topBuyers": [
       {
@@ -400,6 +409,12 @@
         "name": "Município de Alandroal",
         "count": 5,
         "valueEUR": 15216.2
+      },
+      {
+        "nif": "508817897",
+        "name": "Turismo do Alentejo, ERT",
+        "count": 1,
+        "valueEUR": 12000
       },
       {
         "nif": "600082458",
@@ -421,7 +436,7 @@
       },
       {
         "nif": "600075826",
-        "name": "Comissão de Coordenação e Desenvolvimento Regional do Alentejo",
+        "name": "Comissão Coordenação D. R. Alentejo-Serviços de Beja",
         "count": 1,
         "valueEUR": 175.5
       }

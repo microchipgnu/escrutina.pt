@@ -3,18 +3,19 @@
   "nif": "600087743",
   "canonicalName": "Gabinete do Ministro dos Assuntos Parlamentares",
   "declaredNames": [
+    "Gabinete do Ministro dos Assuntos Parlamentares",
     "XXIV Governo - MAP"
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 1,
+    "totalContracts": 2,
     "supplierCount": 0,
     "supplierTotalEUR": 0,
-    "buyerCount": 1,
-    "buyerTotalEUR": 15000
+    "buyerCount": 2,
+    "buyerTotalEUR": 21134.26
   },
   "politicians": [
     {
@@ -29,6 +30,19 @@
       ],
       "ongoing": false,
       "exposure": null
+    },
+    {
+      "holderId": 12330,
+      "name": "Gonçalo Miguel Lopes Breda Marques",
+      "tier": "C",
+      "kinds": [
+        "activity"
+      ],
+      "roles": [
+        "Adjunto do Ministro dos Assuntos Parlamentares"
+      ],
+      "ongoing": false,
+      "exposure": null
     }
   ],
   "activity": {
@@ -40,8 +54,8 @@
           "valueEUR": 0
         },
         "buyer": {
-          "count": 1,
-          "valueEUR": 15000
+          "count": 2,
+          "valueEUR": 21134.26
         },
         "competitorCount": 0
       }
@@ -57,6 +71,15 @@
         "otherPartyNif": "506019608",
         "otherPartyName": "SMILE - VIAGENS E TURISMO UNIPESSOAL LDA",
         "object": "CP/1394/2025- Serviço de viagens, transporte aéreo, ferroviário e rodoviário e alojamento"
+      },
+      {
+        "id": 15655781,
+        "date": "2026-08-12",
+        "procedureType": "Contratação excluída II",
+        "valueEUR": 6134.26,
+        "otherPartyNif": "502587652",
+        "otherPartyName": "BENECAR - Automóveis, S.A",
+        "object": "Pagamento de quilómetros extra efetuados pela viatura BI-33-CC, bem como aos danos ocorridos na mesma, no âmbito do contrato n.º EI52500571 "
       }
     ],
     "competitorTop": [],
@@ -77,7 +100,7 @@
       "meanDiscountPct": null
     },
     "distinctBuyers": 0,
-    "distinctSuppliers": 1,
+    "distinctSuppliers": 2,
     "topBuyers": [],
     "topSuppliers": [
       {
@@ -85,6 +108,12 @@
         "name": "SMILE - VIAGENS E TURISMO UNIPESSOAL LDA",
         "count": 1,
         "valueEUR": 15000
+      },
+      {
+        "nif": "502587652",
+        "name": "BENECAR - Automóveis, S.A",
+        "count": 1,
+        "valueEUR": 6134.26
       }
     ]
   }

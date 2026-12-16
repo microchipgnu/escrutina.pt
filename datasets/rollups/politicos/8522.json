@@ -9,20 +9,38 @@
       "entity": "Câmara Municipal de Beja",
       "board": "Câmara Municipal",
       "startDate": "2025-10-31T00:00:00.000Z",
+      "endDate": "2026-09-09T14:37:00.000Z",
+      "natureTypeLabel": "Substituição",
+      "year": 2026
+    },
+    {
+      "role": "Vereador",
+      "entity": "Câmara Municipal de Beja",
+      "board": "Câmara Municipal",
+      "startDate": "2025-10-31T00:00:00.000Z",
       "endDate": null,
       "natureTypeLabel": "Inicial",
       "year": 2025
     }
   ],
-  "declarationCount": 1,
-  "mostRecentDeclarationId": 8556,
+  "declarationCount": 2,
+  "mostRecentDeclarationId": 14961,
   "parliamentary": null,
   "companies": [
     {
       "nif": "505991527",
       "displayName": "EMAS - Empresa Municipal de Água e Saneamento de Beja",
-      "canonicalName": "Emas - Empresa Municipal de Água e Saneamento de Beja, EM",
+      "canonicalName": "Emas Empresa Municipal de Água e Saneamento de Beja Em",
       "links": [
+        {
+          "kind": "activity",
+          "declarationId": 14961,
+          "ongoing": false,
+          "declaredRole": "Presidente Conselho de Administração",
+          "declaredStartDate": "2025-11-14T13:33:00Z",
+          "declaredEndDate": "2026-09-28T14:38:00Z",
+          "declarationYear": 2026
+        },
         {
           "kind": "activity",
           "declarationId": 8556,
@@ -34,15 +52,15 @@
       ],
       "tier": "B",
       "exposure": {
-        "contractCount": 47,
-        "totalValueEUR": 1035864.63,
-        "ajusteDiretoCount": 45,
-        "ajusteDiretoValueEUR": 346053.31,
-        "distinctBuyers": 6,
+        "contractCount": 48,
+        "totalValueEUR": 1049537.45,
+        "ajusteDiretoCount": 46,
+        "ajusteDiretoValueEUR": 359726.13,
+        "distinctBuyers": 7,
         "firstYear": 2012,
         "lastYear": 2026,
-        "duringLinkCount": 1,
-        "duringLinkValueEUR": 344905.66,
+        "duringLinkCount": 2,
+        "duringLinkValueEUR": 358578.48,
         "byYear": [
           [
             2012,
@@ -86,8 +104,8 @@
           ],
           [
             2026,
-            1,
-            344905.66
+            2,
+            358578.48
           ]
         ]
       }
@@ -95,8 +113,17 @@
     {
       "nif": "504895788",
       "displayName": "Resialentejo - Tratamento e Valorização de Resíduos",
-      "canonicalName": "Resialentejo - Tratamento e Valorização de Resíduos, EIM",
+      "canonicalName": "Resialentejo-tratamento e Valorização de Residuos, Eim",
       "links": [
+        {
+          "kind": "activity",
+          "declarationId": 14961,
+          "ongoing": false,
+          "declaredRole": "Vogal",
+          "declaredStartDate": "2025-12-11T13:37:00Z",
+          "declaredEndDate": "2026-09-28T14:38:00Z",
+          "declarationYear": 2026
+        },
         {
           "kind": "activity",
           "declarationId": 8556,
@@ -108,15 +135,15 @@
       ],
       "tier": "B",
       "exposure": {
-        "contractCount": 2,
-        "totalValueEUR": 760140,
-        "ajusteDiretoCount": 2,
-        "ajusteDiretoValueEUR": 760140,
+        "contractCount": 3,
+        "totalValueEUR": 769090.5,
+        "ajusteDiretoCount": 3,
+        "ajusteDiretoValueEUR": 769090.5,
         "distinctBuyers": 1,
         "firstYear": 2013,
-        "lastYear": 2014,
-        "duringLinkCount": 0,
-        "duringLinkValueEUR": 0,
+        "lastYear": 2026,
+        "duringLinkCount": 1,
+        "duringLinkValueEUR": 8950.5,
         "byYear": [
           [
             2013,
@@ -127,6 +154,11 @@
             2014,
             1,
             750000
+          ],
+          [
+            2026,
+            1,
+            8950.5
           ]
         ]
       }
@@ -136,6 +168,15 @@
       "displayName": "Assembleia da República - Grupo Parlamentar PSD",
       "canonicalName": "Assembleia da República",
       "links": [
+        {
+          "kind": "activity",
+          "declarationId": 14961,
+          "ongoing": false,
+          "declaredRole": "Assessoria",
+          "declaredStartDate": "2024-06-02T23:00:00Z",
+          "declaredEndDate": "2025-11-19T00:00:00Z",
+          "declarationYear": 2026
+        },
         {
           "kind": "activity",
           "declarationId": 8556,
@@ -154,6 +195,6 @@
   "totals": {
     "linkedCompanies": 3,
     "companiesWithContracts": 2,
-    "totalExposureEUR": 1796004.63
+    "totalExposureEUR": 1818627.95
   }
 }

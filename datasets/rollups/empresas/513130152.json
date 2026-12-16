@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
   "nif": "513130152",
-  "canonicalName": "PENGUIN RANDOM HOUSE - GRUPO EDITORIAL, UNIPESSOAL, LDA",
+  "canonicalName": "Penguin Random House Grupo Editorial, Unipessoal Lda",
   "declaredNames": [
     "Penguim Random House Editora"
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 1,
-    "supplierCount": 1,
-    "supplierTotalEUR": 10360,
+    "totalContracts": 7,
+    "supplierCount": 7,
+    "supplierTotalEUR": 95915.57,
     "buyerCount": 0,
     "buyerTotalEUR": 0
   },
@@ -29,15 +29,15 @@
       ],
       "ongoing": true,
       "exposure": {
-        "contractCount": 2,
-        "totalValueEUR": 11902.93,
-        "ajusteDiretoCount": 2,
-        "ajusteDiretoValueEUR": 11902.93,
-        "distinctBuyers": 2,
+        "contractCount": 7,
+        "totalValueEUR": 95915.57,
+        "ajusteDiretoCount": 7,
+        "ajusteDiretoValueEUR": 95915.57,
+        "distinctBuyers": 6,
         "firstYear": 2026,
         "lastYear": 2026,
-        "duringLinkCount": 2,
-        "duringLinkValueEUR": 11902.93
+        "duringLinkCount": 7,
+        "duringLinkValueEUR": 95915.57
       }
     }
   ],
@@ -46,23 +46,59 @@
       {
         "year": 2026,
         "supplier": {
-          "count": 2,
-          "valueEUR": 11902.93
+          "count": 7,
+          "valueEUR": 95915.57
         },
         "buyer": {
           "count": 0,
           "valueEUR": 0
         },
-        "competitorCount": 0
+        "competitorCount": 1
       }
     ],
     "byProcedureType": {
       "Ajuste Direto Regime Geral": {
-        "count": 2,
-        "valueEUR": 11902.93
+        "count": 7,
+        "valueEUR": 95915.57
       }
     },
     "supplierTop": [
+      {
+        "id": 15943019,
+        "date": "2026-11-16",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 33000,
+        "otherPartyNif": "508779200",
+        "otherPartyName": "Comunidade Intermunicipal do Douro",
+        "object": "Edição, impressão e fornecimento da obra “Douro | Receitas de Família”"
+      },
+      {
+        "id": 15584219,
+        "date": "2026-08-06",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 19980,
+        "otherPartyNif": "500965099",
+        "otherPartyName": "Ordem dos Advogados",
+        "object": "AJD138/OA/2026 - Procedimento para edição e fornecimento de livro impresso"
+      },
+      {
+        "id": 16002402,
+        "date": "2026-11-22",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 13940,
+        "otherPartyNif": "501280740",
+        "otherPartyName": "Município de Ourém",
+        "object": "P425/2026 - Aquisição de Lembranças de Natal para os Alunos do 1.º Ciclo (99903/2026)"
+      },
+      {
+        "id": 15522503,
+        "date": "2026-08-17",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 11060,
+        "otherPartyNif": "500745943",
+        "otherPartyName": "Município de Oeiras",
+        "object": "Aquisição da prestação de serviços para impressão de 1000 (mil) exemplares de livro edição especial da obra «O Bando das Cavernas Heróis do "
+      },
       {
         "id": 14607229,
         "date": "2026-04-17",
@@ -71,6 +107,15 @@
         "otherPartyNif": "500745943",
         "otherPartyName": "Município de Oeiras",
         "object": "Aquisição de exemplares (1000) do Livro \"Revolução\", do autor Hugo Gonçalves, no âmbito do projeto \"Um Livro uma Comunidade"
+      },
+      {
+        "id": 15602371,
+        "date": "2026-09-04",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 6032.64,
+        "otherPartyNif": "506896625",
+        "otherPartyName": "Município de Vila Nova de Cerveira",
+        "object": "Aquisição de Livros - Atlas das Criaturas Mágicas de Portugal"
       },
       {
         "id": 15340476,
@@ -83,7 +128,17 @@
       }
     ],
     "buyerTop": [],
-    "competitorTop": [],
+    "competitorTop": [
+      {
+        "id": 15479865,
+        "date": "2026-07-30",
+        "procedureType": "Consulta Prévia",
+        "valueEUR": 4246.04,
+        "otherPartyNif": "506302970",
+        "otherPartyName": "Município de Oliveira de Azeméis",
+        "object": "Aquisição de diversos livros de Ferreira de Castro"
+      }
+    ],
     "supplierNotShown": {
       "count": 0,
       "valueEUR": 0
@@ -100,14 +155,38 @@
       "withAnuncioCount": 0,
       "meanDiscountPct": null
     },
-    "distinctBuyers": 2,
+    "distinctBuyers": 6,
     "distinctSuppliers": 0,
     "topBuyers": [
       {
+        "nif": "508779200",
+        "name": "Comunidade Intermunicipal do Douro",
+        "count": 1,
+        "valueEUR": 33000
+      },
+      {
         "nif": "500745943",
         "name": "Município de Oeiras",
+        "count": 2,
+        "valueEUR": 21420
+      },
+      {
+        "nif": "500965099",
+        "name": "Ordem dos Advogados",
         "count": 1,
-        "valueEUR": 10360
+        "valueEUR": 19980
+      },
+      {
+        "nif": "501280740",
+        "name": "Município de Ourém",
+        "count": 1,
+        "valueEUR": 13940
+      },
+      {
+        "nif": "506896625",
+        "name": "Município de Vila Nova de Cerveira",
+        "count": 1,
+        "valueEUR": 6032.64
       },
       {
         "nif": "600075524",

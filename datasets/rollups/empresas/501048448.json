@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
   "nif": "501048448",
-  "canonicalName": "FEDERAÇÃO PORTUGUESA DE TÉNIS",
+  "canonicalName": "Federacao Portug. De Tenis",
   "declaredNames": [
     "Federação Portuguesa de Ténis"
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 10,
-    "supplierCount": 9,
-    "supplierTotalEUR": 140961.37,
+    "totalContracts": 11,
+    "supplierCount": 10,
+    "supplierTotalEUR": 238461.37,
     "buyerCount": 1,
     "buyerTotalEUR": 204750
   },
@@ -31,15 +31,15 @@
       ],
       "ongoing": true,
       "exposure": {
-        "contractCount": 2,
-        "totalValueEUR": 112894,
+        "contractCount": 3,
+        "totalValueEUR": 210394,
         "ajusteDiretoCount": 2,
         "ajusteDiretoValueEUR": 112894,
-        "distinctBuyers": 2,
+        "distinctBuyers": 3,
         "firstYear": 2012,
-        "lastYear": 2018,
-        "duringLinkCount": 2,
-        "duringLinkValueEUR": 112894
+        "lastYear": 2026,
+        "duringLinkCount": 3,
+        "duringLinkValueEUR": 210394
       }
     }
   ],
@@ -68,12 +68,28 @@
           "valueEUR": 0
         },
         "competitorCount": 0
+      },
+      {
+        "year": 2026,
+        "supplier": {
+          "count": 1,
+          "valueEUR": 97500
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
       }
     ],
     "byProcedureType": {
       "Ajuste Direto Regime Geral": {
         "count": 2,
         "valueEUR": 112894
+      },
+      "Contratação excluída II": {
+        "count": 1,
+        "valueEUR": 97500
       }
     },
     "supplierTop": [
@@ -87,12 +103,21 @@
         "object": "ADCM/5/18/DACPGP - Organização de eventos desportivos de ténis -  \"Challenger Braga Open\"."
       },
       {
+        "id": 15495867,
+        "date": "2026-02-25",
+        "procedureType": "Contratação excluída II",
+        "valueEUR": 97500,
+        "otherPartyNif": "507718640",
+        "otherPartyName": "Ágora - Cultura e Desporto do Porto, E.M., S.A.",
+        "object": "Torneios “Eventos Internacionais de Ténis 2026”,"
+      },
+      {
         "id": 751896,
         "date": "2012-02-17",
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 12894,
         "otherPartyNif": "501390642",
-        "otherPartyName": "Casa Pia de Lisboa, I.P.",
+        "otherPartyName": "Casa Pia de Lisboa, IP",
         "object": "Serviço de Formação em Ténis"
       }
     ],
@@ -114,7 +139,7 @@
       "withAnuncioCount": 0,
       "meanDiscountPct": null
     },
-    "distinctBuyers": 2,
+    "distinctBuyers": 3,
     "distinctSuppliers": 0,
     "topBuyers": [
       {
@@ -124,8 +149,14 @@
         "valueEUR": 100000
       },
       {
+        "nif": "507718640",
+        "name": "Ágora - Cultura e Desporto do Porto, E.M., S.A.",
+        "count": 1,
+        "valueEUR": 97500
+      },
+      {
         "nif": "501390642",
-        "name": "Casa Pia de Lisboa, I.P.",
+        "name": "Casa Pia de Lisboa, IP",
         "count": 1,
         "valueEUR": 12894
       }

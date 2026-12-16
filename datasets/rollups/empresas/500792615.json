@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "nif": "500792615",
-  "canonicalName": "Caixa Económica Montepio Geral, Caixa Económica Bancária, S.A.",
+  "canonicalName": "Caixa Econômica Montepio Geral",
   "declaredNames": [
     "Banco Montepio",
     "CAIXA ECONÓMICA MONTEPIO GERAL, CAIXA ECONÓMICA BANCÁRIA, S.",
@@ -9,12 +9,12 @@
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 77,
-    "supplierCount": 77,
-    "supplierTotalEUR": 10738178.49,
+    "totalContracts": 98,
+    "supplierCount": 98,
+    "supplierTotalEUR": 12606597.07,
     "buyerCount": 0,
     "buyerTotalEUR": 0
   },
@@ -31,15 +31,15 @@
       ],
       "ongoing": true,
       "exposure": {
-        "contractCount": 80,
-        "totalValueEUR": 11108748.6,
+        "contractCount": 93,
+        "totalValueEUR": 12422261.15,
         "ajusteDiretoCount": 9,
         "ajusteDiretoValueEUR": 523702.5,
-        "distinctBuyers": 29,
+        "distinctBuyers": 32,
         "firstYear": 2013,
         "lastYear": 2026,
-        "duringLinkCount": 80,
-        "duringLinkValueEUR": 11108748.6
+        "duringLinkCount": 93,
+        "duringLinkValueEUR": 12422261.15
       }
     },
     {
@@ -54,11 +54,11 @@
       ],
       "ongoing": false,
       "exposure": {
-        "contractCount": 80,
-        "totalValueEUR": 11108748.6,
+        "contractCount": 93,
+        "totalValueEUR": 12422261.15,
         "ajusteDiretoCount": 9,
         "ajusteDiretoValueEUR": 523702.5,
-        "distinctBuyers": 29,
+        "distinctBuyers": 32,
         "firstYear": 2013,
         "lastYear": 2026,
         "duringLinkCount": 9,
@@ -77,15 +77,15 @@
       ],
       "ongoing": true,
       "exposure": {
-        "contractCount": 80,
-        "totalValueEUR": 11108748.6,
+        "contractCount": 93,
+        "totalValueEUR": 12422261.15,
         "ajusteDiretoCount": 9,
         "ajusteDiretoValueEUR": 523702.5,
-        "distinctBuyers": 29,
+        "distinctBuyers": 32,
         "firstYear": 2013,
         "lastYear": 2026,
-        "duringLinkCount": 80,
-        "duringLinkValueEUR": 11108748.6
+        "duringLinkCount": 93,
+        "duringLinkValueEUR": 12422261.15
       }
     }
   ],
@@ -226,8 +226,8 @@
       {
         "year": 2025,
         "supplier": {
-          "count": 12,
-          "valueEUR": 1816473.88
+          "count": 13,
+          "valueEUR": 1840859.26
         },
         "buyer": {
           "count": 0,
@@ -238,20 +238,20 @@
       {
         "year": 2026,
         "supplier": {
-          "count": 44,
-          "valueEUR": 3303590.81
+          "count": 56,
+          "valueEUR": 4592717.98
         },
         "buyer": {
           "count": 0,
           "valueEUR": 0
         },
-        "competitorCount": 8
+        "competitorCount": 11
       }
     ],
     "byProcedureType": {
       "Concurso público": {
-        "count": 65,
-        "valueEUR": 10489689.32
+        "count": 75,
+        "valueEUR": 11759412.35
       },
       "Ajuste Direto Regime Geral": {
         "count": 9,
@@ -262,8 +262,8 @@
         "valueEUR": 74429.24
       },
       "Contratação excluída II": {
-        "count": 2,
-        "valueEUR": 20927.54
+        "count": 5,
+        "valueEUR": 64717.06
       }
     },
     "supplierTop": [
@@ -289,6 +289,16 @@
         "object": "Aquisição de Serviços de Locação Financeira, com opção de compra de 2 viaturas pesadas para transporte de terras e massas asfálticas"
       },
       {
+        "id": 15942863,
+        "date": "2026-11-04",
+        "procedureType": "Concurso público",
+        "valueEUR": 334827.6,
+        "discountPct": 0.001,
+        "otherPartyNif": "506967107",
+        "otherPartyName": "Município de Mondim de Basto",
+        "object": "Operação de financiamento por locação financeira (leasing) para aquisição de 2 autocarros de 35 lugares"
+      },
+      {
         "id": 13552671,
         "date": "2026-02-20",
         "procedureType": "Concurso público",
@@ -305,7 +315,7 @@
         "valueEUR": 317489.1,
         "discountPct": 0.009,
         "otherPartyNif": "504853635",
-        "otherPartyName": "Cascais Próxima - Gestão de Mobilidade, Espaços Urbanos e Energias, EM, SA",
+        "otherPartyName": "Cascais Próxima - Gestão de Mobilidade, Espaços Urbanos e Energias, E.M., S.A.",
         "object": "CP003725_Locação Financeira Mobiliária Referente ao CP003125"
       },
       {
@@ -315,7 +325,7 @@
         "valueEUR": 290241.38,
         "discountPct": 0.026,
         "otherPartyNif": "507236335",
-        "otherPartyName": "Taviraverde - Empresa Municipal de Ambiente, EM",
+        "otherPartyName": "Taviraverde, Empresa Municipal de Ambiente, E.M.",
         "object": "Aquisição de Serviços de Locação Financeira Mobiliária (leasing) para a Varredoura Aspiradora Compacta de 2m3"
       },
       {
@@ -325,7 +335,7 @@
         "valueEUR": 270937.36,
         "discountPct": 0.4708,
         "otherPartyNif": "504915266",
-        "otherPartyName": "Inframoura - Empresa de Infraestruturas de Vilamoura, E. M.",
+        "otherPartyName": "Inframoura - Empresa de Infraestruturas de Vilamoura, EM",
         "object": "PPC46/2024_BS/DAF “FINANCIAMENTO EM SISTEMA DE LEASING DA AQUISIÇÃO DE 2 VIATURAS DE RESIDUOS “ que tem por objeto principal o financiamento"
       },
       {
@@ -345,7 +355,7 @@
         "valueEUR": 221270.4,
         "discountPct": 0.3987,
         "otherPartyNif": "507396081",
-        "otherPartyName": "EMAC - Empresa Municipal de Ambiente de Cascais, E. M., S. A.",
+        "otherPartyName": "EMAC - Empresa de Ambiente de Cascais, EM, SA",
         "object": "CPUB004DFJ2025 - Locação Financeira Mobiliária (leasing) para aquisição de Viaturas Pesadas"
       },
       {
@@ -365,7 +375,7 @@
         "valueEUR": 218260.84,
         "discountPct": 0.5737,
         "otherPartyNif": "504915266",
-        "otherPartyName": "Inframoura - Empresa de Infraestruturas de Vilamoura, E. M.",
+        "otherPartyName": "Inframoura - Empresa de Infraestruturas de Vilamoura, EM",
         "object": "PPC46/2024_BS/DAF “FINANCIAMENTO EM SISTEMA DE LEASING DA AQUISIÇÃO DE 2 VIATURAS DE RESIDUOS “ que tem por objeto principal o financiamento"
       },
       {
@@ -377,6 +387,16 @@
         "otherPartyNif": "501275380",
         "otherPartyName": "Município de Condeixa-a-Nova",
         "object": "Concurso Publico  para Locação Financeira na modalidade de Leasing para aquisição de uma viatura de aspiração e limpeza de fossas e desobstr"
+      },
+      {
+        "id": 15904289,
+        "date": "2026-09-08",
+        "procedureType": "Concurso público",
+        "valueEUR": 209485.92,
+        "discountPct": 0.0072,
+        "otherPartyNif": "503730947",
+        "otherPartyName": "BRAVAL - Valorização e Tratamento de Resíduos Sólidos, SA",
+        "object": "Contrato de locação financeira para aquisição de 1 viatura pesada equipada com sistema de elevação de contentores por amplirroll, cuja marca"
       },
       {
         "id": 7784573,
@@ -395,7 +415,7 @@
         "valueEUR": 188813.37,
         "discountPct": 0.4651,
         "otherPartyNif": "504915266",
-        "otherPartyName": "Inframoura - Empresa de Infraestruturas de Vilamoura, E. M.",
+        "otherPartyName": "Inframoura - Empresa de Infraestruturas de Vilamoura, EM",
         "object": "PPC03/2025_BS/DAF “FINANCIAMENTO EM SISTEMA DE LEASING DA AQUISIÇÃO DE VIATURAS DE FROTA“ que tem por objeto principal o financiamento em si"
       },
       {
@@ -404,7 +424,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 188565.1,
         "otherPartyNif": "507396081",
-        "otherPartyName": "EMAC - Empresa de Ambiente de Cascais, E. M., S. A.",
+        "otherPartyName": "EMAC - Empresa de Ambiente de Cascais, EM, SA",
         "object": "Contrato de de locação financeira mobiliária (equipamento-ilhas ecologicas), Pelo prazo de 60 meses."
       },
       {
@@ -418,13 +438,23 @@
         "object": "LEASING PARA AQUISIÇÃO DE VIATURA 19 TONELADAS, CONFIGURAÇÃO 4X2, EQUIPADA COM CAIXA DE RECOLHA TRASEIRA DE PLACA DE EXPULSÃO DE RESÍDUOS UR"
       },
       {
+        "id": 15385367,
+        "date": "2026-06-02",
+        "procedureType": "Concurso público",
+        "valueEUR": 173365.8,
+        "discountPct": 0.3852,
+        "otherPartyNif": "507396081",
+        "otherPartyName": "EMAC - Empresa de Ambiente de Cascais, EM, SA",
+        "object": "CPUB002DGF2026 - Locação Financeira Mobiliária (leasing) para Aquisição de Viaturas de Limpeza Urbana"
+      },
+      {
         "id": 11034246,
         "date": "2024-10-21",
         "procedureType": "Concurso público",
         "valueEUR": 154362.44,
         "discountPct": 0.0105,
         "otherPartyNif": "506187543",
-        "otherPartyName": "Município de Palmela",
+        "otherPartyName": "MUNICÍPIO DE PALMELA",
         "object": "Contrato de leasing para financiar a aquisição de veículo pesado com grua destinado a recolha de monos"
       },
       {
@@ -434,7 +464,7 @@
         "valueEUR": 154152.16,
         "discountPct": 0.5633,
         "otherPartyNif": "504915266",
-        "otherPartyName": "Inframoura - Empresa de Infraestruturas de Vilamoura, E. M.",
+        "otherPartyName": "Inframoura - Empresa de Infraestruturas de Vilamoura, EM",
         "object": "PPC03/2025_BS/DAF “FINANCIAMENTO EM SISTEMA DE LEASING DA AQUISIÇÃO DE VIATURAS DE FROTA“ que tem por objeto principal o financiamento em si"
       },
       {
@@ -444,7 +474,7 @@
         "valueEUR": 139488.06,
         "discountPct": 0.0246,
         "otherPartyNif": "501120149",
-        "otherPartyName": "MUNICÍPIO DO ENTRONCAMENTO",
+        "otherPartyName": "Município do Entroncamento",
         "object": "Locação Financeira (Leasing), para Aquisição de Viatura Pesada de Mercadorias com Grua e Caixa de Carga Basculante"
       },
       {
@@ -454,8 +484,18 @@
         "valueEUR": 139352.7,
         "discountPct": 0.6213,
         "otherPartyNif": "507396081",
-        "otherPartyName": "EMAC - Empresa Municipal de Ambiente de Cascais, E. M., S. A.",
+        "otherPartyName": "EMAC - Empresa de Ambiente de Cascais, EM, SA",
         "object": "CPUB004DFJ2025 - Locação Financeira Mobiliária (leasing) para aquisição de Viaturas Pesadas"
+      },
+      {
+        "id": 15624102,
+        "date": "2026-07-06",
+        "procedureType": "Concurso público",
+        "valueEUR": 137467.8,
+        "discountPct": 0.0071,
+        "otherPartyNif": "504807692",
+        "otherPartyName": "AGERE- Empresa de Águas Efluentes e Resíduos de Braga, EM",
+        "object": "LEASING PARA AQUISIÇÃO DE VIATURA 19 TONELADAS, CONFIGURAÇÃO 4 X 2, EQUIPADA COM SUPERESTRUTURA MULTIBENNE."
       },
       {
         "id": 11902280,
@@ -464,7 +504,7 @@
         "valueEUR": 128551.03,
         "discountPct": 0.0478,
         "otherPartyNif": "504041193",
-        "otherPartyName": "Infralobo - Empresa de Infra-Estruturas de Vale do Lobo, E. M.",
+        "otherPartyName": "Infralobo - Empresa de Infra-Estruturas de Vale do Lobo, EM",
         "object": "AQUISIÇÃO DE SERVIÇOS DE LOCAÇÃO FINANCEIRA (LEASING) PARA AQUISIÇÃO DE QUATRO VEÍCULOS LIGEIROS DE PASSAGEIROS"
       },
       {
@@ -476,6 +516,16 @@
         "otherPartyNif": "506810267",
         "otherPartyName": "Município de Vila Pouca de Aguiar",
         "object": "Operação de financiamento por locação financeira (Leasing) para aquisição de equipamentos de higiene pública"
+      },
+      {
+        "id": 15384824,
+        "date": "2026-06-02",
+        "procedureType": "Concurso público",
+        "valueEUR": 107571.7,
+        "discountPct": 0.6185,
+        "otherPartyNif": "507396081",
+        "otherPartyName": "EMAC - Empresa de Ambiente de Cascais, EM, SA",
+        "object": "CPUB002DGF2026 - Locação Financeira Mobiliária (leasing) para Aquisição de Viaturas de Limpeza Urbana"
       },
       {
         "id": 14631405,
@@ -518,13 +568,23 @@
         "object": "LEASING PARA FINANCIAR A AQUISIÇÃO DE 2 VIATURAS LIGEIRAS DE MERCADORIAS – CAIXA ABERTA"
       },
       {
+        "id": 15904482,
+        "date": "2026-11-05",
+        "procedureType": "Concurso público",
+        "valueEUR": 88200.23,
+        "discountPct": 0.6875,
+        "otherPartyNif": "501177256",
+        "otherPartyName": "MUNICÍPIO DE VENDAS NOVAS",
+        "object": "CP 92/2026 - Locação financeira para aquisição de cinco viaturas"
+      },
+      {
         "id": 11734183,
         "date": "2025-07-21",
         "procedureType": "Concurso público",
         "valueEUR": 83117.12,
         "discountPct": 0.0555,
         "otherPartyNif": "504915266",
-        "otherPartyName": "Inframoura - Empresa de Infraestruturas de Vilamoura, E. M.",
+        "otherPartyName": "Inframoura - Empresa de Infraestruturas de Vilamoura, EM",
         "object": "PPC15/2025_BS/DAF “FINANCIAMENTO EM SISTEMA DE LEASING DA AQUISIÇÃO DE EMPILHADOR“ tem por objeto principal o financiamento em sistema de le"
       },
       {
@@ -538,12 +598,22 @@
         "object": "Concurso público para a operação de financiamento por locação financeira (leasing), para aquisição de uma varredora urbana nova"
       },
       {
+        "id": 15905058,
+        "date": "2026-11-05",
+        "procedureType": "Concurso público",
+        "valueEUR": 76867.82,
+        "discountPct": 0.7276,
+        "otherPartyNif": "501177256",
+        "otherPartyName": "MUNICÍPIO DE VENDAS NOVAS",
+        "object": "CP 92/2026 - Locação financeira para aquisição de cinco viaturas"
+      },
+      {
         "id": 782032,
         "date": "2013-06-21",
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 74900,
         "otherPartyNif": "509107630",
-        "otherPartyName": "ADRA - Águas da Região de Aveiro, S.A.",
+        "otherPartyName": "AdRA - Águas da Região de Aveiro, SA",
         "object": "AjD 19/2013_DAF – Aquisição de serviços de pagamento automático através de terminais (TPA’s)"
       },
       {
@@ -572,8 +642,18 @@
         "valueEUR": 63711.27,
         "discountPct": 0.8878,
         "otherPartyNif": "507396081",
-        "otherPartyName": "EMAC - Empresa Municipal de Ambiente de Cascais, EM, SA",
+        "otherPartyName": "EMAC - Empresa de Ambiente de Cascais, EM, SA",
         "object": "CPUB010DFJ2025 - Locação Financeira Mobiliária (leasing) para Aquisição de Viaturas"
+      },
+      {
+        "id": 15904310,
+        "date": "2026-11-05",
+        "procedureType": "Concurso público",
+        "valueEUR": 62341.77,
+        "discountPct": 0.7791,
+        "otherPartyNif": "501177256",
+        "otherPartyName": "MUNICÍPIO DE VENDAS NOVAS",
+        "object": "CP 92/2026 - Locação financeira para aquisição de cinco viaturas"
       },
       {
         "id": 8651658,
@@ -581,8 +661,18 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 54370.96,
         "otherPartyNif": "506187543",
-        "otherPartyName": "Município de Palmela",
+        "otherPartyName": "MUNICÍPIO DE PALMELA",
         "object": "Contrato de leasing para financiar a aquisição de uma viatura furgão"
+      },
+      {
+        "id": 15905140,
+        "date": "2026-11-05",
+        "procedureType": "Concurso público",
+        "valueEUR": 52342.89,
+        "discountPct": 0.8145,
+        "otherPartyNif": "501177256",
+        "otherPartyName": "MUNICÍPIO DE VENDAS NOVAS",
+        "object": "CP 92/2026 - Locação financeira para aquisição de cinco viaturas"
       },
       {
         "id": 12706853,
@@ -621,7 +711,7 @@
         "valueEUR": 48730.44,
         "discountPct": 0.9142,
         "otherPartyNif": "507396081",
-        "otherPartyName": "EMAC - Empresa Municipal de Ambiente de Cascais, EM, SA",
+        "otherPartyName": "EMAC - Empresa de Ambiente de Cascais, EM, SA",
         "object": "CPUB010DFJ2025 - Locação Financeira Mobiliária (leasing) para Aquisição de Viaturas"
       },
       {
@@ -631,7 +721,7 @@
         "valueEUR": 48730.44,
         "discountPct": 0.9142,
         "otherPartyNif": "507396081",
-        "otherPartyName": "EMAC - Empresa Municipal de Ambiente de Cascais, EM, SA",
+        "otherPartyName": "EMAC - Empresa de Ambiente de Cascais, EM, SA",
         "object": "CPUB010DFJ2025 - Locação Financeira Mobiliária (leasing) para Aquisição de Viaturas"
       },
       {
@@ -641,7 +731,7 @@
         "valueEUR": 48730.44,
         "discountPct": 0.9142,
         "otherPartyNif": "507396081",
-        "otherPartyName": "EMAC - Empresa Municipal de Ambiente de Cascais, EM, SA",
+        "otherPartyName": "EMAC - Empresa de Ambiente de Cascais, EM, SA",
         "object": "CPUB010DFJ2025 - Locação Financeira Mobiliária (leasing) para Aquisição de Viaturas"
       },
       {
@@ -651,7 +741,7 @@
         "valueEUR": 48730.44,
         "discountPct": 0.9142,
         "otherPartyNif": "507396081",
-        "otherPartyName": "EMAC - Empresa Municipal de Ambiente de Cascais, EM, SA",
+        "otherPartyName": "EMAC - Empresa de Ambiente de Cascais, EM, SA",
         "object": "CPUB010DFJ2025 - Locação Financeira Mobiliária (leasing) para Aquisição de Viaturas"
       },
       {
@@ -661,7 +751,7 @@
         "valueEUR": 48293.11,
         "discountPct": 0.8205,
         "otherPartyNif": "507396081",
-        "otherPartyName": "EMAC - Empresa Municipal de Ambiente de Cascais, EM, SA",
+        "otherPartyName": "EMAC - Empresa de Ambiente de Cascais, EM, SA",
         "object": "CPUB001DGF2026 - Locação Financeira Mobiliária (leasing) para Aquisição de 6 Viaturas"
       },
       {
@@ -681,7 +771,7 @@
         "valueEUR": 44546.83,
         "discountPct": 0.9216,
         "otherPartyNif": "507396081",
-        "otherPartyName": "EMAC - Empresa Municipal de Ambiente de Cascais, EM, SA",
+        "otherPartyName": "EMAC - Empresa de Ambiente de Cascais, EM, SA",
         "object": "CPUB010DFJ2025 - Locação Financeira Mobiliária (leasing) para Aquisição de Viaturas"
       },
       {
@@ -691,7 +781,7 @@
         "valueEUR": 44000,
         "discountPct": 0.8364,
         "otherPartyNif": "507396081",
-        "otherPartyName": "EMAC - Empresa Municipal de Ambiente de Cascais, EM, SA",
+        "otherPartyName": "EMAC - Empresa de Ambiente de Cascais, EM, SA",
         "object": "CPUB001DGF2026 - Locação Financeira Mobiliária (leasing) para Aquisição de 6 Viaturas"
       },
       {
@@ -701,7 +791,7 @@
         "valueEUR": 43351.39,
         "discountPct": 0.8388,
         "otherPartyNif": "507396081",
-        "otherPartyName": "EMAC - Empresa Municipal de Ambiente de Cascais, EM, SA",
+        "otherPartyName": "EMAC - Empresa de Ambiente de Cascais, EM, SA",
         "object": "CPUB001DGF2026 - Locação Financeira Mobiliária (leasing) para Aquisição de 6 Viaturas"
       },
       {
@@ -711,7 +801,7 @@
         "valueEUR": 43351.39,
         "discountPct": 0.8388,
         "otherPartyNif": "507396081",
-        "otherPartyName": "EMAC - Empresa Municipal de Ambiente de Cascais, EM, SA",
+        "otherPartyName": "EMAC - Empresa de Ambiente de Cascais, EM, SA",
         "object": "CPUB001DGF2026 - Locação Financeira Mobiliária (leasing) para Aquisição de 6 Viaturas"
       },
       {
@@ -721,7 +811,7 @@
         "valueEUR": 43351.39,
         "discountPct": 0.8388,
         "otherPartyNif": "507396081",
-        "otherPartyName": "EMAC - Empresa Municipal de Ambiente de Cascais, EM, SA",
+        "otherPartyName": "EMAC - Empresa de Ambiente de Cascais, EM, SA",
         "object": "CPUB001DGF2026 - Locação Financeira Mobiliária (leasing) para Aquisição de 6 Viaturas"
       },
       {
@@ -731,7 +821,7 @@
         "valueEUR": 43351.39,
         "discountPct": 0.8388,
         "otherPartyNif": "507396081",
-        "otherPartyName": "EMAC - Empresa Municipal de Ambiente de Cascais, EM, SA",
+        "otherPartyName": "EMAC - Empresa de Ambiente de Cascais, EM, SA",
         "object": "CPUB001DGF2026 - Locação Financeira Mobiliária (leasing) para Aquisição de 6 Viaturas"
       },
       {
@@ -751,7 +841,7 @@
         "valueEUR": 41388.63,
         "discountPct": 0.8827,
         "otherPartyNif": "507396081",
-        "otherPartyName": "EMAC - Empresa Municipal de Ambiente de Cascais, E. M., S. A.",
+        "otherPartyName": "EMAC - Empresa de Ambiente de Cascais, EM, SA",
         "object": "CPUB007DFJ2025  Locação Financeira para Aquisição de Viaturas"
       },
       {
@@ -761,7 +851,7 @@
         "valueEUR": 41388.63,
         "discountPct": 0.8827,
         "otherPartyNif": "507396081",
-        "otherPartyName": "EMAC - Empresa Municipal de Ambiente de Cascais, E. M., S. A.",
+        "otherPartyName": "EMAC - Empresa de Ambiente de Cascais, EM, SA",
         "object": "CPUB007DFJ2025  Locação Financeira para Aquisição de Viaturas"
       },
       {
@@ -770,7 +860,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 40138,
         "otherPartyNif": "600012000",
-        "otherPartyName": "Manutenção Militar",
+        "otherPartyName": "Manutenção Militar - Messe Militar",
         "object": "Construção de dois apartamentos com kitchenett na Messe Militar de Lagos."
       },
       {
@@ -779,7 +869,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 37132.2,
         "otherPartyNif": "600012000",
-        "otherPartyName": "Manutenção Militar",
+        "otherPartyName": "Manutenção Militar - Messe Militar",
         "object": "Edificação de sala de pequenos Almoços na Messe Militar de Lagos."
       },
       {
@@ -788,7 +878,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 37132.2,
         "otherPartyNif": "600012000",
-        "otherPartyName": "Manutenção Militar",
+        "otherPartyName": "Manutenção Militar - Messe Militar",
         "object": "REMODELAÇÃO DA SALA DE REFEIÇÕES DA MESSE DE OFICIAIS DE CAXIAS"
       },
       {
@@ -827,8 +917,18 @@
         "valueEUR": 27373.42,
         "discountPct": 0.8029,
         "otherPartyNif": "507396081",
-        "otherPartyName": "EMAC - Empresa Municipal de Ambiente de Cascais, EM, SA",
+        "otherPartyName": "EMAC - Empresa de Ambiente de Cascais, EM, SA",
         "object": "CPUB009DFJ2025  Locação Financeira para aquisição de equipamento, por lotes"
+      },
+      {
+        "id": 15620542,
+        "date": "2026-08-06",
+        "procedureType": "Concurso público",
+        "valueEUR": 27251.5,
+        "discountPct": 0.0081,
+        "otherPartyNif": "504807692",
+        "otherPartyName": "AGERE- Empresa de Águas Efluentes e Resíduos de Braga, EM",
+        "object": "Leasing para aquisição de furgão elétrico de mercadorias"
       },
       {
         "id": 13534418,
@@ -837,7 +937,7 @@
         "valueEUR": 26633.83,
         "discountPct": 0.9245,
         "otherPartyNif": "507396081",
-        "otherPartyName": "EMAC - Empresa Municipal de Ambiente de Cascais, E. M., S. A.",
+        "otherPartyName": "EMAC - Empresa de Ambiente de Cascais, EM, SA",
         "object": "CPUB007DFJ2025  Locação Financeira para Aquisição de Viaturas"
       },
       {
@@ -847,7 +947,7 @@
         "valueEUR": 26633.83,
         "discountPct": 0.9245,
         "otherPartyNif": "507396081",
-        "otherPartyName": "EMAC - Empresa Municipal de Ambiente de Cascais, E. M., S. A.",
+        "otherPartyName": "EMAC - Empresa de Ambiente de Cascais, EM, SA",
         "object": "CPUB007DFJ2025  Locação Financeira para Aquisição de Viaturas"
       },
       {
@@ -857,7 +957,7 @@
         "valueEUR": 26633.83,
         "discountPct": 0.9245,
         "otherPartyNif": "507396081",
-        "otherPartyName": "EMAC - Empresa Municipal de Ambiente de Cascais, E. M., S. A.",
+        "otherPartyName": "EMAC - Empresa de Ambiente de Cascais, EM, SA",
         "object": "CPUB007DFJ2025  Locação Financeira para Aquisição de Viaturas"
       },
       {
@@ -867,7 +967,7 @@
         "valueEUR": 26633.83,
         "discountPct": 0.9245,
         "otherPartyNif": "507396081",
-        "otherPartyName": "EMAC - Empresa Municipal de Ambiente de Cascais, E. M., S. A.",
+        "otherPartyName": "EMAC - Empresa de Ambiente de Cascais, EM, SA",
         "object": "CPUB007DFJ2025  Locação Financeira para Aquisição de Viaturas"
       },
       {
@@ -877,7 +977,7 @@
         "valueEUR": 26633.83,
         "discountPct": 0.9245,
         "otherPartyNif": "507396081",
-        "otherPartyName": "EMAC - Empresa Municipal de Ambiente de Cascais, E. M., S. A.",
+        "otherPartyName": "EMAC - Empresa de Ambiente de Cascais, EM, SA",
         "object": "CPUB007DFJ2025  Locação Financeira para Aquisição de Viaturas"
       },
       {
@@ -887,7 +987,7 @@
         "valueEUR": 26028.95,
         "discountPct": 0.9262,
         "otherPartyNif": "507396081",
-        "otherPartyName": "EMAC - Empresa Municipal de Ambiente de Cascais, E. M., S. A.",
+        "otherPartyName": "EMAC - Empresa de Ambiente de Cascais, EM, SA",
         "object": "CPUB007DFJ2025  Locação Financeira para Aquisição de Viaturas"
       },
       {
@@ -897,7 +997,7 @@
         "valueEUR": 26028.95,
         "discountPct": 0.9262,
         "otherPartyNif": "507396081",
-        "otherPartyName": "EMAC - Empresa Municipal de Ambiente de Cascais, E. M., S. A.",
+        "otherPartyName": "EMAC - Empresa de Ambiente de Cascais, EM, SA",
         "object": "CPUB007DFJ2025  Locação Financeira para Aquisição de Viaturas"
       },
       {
@@ -907,7 +1007,7 @@
         "valueEUR": 26028.95,
         "discountPct": 0.9262,
         "otherPartyNif": "507396081",
-        "otherPartyName": "EMAC - Empresa Municipal de Ambiente de Cascais, E. M., S. A.",
+        "otherPartyName": "EMAC - Empresa de Ambiente de Cascais, EM, SA",
         "object": "CPUB007DFJ2025  Locação Financeira para Aquisição de Viaturas"
       },
       {
@@ -917,7 +1017,7 @@
         "valueEUR": 26028.95,
         "discountPct": 0.9262,
         "otherPartyNif": "507396081",
-        "otherPartyName": "EMAC - Empresa Municipal de Ambiente de Cascais, E. M., S. A.",
+        "otherPartyName": "EMAC - Empresa de Ambiente de Cascais, EM, SA",
         "object": "CPUB007DFJ2025  Locação Financeira para Aquisição de Viaturas"
       },
       {
@@ -927,7 +1027,7 @@
         "valueEUR": 26028.95,
         "discountPct": 0.9262,
         "otherPartyNif": "507396081",
-        "otherPartyName": "EMAC - Empresa Municipal de Ambiente de Cascais, E. M., S. A.",
+        "otherPartyName": "EMAC - Empresa de Ambiente de Cascais, EM, SA",
         "object": "CPUB007DFJ2025  Locação Financeira para Aquisição de Viaturas"
       },
       {
@@ -936,8 +1036,17 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 24835,
         "otherPartyNif": "600012000",
-        "otherPartyName": "Manutenção Militar",
+        "otherPartyName": "Manutenção Militar - Messe Militar",
         "object": "Recuperação da cobertura de edificio da MMLagos."
+      },
+      {
+        "id": 16054023,
+        "date": "2025-05-29",
+        "procedureType": "Contratação excluída II",
+        "valueEUR": 24385.38,
+        "otherPartyNif": "505170876",
+        "otherPartyName": "MUNICIPIO DE LAGOS",
+        "object": "Caixa Económica Montepio Geral, referente a cobrança de faturas de água por multibanco."
       },
       {
         "id": 14280443,
@@ -946,7 +1055,7 @@
         "valueEUR": 22045.57,
         "discountPct": 0.8412,
         "otherPartyNif": "507396081",
-        "otherPartyName": "EMAC - Empresa Municipal de Ambiente de Cascais, EM, SA",
+        "otherPartyName": "EMAC - Empresa de Ambiente de Cascais, EM, SA",
         "object": "CPUB009DFJ2025  Locação Financeira para aquisição de equipamento, por lotes"
       },
       {
@@ -956,7 +1065,7 @@
         "valueEUR": 22045.57,
         "discountPct": 0.8412,
         "otherPartyNif": "507396081",
-        "otherPartyName": "EMAC - Empresa Municipal de Ambiente de Cascais, EM, SA",
+        "otherPartyName": "EMAC - Empresa de Ambiente de Cascais, EM, SA",
         "object": "CPUB009DFJ2025  Locação Financeira para aquisição de equipamento, por lotes"
       },
       {
@@ -966,7 +1075,7 @@
         "valueEUR": 22045.57,
         "discountPct": 0.8412,
         "otherPartyNif": "507396081",
-        "otherPartyName": "EMAC - Empresa Municipal de Ambiente de Cascais, EM, SA",
+        "otherPartyName": "EMAC - Empresa de Ambiente de Cascais, EM, SA",
         "object": "CPUB009DFJ2025  Locação Financeira para aquisição de equipamento, por lotes"
       },
       {
@@ -976,7 +1085,7 @@
         "valueEUR": 22045.57,
         "discountPct": 0.8412,
         "otherPartyNif": "507396081",
-        "otherPartyName": "EMAC - Empresa Municipal de Ambiente de Cascais, EM, SA",
+        "otherPartyName": "EMAC - Empresa de Ambiente de Cascais, EM, SA",
         "object": "CPUB009DFJ2025  Locação Financeira para aquisição de equipamento, por lotes"
       },
       {
@@ -986,7 +1095,7 @@
         "valueEUR": 22045.57,
         "discountPct": 0.8412,
         "otherPartyNif": "507396081",
-        "otherPartyName": "EMAC - Empresa Municipal de Ambiente de Cascais, EM, SA",
+        "otherPartyName": "EMAC - Empresa de Ambiente de Cascais, EM, SA",
         "object": "CPUB009DFJ2025  Locação Financeira para aquisição de equipamento, por lotes"
       },
       {
@@ -1023,7 +1132,7 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 10989.44,
         "otherPartyNif": "505170876",
-        "otherPartyName": "Município de Lagos",
+        "otherPartyName": "MUNICIPIO DE LAGOS",
         "object": "Comissões cobradas pelo Banco caixa económica Montepio Geral referente a serviços de cobrança de faturas de água"
       },
       {
@@ -1032,8 +1141,26 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 9938.1,
         "otherPartyNif": "505170876",
-        "otherPartyName": "Município de Lagos",
+        "otherPartyName": "MUNICIPIO DE LAGOS",
         "object": "Comissões cobradas pelo Banco Caixa Económica Montepio Geral, referente a cobrança de faturas de água por multibanco"
+      },
+      {
+        "id": 15725328,
+        "date": "2026-01-27",
+        "procedureType": "Contratação excluída II",
+        "valueEUR": 9702.07,
+        "otherPartyNif": "505170876",
+        "otherPartyName": "MUNICIPIO DE LAGOS",
+        "object": "Comissões cobradas pelo Banco Caixa Económica Montepio Geral, referentes à cobrança de fatura de água por multibanco"
+      },
+      {
+        "id": 16053924,
+        "date": "2026-01-27",
+        "procedureType": "Contratação excluída II",
+        "valueEUR": 9702.07,
+        "otherPartyNif": "505170876",
+        "otherPartyName": "MUNICIPIO DE LAGOS",
+        "object": "Comissões cobradas pelo Banco Caixa Económica Montepio Geral, referentes à cobrança de faturas de água por multibanco"
       },
       {
         "id": 10554022,
@@ -1050,7 +1177,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 2510.28,
         "otherPartyNif": "506556590",
-        "otherPartyName": "Municipio Estremoz",
+        "otherPartyName": "Município de Estremoz",
         "object": "Prestação de Serviços de Centralização dos Pagamentos da Faturação da Água através do Sistema de Débitos Diretos"
       }
     ],
@@ -1063,7 +1190,7 @@
         "valueEUR": 12644000,
         "discountPct": 0,
         "otherPartyNif": "504807684",
-        "otherPartyName": "TUB - Empresa Transportes Urbanos de Braga",
+        "otherPartyName": "TUB - Transportes Urbanos de Braga, EM",
         "object": "Aquisição de serviços de financiamento verde e sustentável, configurando um empréstimo de médio e longo prazo para financiamento dos projeto"
       },
       {
@@ -1094,7 +1221,7 @@
         "valueEUR": 1178396.4,
         "discountPct": 0.0098,
         "otherPartyNif": "507396081",
-        "otherPartyName": "EMAC - Empresa Municipal de Ambiente de Cascais, E. M., S. A.",
+        "otherPartyName": "EMAC - Empresa de Ambiente de Cascais, EM, SA",
         "object": "CPUB002DFJ2025 - Locação Financeira Mobiliária (leasing) para aquisição de Viatura de Limpeza Urbana"
       },
       {
@@ -1114,7 +1241,7 @@
         "valueEUR": 498583.56,
         "discountPct": 0.0412,
         "otherPartyNif": "509680780",
-        "otherPartyName": "Ambiolhão - Empresa Municipal de Ambiente de Olhão, E. M.",
+        "otherPartyName": "Ambiolhão - Empresa Municipal de Ambiente de Olhão, EM",
         "object": "Operação de Financiamento por Locação Financeira (Leasing) para aquisição de Viatura Hidrolimpadora Equipada com Superestrutura Combinada de"
       },
       {
@@ -1124,7 +1251,7 @@
         "valueEUR": 439334.8,
         "discountPct": 0.4822,
         "otherPartyNif": "507396081",
-        "otherPartyName": "EMAC - Empresa Municipal de Ambiente de Cascais, E. M., S. A.",
+        "otherPartyName": "EMAC - Empresa de Ambiente de Cascais, EM, SA",
         "object": "CPUB008DFJ2025 - Locação Financeira Mobiliária (leasing) para Aquisição de Viaturas de Limpeza Urbana"
       },
       {
@@ -1165,7 +1292,7 @@
         "valueEUR": 322586.23,
         "discountPct": 0.0225,
         "otherPartyNif": "504853635",
-        "otherPartyName": "Cascais Próxima - Gestão de Mobilidade, Espaços Urbanos e Energias, E. M. - S. A.",
+        "otherPartyName": "Cascais Próxima - Gestão de Mobilidade, Espaços Urbanos e Energias, E.M., S.A.",
         "object": "CP000321 (Aquisição de serviços financeiros para a celebração de contrato de locação financeira mobiliária para a aquisição de catorze viatu"
       },
       {
@@ -1175,7 +1302,7 @@
         "valueEUR": 315600,
         "discountPct": 0.0718,
         "otherPartyNif": "680009671",
-        "otherPartyName": "SIMAR – Serviços Intermunicipalizados de Loures e Odivelas",
+        "otherPartyName": "Serviços Intermunicipalizados de Águas e Resíduos dos Municípios de Loures e Odivelas",
         "object": "CP 7/2020 - Prestação de Serviços Bancários"
       },
       {
@@ -1225,7 +1352,7 @@
         "valueEUR": 242104.22,
         "discountPct": 0.1932,
         "otherPartyNif": "504853635",
-        "otherPartyName": "Cascais Próxima - Gestão de Mobilidade, Espaços Urbanos e Energias, E. M., S. A.",
+        "otherPartyName": "Cascais Próxima - Gestão de Mobilidade, Espaços Urbanos e Energias, E.M., S.A.",
         "object": "CP002625_Locação Financeira Mobiliária Referente ao CP000925"
       },
       {
@@ -1235,8 +1362,18 @@
         "valueEUR": 231733.16,
         "discountPct": 0.002,
         "otherPartyNif": "505060868",
-        "otherPartyName": "Maiambiente, E. M.",
+        "otherPartyName": "Maiambiente, EM",
         "object": "Financiamento por Locação Financeira da Aquisição de uma Viatura Pesada de Recolha e Transporte de Resíduos"
+      },
+      {
+        "id": 15881225,
+        "date": "2026-10-30",
+        "procedureType": "Concurso público",
+        "valueEUR": 231002.8,
+        "discountPct": -0.0896,
+        "otherPartyNif": "506834166",
+        "otherPartyName": "Município de Nelas",
+        "object": "CONTRATO DE LOCAÇÃO FINANCEIRA (LEASING) PARA AQUISIÇÃO DE UM AUTOCARRO NOVO (0 KM) PARA TRANSPORTE PÚBLICO, INCLUÍNDO TRANSPORTE COLETIVO D"
       },
       {
         "id": 13588087,
@@ -1255,7 +1392,7 @@
         "valueEUR": 207251.19,
         "discountPct": 0.3886,
         "otherPartyNif": "501177256",
-        "otherPartyName": "Município de Vendas Novas",
+        "otherPartyName": "MUNICÍPIO DE VENDAS NOVAS",
         "object": "Concurso Público com publicação no JOUE de locação financeira para aquisição de viaturas"
       },
       {
@@ -1275,8 +1412,18 @@
         "valueEUR": 205384.1,
         "discountPct": 0.7579,
         "otherPartyNif": "507396081",
-        "otherPartyName": "EMAC - Empresa Municipal de Ambiente de Cascais, E. M., S. A.",
+        "otherPartyName": "EMAC - Empresa de Ambiente de Cascais, EM, SA",
         "object": "CPUB008DFJ2025 - Locação Financeira Mobiliária (leasing) para Aquisição de Viaturas de Limpeza Urbana"
+      },
+      {
+        "id": 15593252,
+        "date": "2026-08-03",
+        "procedureType": "Concurso público",
+        "valueEUR": 203311.5,
+        "discountPct": 0.0319,
+        "otherPartyNif": "507236335",
+        "otherPartyName": "Taviraverde, Empresa Municipal de Ambiente, E.M.",
+        "object": "Aquisição de Serviços de Locação Financeira Mobiliária (leasing) para a Varredoura Aspiradora Compacta de 1,5m3"
       },
       {
         "id": 14103813,
@@ -1285,28 +1432,8 @@
         "valueEUR": 195554.4,
         "discountPct": 0.7695,
         "otherPartyNif": "507396081",
-        "otherPartyName": "EMAC - Empresa Municipal de Ambiente de Cascais, E. M., S. A.",
+        "otherPartyName": "EMAC - Empresa de Ambiente de Cascais, EM, SA",
         "object": "CPUB008DFJ2025 - Locação Financeira Mobiliária (leasing) para Aquisição de Viaturas de Limpeza Urbana"
-      },
-      {
-        "id": 4910151,
-        "date": "2018-07-25",
-        "procedureType": "Concurso público",
-        "valueEUR": 186905.17,
-        "discountPct": 0.1672,
-        "otherPartyNif": "501294996",
-        "otherPartyName": "Município de Loures",
-        "object": "Concurso público para celebração de contrato de locação financeira, leasing, de 12 veículos ligeiros de passageiros do tipo pequeno furgão, "
-      },
-      {
-        "id": 7857245,
-        "date": "2021-05-28",
-        "procedureType": "Concurso público",
-        "valueEUR": 180674.52,
-        "discountPct": 0.0247,
-        "otherPartyNif": "509680780",
-        "otherPartyName": "Ambiolhão - Empresa Municipal de Ambiente de Olhão, E. M.",
-        "object": "Concurso Público n.º 16/21 - Operação de financiamento por Locação Financeira (Leasing) para a aquisição de uma Viatura de Recolha de Resídu"
       }
     ],
     "supplierNotShown": {
@@ -1322,19 +1449,19 @@
       "amendmentDeltaEUR": 0
     },
     "discounts": {
-      "withAnuncioCount": 65,
-      "meanDiscountPct": 0.5153,
+      "withAnuncioCount": 75,
+      "meanDiscountPct": 0.5004,
       "histogram": [
         0,
-        12,
+        16,
         9,
         3,
         0,
-        3,
-        38
+        4,
+        43
       ]
     },
-    "distinctBuyers": 29,
+    "distinctBuyers": 32,
     "distinctSuppliers": 0,
     "topBuyers": [
       {
@@ -1345,15 +1472,21 @@
       },
       {
         "nif": "507396081",
-        "name": "EMAC - Empresa de Ambiente de Cascais, E. M., S. A.",
-        "count": 33,
-        "valueEUR": 1601759.16
+        "name": "EMAC - Empresa de Ambiente de Cascais, EM, SA",
+        "count": 35,
+        "valueEUR": 1882696.66
       },
       {
         "nif": "504915266",
-        "name": "Inframoura - Empresa de Infraestruturas de Vilamoura, E. M.",
+        "name": "Inframoura - Empresa de Infraestruturas de Vilamoura, EM",
         "count": 5,
         "valueEUR": 915280.85
+      },
+      {
+        "nif": "504807692",
+        "name": "AGERE- Empresa de Águas Efluentes e Resíduos de Braga, EM",
+        "count": 5,
+        "valueEUR": 462853.95
       },
       {
         "nif": "502177101",
@@ -1368,6 +1501,12 @@
         "valueEUR": 360010.5
       },
       {
+        "nif": "506967107",
+        "name": "Município de Mondim de Basto",
+        "count": 1,
+        "valueEUR": 334827.6
+      },
+      {
         "nif": "501133097",
         "name": "Município de Alpiarça",
         "count": 1,
@@ -1375,27 +1514,15 @@
       },
       {
         "nif": "504853635",
-        "name": "Cascais Próxima - Gestão de Mobilidade, Espaços Urbanos e Energias, EM, SA",
+        "name": "Cascais Próxima - Gestão de Mobilidade, Espaços Urbanos e Energias, E.M., S.A.",
         "count": 1,
         "valueEUR": 317489.1
       },
       {
-        "nif": "504807692",
-        "name": "AGERE- Empresa de Águas Efluentes e Resíduos de Braga, EM",
-        "count": 3,
-        "valueEUR": 298134.65
-      },
-      {
         "nif": "507236335",
-        "name": "Taviraverde - Empresa Municipal de Ambiente, EM",
+        "name": "Taviraverde, Empresa Municipal de Ambiente, E.M.",
         "count": 1,
         "valueEUR": 290241.38
-      },
-      {
-        "nif": "505307685",
-        "name": "Município de Arruda dos Vinhos",
-        "count": 1,
-        "valueEUR": 254828
       }
     ],
     "topSuppliers": []

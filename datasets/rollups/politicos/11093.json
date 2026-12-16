@@ -10,19 +10,36 @@
       "board": "Junta de Freguesia",
       "startDate": "2025-11-03T00:00:00.000Z",
       "endDate": null,
+      "natureTypeLabel": "Substituição",
+      "year": 2026
+    },
+    {
+      "role": "Presidente",
+      "entity": "Junta de Freguesia de Arrifana (Guarda)",
+      "board": "Junta de Freguesia",
+      "startDate": "2025-11-03T00:00:00.000Z",
+      "endDate": null,
       "natureTypeLabel": "Inicial",
       "year": 2025
     }
   ],
-  "declarationCount": 1,
-  "mostRecentDeclarationId": 9805,
+  "declarationCount": 2,
+  "mostRecentDeclarationId": 15094,
   "parliamentary": null,
   "companies": [
     {
       "nif": "504756117",
       "displayName": "ADSI",
-      "canonicalName": "ADSI - Agência de Desenvolvimento para a Sociedade de Informação e do Conhecimento",
+      "canonicalName": "ADSI - Agência para o Desenvolvimento da Sociedade de Informação e do Conhecimento",
       "links": [
+        {
+          "kind": "activity",
+          "declarationId": 15094,
+          "ongoing": true,
+          "declaredRole": "Técnica Superior de Comunicação",
+          "declaredStartDate": "2011-04-30T23:00:00Z",
+          "declarationYear": 2026
+        },
         {
           "kind": "activity",
           "declarationId": 9805,
@@ -34,15 +51,15 @@
       ],
       "tier": "C",
       "exposure": {
-        "contractCount": 53,
-        "totalValueEUR": 676975.62,
-        "ajusteDiretoCount": 49,
-        "ajusteDiretoValueEUR": 650434.4,
-        "distinctBuyers": 31,
+        "contractCount": 54,
+        "totalValueEUR": 689775.62,
+        "ajusteDiretoCount": 50,
+        "ajusteDiretoValueEUR": 663234.4,
+        "distinctBuyers": 32,
         "firstYear": 2012,
         "lastYear": 2026,
-        "duringLinkCount": 52,
-        "duringLinkValueEUR": 675024.4,
+        "duringLinkCount": 53,
+        "duringLinkValueEUR": 687824.4,
         "byYear": [
           [
             2012,
@@ -101,8 +118,8 @@
           ],
           [
             2026,
-            10,
-            166430
+            11,
+            179230
           ]
         ]
       }
@@ -111,6 +128,22 @@
       "nif": "518016765",
       "displayName": "Vido Consultoria & Investimentos Lda",
       "links": [
+        {
+          "kind": "activity",
+          "declarationId": 15094,
+          "ongoing": true,
+          "declaredRole": "Sócia",
+          "declaredStartDate": "2024-02-19T16:54:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "shareholding",
+          "declarationId": 15094,
+          "ongoing": true,
+          "declaredSharePercent": 0.5,
+          "declaredSocialValueEUR": 125000,
+          "declarationYear": 2026
+        },
         {
           "kind": "activity",
           "declarationId": 9805,
@@ -136,6 +169,6 @@
   "totals": {
     "linkedCompanies": 2,
     "companiesWithContracts": 1,
-    "totalExposureEUR": 676975.62
+    "totalExposureEUR": 689775.62
   }
 }

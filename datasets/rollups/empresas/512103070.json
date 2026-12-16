@@ -1,20 +1,20 @@
 {
   "schemaVersion": 1,
   "nif": "512103070",
-  "canonicalName": "Hospital da Horta, EPER",
+  "canonicalName": "HOSPITAL DA HORTA, EPER",
   "declaredNames": [
     "Hospital da Horta"
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 544,
+    "totalContracts": 564,
     "supplierCount": 0,
     "supplierTotalEUR": 0,
-    "buyerCount": 544,
-    "buyerTotalEUR": 23065084.49
+    "buyerCount": 564,
+    "buyerTotalEUR": 23936397.23
   },
   "politicians": [
     {
@@ -136,8 +136,8 @@
           "valueEUR": 0
         },
         "buyer": {
-          "count": 27,
-          "valueEUR": 1763922.85
+          "count": 26,
+          "valueEUR": 1752332.85
         },
         "competitorCount": 0
       },
@@ -160,8 +160,8 @@
           "valueEUR": 0
         },
         "buyer": {
-          "count": 52,
-          "valueEUR": 2048619.97
+          "count": 51,
+          "valueEUR": 2024113.19
         },
         "competitorCount": 0
       },
@@ -172,8 +172,8 @@
           "valueEUR": 0
         },
         "buyer": {
-          "count": 33,
-          "valueEUR": 1798741.39
+          "count": 43,
+          "valueEUR": 2324216.92
         },
         "competitorCount": 0
       }
@@ -249,6 +249,7 @@
         "date": "2026-02-27",
         "procedureType": "Concurso público",
         "valueEUR": 399700,
+        "valueAmendedEUR": 399700,
         "discountPct": 0.0008,
         "otherPartyNif": "507925173",
         "otherPartyName": "Siemens Healthcare, Unipessoal, Lda",
@@ -447,6 +448,26 @@
         "object": "AQUISIÇÃO E IMPLEMENTAÇÃO DE SISTEMA DE GESTÃO E RASTREABILIDADE DE DISPOSITIVOS MÉDICOS"
       },
       {
+        "id": 15608572,
+        "date": "2026-09-09",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 146422.29,
+        "otherPartyNif": "517685485",
+        "otherPartyName": "Vantive, Unipessoal Lda",
+        "object": "SERVIÇOS DE MANUTENÇÃO À CENTRAL DE TRATAMENTO DE ÁGUA NOS SERVIÇOS DE HEMODIALISE 2026-2027"
+      },
+      {
+        "id": 15455910,
+        "date": "2026-08-03",
+        "procedureType": "Concurso público",
+        "valueEUR": 146000,
+        "valueAmendedEUR": 146000,
+        "discountPct": 0,
+        "otherPartyNif": "502262184",
+        "otherPartyName": "Teprel - Equipamentos Médicos SA",
+        "object": "AQUISIÇÃO DE BIÓPSIA PROSTÁTICA 2026"
+      },
+      {
         "id": 9978121,
         "date": "2023-02-09",
         "procedureType": "Concurso público",
@@ -523,6 +544,8 @@
         "date": "2023-11-06",
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 120000,
+        "otherPartyNif": "980474710",
+        "otherPartyName": "OLYMPUS IBERIA S.A.U.",
         "object": "AQUISIÇÃO DE COLONOSCÓPIOS E ENDOSCÓPIOS"
       },
       {
@@ -539,6 +562,7 @@
         "date": "2025-12-12",
         "procedureType": "Concurso público",
         "valueEUR": 118984.19,
+        "valueAmendedEUR": 118984.19,
         "discountPct": 0.0085,
         "otherPartyNif": "502064080",
         "otherPartyName": "A. Mendes da Silva, Lda",
@@ -617,24 +641,6 @@
         "otherPartyNif": "500239037",
         "otherPartyName": "Toyota Caetano Portugal, S.A.",
         "object": "Aquisição de 3 (três) viaturas elétricas novas Toyota bZ4x, de cor branca, ao abrigo do Acordo Quadro CNCM - AQ/115/2025 - Lote 16 para cuid"
-      },
-      {
-        "id": 7422142,
-        "date": "2020-12-09",
-        "procedureType": "Ajuste Direto Regime Geral",
-        "valueEUR": 101944.65,
-        "otherPartyNif": "504320610",
-        "otherPartyName": "Unilabs Portugal",
-        "object": "PRESTAÇÃO DE SERVIÇOS  DE ANATOMIA PATOLÓGICA"
-      },
-      {
-        "id": 8587602,
-        "date": "2021-03-02",
-        "procedureType": "Ajuste Direto Regime Geral",
-        "valueEUR": 99789.06,
-        "otherPartyNif": "501524177",
-        "otherPartyName": "Biomerieux Portugal",
-        "object": "FORNECIMENTO DE REAGENTES DA BIOMERIEUX PARA 2021"
       }
     ],
     "competitorTop": [],
@@ -643,8 +649,8 @@
       "valueEUR": 0
     },
     "buyerNotShown": {
-      "count": 457,
-      "valueEUR": 10365660.45
+      "count": 465,
+      "valueEUR": 10764350.62
     },
     "amendments": {
       "amendedContractCount": 0,
@@ -655,7 +661,7 @@
       "meanDiscountPct": null
     },
     "distinctBuyers": 0,
-    "distinctSuppliers": 181,
+    "distinctSuppliers": 182,
     "topBuyers": [],
     "topSuppliers": [
       {
@@ -713,10 +719,10 @@
         "valueEUR": 581083.2
       },
       {
-        "nif": "501576436",
-        "name": "Air Liquide Medicinal SA",
-        "count": 3,
-        "valueEUR": 462637.84
+        "nif": "502246995",
+        "name": "Serviços Técnicos de Informática, Uni-pessoal, LDa",
+        "count": 12,
+        "valueEUR": 470330.76
       }
     ]
   }

@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
   "nif": "501630473",
-  "canonicalName": "Centro de Apoio Tecnológico à Indústria Metalomecânica",
+  "canonicalName": "CATIM",
   "declaredNames": [
     "CATIM - Centro de Apoio Tecnológico à Indústria Metalom."
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 85,
-    "supplierCount": 81,
-    "supplierTotalEUR": 932896.94,
+    "totalContracts": 88,
+    "supplierCount": 84,
+    "supplierTotalEUR": 984840.14,
     "buyerCount": 4,
     "buyerTotalEUR": 6843859.37
   },
@@ -29,15 +29,15 @@
       ],
       "ongoing": true,
       "exposure": {
-        "contractCount": 65,
-        "totalValueEUR": 520339.32,
-        "ajusteDiretoCount": 42,
-        "ajusteDiretoValueEUR": 315719.93,
-        "distinctBuyers": 30,
+        "contractCount": 68,
+        "totalValueEUR": 572282.52,
+        "ajusteDiretoCount": 43,
+        "ajusteDiretoValueEUR": 316809.13,
+        "distinctBuyers": 32,
         "firstYear": 2012,
         "lastYear": 2026,
-        "duringLinkCount": 12,
-        "duringLinkValueEUR": 129667.52
+        "duringLinkCount": 15,
+        "duringLinkValueEUR": 181610.72
       }
     }
   ],
@@ -202,32 +202,32 @@
       {
         "year": 2026,
         "supplier": {
-          "count": 4,
-          "valueEUR": 28731.3
+          "count": 7,
+          "valueEUR": 80674.5
         },
         "buyer": {
           "count": 0,
           "valueEUR": 0
         },
-        "competitorCount": 2
+        "competitorCount": 5
       }
     ],
     "byProcedureType": {
       "Ajuste Direto Regime Geral": {
-        "count": 42,
-        "valueEUR": 315719.93
+        "count": 43,
+        "valueEUR": 316809.13
+      },
+      "Consulta Prévia": {
+        "count": 20,
+        "valueEUR": 101792.29
       },
       "Setores especiais – isenção parte II": {
         "count": 2,
         "valueEUR": 87957
       },
-      "Consulta Prévia": {
-        "count": 19,
-        "valueEUR": 81692.29
-      },
       "Concurso público": {
-        "count": 1,
-        "valueEUR": 17570.1
+        "count": 2,
+        "valueEUR": 48324.1
       },
       "Contratação excluída II": {
         "count": 1,
@@ -250,7 +250,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 71900,
         "otherPartyNif": "503455539",
-        "otherPartyName": "SANEST - Saneamento Da Costa Do Estoril, S.A.",
+        "otherPartyName": "Sanest - Saneamento da Costa Estoril, SA",
         "object": "Manutenção dos Compressores de Biogás da ETAR da Guia"
       },
       {
@@ -259,7 +259,7 @@
         "procedureType": "Setores especiais – isenção parte II",
         "valueEUR": 53157,
         "otherPartyNif": "500906840",
-        "otherPartyName": "EPAL - Empresa Portuguesa das Águas Livres, S. A.",
+        "otherPartyName": "EPAL, Empresa Portuguesa das Águas Livres S.A.",
         "object": "Aquisição de serviços de calibração e verificação de equipamentos de medição, por Lotes"
       },
       {
@@ -272,12 +272,22 @@
         "object": "Aquisição de Serviços para Avaliação dos Trambolhos dos Ascensores do Lavra e da Bica"
       },
       {
+        "id": 15610739,
+        "date": "2026-07-08",
+        "procedureType": "Concurso público",
+        "valueEUR": 30754,
+        "discountPct": 0.2196,
+        "otherPartyNif": "600012662",
+        "otherPartyName": "Superintendência do Material - Direção de Infraestruturas",
+        "object": "3026003375/572-Serviço de calibração de equipamentos"
+      },
+      {
         "id": 10591984,
         "date": "2024-02-27",
         "procedureType": "Consulta Prévia",
         "valueEUR": 24008.8,
         "otherPartyNif": "508752000",
-        "otherPartyName": "Unidade Local de Saúde da Guarda, E. P. E.",
+        "otherPartyName": "Unidade Local de Saúde da Guarda, EPE",
         "object": "Calibração/Ensaio de Vários Equipamentos de Vários Serviços da ULSG"
       },
       {
@@ -288,6 +298,15 @@
         "otherPartyNif": "501846654",
         "otherPartyName": "Centro Tecnológico do Calçado de Portugal",
         "object": "Aquisição de Serviços de Consultoria no âmbito do ProgramaFormação PME para intervenção em PME"
+      },
+      {
+        "id": 15893088,
+        "date": "2026-10-30",
+        "procedureType": "Consulta Prévia",
+        "valueEUR": 20100,
+        "otherPartyNif": "500900469",
+        "otherPartyName": "Serviço de Utilização Comum dos Hospitais - SUCH",
+        "object": "Prestação de serviço de Calibração/Ensaio de equipamentos em ambiente hospitalar"
       },
       {
         "id": 11032276,
@@ -305,7 +324,7 @@
         "valueEUR": 17570.1,
         "discountPct": 0.1072,
         "otherPartyNif": "600012662",
-        "otherPartyName": "Ministério da Defesa Nacional - Marinha",
+        "otherPartyName": "Superintendência do Material - Direção de Infraestruturas",
         "object": "3024003878/ Serviço de calibração de equipamentos"
       },
       {
@@ -314,7 +333,7 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 17400,
         "otherPartyNif": "508195446",
-        "otherPartyName": "Instituto da Mobilidade e dos Transportes, IP",
+        "otherPartyName": "Instituto da Mobilidade e dos Transportes",
         "object": "Formação “Instalações por Cabo para o Transporte de Pessoas”"
       },
       {
@@ -323,7 +342,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 16909.1,
         "otherPartyNif": "506361390",
-        "otherPartyName": "Unidade Local de Saúde de Matosinhos, E. P. E.",
+        "otherPartyName": "Unidade Local de Saúde de Matosinhos, EPE",
         "object": "Serviços de calibração"
       },
       {
@@ -341,7 +360,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 13976.24,
         "otherPartyNif": "600039366",
-        "otherPartyName": "Serviços de Acção Social da Universidade de Trás-os-Montes e Alto Douro",
+        "otherPartyName": "Serviços de Ação Social da Universidade de Trás-os-Montes e Alto Douro",
         "object": "Serviços de calibrações/verificações externas de equipamentos de frio"
       },
       {
@@ -350,7 +369,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 10860.89,
         "otherPartyNif": "506361390",
-        "otherPartyName": "Unidade Local de Saúde de Matosinhos, E. P. E.",
+        "otherPartyName": "Unidade Local de Saúde de Matosinhos, EPE",
         "object": "Serviços de calibração"
       },
       {
@@ -359,7 +378,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 10815,
         "otherPartyNif": "503455539",
-        "otherPartyName": "SANEST - Saneamento da Costa do Estoril, S. A.",
+        "otherPartyName": "Sanest - Saneamento da Costa Estoril, SA",
         "object": "Verificação dos Equipamentos de Trabalho ao abrigo do DL50/2005, nas Estações Elevatórias"
       },
       {
@@ -368,7 +387,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 10395,
         "otherPartyNif": "600012662",
-        "otherPartyName": "MARINHA - Direção de Navios",
+        "otherPartyName": "Superintendência do Material - Direção de Infraestruturas",
         "object": "3022009157 – Serviço calibração equipamentos"
       },
       {
@@ -377,7 +396,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 8977.54,
         "otherPartyNif": "508752000",
-        "otherPartyName": "UNIDADE LOCAL DE SAÚDE DA GUARDA, E.P.E",
+        "otherPartyName": "Unidade Local de Saúde da Guarda, EPE",
         "object": "Calibração/Ensaio de Vários Equipamentos de Vários Serviços da ULSG em 2022"
       },
       {
@@ -386,7 +405,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 7256.66,
         "otherPartyNif": "503122165",
-        "otherPartyName": "Administração Regional de Saúde do Centro, I. P.",
+        "otherPartyName": "Administração Regional de Saúde do Centro, IP",
         "object": "Calibração de equipamento médico - ACES Dão Lafões"
       },
       {
@@ -395,7 +414,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 6977.04,
         "otherPartyNif": "507487648",
-        "otherPartyName": "ITeCons - Instituto de Investigação e Desenvolvimento Tecnológico para a Construção, Energia, Ambiente e Sustentabilidade",
+        "otherPartyName": "Itecons - Instituto de Investigação e Desenvolvimento Tecnológico para a Construção, Energia, Ambiente e Sustentabilidade",
         "object": "Prestação de serviços de calibração, durante o ano de 2025, de equipamentos e instrumentos de medição de grandezas elétricas, planeza e mate"
       },
       {
@@ -404,7 +423,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 6895.17,
         "otherPartyNif": "503122165",
-        "otherPartyName": "Administração Regional de Saúde do Centro, I.P.",
+        "otherPartyName": "Administração Regional de Saúde do Centro, IP",
         "object": "Calibração dos equipamentos dos Laboratórios de Saúde Pública da ARSC,IP."
       },
       {
@@ -413,7 +432,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 6308.25,
         "otherPartyNif": "507487648",
-        "otherPartyName": "ITeCons - Instituto de Investigação e Desenvolvimento Tecnológico para a Construção, Energia, Ambiente e Sustentabilidade",
+        "otherPartyName": "Itecons - Instituto de Investigação e Desenvolvimento Tecnológico para a Construção, Energia, Ambiente e Sustentabilidade",
         "object": "Prestação de serviços de calibração, durante o ano de 2024, de equipamentos e instrumentos de medição, de grandezas elétricas, planeza e mat"
       },
       {
@@ -440,7 +459,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 5117.02,
         "otherPartyNif": "507487648",
-        "otherPartyName": "ITeCons - Instituto de Investigação e Desenvolvimento Tecnológico para a Construção, Energia, Ambiente e Sustentabilidade",
+        "otherPartyName": "Itecons - Instituto de Investigação e Desenvolvimento Tecnológico para a Construção, Energia, Ambiente e Sustentabilidade",
         "object": "Prestação de serviços de calibração, durante o ano de 2022, de equipamentos e instrumentos de medição de grandezas elétricas, planeza e mate"
       },
       {
@@ -449,7 +468,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 5040,
         "otherPartyNif": "509932584",
-        "otherPartyName": "Unidade Local de Saúde do Nordeste, E. P. E.",
+        "otherPartyName": "Unidade Local de Saúde do Nordeste, EPE",
         "object": "PC 2152/2016 - CARACTERIZAÇAO EMISSOES GASOSAS DE FONTES FIXAS UHB, UHMC,UHM"
       },
       {
@@ -458,7 +477,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 4827,
         "otherPartyNif": "680009671",
-        "otherPartyName": "SIMAR – Serviços Intermunicipalizados de Loures e Odivelas",
+        "otherPartyName": "Serviços Intermunicipalizados de Águas e Resíduos dos Municípios de Loures e Odivelas",
         "object": "PRESTAÇÃO DE SERVIÇOS DE CALIBRAÇÃO / ENSAIOS E VALIDAÇÃO - 2 LOTES"
       },
       {
@@ -467,7 +486,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 4394.24,
         "otherPartyNif": "509821197",
-        "otherPartyName": "Centro Hospitalar São João, EPE",
+        "otherPartyName": "Unidade Local de Saúde de São João, EPE",
         "object": "Serviços de Calibração/Verificação Equipamentos do CHSJ, EPE"
       },
       {
@@ -476,7 +495,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 4108.77,
         "otherPartyNif": "507487648",
-        "otherPartyName": "ITeCons - Instituto de Investigação e Desenvolvimento Tecnológico para a Construção, Energia, Ambiente e Sustentabilidade",
+        "otherPartyName": "Itecons - Instituto de Investigação e Desenvolvimento Tecnológico para a Construção, Energia, Ambiente e Sustentabilidade",
         "object": "Prestação de serviços de calibração, durante o ano de 2023, de equipamentos e instrumentos de medição, de grandezas elétricas, planeza e mat"
       },
       {
@@ -485,7 +504,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 3410.78,
         "otherPartyNif": "508203970",
-        "otherPartyName": "Instituto Nacional de Medicina Legal, I.P.",
+        "otherPartyName": "Instituto Nacional de Medicina Legal e Ciências Forenses, IP",
         "object": "Aquisição de serviços de calibração e verificação externa de equipamentos"
       },
       {
@@ -494,7 +513,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 2368,
         "otherPartyNif": "506362299",
-        "otherPartyName": "Instituto Português de Oncologia do Porto Francisco Gentil, E. P. E.",
+        "otherPartyName": "Instituto Português de Oncologia do Porto Francisco Gentil, EPE",
         "object": "20215005578 - CALIBRAÇÃO DE FRIGORIFICOS"
       },
       {
@@ -512,7 +531,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 2125,
         "otherPartyNif": "501814957",
-        "otherPartyName": "INEGI - Instituto de Engenharia Mecânica e Gestão Industrial",
+        "otherPartyName": "INEGI - Instituto Ciência e Inovação em Engenharia Mecânica e Engenharia Industrial",
         "object": "Aquisição de serviços de auditorias internas, para os referenciais normativos ISO 9001 e ISO 17025, em vigor nos laboratórios e alguns servi"
       },
       {
@@ -521,7 +540,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 2060.23,
         "otherPartyNif": "503716391",
-        "otherPartyName": "Centro de Formação Profissional da Indústria da Construção Civil e Obras Públicas do Norte",
+        "otherPartyName": "CICCOPN - Centro de Formação Profissional da Indústria da Construção Civil e Obras Públicas do Norte",
         "object": "Calibração de equipamentos"
       },
       {
@@ -530,7 +549,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 1812.52,
         "otherPartyNif": "503716391",
-        "otherPartyName": "Centro de Formação Profissional da Indústria da Construção Civil e Obras Públicas do Norte",
+        "otherPartyName": "CICCOPN - Centro de Formação Profissional da Indústria da Construção Civil e Obras Públicas do Norte",
         "object": "Calibração de Equipamentos de LGMC"
       },
       {
@@ -539,7 +558,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 1700,
         "otherPartyNif": "501814957",
-        "otherPartyName": "INEGI - Instituto de Engenharia Mecânica e Gestão Industrial",
+        "otherPartyName": "INEGI - Instituto Ciência e Inovação em Engenharia Mecânica e Engenharia Industrial",
         "object": "Aquisição de serviços de formação para processo de qualificação (auditores internos) para a avaliação dos serviços e laboratórios à luz dos "
       },
       {
@@ -548,7 +567,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 1644.12,
         "otherPartyNif": "506362299",
-        "otherPartyName": "Instituto Português de Oncologia do Porto Francisco Gentil, E. P. E.",
+        "otherPartyName": "Instituto Português de Oncologia do Porto Francisco Gentil, EPE",
         "object": "PCD2021040006 - MANUTENÇÃO E CALIBRAÇÕES"
       },
       {
@@ -557,7 +576,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 1569,
         "otherPartyNif": "506362299",
-        "otherPartyName": "Instituto Português de Oncologia do Porto Francisco Gentil, E. P. E.",
+        "otherPartyName": "Instituto Português de Oncologia do Porto Francisco Gentil, EPE",
         "object": "CALIBRAÇÃO DE FRIGORIFICOS"
       },
       {
@@ -566,7 +585,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 1512,
         "otherPartyNif": "506362299",
-        "otherPartyName": "Instituto Português de Oncologia do Porto Francisco Gentil, E. P. E.",
+        "otherPartyName": "Instituto Português de Oncologia do Porto Francisco Gentil, EPE",
         "object": "Calibração de equipamentos (25)"
       },
       {
@@ -575,7 +594,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 1350,
         "otherPartyNif": "501814957",
-        "otherPartyName": "INEGI - Instituto de Engenharia Mecânica e Gestão Industrial",
+        "otherPartyName": "INEGI - Instituto Ciência e Inovação em Engenharia Mecânica e Engenharia Industrial",
         "object": "Aquisição de serviços para a realização de ensaios de corrosão intergranular"
       },
       {
@@ -584,7 +603,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 1280,
         "otherPartyNif": "506362299",
-        "otherPartyName": "Instituto Português de Oncologia do Porto Francisco Gentil, E. P. E.",
+        "otherPartyName": "Instituto Português de Oncologia do Porto Francisco Gentil, EPE",
         "object": "PCD 2021100073 - CALIBRAÇAO DE EQUIP."
       },
       {
@@ -593,8 +612,17 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 1222.47,
         "otherPartyNif": "503716391",
-        "otherPartyName": "Centro de Formação Profissional da Indústria da Construção Civil e Obras Públicas do Norte",
+        "otherPartyName": "CICCOPN - Centro de Formação Profissional da Indústria da Construção Civil e Obras Públicas do Norte",
         "object": "Calibração de Equipamentos de LGMC"
+      },
+      {
+        "id": 15794757,
+        "date": "2026-10-19",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 1089.2,
+        "otherPartyNif": "510103448",
+        "otherPartyName": "CENTRO HOSPITALAR E UNIVERSITÁRIO DE COIMBRA, EPE",
+        "object": "040920202026 - Calibração de Diversos Equipamentos do Polo HUC, HP e HSC"
       },
       {
         "id": 2534311,
@@ -602,7 +630,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 1025.47,
         "otherPartyNif": "508424780",
-        "otherPartyName": "LNEG - Laboratório Nacional de Energia e Geologia, I. P.",
+        "otherPartyName": "Laboratório Nacional de Energia e Geologia, IP",
         "object": "Aquisição de serviços de calibração"
       },
       {
@@ -611,7 +639,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 1022,
         "otherPartyNif": "506024717",
-        "otherPartyName": "Centro Formação Profissional Para o Sector Alimentar",
+        "otherPartyName": "Centro de Formação Profissional para o Sector Alimentar",
         "object": "AQS/CP/023/25 Serviços de calibração e manutenção de equipamentos diversos do Laboratório para o ano de 2025"
       },
       {
@@ -638,7 +666,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 806,
         "otherPartyNif": "506024717",
-        "otherPartyName": "Centro Formação Profissional Para o Sector Alimentar",
+        "otherPartyName": "Centro de Formação Profissional para o Sector Alimentar",
         "object": "AQS/CP/030/23 Serviços de calibração e manutenção de equipamento diverso do Laboratório para o ano de 2023"
       },
       {
@@ -647,7 +675,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 804.35,
         "otherPartyNif": "506024717",
-        "otherPartyName": "Centro Formação Profissional Para o Sector Alimentar",
+        "otherPartyName": "Centro de Formação Profissional para o Sector Alimentar",
         "object": "AQS/CP/012/22 Serviços de calibração e manutenção de equipamento diverso do Laboratório para o ano de 2022"
       },
       {
@@ -656,7 +684,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 786,
         "otherPartyNif": "506024717",
-        "otherPartyName": "Centro Formação Profissional Para o Sector Alimentar",
+        "otherPartyName": "Centro de Formação Profissional para o Sector Alimentar",
         "object": "AQS/CP/004/24 Serviços de calibração e manutenção de equipamento diverso no Laboratório para o ano de 2024"
       },
       {
@@ -665,7 +693,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 725.42,
         "otherPartyNif": "502937327",
-        "otherPartyName": "EMEF - Empresa de Manutenção de  Equipamento Ferroviário, S.A.",
+        "otherPartyName": "EMEF - Empresa de Manutenção de Equipamento Ferroviário, S. A.",
         "object": "Serviços de Calibração de Equipamentos de Medida -- 4500060748"
       },
       {
@@ -674,7 +702,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 670,
         "otherPartyNif": "507487648",
-        "otherPartyName": "ITeCons - Instituto de Investigação e Desenvolvimento Tecnológico para a Construção, Energia, Ambiente e Sustentabilidade",
+        "otherPartyName": "Itecons - Instituto de Investigação e Desenvolvimento Tecnológico para a Construção, Energia, Ambiente e Sustentabilidade",
         "object": "Prestação de serviços de calibração, durante o ano de 2022, de equipamentos e instrumentos de medição de grandezas elétricas, planeza e mate"
       },
       {
@@ -683,7 +711,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 581.8,
         "otherPartyNif": "600045234",
-        "otherPartyName": "Direcção-Geral de Veterinária",
+        "otherPartyName": "Direção-Geral de Alimentação e Veterinária",
         "object": "Verificação (ensaios e calibração) de equipamentos do Laboratório de Viseu"
       },
       {
@@ -710,7 +738,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 368,
         "otherPartyNif": "501814957",
-        "otherPartyName": "INEGI - Instituto de Engenharia Mecânica e Gestão Industrial",
+        "otherPartyName": "INEGI - Instituto Ciência e Inovação em Engenharia Mecânica e Engenharia Industrial",
         "object": "aquisição de serviços de formação de Segurança de Máquinas – Diretiva Máquinas."
       },
       {
@@ -719,7 +747,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 352.48,
         "otherPartyNif": "508881048",
-        "otherPartyName": "Arsenal do Alfeite, S. A.",
+        "otherPartyName": "Arsenal do Alfeite, S.A.",
         "object": "ADCM 24/2022 - Aquisição de serviços de calibração acreditada de manómetros"
       },
       {
@@ -728,7 +756,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 343,
         "otherPartyNif": "509906478",
-        "otherPartyName": "Centro de Formação Profissional da Indústria Têxtil, Vestuário, Confecção e Lanifícios (Modatex)",
+        "otherPartyName": "Centro de Formação Profisssional da Indústria Têxtil, Vestuário Confecção e Lanifícios - MODATEX",
         "object": "Calibração de equipamento Gyrowash"
       },
       {
@@ -746,7 +774,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 220,
         "otherPartyNif": "509906478",
-        "otherPartyName": "Centro de Formação Profissional da Indústria Têxtil, Vestuário, Confecção e Lanifícios (Modatex)",
+        "otherPartyName": "Centro de Formação Profisssional da Indústria Têxtil, Vestuário Confecção e Lanifícios - MODATEX",
         "object": "Calibração de Equipamento Xenotest"
       },
       {
@@ -755,7 +783,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 150,
         "otherPartyNif": "506362299",
-        "otherPartyName": "Instituto Português de Oncologia do Porto Francisco Gentil, E. P. E.",
+        "otherPartyName": "Instituto Português de Oncologia do Porto Francisco Gentil, EPE",
         "object": "PCD2021100139 - CALIBRAÇÃO DE ARCA"
       },
       {
@@ -764,7 +792,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 65.13,
         "otherPartyNif": "506362299",
-        "otherPartyName": "Instituto Português de Oncologia do Porto Francisco Gentil, E. P. E.",
+        "otherPartyName": "Instituto Português de Oncologia do Porto Francisco Gentil, EPE",
         "object": "2022030041 - REPARAÇÃO DE TERMOMETRO DIGITAL"
       },
       {
@@ -773,7 +801,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 64,
         "otherPartyNif": "506362299",
-        "otherPartyName": "Instituto Português de Oncologia do Porto Francisco Gentil, E. P. E.",
+        "otherPartyName": "Instituto Português de Oncologia do Porto Francisco Gentil, EPE",
         "object": "PCD 2021100074 - CALIBRAÇAO DE ARCA CONGELADORA"
       },
       {
@@ -782,7 +810,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 45,
         "otherPartyNif": "506362299",
-        "otherPartyName": "Instituto Português de Oncologia do Porto Francisco Gentil, E. P. E.",
+        "otherPartyName": "Instituto Português de Oncologia do Porto Francisco Gentil, EPE",
         "object": "Trabalho para calibração de monitor de sinais vitais."
       },
       {
@@ -791,7 +819,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 27.19,
         "otherPartyNif": "506362299",
-        "otherPartyName": "Instituto Português de Oncologia do Porto Francisco Gentil, E. P. E.",
+        "otherPartyName": "Instituto Português de Oncologia do Porto Francisco Gentil, EPE",
         "object": "PCD 2021120100 - CALIBRAÇAO DE AFIGMOMANOMETRO"
       },
       {
@@ -800,7 +828,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 27.19,
         "otherPartyNif": "506362299",
-        "otherPartyName": "Instituto Português de Oncologia do Porto Francisco Gentil, E. P. E.",
+        "otherPartyName": "Instituto Português de Oncologia do Porto Francisco Gentil, EPE",
         "object": "PCD2022030040 - REPARAÇÃO DE ESFIGMOMANOMETRO"
       },
       {
@@ -809,7 +837,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 27.19,
         "otherPartyNif": "506362299",
-        "otherPartyName": "Instituto Português de Oncologia do Porto Francisco Gentil, E. P. E.",
+        "otherPartyName": "Instituto Português de Oncologia do Porto Francisco Gentil, EPE",
         "object": "Reparação/manutenção  de esfigmomanómetro."
       },
       {
@@ -818,7 +846,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 27.19,
         "otherPartyNif": "506362299",
-        "otherPartyName": "Instituto Português de Oncologia do Porto Francisco Gentil, E. P. E.",
+        "otherPartyName": "Instituto Português de Oncologia do Porto Francisco Gentil, EPE",
         "object": "Reparação de esfigmomanómetro."
       }
     ],
@@ -828,6 +856,7 @@
         "date": "2025-06-04",
         "procedureType": "Concurso público",
         "valueEUR": 5986412.45,
+        "valueAmendedEUR": 6188137.35,
         "discountPct": 0.079,
         "otherPartyNif": "504800701",
         "otherPartyName": "EDINORTE - Edificações Nortenhas, S.A.",
@@ -870,7 +899,7 @@
         "valueEUR": 163146.34,
         "discountPct": 0.0936,
         "otherPartyNif": "517392259",
-        "otherPartyName": "Unidade Local de Saúde de Santo António, EPE",
+        "otherPartyName": "Unidade Local de Saúde de Santo António, E. P. E.",
         "object": "Concurso Público nº 151/2026 - Aquisição de Serviços de Calibração aos Equipamentos de Medição e Monitorização, para a ULS de Santo António,"
       },
       {
@@ -879,7 +908,7 @@
         "procedureType": "Setores especiais – isenção parte II",
         "valueEUR": 64466.28,
         "otherPartyNif": "500906840",
-        "otherPartyName": "EPAL - Empresa Portuguesa das Águas Livres, S. A.",
+        "otherPartyName": "EPAL, Empresa Portuguesa das Águas Livres S.A.",
         "object": "Aquisição de serviços de calibração e verificação de equipamentos de medição, por Lotes"
       },
       {
@@ -888,7 +917,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 26037.77,
         "otherPartyNif": "507487648",
-        "otherPartyName": "ITeCons - Instituto de Investigação e Desenvolvimento Tecnológico para a Construção, Energia, Ambiente e Sustentabilidade",
+        "otherPartyName": "Itecons - Instituto de Investigação e Desenvolvimento Tecnológico para a Construção, Energia, Ambiente e Sustentabilidade",
         "object": "Prestação de serviços de calibração, durante o ano de 2025, de equipamentos e instrumentos de medição de grandezas elétricas, planeza e mate"
       },
       {
@@ -906,8 +935,26 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 21395,
         "otherPartyNif": "507487648",
-        "otherPartyName": "ITeCons - Instituto de Investigação e Desenvolvimento Tecnológico para a Construção, Energia, Ambiente e Sustentabilidade",
+        "otherPartyName": "Itecons - Instituto de Investigação e Desenvolvimento Tecnológico para a Construção, Energia, Ambiente e Sustentabilidade",
         "object": "Prestação de serviços de calibração, durante o ano de 2023, de equipamentos e instrumentos de medição, de grandezas elétricas, planeza e mat"
+      },
+      {
+        "id": 15892896,
+        "date": "2026-10-29",
+        "procedureType": "Consulta Prévia",
+        "valueEUR": 18760.51,
+        "otherPartyNif": "500900469",
+        "otherPartyName": "Serviço de Utilização Comum dos Hospitais - SUCH",
+        "object": "Prestação de serviço de Calibração/Ensaio de equipamentos em ambiente hospitalar"
+      },
+      {
+        "id": 15427222,
+        "date": "2026-02-18",
+        "procedureType": "Consulta Prévia",
+        "valueEUR": 18686,
+        "otherPartyNif": "507487648",
+        "otherPartyName": "Itecons - Instituto de Investigação e Desenvolvimento Tecnológico para a Construção, Energia, Ambiente e Sustentabilidade",
+        "object": "Prestação de serviços de calibração, durante o ano de 2026, de equipamentos e instrumentos de medição, de grandezas elétricas, planeza e mat"
       },
       {
         "id": 11641537,
@@ -925,7 +972,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 16785,
         "otherPartyNif": "508752000",
-        "otherPartyName": "UNIDADE LOCAL DE SAÚDE DA GUARDA, E.P.E",
+        "otherPartyName": "Unidade Local de Saúde da Guarda, EPE",
         "object": "Calibração/Ensaio de Vários Equipamentos de Vários Serviços da ULSG em 2022"
       },
       {
@@ -935,7 +982,7 @@
         "valueEUR": 13742,
         "valueAmendedEUR": 13742,
         "otherPartyNif": "510123210",
-        "otherPartyName": "Centro Hospitalar do Baixo Vouga, E. P. E.",
+        "otherPartyName": "Unidade Local de Saúde da Região de Aveiro, EPE",
         "object": "Serviços Ensaios Equipamentos Frio e Laboratório"
       },
       {
@@ -953,7 +1000,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 12990.12,
         "otherPartyNif": "507487648",
-        "otherPartyName": "ITeCons - Instituto de Investigação e Desenvolvimento Tecnológico para a Construção, Energia, Ambiente e Sustentabilidade",
+        "otherPartyName": "Itecons - Instituto de Investigação e Desenvolvimento Tecnológico para a Construção, Energia, Ambiente e Sustentabilidade",
         "object": "Prestação de serviços de calibração, durante o ano de 2025, de equipamentos e instrumentos de medição de grandezas elétricas, planeza e mate"
       },
       {
@@ -962,7 +1009,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 12556,
         "otherPartyNif": "507487648",
-        "otherPartyName": "ITeCons - Instituto de Investigação e Desenvolvimento Tecnológico para a Construção, Energia, Ambiente e Sustentabilidade",
+        "otherPartyName": "Itecons - Instituto de Investigação e Desenvolvimento Tecnológico para a Construção, Energia, Ambiente e Sustentabilidade",
         "object": "Prestação de serviços de calibração, durante o ano de 2023, de equipamentos e instrumentos de medição, de grandezas elétricas, planeza e mat"
       },
       {
@@ -971,7 +1018,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 10200,
         "otherPartyNif": "511048890",
-        "otherPartyName": "ANAM - Aeroportos e Navegação Aérea da Madeira, S.A.",
+        "otherPartyName": "Aeroportos da Madeira - ANAM S.A.",
         "object": "A presente prestação de serviços tem por objeto a verificação das condições de<br/>segurança de todos os equipamentos de trabalho, de acordo"
       },
       {
@@ -980,7 +1027,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 9800,
         "otherPartyNif": "505863901",
-        "otherPartyName": "Águas de Trás-os-Montes e Alto Douro, S.A.",
+        "otherPartyName": "ÁGUAS DE TRÁS-OS-MONTES E ALTO DOURO, S.A.",
         "object": "Os serviços referidos no número anterior compreendem, designadamente a<br/>verificação de<br/>a) Sistemas de comando;<br/>b) Arranque do equ"
       },
       {
@@ -989,8 +1036,17 @@
         "procedureType": "Setores especiais – isenção parte II",
         "valueEUR": 7605,
         "otherPartyNif": "509133843",
-        "otherPartyName": "AgdA - Águas Públicas do Alentejo, S. A.",
+        "otherPartyName": "AgdA - Águas Públicas do Alentejo, SA",
         "object": "Serviços de Calibração de Equipamentos para Medição e Monitorização (EMM) de Laboratório"
+      },
+      {
+        "id": 15893185,
+        "date": "2026-10-28",
+        "procedureType": "Consulta Prévia",
+        "valueEUR": 6781.05,
+        "otherPartyNif": "500900469",
+        "otherPartyName": "Serviço de Utilização Comum dos Hospitais - SUCH",
+        "object": "Prestação de serviço de Calibração/Ensaio de equipamentos em ambiente hospitalar"
       },
       {
         "id": 7779575,
@@ -998,7 +1054,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 4659.5,
         "otherPartyNif": "509186998",
-        "otherPartyName": "Centro Hospitalar Barreiro Montijo, E. P. E.",
+        "otherPartyName": "Unidade Local de Saúde do Arco Ribeirinho, EPE",
         "object": "3900010/2021 - CALIBRAÇÕES EQUIPAMENTOS DIVERSOS DO CHBM, EPE P/ 2021"
       },
       {
@@ -1016,7 +1072,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 4040,
         "otherPartyNif": "508752000",
-        "otherPartyName": "Unidade Local de Saúde da Guarda, E. P. E.",
+        "otherPartyName": "Unidade Local de Saúde da Guarda, EPE",
         "object": "Calibração/Ensaio de Vários Equipamentos de Vários Serviços da ULSG"
       },
       {
@@ -1034,7 +1090,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 2250,
         "otherPartyNif": "502937327",
-        "otherPartyName": "EMEF - Empresa de Manutenção de  Equipamento Ferroviário, S.A.",
+        "otherPartyName": "EMEF - Empresa de Manutenção de Equipamento Ferroviário, S. A.",
         "object": "Serviços de Calibração de Equipamentos de Medida -- 4500060388"
       },
       {
@@ -1043,7 +1099,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 1870,
         "otherPartyNif": "508752000",
-        "otherPartyName": "Unidade Local de Saúde da Guarda, E. P. E.",
+        "otherPartyName": "Unidade Local de Saúde da Guarda, EPE",
         "object": "Calibração/Ensaio de Vários Equipamentos de Vários Serviços da ULSG"
       },
       {
@@ -1052,7 +1108,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 1755,
         "otherPartyNif": "513606084",
-        "otherPartyName": "Águas do Norte, S. A.",
+        "otherPartyName": "Águas do Norte, SA",
         "object": "PRC_0171/2018_LAB - AQUISIÇÃO DE SERVIÇOS DE VERIFICAÇÃO E CALIBRAÇÃO DE EQUIPAMENTOS DE ENSAIO - Lote 2"
       },
       {
@@ -1061,35 +1117,8 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 1695,
         "otherPartyNif": "508752000",
-        "otherPartyName": "UNIDADE LOCAL DE SAÚDE DA GUARDA, E.P.E",
+        "otherPartyName": "Unidade Local de Saúde da Guarda, EPE",
         "object": "Calibração/Ensaio de Vários Equipamentos de Vários Serviços da ULSG em 2022"
-      },
-      {
-        "id": 5048380,
-        "date": "2018-12-17",
-        "procedureType": "Consulta Prévia",
-        "valueEUR": 1250,
-        "otherPartyNif": "513606084",
-        "otherPartyName": "Águas do Norte, S. A.",
-        "object": "PRC_0171/2018_LAB - AQUISIÇÃO DE SERVIÇOS DE VERIFICAÇÃO E CALIBRAÇÃO DE EQUIPAMENTOS DE ENSAIO"
-      },
-      {
-        "id": 5049217,
-        "date": "2018-12-17",
-        "procedureType": "Consulta Prévia",
-        "valueEUR": 1015,
-        "otherPartyNif": "513606084",
-        "otherPartyName": "Águas do Norte, S. A.",
-        "object": "PRC_0171/2018_LAB - AQUISIÇÃO DE SERVIÇOS DE VERIFICAÇÃO E CALIBRAÇÃO DE EQUIPAMENTOS DE ENSAIO"
-      },
-      {
-        "id": 1077200,
-        "date": "2014-05-08",
-        "procedureType": "Ajuste Direto Regime Geral",
-        "valueEUR": 758.34,
-        "otherPartyNif": "502937327",
-        "otherPartyName": "EMEF - Empresa de Manutenção de Equipamento Ferroviário, S. A.",
-        "object": "Contrato de Aquisição de Serviços de calibração de rodado padrão do torno de fosso  do PONcom o IME055001 - CCP 814/2014"
       }
     ],
     "supplierNotShown": {
@@ -1105,19 +1134,19 @@
       "amendmentDeltaEUR": 0
     },
     "discounts": {
-      "withAnuncioCount": 1,
-      "meanDiscountPct": 0.1072,
+      "withAnuncioCount": 2,
+      "meanDiscountPct": 0.1634,
       "histogram": [
         0,
         0,
         0,
         0,
         1,
-        0,
+        1,
         0
       ]
     },
-    "distinctBuyers": 30,
+    "distinctBuyers": 32,
     "distinctSuppliers": 3,
     "topBuyers": [
       {
@@ -1128,13 +1157,19 @@
       },
       {
         "nif": "503455539",
-        "name": "SANEST - Saneamento da Costa do Estoril, S. A.",
+        "name": "Sanest - Saneamento da Costa Estoril, SA",
         "count": 2,
         "valueEUR": 82715
       },
       {
+        "nif": "600012662",
+        "name": "Superintendência do Material - Direção de Infraestruturas",
+        "count": 3,
+        "valueEUR": 58719.1
+      },
+      {
         "nif": "500906840",
-        "name": "EPAL - Empresa Portuguesa das Águas Livres, S. A.",
+        "name": "EPAL, Empresa Portuguesa das Águas Livres S.A.",
         "count": 1,
         "valueEUR": 53157
       },
@@ -1146,39 +1181,33 @@
       },
       {
         "nif": "508752000",
-        "name": "UNIDADE LOCAL DE SAÚDE DA GUARDA, E.P.E",
+        "name": "Unidade Local de Saúde da Guarda, EPE",
         "count": 2,
         "valueEUR": 32986.34
       },
       {
-        "nif": "600012662",
-        "name": "MARINHA - Direção de Navios",
-        "count": 2,
-        "valueEUR": 27965.1
-      },
-      {
         "nif": "506361390",
-        "name": "Unidade Local de Saúde de Matosinhos, E. P. E.",
+        "name": "Unidade Local de Saúde de Matosinhos, EPE",
         "count": 2,
         "valueEUR": 27769.99
       },
       {
         "nif": "507487648",
-        "name": "ITeCons - Instituto de Investigação e Desenvolvimento Tecnológico para a Construção, Energia, Ambiente e Sustentabilidade",
+        "name": "Itecons - Instituto de Investigação e Desenvolvimento Tecnológico para a Construção, Energia, Ambiente e Sustentabilidade",
         "count": 5,
         "valueEUR": 23181.08
+      },
+      {
+        "nif": "500900469",
+        "name": "Serviço de Utilização Comum dos Hospitais - SUCH",
+        "count": 1,
+        "valueEUR": 20100
       },
       {
         "nif": "501394192",
         "name": "LIPOR - Associação de Municípios para a Gestão Sustentável de Resíduos do Grande Porto",
         "count": 1,
         "valueEUR": 19500
-      },
-      {
-        "nif": "508195446",
-        "name": "Instituto da Mobilidade e dos Transportes, IP",
-        "count": 1,
-        "valueEUR": 17400
       }
     ],
     "topSuppliers": [

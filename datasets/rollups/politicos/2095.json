@@ -5,6 +5,15 @@
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-2095/declaracoes",
   "offices": [
     {
+      "role": "Vogal Executivo",
+      "entity": "AdP AQUA - Gestão Ambiental de Recursos Hídricos, S.A.",
+      "board": "Comissão Executiva",
+      "startDate": "2026-07-12T23:00:00.000Z",
+      "endDate": null,
+      "natureTypeLabel": "Inicial",
+      "year": 2026
+    },
+    {
       "role": "Vogal",
       "entity": "EDIA - Empresa de Desenvolvimento e Infraestruturas do Alqueva, S.A.",
       "board": "Conselho de Administração",
@@ -14,8 +23,8 @@
       "year": 2026
     }
   ],
-  "declarationCount": 1,
-  "mostRecentDeclarationId": 12325,
+  "declarationCount": 2,
+  "mostRecentDeclarationId": 14571,
   "parliamentary": null,
   "companies": [
     {
@@ -23,6 +32,15 @@
       "displayName": "ADRAL",
       "canonicalName": "ADRAL - Agência de Desenvolvimento Regional do Alentejo, SA",
       "links": [
+        {
+          "kind": "activity",
+          "declarationId": 14571,
+          "ongoing": false,
+          "declaredRole": "Administradora",
+          "declaredStartDate": "2010-04-20T23:00:00Z",
+          "declaredEndDate": "2026-07-09T23:00:00Z",
+          "declarationYear": 2026
+        },
         {
           "kind": "activity",
           "declarationId": 12325,
@@ -34,15 +52,15 @@
       ],
       "tier": "B",
       "exposure": {
-        "contractCount": 61,
-        "totalValueEUR": 1338226.64,
-        "ajusteDiretoCount": 52,
-        "ajusteDiretoValueEUR": 1193805.83,
+        "contractCount": 62,
+        "totalValueEUR": 1357026.64,
+        "ajusteDiretoCount": 53,
+        "ajusteDiretoValueEUR": 1212605.83,
         "distinctBuyers": 26,
         "firstYear": 2012,
-        "lastYear": 2025,
-        "duringLinkCount": 58,
-        "duringLinkValueEUR": 1331346.64,
+        "lastYear": 2026,
+        "duringLinkCount": 59,
+        "duringLinkValueEUR": 1350146.64,
         "byYear": [
           [
             2012,
@@ -108,6 +126,11 @@
             2025,
             3,
             57476
+          ],
+          [
+            2026,
+            1,
+            18800
           ]
         ]
       }
@@ -119,6 +142,23 @@
       "links": [
         {
           "kind": "activity",
+          "declarationId": 14571,
+          "ongoing": true,
+          "declaredRole": "Secretária da Mesa da Assembleia Geral",
+          "declaredStartDate": "2025-11-18T00:00:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "activity",
+          "declarationId": 14571,
+          "ongoing": false,
+          "declaredRole": "Administradora",
+          "declaredStartDate": "2010-04-20T23:00:00Z",
+          "declaredEndDate": "2025-11-18T00:00:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "activity",
           "declarationId": 12325,
           "ongoing": true,
           "declaredRole": "Secretária da Mesa da Assembleia Geral",
@@ -126,7 +166,7 @@
           "declarationYear": 2026
         }
       ],
-      "tier": "C",
+      "tier": "B",
       "exposure": {
         "contractCount": 7,
         "totalValueEUR": 262097.49,
@@ -135,8 +175,8 @@
         "distinctBuyers": 7,
         "firstYear": 2012,
         "lastYear": 2023,
-        "duringLinkCount": 0,
-        "duringLinkValueEUR": 0,
+        "duringLinkCount": 7,
+        "duringLinkValueEUR": 262097.49,
         "byYear": [
           [
             2012,
@@ -166,6 +206,15 @@
       "displayName": "NERBE",
       "canonicalName": "NERBE/AEBAL - Associação Empresarial do Baixo Alentejo e Litoral",
       "links": [
+        {
+          "kind": "activity",
+          "declarationId": 14571,
+          "ongoing": false,
+          "declaredRole": "Administradora",
+          "declaredStartDate": "2015-01-02T00:00:00Z",
+          "declaredEndDate": "2026-07-09T23:00:00Z",
+          "declarationYear": 2026
+        },
         {
           "kind": "activity",
           "declarationId": 12325,
@@ -225,6 +274,6 @@
   "totals": {
     "linkedCompanies": 3,
     "companiesWithContracts": 3,
-    "totalExposureEUR": 1637398.28
+    "totalExposureEUR": 1656198.28
   }
 }

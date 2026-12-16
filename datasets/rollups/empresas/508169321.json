@@ -7,14 +7,14 @@
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 111,
+    "totalContracts": 125,
     "supplierCount": 0,
     "supplierTotalEUR": 0,
-    "buyerCount": 111,
-    "buyerTotalEUR": 3324043.63
+    "buyerCount": 125,
+    "buyerTotalEUR": 5189825.27
   },
   "politicians": [
     {
@@ -124,8 +124,8 @@
           "valueEUR": 0
         },
         "buyer": {
-          "count": 22,
-          "valueEUR": 199647.03
+          "count": 30,
+          "valueEUR": 2018800.02
         },
         "competitorCount": 0
       }
@@ -133,6 +133,16 @@
     "byProcedureType": {},
     "supplierTop": [],
     "buyerTop": [
+      {
+        "id": 15908718,
+        "date": "2026-11-05",
+        "procedureType": "Concurso público",
+        "valueEUR": 1703000,
+        "discountPct": 0.0017,
+        "otherPartyNif": "504038052",
+        "otherPartyName": "Costa & Carreira, Lda.",
+        "object": "NOVO EDIFÍCIO SEDE DA FREGUESIA DE LOULÉ - S. CLEMENTE"
+      },
       {
         "id": 7881898,
         "date": "2021-09-21",
@@ -341,6 +351,24 @@
         "object": "PRESTAÇÃO DE SERVIÇOS DE “EXECUÇÃO DE TRABALHOS DE MANUTENÇÃO E CONSERVAÇÃO NAS ESCOLAS DA FREGUESIA (ZONAS ENVOLVENTES)”."
       },
       {
+        "id": 15418332,
+        "date": "2026-07-30",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 39000,
+        "otherPartyNif": "500239037",
+        "otherPartyName": "Toyota Caetano Portugal",
+        "object": "AQUISIÇÃO DE VIATURA TOYOTA PROACE VERSO L1 CONFORT"
+      },
+      {
+        "id": 15907269,
+        "date": "2026-07-30",
+        "procedureType": "Ao abrigo de acordo-quadro (art.º 258.º)",
+        "valueEUR": 39000,
+        "otherPartyNif": "500239037",
+        "otherPartyName": "TOYOTA CAETANO PORTUGAL, SA",
+        "object": "Aquisição de Viatura Toyota Proace Verso L1 Comfort"
+      },
+      {
         "id": 10504826,
         "date": "2024-01-23",
         "procedureType": "Consulta Prévia",
@@ -516,6 +544,13 @@
         "object": "AQUISIÇÃO DE MATERIAL ELÉTRICO"
       },
       {
+        "id": 15999675,
+        "date": "2026-11-26",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 19284.99,
+        "object": "PROJETOS DE EXECUÇÃO – PARQUES EXTERIORES DE UTILIZAÇÃO GERIÁTRICA, INFANTIL E DE LAZER"
+      },
+      {
         "id": 7681697,
         "date": "2021-05-03",
         "procedureType": "Ajuste Direto Regime Geral",
@@ -539,42 +574,6 @@
         "otherPartyNif": "500117500",
         "otherPartyName": "FIAAL - Fomento Industrial e Agricola do Algarve, Lda",
         "object": "Aquisição de viatura ligeira de passageiros"
-      },
-      {
-        "id": 11752409,
-        "date": "2025-09-19",
-        "procedureType": "Consulta Prévia",
-        "valueEUR": 18313.86,
-        "otherPartyNif": "509118160",
-        "otherPartyName": "JEVOP CONSTRUÇÕES, S.A",
-        "object": "Procedimento para a realização da empreitada de “Requalificação da Via VNC 436”, na Freguesia de São Clemente, concelho de Loulé."
-      },
-      {
-        "id": 6870477,
-        "date": "2019-07-19",
-        "procedureType": "Ajuste Direto Regime Geral",
-        "valueEUR": 18060,
-        "otherPartyNif": "515310042",
-        "otherPartyName": "Valter Mestre - Construções, Ldª.",
-        "object": "Limpeza de bermas e valetas na Freguesia de Loulé (São Clemente)"
-      },
-      {
-        "id": 6877439,
-        "date": "2020-06-08",
-        "procedureType": "Ajuste Direto Regime Geral",
-        "valueEUR": 18060,
-        "otherPartyNif": "515310042",
-        "otherPartyName": "Valter Mestre - Construções, Ldª.",
-        "object": "Limpeza de bermas e valetas na Freguesia de Loulé (São Clemente)"
-      },
-      {
-        "id": 7096622,
-        "date": "2020-09-21",
-        "procedureType": "Ajuste Direto Regime Geral",
-        "valueEUR": 17510,
-        "otherPartyNif": "510713165",
-        "otherPartyName": "PARADEXCELLENT, LDA.",
-        "object": "Obras de melhoramento na Escola Básica 1º de Clareanes"
       }
     ],
     "competitorTop": [],
@@ -583,8 +582,8 @@
       "valueEUR": 0
     },
     "buyerNotShown": {
-      "count": 67,
-      "valueEUR": 456338.13
+      "count": 75,
+      "valueEUR": 547149.99
     },
     "amendments": {
       "amendedContractCount": 0,
@@ -595,12 +594,18 @@
       "meanDiscountPct": null
     },
     "distinctBuyers": 0,
-    "distinctSuppliers": 50,
+    "distinctSuppliers": 54,
     "topBuyers": [],
     "topSuppliers": [
       {
+        "nif": "504038052",
+        "name": "Costa & Carreira, Lda.",
+        "count": 1,
+        "valueEUR": 1703000
+      },
+      {
         "nif": "502149680",
-        "name": "Bripealtos - Agregados e Construções, Lda",
+        "name": "Bripealtos - Agregados e Construções, Lda.",
         "count": 2,
         "valueEUR": 293679.75
       },
@@ -651,12 +656,6 @@
         "name": "Cornucópia d'Ideias, Lda.",
         "count": 4,
         "valueEUR": 130024.65
-      },
-      {
-        "nif": "510606326",
-        "name": "M.J.MOURÃO Serviços e Construções Lda",
-        "count": 1,
-        "valueEUR": 96369.73
       }
     ]
   }

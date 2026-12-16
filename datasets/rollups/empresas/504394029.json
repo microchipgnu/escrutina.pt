@@ -1,21 +1,22 @@
 {
   "schemaVersion": 1,
   "nif": "504394029",
-  "canonicalName": "E-REDES - DISTRIBUICAO DE ELETRICIDADE, S.A",
+  "canonicalName": "E-REDES - DISTRIBUIÇÃO DE ELETRICIDADE, S.A.",
   "declaredNames": [
     "E-REDES",
-    "E-Redes - Distribuição de Eletricidade, S.A"
+    "E-Redes - Distribuição de Eletricidade, S.A",
+    "EREDES"
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 477,
-    "supplierCount": 452,
-    "supplierTotalEUR": 8969047.08,
-    "buyerCount": 25,
-    "buyerTotalEUR": 430758093.76
+    "totalContracts": 506,
+    "supplierCount": 480,
+    "supplierTotalEUR": 9469457.8,
+    "buyerCount": 26,
+    "buyerTotalEUR": 432018093.76
   },
   "politicians": [
     {
@@ -30,15 +31,15 @@
       ],
       "ongoing": true,
       "exposure": {
-        "contractCount": 244,
-        "totalValueEUR": 4118974.79,
-        "ajusteDiretoCount": 162,
-        "ajusteDiretoValueEUR": 1800251.77,
-        "distinctBuyers": 89,
+        "contractCount": 265,
+        "totalValueEUR": 4513061.05,
+        "ajusteDiretoCount": 165,
+        "ajusteDiretoValueEUR": 1847728.2,
+        "distinctBuyers": 96,
         "firstYear": 2012,
         "lastYear": 2026,
-        "duringLinkCount": 98,
-        "duringLinkValueEUR": 2449082.36
+        "duringLinkCount": 119,
+        "duringLinkValueEUR": 2843168.62
       }
     },
     {
@@ -53,15 +54,38 @@
       ],
       "ongoing": false,
       "exposure": {
-        "contractCount": 244,
-        "totalValueEUR": 4118974.79,
-        "ajusteDiretoCount": 162,
-        "ajusteDiretoValueEUR": 1800251.77,
-        "distinctBuyers": 89,
+        "contractCount": 265,
+        "totalValueEUR": 4513061.05,
+        "ajusteDiretoCount": 165,
+        "ajusteDiretoValueEUR": 1847728.2,
+        "distinctBuyers": 96,
         "firstYear": 2012,
         "lastYear": 2026,
         "duringLinkCount": 10,
         "duringLinkValueEUR": 148754.02
+      }
+    },
+    {
+      "holderId": 12305,
+      "name": "Eugénio Baptista da Cruz",
+      "tier": "C",
+      "kinds": [
+        "activity"
+      ],
+      "roles": [
+        "TECNICO PROFISSIONAL NA REDE ELECTRICA"
+      ],
+      "ongoing": true,
+      "exposure": {
+        "contractCount": 265,
+        "totalValueEUR": 4513061.05,
+        "ajusteDiretoCount": 165,
+        "ajusteDiretoValueEUR": 1847728.2,
+        "distinctBuyers": 96,
+        "firstYear": 2012,
+        "lastYear": 2026,
+        "duringLinkCount": 265,
+        "duringLinkValueEUR": 4513061.05
       }
     }
   ],
@@ -226,8 +250,8 @@
       {
         "year": 2025,
         "supplier": {
-          "count": 37,
-          "valueEUR": 837831.25
+          "count": 38,
+          "valueEUR": 848429.52
         },
         "buyer": {
           "count": 0,
@@ -238,24 +262,24 @@
       {
         "year": 2026,
         "supplier": {
-          "count": 23,
-          "valueEUR": 653994.42
+          "count": 43,
+          "valueEUR": 1037482.41
         },
         "buyer": {
-          "count": 0,
-          "valueEUR": 0
+          "count": 1,
+          "valueEUR": 1260000
         },
         "competitorCount": 0
       }
     ],
     "byProcedureType": {
       "Contratação excluída II": {
-        "count": 81,
-        "valueEUR": 2236513.42
+        "count": 99,
+        "valueEUR": 2583123.25
       },
       "Ajuste Direto Regime Geral": {
-        "count": 162,
-        "valueEUR": 1800251.77
+        "count": 165,
+        "valueEUR": 1847728.2
       },
       "Setores especiais – isenção parte II": {
         "count": 1,
@@ -269,7 +293,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 400000,
         "otherPartyNif": "500051062",
-        "otherPartyName": "Municipio de Sintra",
+        "otherPartyName": "Município de Sintra",
         "object": "Aq. de serviços de trabalhos de iluminação publica e de requalificação das redes de baixa tensão, para 2013"
       },
       {
@@ -278,7 +302,7 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 250000,
         "otherPartyNif": "513606084",
-        "otherPartyName": "Águas do Norte, S. A.",
+        "otherPartyName": "Águas do Norte, SA",
         "object": "PRC_0332/2025_DEX"
       },
       {
@@ -287,7 +311,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 231960,
         "otherPartyNif": "503450189",
-        "otherPartyName": "Empresa de Desenvolvimento e Infra Estruturas do Alqueva SA",
+        "otherPartyName": "Edia - Empresa de Desenvolvimento e Infra-Estruturas do Alqueva, SA",
         "object": "Alimentação de energia à Estação Elevatória de São Pedro."
       },
       {
@@ -315,8 +339,17 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 90658.35,
         "otherPartyNif": "501449752",
-        "otherPartyName": "APDL - Administração dos Portos do Douro e Leixões, S. A.",
+        "otherPartyName": "APDL - Administração dos Portos do Douro, Leixões e Viana do Castelo, SA",
         "object": "Infra-estruturação do Pólo 2 (Gatões/Guifões) da Plataforma Logística de Leixões - Ligação da rede de distribuição em MT ao Pólo 2 da PLL"
+      },
+      {
+        "id": 16006470,
+        "date": "2026-11-27",
+        "procedureType": "Contratação excluída II",
+        "valueEUR": 83638.9,
+        "otherPartyNif": "501081216",
+        "otherPartyName": "Município de Barrancos",
+        "object": "Ligação rede"
       },
       {
         "id": 13566236,
@@ -326,6 +359,15 @@
         "otherPartyNif": "501081216",
         "otherPartyName": "Município de Barrancos",
         "object": "Encargos com eletrificação - Castelod e Noudar"
+      },
+      {
+        "id": 15478672,
+        "date": "2026-08-04",
+        "procedureType": "Contratação excluída II",
+        "valueEUR": 71148.06,
+        "otherPartyNif": "506901173",
+        "otherPartyName": "Município de Braga",
+        "object": "Aquisição de serviços de Ligação de Redes de Baixa, Média Tensão e Iluminação Pública"
       },
       {
         "id": 11061104,
@@ -351,7 +393,7 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 60000,
         "otherPartyNif": "504853635",
-        "otherPartyName": "Cascais Próxima - Gestão de Mobilidade, Espaços Urbanos e Energias, EM, SA",
+        "otherPartyName": "Cascais Próxima - Gestão de Mobilidade, Espaços Urbanos e Energias, E.M., S.A.",
         "object": "CE000624_E-Redes - Ligação à rede de baixa tensão para 2025"
       },
       {
@@ -360,7 +402,7 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 60000,
         "otherPartyNif": "504853635",
-        "otherPartyName": "Cascais Próxima - Gestão de Mobilidade, Espaços Urbanos e Energias, EM, SA",
+        "otherPartyName": "Cascais Próxima - Gestão de Mobilidade, Espaços Urbanos e Energias, E.M., S.A.",
         "object": "CE000523_E-Redes - Ligação à rede de baixa tensão para 2024"
       },
       {
@@ -369,7 +411,7 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 60000,
         "otherPartyNif": "504853635",
-        "otherPartyName": "Cascais Próxima - Gestão de Mobilidade, Espaços Urbanos e Energias, EM, SA",
+        "otherPartyName": "Cascais Próxima - Gestão de Mobilidade, Espaços Urbanos e Energias, E.M., S.A.",
         "object": "CE001422_E-Redes - Ligação à rede de baixa tensão para 2023"
       },
       {
@@ -378,7 +420,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 57602.27,
         "otherPartyNif": "503450189",
-        "otherPartyName": "Empresa de Desenvolvimento e Infra Estruturas do Alqueva SA",
+        "otherPartyName": "Edia - Empresa de Desenvolvimento e Infra-Estruturas do Alqueva, SA",
         "object": "Ligação à rede elétrica em baixa tensão das infraestruturas dos Blocos de Cinco Reis-Trindade e São Pedro-Baleizão."
       },
       {
@@ -432,7 +474,7 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 48099.42,
         "otherPartyNif": "510306624",
-        "otherPartyName": "Agência Portuguesa do Ambiente, I. P.",
+        "otherPartyName": "Agência Portuguesa do Ambiente, IP",
         "object": "Execução das baixadas para fornecimento de energia elétrica aos açudes da Regularização do rio Arunca"
       },
       {
@@ -452,6 +494,15 @@
         "otherPartyNif": "501461108",
         "otherPartyName": "Universidade de Aveiro",
         "object": "Prestação de serviços para ligação da E-redes ao edifício do CITAQUA”"
+      },
+      {
+        "id": 15576747,
+        "date": "2026-05-13",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 44669.91,
+        "otherPartyNif": "507131827",
+        "otherPartyName": "Fundação D. Anna de Sommer Champalimaud e Dr. Carlos Montez Champalimaud",
+        "object": "Comparticipação nas Redes Média Tensão e Elementos de Ligação Uso Partilhado MT"
       },
       {
         "id": 10799929,
@@ -531,7 +582,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 32694.88,
         "otherPartyNif": "508142156",
-        "otherPartyName": "Centro Hospitalar Vila Nova de Gaia - Espinho, E. P. E.",
+        "otherPartyName": "Unidade Local de Saúde de Gaia\\/Espinho, EPE",
         "object": "Desvio da Rede de Alimentação em Média Tensão - Unidade I"
       },
       {
@@ -549,7 +600,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 30768.36,
         "otherPartyNif": "501449752",
-        "otherPartyName": "APDL - Administração dos Portos do Douro e Leixões, S. A.",
+        "otherPartyName": "APDL - Administração dos Portos do Douro, Leixões e Viana do Castelo, SA",
         "object": "Desvios de Redes de Electricidade de MT  no Pólo 1 (Gonçalves) - Plataforma 5 - Alteração"
       },
       {
@@ -558,7 +609,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 30206.82,
         "otherPartyNif": "513606084",
-        "otherPartyName": "Águas do Norte, S. A.",
+        "otherPartyName": "Águas do Norte, SA",
         "object": "AR 2365 – Construção dos Ramais de Média Tensão para a ETAR de Ovelha, ETAR do Neiva e Estação Elevatória de Ovelha"
       },
       {
@@ -567,7 +618,7 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 30000,
         "otherPartyNif": "504853635",
-        "otherPartyName": "Cascais Próxima - Gestão de Mobilidade, Espaços Urbanos e Energias, EM, SA",
+        "otherPartyName": "Cascais Próxima - Gestão de Mobilidade, Espaços Urbanos e Energias, E.M., S.A.",
         "object": "CE001225_E-Redes - Ligação à rede de baixa tensão para 2026"
       },
       {
@@ -639,7 +690,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 24189.22,
         "otherPartyNif": "505908093",
-        "otherPartyName": "SIMTEJO Saneamento Integrado dos Municípios do Tejo e Trancão, S. A.",
+        "otherPartyName": "SIMTEJO Saneamento Integrado dos Municípios do Tejo e Trancão, S.A.",
         "object": "EE dos Avieiros - ramal de alimentação em média tensão"
       },
       {
@@ -661,6 +712,15 @@
         "object": "Ligação/remodelação da rede iluminação pública - Bairro da Estrada do Clube Náutico"
       },
       {
+        "id": 15369701,
+        "date": "2026-07-23",
+        "procedureType": "Contratação excluída II",
+        "valueEUR": 22858.95,
+        "otherPartyNif": "506215695",
+        "otherPartyName": "Município do Fundão",
+        "object": "Ligação à rede elétrica do Cine Teatro Gardunha"
+      },
+      {
         "id": 4054413,
         "date": "2017-12-18",
         "procedureType": "Ajuste Direto Regime Geral",
@@ -675,8 +735,17 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 22589.75,
         "otherPartyNif": "506792382",
-        "otherPartyName": "Município da Mealhada",
+        "otherPartyName": "Município de Mealhada",
         "object": "Execução de baixada para alimentação de Centro de Saúde da Mealhada - Pedido E-Redes 920000136849"
+      },
+      {
+        "id": 15918086,
+        "date": "2026-11-10",
+        "procedureType": "Contratação excluída II",
+        "valueEUR": 22487.48,
+        "otherPartyNif": "501305580",
+        "otherPartyName": "Município da Figueira da Foz",
+        "object": "CE185/2026 - aquisição de serviço de construção de ramal elétrico – Alimentação de PT’s da Zona Industrial de Quiaios (Pincho)"
       },
       {
         "id": 13745160,
@@ -702,8 +771,17 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 21036.55,
         "otherPartyNif": "506741400",
-        "otherPartyName": "Município da Póvoa de Varzim",
+        "otherPartyName": "Município de Póvoa de Varzim",
         "object": "Arruamento de acesso ao Campo de Futebol de Balasar - Ampliação de Iluminação Pública"
+      },
+      {
+        "id": 15522797,
+        "date": "2026-08-24",
+        "procedureType": "Contratação excluída II",
+        "valueEUR": 20426.66,
+        "otherPartyNif": "501305580",
+        "otherPartyName": "Município da Figueira da Foz",
+        "object": "CE129/2026- Pagamento de serviço de expansão BT_IP"
       },
       {
         "id": 4519962,
@@ -720,7 +798,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 20105.26,
         "otherPartyNif": "503450189",
-        "otherPartyName": "Empresa de Desenvolvimento e Infra Estruturas do Alqueva SA",
+        "otherPartyName": "Edia - Empresa de Desenvolvimento e Infra-Estruturas do Alqueva, SA",
         "object": "Ligação à rede elétrica em baixa tensão da barragem da Amendoeira"
       },
       {
@@ -739,7 +817,7 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 20000,
         "otherPartyNif": "504853635",
-        "otherPartyName": "Cascais Próxima - Gestão de Mobilidade, Espaços Urbanos e Energias, EM, SA",
+        "otherPartyName": "Cascais Próxima - Gestão de Mobilidade, Espaços Urbanos e Energias, E.M., S.A.",
         "object": "CE000721_E-Redes - Ligação à rede de baixa tensão para 2022"
       },
       {
@@ -748,7 +826,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 19520,
         "otherPartyNif": "503693812",
-        "otherPartyName": "Suldouro Valorização e Tratamento de Resíduos Sólidos Urbanos, S.A.",
+        "otherPartyName": "Suldouro - Valorização e Tratamento de Resíduos Sólidos Urbanos, SA",
         "object": "Ligação de Energia à rede em Média Tensão no Aterro do Gestal"
       },
       {
@@ -757,7 +835,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 18847.58,
         "otherPartyNif": "505863901",
-        "otherPartyName": "Águas de Trás-os-Montes e Alto Douro, S.A.",
+        "otherPartyName": "ÁGUAS DE TRÁS-OS-MONTES E ALTO DOURO, S.A.",
         "object": "Alimentação de energia elétrica à Barragem da Camba"
       },
       {
@@ -775,7 +853,7 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 18220.24,
         "otherPartyNif": "505170876",
-        "otherPartyName": "Município de Lagos",
+        "otherPartyName": "MUNICIPIO DE LAGOS",
         "object": "Comparticip substitui lum mont e compart substit coluna montada"
       },
       {
@@ -793,8 +871,17 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 17264.5,
         "otherPartyNif": "506741400",
-        "otherPartyName": "Município da Póvoa de Varzim",
+        "otherPartyName": "Município de Póvoa de Varzim",
         "object": "Prestação serviços execução ramal alimentação em média tensão"
+      },
+      {
+        "id": 15676423,
+        "date": "2026-09-16",
+        "procedureType": "Contratação excluída II",
+        "valueEUR": 16585.33,
+        "otherPartyNif": "501305734",
+        "otherPartyName": "Município de Alenquer",
+        "object": "Reformulação da Rede de Baixa Tensão (RSBT) e iluminação Pública (IP) para a obra do Passadiço de Ota"
       },
       {
         "id": 623223,
@@ -802,7 +889,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 16320,
         "otherPartyNif": "503450189",
-        "otherPartyName": "Empresa de Desenvolvimento e Infra Estruturas do Alqueva SA",
+        "otherPartyName": "Edia - Empresa de Desenvolvimento e Infra-Estruturas do Alqueva, SA",
         "object": "Alimentação de energia à Estação Elevatória da Amoreira – Elaboração de orçamento definitivo para construção de linha eléctrica de Alta Tens"
       },
       {
@@ -813,6 +900,15 @@
         "otherPartyNif": "501937471",
         "otherPartyName": "Município de Monção",
         "object": "Desvio das linhas de média tensão para permitir a construção das 28 casas no Bairro da Imaculada Conceição."
+      },
+      {
+        "id": 15464409,
+        "date": "2026-03-27",
+        "procedureType": "Contratação excluída II",
+        "valueEUR": 15364.16,
+        "otherPartyNif": "501305580",
+        "otherPartyName": "Município da Figueira da Foz",
+        "object": "CE46/2026- Construção de ramal energia elétrica Quiaios"
       },
       {
         "id": 11012819,
@@ -847,7 +943,7 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 13830.88,
         "otherPartyNif": "506361438",
-        "otherPartyName": "Instituto Português de Oncologia de Coimbra Francisco Gentil, EPE",
+        "otherPartyName": "Instit. Port. Oncologia Coimbra Francisco Gentil",
         "object": "I.D. 11 AUMENTO DE POTENCIA PARA NOVO PT"
       },
       {
@@ -874,7 +970,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 13143.76,
         "otherPartyNif": "506741400",
-        "otherPartyName": "Município da Póvoa de Varzim",
+        "otherPartyName": "Município de Póvoa de Varzim",
         "object": "Aquisição de serviços de modificação da rede de baixa tensão"
       },
       {
@@ -937,7 +1033,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 11682.92,
         "otherPartyNif": "501449752",
-        "otherPartyName": "APDL - Administração dos Portos do Douro e Leixões, S.A.",
+        "otherPartyName": "APDL - Administração dos Portos do Douro, Leixões e Viana do Castelo, SA",
         "object": "Alteração da Rede de Electricidade de MT da EDP existente na área de implantação do Pólo 1 Gonçalves"
       },
       {
@@ -950,6 +1046,15 @@
         "object": "Iluminação da carreira central dos Remédios"
       },
       {
+        "id": 15529718,
+        "date": "2026-07-29",
+        "procedureType": "Contratação excluída II",
+        "valueEUR": 11160.7,
+        "otherPartyNif": "502150319",
+        "otherPartyName": "Município de Alcácer do Sal",
+        "object": "LIGAÇÃO Á REDE DE ENERGIA ELÉTRICA -INTERFACE DA COMPORTA"
+      },
+      {
         "id": 10820815,
         "date": "2024-07-15",
         "procedureType": "Contratação excluída II",
@@ -957,6 +1062,15 @@
         "otherPartyNif": "506173968",
         "otherPartyName": "Município do Seixal",
         "object": "Fornecimento de energia elétrica"
+      },
+      {
+        "id": 15909486,
+        "date": "2026-06-25",
+        "procedureType": "Contratação excluída II",
+        "valueEUR": 10778,
+        "otherPartyNif": "508180457",
+        "otherPartyName": "OPART - Organismo de Produção Artística, EPE",
+        "object": "Serviços de Ligação à Rede para aumento de potência instalada"
       },
       {
         "id": 12590243,
@@ -968,12 +1082,30 @@
         "object": "Execução de Baixada Elétrica para a Cantina do Ciclo Criativo, na freguesia de Beduído e Veiros, no concelho de Estarreja"
       },
       {
+        "id": 15418583,
+        "date": "2026-05-07",
+        "procedureType": "Contratação excluída II",
+        "valueEUR": 10640.68,
+        "otherPartyNif": "506724530",
+        "otherPartyName": "Município de Mira",
+        "object": "Ligação à Rede Rua do Cemitério"
+      },
+      {
+        "id": 16059506,
+        "date": "2025-08-27",
+        "procedureType": "Contratação excluída II",
+        "valueEUR": 10598.27,
+        "otherPartyNif": "505170876",
+        "otherPartyName": "MUNICIPIO DE LAGOS",
+        "object": "Pedido de remodelação da RBT - AVENIDA DA REPUBLICA, Elementos Comparticipação do Cliente BT"
+      },
+      {
         "id": 775881,
         "date": "2013-06-06",
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 10570,
         "otherPartyNif": "506538575",
-        "otherPartyName": "Municipio de São João da Madeira",
+        "otherPartyName": "Município de São João da Madeira",
         "object": "Activação de serviços -ligação em média tensão Oliva Creative Factory"
       },
       {
@@ -991,7 +1123,7 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 10473.19,
         "otherPartyNif": "506792382",
-        "otherPartyName": "Município da Mealhada",
+        "otherPartyName": "Município de Mealhada",
         "object": "Aquisição de serviços de ampliação da rede IP"
       },
       {
@@ -1004,12 +1136,21 @@
         "object": "Elementos Comparticipação do Cliente MT"
       },
       {
+        "id": 15590629,
+        "date": "2026-07-13",
+        "procedureType": "Contratação excluída II",
+        "valueEUR": 10144,
+        "otherPartyNif": "501510184",
+        "otherPartyName": "ISCTE - Instituto Universitário de Lisboa",
+        "object": "PAGAMENTO DE RAMAL DE MÉDIA TENSÃO À E-REDES PARA A RESIDÊNCIA DE SINTRA"
+      },
+      {
         "id": 15000943,
         "date": "2021-08-11",
         "procedureType": "Contratação excluída II",
         "valueEUR": 10000,
         "otherPartyNif": "504853635",
-        "otherPartyName": "Cascais Próxima - Gestão de Mobilidade, Espaços Urbanos e Energias, EM, SA",
+        "otherPartyName": "Cascais Próxima - Gestão de Mobilidade, Espaços Urbanos e Energias, E.M., S.A.",
         "object": "CE001321_Custos de licenciamento para a ligação à Rede de baixa Tensão"
       },
       {
@@ -1045,132 +1186,25 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 9720.89,
         "otherPartyNif": "506566307",
-        "otherPartyName": "AC, Águas de Coimbra, E. M.",
+        "otherPartyName": "AC - Águas de Coimbra, EM",
         "object": "AD.00028.2023 - Aquisição de ramal de energia ao reservatório do Espírito Santo das Touregas"
-      },
-      {
-        "id": 11518240,
-        "date": "2023-12-20",
-        "procedureType": "Contratação excluída II",
-        "valueEUR": 9638.12,
-        "otherPartyNif": "505170876",
-        "otherPartyName": "Município de Lagos",
-        "object": "Comparticipação rede ilum publ e colunas montad"
-      },
-      {
-        "id": 10321039,
-        "date": "2023-10-24",
-        "procedureType": "Ajuste Direto Regime Geral",
-        "valueEUR": 9509.78,
-        "otherPartyNif": "506696464",
-        "otherPartyName": "Município de Vila Flor",
-        "object": "AJUSTE DIRETO REFª 72 /2023 - PRESTAÇÃO DE SERVIÇO DA E- REDES"
-      },
-      {
-        "id": 1500400,
-        "date": "2015-06-01",
-        "procedureType": "Ajuste Direto Regime Geral",
-        "valueEUR": 9375.38,
-        "otherPartyNif": "506741400",
-        "otherPartyName": "Município da Póvoa de Varzim",
-        "object": "Instalação de iluminação pública"
-      },
-      {
-        "id": 9694546,
-        "date": "2021-12-02",
-        "procedureType": "Ajuste Direto Regime Geral",
-        "valueEUR": 9341.98,
-        "otherPartyNif": "502789824",
-        "otherPartyName": "Município de Avis",
-        "object": "Serviço de modificação da rede electrica na Zona Industrial"
-      },
-      {
-        "id": 596706,
-        "date": "2012-04-23",
-        "procedureType": "Ajuste Direto Regime Geral",
-        "valueEUR": 9276.58,
-        "otherPartyNif": "505863901",
-        "otherPartyName": "Águas de Trás-os-Montes e Alto Douro, S.A.",
-        "object": "Alimentação de Energia Elétrica ao RE de Cabeças"
-      },
-      {
-        "id": 2965139,
-        "date": "2017-01-04",
-        "procedureType": "Ajuste Direto Regime Geral",
-        "valueEUR": 9242,
-        "otherPartyNif": "506821480",
-        "otherPartyName": "Município de Azambuja",
-        "object": "Construção de Ramal pela EDP"
-      },
-      {
-        "id": 477876,
-        "date": "2012-01-06",
-        "procedureType": "Ajuste Direto Regime Geral",
-        "valueEUR": 9150.77,
-        "otherPartyNif": "506635562",
-        "otherPartyName": "Simarsul Sistema Integrado Multimunicipal de Águas Residuais da Península de Setúbal, S.A.",
-        "object": "Ramal de energia elétrica para a EE Santo António - Subsistema de Lagoa/Meco"
-      },
-      {
-        "id": 3422296,
-        "date": "2016-08-24",
-        "procedureType": "Ajuste Direto Regime Geral",
-        "valueEUR": 8838.29,
-        "otherPartyNif": "501258027",
-        "otherPartyName": "Município de Arraiolos",
-        "object": "FORNECIMENTO DE SERVIÇOS PARA ALTERAÇÃO DE REDE BT"
-      },
-      {
-        "id": 818205,
-        "date": "2013-07-30",
-        "procedureType": "Ajuste Direto Regime Geral",
-        "valueEUR": 8802.22,
-        "otherPartyNif": "506804240",
-        "otherPartyName": "Municipio de Lagoa",
-        "object": "E/134/2013 Pedido de fornecimento de energia em baixa tensão – Apoio Piscatório do Parchal"
-      },
-      {
-        "id": 822854,
-        "date": "2013-07-30",
-        "procedureType": "Ajuste Direto Regime Geral",
-        "valueEUR": 8802.22,
-        "otherPartyNif": "506804240",
-        "otherPartyName": "Municipio de Lagoa",
-        "object": "E/134/2013 Pedido de fornecimento de energia em baixa tensão - apoio piscatório  do Parchal"
-      },
-      {
-        "id": 12478466,
-        "date": "2025-12-22",
-        "procedureType": "Contratação excluída II",
-        "valueEUR": 8677.06,
-        "otherPartyNif": "501345361",
-        "otherPartyName": "Universidade de Trás-os-Montes e Alto Douro",
-        "object": "Encargos iniciais do pedido de ligação à rede - Nova Residência ESE-CIFOP"
-      },
-      {
-        "id": 1427932,
-        "date": "2015-01-29",
-        "procedureType": "Ajuste Direto Regime Geral",
-        "valueEUR": 8643.43,
-        "otherPartyNif": "501090436",
-        "otherPartyName": "Município de Águeda",
-        "object": "Execução de ramal de baixa tensão 1ª. fase no Centro Educativo de Aguada de Cima"
-      },
-      {
-        "id": 11675099,
-        "date": "2025-08-29",
-        "procedureType": "Contratação excluída II",
-        "valueEUR": 8622.07,
-        "otherPartyNif": "501201920",
-        "otherPartyName": "Universidade de Évora",
-        "object": "Aquisição de Serviços para modificação da rede elétrica de média tensão no Colégio Espírito Santo"
       }
     ],
-    "buyerTop": [],
+    "buyerTop": [
+      {
+        "id": 15830055,
+        "date": "2026-08-25",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 1260000,
+        "otherPartyNif": "500074372",
+        "otherPartyName": "AXIANSEU DIGITAL SOLUTIONS, S.A.",
+        "object": "Implementação do Sistema de Deteção de Defeitos Resistivos (SDDR), em 42 subestações"
+      }
+    ],
     "competitorTop": [],
     "supplierNotShown": {
-      "count": 144,
-      "valueEUR": 517549.26
+      "count": 165,
+      "valueEUR": 679054.32
     },
     "buyerNotShown": {
       "count": 0,
@@ -1184,30 +1218,30 @@
       "withAnuncioCount": 0,
       "meanDiscountPct": null
     },
-    "distinctBuyers": 89,
-    "distinctSuppliers": 0,
+    "distinctBuyers": 96,
+    "distinctSuppliers": 1,
     "topBuyers": [
       {
         "nif": "500051062",
-        "name": "Municipio de Sintra",
+        "name": "Município de Sintra",
         "count": 1,
         "valueEUR": 400000
       },
       {
         "nif": "503450189",
-        "name": "Empresa de Desenvolvimento e Infra Estruturas do Alqueva SA",
+        "name": "Edia - Empresa de Desenvolvimento e Infra-Estruturas do Alqueva, SA",
         "count": 5,
         "valueEUR": 332631.21
       },
       {
         "nif": "513606084",
-        "name": "Águas do Norte, S. A.",
+        "name": "Águas do Norte, SA",
         "count": 2,
         "valueEUR": 280206.82
       },
       {
         "nif": "504853635",
-        "name": "Cascais Próxima - Gestão de Mobilidade, Espaços Urbanos e Energias, EM, SA",
+        "name": "Cascais Próxima - Gestão de Mobilidade, Espaços Urbanos e Energias, E.M., S.A.",
         "count": 6,
         "valueEUR": 240000
       },
@@ -1224,30 +1258,37 @@
         "valueEUR": 185000
       },
       {
+        "nif": "506901173",
+        "name": "Município de Braga",
+        "count": 3,
+        "valueEUR": 182148.06
+      },
+      {
         "nif": "506741400",
-        "name": "Município da Póvoa de Varzim",
+        "name": "Município de Póvoa de Varzim",
         "count": 11,
         "valueEUR": 177456.44
+      },
+      {
+        "nif": "501081216",
+        "name": "Município de Barrancos",
+        "count": 2,
+        "valueEUR": 165848.5
       },
       {
         "nif": "505387131",
         "name": "Município da Maia",
         "count": 4,
         "valueEUR": 140000
-      },
-      {
-        "nif": "501449752",
-        "name": "APDL - Administração dos Portos do Douro e Leixões, S.A.",
-        "count": 4,
-        "valueEUR": 139056.75
-      },
-      {
-        "nif": "506663264",
-        "name": "Município de Vila Nova de Famalicão",
-        "count": 5,
-        "valueEUR": 130664.08
       }
     ],
-    "topSuppliers": []
+    "topSuppliers": [
+      {
+        "nif": "500074372",
+        "name": "AXIANSEU DIGITAL SOLUTIONS, S.A.",
+        "count": 1,
+        "valueEUR": 1260000
+      }
+    ]
   }
 }

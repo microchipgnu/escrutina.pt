@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
   "nif": "502910852",
-  "canonicalName": "Multiplacas - Comércio de Madeiras e Derivados, Lda.",
+  "canonicalName": "Multiplacas - Comércio de Madeiras e Derivados, Lda",
   "declaredNames": [
     "Multiplacas, Lda"
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 6,
-    "supplierCount": 6,
-    "supplierTotalEUR": 36966.99,
+    "totalContracts": 8,
+    "supplierCount": 8,
+    "supplierTotalEUR": 122566.05,
     "buyerCount": 0,
     "buyerTotalEUR": 0
   },
@@ -29,15 +29,15 @@
       ],
       "ongoing": true,
       "exposure": {
-        "contractCount": 7,
-        "totalValueEUR": 103366.05,
-        "ajusteDiretoCount": 6,
-        "ajusteDiretoValueEUR": 36966.99,
-        "distinctBuyers": 7,
+        "contractCount": 8,
+        "totalValueEUR": 122566.05,
+        "ajusteDiretoCount": 7,
+        "ajusteDiretoValueEUR": 56166.99,
+        "distinctBuyers": 8,
         "firstYear": 2014,
         "lastYear": 2026,
-        "duringLinkCount": 3,
-        "duringLinkValueEUR": 78490.63
+        "duringLinkCount": 4,
+        "duringLinkValueEUR": 97690.63
       }
     }
   ],
@@ -106,8 +106,8 @@
       {
         "year": 2026,
         "supplier": {
-          "count": 1,
-          "valueEUR": 66399.06
+          "count": 2,
+          "valueEUR": 85599.06
         },
         "buyer": {
           "count": 0,
@@ -122,8 +122,8 @@
         "valueEUR": 66399.06
       },
       "Ajuste Direto Regime Geral": {
-        "count": 6,
-        "valueEUR": 36966.99
+        "count": 7,
+        "valueEUR": 56166.99
       }
     },
     "supplierTop": [
@@ -133,8 +133,17 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 66399.06,
         "otherPartyNif": "504909908",
-        "otherPartyName": "Associação de Municípios Loulé/Faro (AMLF).",
+        "otherPartyName": "Associação de Municípios Loulé\\/Faro - AMLF",
         "object": "Aquisição e transporte de placas de contraplacado marítimo"
+      },
+      {
+        "id": 16074095,
+        "date": "2026-11-30",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 19200,
+        "otherPartyNif": "505387131",
+        "otherPartyName": "Município da Maia",
+        "object": "FORNECIMENTO DE CONTRAPLACADO DESTINADO À PROTEÇÃO DE INFRAESTRUTURAS DESPORTIVAS MUNICIPAIS E À REALIZAÇÃO DE EVENTOS DESPORTIVOS"
       },
       {
         "id": 6153808,
@@ -151,7 +160,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 7735.9,
         "otherPartyNif": "501294996",
-        "otherPartyName": "Câmara Municipal de Loures",
+        "otherPartyName": "Município de Loures",
         "object": "Aquisição de madeiras"
       },
       {
@@ -187,7 +196,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 246.97,
         "otherPartyNif": "510265600",
-        "otherPartyName": "Instituto Português do Mar e da Atmosfera, I. P.",
+        "otherPartyName": "Instituto Português do Mar e da Atmosfera, IP",
         "object": "Aquisição de placas de madeira para construção de estrutura para o convés do \"DIPLODUS\"-IAPPA"
       }
     ],
@@ -209,14 +218,20 @@
       "withAnuncioCount": 0,
       "meanDiscountPct": null
     },
-    "distinctBuyers": 7,
+    "distinctBuyers": 8,
     "distinctSuppliers": 0,
     "topBuyers": [
       {
         "nif": "504909908",
-        "name": "Associação de Municípios Loulé/Faro (AMLF).",
+        "name": "Associação de Municípios Loulé\\/Faro - AMLF",
         "count": 1,
         "valueEUR": 66399.06
+      },
+      {
+        "nif": "505387131",
+        "name": "Município da Maia",
+        "count": 1,
+        "valueEUR": 19200
       },
       {
         "nif": "501143718",
@@ -226,7 +241,7 @@
       },
       {
         "nif": "501294996",
-        "name": "Câmara Municipal de Loures",
+        "name": "Município de Loures",
         "count": 1,
         "valueEUR": 7735.9
       },
@@ -250,7 +265,7 @@
       },
       {
         "nif": "510265600",
-        "name": "Instituto Português do Mar e da Atmosfera, I. P.",
+        "name": "Instituto Português do Mar e da Atmosfera, IP",
         "count": 1,
         "valueEUR": 246.97
       }

@@ -7,14 +7,14 @@
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 38,
+    "totalContracts": 43,
     "supplierCount": 0,
     "supplierTotalEUR": 0,
-    "buyerCount": 38,
-    "buyerTotalEUR": 685338.56
+    "buyerCount": 43,
+    "buyerTotalEUR": 914966.85
   },
   "politicians": [
     {
@@ -124,8 +124,8 @@
           "valueEUR": 0
         },
         "buyer": {
-          "count": 9,
-          "valueEUR": 247328.29
+          "count": 11,
+          "valueEUR": 317828.29
         },
         "competitorCount": 0
       }
@@ -141,6 +141,15 @@
         "otherPartyNif": "515662119",
         "otherPartyName": "Ribec Engenharia e Construção, Lda",
         "object": "Ponte do Lagar do Azeite"
+      },
+      {
+        "id": 15430814,
+        "date": "2026-08-03",
+        "procedureType": "Consulta Prévia",
+        "valueEUR": 60000,
+        "otherPartyNif": "501406590",
+        "otherPartyName": "Urbiplantec,Lda",
+        "object": "Aquisição de Serviços de Motoniveladora e Cilindro para a Freguesia de Ribeira de Fráguas"
       },
       {
         "id": 10255591,
@@ -372,6 +381,13 @@
         "object": "Aquisição de materiais de construção para Manutenção dos Espaços Públicos da Freguesia de Ribeira de Fráguas"
       },
       {
+        "id": 15421971,
+        "date": "2026-07-31",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 10500,
+        "object": "Aquisição de Serviços de Coveiro para a Freguesia de Ribeira de Fráguas"
+      },
+      {
         "id": 9177486,
         "date": "2022-03-14",
         "procedureType": "Ajuste Direto Regime Geral",
@@ -497,7 +513,7 @@
       "meanDiscountPct": null
     },
     "distinctBuyers": 0,
-    "distinctSuppliers": 18,
+    "distinctSuppliers": 19,
     "topBuyers": [],
     "topSuppliers": [
       {
@@ -511,6 +527,12 @@
         "name": "CPL - Serviços de Plantação e Limpezas Florestais",
         "count": 3,
         "valueEUR": 95608.56
+      },
+      {
+        "nif": "501406590",
+        "name": "Urbiplantec,Lda",
+        "count": 1,
+        "valueEUR": 60000
       },
       {
         "nif": "513460977",
@@ -553,12 +575,6 @@
         "name": "P.H. Pinho Madeiras, Lda",
         "count": 2,
         "valueEUR": 27000
-      },
-      {
-        "nif": "500035121",
-        "name": "CAETANO FÓRMULA, S.A.",
-        "count": 1,
-        "valueEUR": 25782.13
       }
     ]
   }

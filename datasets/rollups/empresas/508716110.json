@@ -7,12 +7,12 @@
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 15,
-    "supplierCount": 15,
-    "supplierTotalEUR": 1921993.16,
+    "totalContracts": 19,
+    "supplierCount": 19,
+    "supplierTotalEUR": 2257133.16,
     "buyerCount": 0,
     "buyerTotalEUR": 0
   },
@@ -27,15 +27,15 @@
       "roles": [],
       "ongoing": true,
       "exposure": {
-        "contractCount": 16,
-        "totalValueEUR": 1983123.16,
-        "ajusteDiretoCount": 3,
-        "ajusteDiretoValueEUR": 53372.28,
-        "distinctBuyers": 11,
+        "contractCount": 19,
+        "totalValueEUR": 2257133.16,
+        "ajusteDiretoCount": 4,
+        "ajusteDiretoValueEUR": 93372.28,
+        "distinctBuyers": 12,
         "firstYear": 2020,
         "lastYear": 2026,
-        "duringLinkCount": 16,
-        "duringLinkValueEUR": 1983123.16
+        "duringLinkCount": 19,
+        "duringLinkValueEUR": 2257133.16
       }
     }
   ],
@@ -116,14 +116,14 @@
       {
         "year": 2026,
         "supplier": {
-          "count": 3,
-          "valueEUR": 526122.55
+          "count": 6,
+          "valueEUR": 800132.55
         },
         "buyer": {
           "count": 0,
           "valueEUR": 0
         },
-        "competitorCount": 1
+        "competitorCount": 2
       }
     ],
     "byProcedureType": {
@@ -136,12 +136,12 @@
         "valueEUR": 665673.39
       },
       "Consulta Prévia": {
-        "count": 7,
-        "valueEUR": 414116.75
+        "count": 9,
+        "valueEUR": 648126.75
       },
       "Ajuste Direto Regime Geral": {
-        "count": 3,
-        "valueEUR": 53372.28
+        "count": 4,
+        "valueEUR": 93372.28
       }
     },
     "supplierTop": [
@@ -163,7 +163,7 @@
         "valueEUR": 384545.4,
         "valueAmendedEUR": 416756.6,
         "otherPartyNif": "501299254",
-        "otherPartyName": "Associação de Solidariedade Social de Farminhão - ASSF",
+        "otherPartyName": "Ass. Solidariedade Social de Farminhão",
         "object": "EMPREITADA DE \"Remodelação e Ampliação da ERPI\""
       },
       {
@@ -171,6 +171,7 @@
         "date": "2026-05-04",
         "procedureType": "Concurso público",
         "valueEUR": 261996.59,
+        "valueAmendedEUR": 316390.94,
         "discountPct": 0,
         "otherPartyNif": "506697320",
         "otherPartyName": "Municipio de Viseu",
@@ -181,9 +182,9 @@
         "date": "2025-07-25",
         "procedureType": "Consulta Prévia Simplificada",
         "valueEUR": 219997.99,
-        "valueAmendedEUR": 266907.11,
+        "valueAmendedEUR": 280714.03,
         "otherPartyNif": "501227172",
-        "otherPartyName": "Santa Casa da Misericórdia de Castro Daire",
+        "otherPartyName": "Irmandade da Santa Casa da Misericórdia de Castro Daire",
         "object": "EMPREITADA DE ADAPTAÇÃO DE EDIFICO DE JARDIM DE INFÂNCIA PARA CRECHE"
       },
       {
@@ -191,9 +192,10 @@
         "date": "2026-05-04",
         "procedureType": "Concurso público",
         "valueEUR": 202995.96,
+        "valueAmendedEUR": 249571.33,
         "discountPct": 0,
         "otherPartyNif": "506697320",
-        "otherPartyName": "Município de Viseu",
+        "otherPartyName": "Municipio de Viseu",
         "object": "Requalificação da USF Viseu Cidade - Polo de Bodiosa"
       },
       {
@@ -201,9 +203,28 @@
         "date": "2025-05-14",
         "procedureType": "Consulta Prévia",
         "valueEUR": 137910.25,
+        "valueAmendedEUR": 142825.02,
         "otherPartyNif": "501299254",
-        "otherPartyName": "Associação de Solidariedade Social de Farminhão - ASSF",
+        "otherPartyName": "Ass. Solidariedade Social de Farminhão",
         "object": "Empreitada de Alteração da Adaptação e Remodelação da Creche"
+      },
+      {
+        "id": 15565540,
+        "date": "2026-08-03",
+        "procedureType": "Consulta Prévia",
+        "valueEUR": 135000,
+        "otherPartyNif": "501227172",
+        "otherPartyName": "Irmandade da Santa Casa da Misericórdia de Castro Daire",
+        "object": "EMPREITADA para Isolamento Térmico da Fachada da UCCI"
+      },
+      {
+        "id": 15550432,
+        "date": "2026-08-03",
+        "procedureType": "Consulta Prévia",
+        "valueEUR": 99010,
+        "otherPartyNif": "501299254",
+        "otherPartyName": "Ass. Solidariedade Social de Farminhão",
+        "object": "EMPREITADA PARA REPARAÇÃO EXTERIOR DA UCCI"
       },
       {
         "id": 11148911,
@@ -230,7 +251,7 @@
         "valueEUR": 61498.02,
         "valueAmendedEUR": 61498.02,
         "otherPartyNif": "501227172",
-        "otherPartyName": "Santa Casa da Misericórdia de Castro Daire",
+        "otherPartyName": "Irmandade da Santa Casa da Misericórdia de Castro Daire",
         "object": "EMPREITADA DE REQUALIFICAÇÃO E AMPLIAÇÃO DO LAR RESIDENCIAL SÃO JOÃO DE DEUS, DESTINADO A PESSOAS COM DEFICIÊNCIA E INCAPACIDADE"
       },
       {
@@ -241,6 +262,15 @@
         "otherPartyNif": "502316870",
         "otherPartyName": "Centro Paroquial de Povolide",
         "object": "Remodelação e melhoria das condições da atual Estrutura  Residencial para Pessoas Idosas"
+      },
+      {
+        "id": 15917000,
+        "date": "2026-11-09",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 40000,
+        "otherPartyNif": "501442600",
+        "otherPartyName": "Centro de Formação e Reabilitação Profissional de Alcoitão",
+        "object": "PR2026410/35 - Renovação de espaços com pinturas em diversas paredes no CEFP de Viseu, IEFP, IP"
       },
       {
         "id": 11216738,
@@ -266,7 +296,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 17882.04,
         "otherPartyNif": "510834973",
-        "otherPartyName": "União de Freguesias de Barreiros e Cepões",
+        "otherPartyName": "União das Freguesias de Barreiros e Cepões",
         "object": "Construção de Cobertura na EB1 de Cepões, para abrigar crianças nas partidas e chegadas à escola e adultos nas entregas dos serviço da cater"
       },
       {
@@ -337,13 +367,22 @@
         "object": "Empreitada de \"Alteração ao Edifício de Pré-escolar e Creche\""
       },
       {
+        "id": 15600315,
+        "date": "2026-03-26",
+        "procedureType": "Consulta Prévia",
+        "valueEUR": 79659.8,
+        "otherPartyNif": "600021610",
+        "otherPartyName": "Estado-Maior do Exército",
+        "object": "4026000312/DA/EOP 40.344.410.059/25 - PM 013/Viseu (RI14) - Pintura dos alçados exteriores do Edifício de Comando"
+      },
+      {
         "id": 10227108,
         "date": "2022-03-16",
         "procedureType": "Consulta Prévia",
         "valueEUR": 59750,
         "valueAmendedEUR": 59750,
         "otherPartyNif": "507406672",
-        "otherPartyName": "Viseu Novo - SRU - Sociedade de Reabilitação Urbana de Viseu, S. A.",
+        "otherPartyName": "Viseu Novo - SRU - Sociedade de Reabilitação Urbana de Viseu, SA",
         "object": "Empreitada de restauro e substituição das caixilharias do Solar dos Condes de Prime"
       },
       {
@@ -393,8 +432,8 @@
       "valueEUR": 0
     },
     "amendments": {
-      "amendedContractCount": 4,
-      "amendmentDeltaEUR": 147963.83
+      "amendedContractCount": 7,
+      "amendmentDeltaEUR": 267655.24
     },
     "discounts": {
       "withAnuncioCount": 3,
@@ -409,14 +448,14 @@
         0
       ]
     },
-    "distinctBuyers": 11,
+    "distinctBuyers": 12,
     "distinctSuppliers": 0,
     "topBuyers": [
       {
         "nif": "501299254",
-        "name": "Associação de Solidariedade Social de Farminhão - ASSF",
-        "count": 2,
-        "valueEUR": 522455.65
+        "name": "Ass. Solidariedade Social de Farminhão",
+        "count": 3,
+        "valueEUR": 621465.65
       },
       {
         "nif": "506697320",
@@ -425,16 +464,16 @@
         "valueEUR": 464992.55
       },
       {
+        "nif": "501227172",
+        "name": "Irmandade da Santa Casa da Misericórdia de Castro Daire",
+        "count": 3,
+        "valueEUR": 416496.01
+      },
+      {
         "nif": "500867640",
         "name": "Santa Casa da Misericórdia do Fundão",
         "count": 1,
         "valueEUR": 384968.19
-      },
-      {
-        "nif": "501227172",
-        "name": "Santa Casa da Misericórdia de Castro Daire",
-        "count": 2,
-        "valueEUR": 281496.01
       },
       {
         "nif": "507141520",
@@ -447,6 +486,12 @@
         "name": "Centro Paroquial de Povolide",
         "count": 1,
         "valueEUR": 61130
+      },
+      {
+        "nif": "501442600",
+        "name": "Centro de Formação e Reabilitação Profissional de Alcoitão",
+        "count": 1,
+        "valueEUR": 40000
       },
       {
         "nif": "506807720",
@@ -462,15 +507,9 @@
       },
       {
         "nif": "510834973",
-        "name": "União de Freguesias de Barreiros e Cepões",
+        "name": "União das Freguesias de Barreiros e Cepões",
         "count": 1,
         "valueEUR": 17882.04
-      },
-      {
-        "nif": "502733233",
-        "name": "Associação de Solidariedade Social da Freguesia de Abraveses",
-        "count": 1,
-        "valueEUR": 16662.28
       }
     ],
     "topSuppliers": []

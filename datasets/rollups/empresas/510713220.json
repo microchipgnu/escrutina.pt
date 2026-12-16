@@ -7,14 +7,14 @@
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 36,
+    "totalContracts": 37,
     "supplierCount": 6,
     "supplierTotalEUR": 30979.2,
-    "buyerCount": 30,
-    "buyerTotalEUR": 2005201.61
+    "buyerCount": 31,
+    "buyerTotalEUR": 2191932.61
   },
   "politicians": [
     {
@@ -146,8 +146,8 @@
           "valueEUR": 0
         },
         "buyer": {
-          "count": 2,
-          "valueEUR": 225518.28
+          "count": 3,
+          "valueEUR": 412249.28
         },
         "competitorCount": 0
       }
@@ -165,7 +165,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 14080,
         "otherPartyNif": "501442600",
-        "otherPartyName": "Instituto do Emprego e da Formação Profissional, I. P.",
+        "otherPartyName": "Centro de Formação e Reabilitação Profissional de Alcoitão",
         "object": "Aquisição de Serviços de Formação Profissional – Espaço Formativo"
       },
       {
@@ -174,7 +174,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 5918,
         "otherPartyNif": "501442600",
-        "otherPartyName": "Instituto do Emprego e da Formação Profissional, I. P.",
+        "otherPartyName": "Centro de Formação e Reabilitação Profissional de Alcoitão",
         "object": "Aquisição de Serviços de Formação Profissional – Espaço Formativo"
       },
       {
@@ -183,7 +183,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 5236,
         "otherPartyNif": "501442600",
-        "otherPartyName": "Instituto do Emprego e da Formação Profissional, I. P.",
+        "otherPartyName": "Centro de Formação e Reabilitação Profissional de Alcoitão",
         "object": "AQUISIÇÃO DE SERVIÇOS DE FORMAÇÃO PROFISSIONAL - CEDENCIA DE ESPAÇO FORMATIVO"
       },
       {
@@ -192,7 +192,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 3665.2,
         "otherPartyNif": "501442600",
-        "otherPartyName": "Instituto do Emprego e da Formação Profissional, I. P.",
+        "otherPartyName": "Centro de Formação e Reabilitação Profissional de Alcoitão",
         "object": "Aquisição de Serviços de Formação Profissional – Espaço Formativo"
       },
       {
@@ -201,7 +201,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 1820,
         "otherPartyNif": "501442600",
-        "otherPartyName": "Instituto do Emprego e da Formação Profissional, I. P.",
+        "otherPartyName": "Centro de Formação e Reabilitação Profissional de Alcoitão",
         "object": "A-EFBE-SFPAL- 20196420020 - Cedência de espaço/sala para formação teórica e prática simulada (815 horas),para a ação de Formação 015 de  Pin"
       },
       {
@@ -210,7 +210,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 260,
         "otherPartyNif": "501442600",
-        "otherPartyName": "Instituto do Emprego e da Formação Profissional, I. P.",
+        "otherPartyName": "Centro de Formação e Reabilitação Profissional de Alcoitão",
         "object": "Aquisição de Serviços de Formação Profissional – Espaço Formativo"
       }
     ],
@@ -234,6 +234,16 @@
         "otherPartyNif": "506132625",
         "otherPartyName": "Compuworks Soluções Empresariais de Informática e Telecomunicações, Lda",
         "object": "Concurso público por lotes, para aquisição de equipamento para o Centro Tecnológico de Informática da EPO - Centro Escolar e Empresarial do "
+      },
+      {
+        "id": 15678107,
+        "date": "2026-08-26",
+        "procedureType": "Concurso público",
+        "valueEUR": 186731,
+        "discountPct": 0.1274,
+        "otherPartyNif": "515608106",
+        "otherPartyName": "RESCATER - PRESTAÇÃO DE SERVIÇOS, LDA",
+        "object": "Fornecimento de matérias-primas alimentares para a confeção das refeições do refeitório da escola profissional. O contrato prevê o fornecime"
       },
       {
         "id": 8439650,
@@ -514,11 +524,11 @@
       "meanDiscountPct": null
     },
     "distinctBuyers": 1,
-    "distinctSuppliers": 20,
+    "distinctSuppliers": 21,
     "topBuyers": [
       {
         "nif": "501442600",
-        "name": "Instituto do Emprego e da Formação Profissional, I. P.",
+        "name": "Centro de Formação e Reabilitação Profissional de Alcoitão",
         "count": 6,
         "valueEUR": 30979.2
       }
@@ -541,6 +551,12 @@
         "name": "Compuworks Soluções Empresariais de Informática e Telecomunicações, Lda",
         "count": 1,
         "valueEUR": 219563.88
+      },
+      {
+        "nif": "515608106",
+        "name": "RESCATER - PRESTAÇÃO DE SERVIÇOS, LDA",
+        "count": 1,
+        "valueEUR": 186731
       },
       {
         "nif": "506067009",
@@ -577,12 +593,6 @@
         "name": "G9, SA",
         "count": 1,
         "valueEUR": 76710.82
-      },
-      {
-        "nif": "503109533",
-        "name": "SOARES & FILHOS, LDA",
-        "count": 1,
-        "valueEUR": 74000
       }
     ]
   }

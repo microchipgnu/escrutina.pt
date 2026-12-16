@@ -2,9 +2,21 @@
   "schemaVersion": 1,
   "holderId": 4996,
   "name": "Pedro Nuno de Freitas Lopes Teixeira",
-  "nif": "166096792",
+  "nif": null,
   "oppositionKeys": [],
   "declarations": [
+    {
+      "declarationId": 14395,
+      "natureType": 1,
+      "natureTypeLabel": "Inicial",
+      "year": 2026,
+      "startDate": "2026-06-22T12:31:00.000Z",
+      "endDate": null,
+      "entity": "Universidade do Porto",
+      "board": "Reitor",
+      "role": "Reitor",
+      "deliveryDate": "2026-07-23T16:03:41.793Z"
+    },
     {
       "declarationId": 978,
       "natureType": 4,
@@ -18,8 +30,105 @@
       "deliveryDate": "2024-06-21T19:17:57.967Z"
     }
   ],
-  "mostRecentDeclarationId": 978,
+  "mostRecentDeclarationId": 14395,
   "content": [
+    {
+      "declarationId": 14395,
+      "fields": [
+        {
+          "uuid": "22cdd43f-aebd-43c1-8b47-0eafedb644c8",
+          "label": "Outro Órgão",
+          "type": "Text",
+          "value": "Reitoria"
+        },
+        {
+          "uuid": "6a4b3e2d-c82c-49f8-a1c0-5ad86ddb0d67",
+          "label": "Outro Cargo/Função",
+          "type": "Text",
+          "value": "Reitor"
+        },
+        {
+          "uuid": "d34723dc-dc8f-4515-abc3-eb2a16d58ed1",
+          "label": "Outro Titular",
+          "type": "Text",
+          "value": "Pedro Nuno de Freitas Lopes Teixeira"
+        },
+        {
+          "uuid": "b8de313d-cc0d-445d-b211-368794d7a2df",
+          "label": "Exercício de funções em regime de exclusividade",
+          "type": "RadioBtn",
+          "value": "1"
+        },
+        {
+          "uuid": "54854c64-5845-40bb-a536-8c03da55420a",
+          "label": "Sexo",
+          "type": "RadioBtn",
+          "value": "M"
+        },
+        {
+          "uuid": "a5bf96eb-8af0-4c05-bb76-a15f57f8490d",
+          "label": "Naturalidade",
+          "type": "Text",
+          "value": "Porto"
+        },
+        {
+          "uuid": "25fa81a1-70d2-4fca-8292-4717ba2e8cdb",
+          "label": "Data nascimento",
+          "type": "DatePicker",
+          "value": "1972-07-31T00:00:00"
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826211",
+          "label": "Estado Civil",
+          "type": "Multiselect",
+          "value": 0
+        },
+        {
+          "uuid": "2b75bfd8-392e-49d7-866f-1353a5e765c3",
+          "label": "Concelho",
+          "type": "Text",
+          "value": "PORTO"
+        }
+      ],
+      "lists": [
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 0,
+          "cells": {
+            "col1": "Professor Catedrático",
+            "col2": "Faculdade de Economia - Universidade do Porto",
+            "col3": "Ensino Superior",
+            "col4": "Porto",
+            "col5": "1",
+            "col6": "2024-04-02T14:59:00Z",
+            "col7": "2026-06-22T14:59:00Z",
+            "col8": null,
+            "col9": "600027554"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 1,
+          "cells": {
+            "col1": "Secretário de Estado do Ensino Superior",
+            "col2": "Secretaria Geral Educação e Ciência",
+            "col3": "Órgãos de Soberania",
+            "col4": "Lisboa",
+            "col5": "1",
+            "col6": "2022-03-30T15:01:00Z",
+            "col7": "2024-04-02T15:01:00Z",
+            "col8": null,
+            "col9": "600015467"
+          }
+        }
+      ],
+      "hiddenByReason": {
+        "0": 239,
+        "1": 119,
+        "4": 10,
+        "5": 1
+      }
+    },
     {
       "declarationId": 978,
       "fields": [
@@ -117,7 +226,7 @@
   "provenance": {
     "sourceId": "entidade_transparencia",
     "sourceUrl": "https://entidadetransparencia.pt/titularidades/holder-4996/declaracoes",
-    "fetchedAt": "2026-04-22T17:11:44.811Z",
+    "fetchedAt": "2026-12-16T16:10:57.130Z",
     "extractorVersion": "ept-declarations@0.2.0"
   }
 }

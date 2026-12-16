@@ -7,12 +7,12 @@
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 6,
-    "supplierCount": 6,
-    "supplierTotalEUR": 3950,
+    "totalContracts": 8,
+    "supplierCount": 8,
+    "supplierTotalEUR": 5150,
     "buyerCount": 0,
     "buyerTotalEUR": 0
   },
@@ -29,13 +29,13 @@
       ],
       "ongoing": false,
       "exposure": {
-        "contractCount": 6,
-        "totalValueEUR": 3950,
-        "ajusteDiretoCount": 6,
-        "ajusteDiretoValueEUR": 3950,
+        "contractCount": 8,
+        "totalValueEUR": 5150,
+        "ajusteDiretoCount": 8,
+        "ajusteDiretoValueEUR": 5150,
         "distinctBuyers": 1,
         "firstYear": 2024,
-        "lastYear": 2025,
+        "lastYear": 2026,
         "duringLinkCount": 2,
         "duringLinkValueEUR": 1250
       }
@@ -78,12 +78,24 @@
           "valueEUR": 0
         },
         "competitorCount": 0
+      },
+      {
+        "year": 2026,
+        "supplier": {
+          "count": 2,
+          "valueEUR": 1200
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
       }
     ],
     "byProcedureType": {
       "Ajuste Direto Regime Geral": {
-        "count": 6,
-        "valueEUR": 3950
+        "count": 8,
+        "valueEUR": 5150
       }
     },
     "supplierTop": [
@@ -115,6 +127,15 @@
         "object": "BD 663_2025 - Frutos Secos 2025 - Apresentação de espetáculo de animação musical \"BOT´aRufar\""
       },
       {
+        "id": 15610246,
+        "date": "2026-08-20",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 700,
+        "otherPartyNif": "506608972",
+        "otherPartyName": "Município de Torres Novas",
+        "object": "BD 651_2026 - Apresentação de espetáculo \"BOT'aRufar\" no dia 3 de outubro 2026 na Feira dos Frutos Secos"
+      },
+      {
         "id": 10928029,
         "date": "2024-08-20",
         "procedureType": "Ajuste Direto Regime Geral",
@@ -140,6 +161,15 @@
         "otherPartyNif": "506608972",
         "otherPartyName": "Município de Torres Novas",
         "object": "BD 845_2025 - Apresentação de espetáculo de animação na Feira de Produtos da Terra - Especial de Natal - Grupo de música BOT'inha de Natal\","
+      },
+      {
+        "id": 16053690,
+        "date": "2026-10-09",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 500,
+        "otherPartyNif": "506608972",
+        "otherPartyName": "Município de Torres Novas",
+        "object": "BD 742_2026 - Apresentação do espetáculo \"BOTínha de Natal\", dia 5 de dezembro de 2026"
       }
     ],
     "buyerTop": [],
@@ -176,8 +206,8 @@
       {
         "nif": "506608972",
         "name": "Município de Torres Novas",
-        "count": 6,
-        "valueEUR": 3950
+        "count": 8,
+        "valueEUR": 5150
       }
     ],
     "topSuppliers": []

@@ -9,8 +9,26 @@
       "entity": "CE - Circuito do Estoril, S.A.",
       "board": "Conselho de Administração",
       "startDate": "2026-03-31T12:01:00.000Z",
+      "endDate": "2026-08-31T12:01:00.000Z",
+      "natureTypeLabel": "Cessação",
+      "year": 2026
+    },
+    {
+      "role": "Vogal Executivo",
+      "entity": "CE - Circuito do Estoril, S.A.",
+      "board": "Conselho de Administração",
+      "startDate": "2026-03-31T12:01:00.000Z",
       "endDate": "2028-12-31T13:01:00.000Z",
       "natureTypeLabel": "Inicial",
+      "year": 2026
+    },
+    {
+      "role": "Vogal Executiva",
+      "entity": "Parpública - Participações Públicas, SGPS, S.A.",
+      "board": "Conselho de Administração",
+      "startDate": "2020-07-26T23:00:00.000Z",
+      "endDate": "2023-10-31T00:00:00.000Z",
+      "natureTypeLabel": "Final",
       "year": 2026
     },
     {
@@ -32,14 +50,81 @@
       "year": 2024
     }
   ],
-  "declarationCount": 3,
-  "mostRecentDeclarationId": 13981,
+  "declarationCount": 5,
+  "mostRecentDeclarationId": 15068,
   "parliamentary": null,
   "companies": [
+    {
+      "nif": "504140876",
+      "displayName": "CE - Circuito do Estoril S.A.",
+      "canonicalName": "CE - CIRCUITO ESTORIL SA",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 15068,
+          "ongoing": false,
+          "declaredRole": "Vogal Executivo do Conselho de Administração",
+          "declaredStartDate": "2026-03-31T17:28:00Z",
+          "declaredEndDate": "2026-08-31T17:32:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "activity",
+          "declarationId": 15047,
+          "ongoing": false,
+          "declaredRole": "Vogal Executivo do Conselho de Administração",
+          "declaredStartDate": "2026-03-31T17:28:00Z",
+          "declaredEndDate": "2026-08-31T17:32:00Z",
+          "declarationYear": 2026
+        }
+      ],
+      "tier": "B",
+      "exposure": {
+        "contractCount": 2,
+        "totalValueEUR": 44406,
+        "ajusteDiretoCount": 2,
+        "ajusteDiretoValueEUR": 44406,
+        "distinctBuyers": 2,
+        "firstYear": 2013,
+        "lastYear": 2024,
+        "duringLinkCount": 0,
+        "duringLinkValueEUR": 0,
+        "byYear": [
+          [
+            2013,
+            1,
+            18446
+          ],
+          [
+            2024,
+            1,
+            25960
+          ]
+        ]
+      }
+    },
     {
       "nif": "502769017",
       "displayName": "Parpública SGPS",
       "links": [
+        {
+          "kind": "activity",
+          "declarationId": 15068,
+          "ongoing": false,
+          "declaredRole": "Vice-Presidente do Conselho de Administração",
+          "declaredStartDate": "2024-09-02T18:27:00Z",
+          "declaredEndDate": "2026-12-31T19:28:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "activity",
+          "declarationId": 15047,
+          "ongoing": false,
+          "declaredRole": "Vice-Presidente do Conselho de Administração",
+          "declaredStartDate": "2024-09-02T18:27:00Z",
+          "declaredEndDate": "2026-12-31T19:28:00Z",
+          "declarationYear": 2026
+        },
         {
           "kind": "activity",
           "declarationId": 13981,
@@ -56,8 +141,8 @@
   ],
   "selfContracting": null,
   "totals": {
-    "linkedCompanies": 1,
-    "companiesWithContracts": 0,
-    "totalExposureEUR": 0
+    "linkedCompanies": 2,
+    "companiesWithContracts": 1,
+    "totalExposureEUR": 44406
   }
 }

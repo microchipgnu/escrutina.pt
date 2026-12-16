@@ -7,12 +7,12 @@
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 2,
-    "supplierCount": 2,
-    "supplierTotalEUR": 47273.2,
+    "totalContracts": 3,
+    "supplierCount": 3,
+    "supplierTotalEUR": 66398.2,
     "buyerCount": 0,
     "buyerTotalEUR": 0
   },
@@ -27,15 +27,15 @@
       "roles": [],
       "ongoing": true,
       "exposure": {
-        "contractCount": 2,
-        "totalValueEUR": 47273.2,
+        "contractCount": 3,
+        "totalValueEUR": 66398.2,
         "ajusteDiretoCount": 0,
         "ajusteDiretoValueEUR": 0,
-        "distinctBuyers": 1,
+        "distinctBuyers": 2,
         "firstYear": 2025,
-        "lastYear": 2025,
-        "duringLinkCount": 2,
-        "duringLinkValueEUR": 47273.2
+        "lastYear": 2026,
+        "duringLinkCount": 3,
+        "duringLinkValueEUR": 66398.2
       }
     }
   ],
@@ -56,8 +56,8 @@
       {
         "year": 2026,
         "supplier": {
-          "count": 0,
-          "valueEUR": 0
+          "count": 1,
+          "valueEUR": 19125
         },
         "buyer": {
           "count": 0,
@@ -68,8 +68,8 @@
     ],
     "byProcedureType": {
       "Contratação excluída II": {
-        "count": 2,
-        "valueEUR": 47273.2
+        "count": 3,
+        "valueEUR": 66398.2
       }
     },
     "supplierTop": [
@@ -90,6 +90,15 @@
         "otherPartyNif": "504689878",
         "otherPartyName": "CEIIA - Centro para Excelência e Inovação para a Indústria Automóvel",
         "object": "Fornecimento de Painéis exteriores para o veículo BEN"
+      },
+      {
+        "id": 15573586,
+        "date": "2026-05-05",
+        "procedureType": "Contratação excluída II",
+        "valueEUR": 19125,
+        "otherPartyNif": "501617582",
+        "otherPartyName": "Universidade de Coimbra (OE)",
+        "object": "26N02840 - Serviços de validação de gémeo digital do Porto de Sines"
       }
     ],
     "buyerTop": [],
@@ -120,7 +129,7 @@
       "withAnuncioCount": 0,
       "meanDiscountPct": null
     },
-    "distinctBuyers": 1,
+    "distinctBuyers": 2,
     "distinctSuppliers": 0,
     "topBuyers": [
       {
@@ -128,6 +137,12 @@
         "name": "CEIIA - Centro para Excelência e Inovação para a Indústria Automóvel",
         "count": 2,
         "valueEUR": 47273.2
+      },
+      {
+        "nif": "501617582",
+        "name": "Universidade de Coimbra (OE)",
+        "count": 1,
+        "valueEUR": 19125
       }
     ],
     "topSuppliers": []

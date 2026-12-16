@@ -5,6 +5,33 @@
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-5487/declaracoes",
   "offices": [
     {
+      "role": "Vice-Presidente",
+      "entity": "Infraestruturas de Portugal, S.A.",
+      "board": "Conselho de Administração Executivo",
+      "startDate": "2026-05-21T23:00:00.000Z",
+      "endDate": "2028-12-31T00:00:00.000Z",
+      "natureTypeLabel": "ReElection",
+      "year": 2026
+    },
+    {
+      "role": "Presidente",
+      "entity": "IP Património - Administração e Gestão Imobiliária, S.A.",
+      "board": "Conselho de Administração",
+      "startDate": "2022-06-15T10:10:00.000Z",
+      "endDate": "2026-06-20T10:10:00.000Z",
+      "natureTypeLabel": "Cessação",
+      "year": 2026
+    },
+    {
+      "role": "Vogal",
+      "entity": "IP Telecom, Serviços de Telecomunicações, S.A.",
+      "board": "Conselho de Administração",
+      "startDate": "2022-06-15T10:10:00.000Z",
+      "endDate": "2026-06-06T10:10:00.000Z",
+      "natureTypeLabel": "Cessação",
+      "year": 2026
+    },
+    {
       "role": "Presidente",
       "entity": "IP Engenharia, S.A.",
       "board": "Conselho de Administração",
@@ -14,15 +41,41 @@
       "year": 2025
     }
   ],
-  "declarationCount": 1,
-  "mostRecentDeclarationId": 7451,
+  "declarationCount": 4,
+  "mostRecentDeclarationId": 14642,
   "parliamentary": null,
   "companies": [
     {
       "nif": "503933813",
       "displayName": "Infraestruturas de Portugal",
-      "canonicalName": "Infraestruturas de Portugal, SA",
+      "canonicalName": "Infraestruturas de Portugal",
       "links": [
+        {
+          "kind": "activity",
+          "declarationId": 14642,
+          "ongoing": false,
+          "declaredRole": "Vice Presidente",
+          "declaredStartDate": "2016-08-16T15:14:00Z",
+          "declaredEndDate": "2026-05-22T16:18:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "activity",
+          "declarationId": 14489,
+          "ongoing": false,
+          "declaredRole": "Vice Presidente",
+          "declaredStartDate": "2016-08-16T15:14:00Z",
+          "declaredEndDate": "2026-05-22T16:18:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "activity",
+          "declarationId": 14488,
+          "ongoing": true,
+          "declaredRole": "Vice Presidente",
+          "declaredStartDate": "2016-08-16T15:14:00Z",
+          "declarationYear": 2026
+        },
         {
           "kind": "activity",
           "declarationId": 7451,
@@ -34,15 +87,15 @@
       ],
       "tier": "B",
       "exposure": {
-        "contractCount": 77,
-        "totalValueEUR": 519106.04,
+        "contractCount": 80,
+        "totalValueEUR": 1661084.13,
         "ajusteDiretoCount": 75,
         "ajusteDiretoValueEUR": 506419.78,
-        "distinctBuyers": 11,
+        "distinctBuyers": 14,
         "firstYear": 2013,
-        "lastYear": 2025,
-        "duringLinkCount": 69,
-        "duringLinkValueEUR": 205742.51,
+        "lastYear": 2026,
+        "duringLinkCount": 71,
+        "duringLinkValueEUR": 1347719.71,
         "byYear": [
           [
             2013,
@@ -91,8 +144,13 @@
           ],
           [
             2025,
-            1,
-            6000
+            2,
+            1135977.2
+          ],
+          [
+            2026,
+            2,
+            12000.89
           ]
         ]
       }
@@ -102,6 +160,6 @@
   "totals": {
     "linkedCompanies": 1,
     "companiesWithContracts": 1,
-    "totalExposureEUR": 519106.04
+    "totalExposureEUR": 1661084.13
   }
 }

@@ -11,6 +11,15 @@
       "startDate": "2025-06-02T23:00:00.000Z",
       "endDate": null,
       "natureTypeLabel": "Replace",
+      "year": 2026
+    },
+    {
+      "role": "Deputado",
+      "entity": "Assembleia da República",
+      "board": "Assembleia da República",
+      "startDate": "2025-06-02T23:00:00.000Z",
+      "endDate": null,
+      "natureTypeLabel": "Replace",
       "year": 2025
     },
     {
@@ -50,8 +59,8 @@
       "year": 2024
     }
   ],
-  "declarationCount": 6,
-  "mostRecentDeclarationId": 7885,
+  "declarationCount": 7,
+  "mostRecentDeclarationId": 14987,
   "parliamentary": {
     "matched": true,
     "ambiguous": false,
@@ -64,15 +73,32 @@
       "XVI",
       "XVII"
     ],
-    "initiativeCount": 27,
-    "interventionCount": 16,
-    "committeeCount": 5
+    "initiativeCount": 31,
+    "interventionCount": 18,
+    "committeeCount": 6
   },
   "companies": [
     {
       "nif": "223962384",
       "displayName": "Gonçalo Nuno Raio valente e Henrique",
       "links": [
+        {
+          "kind": "activity",
+          "declarationId": 14987,
+          "ongoing": false,
+          "declaredRole": "Trabalhador independente",
+          "declaredStartDate": "2007-12-18T00:00:00Z",
+          "declaredEndDate": "2024-03-25T00:00:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "activity",
+          "declarationId": 14987,
+          "ongoing": true,
+          "declaredRole": "Empresário Agricola",
+          "declaredStartDate": "2017-05-29T23:00:00Z",
+          "declarationYear": 2026
+        },
         {
           "kind": "activity",
           "declarationId": 7885,
@@ -159,6 +185,22 @@
       "displayName": "Municipio de Ourique",
       "canonicalName": "Município de Ourique",
       "links": [
+        {
+          "kind": "activity",
+          "declarationId": 14987,
+          "ongoing": true,
+          "declaredRole": "Vereador",
+          "declaredStartDate": "2021-10-19T23:00:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "support",
+          "declarationId": 14987,
+          "ongoing": true,
+          "declaredRole": "Senhas de presença",
+          "declaredStartDate": "2021-10-19T23:00:00Z",
+          "declarationYear": 2026
+        },
         {
           "kind": "activity",
           "declarationId": 7885,
@@ -265,6 +307,14 @@
       "links": [
         {
           "kind": "shareholding",
+          "declarationId": 14987,
+          "ongoing": true,
+          "declaredSharePercent": 0.25,
+          "declaredSocialValueEUR": 25000,
+          "declarationYear": 2026
+        },
+        {
+          "kind": "shareholding",
           "declarationId": 7885,
           "ongoing": true,
           "declaredSharePercent": 0.25,
@@ -296,6 +346,14 @@
       "displayName": "Assembleia da Républica",
       "canonicalName": "Assembleia da República",
       "links": [
+        {
+          "kind": "activity",
+          "declarationId": 14987,
+          "ongoing": true,
+          "declaredRole": "Deputado",
+          "declaredStartDate": "2024-03-26T00:00:00Z",
+          "declarationYear": 2026
+        },
         {
           "kind": "activity",
           "declarationId": 7885,

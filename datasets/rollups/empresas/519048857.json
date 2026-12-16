@@ -1,11 +1,21 @@
 {
   "schemaVersion": 1,
   "nif": "519048857",
-  "canonicalName": null,
+  "canonicalName": "Freguesia de Fão",
   "declaredNames": [
     "JUNTA DE FREGUESIA DE FÃO"
   ],
-  "lifetime": null,
+  "country": {
+    "name": "Portugal",
+    "code": "PRT"
+  },
+  "lifetime": {
+    "totalContracts": 3,
+    "supplierCount": 0,
+    "supplierTotalEUR": 0,
+    "buyerCount": 3,
+    "buyerTotalEUR": 75015
+  },
   "politicians": [
     {
       "holderId": 1229,
@@ -22,10 +32,51 @@
     }
   ],
   "activity": {
-    "perYear": [],
+    "perYear": [
+      {
+        "year": 2026,
+        "supplier": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "buyer": {
+          "count": 3,
+          "valueEUR": 75015
+        },
+        "competitorCount": 0
+      }
+    ],
     "byProcedureType": {},
     "supplierTop": [],
-    "buyerTop": [],
+    "buyerTop": [
+      {
+        "id": 15535796,
+        "date": "2026-06-11",
+        "procedureType": "Consulta Prévia",
+        "valueEUR": 29509,
+        "otherPartyNif": "506871541",
+        "otherPartyName": "MULTITENDAS-Comércio e Aluguer de Tendas, S.A.",
+        "object": "LOCAÇÃO DE TENDAS E STANDS PARA O EVENTO FESTA DA CERVEJA E DO MARISCO E FEIRA DO ARTESANATO"
+      },
+      {
+        "id": 15889446,
+        "date": "2026-10-07",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 25806,
+        "otherPartyNif": "510072704",
+        "otherPartyName": "Beira Cruz, Lda",
+        "object": "Execução Edifício de Ossários Cemiterio de Fão"
+      },
+      {
+        "id": 15888645,
+        "date": "2026-10-07",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 19700,
+        "otherPartyNif": "514839910",
+        "otherPartyName": "Jokigo - Renovações, Lda.",
+        "object": "Remodelação WC da Pracinha"
+      }
+    ],
     "competitorTop": [],
     "supplierNotShown": {
       "count": 0,
@@ -44,8 +95,27 @@
       "meanDiscountPct": null
     },
     "distinctBuyers": 0,
-    "distinctSuppliers": 0,
+    "distinctSuppliers": 3,
     "topBuyers": [],
-    "topSuppliers": []
+    "topSuppliers": [
+      {
+        "nif": "506871541",
+        "name": "MULTITENDAS-Comércio e Aluguer de Tendas, S.A.",
+        "count": 1,
+        "valueEUR": 29509
+      },
+      {
+        "nif": "510072704",
+        "name": "Beira Cruz, Lda",
+        "count": 1,
+        "valueEUR": 25806
+      },
+      {
+        "nif": "514839910",
+        "name": "Jokigo - Renovações, Lda.",
+        "count": 1,
+        "valueEUR": 19700
+      }
+    ]
   }
 }

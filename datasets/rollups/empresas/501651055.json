@@ -7,14 +7,14 @@
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 11,
+    "totalContracts": 15,
     "supplierCount": 0,
     "supplierTotalEUR": 0,
-    "buyerCount": 11,
-    "buyerTotalEUR": 2124638.86
+    "buyerCount": 15,
+    "buyerTotalEUR": 2236692.03
   },
   "politicians": [
     {
@@ -80,6 +80,18 @@
           "valueEUR": 609500.84
         },
         "competitorCount": 0
+      },
+      {
+        "year": 2026,
+        "supplier": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "buyer": {
+          "count": 4,
+          "valueEUR": 112053.17
+        },
+        "competitorCount": 0
       }
     ],
     "byProcedureType": {},
@@ -118,6 +130,15 @@
         "object": "LOTE 1: REMODELAÇÃO DA ERPI  POLO I E LOTE 2: REMODELAÇÃO DA ERPI  POLO II"
       },
       {
+        "id": 15613816,
+        "date": "2026-09-11",
+        "procedureType": "Consulta Prévia",
+        "valueEUR": 63460.24,
+        "otherPartyNif": "504836641",
+        "otherPartyName": "Centro Ortopédico do Sul, Lda.,",
+        "object": "Aquisição de Equipamento Móvel, Mobiliário e Ajudas Técnicas para o Polo II da Santa Casa da Misericórdia de Ferreira do Zêzere"
+      },
+      {
         "id": 847176,
         "date": "2013-06-12",
         "procedureType": "Ajuste Direto Regime Geral",
@@ -143,6 +164,33 @@
         "otherPartyNif": "500038996",
         "otherPartyName": "Automóveis do Mondego, Lda.",
         "object": "Aquisição de Veículo Elétrico de Passageiros até 7 Lugares com Transformação"
+      },
+      {
+        "id": 15611353,
+        "date": "2026-09-10",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 18705.6,
+        "otherPartyNif": "501517227",
+        "otherPartyName": "Odraude - Construção Civil e Obras Publicas, Lda.",
+        "object": "Aquisição de Equipamento de AVAC para o Polo II da Santa Casa da Misericórdia de Ferreira do Zêzere"
+      },
+      {
+        "id": 15610944,
+        "date": "2026-09-10",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 18687.47,
+        "otherPartyNif": "518320111",
+        "otherPartyName": "Vortex Versátil, Lda.",
+        "object": "Aquisição de Equipamento Industrial de Hotelaria para o Polo II da Santa Casa da Misericórdia"
+      },
+      {
+        "id": 15605019,
+        "date": "2026-09-10",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 11199.86,
+        "otherPartyNif": "509529135",
+        "otherPartyName": "RedFénix – Engenharia, Lda.",
+        "object": "Aquisição de Equipamento Informático para o Polo II da Santa Casa da Misericórdia de Ferreira do Zêzere: 5 computadores;\t5 monitores;3 portá"
       },
       {
         "id": 945995,
@@ -172,14 +220,20 @@
       "meanDiscountPct": null
     },
     "distinctBuyers": 0,
-    "distinctSuppliers": 5,
+    "distinctSuppliers": 8,
     "topBuyers": [],
     "topSuppliers": [
       {
         "nif": "501517227",
         "name": "Oudrade – Construção Civil e Obras Públicas, Lda.",
-        "count": 3,
-        "valueEUR": 948500
+        "count": 4,
+        "valueEUR": 967205.6
+      },
+      {
+        "nif": "504836641",
+        "name": "Centro Ortopédico do Sul, Lda.,",
+        "count": 1,
+        "valueEUR": 63460.24
       },
       {
         "nif": "508712130",
@@ -198,6 +252,18 @@
         "name": "Automóveis do Mondego, Lda.",
         "count": 1,
         "valueEUR": 26000.84
+      },
+      {
+        "nif": "518320111",
+        "name": "Vortex Versátil, Lda.",
+        "count": 1,
+        "valueEUR": 18687.47
+      },
+      {
+        "nif": "509529135",
+        "name": "RedFénix – Engenharia, Lda.",
+        "count": 1,
+        "valueEUR": 11199.86
       },
       {
         "nif": "504600109",

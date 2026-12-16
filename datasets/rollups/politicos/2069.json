@@ -6,6 +6,15 @@
   "offices": [
     {
       "role": "Vogal Executivo",
+      "entity": "Comissão de Coordenação e Desenvolvimento Regional do Norte, I.P.",
+      "board": "Comissão Diretiva",
+      "startDate": "2026-07-21T23:00:00.000Z",
+      "endDate": null,
+      "natureTypeLabel": "Inicial",
+      "year": 2026
+    },
+    {
+      "role": "Vogal Executivo",
       "entity": "AGIT - Agência para a Gestão do Sistema Intermodal da Região de Coimbra, E.I.M., S.A.",
       "board": "Conselho de Administração",
       "startDate": "2024-12-20T00:00:00.000Z",
@@ -32,8 +41,8 @@
       "year": 2025
     }
   ],
-  "declarationCount": 3,
-  "mostRecentDeclarationId": 13212,
+  "declarationCount": 4,
+  "mostRecentDeclarationId": 14496,
   "parliamentary": null,
   "companies": [
     {
@@ -41,6 +50,15 @@
       "displayName": "AGIT - Agência para a Gestão do Sistema Intermodal ... SA",
       "canonicalName": "Agit - Agência Para a Gestão do Sistema Intermodal da Região de Coimbra, E.I.M., S.A",
       "links": [
+        {
+          "kind": "activity",
+          "declarationId": 14496,
+          "ongoing": false,
+          "declaredRole": "Administrador Executivo",
+          "declaredStartDate": "2024-12-20T00:00:00Z",
+          "declaredEndDate": "2025-08-30T23:00:00Z",
+          "declarationYear": 2026
+        },
         {
           "kind": "activity",
           "declarationId": 13212,
@@ -53,8 +71,8 @@
       ],
       "tier": "B",
       "exposure": {
-        "contractCount": 4,
-        "totalValueEUR": 208590,
+        "contractCount": 5,
+        "totalValueEUR": 291750,
         "ajusteDiretoCount": 2,
         "ajusteDiretoValueEUR": 76410,
         "distinctBuyers": 2,
@@ -70,8 +88,8 @@
           ],
           [
             2026,
-            2,
-            124280
+            3,
+            207440
           ]
         ]
       }
@@ -79,7 +97,7 @@
     {
       "nif": "501652280",
       "displayName": "Universidade Portucalense",
-      "canonicalName": "Universidade Portucalense",
+      "canonicalName": "Universidade Portucalense Infante D. Henrique, Cooperativa de Ensino Superior, CRL",
       "links": [
         {
           "kind": "activity",
@@ -152,12 +170,30 @@
           ]
         ]
       }
+    },
+    {
+      "nif": "503671320",
+      "displayName": "Metro-Mondego, SA",
+      "canonicalName": "Metro Mondego, S.A.",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 14496,
+          "ongoing": false,
+          "declaredRole": "Presidente do Conselho de Administração",
+          "declaredStartDate": "2019-07-23T23:00:00Z",
+          "declaredEndDate": "2026-02-28T00:00:00Z",
+          "declarationYear": 2026
+        }
+      ],
+      "tier": "B",
+      "exposure": null
     }
   ],
   "selfContracting": null,
   "totals": {
-    "linkedCompanies": 2,
+    "linkedCompanies": 3,
     "companiesWithContracts": 2,
-    "totalExposureEUR": 286187.5
+    "totalExposureEUR": 369347.5
   }
 }

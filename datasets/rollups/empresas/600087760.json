@@ -6,21 +6,20 @@
     "GABINETE DA MINISTRA DA JUVENTUDE E MODERNIZAÇÃO",
     "Gabinete da Ministra da Juventude e Modernização",
     "Gabinete do Secretário de Estado da Juventude e Desporto",
-    "Governo",
     "Governo da República",
     "Secretaria de estado da juventude e desporto",
     "XXIII Governo Constitucional"
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 7,
+    "totalContracts": 13,
     "supplierCount": 0,
     "supplierTotalEUR": 0,
-    "buyerCount": 7,
-    "buyerTotalEUR": 129789.32
+    "buyerCount": 13,
+    "buyerTotalEUR": 198462.1
   },
   "politicians": [
     {
@@ -76,19 +75,6 @@
       "exposure": null
     },
     {
-      "holderId": 5654,
-      "name": "Ana Margarida Balseiro de Sousa Lopes",
-      "tier": "C",
-      "kinds": [
-        "activity"
-      ],
-      "roles": [
-        "Ministra da Juventude e Modernização"
-      ],
-      "ongoing": false,
-      "exposure": null
-    },
-    {
       "holderId": 6665,
       "name": "Carolina Marques da Silva Leite",
       "tier": "C",
@@ -137,8 +123,8 @@
           "valueEUR": 0
         },
         "buyer": {
-          "count": 6,
-          "valueEUR": 87965.43
+          "count": 9,
+          "valueEUR": 128651.78
         },
         "competitorCount": 0
       }
@@ -174,6 +160,15 @@
         "object": "Serviço de viagens, transporte aéreo, ferroviário e rodoviário e alojamento"
       },
       {
+        "id": 15981588,
+        "date": "2026-11-06",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 17000,
+        "otherPartyNif": "503542016",
+        "otherPartyName": "Clube Viajar - Viagens e Turismo Lda.",
+        "object": "Aquisição de serviços de viagens e alojamento"
+      },
+      {
         "id": 14775423,
         "date": "2025-07-28",
         "procedureType": "Ajuste Direto Regime Geral",
@@ -201,6 +196,15 @@
         "object": "Aquisição de serviços de viagens, alojamento e outros serviços  complementares no âmbito da deslocação a Nova Iorque para participação na Si"
       },
       {
+        "id": 15799798,
+        "date": "2026-10-09",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 15129,
+        "otherPartyNif": "503542016",
+        "otherPartyName": "CLUBE VIAJAR - VIAGENS E TURISMO, LDA",
+        "object": "Aquisição de serviços de viagens e alojamento"
+      },
+      {
         "id": 15100564,
         "date": "2026-06-10",
         "procedureType": "Ajuste Direto Regime Geral",
@@ -217,6 +221,15 @@
         "otherPartyNif": "500011028",
         "otherPartyName": "TAGUS - AGÊNCIA DE VIAGENS TAGUS, SA",
         "object": "Aquisição de serviços de viagens, transportes aéreos e alojamento"
+      },
+      {
+        "id": 15638363,
+        "date": "2026-08-17",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 8557.35,
+        "otherPartyNif": "501786082",
+        "otherPartyName": "COSMOS VIAGENS E TURISMO, SA",
+        "object": "Aquisição de serviços de viagens e alojamento;"
       },
       {
         "id": 15253078,
@@ -255,9 +268,15 @@
       "meanDiscountPct": null
     },
     "distinctBuyers": 0,
-    "distinctSuppliers": 8,
+    "distinctSuppliers": 9,
     "topBuyers": [],
     "topSuppliers": [
+      {
+        "nif": "503542016",
+        "name": "Clube Viajar Viagens e Turismo, Lda",
+        "count": 4,
+        "valueEUR": 46344.79
+      },
       {
         "nif": "501061126",
         "name": "Top Atlântico Viagens e Turismo, SA",
@@ -295,16 +314,16 @@
         "valueEUR": 14540
       },
       {
-        "nif": "503542016",
-        "name": "CLUBE VIAJAR - VIAGENS E TURISMO LDA",
-        "count": 2,
-        "valueEUR": 14215.79
-      },
-      {
         "nif": "500011028",
         "name": "TAGUS - AGÊNCIA DE VIAGENS TAGUS, SA",
         "count": 1,
         "valueEUR": 13770.64
+      },
+      {
+        "nif": "501786082",
+        "name": "COSMOS VIAGENS E TURISMO, SA",
+        "count": 1,
+        "valueEUR": 8557.35
       }
     ]
   }

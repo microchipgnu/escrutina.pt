@@ -28,6 +28,58 @@
   "parliamentary": null,
   "companies": [
     {
+      "nif": "513606084",
+      "displayName": "Águas do Norte",
+      "canonicalName": "Águas do Norte, SA",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 13600,
+          "ongoing": true,
+          "declaredRole": "Vogal Não Executivo",
+          "declaredStartDate": "2025-06-23T23:00:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "activity",
+          "declarationId": 7075,
+          "ongoing": true,
+          "declaredRole": "Vogal Não Executivo",
+          "declaredStartDate": "2025-06-23T23:00:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "B",
+      "exposure": {
+        "contractCount": 13,
+        "totalValueEUR": 102960.67,
+        "ajusteDiretoCount": 2,
+        "ajusteDiretoValueEUR": 11600,
+        "distinctBuyers": 4,
+        "firstYear": 2019,
+        "lastYear": 2026,
+        "duringLinkCount": 1,
+        "duringLinkValueEUR": 86792.5,
+        "byYear": [
+          [
+            2019,
+            2,
+            11600
+          ],
+          [
+            2020,
+            10,
+            4568.17
+          ],
+          [
+            2026,
+            1,
+            86792.5
+          ]
+        ]
+      }
+    },
+    {
       "nif": "505387131",
       "displayName": "Assembleia Municipal da Maia",
       "canonicalName": "Município da Maia",
@@ -77,53 +129,6 @@
             2022,
             1,
             19998.5
-          ]
-        ]
-      }
-    },
-    {
-      "nif": "513606084",
-      "displayName": "Águas do Norte",
-      "canonicalName": "Águas do Norte, SA",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 13600,
-          "ongoing": true,
-          "declaredRole": "Vogal Não Executivo",
-          "declaredStartDate": "2025-06-23T23:00:00Z",
-          "declarationYear": 2026
-        },
-        {
-          "kind": "activity",
-          "declarationId": 7075,
-          "ongoing": true,
-          "declaredRole": "Vogal Não Executivo",
-          "declaredStartDate": "2025-06-23T23:00:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "B",
-      "exposure": {
-        "contractCount": 12,
-        "totalValueEUR": 16168.17,
-        "ajusteDiretoCount": 2,
-        "ajusteDiretoValueEUR": 11600,
-        "distinctBuyers": 3,
-        "firstYear": 2019,
-        "lastYear": 2019,
-        "duringLinkCount": 0,
-        "duringLinkValueEUR": 0,
-        "byYear": [
-          [
-            2019,
-            2,
-            11600
-          ],
-          [
-            2020,
-            10,
-            4568.17
           ]
         ]
       }
@@ -184,6 +189,6 @@
   "totals": {
     "linkedCompanies": 4,
     "companiesWithContracts": 2,
-    "totalExposureEUR": 66426.67
+    "totalExposureEUR": 153219.17
   }
 }

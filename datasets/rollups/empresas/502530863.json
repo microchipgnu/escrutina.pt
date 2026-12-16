@@ -10,14 +10,14 @@
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 406,
-    "supplierCount": 99,
-    "supplierTotalEUR": 1515604.53,
-    "buyerCount": 307,
-    "buyerTotalEUR": 21944774.77
+    "totalContracts": 426,
+    "supplierCount": 101,
+    "supplierTotalEUR": 1932353.53,
+    "buyerCount": 325,
+    "buyerTotalEUR": 24279579.69
   },
   "politicians": [
     {
@@ -32,8 +32,8 @@
       ],
       "ongoing": false,
       "exposure": {
-        "contractCount": 91,
-        "totalValueEUR": 1449577.57,
+        "contractCount": 92,
+        "totalValueEUR": 1859018.57,
         "ajusteDiretoCount": 81,
         "ajusteDiretoValueEUR": 696981.24,
         "distinctBuyers": 39,
@@ -55,8 +55,8 @@
       ],
       "ongoing": false,
       "exposure": {
-        "contractCount": 91,
-        "totalValueEUR": 1449577.57,
+        "contractCount": 92,
+        "totalValueEUR": 1859018.57,
         "ajusteDiretoCount": 81,
         "ajusteDiretoValueEUR": 696981.24,
         "distinctBuyers": 39,
@@ -78,8 +78,8 @@
       ],
       "ongoing": false,
       "exposure": {
-        "contractCount": 91,
-        "totalValueEUR": 1449577.57,
+        "contractCount": 92,
+        "totalValueEUR": 1859018.57,
         "ajusteDiretoCount": 81,
         "ajusteDiretoValueEUR": 696981.24,
         "distinctBuyers": 39,
@@ -101,15 +101,15 @@
       ],
       "ongoing": true,
       "exposure": {
-        "contractCount": 91,
-        "totalValueEUR": 1449577.57,
+        "contractCount": 92,
+        "totalValueEUR": 1859018.57,
         "ajusteDiretoCount": 81,
         "ajusteDiretoValueEUR": 696981.24,
         "distinctBuyers": 39,
         "firstYear": 2012,
         "lastYear": 2026,
-        "duringLinkCount": 90,
-        "duringLinkValueEUR": 1449480.01
+        "duringLinkCount": 91,
+        "duringLinkValueEUR": 1858921.01
       }
     },
     {
@@ -124,8 +124,8 @@
       ],
       "ongoing": false,
       "exposure": {
-        "contractCount": 91,
-        "totalValueEUR": 1449577.57,
+        "contractCount": 92,
+        "totalValueEUR": 1859018.57,
         "ajusteDiretoCount": 81,
         "ajusteDiretoValueEUR": 696981.24,
         "distinctBuyers": 39,
@@ -147,8 +147,8 @@
       ],
       "ongoing": false,
       "exposure": {
-        "contractCount": 91,
-        "totalValueEUR": 1449577.57,
+        "contractCount": 92,
+        "totalValueEUR": 1859018.57,
         "ajusteDiretoCount": 81,
         "ajusteDiretoValueEUR": 696981.24,
         "distinctBuyers": 39,
@@ -320,24 +320,24 @@
       {
         "year": 2026,
         "supplier": {
-          "count": 3,
-          "valueEUR": 11249.76
+          "count": 4,
+          "valueEUR": 420690.76
         },
         "buyer": {
-          "count": 31,
-          "valueEUR": 1713515.92
+          "count": 45,
+          "valueEUR": 3966265.27
         },
         "competitorCount": 0
       }
     ],
     "byProcedureType": {
+      "Contratação excluída II": {
+        "count": 4,
+        "valueEUR": 1065661.38
+      },
       "Ajuste Direto Regime Geral": {
         "count": 81,
         "valueEUR": 696981.24
-      },
-      "Contratação excluída II": {
-        "count": 3,
-        "valueEUR": 656220.38
       },
       "Consulta Prévia": {
         "count": 6,
@@ -350,12 +350,21 @@
     },
     "supplierTop": [
       {
+        "id": 15608707,
+        "date": "2026-09-07",
+        "procedureType": "Contratação excluída II",
+        "valueEUR": 409441,
+        "otherPartyNif": "517686260",
+        "otherPartyName": "Agência para a Integração Migrações e Asilo",
+        "object": "Aquisição de Serviços de Alojamento de Requerentes de Asilo e/ou Proteção Internacional"
+      },
+      {
         "id": 10777849,
         "date": "2024-05-13",
         "procedureType": "Contratação excluída II",
         "valueEUR": 408000,
         "otherPartyNif": "517686260",
-        "otherPartyName": "Agência para a Integração, Migrações e Asilo, I. P.",
+        "otherPartyName": "Agência para a Integração Migrações e Asilo",
         "object": "acolhimento de requerentes de proteção asilo e/ou de proteção internacional”, que inclui\nnomeadamente dormida, serviços de limpeza e o forne"
       },
       {
@@ -364,7 +373,7 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 210672,
         "otherPartyNif": "517686260",
-        "otherPartyName": "Agência para a Integração, Migrações e Asilo, I. P.",
+        "otherPartyName": "Agência para a Integração Migrações e Asilo",
         "object": "Aquisição de serviços de alojamento para requerentes de asilo e/ou de proteção internacional"
       },
       {
@@ -373,7 +382,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 74990,
         "otherPartyNif": "600086321",
-        "otherPartyName": "Agência Nacional para a Gestão do Programa Erasmus+ Juventude em Ação",
+        "otherPartyName": "Agência Nacional para a Gestão do Programa Erasmus + Juventude\\/Desporto e Corpo Europeu de Solidariedade",
         "object": "Aquisição de serviços de alojamento, alimentação e cedência de salas"
       },
       {
@@ -382,7 +391,7 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 37548.38,
         "otherPartyNif": "505305500",
-        "otherPartyName": "Instituto da Segurança Social, I. P.",
+        "otherPartyName": "Instituto da Segurança Social, IP",
         "object": "Serviços de acção social com alojamento"
       },
       {
@@ -391,7 +400,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 33008,
         "otherPartyNif": "510342647",
-        "otherPartyName": "Instituto da Conservação da Natureza e das Florestas, I. P.",
+        "otherPartyName": "Instituto da Conservação da Natureza e das Florestas, IP",
         "object": "Aquisição de serviço de alojamento para 1 turma do 4º Curso de Ingresso de SBF na FSBF, , para o ano de 2025"
       },
       {
@@ -427,7 +436,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 23343.92,
         "otherPartyNif": "600086321",
-        "otherPartyName": "Agência Nacional para a Gestão do Programa Erasmus+ Juventude em Ação",
+        "otherPartyName": "Agência Nacional para a Gestão do Programa Erasmus + Juventude\\/Desporto e Corpo Europeu de Solidariedade",
         "object": "Aquisição de serviços de alojamento, alimentação e cedência de salas para a realização de atividades no âmbito do Ciclo de Avaliação e Forma"
       },
       {
@@ -454,7 +463,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 19414.1,
         "otherPartyNif": "600012662",
-        "otherPartyName": "Ministério da Defesa Nacional - Marinha",
+        "otherPartyName": "Superintendência do Material - Direção de Infraestruturas",
         "object": "3025005175/Serviço alojamento dia de Portugal 2025"
       },
       {
@@ -490,7 +499,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 17119.2,
         "otherPartyNif": "600086321",
-        "otherPartyName": "Agência Nacional para a Gestão do Programa Erasmus+ Juventude em Ação",
+        "otherPartyName": "Agência Nacional para a Gestão do Programa Erasmus + Juventude\\/Desporto e Corpo Europeu de Solidariedade",
         "object": "serviços de alojamento, alimentação e cedência de salas"
       },
       {
@@ -526,7 +535,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 13065.5,
         "otherPartyNif": "501413197",
-        "otherPartyName": "Universidade do Porto",
+        "otherPartyName": "Universidade do Porto - Escola Superior de Enfermagem (ESEP)",
         "object": "FCUP/ADRG/AS/20/2016 - Alojamento para participantes no 11º Curso Intensivo European Master in Theoretical Chemistry and Computational Model"
       },
       {
@@ -607,7 +616,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 10819.2,
         "otherPartyNif": "510342647",
-        "otherPartyName": "Instituto da Conservação da Natureza e das Florestas, I. P.",
+        "otherPartyName": "Instituto da Conservação da Natureza e das Florestas, IP",
         "object": "Aquisição de alojamento e pequeno-almoço na Lousã"
       },
       {
@@ -679,7 +688,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 8434.5,
         "otherPartyNif": "510342647",
-        "otherPartyName": "Instituto da Conservação da Natureza e das Florestas, I. P.",
+        "otherPartyName": "Instituto da Conservação da Natureza e das Florestas, IP",
         "object": "Serviços de alojamento e pequeno-almoço na Pousada Juventude da Lousã"
       },
       {
@@ -688,7 +697,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 8241.76,
         "otherPartyNif": "506812782",
-        "otherPartyName": "Serviços Sociais Câmara Municipal de Lisboa",
+        "otherPartyName": "Serviços Sociais da Câmara Municipal de Lisboa",
         "object": "Aquisição de Serviços de Estadia no âmbito do Programa de Ocupação de Tempos Livres Páscoa 2019/Campo de Férias/Pousada de Santa Cruz."
       },
       {
@@ -824,7 +833,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 6000,
         "otherPartyNif": "510089224",
-        "otherPartyName": "Instituto Português do Desporto e Juventude, I. P.",
+        "otherPartyName": "Instituto Português do Desporto e Juventude, I.P.",
         "object": "Fornecimento de alojamento e refeições nas Pousadas de Juventude."
       },
       {
@@ -842,7 +851,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 5940.2,
         "otherPartyNif": "506609553",
-        "otherPartyName": "MUNICÍPIO DE MONTEMOR-O-NOVO",
+        "otherPartyName": "Município de Montemor-o-Novo",
         "object": "Alojamento e refeições no âmbito da Colónia de férias do Centro de Animação Socioeducativo, de 25 a 28 de março de 2024"
       },
       {
@@ -851,7 +860,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 5909.4,
         "otherPartyNif": "600012662",
-        "otherPartyName": "Ministério da Defesa Nacional - Marinha",
+        "otherPartyName": "Superintendência do Material - Direção de Infraestruturas",
         "object": "3019002859/3001/Alojamento DM19"
       },
       {
@@ -905,7 +914,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 4331.2,
         "otherPartyNif": "509266614",
-        "otherPartyName": "Cooperativa António Sérgio para a Economia Social - Cooperativa de Interesse Público e Responsabilidade Limitada",
+        "otherPartyName": "Cooperativa António Sérgio para a Economia Social",
         "object": "Auisição de serviços de alojamento"
       },
       {
@@ -932,7 +941,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 3700,
         "otherPartyNif": "510089224",
-        "otherPartyName": "Instituto Português do Desporto e Juventude, I. P.",
+        "otherPartyName": "Instituto Português do Desporto e Juventude, I.P.",
         "object": "Fornecimento de alojamento e refeições nas Pousadas de Juventude"
       },
       {
@@ -941,7 +950,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 2872,
         "otherPartyNif": "503532479",
-        "otherPartyName": "Espaço t - Associação para Apoio à Integração Social e Comunitária",
+        "otherPartyName": "Espaço t - Associação para o apoio à integração social e comunitária",
         "object": "Aquisição de serviços de alojamento e refeição em Pousada de Juventude"
       },
       {
@@ -959,7 +968,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 2608,
         "otherPartyNif": "510089224",
-        "otherPartyName": "Instituto Português do Desporto e Juventude, I. P.",
+        "otherPartyName": "Instituto Português do Desporto e Juventude, I.P.",
         "object": "Fornecimento de alojamento e refeições nas pousadas de São Pedro do Sul e Areia Branca – 21 a 24 de Setembro"
       },
       {
@@ -968,7 +977,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 2500,
         "otherPartyNif": "510089224",
-        "otherPartyName": "Instituto Português do Desporto e Juventude, I. P.",
+        "otherPartyName": "Instituto Português do Desporto e Juventude, I.P.",
         "object": "Fornecimento de alojamento nas Pousadas de Juventude."
       },
       {
@@ -977,7 +986,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 2412,
         "otherPartyNif": "510089224",
-        "otherPartyName": "Instituto Português do Desporto e Juventude, I. P.",
+        "otherPartyName": "Instituto Português do Desporto e Juventude, I.P.",
         "object": "Fornecimento de Alojamento nas Pousadas de Juventude"
       },
       {
@@ -986,7 +995,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 2262.7,
         "otherPartyNif": "510342647",
-        "otherPartyName": "Instituto da Conservação da Natureza e das Florestas, I. P.",
+        "otherPartyName": "Instituto da Conservação da Natureza e das Florestas, IP",
         "object": "Aquisição de alojamento e pequeno-almoço na Lousã"
       },
       {
@@ -1022,7 +1031,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 1768.8,
         "otherPartyNif": "501390642",
-        "otherPartyName": "Casa Pia de Lisboa, I. P.",
+        "otherPartyName": "Casa Pia de Lisboa, IP",
         "object": "5001/21/0000352 Serviço de Colonia de Ferias para educandos"
       },
       {
@@ -1040,7 +1049,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 1606.66,
         "otherPartyNif": "500797080",
-        "otherPartyName": "C. E. C. D. Mira Sintra - Centro de Educação para o Cidadão Deficiente, C. R. L.",
+        "otherPartyName": "C. E. C. D. Mira Sintra - Centro de Educação para o Cidadão Deficiente, CRL",
         "object": "aquisição de serviços de Alojamento e Refeições"
       },
       {
@@ -1049,7 +1058,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 1468,
         "otherPartyNif": "510089224",
-        "otherPartyName": "Instituto Português do Desporto e Juventude, I. P.",
+        "otherPartyName": "Instituto Português do Desporto e Juventude, I.P.",
         "object": "Fornecimento de alojamento nas Pousadas de Juventude"
       },
       {
@@ -1058,7 +1067,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 1457.6,
         "otherPartyNif": "501390642",
-        "otherPartyName": "Casa Pia de Lisboa, I. P.",
+        "otherPartyName": "Casa Pia de Lisboa, IP",
         "object": "2524000427 Colonia de Férias CA JJB"
       },
       {
@@ -1067,7 +1076,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 1424,
         "otherPartyNif": "501390642",
-        "otherPartyName": "Casa Pia de Lisboa, I. P.",
+        "otherPartyName": "Casa Pia de Lisboa, IP",
         "object": "5001/21/0000355 Serviço de Colonia de Ferias para educandos"
       },
       {
@@ -1076,7 +1085,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 1217.6,
         "otherPartyNif": "501390642",
-        "otherPartyName": "Casa Pia de Lisboa, I. P.",
+        "otherPartyName": "Casa Pia de Lisboa, IP",
         "object": "5001/17/0000577 - Serviço de colónia de férias para educandos da CA JJB"
       },
       {
@@ -1085,7 +1094,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 1028,
         "otherPartyNif": "510089224",
-        "otherPartyName": "Instituto Português do Desporto e Juventude, I. P.",
+        "otherPartyName": "Instituto Português do Desporto e Juventude, I.P.",
         "object": "Fornecimento de alojamento nas Pousadas de Juventude"
       },
       {
@@ -1121,7 +1130,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 790,
         "otherPartyNif": "510089224",
-        "otherPartyName": "Instituto Português do Desporto e Juventude, I. P.",
+        "otherPartyName": "Instituto Português do Desporto e Juventude, I.P.",
         "object": "Fornecimento de alojamento nas Pousadas de Juventude"
       },
       {
@@ -1170,6 +1179,16 @@
       }
     ],
     "buyerTop": [
+      {
+        "id": 15587511,
+        "date": "2026-09-03",
+        "procedureType": "Concurso público",
+        "valueEUR": 1095214.25,
+        "discountPct": 0.2368,
+        "otherPartyNif": "500347506",
+        "otherPartyName": "Eurest (Portugal) - Sociedade Europeia de Restaurantes, Lda",
+        "object": "Fornecimento de bebidas e bens alimentares para o serviço de pequeno-almoço e provisão de bares para as Pousadas de Juventude, sob gestão di"
+      },
       {
         "id": 9190403,
         "date": "2022-04-20",
@@ -1338,6 +1357,16 @@
         "object": "Fornecimento de bebidas e bens alimentares para o serviço de pequeno-almoço e para provisão de bares nas Pousadas de Juventude, sob gestão d"
       },
       {
+        "id": 15808355,
+        "date": "2026-10-22",
+        "procedureType": "Concurso público",
+        "valueEUR": 213879.22,
+        "discountPct": 0.2194,
+        "otherPartyNif": "509001360",
+        "otherPartyName": "VIOLETÁQUA LDA",
+        "object": "Fornecimento e tratamento de roupas de cama e atoalhados em regime de aluguer nas Pousadas de Juventude de Coimbra, Évora, Guarda, Portalegr"
+      },
+      {
         "id": 15017839,
         "date": "2026-05-27",
         "procedureType": "Concurso público",
@@ -1346,6 +1375,16 @@
         "otherPartyNif": "500940231",
         "otherPartyName": "Generali seguros, S.A.",
         "object": "Aquisição de Apólices de Seguros"
+      },
+      {
+        "id": 16032765,
+        "date": "2026-12-02",
+        "procedureType": "Concurso público",
+        "valueEUR": 209544.48,
+        "discountPct": 0.0616,
+        "otherPartyNif": "502584866",
+        "otherPartyName": "Kinto Portugal, S.A.",
+        "object": "Aluguer operacional de veículos ligeiros de passageiros e veículos comerciais ligeiros com serviços associados para a Movijovem"
       },
       {
         "id": 5605289,
@@ -1384,6 +1423,16 @@
         "otherPartyNif": "504723456",
         "otherPartyName": "Galp Power, S.A.",
         "object": "Fornecimento de gás natural para as Pousadas de Juventude, ao abrigo do “Acordo Quadro para fornecimento de gás natural em regime de mercado"
+      },
+      {
+        "id": 15600050,
+        "date": "2026-08-12",
+        "procedureType": "Concurso público",
+        "valueEUR": 184615.2,
+        "discountPct": 0.2115,
+        "otherPartyNif": "504615947",
+        "otherPartyName": "MEO - Serviços de Comunicações e Multimédia SA",
+        "object": "Fornecimento de serviços de comunicações de voz (móveis e fixas), dados móveis, internet, televisão, wireless (wifi) para os Serviços Centra"
       },
       {
         "id": 6049285,
@@ -1452,6 +1501,16 @@
         "otherPartyNif": "510539971",
         "otherPartyName": "Lavenclean-Lav.,Engom.e S.Limp.Ldª",
         "object": "Prestação de Serviços de Recolha, Lavagem, Tratamento de Roupas de Cama, Atoalhados e Fardamentos nas Pousadas de Juventude de Almada, Lisbo"
+      },
+      {
+        "id": 15846416,
+        "date": "2026-10-23",
+        "procedureType": "Concurso público",
+        "valueEUR": 159307.2,
+        "discountPct": 0.5774,
+        "otherPartyNif": "502584866",
+        "otherPartyName": "KINTO PORTUGAL, S.A.",
+        "object": "Aluguer operacional de veículos ligeiros de passageiros e veículos comerciais ligeiros com serviços associados para a Movijovem"
       },
       {
         "id": 7642930,
@@ -1609,56 +1668,6 @@
         "otherPartyNif": "505495414",
         "otherPartyName": "A.S.C.-Comercio Produtos Higiene,Lda",
         "object": "Fornecimento de Papel Variado e Acessórios de Limpeza para os Serviços Centrais e Pousadas de Juventude, sob gestão directa da Movijovem"
-      },
-      {
-        "id": 5655075,
-        "date": "2019-05-02",
-        "procedureType": "Concurso público",
-        "valueEUR": 126541.15,
-        "discountPct": 0.0009,
-        "otherPartyNif": "500940231",
-        "otherPartyName": "GENERALI SEGUROS, SA",
-        "object": "Aquisição de apólice de seguros"
-      },
-      {
-        "id": 9252740,
-        "date": "2022-05-11",
-        "procedureType": "Concurso público",
-        "valueEUR": 126230.12,
-        "discountPct": 0.235,
-        "otherPartyNif": "510539971",
-        "otherPartyName": "Lavenclean-Lav.,Engom.e S.Limp.Ldª",
-        "object": "Prestação de Serviços de Recolha, Lavagem, Tratamento de Roupas de Cama, Atoalhados e Fardamentos nas Pousadas de Juventude de Almada, Lisbo"
-      },
-      {
-        "id": 10005207,
-        "date": "2023-05-09",
-        "procedureType": "Concurso público",
-        "valueEUR": 125676.36,
-        "discountPct": 0.0362,
-        "otherPartyNif": "504615947",
-        "otherPartyName": "Meo-Serviços de Comunicações e Multimédia, S.A",
-        "object": "Fornecimento de serviços de comunicações de voz (móveis e fixas), dados móveis, internet, televisão, wireless (wifi) para os Serviços Centra"
-      },
-      {
-        "id": 2038378,
-        "date": "2016-02-02",
-        "procedureType": "Concurso público",
-        "valueEUR": 125000,
-        "discountPct": 0,
-        "otherPartyNif": "500145415",
-        "otherPartyName": "RECHEIO-CASH AND CARRY, S.A.",
-        "object": "Fornecimento de géneros alimentícios para pequeno-almoço nas Pousadas de Juventude, sob gestão directa da Movijovem"
-      },
-      {
-        "id": 6436384,
-        "date": "2020-02-13",
-        "procedureType": "Concurso público",
-        "valueEUR": 124590,
-        "discountPct": 0.2881,
-        "otherPartyNif": "504115154",
-        "otherPartyName": "Newhotel Portugal, Serviços e Consultoria, S. A.",
-        "object": "Fornecimento de pacote de software para gestão de propriedades hoteleiras, canais de vendas e apoio a decisões empresariais para os Serviços"
       }
     ],
     "competitorTop": [
@@ -1668,7 +1677,7 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 55500,
         "otherPartyNif": "504635417",
-        "otherPartyName": "Empresa Municipal de Educação e Cultura de Barcelos, E. M.",
+        "otherPartyName": "Empresa Municipal de Educação e Cultura de Barcelos, EM",
         "object": "Alojamento de 25 alunos Cabo-verdianos em frequência de Cursos Profissionais na ETG - 2023/2024"
       },
       {
@@ -1686,8 +1695,8 @@
       "valueEUR": 0
     },
     "buyerNotShown": {
-      "count": 251,
-      "valueEUR": 7796620.34
+      "count": 265,
+      "valueEUR": 8814846.97
     },
     "amendments": {
       "amendedContractCount": 1,
@@ -1698,13 +1707,13 @@
       "meanDiscountPct": null
     },
     "distinctBuyers": 39,
-    "distinctSuppliers": 137,
+    "distinctSuppliers": 142,
     "topBuyers": [
       {
         "nif": "517686260",
-        "name": "Agência para a Integração, Migrações e Asilo, I. P.",
-        "count": 2,
-        "valueEUR": 618672
+        "name": "Agência para a Integração Migrações e Asilo",
+        "count": 3,
+        "valueEUR": 1028113
       },
       {
         "nif": "500122237",
@@ -1714,7 +1723,7 @@
       },
       {
         "nif": "600086321",
-        "name": "Agência Nacional para a Gestão do Programa Erasmus+ Juventude em Ação",
+        "name": "Agência Nacional para a Gestão do Programa Erasmus + Juventude\\/Desporto e Corpo Europeu de Solidariedade",
         "count": 3,
         "valueEUR": 115453.12
       },
@@ -1738,7 +1747,7 @@
       },
       {
         "nif": "510342647",
-        "name": "Instituto da Conservação da Natureza e das Florestas, I. P.",
+        "name": "Instituto da Conservação da Natureza e das Florestas, IP",
         "count": 4,
         "valueEUR": 54524.4
       },
@@ -1750,13 +1759,13 @@
       },
       {
         "nif": "505305500",
-        "name": "Instituto da Segurança Social, I. P.",
+        "name": "Instituto da Segurança Social, IP",
         "count": 1,
         "valueEUR": 37548.38
       },
       {
         "nif": "506812782",
-        "name": "Serviços Sociais Câmara Municipal de Lisboa",
+        "name": "Serviços Sociais da Câmara Municipal de Lisboa",
         "count": 4,
         "valueEUR": 32790.8
       }
@@ -1771,14 +1780,26 @@
       {
         "nif": "500271518",
         "name": "Sogenave - Sociedade Geral de Abastecimentos à Navegação e Indústria Hoteleira, SA",
-        "count": 5,
-        "valueEUR": 1687617.99
+        "count": 7,
+        "valueEUR": 1830165.39
       },
       {
         "nif": "500145415",
         "name": "Recehio - Cash & Carry, S.A.",
         "count": 13,
         "valueEUR": 1110080.28
+      },
+      {
+        "nif": "500347506",
+        "name": "Eurest (Portugal) - Sociedade Europeia de Restaurantes, Lda",
+        "count": 1,
+        "valueEUR": 1095214.25
+      },
+      {
+        "nif": "502584866",
+        "name": "KINTO PORTUGAL, S.A.",
+        "count": 5,
+        "valueEUR": 873091.4
       },
       {
         "nif": "508199220",
@@ -1809,18 +1830,6 @@
         "name": "ARMÉNIO SALGADO COSTA - COMÉRCIO DE PRODUTOS DE HIGIENE LDA",
         "count": 9,
         "valueEUR": 712631.57
-      },
-      {
-        "nif": "500126623",
-        "name": "Gertal - Companhia Geral de Restaurantes e Alimentação, S.A.",
-        "count": 2,
-        "valueEUR": 648628.06
-      },
-      {
-        "nif": "504215965",
-        "name": "Socigeste, Lda",
-        "count": 2,
-        "valueEUR": 648628.06
       }
     ]
   }

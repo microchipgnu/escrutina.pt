@@ -7,14 +7,14 @@
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 13,
+    "totalContracts": 15,
     "supplierCount": 0,
     "supplierTotalEUR": 0,
-    "buyerCount": 13,
-    "buyerTotalEUR": 456821.1
+    "buyerCount": 15,
+    "buyerTotalEUR": 491671.1
   },
   "politicians": [
     {
@@ -80,6 +80,18 @@
           "valueEUR": 121307.85
         },
         "competitorCount": 0
+      },
+      {
+        "year": 2026,
+        "supplier": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "buyer": {
+          "count": 2,
+          "valueEUR": 34850
+        },
+        "competitorCount": 0
       }
     ],
     "byProcedureType": {},
@@ -131,6 +143,15 @@
         "object": "Aquisição de uma viatura 100% elétrica da tipologia 2 – Veículo Elétrico Ligeiro de Passageiros com Transformação, no âmbito da Candidatura "
       },
       {
+        "id": 15909511,
+        "date": "2026-11-06",
+        "procedureType": "Consulta Prévia",
+        "valueEUR": 23350,
+        "otherPartyNif": "502077883",
+        "otherPartyName": ".PROCALE, Gabinete de Estudos e Projetos de Engenharia, Lda",
+        "object": "Elaboração do projeto de execução para ampliação do Lar Monte da Razão - Estremoz"
+      },
+      {
         "id": 6446639,
         "date": "2020-02-04",
         "procedureType": "Ajuste Direto Regime Geral",
@@ -138,6 +159,15 @@
         "otherPartyNif": "502604751",
         "otherPartyName": "NOS - Comunicações, S.A.",
         "object": "Serviço de telecomunicações pelo período de 3 anos"
+      },
+      {
+        "id": 15914914,
+        "date": "2026-11-09",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 11500,
+        "otherPartyNif": "514927410",
+        "otherPartyName": "Medidas Pioneiras, Unipessoal, Lda",
+        "object": "Aquisição de serviços de solução integrada de cópia e impressão"
       },
       {
         "id": 10169335,
@@ -194,7 +224,7 @@
       "meanDiscountPct": null
     },
     "distinctBuyers": 0,
-    "distinctSuppliers": 8,
+    "distinctSuppliers": 10,
     "topBuyers": [],
     "topSuppliers": [
       {
@@ -216,10 +246,22 @@
         "valueEUR": 50000
       },
       {
+        "nif": "502077883",
+        "name": ".PROCALE, Gabinete de Estudos e Projetos de Engenharia, Lda",
+        "count": 1,
+        "valueEUR": 23350
+      },
+      {
         "nif": "502604751",
         "name": "NOS - Comunicações, S.A.",
         "count": 1,
         "valueEUR": 15246.36
+      },
+      {
+        "nif": "514927410",
+        "name": "Medidas Pioneiras, Unipessoal, Lda",
+        "count": 1,
+        "valueEUR": 11500
       },
       {
         "nif": "501725717",

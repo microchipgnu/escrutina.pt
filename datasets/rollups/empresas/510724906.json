@@ -7,12 +7,12 @@
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 12,
-    "supplierCount": 12,
-    "supplierTotalEUR": 692025.61,
+    "totalContracts": 14,
+    "supplierCount": 14,
+    "supplierTotalEUR": 732765.61,
     "buyerCount": 0,
     "buyerTotalEUR": 0
   },
@@ -29,13 +29,13 @@
       ],
       "ongoing": false,
       "exposure": {
-        "contractCount": 12,
-        "totalValueEUR": 692025.61,
-        "ajusteDiretoCount": 2,
-        "ajusteDiretoValueEUR": 26498,
-        "distinctBuyers": 10,
+        "contractCount": 14,
+        "totalValueEUR": 732765.61,
+        "ajusteDiretoCount": 3,
+        "ajusteDiretoValueEUR": 42978,
+        "distinctBuyers": 11,
         "firstYear": 2014,
-        "lastYear": 2024,
+        "lastYear": 2026,
         "duringLinkCount": 0,
         "duringLinkValueEUR": 0
       }
@@ -90,6 +90,18 @@
           "valueEUR": 0
         },
         "competitorCount": 0
+      },
+      {
+        "year": 2026,
+        "supplier": {
+          "count": 2,
+          "valueEUR": 40740
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
       }
     ],
     "byProcedureType": {
@@ -102,8 +114,12 @@
         "valueEUR": 101850
       },
       "Ajuste Direto Regime Geral": {
-        "count": 2,
-        "valueEUR": 26498
+        "count": 3,
+        "valueEUR": 42978
+      },
+      "Contratação excluída II": {
+        "count": 1,
+        "valueEUR": 24260
       }
     },
     "supplierTop": [
@@ -168,7 +184,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 61128.24,
         "otherPartyNif": "504449834",
-        "otherPartyName": "Associação de Desenvolvimento de Nogueira da Regedoura",
+        "otherPartyName": "ASSOCIAÇÃO DE DESENVOLVIMENTO DE NOGUEIRA DA REGEDOURA",
         "object": "Aquisição de serviços de planeamento, organização, execução, avaliação e certificação dos cursos de formação profissional no âmbito na candi"
       },
       {
@@ -199,6 +215,15 @@
         "object": "Aquisição de serviços de certificação do Destino e Marca Alcoutim"
       },
       {
+        "id": 15798237,
+        "date": "2026-10-14",
+        "procedureType": "Contratação excluída II",
+        "valueEUR": 24260,
+        "otherPartyNif": "508779472",
+        "otherPartyName": "Comunidade Intermunicipal do Cávado",
+        "object": "Aquisição de serviços de apoio à execução da operação “Mais Igualdade – Formação de públicos estratégicos na área da igualdade”, cofinanciad"
+      },
+      {
         "id": 7693001,
         "date": "2021-05-11",
         "procedureType": "Ajuste Direto Regime Geral",
@@ -206,6 +231,15 @@
         "otherPartyNif": "506676170",
         "otherPartyName": "Município de Seia",
         "object": "Apoio Técnico às Atividades de Elaboração do Diagnóstico e Elaboração do Plano Municipal de Seia para a Igualdade"
+      },
+      {
+        "id": 15513503,
+        "date": "2026-08-10",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 16480,
+        "otherPartyNif": "513025766",
+        "otherPartyName": "Comunidade Intermunicipal das Beiras e Serra da Estrela",
+        "object": "Aquisição de serviços de formação, para execução das ações aprovadas no âmbito da operação RBSE Igual – Formação Estratégica para a Igualdad"
       },
       {
         "id": 1424793,
@@ -235,7 +269,7 @@
       "withAnuncioCount": 0,
       "meanDiscountPct": null
     },
-    "distinctBuyers": 10,
+    "distinctBuyers": 11,
     "distinctSuppliers": 0,
     "topBuyers": [
       {
@@ -253,8 +287,8 @@
       {
         "nif": "508779472",
         "name": "Comunidade Intermunicipal do Cávado",
-        "count": 1,
-        "valueEUR": 101850
+        "count": 2,
+        "valueEUR": 126110
       },
       {
         "nif": "508237270",
@@ -264,7 +298,7 @@
       },
       {
         "nif": "504449834",
-        "name": "Associação de Desenvolvimento de Nogueira da Regedoura",
+        "name": "ASSOCIAÇÃO DE DESENVOLVIMENTO DE NOGUEIRA DA REGEDOURA",
         "count": 1,
         "valueEUR": 61128.24
       },
@@ -293,10 +327,10 @@
         "valueEUR": 17150
       },
       {
-        "nif": "506807720",
-        "name": "APCV - Associação de Paralisia Cerebral de Viseu",
+        "nif": "513025766",
+        "name": "Comunidade Intermunicipal das Beiras e Serra da Estrela",
         "count": 1,
-        "valueEUR": 9348
+        "valueEUR": 16480
       }
     ],
     "topSuppliers": []

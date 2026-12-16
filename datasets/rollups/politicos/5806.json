@@ -10,6 +10,15 @@
       "board": "Governo da República",
       "startDate": "2025-06-06T20:28:00.000Z",
       "endDate": null,
+      "natureTypeLabel": "Substituição",
+      "year": 2026
+    },
+    {
+      "role": "Secretário de Estado da Presidência do Conselho de Ministros",
+      "entity": "XXV Governo Constitucional",
+      "board": "Governo da República",
+      "startDate": "2025-06-06T20:28:00.000Z",
+      "endDate": null,
       "natureTypeLabel": "Replace",
       "year": 2026
     },
@@ -68,14 +77,14 @@
       "year": 2024
     }
   ],
-  "declarationCount": 7,
-  "mostRecentDeclarationId": 14032,
+  "declarationCount": 9,
+  "mostRecentDeclarationId": 14759,
   "parliamentary": null,
   "companies": [
     {
       "nif": "504344285",
       "displayName": "Sérvulo e Associados",
-      "canonicalName": "Sérvulo & Associados - Sociedade de Advogados, RL",
+      "canonicalName": "SÉRVULO & ASSOCIADOS – SOCIEDADE DE ADVOGADOS, SP, S.A.",
       "links": [
         {
           "kind": "other_activity",
@@ -98,11 +107,11 @@
       ],
       "tier": "C",
       "exposure": {
-        "contractCount": 590,
-        "totalValueEUR": 26535088,
-        "ajusteDiretoCount": 520,
-        "ajusteDiretoValueEUR": 22077224.9,
-        "distinctBuyers": 184,
+        "contractCount": 619,
+        "totalValueEUR": 28726354.23,
+        "ajusteDiretoCount": 542,
+        "ajusteDiretoValueEUR": 23937564.9,
+        "distinctBuyers": 194,
         "firstYear": 2012,
         "lastYear": 2026,
         "duringLinkCount": 24,
@@ -180,8 +189,8 @@
           ],
           [
             2026,
-            36,
-            1911502.08
+            65,
+            4102768.31
           ]
         ]
       }
@@ -191,6 +200,42 @@
       "displayName": "Universidade Católica Portuguesa",
       "canonicalName": "Universidade Católica Portuguesa",
       "links": [
+        {
+          "kind": "activity",
+          "declarationId": 14759,
+          "ongoing": false,
+          "declaredRole": "Professor",
+          "declaredStartDate": "2004-09-14T23:00:00Z",
+          "declaredEndDate": "2025-06-05T22:14:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "activity",
+          "declarationId": 14759,
+          "ongoing": false,
+          "declaredRole": "Diretor Executivo do Centro de Pareceres",
+          "declaredStartDate": "2016-05-31T23:00:00Z",
+          "declaredEndDate": "2024-04-01T23:00:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "activity",
+          "declarationId": 14541,
+          "ongoing": false,
+          "declaredRole": "Professor",
+          "declaredStartDate": "2004-09-14T23:00:00Z",
+          "declaredEndDate": "2025-06-05T22:14:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "activity",
+          "declarationId": 14541,
+          "ongoing": false,
+          "declaredRole": "Diretor Executivo do Centro de Pareceres",
+          "declaredStartDate": "2016-05-31T23:00:00Z",
+          "declaredEndDate": "2024-04-01T23:00:00Z",
+          "declarationYear": 2026
+        },
         {
           "kind": "activity",
           "declarationId": 14032,
@@ -246,15 +291,15 @@
       ],
       "tier": "B",
       "exposure": {
-        "contractCount": 351,
-        "totalValueEUR": 12523095.93,
-        "ajusteDiretoCount": 271,
-        "ajusteDiretoValueEUR": 7451774.15,
-        "distinctBuyers": 159,
+        "contractCount": 364,
+        "totalValueEUR": 12735136.98,
+        "ajusteDiretoCount": 278,
+        "ajusteDiretoValueEUR": 7526445.49,
+        "distinctBuyers": 164,
         "firstYear": 2012,
         "lastYear": 2026,
-        "duringLinkCount": 343,
-        "duringLinkValueEUR": 12458167.27,
+        "duringLinkCount": 356,
+        "duringLinkValueEUR": 12670208.32,
         "byYear": [
           [
             2012,
@@ -324,12 +369,12 @@
           [
             2025,
             35,
-            879527.67
+            882239.05
           ],
           [
             2026,
-            16,
-            433966.12
+            29,
+            643295.79
           ]
         ]
       }
@@ -338,6 +383,14 @@
       "nif": "503693189",
       "displayName": "Dario Macieirinha & Filhos Lda.",
       "links": [
+        {
+          "kind": "shareholding",
+          "declarationId": 14541,
+          "ongoing": true,
+          "declaredSharePercent": 0.2,
+          "declaredSocialValueEUR": 149639,
+          "declarationYear": 2026
+        },
         {
           "kind": "shareholding",
           "declarationId": 726,
@@ -355,6 +408,22 @@
       "displayName": "Centro de Arbitragem Administrativa",
       "canonicalName": "CAAD - Centro de Arbitragem Administrativa",
       "links": [
+        {
+          "kind": "activity",
+          "declarationId": 14759,
+          "ongoing": true,
+          "declaredRole": "Árbitro",
+          "declaredStartDate": "2010-01-01T00:00:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "activity",
+          "declarationId": 14541,
+          "ongoing": true,
+          "declaredRole": "Árbitro",
+          "declaredStartDate": "2010-01-01T00:00:00Z",
+          "declarationYear": 2026
+        },
         {
           "kind": "activity",
           "declarationId": 14032,
@@ -380,6 +449,6 @@
   "totals": {
     "linkedCompanies": 4,
     "companiesWithContracts": 2,
-    "totalExposureEUR": 39058183.93
+    "totalExposureEUR": 41461491.21
   }
 }

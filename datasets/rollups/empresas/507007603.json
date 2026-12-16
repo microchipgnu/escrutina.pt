@@ -7,14 +7,14 @@
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 5,
+    "totalContracts": 6,
     "supplierCount": 0,
     "supplierTotalEUR": 0,
-    "buyerCount": 5,
-    "buyerTotalEUR": 43912
+    "buyerCount": 6,
+    "buyerTotalEUR": 55018
   },
   "politicians": [
     {
@@ -56,6 +56,18 @@
           "valueEUR": 24912
         },
         "competitorCount": 0
+      },
+      {
+        "year": 2026,
+        "supplier": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "buyer": {
+          "count": 1,
+          "valueEUR": 11106
+        },
+        "competitorCount": 0
       }
     ],
     "byProcedureType": {},
@@ -69,6 +81,15 @@
         "otherPartyNif": "504936727",
         "otherPartyName": "F.I.H. - Auto Mecânica, Lda",
         "object": "Necessidade de aquisição de viatura ligeira usada de mercadorias, por falta de recursos próprios para prossecução das competências legalment"
+      },
+      {
+        "id": 15995212,
+        "date": "2026-11-23",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 11106,
+        "otherPartyNif": "507273940",
+        "otherPartyName": "Silvestre & Neto Construções, Lda.",
+        "object": "Construção de valetas no Caminho dos Bairros"
       },
       {
         "id": 11632622,
@@ -135,6 +156,12 @@
         "valueEUR": 19000
       },
       {
+        "nif": "507273940",
+        "name": "Silvestre & Neto Construções, Lda.",
+        "count": 2,
+        "valueEUR": 14856
+      },
+      {
         "nif": "503471690",
         "name": "XIRA-ALUMINIOS E FERRO, LDA",
         "count": 1,
@@ -151,12 +178,6 @@
         "name": "Nucecal - Aplicação e Comércio de Pavimentos Lda",
         "count": 1,
         "valueEUR": 4900
-      },
-      {
-        "nif": "507273940",
-        "name": "Silvestre & Neto Construções, Lda.",
-        "count": 1,
-        "valueEUR": 3750
       }
     ]
   }

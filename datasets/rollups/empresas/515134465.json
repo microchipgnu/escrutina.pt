@@ -7,14 +7,14 @@
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 88,
-    "supplierCount": 25,
-    "supplierTotalEUR": 378666.33,
-    "buyerCount": 63,
-    "buyerTotalEUR": 2339695.12
+    "totalContracts": 90,
+    "supplierCount": 26,
+    "supplierTotalEUR": 380472.51,
+    "buyerCount": 64,
+    "buyerTotalEUR": 2354495.12
   },
   "politicians": [
     {
@@ -30,15 +30,15 @@
       ],
       "ongoing": false,
       "exposure": {
-        "contractCount": 25,
-        "totalValueEUR": 378666.33,
+        "contractCount": 26,
+        "totalValueEUR": 380472.51,
         "ajusteDiretoCount": 8,
         "ajusteDiretoValueEUR": 83121.72,
-        "distinctBuyers": 12,
+        "distinctBuyers": 13,
         "firstYear": 2020,
         "lastYear": 2026,
-        "duringLinkCount": 9,
-        "duringLinkValueEUR": 114671.57
+        "duringLinkCount": 10,
+        "duringLinkValueEUR": 116477.75
       }
     }
   ],
@@ -75,8 +75,8 @@
           "valueEUR": 0
         },
         "buyer": {
-          "count": 6,
-          "valueEUR": 146260.8
+          "count": 5,
+          "valueEUR": 124971.6
         },
         "competitorCount": 0
       },
@@ -119,20 +119,20 @@
       {
         "year": 2026,
         "supplier": {
-          "count": 6,
-          "valueEUR": 75969.26
+          "count": 7,
+          "valueEUR": 77775.44
         },
         "buyer": {
-          "count": 8,
-          "valueEUR": 80832.01
+          "count": 9,
+          "valueEUR": 95632.01
         },
-        "competitorCount": 2
+        "competitorCount": 8
       }
     ],
     "byProcedureType": {
       "Concurso público": {
-        "count": 10,
-        "valueEUR": 205262.86
+        "count": 11,
+        "valueEUR": 207069.04
       },
       "Ajuste Direto Regime Geral": {
         "count": 8,
@@ -209,7 +209,7 @@
         "date": "2026-01-20",
         "procedureType": "Consulta Prévia",
         "valueEUR": 15350.54,
-        "valueAmendedEUR": 17350.54,
+        "valueAmendedEUR": 21350.54,
         "otherPartyNif": "506829197",
         "otherPartyName": "Município de Vila Nova de Foz Côa",
         "object": "Programa Controlo Qualidade da Água 2026 | PCQA 2026 | Plano Controlo Operacional 2026 | PCO 2026"
@@ -269,7 +269,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 8423.76,
         "otherPartyNif": "507068076",
-        "otherPartyName": "EAMB - Esposende Ambiente, E. M.",
+        "otherPartyName": "EAmb - Esposende Ambiente, EM",
         "object": "Controlo analítico da qualidade da água para consumo humano - Ano 2025"
       },
       {
@@ -278,7 +278,7 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 7824.81,
         "otherPartyNif": "600013758",
-        "otherPartyName": "Instituto Politécnico de Bragança",
+        "otherPartyName": "Universidade Politécnica de Bragança",
         "object": "Serviços de Sequenciação/Análise de Genomas (WGS)"
       },
       {
@@ -287,7 +287,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 7433.96,
         "otherPartyNif": "515684473",
-        "otherPartyName": "Águas do Interior - Norte, E. I. M., S. A.",
+        "otherPartyName": "Águas do Interior – Norte, E.I.M., S.A.",
         "object": "Prestação de serviços de recolha de amostras dos SAA e das águas naturais da Águas do Interior-Norte, E.I. M., S.A."
       },
       {
@@ -323,7 +323,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 5081,
         "otherPartyNif": "515684473",
-        "otherPartyName": "Águas do Interior - Norte, E. I. M., S. A.",
+        "otherPartyName": "Águas do Interior – Norte, E.I.M., S.A.",
         "object": "Prestação de Serviços de Recolha e Análises da Qualidade de Amostras dos SAR da Águas do Interior- Norte- E.I.M., S.A."
       },
       {
@@ -375,6 +375,16 @@
         "otherPartyNif": "506881784",
         "otherPartyName": "Município de Mirandela",
         "object": "Aquisição de serviços de recolha, execução e fornecimento de análises de controlo da qualidade da água dos sistemas de abastecimento público"
+      },
+      {
+        "id": 15524787,
+        "date": "2026-08-20",
+        "procedureType": "Concurso público",
+        "valueEUR": 1806.18,
+        "discountPct": 0.9835,
+        "otherPartyNif": "506149811",
+        "otherPartyName": "Município de Montalegre",
+        "object": "Aquisição de serviços de assessoria técnica especializada no controlo analítico de água"
       },
       {
         "id": 14630652,
@@ -647,15 +657,6 @@
         "object": "Lote 2 - Sistema de deteção RT-PCR (PCR Real Time)"
       },
       {
-        "id": 9596506,
-        "date": "2022-11-24",
-        "procedureType": "Consulta Prévia",
-        "valueEUR": 21289.2,
-        "otherPartyNif": "515909416",
-        "otherPartyName": "White Pixel - Consultoria Informática, Unipessoal, Lda",
-        "object": "Aquisição de Serviços para o reposicionamento digital do turismo do território e dinamização em rede"
-      },
-      {
         "id": 11325679,
         "date": "2025-04-02",
         "procedureType": "Consulta Prévia",
@@ -717,6 +718,13 @@
         "otherPartyNif": "515678171",
         "otherPartyName": "Silver Morning - Creative Agency Unipessoal Lda",
         "object": "Aquisição de serviços para o desenvolvimento de campanhas de comunicação das atividades do projeto “Alto Tâmega – Turismo 4.0”"
+      },
+      {
+        "id": 16038989,
+        "date": "2026-11-27",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 14800,
+        "object": "Aquisição e Instalação de Equipamentos para Monitorização e Controlo da Qualidade da Água em Reservatórios"
       },
       {
         "id": 6813378,
@@ -869,6 +877,26 @@
         "object": "Concurso Público n.º 16/UCP/2023 - Prestação de serviços para a Recolha e Análise da água de consumo humano, da água termal das Termas de Ch"
       },
       {
+        "id": 15524439,
+        "date": "2026-07-30",
+        "procedureType": "Concurso público",
+        "valueEUR": 68399.93,
+        "discountPct": 0.3747,
+        "otherPartyNif": "506149811",
+        "otherPartyName": "Município de Montalegre",
+        "object": "Aquisição de serviços de assessoria técnica especializada no controlo analítico de água"
+      },
+      {
+        "id": 15800517,
+        "date": "2026-10-14",
+        "procedureType": "Concurso público",
+        "valueEUR": 65000,
+        "discountPct": 0,
+        "otherPartyNif": "501394192",
+        "otherPartyName": "LIPOR - Associação de Municípios para a Gestão Sustentável de Resíduos do Grande Porto",
+        "object": "Prestação de Serviços de Colheita, Transporte e Análise de Água no Âmbito do Plano de Prevenção e Controlo da Legionella"
+      },
+      {
         "id": 12214492,
         "date": "2025-10-15",
         "procedureType": "Consulta Prévia",
@@ -926,12 +954,21 @@
         "object": "Controlo da Qualidade da Água no Concelho de Vila Pouca de Aguiar: Redes de Abastecimento de Água para Consumo Humano; Efluentes de ETAR e S"
       },
       {
+        "id": 15599902,
+        "date": "2026-08-20",
+        "procedureType": "Consulta Prévia",
+        "valueEUR": 18104,
+        "otherPartyNif": "504706322",
+        "otherPartyName": "Entidade Reguladora dos Serviços de Águas e Resíduos",
+        "object": "Aquisição de serviços de laboratório de análises de água, por forma a implementar um plano \nde monitorização da qualidade da água abastecida"
+      },
+      {
         "id": 10726568,
         "date": "2024-04-15",
         "procedureType": "Consulta Prévia",
         "valueEUR": 15921.5,
         "otherPartyNif": "506817997",
-        "otherPartyName": "Termalistur - Termas de S. Pedro do Sul, E. M., S. A.",
+        "otherPartyName": "Termalistur - Termas de S. Pedro do Sul, EM, SA",
         "object": "Serviços de Controlo Analítico de Águas Minerais Naturais Sulfúreas e Águas de Piscinas"
       },
       {
@@ -984,6 +1021,26 @@
         "object": "AQUISIÇÃO DE SERVIÇOS DE RECOLHA, EXECUÇÃO E FORNECIMENTO DE ANÁLISES DE CONTROLO DA QUALIDADE DA ÁGUA DOS SISTEMAS PÚBLICOS DE ABASTECIMENT"
       },
       {
+        "id": 15524727,
+        "date": "2026-07-30",
+        "procedureType": "Concurso público",
+        "valueEUR": 6263.12,
+        "discountPct": 0.9427,
+        "otherPartyNif": "506149811",
+        "otherPartyName": "Município de Montalegre",
+        "object": "Aquisição de serviços de assessoria técnica especializada no controlo analítico de água"
+      },
+      {
+        "id": 15524508,
+        "date": "2026-07-30",
+        "procedureType": "Concurso público",
+        "valueEUR": 4584.96,
+        "discountPct": 0.9581,
+        "otherPartyNif": "506149811",
+        "otherPartyName": "Município de Montalegre",
+        "object": "Aquisição de serviços de assessoria técnica especializada no controlo analítico de água"
+      },
+      {
         "id": 14481579,
         "date": "2026-03-25",
         "procedureType": "Consulta Prévia",
@@ -1011,6 +1068,16 @@
         "otherPartyNif": "501102752",
         "otherPartyName": "Município de Amarante",
         "object": "Aquisição de serviços de análises de água"
+      },
+      {
+        "id": 15524664,
+        "date": "2026-07-30",
+        "procedureType": "Concurso público",
+        "valueEUR": 709.84,
+        "discountPct": 0.9935,
+        "otherPartyNif": "506149811",
+        "otherPartyName": "Município de Montalegre",
+        "object": "Aquisição de serviços de assessoria técnica especializada no controlo analítico de água"
       }
     ],
     "supplierNotShown": {
@@ -1023,11 +1090,11 @@
     },
     "amendments": {
       "amendedContractCount": 2,
-      "amendmentDeltaEUR": 8132.65
+      "amendmentDeltaEUR": 12132.65
     },
     "discounts": {
-      "withAnuncioCount": 10,
-      "meanDiscountPct": 0.8848,
+      "withAnuncioCount": 11,
+      "meanDiscountPct": 0.8938,
       "histogram": [
         0,
         0,
@@ -1035,10 +1102,10 @@
         0,
         0,
         1,
-        9
+        10
       ]
     },
-    "distinctBuyers": 12,
+    "distinctBuyers": 13,
     "distinctSuppliers": 43,
     "topBuyers": [
       {
@@ -1067,7 +1134,7 @@
       },
       {
         "nif": "507068076",
-        "name": "EAMB - Esposende Ambiente, E. M.",
+        "name": "EAmb - Esposende Ambiente, EM",
         "count": 2,
         "valueEUR": 18774.6
       },
@@ -1091,7 +1158,7 @@
       },
       {
         "nif": "515684473",
-        "name": "Águas do Interior - Norte, E. I. M., S. A.",
+        "name": "Águas do Interior – Norte, E.I.M., S.A.",
         "count": 2,
         "valueEUR": 12514.96
       },
@@ -1140,12 +1207,6 @@
         "valueEUR": 143000
       },
       {
-        "nif": "515909416",
-        "name": "White Pixel - Consultoria Informática, Unipessoal, Lda",
-        "count": 3,
-        "valueEUR": 91710.8
-      },
-      {
         "nif": "500948208",
         "name": "I.L.C.- INSTRUMENTOS DE LABORATÓRIO E CIENTÍFICOS, LDA.",
         "count": 1,
@@ -1162,6 +1223,12 @@
         "name": "F.S. Móvel - Mobiliário e Equipamento Industrial, Lda.",
         "count": 1,
         "valueEUR": 73080
+      },
+      {
+        "nif": "515909416",
+        "name": "White Pixel - Consultoria Informática, Unipessoal, Lda",
+        "count": 2,
+        "valueEUR": 70421.6
       }
     ]
   }

@@ -19,9 +19,64 @@
   "parliamentary": null,
   "companies": [
     {
+      "nif": "600084965",
+      "displayName": "Direção-Geral do Território",
+      "canonicalName": "Direção-Geral do Território",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 7595,
+          "ongoing": false,
+          "declaredRole": "Subdiretor-Geral",
+          "declaredStartDate": "2014-11-21T00:00:00Z",
+          "declaredEndDate": "2025-02-19T00:00:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "C",
+      "exposure": {
+        "contractCount": 12,
+        "totalValueEUR": 1632494.61,
+        "ajusteDiretoCount": 11,
+        "ajusteDiretoValueEUR": 137676.53,
+        "distinctBuyers": 10,
+        "firstYear": 2013,
+        "lastYear": 2025,
+        "duringLinkCount": 7,
+        "duringLinkValueEUR": 100407.25,
+        "byYear": [
+          [
+            2013,
+            3,
+            25329.28
+          ],
+          [
+            2014,
+            3,
+            63798.85
+          ],
+          [
+            2015,
+            1,
+            13375
+          ],
+          [
+            2017,
+            4,
+            35173.4
+          ],
+          [
+            2025,
+            1,
+            1494818.08
+          ]
+        ]
+      }
+    },
+    {
       "nif": "506512495",
       "displayName": "INSTITUTO DE CIÊNCIAS JURÍDICO POLITICAS DA FACULDADE DE LIS",
-      "canonicalName": "Instituto de Ciências Jurídico-Políticas FDUL",
+      "canonicalName": "Instituto de Ciências Juridico-Políticas",
       "links": [
         {
           "kind": "other_activity",
@@ -35,11 +90,11 @@
       ],
       "tier": "C",
       "exposure": {
-        "contractCount": 43,
-        "totalValueEUR": 1348875.04,
-        "ajusteDiretoCount": 33,
-        "ajusteDiretoValueEUR": 475166.04,
-        "distinctBuyers": 27,
+        "contractCount": 48,
+        "totalValueEUR": 1429025.04,
+        "ajusteDiretoCount": 35,
+        "ajusteDiretoValueEUR": 521416.04,
+        "distinctBuyers": 30,
         "firstYear": 2013,
         "lastYear": 2026,
         "duringLinkCount": 0,
@@ -107,58 +162,8 @@
           ],
           [
             2026,
-            5,
-            559662
-          ]
-        ]
-      }
-    },
-    {
-      "nif": "600084965",
-      "displayName": "Direção-Geral do Território",
-      "canonicalName": "Direção-Geral do Território",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 7595,
-          "ongoing": false,
-          "declaredRole": "Subdiretor-Geral",
-          "declaredStartDate": "2014-11-21T00:00:00Z",
-          "declaredEndDate": "2025-02-19T00:00:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "C",
-      "exposure": {
-        "contractCount": 11,
-        "totalValueEUR": 137676.53,
-        "ajusteDiretoCount": 11,
-        "ajusteDiretoValueEUR": 137676.53,
-        "distinctBuyers": 9,
-        "firstYear": 2013,
-        "lastYear": 2017,
-        "duringLinkCount": 7,
-        "duringLinkValueEUR": 100407.25,
-        "byYear": [
-          [
-            2013,
-            3,
-            25329.28
-          ],
-          [
-            2014,
-            3,
-            63798.85
-          ],
-          [
-            2015,
-            1,
-            13375
-          ],
-          [
-            2017,
-            4,
-            35173.4
+            10,
+            639812
           ]
         ]
       }
@@ -168,6 +173,6 @@
   "totals": {
     "linkedCompanies": 2,
     "companiesWithContracts": 2,
-    "totalExposureEUR": 1486551.57
+    "totalExposureEUR": 3061519.65
   }
 }

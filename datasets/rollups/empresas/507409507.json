@@ -7,14 +7,14 @@
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 3,
+    "totalContracts": 6,
     "supplierCount": 0,
     "supplierTotalEUR": 0,
-    "buyerCount": 3,
-    "buyerTotalEUR": 86705
+    "buyerCount": 6,
+    "buyerTotalEUR": 131033.38
   },
   "politicians": [
     {
@@ -52,8 +52,8 @@
           "valueEUR": 0
         },
         "buyer": {
-          "count": 1,
-          "valueEUR": 11500
+          "count": 4,
+          "valueEUR": 55828.38
         },
         "competitorCount": 0
       }
@@ -71,6 +71,24 @@
         "object": "Aquisição de serviços para adaptação/renovação de sala na Casa Museu João do Santos para espaço museológico incluindo produção de conteúdos"
       },
       {
+        "id": 15642302,
+        "date": "2026-09-16",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 19950,
+        "otherPartyNif": "509767028",
+        "otherPartyName": "Pé na Paisagem - Unipessoal Lda.",
+        "object": "AQUISIÇÃO DE SERVIÇOS PARA PRODUÇÃO DE FILME PROMOCIONAL DE DESTINO O CORAÇÃO DO XISTO"
+      },
+      {
+        "id": 15642350,
+        "date": "2026-09-16",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 17000,
+        "otherPartyNif": "516236920",
+        "otherPartyName": "Associação Rostos da Aldeia",
+        "object": "AQUISIÇÃO DE SERVIÇOS PARA CONTEÚDOS AUDIOVISUAIS"
+      },
+      {
         "id": 15118073,
         "date": "2026-05-23",
         "procedureType": "Ajuste Direto Regime Geral",
@@ -78,6 +96,15 @@
         "otherPartyNif": "516092880",
         "otherPartyName": "UZERX - Consultoria Formação e Produção, Lda",
         "object": "AQUISIÇÃO DE SERVIÇOS PARA DESENVOLVIMENTO DE APLICAÇÃO DE CHATBOT TALK2ME"
+      },
+      {
+        "id": 15639216,
+        "date": "2026-09-16",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 7378.38,
+        "otherPartyNif": "516334794",
+        "otherPartyName": "DIRETRIZ NARRATIVA, Unipessoal, Lda",
+        "object": "AQUISIÇÃO DE SERVIÇOS PARA PRODUÇÃO DE FILME PROMOCIONAL DE DESTINO"
       }
     ],
     "competitorTop": [],
@@ -98,7 +125,7 @@
       "meanDiscountPct": null
     },
     "distinctBuyers": 0,
-    "distinctSuppliers": 2,
+    "distinctSuppliers": 5,
     "topBuyers": [],
     "topSuppliers": [
       {
@@ -108,10 +135,28 @@
         "valueEUR": 33450
       },
       {
+        "nif": "509767028",
+        "name": "Pé na Paisagem - Unipessoal Lda.",
+        "count": 1,
+        "valueEUR": 19950
+      },
+      {
+        "nif": "516236920",
+        "name": "Associação Rostos da Aldeia",
+        "count": 1,
+        "valueEUR": 17000
+      },
+      {
         "nif": "516092880",
         "name": "UZERX - Consultoria Formação e Produção, Lda",
         "count": 1,
         "valueEUR": 11500
+      },
+      {
+        "nif": "516334794",
+        "name": "DIRETRIZ NARRATIVA, Unipessoal, Lda",
+        "count": 1,
+        "valueEUR": 7378.38
       }
     ]
   }

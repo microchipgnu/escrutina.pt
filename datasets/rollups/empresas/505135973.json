@@ -7,12 +7,12 @@
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 4,
-    "supplierCount": 4,
-    "supplierTotalEUR": 90388.02,
+    "totalContracts": 5,
+    "supplierCount": 5,
+    "supplierTotalEUR": 109261.02,
     "buyerCount": 0,
     "buyerTotalEUR": 0
   },
@@ -29,13 +29,13 @@
       ],
       "ongoing": false,
       "exposure": {
-        "contractCount": 2,
-        "totalValueEUR": 89938,
-        "ajusteDiretoCount": 2,
-        "ajusteDiretoValueEUR": 89938,
-        "distinctBuyers": 1,
+        "contractCount": 3,
+        "totalValueEUR": 108811,
+        "ajusteDiretoCount": 3,
+        "ajusteDiretoValueEUR": 108811,
+        "distinctBuyers": 2,
         "firstYear": 2013,
-        "lastYear": 2022,
+        "lastYear": 2026,
         "duringLinkCount": 2,
         "duringLinkValueEUR": 89938
       }
@@ -66,12 +66,24 @@
           "valueEUR": 0
         },
         "competitorCount": 0
+      },
+      {
+        "year": 2026,
+        "supplier": {
+          "count": 1,
+          "valueEUR": 18873
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
       }
     ],
     "byProcedureType": {
       "Ajuste Direto Regime Geral": {
-        "count": 2,
-        "valueEUR": 89938
+        "count": 3,
+        "valueEUR": 108811
       }
     },
     "supplierTop": [
@@ -83,6 +95,15 @@
         "otherPartyNif": "500745471",
         "otherPartyName": "Santa Casa da Misericórdia de Lisboa",
         "object": "Ano 2013_Fornecimento e Implementação de um Novo Modelo Logístico"
+      },
+      {
+        "id": 15708302,
+        "date": "2026-09-29",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 18873,
+        "otherPartyNif": "600000869",
+        "otherPartyName": "Secretaria-Geral da Presidência da República",
+        "object": "Aquisição de solução integrada RFID para inventariação e gestão do património"
       },
       {
         "id": 8728804,
@@ -112,7 +133,7 @@
       "withAnuncioCount": 0,
       "meanDiscountPct": null
     },
-    "distinctBuyers": 1,
+    "distinctBuyers": 2,
     "distinctSuppliers": 0,
     "topBuyers": [
       {
@@ -120,6 +141,12 @@
         "name": "Santa Casa da Misericórdia de Lisboa",
         "count": 2,
         "valueEUR": 89938
+      },
+      {
+        "nif": "600000869",
+        "name": "Secretaria-Geral da Presidência da República",
+        "count": 1,
+        "valueEUR": 18873
       }
     ],
     "topSuppliers": []

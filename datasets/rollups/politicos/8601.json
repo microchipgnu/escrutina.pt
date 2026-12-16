@@ -10,12 +10,21 @@
       "board": "Junta de Freguesia",
       "startDate": "2025-11-06T18:56:00.000Z",
       "endDate": null,
+      "natureTypeLabel": "Substituição",
+      "year": 2026
+    },
+    {
+      "role": "Vogal",
+      "entity": "Junta de Freguesia de Arroios (Lisboa)",
+      "board": "Junta de Freguesia",
+      "startDate": "2025-11-06T18:56:00.000Z",
+      "endDate": null,
       "natureTypeLabel": "Inicial",
       "year": 2025
     }
   ],
-  "declarationCount": 1,
-  "mostRecentDeclarationId": 10897,
+  "declarationCount": 2,
+  "mostRecentDeclarationId": 15093,
   "parliamentary": {
     "matched": true,
     "ambiguous": false,
@@ -39,6 +48,14 @@
       "links": [
         {
           "kind": "other_activity",
+          "declarationId": 15093,
+          "ongoing": true,
+          "declaredRole": "Gestão de Alojamento Local",
+          "declaredStartDate": "2018-01-01T00:00:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "other_activity",
           "declarationId": 10897,
           "ongoing": true,
           "declaredRole": "Gestão de Alojamento Local",
@@ -50,10 +67,35 @@
       "exposure": null
     },
     {
+      "nif": "509569242",
+      "displayName": "Transparência e Integridade, Associação Cívica",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 15093,
+          "ongoing": true,
+          "declaredRole": "Secretário do Conselho de Jurisdição",
+          "declaredStartDate": "2026-11-01T18:28:00Z",
+          "declarationYear": 2026
+        }
+      ],
+      "tier": "C",
+      "exposure": null
+    },
+    {
       "nif": "600014690",
       "displayName": "Secretaria-Geral da Prsidência do Conselho de Ministros",
       "canonicalName": "Secretaria-Geral da Presidência do Conselho de Ministros",
       "links": [
+        {
+          "kind": "activity",
+          "declarationId": 15093,
+          "ongoing": false,
+          "declaredRole": "Coordenador de Núcleo",
+          "declaredStartDate": "2024-01-01T00:00:00Z",
+          "declaredEndDate": "2025-04-29T23:00:00Z",
+          "declarationYear": 2026
+        },
         {
           "kind": "activity",
           "declarationId": 10897,
@@ -74,6 +116,14 @@
       "links": [
         {
           "kind": "activity",
+          "declarationId": 15093,
+          "ongoing": true,
+          "declaredRole": "Chefe de Divisão",
+          "declaredStartDate": "2025-05-01T17:33:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "activity",
           "declarationId": 10897,
           "ongoing": true,
           "declaredRole": "Chefe de Divisão",
@@ -87,7 +137,7 @@
   ],
   "selfContracting": null,
   "totals": {
-    "linkedCompanies": 3,
+    "linkedCompanies": 4,
     "companiesWithContracts": 0,
     "totalExposureEUR": 0
   }

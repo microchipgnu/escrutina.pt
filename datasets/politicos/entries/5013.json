@@ -1,10 +1,22 @@
 {
   "schemaVersion": 1,
   "holderId": 5013,
-  "name": "Ana Maria Pereira Abrunhosa Trigueiros de Aragão",
-  "nif": "186230850",
+  "name": "Ana Maria Pereira Abrunhosa",
+  "nif": null,
   "oppositionKeys": [],
   "declarations": [
+    {
+      "declarationId": 14962,
+      "natureType": 1,
+      "natureTypeLabel": "Inicial",
+      "year": 2026,
+      "startDate": "2025-12-04T18:10:00.000Z",
+      "endDate": null,
+      "entity": "Câmara Municipal de Coimbra",
+      "board": "Câmara Municipal",
+      "role": "Presidente da Câmara Municipal",
+      "deliveryDate": "2026-10-12T18:12:04.810Z"
+    },
     {
       "declarationId": 327,
       "natureType": 1,
@@ -42,8 +54,56 @@
       "deliveryDate": "2024-03-27T15:57:11.303Z"
     }
   ],
-  "mostRecentDeclarationId": 327,
+  "mostRecentDeclarationId": 14962,
   "content": [
+    {
+      "declarationId": 14962,
+      "fields": [
+        {
+          "uuid": "d34723dc-dc8f-4515-abc3-eb2a16d58ed1",
+          "label": "Outro Titular",
+          "type": "Text",
+          "value": "Ana Maria Pereira Abrunhosa Trigueiros de Aragão"
+        },
+        {
+          "uuid": "b8de313d-cc0d-445d-b211-368794d7a2df",
+          "label": "Exercício de funções em regime de exclusividade",
+          "type": "RadioBtn",
+          "value": "1"
+        },
+        {
+          "uuid": "2b75bfd8-392e-49d7-866f-1353a5e765c3",
+          "label": "Concelho",
+          "type": "Text",
+          "value": "Coimbra"
+        }
+      ],
+      "lists": [
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 2,
+          "cells": {
+            "col1": "Deputada",
+            "col2": "Assembleia da República",
+            "col3": "Legislativa",
+            "col4": "Assembleia da República",
+            "col5": "1",
+            "col6": "2024-04-01T23:00:00Z",
+            "col7": "2025-03-19T00:00:00Z",
+            "col8": null,
+            "col9": "186230850"
+          }
+        }
+      ],
+      "hiddenByReason": {
+        "0": 203,
+        "1": 84,
+        "3": 18,
+        "4": 10,
+        "5": 1,
+        "6": 1
+      }
+    },
     {
       "declarationId": 327,
       "fields": [
@@ -407,7 +467,7 @@
   "provenance": {
     "sourceId": "entidade_transparencia",
     "sourceUrl": "https://entidadetransparencia.pt/titularidades/holder-5013/declaracoes",
-    "fetchedAt": "2026-04-22T16:30:29.982Z",
+    "fetchedAt": "2026-12-16T15:46:42.056Z",
     "extractorVersion": "ept-declarations@0.2.0"
   }
 }

@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
   "nif": "500700800",
-  "canonicalName": "Automóvel Clube de Portugal",
+  "canonicalName": "AUTOMÓVEL CLUB DE PORTUGAL",
   "declaredNames": [
     "Automovel Clube de Portugal"
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 33,
-    "supplierCount": 33,
-    "supplierTotalEUR": 2281644.74,
+    "totalContracts": 35,
+    "supplierCount": 35,
+    "supplierTotalEUR": 2333644.74,
     "buyerCount": 0,
     "buyerTotalEUR": 0
   },
@@ -29,15 +29,15 @@
       ],
       "ongoing": true,
       "exposure": {
-        "contractCount": 30,
-        "totalValueEUR": 1981644.74,
+        "contractCount": 32,
+        "totalValueEUR": 2033644.74,
         "ajusteDiretoCount": 30,
         "ajusteDiretoValueEUR": 1981644.74,
-        "distinctBuyers": 11,
+        "distinctBuyers": 12,
         "firstYear": 2013,
-        "lastYear": 2025,
-        "duringLinkCount": 8,
-        "duringLinkValueEUR": 259867.72
+        "lastYear": 2026,
+        "duringLinkCount": 10,
+        "duringLinkValueEUR": 311867.72
       }
     }
   ],
@@ -142,8 +142,8 @@
       {
         "year": 2024,
         "supplier": {
-          "count": 4,
-          "valueEUR": 131837.72
+          "count": 5,
+          "valueEUR": 173837.72
         },
         "buyer": {
           "count": 0,
@@ -162,12 +162,28 @@
           "valueEUR": 0
         },
         "competitorCount": 0
+      },
+      {
+        "year": 2026,
+        "supplier": {
+          "count": 1,
+          "valueEUR": 10000
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
       }
     ],
     "byProcedureType": {
       "Ajuste Direto Regime Geral": {
         "count": 30,
         "valueEUR": 1981644.74
+      },
+      "Contratação excluída II": {
+        "count": 2,
+        "valueEUR": 52000
       }
     },
     "supplierTop": [
@@ -240,7 +256,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 85500,
         "otherPartyNif": "501162941",
-        "otherPartyName": "Município de Fronteira",
+        "otherPartyName": "MUNICÍPIO DE FRONTEIRA",
         "object": "Aquisição de Serviços de Produção da Prova “27.ª Edição da Prova 24 Horas TT Vila de Fronteira 2025”"
       },
       {
@@ -249,7 +265,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 73170.73,
         "otherPartyNif": "503589780",
-        "otherPartyName": "Cascais Dinâmica - Gestão de Economia, Turismo e Empreendorismo, E. M., S. A.",
+        "otherPartyName": "CASCAIS DINÂMICA - GESTÃO DE ECONOMIA, TURISMO E EMPREENDEDORISMO, E.M., S.A.",
         "object": "Organização de actividades no âmbito do evento Cascais Classic Motorshow 2013"
       },
       {
@@ -258,7 +274,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 69000,
         "otherPartyNif": "501162941",
-        "otherPartyName": "Município de Fronteira",
+        "otherPartyName": "MUNICÍPIO DE FRONTEIRA",
         "object": "Aquisição de serviços de produção da prova “24 Horas TT – Vila de Fronteira 2024"
       },
       {
@@ -271,12 +287,21 @@
         "object": "Prestação de serviços no âmbito da candidatura - Programa Interreg V-A Espanha-Portugal (POCTEC) 2014-2020, designada por 0363_1234 REDES_CO"
       },
       {
+        "id": 15602670,
+        "date": "2024-09-20",
+        "procedureType": "Contratação excluída II",
+        "valueEUR": 42000,
+        "otherPartyNif": "506833224",
+        "otherPartyName": "Municipio de Vila Real de Santo António",
+        "object": "Apoio Financeiro para organização do Monte Gordo Sand Race"
+      },
+      {
         "id": 10678111,
         "date": "2024-04-18",
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 35480,
         "otherPartyNif": "508817897",
-        "otherPartyName": "Turismo do Alentejo, E. R. T.",
+        "otherPartyName": "Turismo do Alentejo, ERT",
         "object": "Serviços de Dinamização, Divulgação e Promoção da Rede de Asas do Alentejo e Ribatejo"
       },
       {
@@ -285,7 +310,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 30090,
         "otherPartyNif": "501162941",
-        "otherPartyName": "Município de Fronteira",
+        "otherPartyName": "MUNICÍPIO DE FRONTEIRA",
         "object": "Aquisição de serviços de produção da prova “24 Horas TT – Vila de Fronteira 2018”"
       },
       {
@@ -366,7 +391,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 24463.42,
         "otherPartyNif": "501162941",
-        "otherPartyName": "Município de Fronteira",
+        "otherPartyName": "MUNICÍPIO DE FRONTEIRA",
         "object": "Aquisição de serviços de produção da prova “24 Horas TT – Vila de Fronteira 2019"
       },
       {
@@ -402,8 +427,17 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 10000,
         "otherPartyNif": "509767605",
-        "otherPartyName": "MOBI.E, S. A.",
+        "otherPartyName": "MOBI.E, SA",
         "object": "Contrato - Parceria para divulgação e Promoção da Mobilidade Eléctrica e Incentivo à Transição Energética da Mobilidade, Associada ao Prémio"
+      },
+      {
+        "id": 15594730,
+        "date": "2026-03-04",
+        "procedureType": "Contratação excluída II",
+        "valueEUR": 10000,
+        "otherPartyNif": "509767605",
+        "otherPartyName": "MOBI.E, SA",
+        "object": "Prémio ACP – Elétrico do Ano"
       },
       {
         "id": 2794916,
@@ -429,7 +463,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 7530,
         "otherPartyNif": "508817897",
-        "otherPartyName": "Turismo do Alentejo, E. R. T.",
+        "otherPartyName": "Turismo do Alentejo, ERT",
         "object": "Ação de Ativação do 1º Encontro ACP Autocaravanismo - Life Campers Alentejo Ribatejo Spots"
       },
       {
@@ -450,7 +484,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 26850,
         "otherPartyNif": "500832935",
-        "otherPartyName": "Município de Cuba",
+        "otherPartyName": "Município de Cuba - Câmara Municipal",
         "object": "Aquisição de Viatura ligeira de 9 lugares usada, com as caraterísticas discriminadas no caderno de encargos"
       }
     ],
@@ -470,7 +504,7 @@
       "withAnuncioCount": 0,
       "meanDiscountPct": null
     },
-    "distinctBuyers": 11,
+    "distinctBuyers": 12,
     "distinctSuppliers": 0,
     "topBuyers": [
       {
@@ -487,7 +521,7 @@
       },
       {
         "nif": "501162941",
-        "name": "Município de Fronteira",
+        "name": "MUNICÍPIO DE FRONTEIRA",
         "count": 4,
         "valueEUR": 209053.42
       },
@@ -511,7 +545,7 @@
       },
       {
         "nif": "503589780",
-        "name": "Cascais Dinâmica - Gestão de Economia, Turismo e Empreendorismo, E. M., S. A.",
+        "name": "CASCAIS DINÂMICA - GESTÃO DE ECONOMIA, TURISMO E EMPREENDEDORISMO, E.M., S.A.",
         "count": 1,
         "valueEUR": 73170.73
       },
@@ -523,15 +557,15 @@
       },
       {
         "nif": "508817897",
-        "name": "Turismo do Alentejo, E. R. T.",
+        "name": "Turismo do Alentejo, ERT",
         "count": 2,
         "valueEUR": 43010
       },
       {
-        "nif": "509767605",
-        "name": "MOBI.E, S. A.",
+        "nif": "506833224",
+        "name": "Municipio de Vila Real de Santo António",
         "count": 1,
-        "valueEUR": 10000
+        "valueEUR": 42000
       }
     ],
     "topSuppliers": []

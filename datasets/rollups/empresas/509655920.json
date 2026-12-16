@@ -7,14 +7,14 @@
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 1,
+    "totalContracts": 2,
     "supplierCount": 0,
     "supplierTotalEUR": 0,
-    "buyerCount": 1,
-    "buyerTotalEUR": 2159900
+    "buyerCount": 2,
+    "buyerTotalEUR": 2234050
   },
   "politicians": [
     {
@@ -45,6 +45,18 @@
           "valueEUR": 2159900
         },
         "competitorCount": 0
+      },
+      {
+        "year": 2026,
+        "supplier": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "buyer": {
+          "count": 1,
+          "valueEUR": 74150
+        },
+        "competitorCount": 0
       }
     ],
     "byProcedureType": {},
@@ -55,11 +67,20 @@
         "date": "2025-09-03",
         "procedureType": "Concurso público",
         "valueEUR": 2159900,
-        "valueAmendedEUR": 2159900,
+        "valueAmendedEUR": 2144807.61,
         "discountPct": 0.0656,
         "otherPartyNif": "514889837",
         "otherPartyName": "New Imagination Project Unipessoal, Lda",
         "object": "ALTERAÇÃO E AMPLIAÇÃO DE EDIFICIO DESTINADO A HABITAÇOES COLABORATIVAS_DI"
+      },
+      {
+        "id": 15671633,
+        "date": "2026-09-24",
+        "procedureType": "Consulta Prévia",
+        "valueEUR": 74150,
+        "otherPartyNif": "510136346",
+        "otherPartyName": "Lugar Sentado - Mobiliário,Unipessoal, Lda.",
+        "object": "FORNECIMENTO DE MOBILIÁRIO E EQUIPAMENTOS PARA AS HABITAÇOES COLABORATIVAS"
       }
     ],
     "competitorTop": [],
@@ -80,7 +101,7 @@
       "meanDiscountPct": null
     },
     "distinctBuyers": 0,
-    "distinctSuppliers": 1,
+    "distinctSuppliers": 2,
     "topBuyers": [],
     "topSuppliers": [
       {
@@ -88,6 +109,12 @@
         "name": "New Imagination Project Unipessoal, Lda",
         "count": 1,
         "valueEUR": 2159900
+      },
+      {
+        "nif": "510136346",
+        "name": "Lugar Sentado - Mobiliário,Unipessoal, Lda.",
+        "count": 1,
+        "valueEUR": 74150
       }
     ]
   }

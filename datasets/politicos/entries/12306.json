@@ -1,0 +1,122 @@
+{
+  "schemaVersion": 1,
+  "holderId": 12306,
+  "name": "Manuel António Mendes Teixeira ",
+  "nif": null,
+  "oppositionKeys": [],
+  "declarations": [
+    {
+      "declarationId": 15044,
+      "natureType": 1,
+      "natureTypeLabel": "Inicial",
+      "year": 2026,
+      "startDate": "2025-10-25T09:46:00.000Z",
+      "endDate": null,
+      "entity": "Câmara Municipal de Cabeceiras de Basto",
+      "board": "Câmara Municipal",
+      "role": "Presidente da Câmara Municipal",
+      "deliveryDate": "2026-10-27T20:09:04.140Z"
+    }
+  ],
+  "mostRecentDeclarationId": 15044,
+  "content": [
+    {
+      "declarationId": 15044,
+      "fields": [
+        {
+          "uuid": "d34723dc-dc8f-4515-abc3-eb2a16d58ed1",
+          "label": "Outro Titular",
+          "type": "Text",
+          "value": "Manuel António Mendes Teixeira"
+        },
+        {
+          "uuid": "b8de313d-cc0d-445d-b211-368794d7a2df",
+          "label": "Exercício de funções em regime de exclusividade",
+          "type": "RadioBtn",
+          "value": "1"
+        },
+        {
+          "uuid": "54854c64-5845-40bb-a536-8c03da55420a",
+          "label": "Sexo",
+          "type": "RadioBtn",
+          "value": "M"
+        },
+        {
+          "uuid": "a5bf96eb-8af0-4c05-bb76-a15f57f8490d",
+          "label": "Naturalidade",
+          "type": "Text",
+          "value": "Cabeceiras de Basto"
+        },
+        {
+          "uuid": "25fa81a1-70d2-4fca-8292-4717ba2e8cdb",
+          "label": "Data nascimento",
+          "type": "DatePicker",
+          "value": "1966-09-13T00:00:00"
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826211",
+          "label": "Estado Civil",
+          "type": "Multiselect",
+          "value": 1
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826212",
+          "label": "Regime de Bens",
+          "type": "Multiselect",
+          "value": 0
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826213",
+          "label": "Nome do cônjuge ou unido/a de facto",
+          "type": "Text",
+          "value": "Adelia Ferreira Fernandes"
+        },
+        {
+          "uuid": "2b75bfd8-392e-49d7-866f-1353a5e765c3",
+          "label": "Concelho",
+          "type": "Text",
+          "value": "Cabeceiras de Basto"
+        }
+      ],
+      "lists": [
+        {
+          "templateUuid": "70fdd906-58d5-4682-967d-90ae90805436",
+          "rowIndex": 0,
+          "cells": {
+            "col4": 1,
+            "col17": null,
+            "col18": null,
+            "col19": null
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 0,
+          "cells": {
+            "col1": "Diretor de Projetos",
+            "col2": "Mota-Engil, Engenharia e Construção, S.A.",
+            "col3": "Construção e Obras Públicas",
+            "col4": "Amarante",
+            "col5": "1",
+            "col6": "1992-08-03T19:00:00Z",
+            "col7": "2025-10-17T19:00:00Z",
+            "col8": null,
+            "col9": "500197814"
+          }
+        }
+      ],
+      "hiddenByReason": {
+        "0": 271,
+        "1": 141,
+        "4": 13,
+        "5": 1
+      }
+    }
+  ],
+  "provenance": {
+    "sourceId": "entidade_transparencia",
+    "sourceUrl": "https://entidadetransparencia.pt/titularidades/holder-12306/declaracoes",
+    "fetchedAt": "2026-12-16T16:03:15.429Z",
+    "extractorVersion": "ept-declarations@0.2.0"
+  }
+}

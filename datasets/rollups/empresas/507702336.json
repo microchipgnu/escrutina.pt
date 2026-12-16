@@ -1,20 +1,20 @@
 {
   "schemaVersion": 1,
   "nif": "507702336",
-  "canonicalName": "FREGUESIA DE RESENDE",
+  "canonicalName": "Freguesia de Resende",
   "declaredNames": [
     "FREGUESIA DE RESEBDE"
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 2,
+    "totalContracts": 3,
     "supplierCount": 2,
     "supplierTotalEUR": 11000,
-    "buyerCount": 0,
-    "buyerTotalEUR": 0
+    "buyerCount": 1,
+    "buyerTotalEUR": 11992.5
   },
   "politicians": [
     {
@@ -66,6 +66,18 @@
           "valueEUR": 0
         },
         "competitorCount": 0
+      },
+      {
+        "year": 2026,
+        "supplier": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "buyer": {
+          "count": 1,
+          "valueEUR": 11992.5
+        },
+        "competitorCount": 0
       }
     ],
     "byProcedureType": {
@@ -81,7 +93,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 5500,
         "otherPartyNif": "501442600",
-        "otherPartyName": "Centro de Emprego e Formação Profissional do Porto",
+        "otherPartyName": "Centro de Formação e Reabilitação Profissional de Alcoitão",
         "object": "PR2023326/1032 – CEDÊNCIA DE INSTALAÇÕES PARA FORMAÇÃO NA MODALIDAE DE VIDA ATIVA ADULTOS"
       },
       {
@@ -90,11 +102,21 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 5500,
         "otherPartyNif": "501442600",
-        "otherPartyName": "Instituto do Emprego e da Formação Profissional, I. P.",
+        "otherPartyName": "Centro de Formação e Reabilitação Profissional de Alcoitão",
         "object": "PR2024326/1211 - CEDÊNCIA DE INSTALAÇÕES PARA FORMAÇÃO EM VIDA ATIVA - EMPREGO QUALIFICADO"
       }
     ],
-    "buyerTop": [],
+    "buyerTop": [
+      {
+        "id": 15512122,
+        "date": "2026-06-23",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 11992.5,
+        "otherPartyNif": "515232750",
+        "otherPartyName": "Âncora Gold, Unipessoal Lda",
+        "object": "Aquisição de Serviços de Transporte de Cruzeiro para o dia do Passeio da Freguesia de Resende"
+      }
+    ],
     "competitorTop": [],
     "supplierNotShown": {
       "count": 0,
@@ -113,15 +135,22 @@
       "meanDiscountPct": null
     },
     "distinctBuyers": 1,
-    "distinctSuppliers": 0,
+    "distinctSuppliers": 1,
     "topBuyers": [
       {
         "nif": "501442600",
-        "name": "Centro de Emprego e Formação Profissional do Porto",
+        "name": "Centro de Formação e Reabilitação Profissional de Alcoitão",
         "count": 2,
         "valueEUR": 11000
       }
     ],
-    "topSuppliers": []
+    "topSuppliers": [
+      {
+        "nif": "515232750",
+        "name": "Âncora Gold, Unipessoal Lda",
+        "count": 1,
+        "valueEUR": 11992.5
+      }
+    ]
   }
 }

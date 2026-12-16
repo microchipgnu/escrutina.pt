@@ -3,18 +3,19 @@
   "nif": "507012100",
   "canonicalName": "Município da Nazaré",
   "declaredNames": [
-    "Câmara Municipal Nazaré"
+    "Câmara Municipal Nazaré",
+    "Câmara Municipal da Nazaré"
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 1500,
+    "totalContracts": 1573,
     "supplierCount": 6,
     "supplierTotalEUR": 1284.52,
-    "buyerCount": 1494,
-    "buyerTotalEUR": 71701098.19
+    "buyerCount": 1567,
+    "buyerTotalEUR": 73840112.85
   },
   "politicians": [
     {
@@ -38,6 +39,29 @@
         "lastYear": 2018,
         "duringLinkCount": 1,
         "duringLinkValueEUR": 218.6
+      }
+    },
+    {
+      "holderId": 12559,
+      "name": "Mílton Hugo Mafra Estrelinha",
+      "tier": "B",
+      "kinds": [
+        "activity"
+      ],
+      "roles": [
+        "Adjunto do Presidente"
+      ],
+      "ongoing": false,
+      "exposure": {
+        "contractCount": 1,
+        "totalValueEUR": 218.6,
+        "ajusteDiretoCount": 1,
+        "ajusteDiretoValueEUR": 218.6,
+        "distinctBuyers": 1,
+        "firstYear": 2018,
+        "lastYear": 2018,
+        "duringLinkCount": 0,
+        "duringLinkValueEUR": 0
       }
     }
   ],
@@ -218,8 +242,8 @@
           "valueEUR": 0
         },
         "buyer": {
-          "count": 135,
-          "valueEUR": 3527342.03
+          "count": 187,
+          "valueEUR": 4993606.48
         },
         "competitorCount": 0
       }
@@ -247,6 +271,7 @@
         "date": "2025-02-07",
         "procedureType": "Concurso público",
         "valueEUR": 9333497.67,
+        "valueAmendedEUR": 9436175.18,
         "discountPct": 0.0061,
         "otherPartyNif": "501157344",
         "otherPartyName": "Oliveiras SA",
@@ -287,7 +312,7 @@
         "date": "2022-01-05",
         "procedureType": "Concurso público",
         "valueEUR": 1249559.94,
-        "valueAmendedEUR": 1249559.94,
+        "valueAmendedEUR": 1543686.04,
         "discountPct": 0.1453,
         "otherPartyNif": "508298083",
         "otherPartyName": "RUCE - Construção e Engenharia, Lda.",
@@ -444,6 +469,7 @@
         "date": "2025-02-26",
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 289425,
+        "valueAmendedEUR": 297988.79,
         "otherPartyNif": "500837058",
         "otherPartyName": "M. Marques Crespo, Lda",
         "object": "Ampliação e remodelação do Polo de Famalicão da USF Global"
@@ -453,6 +479,7 @@
         "date": "2026-01-20",
         "procedureType": "Contratação excluída II",
         "valueEUR": 286990,
+        "valueAmendedEUR": 548148.2,
         "otherPartyNif": "507571053",
         "otherPartyName": "Nazaré Qualifica, E.M. Unipessoal, Lda.",
         "object": "Contratação “in house” da Nazaré Qualifica, E.M., Unipessoal, Lda., na área da Manutenção de Infraestruturas e Equipamentos Públicos – ano 2"
@@ -567,6 +594,7 @@
         "date": "2026-03-09",
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 233000,
+        "valueAmendedEUR": 269700,
         "otherPartyNif": "500591563",
         "otherPartyName": "Blocotelha Steel, Constructions, S. A.",
         "object": "Execução da cobertura do Mercado Municipal  Tempestade Kristin"
@@ -717,14 +745,13 @@
         "object": "Aquisição de Serviços - Vigilância Privada 2024"
       },
       {
-        "id": 3931737,
-        "date": "2017-10-18",
-        "procedureType": "Concurso público",
-        "valueEUR": 180263.4,
-        "discountPct": 0.3172,
-        "otherPartyNif": "500697370",
-        "otherPartyName": "Galp Energia - PetrogaL",
-        "object": "FORNECIMENTO DE COMBUSTÍVEIS RODOVIÁRIOS"
+        "id": 15918654,
+        "date": "2026-09-11",
+        "procedureType": "Contratação excluída II",
+        "valueEUR": 185000,
+        "otherPartyNif": "507846044",
+        "otherPartyName": "SU ELETRICIDADE, S.A.",
+        "object": "Aquisição de Eletricidade em Baixa  Tensão Normal (BTN)"
       }
     ],
     "competitorTop": [],
@@ -733,8 +760,8 @@
       "valueEUR": 0
     },
     "buyerNotShown": {
-      "count": 1338,
-      "valueEUR": 30127615.93
+      "count": 1390,
+      "valueEUR": 31589143.78
     },
     "amendments": {
       "amendedContractCount": 0,
@@ -745,7 +772,7 @@
       "meanDiscountPct": null
     },
     "distinctBuyers": 1,
-    "distinctSuppliers": 407,
+    "distinctSuppliers": 426,
     "topBuyers": [
       {
         "nif": "508590582",
@@ -776,8 +803,8 @@
       {
         "nif": "503504564",
         "name": "EDP COMERCIAL - COMERCIALIZAÇÃO DE ENERGIA, S.A.",
-        "count": 9,
-        "valueEUR": 1953652.61
+        "count": 11,
+        "valueEUR": 2049941.37
       },
       {
         "nif": "507571053",
@@ -804,16 +831,16 @@
         "valueEUR": 1148496.21
       },
       {
+        "nif": "500870578",
+        "name": "Matos & Neves, Lda",
+        "count": 18,
+        "valueEUR": 1129788.57
+      },
+      {
         "nif": "503665410",
         "name": "MANUEL PEDRO SOUSA & FILHOS,LDA",
         "count": 12,
         "valueEUR": 1093188.75
-      },
-      {
-        "nif": "500870578",
-        "name": "Matos & Neves, Lda",
-        "count": 17,
-        "valueEUR": 1042413.57
       }
     ]
   }

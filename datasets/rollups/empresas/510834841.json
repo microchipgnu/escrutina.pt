@@ -7,14 +7,14 @@
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 36,
+    "totalContracts": 39,
     "supplierCount": 0,
     "supplierTotalEUR": 0,
-    "buyerCount": 36,
-    "buyerTotalEUR": 870105.26
+    "buyerCount": 39,
+    "buyerTotalEUR": 923878.42
   },
   "politicians": [
     {
@@ -148,8 +148,8 @@
           "valueEUR": 0
         },
         "buyer": {
-          "count": 2,
-          "valueEUR": 50400.66
+          "count": 4,
+          "valueEUR": 71900.66
         },
         "competitorCount": 0
       }
@@ -200,6 +200,7 @@
         "date": "2026-06-15",
         "procedureType": "Consulta Prévia",
         "valueEUR": 32273.16,
+        "valueAmendedEUR": 31913.13,
         "otherPartyNif": "507094700",
         "otherPartyName": "ROQUES VALE DO TEJO Comércio de Automóveis SA",
         "object": "Aquisição de Uma Carrinha de 9 Lugares para Transporte Coletivo de Crianças"
@@ -304,6 +305,15 @@
         "object": "Aquisição de Chapas Sandwich e Respetivas Vigas de Apoio para Construção de Telheiro"
       },
       {
+        "id": 15748596,
+        "date": "2026-08-24",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 12000,
+        "otherPartyNif": "513806580",
+        "otherPartyName": "Luis Miguel Lucas Simões, Unipessoal, Lda",
+        "object": "Substituição de Caixilharia de Alumínio por PVC (portas e janelas em toda a frente do edifício) - EB1 Tremês"
+      },
+      {
         "id": 10727090,
         "date": "2024-01-30",
         "procedureType": "Ajuste Direto Regime Geral",
@@ -329,6 +339,15 @@
         "otherPartyNif": "500433402",
         "otherPartyName": "Alves Bandeira, S.A.",
         "object": "Fornecer gasoleo e gasolina para as viaturas e máquinas desta U. F."
+      },
+      {
+        "id": 16009780,
+        "date": "2026-02-16",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 9500,
+        "otherPartyNif": "513052844",
+        "otherPartyName": "4 LLLL-Combustíveis e Lubrificantes, Unipessoal, Lda",
+        "object": "Fornecer gasóleo e gasolina para as viaturas da Freguesia"
       },
       {
         "id": 9048842,
@@ -403,7 +422,7 @@
       "meanDiscountPct": null
     },
     "distinctBuyers": 0,
-    "distinctSuppliers": 9,
+    "distinctSuppliers": 11,
     "topBuyers": [],
     "topSuppliers": [
       {
@@ -459,6 +478,12 @@
         "name": "Serralharia Mateus, Lda",
         "count": 1,
         "valueEUR": 16509
+      },
+      {
+        "nif": "513806580",
+        "name": "Luis Miguel Lucas Simões, Unipessoal, Lda",
+        "count": 1,
+        "valueEUR": 12000
       }
     ]
   }

@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "nif": "508993628",
-  "canonicalName": "MédioTejo 21-Ag.Reg.Energia e Amb.Médio Tejo e Pinhal Int.Sul",
+  "canonicalName": "MédioTejo21 - Agência Regional de Energia e Ambiente do Médio Tejo e Pinhal Interior Sul",
   "declaredNames": [
     "Agência de Energia Médio Tejo 21",
     "MEDIO TEJO 21",
@@ -10,12 +10,12 @@
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 63,
-    "supplierCount": 62,
-    "supplierTotalEUR": 628098.91,
+    "totalContracts": 65,
+    "supplierCount": 64,
+    "supplierTotalEUR": 649806.14,
     "buyerCount": 1,
     "buyerTotalEUR": 199999
   },
@@ -32,8 +32,8 @@
       ],
       "ongoing": false,
       "exposure": {
-        "contractCount": 63,
-        "totalValueEUR": 637723.91,
+        "contractCount": 65,
+        "totalValueEUR": 659431.14,
         "ajusteDiretoCount": 55,
         "ajusteDiretoValueEUR": 554851.01,
         "distinctBuyers": 17,
@@ -55,8 +55,8 @@
       ],
       "ongoing": false,
       "exposure": {
-        "contractCount": 63,
-        "totalValueEUR": 637723.91,
+        "contractCount": 65,
+        "totalValueEUR": 659431.14,
         "ajusteDiretoCount": 55,
         "ajusteDiretoValueEUR": 554851.01,
         "distinctBuyers": 17,
@@ -78,15 +78,15 @@
       ],
       "ongoing": true,
       "exposure": {
-        "contractCount": 63,
-        "totalValueEUR": 637723.91,
+        "contractCount": 65,
+        "totalValueEUR": 659431.14,
         "ajusteDiretoCount": 55,
         "ajusteDiretoValueEUR": 554851.01,
         "distinctBuyers": 17,
         "firstYear": 2013,
         "lastYear": 2026,
-        "duringLinkCount": 4,
-        "duringLinkValueEUR": 37620
+        "duringLinkCount": 6,
+        "duringLinkValueEUR": 59327.23
       }
     },
     {
@@ -101,15 +101,15 @@
       ],
       "ongoing": true,
       "exposure": {
-        "contractCount": 63,
-        "totalValueEUR": 637723.91,
+        "contractCount": 65,
+        "totalValueEUR": 659431.14,
         "ajusteDiretoCount": 55,
         "ajusteDiretoValueEUR": 554851.01,
         "distinctBuyers": 17,
         "firstYear": 2013,
         "lastYear": 2026,
-        "duringLinkCount": 4,
-        "duringLinkValueEUR": 37620
+        "duringLinkCount": 6,
+        "duringLinkValueEUR": 59327.23
       }
     }
   ],
@@ -274,8 +274,8 @@
       {
         "year": 2026,
         "supplier": {
-          "count": 4,
-          "valueEUR": 37620
+          "count": 6,
+          "valueEUR": 59327.23
         },
         "buyer": {
           "count": 0,
@@ -290,8 +290,8 @@
         "valueEUR": 554851.01
       },
       "Consulta Prévia": {
-        "count": 8,
-        "valueEUR": 82872.9
+        "count": 10,
+        "valueEUR": 104580.13
       }
     },
     "supplierTop": [
@@ -440,6 +440,15 @@
         "object": "Aquisição de um conjunto de serviços com vista à utilização racional da energia e à consequente diminuição da fatura energética para o munic"
       },
       {
+        "id": 15585841,
+        "date": "2026-09-04",
+        "procedureType": "Consulta Prévia",
+        "valueEUR": 11253.23,
+        "otherPartyNif": "505377802",
+        "otherPartyName": "Município de Proença-a-Nova",
+        "object": "Prestação de serviços na área da energia e ambiente"
+      },
+      {
         "id": 4455676,
         "date": "2017-01-27",
         "procedureType": "Ajuste Direto Regime Geral",
@@ -456,6 +465,15 @@
         "otherPartyNif": "501181857",
         "otherPartyName": "Município de Sardoal",
         "object": "Prestação de serviços para a realização de diversas atividades no âmbito da sustentabilidade ambiental, eficiência energética e inovação"
+      },
+      {
+        "id": 15499478,
+        "date": "2026-08-10",
+        "procedureType": "Consulta Prévia",
+        "valueEUR": 10454,
+        "otherPartyNif": "501216839",
+        "otherPartyName": "Município de Ferreira do Zêzere",
+        "object": "Prestação de serviços de gestão, monitorização e eficiência energética de infraestruturas municipais"
       },
       {
         "id": 11467354,
@@ -535,7 +553,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 9096,
         "otherPartyNif": "501618392",
-        "otherPartyName": "ADENE-AGENCIA PARA ENERGIA",
+        "otherPartyName": "ADENE - Agência para a Energia",
         "object": "Aquisição de Serviços destinados à execução da Medida «ADENE_I5 Formação de gestores municipais de energia» aprovada no âmbito do PPEC 2013-"
       },
       {
@@ -823,7 +841,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 5560,
         "otherPartyNif": "506899250",
-        "otherPartyName": "MUNICÍPIO VILA NOVA BARQUINHA -",
+        "otherPartyName": "Município de Vila Nova da Barquinha",
         "object": "Serviços de auditoria das piscinas municipais e classificação energética de piscina Zêzere."
       },
       {
@@ -908,22 +926,22 @@
         "valueEUR": 78395.55
       },
       {
+        "nif": "505377802",
+        "name": "Município de Proença-a-Nova",
+        "count": 7,
+        "valueEUR": 70281.23
+      },
+      {
         "nif": "501280740",
         "name": "Município de Ourém",
         "count": 6,
         "valueEUR": 67633.6
       },
       {
-        "nif": "505377802",
-        "name": "Município de Proença-a-Nova",
-        "count": 6,
-        "valueEUR": 59028
-      },
-      {
         "nif": "501216839",
         "name": "Município de Ferreira do Zêzere",
-        "count": 5,
-        "valueEUR": 48540.04
+        "count": 6,
+        "valueEUR": 58994.04
       },
       {
         "nif": "502106506",

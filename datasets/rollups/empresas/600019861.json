@@ -7,7 +7,7 @@
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
     "totalContracts": 69,
@@ -33,18 +33,6 @@
   ],
   "activity": {
     "perYear": [
-      {
-        "year": 2012,
-        "supplier": {
-          "count": 0,
-          "valueEUR": 0
-        },
-        "buyer": {
-          "count": 1,
-          "valueEUR": 908000
-        },
-        "competitorCount": 0
-      },
       {
         "year": 2017,
         "supplier": {
@@ -169,15 +157,6 @@
     "byProcedureType": {},
     "supplierTop": [],
     "buyerTop": [
-      {
-        "id": 860210,
-        "date": "2012-07-05",
-        "procedureType": "Ao abrigo de acordo-quadro (art.º 259.º)",
-        "valueEUR": 908000,
-        "otherPartyNif": "501058400",
-        "otherPartyName": "TUI Portugal - Agência de Viagens e Turismo, S.A.",
-        "object": "Aquisição de serviços de viagens e alojamentos"
-      },
       {
         "id": 11224605,
         "date": "2025-02-13",
@@ -621,6 +600,15 @@
         "otherPartyNif": "503412031",
         "otherPartyName": "Claranet Portugal, S.A.",
         "object": "Aquisição de computadores"
+      },
+      {
+        "id": 5618329,
+        "date": "2019-03-21",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 3656,
+        "otherPartyNif": "514718960",
+        "otherPartyName": "Partner Travel - Viagens e Turismo LDA",
+        "object": "Aquisição de Viagem e Estadia."
       }
     ],
     "competitorTop": [],
@@ -629,8 +617,8 @@
       "valueEUR": 0
     },
     "buyerNotShown": {
-      "count": 10,
-      "valueEUR": 18285.27
+      "count": 9,
+      "valueEUR": 14629.27
     },
     "amendments": {
       "amendedContractCount": 0,
@@ -641,15 +629,9 @@
       "meanDiscountPct": null
     },
     "distinctBuyers": 0,
-    "distinctSuppliers": 33,
+    "distinctSuppliers": 32,
     "topBuyers": [],
     "topSuppliers": [
-      {
-        "nif": "501058400",
-        "name": "TUI Portugal - Agência de Viagens e Turismo, S.A.",
-        "count": 1,
-        "valueEUR": 908000
-      },
       {
         "nif": "500697370",
         "name": "\\tPetrogal, S.A.",
@@ -703,6 +685,12 @@
         "name": "KYOCERA Document Solutions Portugal, Lda",
         "count": 1,
         "valueEUR": 49174.57
+      },
+      {
+        "nif": "514157607",
+        "name": "CRC-CART  RENTAL COMPANY, Lda",
+        "count": 4,
+        "valueEUR": 44020
       }
     ]
   }

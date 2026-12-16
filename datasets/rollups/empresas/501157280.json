@@ -14,14 +14,14 @@
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 3160,
+    "totalContracts": 3286,
     "supplierCount": 2,
     "supplierTotalEUR": 15896.23,
-    "buyerCount": 3158,
-    "buyerTotalEUR": 381205458.22
+    "buyerCount": 3284,
+    "buyerTotalEUR": 396416010.74
   },
   "politicians": [
     {
@@ -369,8 +369,8 @@
           "valueEUR": 0
         },
         "buyer": {
-          "count": 165,
-          "valueEUR": 26899443.84
+          "count": 256,
+          "valueEUR": 36541408.18
         },
         "competitorCount": 0
       }
@@ -388,7 +388,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 9396.23,
         "otherPartyNif": "501617582",
-        "otherPartyName": "Universidade de Coimbra",
+        "otherPartyName": "Universidade de Coimbra (OE)",
         "object": "24L00238 - Aquisição de livros para venda pela IUC"
       },
       {
@@ -397,7 +397,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 6500,
         "otherPartyNif": "501442600",
-        "otherPartyName": "Instituto do Emprego e da Formação Profissional, I. P.",
+        "otherPartyName": "Centro de Formação e Reabilitação Profissional de Alcoitão",
         "object": "Aquisição de Serviços de Cedência de Espaços e Serviços Conexos p/ Formação: Vida Ativa - 1300 horas"
       }
     ],
@@ -407,6 +407,7 @@
         "date": "2025-10-29",
         "procedureType": "Concurso público",
         "valueEUR": 10870000.07,
+        "valueAmendedEUR": 11183787.37,
         "discountPct": 0.1718,
         "otherPartyNif": "504213709",
         "otherPartyName": "M. Couto Alves, S.A.",
@@ -821,6 +822,16 @@
         "object": "Construção da Escola Básica de Fornos."
       },
       {
+        "id": 15988614,
+        "date": "2026-11-20",
+        "procedureType": "Concurso público",
+        "valueEUR": 1309243.08,
+        "discountPct": 0.5523,
+        "otherPartyNif": "503369489",
+        "otherPartyName": "Construções Carlos Pinho, Lda",
+        "object": "Requalificação urbana na Rua Comendador Sá Couto - Santa Maria da Feira"
+      },
+      {
         "id": 9476621,
         "date": "2022-09-28",
         "procedureType": "Concurso público",
@@ -903,17 +914,6 @@
         "otherPartyNif": "502896604",
         "otherPartyName": "Paviazeméis - Pavimentações de Azeméis, Lda.",
         "object": "Requalificação da Avenida do Sarrilha - São Miguel de Souto"
-      },
-      {
-        "id": 7639887,
-        "date": "2021-04-26",
-        "procedureType": "Concurso público",
-        "valueEUR": 1161950.01,
-        "valueAmendedEUR": 1272355.83,
-        "discountPct": 0.1503,
-        "otherPartyNif": "500940231",
-        "otherPartyName": "Generali Seguros, S.A",
-        "object": "Aquisição de apólices de seguros"
       }
     ],
     "competitorTop": [],
@@ -922,8 +922,8 @@
       "valueEUR": 0
     },
     "buyerNotShown": {
-      "count": 2860,
-      "valueEUR": 208149870.61
+      "count": 2951,
+      "valueEUR": 217644541.88
     },
     "amendments": {
       "amendedContractCount": 0,
@@ -934,17 +934,17 @@
       "meanDiscountPct": null
     },
     "distinctBuyers": 2,
-    "distinctSuppliers": 913,
+    "distinctSuppliers": 939,
     "topBuyers": [
       {
         "nif": "501617582",
-        "name": "Universidade de Coimbra",
+        "name": "Universidade de Coimbra (OE)",
         "count": 1,
         "valueEUR": 9396.23
       },
       {
         "nif": "501442600",
-        "name": "Instituto do Emprego e da Formação Profissional, I. P.",
+        "name": "Centro de Formação e Reabilitação Profissional de Alcoitão",
         "count": 1,
         "valueEUR": 6500
       }
@@ -953,8 +953,8 @@
       {
         "nif": "503369489",
         "name": "Construções Carlos Pinho, Lda.",
-        "count": 79,
-        "valueEUR": 24231100.94
+        "count": 80,
+        "valueEUR": 25540344.02
       },
       {
         "nif": "501323325",
@@ -999,16 +999,16 @@
         "valueEUR": 6172352.42
       },
       {
+        "nif": "514129000",
+        "name": "Dizconstrução, Lda",
+        "count": 9,
+        "valueEUR": 6113111.83
+      },
+      {
         "nif": "505475677",
         "name": "José da Silva Rocha, Lda.",
         "count": 54,
         "valueEUR": 6026468.05
-      },
-      {
-        "nif": "514129000",
-        "name": "Dizconstrução, Lda",
-        "count": 8,
-        "valueEUR": 5729613.2
       }
     ]
   }

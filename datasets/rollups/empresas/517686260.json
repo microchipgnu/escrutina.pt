@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "nif": "517686260",
-  "canonicalName": "Agência para a Integração, Migrações e Asilo, IP",
+  "canonicalName": "Agência para a Integração Migrações e Asilo",
   "declaredNames": [
     "AIMA",
     "AIMA, I.P.",
@@ -12,14 +12,14 @@
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 295,
+    "totalContracts": 344,
     "supplierCount": 0,
     "supplierTotalEUR": 0,
-    "buyerCount": 295,
-    "buyerTotalEUR": 36026434.86
+    "buyerCount": 344,
+    "buyerTotalEUR": 74922335.85
   },
   "politicians": [
     {
@@ -45,6 +45,19 @@
       ],
       "roles": [
         "Vogal"
+      ],
+      "ongoing": true,
+      "exposure": null
+    },
+    {
+      "holderId": 6586,
+      "name": "Luísa Maria Coelho Ribeiro",
+      "tier": "B",
+      "kinds": [
+        "activity"
+      ],
+      "roles": [
+        "Vogal do Conselho Diretivo"
       ],
       "ongoing": true,
       "exposure": null
@@ -134,8 +147,8 @@
           "valueEUR": 0
         },
         "buyer": {
-          "count": 60,
-          "valueEUR": 10149742.93
+          "count": 93,
+          "valueEUR": 47238119.55
         },
         "competitorCount": 0
       }
@@ -143,6 +156,15 @@
     "byProcedureType": {},
     "supplierTop": [],
     "buyerTop": [
+      {
+        "id": 15914384,
+        "date": "2026-11-09",
+        "procedureType": "Contratação excluída II",
+        "valueEUR": 31350668.47,
+        "otherPartyNif": "500792887",
+        "otherPartyName": "Imprensa Nacional-Casa da Moeda, SA",
+        "object": "Aquisição de serviços de produção, emissão, personalização,\nenvelopagem e expedição de diversos documentos de segurança (2024-2027)."
+      },
       {
         "id": 11104813,
         "date": "2024-12-18",
@@ -157,7 +179,7 @@
         "date": "2025-05-05",
         "procedureType": "Ao abrigo de acordo-quadro (art.º 259.º)",
         "valueEUR": 2166673.27,
-        "valueAmendedEUR": 2527785.48,
+        "valueAmendedEUR": 2905356.42,
         "otherPartyNif": "501326456",
         "otherPartyName": "PRESTIBEL - Empresa de Segurança, SA",
         "object": "Aquisição de aquisição de serviços de vigilância, segurança humana e alarmes para as instalações da AIMA - Lote 24"
@@ -191,10 +213,31 @@
         "object": "Prestação de serviços de acolhimento de Requerentes de Proteção Internacional (RPI)"
       },
       {
+        "id": 15543131,
+        "date": "2026-08-25",
+        "procedureType": "Concurso público",
+        "valueEUR": 730475,
+        "discountPct": 0.0195,
+        "otherPartyNif": "517986990",
+        "otherPartyName": "Hexa Engineering Informatics Lda",
+        "object": "Aquisição de Serviços Geridos Multidomínio"
+      },
+      {
+        "id": 15492636,
+        "date": "2026-08-12",
+        "procedureType": "Concurso público",
+        "valueEUR": 730000,
+        "discountPct": 0.0061,
+        "otherPartyNif": "502310090",
+        "otherPartyName": "DELOITTE",
+        "object": "Aquisição de serviços de consultoria para levantamento e transformação dos respetivos processos, fluxos e modelos organizacional e de gestão"
+      },
+      {
         "id": 14095437,
         "date": "2026-03-13",
         "procedureType": "Concurso público",
         "valueEUR": 717000,
+        "valueAmendedEUR": 717000,
         "discountPct": 0.0311,
         "otherPartyNif": "503057703",
         "otherPartyName": "PASSEPARTOUT Viagens e Turismo Lda.",
@@ -217,6 +260,26 @@
         "otherPartyNif": "501326456",
         "otherPartyName": "Prestibel - Empresa de Segurança, SA",
         "object": "Serviços de Vigilância e Segurança"
+      },
+      {
+        "id": 15462740,
+        "date": "2026-07-31",
+        "procedureType": "Contratação excluída II",
+        "valueEUR": 610445,
+        "otherPartyNif": "501325662",
+        "otherPartyName": "Seminário Missões Nossa Senhora da Conceição",
+        "object": "Serviços acolhimento para RPI_Convento Balsamão_31.12.2026"
+      },
+      {
+        "id": 15479987,
+        "date": "2026-08-07",
+        "procedureType": "Concurso público",
+        "valueEUR": 589064.31,
+        "valueAmendedEUR": 659022.81,
+        "discountPct": 0.0679,
+        "otherPartyNif": "510376320",
+        "otherPartyName": "BEYONDIMENSION UNIPESSOAL LDA",
+        "object": "Melhorias essenciais no Datacenter, com o objetivo de cumprir as normas em vigor e aumentar a sua segurança e fiabilidade"
       },
       {
         "id": 13445987,
@@ -244,6 +307,15 @@
         "otherPartyNif": "500077568",
         "otherPartyName": "CTT CORREIOS DE PORTUGAL SA",
         "object": "Aquisição de serviços postais em taxa paga"
+      },
+      {
+        "id": 15919394,
+        "date": "2026-11-06",
+        "procedureType": "Ao abrigo de acordo-quadro (art.º 258.º)",
+        "valueEUR": 492994.56,
+        "otherPartyNif": "503412031",
+        "otherPartyName": "CLARANET PORTUGAL, S.A.,",
+        "object": "Aquisição de computadores portáteis, monitores, periféricos e acessórios pelo AQ CONNECT"
       },
       {
         "id": 13438746,
@@ -296,6 +368,15 @@
         "object": "Serviços de acolhimento para requerentes de asilo e/ou de proteção internacional (1 de janeiro a 31 março)"
       },
       {
+        "id": 15608707,
+        "date": "2026-09-07",
+        "procedureType": "Contratação excluída II",
+        "valueEUR": 409441,
+        "otherPartyNif": "502530863",
+        "otherPartyName": "Movijovem - Mobilidade Juvenil - Cooperativa de Interesse Público de Responsabilidade Limitada",
+        "object": "Aquisição de Serviços de Alojamento de Requerentes de Asilo e/ou Proteção Internacional"
+      },
+      {
         "id": 10777849,
         "date": "2024-05-13",
         "procedureType": "Contratação excluída II",
@@ -328,6 +409,7 @@
         "date": "2025-12-10",
         "procedureType": "Concurso público",
         "valueEUR": 393804.38,
+        "valueAmendedEUR": 393804.38,
         "discountPct": 0.0968,
         "otherPartyNif": "517986990",
         "otherPartyName": "Hexa Engineering Informatics Lda",
@@ -370,6 +452,16 @@
         "otherPartyNif": "500697370",
         "otherPartyName": "PETROGAL, S.A.",
         "object": "Procedimento agregado ao abrigo do lote 1 do acordo quadro para o fornecimento de eletricidade em regime de mercado livre para Portugal Cont"
+      },
+      {
+        "id": 15517853,
+        "date": "2026-08-19",
+        "procedureType": "Concurso público",
+        "valueEUR": 354614,
+        "discountPct": 0.0349,
+        "otherPartyNif": "517986990",
+        "otherPartyName": "Hexa Engineering Informatics Lda",
+        "object": "Aquisição de Solução de Deteção e Remediação de Vulnerabilidades, com base no Risco, Deteção e Resposta"
       },
       {
         "id": 11449784,
@@ -418,6 +510,15 @@
         "otherPartyNif": "502124083",
         "otherPartyName": "Iberdrola – Clientes Portugal Unipessoal Lda",
         "object": "Procedimento agregado ao abrigo do lote 1 do acordo quadro para o fornecimento de eletricidade em regime de mercado livre para Portugal Cont"
+      },
+      {
+        "id": 15608561,
+        "date": "2026-09-07",
+        "procedureType": "Contratação excluída II",
+        "valueEUR": 305240,
+        "otherPartyNif": "501295097",
+        "otherPartyName": "União das Misericórdias Portuguesas",
+        "object": "Aquisição de serviços de fornecimento de refeições a requerentes de asilo e/ou proteção internacional"
       },
       {
         "id": 10777904,
@@ -535,97 +636,6 @@
         "otherPartyNif": "501325662",
         "otherPartyName": "Seminário Missões Nossa Senhora da Conceição",
         "object": "Aquisição de Serviços de Acolhimento de Requerentes de Asilo e/ou Proteção Internacional"
-      },
-      {
-        "id": 10815633,
-        "date": "2024-05-29",
-        "procedureType": "Concurso público",
-        "valueEUR": 224358.88,
-        "valueAmendedEUR": 232876.23,
-        "discountPct": 0.1787,
-        "otherPartyNif": "509418627",
-        "otherPartyName": "Fine Facility Services, Lda",
-        "object": "serviços de higiene e limpeza"
-      },
-      {
-        "id": 11475911,
-        "date": "2025-05-30",
-        "procedureType": "Concurso público",
-        "valueEUR": 215489.65,
-        "discountPct": 0.0984,
-        "otherPartyNif": "980079659",
-        "otherPartyName": "INETUM ESPAÑA, S.A. - SUCURSAL EM PORTUGAL",
-        "object": "Aquisição de licenças Microsoft no âmbito da contratação de 300 novos colaboradores"
-      },
-      {
-        "id": 10608548,
-        "date": "2024-03-11",
-        "procedureType": "Concurso público",
-        "valueEUR": 211541.4,
-        "discountPct": 0.2017,
-        "object": "Aquisição equipamento para recolha de dados biométricos (10 impressões digitais)"
-      },
-      {
-        "id": 11310741,
-        "date": "2025-03-24",
-        "procedureType": "Contratação excluída II",
-        "valueEUR": 210672,
-        "otherPartyNif": "502530863",
-        "otherPartyName": "MOVIJOVEM-MOBILIDADE JUVENIL, COOP.INTERESSE PUB.RESPONSABILIDADE, LDA",
-        "object": "Aquisição de serviços de alojamento para requerentes de asilo e/ou de proteção internacional"
-      },
-      {
-        "id": 10875363,
-        "date": "2024-07-29",
-        "procedureType": "Concurso público",
-        "valueEUR": 200000,
-        "valueAmendedEUR": 200000,
-        "discountPct": 0,
-        "otherPartyNif": "503552119",
-        "otherPartyName": "Eduardo Serra Jorge & Associados - Sociedade de Advogados SPRL",
-        "object": "Aquisição de serviços jurídicos para patrocínio judiciário, em representação da AIMA, I.P.,"
-      },
-      {
-        "id": 11620829,
-        "date": "2025-08-01",
-        "procedureType": "Concurso público",
-        "valueEUR": 200000,
-        "valueAmendedEUR": 300000,
-        "discountPct": 0.7222,
-        "otherPartyNif": "502101210",
-        "otherPartyName": "Cuatrecasas, Gonçalves Pereira & Associados, Sociedade de Advogados, SP, RL.",
-        "object": "Aquisição de serviços jurídicos de patrocínio judiciário"
-      },
-      {
-        "id": 10816594,
-        "date": "2024-05-14",
-        "procedureType": "Concurso público",
-        "valueEUR": 198921.8,
-        "discountPct": 0.0748,
-        "otherPartyNif": "503470120",
-        "otherPartyName": "HCCM CONSULTING, S.A.",
-        "object": "Serviços para Evolução do SIGAP (Sistema de Informação e Gestão Automatizada de Processos)"
-      },
-      {
-        "id": 10608661,
-        "date": "2024-03-08",
-        "procedureType": "Concurso público",
-        "valueEUR": 193990,
-        "valueAmendedEUR": 289964,
-        "discountPct": 0.0301,
-        "otherPartyNif": "507791010",
-        "otherPartyName": "Topick World Lda",
-        "object": "Aquisição de Equipamentos para Validação de Documentos"
-      },
-      {
-        "id": 11862473,
-        "date": "2025-10-28",
-        "procedureType": "Concurso público",
-        "valueEUR": 191915,
-        "discountPct": 0.04,
-        "otherPartyNif": "513600728",
-        "otherPartyName": "WWS - Consultoria Informática, Lda",
-        "object": "Aquisição de serviços cloud Oracle"
       }
     ],
     "competitorTop": [],
@@ -634,8 +644,8 @@
       "valueEUR": 0
     },
     "buyerNotShown": {
-      "count": 262,
-      "valueEUR": 13576007.31
+      "count": 295,
+      "valueEUR": 16938330.32
     },
     "amendments": {
       "amendedContractCount": 0,
@@ -646,20 +656,26 @@
       "meanDiscountPct": null
     },
     "distinctBuyers": 0,
-    "distinctSuppliers": 169,
+    "distinctSuppliers": 178,
     "topBuyers": [],
     "topSuppliers": [
       {
         "nif": "500792887",
         "name": "Imprensa Nacional - Casa da Moeda, S.A.",
-        "count": 1,
-        "valueEUR": 3740984
+        "count": 2,
+        "valueEUR": 35091652.47
       },
       {
         "nif": "501326456",
         "name": "Prestibel - Empresa de Segurança, SA",
         "count": 4,
         "valueEUR": 3227129.23
+      },
+      {
+        "nif": "517986990",
+        "name": "Hexa Engineering Informatics Lda",
+        "count": 9,
+        "valueEUR": 2299798.97
       },
       {
         "nif": "980079659",
@@ -674,40 +690,34 @@
         "valueEUR": 1793401.52
       },
       {
-        "nif": "517986990",
-        "name": "Hexa Engineering Informatics Lda",
+        "nif": "510728189",
+        "name": "CLARANET II SOLUTIONS, S.A.",
+        "count": 6,
+        "valueEUR": 1300962.31
+      },
+      {
+        "nif": "503412031",
+        "name": "CLARANET PORTUGAL, S.A.",
         "count": 7,
-        "valueEUR": 1214709.97
+        "valueEUR": 1192733.31
+      },
+      {
+        "nif": "501325662",
+        "name": "Seminário Missões Nossa Senhora da Conceição",
+        "count": 3,
+        "valueEUR": 1110425
+      },
+      {
+        "nif": "502530863",
+        "name": "MOVIJOVEM - Mobilidade Juvenil, Coop. Int. Púb.Resp., Ldaª",
+        "count": 3,
+        "valueEUR": 1028113
       },
       {
         "nif": "600006662",
         "name": "Polícia de Segurança Pública",
         "count": 8,
         "valueEUR": 895534.95
-      },
-      {
-        "nif": "514061391",
-        "name": "JMC Cleaning Services",
-        "count": 1,
-        "valueEUR": 768371.63
-      },
-      {
-        "nif": "510728189",
-        "name": "CLARANET II SOLUTIONS, S.A.",
-        "count": 4,
-        "valueEUR": 722317.4
-      },
-      {
-        "nif": "503057703",
-        "name": "PASSEPARTOUT Viagens e Turismo Lda.",
-        "count": 1,
-        "valueEUR": 717000
-      },
-      {
-        "nif": "503013862",
-        "name": "Conselho Português para os Refugiados - CPR",
-        "count": 1,
-        "valueEUR": 698700
       }
     ]
   }

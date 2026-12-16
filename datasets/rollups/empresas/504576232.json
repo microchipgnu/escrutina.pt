@@ -1,19 +1,19 @@
 {
   "schemaVersion": 1,
   "nif": "504576232",
-  "canonicalName": "LAUTO - TRONCADIS S.A.",
+  "canonicalName": "E.Leclerc- Sociedade de Distribuição, S.A. Troncadis",
   "declaredNames": [
     "TRONCADIS - Sociedade de Distribuição, S.A.",
     "Troncadis - Sociedade de Distribuição, S.A."
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 17,
-    "supplierCount": 17,
-    "supplierTotalEUR": 292818.39,
+    "totalContracts": 18,
+    "supplierCount": 18,
+    "supplierTotalEUR": 357148.59,
     "buyerCount": 0,
     "buyerTotalEUR": 0
   },
@@ -30,8 +30,8 @@
       ],
       "ongoing": false,
       "exposure": {
-        "contractCount": 17,
-        "totalValueEUR": 292818.39,
+        "contractCount": 18,
+        "totalValueEUR": 357148.59,
         "ajusteDiretoCount": 5,
         "ajusteDiretoValueEUR": 61959.35,
         "distinctBuyers": 1,
@@ -54,8 +54,8 @@
       ],
       "ongoing": false,
       "exposure": {
-        "contractCount": 17,
-        "totalValueEUR": 292818.39,
+        "contractCount": 18,
+        "totalValueEUR": 357148.59,
         "ajusteDiretoCount": 5,
         "ajusteDiretoValueEUR": 61959.35,
         "distinctBuyers": 1,
@@ -167,8 +167,8 @@
       {
         "year": 2026,
         "supplier": {
-          "count": 1,
-          "valueEUR": 11411.91
+          "count": 2,
+          "valueEUR": 75742.11
         },
         "buyer": {
           "count": 0,
@@ -179,8 +179,8 @@
     ],
     "byProcedureType": {
       "Consulta Prévia": {
-        "count": 9,
-        "valueEUR": 224639.53
+        "count": 10,
+        "valueEUR": 288969.73
       },
       "Ajuste Direto Regime Geral": {
         "count": 5,
@@ -192,6 +192,15 @@
       }
     },
     "supplierTop": [
+      {
+        "id": 15461310,
+        "date": "2026-07-06",
+        "procedureType": "Consulta Prévia",
+        "valueEUR": 64330.2,
+        "otherPartyNif": "501120149",
+        "otherPartyName": "Município do Entroncamento",
+        "object": "AQUISIÇÃO DE PRODUTOS ALIMENTARES E DE HIGIENE PARA CABAZES SOLIDÁRIOS"
+      },
       {
         "id": 11225185,
         "date": "2025-02-03",
@@ -367,8 +376,8 @@
       {
         "nif": "501120149",
         "name": "Município do Entroncamento",
-        "count": 17,
-        "valueEUR": 292818.39
+        "count": 18,
+        "valueEUR": 357148.59
       }
     ],
     "topSuppliers": []

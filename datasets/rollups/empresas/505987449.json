@@ -1,21 +1,21 @@
 {
   "schemaVersion": 1,
   "nif": "505987449",
-  "canonicalName": "Município de Figueira de Castelo Rodrigo",
+  "canonicalName": "Municipio de Figueira de Castelo Rodrigo",
   "declaredNames": [
     "Município Figueira de Castelo Rodrigo",
     "Município de Figueira de Castelo Rodrigo"
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 889,
-    "supplierCount": 4,
-    "supplierTotalEUR": 28600,
-    "buyerCount": 885,
-    "buyerTotalEUR": 43456509.69
+    "totalContracts": 933,
+    "supplierCount": 5,
+    "supplierTotalEUR": 36600,
+    "buyerCount": 928,
+    "buyerTotalEUR": 45296007.87
   },
   "politicians": [
     {
@@ -30,15 +30,15 @@
       ],
       "ongoing": true,
       "exposure": {
-        "contractCount": 4,
-        "totalValueEUR": 28600,
+        "contractCount": 5,
+        "totalValueEUR": 36600,
         "ajusteDiretoCount": 4,
         "ajusteDiretoValueEUR": 28600,
-        "distinctBuyers": 1,
+        "distinctBuyers": 2,
         "firstYear": 2018,
-        "lastYear": 2020,
-        "duringLinkCount": 4,
-        "duringLinkValueEUR": 28600
+        "lastYear": 2026,
+        "duringLinkCount": 5,
+        "duringLinkValueEUR": 36600
       }
     },
     {
@@ -53,15 +53,15 @@
       ],
       "ongoing": true,
       "exposure": {
-        "contractCount": 4,
-        "totalValueEUR": 28600,
+        "contractCount": 5,
+        "totalValueEUR": 36600,
         "ajusteDiretoCount": 4,
         "ajusteDiretoValueEUR": 28600,
-        "distinctBuyers": 1,
+        "distinctBuyers": 2,
         "firstYear": 2018,
-        "lastYear": 2020,
-        "duringLinkCount": 4,
-        "duringLinkValueEUR": 28600
+        "lastYear": 2026,
+        "duringLinkCount": 5,
+        "duringLinkValueEUR": 36600
       }
     }
   ],
@@ -218,8 +218,8 @@
           "valueEUR": 0
         },
         "buyer": {
-          "count": 88,
-          "valueEUR": 4904853.74
+          "count": 92,
+          "valueEUR": 5424890.23
         },
         "competitorCount": 0
       },
@@ -238,12 +238,12 @@
       {
         "year": 2026,
         "supplier": {
-          "count": 0,
-          "valueEUR": 0
+          "count": 1,
+          "valueEUR": 8000
         },
         "buyer": {
-          "count": 45,
-          "valueEUR": 8275582.44
+          "count": 77,
+          "valueEUR": 9403647.56
         },
         "competitorCount": 0
       }
@@ -252,6 +252,10 @@
       "Ajuste Direto Regime Geral": {
         "count": 4,
         "valueEUR": 28600
+      },
+      "Contratação excluída II": {
+        "count": 1,
+        "valueEUR": 8000
       }
     },
     "supplierTop": [
@@ -261,7 +265,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 9200,
         "otherPartyNif": "501442600",
-        "otherPartyName": "Instituto do Emprego e da Formação Profissional, I. P.",
+        "otherPartyName": "Centro de Formação e Reabilitação Profissional de Alcoitão",
         "object": "Expediente nº 20184310544 - Aquisição de serviços de formação - Aluguer de espaço formativo - Sapador Florestal - EFA - Figueira de Castelo "
       },
       {
@@ -270,7 +274,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 9200,
         "otherPartyNif": "501442600",
-        "otherPartyName": "Instituto do Emprego e da Formação Profissional, I. P.",
+        "otherPartyName": "Centro de Formação e Reabilitação Profissional de Alcoitão",
         "object": "Aquisição de serviços de formação - Aluguer de espaço formativo - Sapador Florestal - EFA - Fig. Castelo Rodrigo"
       },
       {
@@ -279,8 +283,17 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 9200,
         "otherPartyNif": "501442600",
-        "otherPartyName": "Instituto do Emprego e da Formação Profissional, I. P.",
+        "otherPartyName": "Centro de Formação e Reabilitação Profissional de Alcoitão",
         "object": "Expediente nº 20204310176 - Aquisição de aluguer de espaço formativo - Agente em Geriatria - EFA - Figueira de Castelo Rodrigo"
+      },
+      {
+        "id": 15715627,
+        "date": "2026-09-25",
+        "procedureType": "Contratação excluída II",
+        "valueEUR": 8000,
+        "otherPartyNif": "504300156",
+        "otherPartyName": "Ciência Viva - Agência Nacional para a Cultura Científica e Tecnológica",
+        "object": "Aquisição de Serviços de Divulgação Científica e Tecnológica ao Centro Ciência Viva de Figueira de Castelo Rodrigo - Plataforma Ciência Aber"
       },
       {
         "id": 5023441,
@@ -288,7 +301,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 1000,
         "otherPartyNif": "501442600",
-        "otherPartyName": "Instituto do Emprego e da Formação Profissional, I. P.",
+        "otherPartyName": "Centro de Formação e Reabilitação Profissional de Alcoitão",
         "object": "Aquisição de serviços de formação - Aluguer de espaço formativo - Tec. Turismo Rural e Ambiental - Vida Ativa - Fig. Castelo Rodrigo"
       }
     ],
@@ -308,7 +321,7 @@
         "date": "2024-07-10",
         "procedureType": "Concurso público",
         "valueEUR": 1012208.27,
-        "valueAmendedEUR": 1045666.61,
+        "valueAmendedEUR": 1104196.46,
         "discountPct": 0.065,
         "otherPartyNif": "508307880",
         "otherPartyName": "BIOSFERA CONSTRUÇÕES, UNIPESSOAL, LDA",
@@ -413,6 +426,16 @@
         "otherPartyNif": "503115142",
         "otherPartyName": "JRL - José Reis Lopes & Filhos Lda",
         "object": "Ecoparque para a Mobilidade Urbana Sustentável - Castelo Rodrigo"
+      },
+      {
+        "id": 10836601,
+        "date": "2024-06-19",
+        "procedureType": "Concurso público",
+        "valueEUR": 332246.66,
+        "valueAmendedEUR": 340376.74,
+        "otherPartyNif": "513172670",
+        "otherPartyName": "Luzboa - Comercialização de Energia Lda",
+        "object": "Aquisição, por Lotes, de energia elétrica em Baixa Tensão Normal, Baixa Tensão Especial, Média Tensão e Iluminação Pública, para os Municípi"
       },
       {
         "id": 6517607,
@@ -544,6 +567,16 @@
         "otherPartyNif": "500072760",
         "otherPartyName": "SCHRÉDER ILUMINAÇÃO, SA",
         "object": "Eficiência Energética - Iluminação Cénica de Castelo Rodrigo e Ponte Sarmento Rodrigues"
+      },
+      {
+        "id": 15575507,
+        "date": "2026-08-18",
+        "procedureType": "Concurso público",
+        "valueEUR": 209998,
+        "discountPct": 0,
+        "otherPartyNif": "503534633",
+        "otherPartyName": "Irmãos J. Santos Lda",
+        "object": "Reparação da Cobertura do Pavilhão Multiusos"
       },
       {
         "id": 10866720,
@@ -756,6 +789,7 @@
         "date": "2025-09-30",
         "procedureType": "Consulta Prévia",
         "valueEUR": 136473.12,
+        "valueAmendedEUR": 149925,
         "otherPartyNif": "500563993",
         "otherPartyName": "António Saraiva e Filhos, Lda.",
         "object": "Melhoria da acessibilidade e mobilidade no acesso ao espaço público em F.C.R."
@@ -769,26 +803,6 @@
         "otherPartyNif": "505395649",
         "otherPartyName": "Simultâneo de Ideias e Musica Produção de Eventos Culturais, Lda",
         "object": "Aquisição de serviços para a produção do evento Festas da Vila/Feira Agrícola Transfronteiriça"
-      },
-      {
-        "id": 1069478,
-        "date": "2014-05-13",
-        "procedureType": "Concurso público",
-        "valueEUR": 130000,
-        "discountPct": 0,
-        "otherPartyNif": "500697370",
-        "otherPartyName": "Petrogal,S.A.",
-        "object": "Fornecimento contínuo de combustíveis para máquinas e viaturas do Município (Gasóleo Rodoviário)"
-      },
-      {
-        "id": 1473358,
-        "date": "2015-05-27",
-        "procedureType": "Concurso público",
-        "valueEUR": 130000,
-        "discountPct": 0,
-        "otherPartyNif": "500697370",
-        "otherPartyName": "Petróleos de Portual - Petrogal, S.A.",
-        "object": "Fornecimento contínuo de combustíveis para máquinas e viaturas do Município (Gasóleo Rodoviário)"
       }
     ],
     "competitorTop": [],
@@ -797,8 +811,8 @@
       "valueEUR": 0
     },
     "buyerNotShown": {
-      "count": 765,
-      "valueEUR": 21307293.18
+      "count": 801,
+      "valueEUR": 22673150.13
     },
     "amendments": {
       "amendedContractCount": 0,
@@ -808,14 +822,20 @@
       "withAnuncioCount": 0,
       "meanDiscountPct": null
     },
-    "distinctBuyers": 1,
-    "distinctSuppliers": 279,
+    "distinctBuyers": 2,
+    "distinctSuppliers": 291,
     "topBuyers": [
       {
         "nif": "501442600",
-        "name": "Instituto do Emprego e da Formação Profissional, I. P.",
+        "name": "Centro de Formação e Reabilitação Profissional de Alcoitão",
         "count": 4,
         "valueEUR": 28600
+      },
+      {
+        "nif": "504300156",
+        "name": "Ciência Viva - Agência Nacional para a Cultura Científica e Tecnológica",
+        "count": 1,
+        "valueEUR": 8000
       }
     ],
     "topSuppliers": [

@@ -7,12 +7,12 @@
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 12,
-    "supplierCount": 7,
-    "supplierTotalEUR": 51638.47,
+    "totalContracts": 15,
+    "supplierCount": 10,
+    "supplierTotalEUR": 64277.85,
     "buyerCount": 5,
     "buyerTotalEUR": 684061.12
   },
@@ -29,15 +29,15 @@
       ],
       "ongoing": false,
       "exposure": {
-        "contractCount": 8,
-        "totalValueEUR": 51879.42,
+        "contractCount": 10,
+        "totalValueEUR": 64277.85,
         "ajusteDiretoCount": 3,
         "ajusteDiretoValueEUR": 43043.84,
-        "distinctBuyers": 4,
+        "distinctBuyers": 5,
         "firstYear": 2014,
         "lastYear": 2026,
-        "duringLinkCount": 2,
-        "duringLinkValueEUR": 697.46
+        "duringLinkCount": 4,
+        "duringLinkValueEUR": 13095.89
       }
     }
   ],
@@ -154,8 +154,8 @@
       {
         "year": 2026,
         "supplier": {
-          "count": 2,
-          "valueEUR": 697.46
+          "count": 4,
+          "valueEUR": 13095.89
         },
         "buyer": {
           "count": 0,
@@ -169,13 +169,13 @@
         "count": 3,
         "valueEUR": 43043.84
       },
+      "Contratação excluída II": {
+        "count": 6,
+        "valueEUR": 13539.01
+      },
       "Consulta Prévia": {
         "count": 1,
         "valueEUR": 7695
-      },
-      "Contratação excluída II": {
-        "count": 4,
-        "valueEUR": 1140.58
       }
     },
     "supplierTop": [
@@ -198,12 +198,21 @@
         "object": "Aquisição de Serviços de Nadadores Salvadores para a Piscina Municipal"
       },
       {
+        "id": 15628795,
+        "date": "2026-04-23",
+        "procedureType": "Contratação excluída II",
+        "valueEUR": 12000,
+        "otherPartyNif": "508318262",
+        "otherPartyName": "Unidade Local de Saúde Tâmega e Sousa, E.P.E.",
+        "object": "08/CE.26.0753 PS Transporte de Doentes não urgentes _Público (A.H.B.V. Fafe)"
+      },
+      {
         "id": 10398412,
         "date": "2023-12-19",
         "procedureType": "Consulta Prévia",
         "valueEUR": 7695,
         "otherPartyNif": "501442600",
-        "otherPartyName": "Centro de Emprego e Formação Profissional de Entre Douro e Vouga",
+        "otherPartyName": "Centro de Formação e Reabilitação Profissional de Alcoitão",
         "object": "SERVIÇOS DE CEDÊNCIA DE ESPAÇOS PARA FORMAÇÃO PROFISSIONAL E SERVIÇOS CONEXOS, DESTINADOS AO DESENVOLVIMENTO DE AÇÃO DE FORMAÇÃO EFA NS DE O"
       },
       {
@@ -212,7 +221,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 6150,
         "otherPartyNif": "509436595",
-        "otherPartyName": "Águas do Noroeste, S. A.",
+        "otherPartyName": "Águas do Noroeste, SA",
         "object": "SERVIÇOS DE TRANSPORTE DE ÁGUA DOS BOMBEIROS VOLUNTÁRIOS DO MUNICÍPIO DE FAFE NE 3193317514 DOP"
       },
       {
@@ -221,8 +230,17 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 456.51,
         "otherPartyNif": "508142156",
-        "otherPartyName": "Unidade Local de Saúde de Gaia/Espinho, EPE",
+        "otherPartyName": "Unidade Local de Saúde de Gaia\\/Espinho, EPE",
         "object": "Serviços de Transporte de doentes"
+      },
+      {
+        "id": 15426853,
+        "date": "2026-07-28",
+        "procedureType": "Contratação excluída II",
+        "valueEUR": 398.43,
+        "otherPartyNif": "508142156",
+        "otherPartyName": "Unidade Local de Saúde de Gaia\\/Espinho, EPE",
+        "object": "Pedido de autorização para a regularização de despesa realizada com Corporações de Bombeiros"
       },
       {
         "id": 12079802,
@@ -230,7 +248,7 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 261.95,
         "otherPartyNif": "508142156",
-        "otherPartyName": "Unidade Local de Saúde de Gaia/Espinho, EPE",
+        "otherPartyName": "Unidade Local de Saúde de Gaia\\/Espinho, EPE",
         "object": "Regularização de Bombeiros"
       },
       {
@@ -239,7 +257,7 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 240.95,
         "otherPartyNif": "508142156",
-        "otherPartyName": "Unidade Local de Saúde de Gaia/Espinho, EPE",
+        "otherPartyName": "Unidade Local de Saúde de Gaia\\/Espinho, EPE",
         "object": "Transporte de Doentes"
       },
       {
@@ -248,7 +266,7 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 181.17,
         "otherPartyNif": "508142156",
-        "otherPartyName": "Unidade Local de Saúde de Gaia/Espinho, E. P. E.",
+        "otherPartyName": "Unidade Local de Saúde de Gaia\\/Espinho, EPE",
         "object": "Transporte de Doentes"
       }
     ],
@@ -279,7 +297,7 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 73423.88,
         "otherPartyNif": "508142156",
-        "otherPartyName": "Unidade Local de Saúde de Gaia/Espinho, E. P. E.",
+        "otherPartyName": "Unidade Local de Saúde de Gaia\\/Espinho, EPE",
         "object": "Transporte de Doentes"
       },
       {
@@ -288,7 +306,7 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 58162.07,
         "otherPartyNif": "508142156",
-        "otherPartyName": "Unidade Local de Saúde de Gaia/Espinho, EPE",
+        "otherPartyName": "Unidade Local de Saúde de Gaia\\/Espinho, EPE",
         "object": "Regularização de Bombeiros"
       },
       {
@@ -297,7 +315,7 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 43225.38,
         "otherPartyNif": "508142156",
-        "otherPartyName": "Unidade Local de Saúde de Gaia/Espinho, EPE",
+        "otherPartyName": "Unidade Local de Saúde de Gaia\\/Espinho, EPE",
         "object": "Transporte de Doentes"
       },
       {
@@ -306,7 +324,7 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 38993.6,
         "otherPartyNif": "508142156",
-        "otherPartyName": "Unidade Local de Saúde de Gaia/Espinho, E. P. E.",
+        "otherPartyName": "Unidade Local de Saúde de Gaia\\/Espinho, EPE",
         "object": "Transporte de Doentes"
       },
       {
@@ -315,7 +333,7 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 34487.14,
         "otherPartyNif": "508142156",
-        "otherPartyName": "Unidade Local de Saúde de Gaia/Espinho, E. P. E.",
+        "otherPartyName": "Unidade Local de Saúde de Gaia\\/Espinho, EPE",
         "object": "Transporte de Doentes"
       },
       {
@@ -324,7 +342,7 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 31425.25,
         "otherPartyNif": "508142156",
-        "otherPartyName": "Unidade Local de Saúde de Gaia/Espinho, EPE",
+        "otherPartyName": "Unidade Local de Saúde de Gaia\\/Espinho, EPE",
         "object": "Regularização de Bombeiros"
       },
       {
@@ -333,7 +351,7 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 25655.11,
         "otherPartyNif": "508142156",
-        "otherPartyName": "Unidade Local de Saúde de Gaia/Espinho, EPE",
+        "otherPartyName": "Unidade Local de Saúde de Gaia\\/Espinho, EPE",
         "object": "Regularização de Bombeiros"
       },
       {
@@ -342,7 +360,7 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 24980.74,
         "otherPartyNif": "508142156",
-        "otherPartyName": "Unidade Local de Saúde de Gaia/Espinho, E. P. E.",
+        "otherPartyName": "Unidade Local de Saúde de Gaia\\/Espinho, EPE",
         "object": "Transporte de Doentes"
       },
       {
@@ -351,7 +369,7 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 21985.3,
         "otherPartyNif": "508142156",
-        "otherPartyName": "Unidade Local de Saúde de Gaia/Espinho, E. P. E.",
+        "otherPartyName": "Unidade Local de Saúde de Gaia\\/Espinho, EPE",
         "object": "Transporte de Doentes"
       },
       {
@@ -361,7 +379,7 @@
         "valueEUR": 21287.2,
         "valueAmendedEUR": 21287.2,
         "otherPartyNif": "506841561",
-        "otherPartyName": "Munícipio de Fafe",
+        "otherPartyName": "Município de Fafe",
         "object": "Aquisição de Serviços de Nadadores Salvadores para a Piscina Municipal"
       },
       {
@@ -370,7 +388,7 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 18165.88,
         "otherPartyNif": "508142156",
-        "otherPartyName": "Unidade Local de Saúde de Gaia/Espinho, EPE",
+        "otherPartyName": "Unidade Local de Saúde de Gaia\\/Espinho, EPE",
         "object": "Transporte de Doentes"
       },
       {
@@ -379,7 +397,7 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 18085.89,
         "otherPartyNif": "508142156",
-        "otherPartyName": "Unidade Local de Saúde de Gaia/Espinho, E. P. E.",
+        "otherPartyName": "Unidade Local de Saúde de Gaia\\/Espinho, EPE",
         "object": "Transporte de Doentes"
       },
       {
@@ -388,7 +406,7 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 15838.75,
         "otherPartyNif": "508142156",
-        "otherPartyName": "Unidade Local de Saúde de Gaia/Espinho, EPE",
+        "otherPartyName": "Unidade Local de Saúde de Gaia\\/Espinho, EPE",
         "object": "Transporte de Doentes"
       },
       {
@@ -397,7 +415,7 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 15564.51,
         "otherPartyNif": "508142156",
-        "otherPartyName": "Unidade Local de Saúde de Gaia/Espinho, EPE",
+        "otherPartyName": "Unidade Local de Saúde de Gaia\\/Espinho, EPE",
         "object": "Regularização de Bombeiros"
       },
       {
@@ -406,7 +424,7 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 15452.09,
         "otherPartyNif": "508142156",
-        "otherPartyName": "Unidade Local de Saúde de Gaia/Espinho, EPE",
+        "otherPartyName": "Unidade Local de Saúde de Gaia\\/Espinho, EPE",
         "object": "Regularização de Bombeiros"
       },
       {
@@ -415,7 +433,7 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 15094.26,
         "otherPartyNif": "508142156",
-        "otherPartyName": "Unidade Local de Saúde de Gaia/Espinho, EPE",
+        "otherPartyName": "Unidade Local de Saúde de Gaia\\/Espinho, EPE",
         "object": "Regularização de Bombeiros"
       },
       {
@@ -424,7 +442,7 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 11377.29,
         "otherPartyNif": "508142156",
-        "otherPartyName": "Unidade Local de Saúde de Gaia/Espinho, EPE",
+        "otherPartyName": "Unidade Local de Saúde de Gaia\\/Espinho, EPE",
         "object": "Regularização de Bombeiros"
       },
       {
@@ -433,7 +451,7 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 11143.2,
         "otherPartyNif": "508142156",
-        "otherPartyName": "Unidade Local de Saúde de Gaia/Espinho, EPE",
+        "otherPartyName": "Unidade Local de Saúde de Gaia\\/Espinho, EPE",
         "object": "Regularização de Bombeiros"
       },
       {
@@ -442,7 +460,7 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 10312.2,
         "otherPartyNif": "508142156",
-        "otherPartyName": "Unidade Local de Saúde de Gaia/Espinho, EPE",
+        "otherPartyName": "Unidade Local de Saúde de Gaia\\/Espinho, EPE",
         "object": "Transporte de Doentes"
       },
       {
@@ -451,7 +469,7 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 10035.43,
         "otherPartyNif": "508142156",
-        "otherPartyName": "Unidade Local de Saúde de Gaia/Espinho, EPE",
+        "otherPartyName": "Unidade Local de Saúde de Gaia\\/Espinho, EPE",
         "object": "Transporte de Doentes"
       },
       {
@@ -460,7 +478,7 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 9820.48,
         "otherPartyNif": "508142156",
-        "otherPartyName": "Unidade Local de Saúde de Gaia/Espinho, EPE",
+        "otherPartyName": "Unidade Local de Saúde de Gaia\\/Espinho, EPE",
         "object": "Transporte de Doentes"
       },
       {
@@ -469,7 +487,7 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 9411.9,
         "otherPartyNif": "508142156",
-        "otherPartyName": "Unidade Local de Saúde de Gaia/Espinho, EPE",
+        "otherPartyName": "Unidade Local de Saúde de Gaia\\/Espinho, EPE",
         "object": "Transporte de Doentes"
       },
       {
@@ -478,7 +496,7 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 9021.94,
         "otherPartyNif": "508142156",
-        "otherPartyName": "Unidade Local de Saúde de Gaia/Espinho, E. P. E.",
+        "otherPartyName": "Unidade Local de Saúde de Gaia\\/Espinho, EPE",
         "object": "Transporte de Doentes"
       },
       {
@@ -487,7 +505,7 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 8416.01,
         "otherPartyNif": "508142156",
-        "otherPartyName": "Unidade Local de Saúde de Gaia/Espinho, E. P. E.",
+        "otherPartyName": "Unidade Local de Saúde de Gaia\\/Espinho, EPE",
         "object": "Transporte de Doentes"
       },
       {
@@ -496,7 +514,7 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 8217.26,
         "otherPartyNif": "508142156",
-        "otherPartyName": "Unidade Local de Saúde de Gaia/Espinho, E. P. E.",
+        "otherPartyName": "Unidade Local de Saúde de Gaia\\/Espinho, EPE",
         "object": "Transporte de Doentes"
       }
     ],
@@ -516,7 +534,7 @@
       "withAnuncioCount": 0,
       "meanDiscountPct": null
     },
-    "distinctBuyers": 4,
+    "distinctBuyers": 5,
     "distinctSuppliers": 2,
     "topBuyers": [
       {
@@ -526,22 +544,28 @@
         "valueEUR": 36893.84
       },
       {
+        "nif": "508318262",
+        "name": "Unidade Local de Saúde Tâmega e Sousa, E.P.E.",
+        "count": 1,
+        "valueEUR": 12000
+      },
+      {
         "nif": "501442600",
-        "name": "Centro de Emprego e Formação Profissional de Entre Douro e Vouga",
+        "name": "Centro de Formação e Reabilitação Profissional de Alcoitão",
         "count": 1,
         "valueEUR": 7695
       },
       {
         "nif": "509436595",
-        "name": "Águas do Noroeste, S. A.",
+        "name": "Águas do Noroeste, SA",
         "count": 1,
         "valueEUR": 6150
       },
       {
         "nif": "508142156",
-        "name": "Unidade Local de Saúde de Gaia/Espinho, E. P. E.",
-        "count": 4,
-        "valueEUR": 1140.58
+        "name": "Unidade Local de Saúde de Gaia\\/Espinho, EPE",
+        "count": 5,
+        "valueEUR": 1539.01
       }
     ],
     "topSuppliers": [

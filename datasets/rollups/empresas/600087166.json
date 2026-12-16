@@ -7,14 +7,14 @@
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 37,
+    "totalContracts": 40,
     "supplierCount": 0,
     "supplierTotalEUR": 0,
-    "buyerCount": 37,
-    "buyerTotalEUR": 1076612.01
+    "buyerCount": 40,
+    "buyerTotalEUR": 1206417.64
   },
   "politicians": [
     {
@@ -76,8 +76,8 @@
           "valueEUR": 0
         },
         "buyer": {
-          "count": 9,
-          "valueEUR": 398194.92
+          "count": 12,
+          "valueEUR": 528000.55
         },
         "competitorCount": 0
       }
@@ -94,6 +94,16 @@
         "otherPartyNif": "512101507",
         "otherPartyName": "EPS Construções Unipessoal Lda",
         "object": "EMPREITADA DE \"REABILITAÇÃO DE MORADIA NA RUA DAS ROSAS, 19, LOTEAMENTO DE NOSSA SENHORA DE FÁTIMA, LOTE 28, FREGUESIA DE RABO DE PEIXE, CON"
+      },
+      {
+        "id": 15370299,
+        "date": "2026-07-25",
+        "procedureType": "Concurso público",
+        "valueEUR": 74986.03,
+        "discountPct": 0.0002,
+        "otherPartyNif": "512101507",
+        "otherPartyName": "EPS Construções Unipessoal Lda",
+        "object": "EMPREITADA DE \"RECUPERAÇÃO DE MORADIA UNIFAMLIAR SITA À RUA PADRE AGOSTINHO INÁCIO MACHADO, 90, FREGUESIA DE SANTA CRUZ, CONCELHO DA LAGOA, "
       },
       {
         "id": 11559426,
@@ -156,6 +166,7 @@
         "date": "2026-03-03",
         "procedureType": "Concurso público",
         "valueEUR": 50999,
+        "valueAmendedEUR": 57246.71,
         "discountPct": 0,
         "otherPartyNif": "512101507",
         "otherPartyName": "EPS Construções Unipessoal Lda",
@@ -182,10 +193,20 @@
         "object": "Aquisição de Serviços de \"Avaliação patológica, levantamento arquitetónico e elaboração de Projetos de execução em 2025 para reabilitação de"
       },
       {
+        "id": 15515680,
+        "date": "2026-08-19",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 42619.6,
+        "otherPartyNif": "515837245",
+        "otherPartyName": "Terceirasegur Lda",
+        "object": "AJUSTE DIRETO URGÊNCIA IMPERIOSA Prestação de Serviços de Vigilância e Segurança Privada no Bairro  Nascer do Sol e Antiga Escola (American"
+      },
+      {
         "id": 10966779,
         "date": "2024-09-30",
         "procedureType": "Concurso público",
         "valueEUR": 37510,
+        "valueAmendedEUR": 51760,
         "discountPct": 0.2498,
         "otherPartyNif": "512014647",
         "otherPartyName": "Gabinete 118 - Gestão de Obras e Projectos, Lda.",
@@ -206,6 +227,7 @@
         "date": "2025-06-18",
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 33660,
+        "valueAmendedEUR": 33660,
         "otherPartyNif": "512060924",
         "otherPartyName": "FIT - Fabrico e Instalações Técnicas, Lda",
         "object": "AQUISIÇÃO DE SERVIÇOS DE MANUTENÇÃO CONTINUADA DE SISTEMAS DE PRODUÇÃO DE ÁGUA QUENTE SANITÁRIA (AQS) EM DIVERSAS MORADIAS DA ILHA DE SÃO MI"
@@ -348,6 +370,15 @@
         "object": "AQUISIÇÃO DE SERVIÇOS DE COORDENAÇÃO E FISCALIZAÇÃO DA EMPREITADA DE EXECUÇÃO DAS INFRAESTRUTURAS DO LOTEAMENTO DAS CANDEIAS, FREGUESIA DOS "
       },
       {
+        "id": 15519133,
+        "date": "2026-07-09",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 12200,
+        "otherPartyNif": "512058024",
+        "otherPartyName": "Costa Poim - Fiscalização, Estudos e Projetos de Engenharia Lda.",
+        "object": "REVISÃO DOS PROJETOS DE EXECUÇÃO DA 2ª FASE DA RECONVERSÃO URBANÍSTICA E HABITACIONAL DO BAIRRO DA TERRA CHÃ, ANGRA DO HEROÍSMO, ILHA TERCEI"
+      },
+      {
         "id": 11216367,
         "date": "2025-01-31",
         "procedureType": "Concurso público",
@@ -448,14 +479,14 @@
       "meanDiscountPct": null
     },
     "distinctBuyers": 0,
-    "distinctSuppliers": 17,
+    "distinctSuppliers": 18,
     "topBuyers": [],
     "topSuppliers": [
       {
         "nif": "512101507",
         "name": "EPS Construções Unipessoal Lda",
-        "count": 4,
-        "valueEUR": 233996
+        "count": 5,
+        "valueEUR": 308982.03
       },
       {
         "nif": "512044635",
@@ -472,8 +503,8 @@
       {
         "nif": "512058024",
         "name": "Costa Poim - Fiscalização, Estudos e Projetos de Engenharia Lda.",
-        "count": 5,
-        "valueEUR": 84755.2
+        "count": 6,
+        "valueEUR": 96955.2
       },
       {
         "nif": "504083767",
@@ -494,6 +525,12 @@
         "valueEUR": 66344
       },
       {
+        "nif": "515837245",
+        "name": "Terceirasegur Lda",
+        "count": 1,
+        "valueEUR": 42619.6
+      },
+      {
         "nif": "512014647",
         "name": "Gabinete 118 - Gestão de Obras e Projectos, Lda.",
         "count": 1,
@@ -504,12 +541,6 @@
         "name": "FIT - Fabrico e Instalações Técnicas, Lda",
         "count": 1,
         "valueEUR": 33660
-      },
-      {
-        "nif": "512000956",
-        "name": "J.H.Ornelas & Cª., SUC., Lda.",
-        "count": 1,
-        "valueEUR": 33478.29
       }
     ]
   }

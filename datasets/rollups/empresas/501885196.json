@@ -7,14 +7,14 @@
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 17,
+    "totalContracts": 26,
     "supplierCount": 7,
     "supplierTotalEUR": 52413.17,
-    "buyerCount": 10,
-    "buyerTotalEUR": 1031045.38
+    "buyerCount": 19,
+    "buyerTotalEUR": 1702061.53
   },
   "politicians": [
     {
@@ -157,8 +157,8 @@
           "valueEUR": 0
         },
         "buyer": {
-          "count": 6,
-          "valueEUR": 489581.64
+          "count": 9,
+          "valueEUR": 671016.15
         },
         "competitorCount": 0
       }
@@ -260,15 +260,26 @@
         "date": "2026-06-15",
         "procedureType": "Consulta Prévia Simplificada",
         "valueEUR": 154009.67,
+        "valueAmendedEUR": 154009.67,
         "otherPartyNif": "513880240",
         "otherPartyName": "Circuito Perfeito, Lda.",
         "object": "Aquisição de Material Clínico e Ajudas Técnicas"
+      },
+      {
+        "id": 15765152,
+        "date": "2026-09-21",
+        "procedureType": "Consulta Prévia",
+        "valueEUR": 139232.26,
+        "otherPartyNif": "509786740",
+        "otherPartyName": "Construções Leonel Nascimento Rodrigues, Unipessoal Lda",
+        "object": "Reconstrução do Telhado do Lar de Santo António derivado a estragos da Tempestade Kristin"
       },
       {
         "id": 15182003,
         "date": "2026-06-05",
         "procedureType": "Consulta Prévia Simplificada",
         "valueEUR": 129215.05,
+        "valueAmendedEUR": 129215.05,
         "otherPartyNif": "517003309",
         "otherPartyName": "UNIVERSO PLENO, UNIPESSOAL, LDA",
         "object": "Aquisição de Mobiliário"
@@ -278,6 +289,7 @@
         "date": "2026-06-23",
         "procedureType": "Consulta Prévia Simplificada",
         "valueEUR": 110695.35,
+        "valueAmendedEUR": 110695.35,
         "otherPartyNif": "513704019",
         "otherPartyName": "Caixibérica - Sistemas de Alumínio e PVC, Lda.",
         "object": "Fornecimento de Caixilharias"
@@ -296,6 +308,7 @@
         "date": "2026-07-07",
         "procedureType": "Consulta Prévia",
         "valueEUR": 37103.23,
+        "valueAmendedEUR": 37103.23,
         "otherPartyNif": "505459485",
         "otherPartyName": "ORTOGIL, comércio de Produtos Ortopédicos, Lda",
         "object": "Aquisição de Material de Reabilitação"
@@ -314,6 +327,7 @@
         "date": "2026-06-05",
         "procedureType": "Consulta Prévia",
         "valueEUR": 33127.84,
+        "valueAmendedEUR": 33127.84,
         "otherPartyNif": "503355542",
         "otherPartyName": "O VARANDÃO, LDA",
         "object": "Aquisição de Equipamentos de Hotelaria, Restauração e Limpeza"
@@ -332,9 +346,19 @@
         "date": "2026-06-15",
         "procedureType": "Consulta Prévia",
         "valueEUR": 25430.5,
+        "valueAmendedEUR": 25430.5,
         "otherPartyNif": "507947762",
         "otherPartyName": "Toque Têxtil - Distribuição e Comércio, Lda",
         "object": "Aquisição de Material Têxtil"
+      },
+      {
+        "id": 15428322,
+        "date": "2026-07-29",
+        "procedureType": "Consulta Prévia",
+        "valueEUR": 24202.25,
+        "otherPartyNif": "516463080",
+        "otherPartyName": "Índices e Fragmentos, Unipessoal Lda",
+        "object": "Aquisição de material informático"
       },
       {
         "id": 1184427,
@@ -344,6 +368,15 @@
         "otherPartyNif": "508853443",
         "otherPartyName": "CNV - Construções Nuno Vicente, unipessoal, lda",
         "object": "Beneficiação e adaptação da sede do CLDS+"
+      },
+      {
+        "id": 15565231,
+        "date": "2026-08-31",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 18000,
+        "otherPartyNif": "516215825",
+        "otherPartyName": "Nelson Filipe Gaspar, Unipessoal Lda",
+        "object": "Aquisição de Serviços de Pintura de Divisões da UCCI"
       }
     ],
     "competitorTop": [],
@@ -364,7 +397,7 @@
       "meanDiscountPct": null
     },
     "distinctBuyers": 1,
-    "distinctSuppliers": 12,
+    "distinctSuppliers": 15,
     "topBuyers": [
       {
         "nif": "506932273",
@@ -391,6 +424,12 @@
         "name": "Circuito Perfeito, Lda.",
         "count": 1,
         "valueEUR": 154009.67
+      },
+      {
+        "nif": "509786740",
+        "name": "Construções Leonel Nascimento Rodrigues, Unipessoal Lda",
+        "count": 1,
+        "valueEUR": 139232.26
       },
       {
         "nif": "517003309",
@@ -427,12 +466,6 @@
         "name": "O VARANDÃO, LDA",
         "count": 1,
         "valueEUR": 33127.84
-      },
-      {
-        "nif": "504135759",
-        "name": "Stand Frigi, Lda.",
-        "count": 1,
-        "valueEUR": 28950
       }
     ]
   }

@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
   "nif": "513447660",
-  "canonicalName": "APCP Associação Portuguesa dos Contratos Públicos",
+  "canonicalName": "APCP - Associação Portuguesa dos Contratos Públicos",
   "declaredNames": [
     "Associação Portuguesa Contratos Públicos"
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 21,
-    "supplierCount": 9,
-    "supplierTotalEUR": 415013.5,
+    "totalContracts": 23,
+    "supplierCount": 11,
+    "supplierTotalEUR": 431823.5,
     "buyerCount": 12,
     "buyerTotalEUR": 124015.91
   },
@@ -29,11 +29,11 @@
       ],
       "ongoing": false,
       "exposure": {
-        "contractCount": 9,
-        "totalValueEUR": 415013.5,
-        "ajusteDiretoCount": 8,
-        "ajusteDiretoValueEUR": 49073.5,
-        "distinctBuyers": 8,
+        "contractCount": 11,
+        "totalValueEUR": 431823.5,
+        "ajusteDiretoCount": 9,
+        "ajusteDiretoValueEUR": 59883.5,
+        "distinctBuyers": 10,
         "firstYear": 2017,
         "lastYear": 2026,
         "duringLinkCount": 0,
@@ -118,8 +118,8 @@
       {
         "year": 2026,
         "supplier": {
-          "count": 1,
-          "valueEUR": 365940
+          "count": 3,
+          "valueEUR": 382750
         },
         "buyer": {
           "count": 0,
@@ -130,12 +130,12 @@
     ],
     "byProcedureType": {
       "Contratação excluída II": {
-        "count": 1,
-        "valueEUR": 365940
+        "count": 2,
+        "valueEUR": 371940
       },
       "Ajuste Direto Regime Geral": {
-        "count": 8,
-        "valueEUR": 49073.5
+        "count": 9,
+        "valueEUR": 59883.5
       }
     },
     "supplierTop": [
@@ -167,6 +167,15 @@
         "object": "Capacitação dos recursos humanos da Fundação do Desporto na área da contratação pública"
       },
       {
+        "id": 15899221,
+        "date": "2026-11-02",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 10810,
+        "otherPartyNif": "500122237",
+        "otherPartyName": "Fundação INATEL",
+        "object": "Serviços de formação e sensibilização em matéria de prevenção da corrupção e infrações conexas, no âmbito do Regime Geral de Prevenção da Co"
+      },
+      {
         "id": 7331926,
         "date": "2020-12-10",
         "procedureType": "Ajuste Direto Regime Geral",
@@ -174,6 +183,15 @@
         "otherPartyNif": "513471855",
         "otherPartyName": "MARTRAIN, C. R. L.",
         "object": "PRESTAÇÃO DE SERVIÇOS DE ASSESSORIA ESPECIALIZADA DE ACOMPANHAMENTO À GESTÃO FORMAL E FINANCEIRA DE PROJETO CO-FINANCIADO PELO INTERREG"
+      },
+      {
+        "id": 15926773,
+        "date": "2026-10-27",
+        "procedureType": "Contratação excluída II",
+        "valueEUR": 6000,
+        "otherPartyNif": "508889910",
+        "otherPartyName": "Comunidade Intermunicipal do Tâmega e Sousa",
+        "object": "Aquisição de Serviços de Formação para o curso “Revisão ao Código dos Contratos Públicos - alterações e impactos práticos – ação 1 e 2”"
       },
       {
         "id": 7834497,
@@ -199,7 +217,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 250,
         "otherPartyNif": "506362299",
-        "otherPartyName": "Instituto Português de Oncologia do Porto Francisco Gentil, E. P. E.",
+        "otherPartyName": "Instituto Português de Oncologia do Porto Francisco Gentil, EPE",
         "object": "FORMAÇÃO Colaboradores \"CONTRATAÇÃO PÚBLICA: BREVES NOÇÕES E RESPONSABILIDADES \""
       },
       {
@@ -208,7 +226,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 185,
         "otherPartyNif": "600010180",
-        "otherPartyName": "Estado-Maior-General das Forças Armadas (EMGFA)",
+        "otherPartyName": "ESTADO-MAIOR-GENERAL DAS FORÇAS ARMADAS",
         "object": "FORMAÇÃO BASE GOV"
       },
       {
@@ -217,7 +235,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 8.5,
         "otherPartyNif": "500971285",
-        "otherPartyName": "Associação Comercial de Braga - Comércio, Turismo e Serviços",
+        "otherPartyName": "AEBraga - Associação Empresarial de Braga",
         "object": "Aquisição de serviços de cedência de salas de formação"
       }
     ],
@@ -355,7 +373,7 @@
       "withAnuncioCount": 0,
       "meanDiscountPct": null
     },
-    "distinctBuyers": 8,
+    "distinctBuyers": 10,
     "distinctSuppliers": 7,
     "topBuyers": [
       {
@@ -377,10 +395,22 @@
         "valueEUR": 17430
       },
       {
+        "nif": "500122237",
+        "name": "Fundação INATEL",
+        "count": 1,
+        "valueEUR": 10810
+      },
+      {
         "nif": "513471855",
         "name": "MARTRAIN, C. R. L.",
         "count": 1,
         "valueEUR": 8000
+      },
+      {
+        "nif": "508889910",
+        "name": "Comunidade Intermunicipal do Tâmega e Sousa",
+        "count": 1,
+        "valueEUR": 6000
       },
       {
         "nif": "502128020",
@@ -390,19 +420,19 @@
       },
       {
         "nif": "506362299",
-        "name": "Instituto Português de Oncologia do Porto Francisco Gentil, E. P. E.",
+        "name": "Instituto Português de Oncologia do Porto Francisco Gentil, EPE",
         "count": 1,
         "valueEUR": 250
       },
       {
         "nif": "600010180",
-        "name": "Estado-Maior-General das Forças Armadas (EMGFA)",
+        "name": "ESTADO-MAIOR-GENERAL DAS FORÇAS ARMADAS",
         "count": 1,
         "valueEUR": 185
       },
       {
         "nif": "500971285",
-        "name": "Associação Comercial de Braga - Comércio, Turismo e Serviços",
+        "name": "AEBraga - Associação Empresarial de Braga",
         "count": 1,
         "valueEUR": 8.5
       }

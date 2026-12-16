@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
   "nif": "500110379",
-  "canonicalName": "União Velocipédica Portuguesa-Federação Portuguesa de Ciclismo",
+  "canonicalName": "Federação Portuguesa Ciclismo",
   "declaredNames": [
     "Federação Portuguesa de Ciclismo"
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 22,
-    "supplierCount": 21,
-    "supplierTotalEUR": 710510,
+    "totalContracts": 30,
+    "supplierCount": 29,
+    "supplierTotalEUR": 972010,
     "buyerCount": 1,
     "buyerTotalEUR": 73052.5
   },
@@ -29,15 +29,15 @@
       ],
       "ongoing": false,
       "exposure": {
-        "contractCount": 22,
-        "totalValueEUR": 747010,
-        "ajusteDiretoCount": 14,
-        "ajusteDiretoValueEUR": 420210,
-        "distinctBuyers": 10,
+        "contractCount": 29,
+        "totalValueEUR": 972010,
+        "ajusteDiretoCount": 16,
+        "ajusteDiretoValueEUR": 522710,
+        "distinctBuyers": 15,
         "firstYear": 2015,
         "lastYear": 2026,
-        "duringLinkCount": 19,
-        "duringLinkValueEUR": 590210
+        "duringLinkCount": 21,
+        "duringLinkValueEUR": 642710
       }
     }
   ],
@@ -142,8 +142,8 @@
       {
         "year": 2024,
         "supplier": {
-          "count": 3,
-          "valueEUR": 109000
+          "count": 4,
+          "valueEUR": 134000
         },
         "buyer": {
           "count": 0,
@@ -154,8 +154,8 @@
       {
         "year": 2025,
         "supplier": {
-          "count": 4,
-          "valueEUR": 135000
+          "count": 5,
+          "valueEUR": 162500
         },
         "buyer": {
           "count": 0,
@@ -166,8 +166,8 @@
       {
         "year": 2026,
         "supplier": {
-          "count": 3,
-          "valueEUR": 156800
+          "count": 8,
+          "valueEUR": 329300
         },
         "buyer": {
           "count": 0,
@@ -178,19 +178,28 @@
     ],
     "byProcedureType": {
       "Ajuste Direto Regime Geral": {
-        "count": 14,
-        "valueEUR": 420210
+        "count": 16,
+        "valueEUR": 522710
+      },
+      "Contratação excluída II": {
+        "count": 9,
+        "valueEUR": 229000
       },
       "Consulta Prévia": {
         "count": 4,
         "valueEUR": 220300
-      },
-      "Contratação excluída II": {
-        "count": 4,
-        "valueEUR": 106500
       }
     },
     "supplierTop": [
+      {
+        "id": 15469219,
+        "date": "2026-08-07",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 95000,
+        "otherPartyNif": "501272968",
+        "otherPartyName": "Município de Elvas",
+        "object": "Aquisição de serviços destinada á chegada da 3.ª etapa da 87.ª Volta a Portugal em Bicicleta 2026, na cidade de Elvas"
+      },
       {
         "id": 14370545,
         "date": "2026-03-24",
@@ -300,6 +309,24 @@
         "object": "Contrato de patrocínio"
       },
       {
+        "id": 15678413,
+        "date": "2026-02-18",
+        "procedureType": "Contratação excluída II",
+        "valueEUR": 35000,
+        "otherPartyNif": "506833224",
+        "otherPartyName": "Municipio de Vila Real de Santo António",
+        "object": "52 ª edição da Volta ao Algarve em Bicicleta - atribuição de apoio financeiro"
+      },
+      {
+        "id": 15628965,
+        "date": "2025-07-14",
+        "procedureType": "Contratação excluída II",
+        "valueEUR": 27500,
+        "otherPartyNif": "506833224",
+        "otherPartyName": "Municipio de Vila Real de Santo António",
+        "object": "Apoio financeiro à realização de uma etapa da 51º Volta ao Algarve em Bicicleta no concelho de VRSA"
+      },
+      {
         "id": 11522351,
         "date": "2025-05-16",
         "procedureType": "Contratação excluída II",
@@ -307,6 +334,15 @@
         "otherPartyNif": "500745471",
         "otherPartyName": "Santa Casa da Misericórdia de Lisboa",
         "object": "Contrato de Patrocínio"
+      },
+      {
+        "id": 15600700,
+        "date": "2024-02-16",
+        "procedureType": "Contratação excluída II",
+        "valueEUR": 25000,
+        "otherPartyNif": "506833224",
+        "otherPartyName": "Municipio de Vila Real de Santo António",
+        "object": "50ª edição da Volta ao Algarve em Bicicleta - Pedido de apoio financeiro"
       },
       {
         "id": 9826222,
@@ -336,6 +372,15 @@
         "object": "Organização da partida da 1ª etapa da Volta a Portugal em Bicicleta"
       },
       {
+        "id": 15427876,
+        "date": "2026-05-06",
+        "procedureType": "Contratação excluída II",
+        "valueEUR": 20000,
+        "otherPartyNif": "507718640",
+        "otherPartyName": "Ágora - Cultura e Desporto do Porto, E.M., S.A.",
+        "object": "Contrato-Programa de desenvolvimento desportivo - Federação Portuguesa de Ciclismo"
+      },
+      {
         "id": 5761469,
         "date": "2019-07-22",
         "procedureType": "Ajuste Direto Regime Geral",
@@ -359,7 +404,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 16000,
         "otherPartyNif": "508817897",
-        "otherPartyName": "Turismo do Alentejo, E. R. T.",
+        "otherPartyName": "Turismo do Alentejo, ERT",
         "object": "Homologação da Rede de Cycling do Alentejo e Ribatejo"
       },
       {
@@ -370,6 +415,15 @@
         "otherPartyNif": "507925270",
         "otherPartyName": "ADXTUR - Agência para o Desenvolvimento Turístico das Aldeias do Xisto",
         "object": "•\tClássica Aldeias do Xisto:\no\tOrganização, preparação e planificação das ações, em articulação com a ADXTUR;\no\tRealização e acompanhamento "
+      },
+      {
+        "id": 15464878,
+        "date": "2026-07-28",
+        "procedureType": "Contratação excluída II",
+        "valueEUR": 15000,
+        "otherPartyNif": "506780902",
+        "otherPartyName": "Município do Cartaxo",
+        "object": "Aquisição de serviços para Realização dos Campeonatos Nacionais de Ciclismo de Estrada Juvenis, Cadetes e Juniores 2026"
       },
       {
         "id": 7867995,
@@ -388,6 +442,15 @@
         "otherPartyNif": "501090436",
         "otherPartyName": "Município de Águeda",
         "object": "Aquisição de serviços para a organização da Chegada da 2ª Etapa da Volta a Portugal Feminina Cofidis 2025"
+      },
+      {
+        "id": 15464567,
+        "date": "2026-08-07",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 7500,
+        "otherPartyNif": "506613461",
+        "otherPartyName": "Município de Vila Viçosa",
+        "object": "Aquisição de serviços para instalação de duas Meta Volante da 87.ª Volta a Portugal em Bicicleta"
       }
     ],
     "buyerTop": [
@@ -419,7 +482,7 @@
       "withAnuncioCount": 0,
       "meanDiscountPct": null
     },
-    "distinctBuyers": 10,
+    "distinctBuyers": 15,
     "distinctSuppliers": 1,
     "topBuyers": [
       {
@@ -447,6 +510,18 @@
         "valueEUR": 96500
       },
       {
+        "nif": "501272968",
+        "name": "Município de Elvas",
+        "count": 1,
+        "valueEUR": 95000
+      },
+      {
+        "nif": "506833224",
+        "name": "Municipio de Vila Real de Santo António",
+        "count": 3,
+        "valueEUR": 87500
+      },
+      {
         "nif": "508831725",
         "name": "Comunidade Intermunicipal da Beira Baixa",
         "count": 1,
@@ -459,28 +534,16 @@
         "valueEUR": 20000
       },
       {
+        "nif": "507718640",
+        "name": "Ágora - Cultura e Desporto do Porto, E.M., S.A.",
+        "count": 1,
+        "valueEUR": 20000
+      },
+      {
         "nif": "507709705",
         "name": "Aldeias Históricas de Portugal - Associação de Desenvolvimento Turístico",
         "count": 1,
         "valueEUR": 19950
-      },
-      {
-        "nif": "508817897",
-        "name": "Turismo do Alentejo, E. R. T.",
-        "count": 1,
-        "valueEUR": 16000
-      },
-      {
-        "nif": "501090436",
-        "name": "Município de Águeda",
-        "count": 1,
-        "valueEUR": 10000
-      },
-      {
-        "nif": "501294996",
-        "name": "Município de Loures",
-        "count": 1,
-        "valueEUR": 10000
       }
     ],
     "topSuppliers": [

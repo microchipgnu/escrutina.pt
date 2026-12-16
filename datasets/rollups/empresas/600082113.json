@@ -5,6 +5,7 @@
   "declaredNames": [
     "Gabinete do Ministro de Estado e das Finanças",
     "Gabinete do Secretário de Estado Adjunto e das Finanças",
+    "Gabinete do Secretário de Estado do Tesouro e das Finanças",
     "Governo da República Portuguesa",
     "Ministério das Finanças",
     "Ministério das Finanças - XXIII Governo de Portugal",
@@ -16,14 +17,14 @@
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 125,
+    "totalContracts": 132,
     "supplierCount": 0,
     "supplierTotalEUR": 0,
-    "buyerCount": 125,
-    "buyerTotalEUR": 3956433.66
+    "buyerCount": 132,
+    "buyerTotalEUR": 4407926.12
   },
   "politicians": [
     {
@@ -93,6 +94,19 @@
       "exposure": null
     },
     {
+      "holderId": 5316,
+      "name": "Cristiana Maria da Silva Ferreira",
+      "tier": "C",
+      "kinds": [
+        "activity"
+      ],
+      "roles": [
+        "Chefe de Gabinete"
+      ],
+      "ongoing": false,
+      "exposure": null
+    },
+    {
       "holderId": 5658,
       "name": "José Maria Gonçalves Pereira Brandão de Brito",
       "tier": "C",
@@ -143,7 +157,7 @@
         },
         "buyer": {
           "count": 2,
-          "valueEUR": 49000
+          "valueEUR": 19000
         },
         "competitorCount": 0
       },
@@ -154,32 +168,8 @@
           "valueEUR": 0
         },
         "buyer": {
-          "count": 3,
-          "valueEUR": 77216
-        },
-        "competitorCount": 0
-      },
-      {
-        "year": 2014,
-        "supplier": {
-          "count": 0,
-          "valueEUR": 0
-        },
-        "buyer": {
-          "count": 2,
-          "valueEUR": 242634.07
-        },
-        "competitorCount": 0
-      },
-      {
-        "year": 2015,
-        "supplier": {
-          "count": 0,
-          "valueEUR": 0
-        },
-        "buyer": {
           "count": 1,
-          "valueEUR": 2080.55
+          "valueEUR": 46590
         },
         "competitorCount": 0
       },
@@ -274,8 +264,8 @@
           "valueEUR": 0
         },
         "buyer": {
-          "count": 9,
-          "valueEUR": 115651.39
+          "count": 8,
+          "valueEUR": 110268.99
         },
         "competitorCount": 0
       },
@@ -310,8 +300,8 @@
           "valueEUR": 0
         },
         "buyer": {
-          "count": 8,
-          "valueEUR": 141231.23
+          "count": 12,
+          "valueEUR": 507293.69
         },
         "competitorCount": 0
       }
@@ -319,6 +309,16 @@
     "byProcedureType": {},
     "supplierTop": [],
     "buyerTop": [
+      {
+        "id": 15370209,
+        "date": "2026-07-23",
+        "procedureType": "Concurso público",
+        "valueEUR": 278500,
+        "discountPct": 0,
+        "otherPartyNif": "509668453",
+        "otherPartyName": "TOP PARTNER - VIAGENS & SOLUÇÕES EMPRESARIAIS, S.A.",
+        "object": "CONCURSO PÚBLICO PARA A AQUISIÇÃO ATRAVÉS DE AGÊNCIAS DE VIAGENS E TURISMO, DE SERVIÇOS DE VIAGENS, ALOJAMENTOS, TRANSPORTES E OUTROS SERVIÇ"
+      },
       {
         "id": 5294705,
         "date": "2019-02-21",
@@ -364,22 +364,13 @@
         "object": "Aquisição de serviço móvel terrestre"
       },
       {
-        "id": 2384680,
-        "date": "2014-05-16",
-        "procedureType": "Ao abrigo de acordo-quadro (art.º 259.º)",
-        "valueEUR": 138536.23,
-        "otherPartyNif": "502544180",
-        "otherPartyName": "Vodafone Portugal - Comunicações Pessoais S.A.",
-        "object": "Serviço Móvel terrestre de voz e dados"
-      },
-      {
-        "id": 2375891,
-        "date": "2014-09-24",
-        "procedureType": "Ao abrigo de acordo-quadro (art.º 259.º)",
-        "valueEUR": 104097.84,
-        "otherPartyNif": "504615947",
-        "otherPartyName": "PT Comunicações S.A.",
-        "object": "Aquisição  de Serviço de telecomunicações  de voz"
+        "id": 15521378,
+        "date": "2026-08-06",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 79000,
+        "otherPartyNif": "501774360",
+        "otherPartyName": "AXIANSEU li DIGITAL CONSULTING, S.A.",
+        "object": "Aquisição de serviços informáticos de administração e manutenção preventiva e evolutiva do sistema BIORC (Business Intelligence Orçamental) "
       },
       {
         "id": 4971018,
@@ -445,6 +436,15 @@
         "object": "Procedimento agreado ao abrigo dos lotes 1 e 2 do acordo quadro para o fornecimento de combustíveis rodoviários em Portugal Continental"
       },
       {
+        "id": 903105,
+        "date": "2013-11-21",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 46590,
+        "otherPartyNif": "501061126",
+        "otherPartyName": "Top Atlântico - Viagens e Turismo, S.A.",
+        "object": "Aquisição de serviços de viagens e alojamento para a Ação Governativa do Ministério das Finanças"
+      },
+      {
         "id": 9536650,
         "date": "2022-10-24",
         "procedureType": "Ajuste Direto Regime Geral",
@@ -490,15 +490,6 @@
         "object": "Procedimento agregado ao abrigo dos lotes 1 e 2 do acordo quadro para o fornecimento de combustíveis rodoviários em Portugal Continental"
       },
       {
-        "id": 922320,
-        "date": "2013-12-17",
-        "procedureType": "Ajuste Direto Regime Geral",
-        "valueEUR": 40000,
-        "otherPartyNif": "510904041",
-        "otherPartyName": "EBORPARTNERS CONSULTING LDA",
-        "object": "Avaliação atuarial"
-      },
-      {
         "id": 8555812,
         "date": "2021-12-27",
         "procedureType": "Ajuste Direto Regime Geral",
@@ -524,15 +515,6 @@
         "otherPartyNif": "513404791",
         "otherPartyName": "Sunday Everyday, Lda.",
         "object": "Aquisição de serviços de viagens e alojamento"
-      },
-      {
-        "id": 587541,
-        "date": "2012-10-03",
-        "procedureType": "Ajuste Direto Regime Geral",
-        "valueEUR": 30000,
-        "otherPartyNif": "503095303",
-        "otherPartyName": "Morais Leitão, Galvão Teles, Soares da Silva e Associados, Sociedade de Advogados, RL",
-        "object": "Aquisição de serviços de assessoria juridica"
       },
       {
         "id": 11292976,
@@ -578,15 +560,6 @@
         "otherPartyNif": "500297177",
         "otherPartyName": "Viagens Abreu, S.A.",
         "object": "Aquisição de serviços de viagens e alojamento para deslocação de membros da Ação Governativa do Ministério das Finanças, a Washington, de 21"
-      },
-      {
-        "id": 872518,
-        "date": "2013-10-14",
-        "procedureType": "Ajuste Direto Regime Geral",
-        "valueEUR": 25000,
-        "otherPartyNif": "504344285",
-        "otherPartyName": "Sérvulo & Associados - Sociedade de Advogados, RL",
-        "object": "Aquisição de serviços jurídicos"
       },
       {
         "id": 7437557,
@@ -768,6 +741,24 @@
         "otherPartyNif": "503794619",
         "otherPartyName": "Vieira de Almeida & Associados – Sociedade de Advogados, SP, R.L",
         "object": "Aquisição de serviços de Assessoria Jurídica no âmbito do Programa IVAucher - Benefício AUTOvoucher (Combustíveis)"
+      },
+      {
+        "id": 3328252,
+        "date": "2017-03-23",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 13008.13,
+        "otherPartyNif": "502544180",
+        "otherPartyName": "Vodafone Portugal, Comunicações Pessoais, S.A.",
+        "object": "Aquisição de serviço de comunicações móveis Voz e Dados"
+      },
+      {
+        "id": 9458407,
+        "date": "2022-09-19",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 12500,
+        "otherPartyNif": "506019608",
+        "otherPartyName": "SMILE - Viagens e Turismo, Unipessoal, Lda.",
+        "object": "Aquisição de serviços de viagem e alojamento para deslocação a Bruxelas e Praga (GMF e GSET)"
       }
     ],
     "competitorTop": [],
@@ -776,8 +767,8 @@
       "valueEUR": 0
     },
     "buyerNotShown": {
-      "count": 67,
-      "valueEUR": 270135.77
+      "count": 65,
+      "valueEUR": 233511.15
     },
     "amendments": {
       "amendedContractCount": 0,
@@ -788,20 +779,26 @@
       "meanDiscountPct": null
     },
     "distinctBuyers": 0,
-    "distinctSuppliers": 43,
+    "distinctSuppliers": 40,
     "topBuyers": [],
     "topSuppliers": [
       {
         "nif": "502544180",
-        "name": "Vodafone Portugal - Comunicações Pessoais S.A.",
-        "count": 10,
-        "valueEUR": 751315.11
+        "name": "Vodafone Portugal - Comunicações pessoais, S.A.",
+        "count": 9,
+        "valueEUR": 612778.88
       },
       {
         "nif": "500697370",
         "name": "PETROGAL, SA - PETROLEOS DE PORTUGAL",
         "count": 9,
         "valueEUR": 322246.55
+      },
+      {
+        "nif": "509668453",
+        "name": "TOP PARTNER - VIAGENS & SOLUÇÕES EMPRESARIAIS, S.A.",
+        "count": 1,
+        "valueEUR": 278500
       },
       {
         "nif": "513631836",
@@ -817,15 +814,9 @@
       },
       {
         "nif": "501061126",
-        "name": "TOP ATLANTICO-VIAGENS E TURISMO SA",
-        "count": 11,
-        "valueEUR": 197444.26
-      },
-      {
-        "nif": "504615947",
-        "name": "PT Comunicações S.A.",
-        "count": 5,
-        "valueEUR": 174402.64
+        "name": "Top Atlântico - Viagens e Turismo, S.A.",
+        "count": 12,
+        "valueEUR": 244034.26
       },
       {
         "nif": "500886113",
@@ -840,16 +831,16 @@
         "valueEUR": 144995.89
       },
       {
-        "nif": "503542016",
-        "name": "Clube Viajar - Viagens e Turismo, Lda",
-        "count": 2,
-        "valueEUR": 50402
+        "nif": "501774360",
+        "name": "AXIANSEU li DIGITAL CONSULTING, S.A.",
+        "count": 1,
+        "valueEUR": 79000
       },
       {
-        "nif": "501356126",
-        "name": "Instituto Nacional de Emergência Médica, I. P.",
-        "count": 1,
-        "valueEUR": 44625
+        "nif": "504615947",
+        "name": "Meo-Serviços de Comunicações e Multimédia, S.A",
+        "count": 4,
+        "valueEUR": 70304.8
       }
     ]
   }

@@ -13,14 +13,14 @@
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 23,
+    "totalContracts": 29,
     "supplierCount": 0,
     "supplierTotalEUR": 0,
-    "buyerCount": 23,
-    "buyerTotalEUR": 1318698.42
+    "buyerCount": 29,
+    "buyerTotalEUR": 2631547.24
   },
   "politicians": [
     {
@@ -139,11 +139,33 @@
           "valueEUR": 503460
         },
         "competitorCount": 0
+      },
+      {
+        "year": 2026,
+        "supplier": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "buyer": {
+          "count": 6,
+          "valueEUR": 1312848.82
+        },
+        "competitorCount": 0
       }
     ],
     "byProcedureType": {},
     "supplierTop": [],
     "buyerTop": [
+      {
+        "id": 15645852,
+        "date": "2026-08-11",
+        "procedureType": "Concurso público",
+        "valueEUR": 1135316.33,
+        "discountPct": 0.3119,
+        "otherPartyNif": "502604751",
+        "otherPartyName": "NOS - Comunicações S.A.",
+        "object": "Aquisição, desenvolvimento e implementação de Plataforma de Gestão Urbana (PGU) e Soluções Verticais na Associação de Municípios da Região A"
+      },
       {
         "id": 11718158,
         "date": "2025-09-02",
@@ -163,6 +185,15 @@
         "otherPartyNif": "507291956",
         "otherPartyName": "Smart Vision",
         "object": "Aquisição de serviços para assessoria técnica para a Componente 1 - Definição de framework de governação intermunicipal para a prestação de "
+      },
+      {
+        "id": 16074179,
+        "date": "2026-10-19",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 74921.35,
+        "otherPartyNif": "507291956",
+        "otherPartyName": "SMART VISION - ASSESSORES E AUDITORES ESTRATÉGICOS, LDA",
+        "object": "AQUISIÇÃO DE SERVIÇOS DE ASSESSORIA TÉCNICA À IMPLEMENTAÇÃO DE INTEGRAÇÕES E PARTILHA DE DADOS NA PLATAFORMA DE GESTÃO URBANA (PGU) E NAS SO"
       },
       {
         "id": 634052,
@@ -210,6 +241,15 @@
         "object": "Procedimento de Ajuste Direto para Aquisição de serviços para Elaboração de Planos de Ação de Base Territorial inseridos no Objetivo específ"
       },
       {
+        "id": 15724155,
+        "date": "2026-10-01",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 44410.45,
+        "otherPartyNif": "503536717",
+        "otherPartyName": "Visualforma - Tecnologias de Informação, S.A.",
+        "object": "Apetrechamento de Sala Técnica no âmbito do projeto de investimento n.º 13566   Açores Digital: uma região inteligente conectada pelos dado"
+      },
+      {
         "id": 1859537,
         "date": "2015-09-01",
         "procedureType": "Ajuste Direto Regime Geral",
@@ -235,6 +275,33 @@
         "otherPartyNif": "512017271",
         "otherPartyName": "Norma-Açores, Sociedade de Estudos e Apoio ao Desenvolvimento Regional, SA",
         "object": "Estudo de Diagnóstico de Sustentabilidade dos Municípios do projecto JARUP II - Jornadas Autárquicas sobre Política de Desenvolvimento Suste"
+      },
+      {
+        "id": 15725587,
+        "date": "2026-10-01",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 20580,
+        "otherPartyNif": "514572426",
+        "otherPartyName": "Eyecon - Software, Lda.",
+        "object": "Serviços de desenvolvimento de integração e partilha de dados das soluções verticais de gestão de consumos de água, gestão de estacionamento"
+      },
+      {
+        "id": 15772424,
+        "date": "2026-10-13",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 19000,
+        "otherPartyNif": "502755369",
+        "otherPartyName": "FCC MEIO AMBIENTE, S.A.",
+        "object": "Serviços de desenvolvimento de integração e partilha de dados da solução de gestão de resíduos implementada na MUSAMI  Operações Municipais"
+      },
+      {
+        "id": 15983839,
+        "date": "2026-11-20",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 18620.69,
+        "otherPartyNif": "512028443",
+        "otherPartyName": "Socontaçor-Soc.Contabilidade dos Açores, S.A.",
+        "object": "Prestação de serviços de contabilidade, processamento salarial, fecho de contas, prestação de contas e controlo de gestão da AMRAA"
       }
     ],
     "competitorTop": [],
@@ -255,9 +322,21 @@
       "meanDiscountPct": null
     },
     "distinctBuyers": 0,
-    "distinctSuppliers": 4,
+    "distinctSuppliers": 9,
     "topBuyers": [],
     "topSuppliers": [
+      {
+        "nif": "502604751",
+        "name": "NOS - Comunicações S.A.",
+        "count": 1,
+        "valueEUR": 1135316.33
+      },
+      {
+        "nif": "507291956",
+        "name": "Smart Vision",
+        "count": 2,
+        "valueEUR": 293921.35
+      },
       {
         "nif": "512017271",
         "name": "Norma-Açores, Sociedade de Estudos e Apoio ao Desenvolvimento Regional, SA",
@@ -271,16 +350,34 @@
         "valueEUR": 219500
       },
       {
-        "nif": "507291956",
-        "name": "Smart Vision",
-        "count": 1,
-        "valueEUR": 219000
-      },
-      {
         "nif": "504227114",
         "name": "Contiforme - Soluções Gráficas Integradas, SA",
         "count": 2,
         "valueEUR": 113960
+      },
+      {
+        "nif": "503536717",
+        "name": "Visualforma - Tecnologias de Informação, S.A.",
+        "count": 1,
+        "valueEUR": 44410.45
+      },
+      {
+        "nif": "514572426",
+        "name": "Eyecon - Software, Lda.",
+        "count": 1,
+        "valueEUR": 20580
+      },
+      {
+        "nif": "502755369",
+        "name": "FCC MEIO AMBIENTE, S.A.",
+        "count": 1,
+        "valueEUR": 19000
+      },
+      {
+        "nif": "512028443",
+        "name": "Socontaçor-Soc.Contabilidade dos Açores, S.A.",
+        "count": 1,
+        "valueEUR": 18620.69
       }
     ]
   }

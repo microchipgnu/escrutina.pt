@@ -9,19 +9,68 @@
       "entity": "Cateringpor - Catering Portugal, S.A.",
       "board": "Conselho de Administração",
       "startDate": "2025-03-10T14:35:00.000Z",
+      "endDate": "2026-06-10T23:00:00.000Z",
+      "natureTypeLabel": "Cessação",
+      "year": 2026
+    },
+    {
+      "role": "Vogal",
+      "entity": "Cateringpor - Catering Portugal, S.A.",
+      "board": "Conselho de Administração",
+      "startDate": "2025-03-10T14:35:00.000Z",
       "endDate": null,
       "natureTypeLabel": "Inicial",
       "year": 2025
     }
   ],
-  "declarationCount": 1,
-  "mostRecentDeclarationId": 5129,
+  "declarationCount": 2,
+  "mostRecentDeclarationId": 14215,
   "parliamentary": null,
-  "companies": [],
+  "companies": [
+    {
+      "nif": "502822112",
+      "displayName": "Cateringpor",
+      "canonicalName": "Cateringpor - Catering de Portugal, S.A.",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 14215,
+          "ongoing": true,
+          "declaredRole": "Diretora Geral",
+          "declaredStartDate": "2026-06-10T23:00:00Z",
+          "declarationYear": 2026
+        }
+      ],
+      "tier": "B",
+      "exposure": {
+        "contractCount": 2,
+        "totalValueEUR": 193276.02,
+        "ajusteDiretoCount": 0,
+        "ajusteDiretoValueEUR": 0,
+        "distinctBuyers": 1,
+        "firstYear": 2023,
+        "lastYear": 2025,
+        "duringLinkCount": 0,
+        "duringLinkValueEUR": 0,
+        "byYear": [
+          [
+            2023,
+            1,
+            80909
+          ],
+          [
+            2025,
+            1,
+            112367.02
+          ]
+        ]
+      }
+    }
+  ],
   "selfContracting": null,
   "totals": {
-    "linkedCompanies": 0,
-    "companiesWithContracts": 0,
-    "totalExposureEUR": 0
+    "linkedCompanies": 1,
+    "companiesWithContracts": 1,
+    "totalExposureEUR": 193276.02
   }
 }

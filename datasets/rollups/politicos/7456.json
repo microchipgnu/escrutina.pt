@@ -9,19 +9,99 @@
       "entity": "Gabinete da Secretária de Estado da Justiça",
       "board": "Chefe de Gabinete",
       "startDate": "2025-01-01T13:32:00.000Z",
+      "endDate": "2026-10-08T08:24:00.000Z",
+      "natureTypeLabel": "Substituição",
+      "year": 2026
+    },
+    {
+      "role": "Chefe de Gabinete",
+      "entity": "Gabinete da Secretária de Estado da Justiça",
+      "board": "Chefe de Gabinete",
+      "startDate": "2025-01-01T13:32:00.000Z",
       "endDate": null,
       "natureTypeLabel": "Inicial",
       "year": 2025
     }
   ],
-  "declarationCount": 1,
-  "mostRecentDeclarationId": 4629,
+  "declarationCount": 2,
+  "mostRecentDeclarationId": 14943,
   "parliamentary": null,
   "companies": [
+    {
+      "nif": "501305734",
+      "displayName": "Assembleia Municipal de Alenquer",
+      "canonicalName": "Município de Alenquer",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 14943,
+          "ongoing": true,
+          "declaredRole": "Deputado Municipal",
+          "declaredStartDate": "2025-11-01T00:00:00Z",
+          "declarationYear": 2026
+        }
+      ],
+      "tier": "C",
+      "exposure": {
+        "contractCount": 6,
+        "totalValueEUR": 42828.58,
+        "ajusteDiretoCount": 3,
+        "ajusteDiretoValueEUR": 24672.28,
+        "distinctBuyers": 1,
+        "firstYear": 2015,
+        "lastYear": 2019,
+        "duringLinkCount": 0,
+        "duringLinkValueEUR": 0,
+        "byYear": [
+          [
+            2015,
+            1,
+            7928.88
+          ],
+          [
+            2016,
+            1,
+            8371.7
+          ],
+          [
+            2017,
+            1,
+            8371.7
+          ],
+          [
+            2018,
+            1,
+            8130.87
+          ],
+          [
+            2019,
+            2,
+            10025.43
+          ]
+        ]
+      }
+    },
     {
       "nif": "509886485",
       "displayName": "LMT Consultores em História e Património, Lda",
       "links": [
+        {
+          "kind": "activity",
+          "declarationId": 14943,
+          "ongoing": false,
+          "declaredRole": "Sócio-gerente",
+          "declaredStartDate": "2011-06-13T23:00:00Z",
+          "declaredEndDate": "2024-12-31T00:00:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "shareholding",
+          "declarationId": 14943,
+          "ongoing": true,
+          "declaredSharePercent": 0.3333,
+          "declaredSocialValueEUR": 250000,
+          "declarationYear": 2026
+        },
         {
           "kind": "activity",
           "declarationId": 4629,
@@ -46,8 +126,8 @@
   ],
   "selfContracting": null,
   "totals": {
-    "linkedCompanies": 1,
-    "companiesWithContracts": 0,
-    "totalExposureEUR": 0
+    "linkedCompanies": 2,
+    "companiesWithContracts": 1,
+    "totalExposureEUR": 42828.58
   }
 }

@@ -1,19 +1,19 @@
 {
   "schemaVersion": 1,
   "nif": "500730733",
-  "canonicalName": "Fundação Eugénio Almeida",
+  "canonicalName": "Fundação Eugénio de Almeida",
   "declaredNames": [
     "FUNDAÇÃO EUGÉNIO DE ALMEIDA",
     "Fundação Eugénio de Almeida"
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 196,
-    "supplierCount": 6,
-    "supplierTotalEUR": 134888.02,
+    "totalContracts": 198,
+    "supplierCount": 8,
+    "supplierTotalEUR": 312409.26,
     "buyerCount": 190,
     "buyerTotalEUR": 4670652.82
   },
@@ -30,13 +30,13 @@
       ],
       "ongoing": false,
       "exposure": {
-        "contractCount": 6,
-        "totalValueEUR": 134888.02,
-        "ajusteDiretoCount": 4,
-        "ajusteDiretoValueEUR": 85088.02,
-        "distinctBuyers": 4,
+        "contractCount": 8,
+        "totalValueEUR": 312409.26,
+        "ajusteDiretoCount": 5,
+        "ajusteDiretoValueEUR": 100007.63,
+        "distinctBuyers": 6,
         "firstYear": 2012,
-        "lastYear": 2021,
+        "lastYear": 2026,
         "duringLinkCount": 0,
         "duringLinkValueEUR": 0
       }
@@ -53,13 +53,13 @@
       ],
       "ongoing": false,
       "exposure": {
-        "contractCount": 6,
-        "totalValueEUR": 134888.02,
-        "ajusteDiretoCount": 4,
-        "ajusteDiretoValueEUR": 85088.02,
-        "distinctBuyers": 4,
+        "contractCount": 8,
+        "totalValueEUR": 312409.26,
+        "ajusteDiretoCount": 5,
+        "ajusteDiretoValueEUR": 100007.63,
+        "distinctBuyers": 6,
         "firstYear": 2012,
-        "lastYear": 2021,
+        "lastYear": 2026,
         "duringLinkCount": 2,
         "duringLinkValueEUR": 49800
       }
@@ -222,12 +222,28 @@
           "valueEUR": 145554.29
         },
         "competitorCount": 0
+      },
+      {
+        "year": 2026,
+        "supplier": {
+          "count": 2,
+          "valueEUR": 177521.24
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
       }
     ],
     "byProcedureType": {
+      "Contratação excluída II": {
+        "count": 1,
+        "valueEUR": 162601.63
+      },
       "Ajuste Direto Regime Geral": {
-        "count": 4,
-        "valueEUR": 85088.02
+        "count": 5,
+        "valueEUR": 100007.63
       },
       "Consulta Prévia": {
         "count": 2,
@@ -236,12 +252,21 @@
     },
     "supplierTop": [
       {
+        "id": 15765388,
+        "date": "2026-10-08",
+        "procedureType": "Contratação excluída II",
+        "valueEUR": 162601.63,
+        "otherPartyNif": "518013588",
+        "otherPartyName": "Associação Évora 2027",
+        "object": "Aquisição de serviços para a realização do projeto PAISAGEM – Programa de Exposições FEA com Évora_27."
+      },
+      {
         "id": 640806,
         "date": "2012-05-18",
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 76868.02,
         "otherPartyNif": "501815538",
-        "otherPartyName": "Cabido da Sé",
+        "otherPartyName": "Cabido da Basíica Metropolinata de Évora",
         "object": "Atividades conducentes à inventariação, catalogação e informatização do património cultural móvel da Arquidiocese de Évora no concelho de Ve"
       },
       {
@@ -263,6 +288,15 @@
         "object": "Aquisição de Serviços para a Implementação de Ações de Inclusão pela Cultura no Alentejo: Vertente Pintura, Escultura, Desenho (Lote 3)"
       },
       {
+        "id": 15526702,
+        "date": "2026-07-03",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 14919.61,
+        "otherPartyNif": "504828576",
+        "otherPartyName": "Município de Évora",
+        "object": "36_2026_AJUSTE DIRETO NOS TERMOS DA AL. D) DO Nº 1 DO ART. 20º DO CCP Desenvolvimento de projeto de empreendedorismo social \"Mais Impacto So"
+      },
+      {
         "id": 2338332,
         "date": "2016-07-29",
         "procedureType": "Ajuste Direto Regime Geral",
@@ -277,7 +311,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 2400,
         "otherPartyNif": "508275784",
-        "otherPartyName": "Instituto Nacional de Recursos Biológicos, I.P.",
+        "otherPartyName": "ENZIFARMA",
         "object": "AQUISIÇÃO DE BORREGOS"
       },
       {
@@ -286,7 +320,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 320,
         "otherPartyNif": "508275784",
-        "otherPartyName": "Instituto Nacional de Recursos Biológicos, I. P.",
+        "otherPartyName": "ENZIFARMA",
         "object": "Aquisição de Borregos"
       }
     ],
@@ -743,12 +777,18 @@
       "withAnuncioCount": 0,
       "meanDiscountPct": null
     },
-    "distinctBuyers": 4,
+    "distinctBuyers": 6,
     "distinctSuppliers": 54,
     "topBuyers": [
       {
+        "nif": "518013588",
+        "name": "Associação Évora 2027",
+        "count": 1,
+        "valueEUR": 162601.63
+      },
+      {
         "nif": "501815538",
-        "name": "Cabido da Sé",
+        "name": "Cabido da Basíica Metropolinata de Évora",
         "count": 1,
         "valueEUR": 76868.02
       },
@@ -759,6 +799,12 @@
         "valueEUR": 49800
       },
       {
+        "nif": "504828576",
+        "name": "Município de Évora",
+        "count": 1,
+        "valueEUR": 14919.61
+      },
+      {
         "nif": "680011439",
         "name": "Direção Regional de Agricultura e Pescas do Alentejo",
         "count": 1,
@@ -766,7 +812,7 @@
       },
       {
         "nif": "508275784",
-        "name": "Instituto Nacional de Recursos Biológicos, I.P.",
+        "name": "ENZIFARMA",
         "count": 2,
         "valueEUR": 2720
       }

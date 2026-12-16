@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "nif": "600014380",
-  "canonicalName": "Gabinete do Ministro da Defesa Nacional",
+  "canonicalName": "Ministério da Defesa Nacional - Gabinete do Ministro",
   "declaredNames": [
     "Governo",
     "Ministério da Defesa Nacional",
@@ -9,14 +9,14 @@
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 76,
+    "totalContracts": 80,
     "supplierCount": 0,
     "supplierTotalEUR": 0,
-    "buyerCount": 76,
-    "buyerTotalEUR": 2286307.85
+    "buyerCount": 80,
+    "buyerTotalEUR": 2331255.43
   },
   "politicians": [
     {
@@ -55,7 +55,7 @@
       "roles": [
         "Ministro da Defesa Nacional"
       ],
-      "ongoing": false,
+      "ongoing": true,
       "exposure": null
     },
     {
@@ -70,6 +70,19 @@
       ],
       "ongoing": false,
       "exposure": null
+    },
+    {
+      "holderId": 12334,
+      "name": "Francisco Maria Rosa Fialho Camacho",
+      "tier": "C",
+      "kinds": [
+        "activity"
+      ],
+      "roles": [
+        "Adjunto"
+      ],
+      "ongoing": true,
+      "exposure": null
     }
   ],
   "activity": {
@@ -82,7 +95,7 @@
         },
         "buyer": {
           "count": 2,
-          "valueEUR": 19423.95
+          "valueEUR": 456500
         },
         "competitorCount": 0
       },
@@ -93,8 +106,8 @@
           "valueEUR": 0
         },
         "buyer": {
-          "count": 6,
-          "valueEUR": 159795.61
+          "count": 8,
+          "valueEUR": 128011.62
         },
         "competitorCount": 0
       },
@@ -117,8 +130,8 @@
           "valueEUR": 0
         },
         "buyer": {
-          "count": 4,
-          "valueEUR": 41630.47
+          "count": 5,
+          "valueEUR": 52887.45
         },
         "competitorCount": 0
       },
@@ -213,8 +226,8 @@
           "valueEUR": 0
         },
         "buyer": {
-          "count": 9,
-          "valueEUR": 130222.29
+          "count": 12,
+          "valueEUR": 174258.77
         },
         "competitorCount": 0
       }
@@ -223,23 +236,23 @@
     "supplierTop": [],
     "buyerTop": [
       {
+        "id": 823132,
+        "date": "2013-04-30",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 450000,
+        "otherPartyNif": "504857312",
+        "otherPartyName": "Novabase Business Solutions - S.A",
+        "object": "Aquisição de serviços para apoio externo ao Sistema Integrado de Gestão da Defesa Nacional (SIGDN), para o primeiro semestre de 2013,"
+      },
+      {
         "id": 9284697,
         "date": "2022-05-09",
         "procedureType": "Concurso público",
         "valueEUR": 300000,
         "valueAmendedEUR": 320559.11,
-        "otherPartyNif": "505259397",
-        "otherPartyName": "Osiris Viagens e Turismo, Lda",
+        "otherPartyNif": "500170894",
+        "otherPartyName": "LUSANOVA - VIAGENS & TURISMO",
         "object": "Aquisição Agregada de Serviços de Viagens e Alojamento para as Entidades do Ministério da Defesa Nacional"
-      },
-      {
-        "id": 1112556,
-        "date": "2014-04-15",
-        "procedureType": "Ao abrigo de acordo-quadro (art.º 259.º)",
-        "valueEUR": 84688.34,
-        "otherPartyNif": "502544180",
-        "otherPartyName": "Vodafone",
-        "object": "Aquisição de Serviço Móvel Terrestre para o Gabinete do Ministro da Defesa Nacional para um período de 24 meses"
       },
       {
         "id": 7743102,
@@ -368,6 +381,15 @@
         "object": "Aquisição de Serviços de Cópia e Impressão para os Gabinetes dos Membros do Governo e para a Secretaria-Geral do Ministério da Defesa Nacion"
       },
       {
+        "id": 1015033,
+        "date": "2014-02-05",
+        "procedureType": "Ao abrigo de acordo-quadro (art.º 259.º)",
+        "valueEUR": 28000,
+        "otherPartyNif": "500697370",
+        "otherPartyName": "Petrogal, S.A.",
+        "object": "Aquisição de Combustíveis Rodoviários em Postos de Abastecimento Públicos para o Gabinete do Ministro da Defesa Nacional"
+      },
+      {
         "id": 7453006,
         "date": "2020-12-22",
         "procedureType": "Ao abrigo de acordo-quadro (art.º 259.º)",
@@ -384,6 +406,15 @@
         "otherPartyNif": "500489297",
         "otherPartyName": "A. da Costa Lda.",
         "object": "Aquisição de medalhas para condecorações para o Gabinete do Ministro da Defesa Nacional, pelo período de 36 meses"
+      },
+      {
+        "id": 15628696,
+        "date": "2026-08-14",
+        "procedureType": "Ao abrigo de acordo-quadro (art.º 259.º)",
+        "valueEUR": 24970.05,
+        "otherPartyNif": "506019608",
+        "otherPartyName": "Smile - Viagens e Turismo, Unipessoal, Lda",
+        "object": "Aquisição dos bilhetes de avião para viagem do MDN a Moçambique de 12 a 16 de setembro de 2026 para participação na tomada de posse do Missi"
       },
       {
         "id": 9577666,
@@ -480,8 +511,8 @@
         "date": "2022-09-13",
         "procedureType": "Concurso público",
         "valueEUR": 15000,
-        "otherPartyNif": "508773911",
-        "otherPartyName": "Wide Travel - Viagens e Turismo, Lda",
+        "otherPartyNif": "500170894",
+        "otherPartyName": "Lusanova, Excursões e Turismo Lda",
         "object": "Aquisição Agregada de Serviços de Viagens e Alojamento para as Entidades do Ministério da Defesa Nacional"
       },
       {
@@ -494,13 +525,13 @@
         "object": "aquisição dos bilhetes de avião para viagem do SEAPDN a Bali de 29 a 30 de maio de 2026 para participação na XXV Reunião MDN e e XXIII DNPD "
       },
       {
-        "id": 809991,
-        "date": "2013-05-13",
-        "procedureType": "Ajuste Direto Regime Geral",
-        "valueEUR": 12923.95,
-        "otherPartyNif": "500035679",
-        "otherPartyName": "C. Santos - veículos e Peças, S.A.",
-        "object": "Reparação de viatura 04-CQ-52"
+        "id": 1002133,
+        "date": "2014-02-04",
+        "procedureType": "Ao abrigo de acordo-quadro (art.º 259.º)",
+        "valueEUR": 13500,
+        "otherPartyNif": "500697370",
+        "otherPartyName": "Petrogal, S.A.",
+        "object": "Aquisição de Combustíveis Rodoviários em Postos de Abastecimento Públicos para o GABSEADN"
       },
       {
         "id": 14954190,
@@ -510,6 +541,15 @@
         "otherPartyNif": "506019608",
         "otherPartyName": "SMILE - VIAGENS E TURISMO UNIPESSOAL LDA",
         "object": "Viagem Bali Dili RPQ940 2026"
+      },
+      {
+        "id": 15796035,
+        "date": "2026-10-15",
+        "procedureType": "Ao abrigo de acordo-quadro (art.º 259.º)",
+        "valueEUR": 11596.28,
+        "otherPartyNif": "506019608",
+        "otherPartyName": "Smile - Viagens e Turismo, Unipessoal, Lda.",
+        "object": "Aquisição dos bilhetes de avião para o regresso referente a deslocação de S.Exa. o MDN e comitiva a Berlim, para participação na Conferência"
       },
       {
         "id": 4208140,
@@ -528,6 +568,15 @@
         "otherPartyNif": "510795765",
         "otherPartyName": "Wall Up LDA",
         "object": "Fornecimento e montagem de janelas em alumínio nos Gabinetes 739 e 742"
+      },
+      {
+        "id": 4420095,
+        "date": "2018-02-07",
+        "procedureType": "Ao abrigo de acordo-quadro (art.º 259.º)",
+        "valueEUR": 11256.98,
+        "otherPartyNif": "505259397",
+        "otherPartyName": "OSIRIS - Viagens e Turismo, Lda",
+        "object": "Despesas com deslocações ao abrigo da Centralização n.º 01/AC-UMC/2015 (AQ-VA/2011)"
       },
       {
         "id": 14633597,
@@ -557,6 +606,15 @@
         "object": "Aquisição de Serviço Móvel Terrestre para o Gabinete do Secretário de Estado da Defesa Nacional, pelo período de 24 meses, ao abrigo da Cent"
       },
       {
+        "id": 1250108,
+        "date": "2014-04-28",
+        "procedureType": "Ao abrigo de acordo-quadro (art.º 259.º)",
+        "valueEUR": 9288.63,
+        "otherPartyNif": "503172588",
+        "otherPartyName": "CONFORLIMPA (TEJO) - MULTISERVIÇOS SA",
+        "object": "Prestação de Serviços de Limpeza nas instalações do Gabinete do Ministro da Defesa Nacional"
+      },
+      {
         "id": 1253520,
         "date": "2014-09-22",
         "procedureType": "Ao abrigo de acordo-quadro (art.º 259.º)",
@@ -566,6 +624,15 @@
         "object": "Aquisição de Serviços de Alojamento e Aluguer de Automóvel em Londres (14 e 15 Julho 2014)"
       },
       {
+        "id": 1327690,
+        "date": "2014-11-06",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 8000,
+        "otherPartyNif": "510795765",
+        "otherPartyName": "WALL UP SOLUÇÕES DE CONSTRUÇÃO LDA",
+        "object": "Obras de manutenção, recuperação e de remodelação das instalações situadas no 7º piso do edifício do Ministério da Defesa Nacional sito na A"
+      },
+      {
         "id": 4391627,
         "date": "2018-03-05",
         "procedureType": "Ajuste Direto Regime Geral",
@@ -573,6 +640,15 @@
         "otherPartyNif": "510462758",
         "otherPartyName": "PG Estafetas",
         "object": "Aquisição de Serviços de Estafeta para os Gabinetes do Ministro e do Secretário de Estado da Defesa Nacional"
+      },
+      {
+        "id": 15929384,
+        "date": "2026-11-02",
+        "procedureType": "Ao abrigo de acordo-quadro (art.º 259.º)",
+        "valueEUR": 7470.15,
+        "otherPartyNif": "506019608",
+        "otherPartyName": "SMILE - VIAGENS E TURISMO, UNIPESSOAL, LDA",
+        "object": "Aquisição de alojamentos para a comitiva de S. Ex.ª o MDN para participação na assinatura de contrato com a República Helénica, em Atenas, d"
       },
       {
         "id": 4419727,
@@ -609,69 +685,6 @@
         "otherPartyNif": "500697370",
         "otherPartyName": "Petróleos de Portugal - Petrogal, S.A.",
         "object": "Serviço de portagens para o GABMDN e SEDN para o período de 1/1/2024 a 31/12/2024."
-      },
-      {
-        "id": 11089588,
-        "date": "2024-06-19",
-        "procedureType": "Ajuste Direto Regime Geral",
-        "valueEUR": 6960,
-        "otherPartyNif": "514718960",
-        "otherPartyName": "Partner Travel",
-        "object": "Serviço de transferes da SEDN Canadá"
-      },
-      {
-        "id": 4364609,
-        "date": "2018-03-15",
-        "procedureType": "Ajuste Direto Regime Geral",
-        "valueEUR": 6760,
-        "otherPartyNif": "500697370",
-        "otherPartyName": "Petroléos de Portugal - Petrogal, S.A.",
-        "object": "Aquisição de Combustíveis Rodoviários em Postos de Abastecimento Públicos para o GABSEDN"
-      },
-      {
-        "id": 890969,
-        "date": "2013-11-18",
-        "procedureType": "Ajuste Direto Regime Geral",
-        "valueEUR": 6500,
-        "otherPartyNif": "505046555",
-        "otherPartyName": "Digitmarket, Sistemas da Informação, S.A.",
-        "object": "Aquisição de Equipamento informático para a Comissão de Acompanhamento da Reforma da Defesa Nacional"
-      },
-      {
-        "id": 1253542,
-        "date": "2014-09-18",
-        "procedureType": "Ao abrigo de acordo-quadro (art.º 259.º)",
-        "valueEUR": 5884.28,
-        "otherPartyNif": "500170894",
-        "otherPartyName": "Lusanova",
-        "object": "Passagem Aérea e Alojamento de 02 a 04 de junho de 2014"
-      },
-      {
-        "id": 10560170,
-        "date": "2024-01-19",
-        "procedureType": "Ajuste Direto Regime Geral",
-        "valueEUR": 5505.12,
-        "otherPartyNif": "506019608",
-        "otherPartyName": "SMILE - VIAGENS E TURISMO, UNIPESSOAL, LDA",
-        "object": "Aquisição de transporte aéreo e alojamento para deslocação a Bruxelas de S. Exa. A Ministra da Defesa Nacional e Comitiva no âmbito da Reuni"
-      },
-      {
-        "id": 13491514,
-        "date": "2026-01-21",
-        "procedureType": "Ajuste Direto Regime Geral",
-        "valueEUR": 5500,
-        "otherPartyNif": "500697370",
-        "otherPartyName": "Petrogal, S.A.",
-        "object": "Aquisição de serviço de cobrança de portagens para as viaturas afetas ao Gabinete do Ministro da Defesa Nacional, para o ano de 2026"
-      },
-      {
-        "id": 14958998,
-        "date": "2026-05-11",
-        "procedureType": "Ao abrigo de acordo-quadro (art.º 259.º)",
-        "valueEUR": 5426.04,
-        "otherPartyNif": "506019608",
-        "otherPartyName": "SMILE - VIAGENS E TURISMO UNIPESSOAL LDA",
-        "object": "aquisição dos bilhetes de avião para viagem do SEAPDN a Praga para participação no GLOBSEC FORUM, em maio"
       }
     ],
     "competitorTop": [],
@@ -680,8 +693,8 @@
       "valueEUR": 0
     },
     "buyerNotShown": {
-      "count": 6,
-      "valueEUR": 22281.34
+      "count": 12,
+      "valueEUR": 58932.5
     },
     "amendments": {
       "amendedContractCount": 0,
@@ -696,10 +709,22 @@
     "topBuyers": [],
     "topSuppliers": [
       {
+        "nif": "504857312",
+        "name": "Novabase Business Solutions - S.A",
+        "count": 1,
+        "valueEUR": 450000
+      },
+      {
         "nif": "500170894",
         "name": "Lusanova - Excursões Turismo, Lda",
-        "count": 8,
-        "valueEUR": 405435.88
+        "count": 7,
+        "valueEUR": 399551.6
+      },
+      {
+        "nif": "500697370",
+        "name": "Petrogal, S.A.",
+        "count": 12,
+        "valueEUR": 357611.29
       },
       {
         "nif": "508773911",
@@ -710,20 +735,14 @@
       {
         "nif": "505259397",
         "name": "OSIRIS - Viagens e Turismo, Lda",
-        "count": 3,
-        "valueEUR": 322445.95
+        "count": 4,
+        "valueEUR": 333702.93
       },
       {
-        "nif": "500697370",
-        "name": "Petroléos de Portugal - Petrogal, S.A.",
+        "nif": "506019608",
+        "name": "SMILE - VIAGENS E TURISMO, UNIPESSOAL, LDA",
         "count": 10,
-        "valueEUR": 316111.29
-      },
-      {
-        "nif": "502544180",
-        "name": "Vodafone",
-        "count": 5,
-        "valueEUR": 192660.29
+        "valueEUR": 146818.52
       },
       {
         "nif": "510144160",
@@ -732,28 +751,22 @@
         "valueEUR": 112860
       },
       {
+        "nif": "502544180",
+        "name": "Vodafone",
+        "count": 4,
+        "valueEUR": 107971.95
+      },
+      {
         "nif": "508270332",
         "name": "EMVIAGEM, S.A.",
         "count": 4,
         "valueEUR": 103400
       },
       {
-        "nif": "506019608",
-        "name": "SMILE - VIAGENS E TURISMO, UNIPESSOAL, LDA",
-        "count": 7,
-        "valueEUR": 102782.04
-      },
-      {
         "nif": "502167610",
         "name": "LeasePlan Portugal – Comércio e Aluguer de Automóveis e Equipamentos, Lda.",
         "count": 1,
         "valueEUR": 45511.2
-      },
-      {
-        "nif": "504615947",
-        "name": "MEO - SERVIÇOS DE COMUNICAÇÃO E MULTIMEDIA, S.A.",
-        "count": 3,
-        "valueEUR": 38579.14
       }
     ]
   }

@@ -1,10 +1,11 @@
 {
   "schemaVersion": 1,
   "nif": "506215547",
-  "canonicalName": "Municipio de Bragança",
+  "canonicalName": "Município de Bragança",
   "declaredNames": [
     "CAMARA MUNICIPAL BRAGANÇA",
     "CAMARA MUNICIPAL DE BRAGANÇA",
+    "CORANE",
     "Camara Municipal de Bragança",
     "Câmara Municipal Bragança",
     "Câmara Municipal de Bragança",
@@ -14,16 +15,41 @@
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 2823,
+    "totalContracts": 2970,
     "supplierCount": 12,
     "supplierTotalEUR": 1027800.62,
-    "buyerCount": 2811,
-    "buyerTotalEUR": 223763829.3
+    "buyerCount": 2958,
+    "buyerTotalEUR": 236625973.94
   },
   "politicians": [
+    {
+      "holderId": 944,
+      "name": "António Jorge Fidalgo Martins",
+      "tier": "B",
+      "kinds": [
+        "activity"
+      ],
+      "roles": [
+        "Presidente do Conselho de Administração",
+        "Presidente do Órgão de Gestão do PDR2020",
+        "Vice-Presidente Conselho de Administração"
+      ],
+      "ongoing": false,
+      "exposure": {
+        "contractCount": 5,
+        "totalValueEUR": 1257600,
+        "ajusteDiretoCount": 3,
+        "ajusteDiretoValueEUR": 791200,
+        "distinctBuyers": 1,
+        "firstYear": 2022,
+        "lastYear": 2026,
+        "duringLinkCount": 3,
+        "duringLinkValueEUR": 791200
+      }
+    },
     {
       "holderId": 985,
       "name": "Hernâni Dinis Venâncio Dias",
@@ -141,6 +167,29 @@
       }
     },
     {
+      "holderId": 5014,
+      "name": "Isabel Cristina Fernandes Rodrigues Ferreira",
+      "tier": "B",
+      "kinds": [
+        "activity"
+      ],
+      "roles": [
+        "Presidente"
+      ],
+      "ongoing": true,
+      "exposure": {
+        "contractCount": 5,
+        "totalValueEUR": 1257600,
+        "ajusteDiretoCount": 3,
+        "ajusteDiretoValueEUR": 791200,
+        "distinctBuyers": 1,
+        "firstYear": 2022,
+        "lastYear": 2026,
+        "duringLinkCount": 1,
+        "duringLinkValueEUR": 233200
+      }
+    },
+    {
       "holderId": 6050,
       "name": "Caroline Isabel Borges Pereira",
       "tier": "C",
@@ -165,6 +214,29 @@
         "lastYear": 2026,
         "duringLinkCount": 5,
         "duringLinkValueEUR": 1257600
+      }
+    },
+    {
+      "holderId": 7765,
+      "name": "Miguel José Abrunhosa Martins",
+      "tier": "C",
+      "kinds": [
+        "activity"
+      ],
+      "roles": [
+        "Vereador"
+      ],
+      "ongoing": false,
+      "exposure": {
+        "contractCount": 5,
+        "totalValueEUR": 1257600,
+        "ajusteDiretoCount": 3,
+        "ajusteDiretoValueEUR": 791200,
+        "distinctBuyers": 1,
+        "firstYear": 2022,
+        "lastYear": 2026,
+        "duringLinkCount": 4,
+        "duringLinkValueEUR": 1024400
       }
     },
     {
@@ -437,8 +509,8 @@
           "valueEUR": 233200
         },
         "buyer": {
-          "count": 133,
-          "valueEUR": 8597361.88
+          "count": 242,
+          "valueEUR": 18189183.37
         },
         "competitorCount": 0
       }
@@ -460,7 +532,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 280000,
         "otherPartyNif": "509932584",
-        "otherPartyName": "Unidade Local de Saúde do Nordeste, E. P. E.",
+        "otherPartyName": "Unidade Local de Saúde do Nordeste, EPE",
         "object": "Aquisição de serviços de fornecimento de água, Bragança, ano de 2022"
       },
       {
@@ -469,7 +541,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 280000,
         "otherPartyNif": "509932584",
-        "otherPartyName": "Unidade Local de Saúde do Nordeste, E. P. E.",
+        "otherPartyName": "Unidade Local de Saúde do Nordeste, EPE",
         "object": "26230034 - Aquisição de Serviços de Fornecimento de Água"
       },
       {
@@ -478,7 +550,7 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 233200,
         "otherPartyNif": "509932584",
-        "otherPartyName": "Unidade Local de Saúde do Nordeste, E. P. E.",
+        "otherPartyName": "Unidade Local de Saúde do Nordeste, EPE",
         "object": "26250025 - Aquisição de Serviços de Fornecimento de Água"
       },
       {
@@ -496,7 +568,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 231200,
         "otherPartyNif": "509932584",
-        "otherPartyName": "Unidade Local de Saúde do Nordeste, E. P. E.",
+        "otherPartyName": "Unidade Local de Saúde do Nordeste, EPE",
         "object": "26240012 - Aquisição de Serviços de Fornecimento de Água"
       }
     ],
@@ -579,6 +651,26 @@
         "otherPartyNif": "503504564",
         "otherPartyName": "EDP Comercial - Comercialização de Energia, S.A.",
         "object": "Fornecimento de Energia Elétrica e Gás Natural para as instalações dos municípios da CIM-TTM"
+      },
+      {
+        "id": 16030925,
+        "date": "2026-11-26",
+        "procedureType": "Concurso público",
+        "valueEUR": 2281849.74,
+        "discountPct": 0.029,
+        "otherPartyNif": "514707895",
+        "otherPartyName": "DMCS, Unipessoal, Lda",
+        "object": "Requalificação energética do edifício das Piscinas Municipais"
+      },
+      {
+        "id": 16036172,
+        "date": "2026-11-26",
+        "procedureType": "Concurso público",
+        "valueEUR": 2149140.89,
+        "discountPct": 0.0103,
+        "otherPartyNif": "503056820",
+        "otherPartyName": "ASG- Construções e Granitos, Lda.",
+        "object": "Empreitada de REQUALIFICAÇÃO DO MONTE S. BARTOLOMEU, S. BENTO E ESTRADA DO TURISMO - VALORIZAÇÃO URBANÍSTICA DE S. BARTOLOMEU"
       },
       {
         "id": 9717433,
@@ -809,7 +901,7 @@
         "date": "2025-12-30",
         "procedureType": "Concurso público",
         "valueEUR": 845964,
-        "valueAmendedEUR": 845964,
+        "valueAmendedEUR": 862065.48,
         "discountPct": 0.0343,
         "otherPartyNif": "504613529",
         "otherPartyName": "Aveiclean-Limpeza e Conservação Lda",
@@ -987,27 +1079,6 @@
         "otherPartyNif": "508096600",
         "otherPartyName": "COTA 700 GABINETE DE TOPOGRAFIA E ENGENHARIA LDA",
         "object": "Beneficiação e pavimentação do caminho municipal 1061 - Mós/Valverde/Paredes"
-      },
-      {
-        "id": 10839772,
-        "date": "2024-07-17",
-        "procedureType": "Concurso público",
-        "valueEUR": 596507,
-        "discountPct": 0.1417,
-        "otherPartyNif": "503954144",
-        "otherPartyName": "MEDIDA XXI SOCIEDADE DE CONSTRUCOES LDA",
-        "object": "Execução da rede de saneamento em Vilarinho."
-      },
-      {
-        "id": 7646308,
-        "date": "2021-05-05",
-        "procedureType": "Concurso público",
-        "valueEUR": 588003.13,
-        "valueAmendedEUR": 57443.3,
-        "discountPct": 0.0954,
-        "otherPartyNif": "501220496",
-        "otherPartyName": "Construtora da Huíla - Irmãos Neves, Lda",
-        "object": "Alteração do troço final do projeto de Mobilidade Multimodal, acesso à zona Industrial das Cantarias e Núcleo Empresarial"
       }
     ],
     "competitorTop": [],
@@ -1016,8 +1087,8 @@
       "valueEUR": 0
     },
     "buyerNotShown": {
-      "count": 2322,
-      "valueEUR": 104502356.08
+      "count": 2431,
+      "valueEUR": 110847697.07
     },
     "amendments": {
       "amendedContractCount": 0,
@@ -1028,11 +1099,11 @@
       "meanDiscountPct": null
     },
     "distinctBuyers": 1,
-    "distinctSuppliers": 669,
+    "distinctSuppliers": 687,
     "topBuyers": [
       {
         "nif": "509932584",
-        "name": "Unidade Local de Saúde do Nordeste, E. P. E.",
+        "name": "Unidade Local de Saúde do Nordeste, EPE",
         "count": 5,
         "valueEUR": 1257600
       }
@@ -1057,6 +1128,12 @@
         "valueEUR": 8872816.52
       },
       {
+        "nif": "503056820",
+        "name": "ASG - Construções e Granitos, Lda.",
+        "count": 17,
+        "valueEUR": 7862036.92
+      },
+      {
         "nif": "503504564",
         "name": "EDP COMERCIAL - Comercialização de Energia, S.A.",
         "count": 5,
@@ -1065,14 +1142,8 @@
       {
         "nif": "503954144",
         "name": "Medida XXI - Sociedade de Construções, Lda",
-        "count": 39,
-        "valueEUR": 6063085.86
-      },
-      {
-        "nif": "503056820",
-        "name": "ASG - Construções e Granitos, Lda.",
-        "count": 16,
-        "valueEUR": 5712896.03
+        "count": 41,
+        "valueEUR": 6480137.36
       },
       {
         "nif": "508096600",
@@ -1083,20 +1154,20 @@
       {
         "nif": "502646802",
         "name": "BE WATER S.A",
-        "count": 5,
-        "valueEUR": 4500358.43
+        "count": 6,
+        "valueEUR": 4648194.55
       },
       {
-        "nif": "503865460",
-        "name": "Elias Santos Pinto, Filho S.A.",
-        "count": 35,
-        "valueEUR": 3382116.58
+        "nif": "500126623",
+        "name": "GERTAL - Companhia Geral de Restauração e Alimentação, S.A.",
+        "count": 14,
+        "valueEUR": 3762067.52
       },
       {
-        "nif": "504007912",
-        "name": "Mata Verde - Estudos e projetos, Lda",
-        "count": 22,
-        "valueEUR": 3264114.32
+        "nif": "505395649",
+        "name": "Simultâneo de Ideias e Música Produção de Eventos Culturais, Lda",
+        "count": 33,
+        "valueEUR": 3760364.8
       }
     ]
   }

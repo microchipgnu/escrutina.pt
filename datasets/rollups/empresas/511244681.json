@@ -9,14 +9,14 @@
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 1716,
-    "supplierCount": 2,
-    "supplierTotalEUR": 129953.73,
-    "buyerCount": 1714,
-    "buyerTotalEUR": 88541044.66
+    "totalContracts": 1801,
+    "supplierCount": 4,
+    "supplierTotalEUR": 316064.5,
+    "buyerCount": 1797,
+    "buyerTotalEUR": 93056528.11
   },
   "politicians": [
     {
@@ -31,15 +31,15 @@
       ],
       "ongoing": true,
       "exposure": {
-        "contractCount": 1,
-        "totalValueEUR": 129933.47,
+        "contractCount": 3,
+        "totalValueEUR": 316044.24,
         "ajusteDiretoCount": 0,
         "ajusteDiretoValueEUR": 0,
         "distinctBuyers": 1,
         "firstYear": 2025,
-        "lastYear": 2025,
-        "duringLinkCount": 1,
-        "duringLinkValueEUR": 129933.47
+        "lastYear": 2026,
+        "duringLinkCount": 3,
+        "duringLinkValueEUR": 316044.24
       }
     },
     {
@@ -54,13 +54,13 @@
       ],
       "ongoing": false,
       "exposure": {
-        "contractCount": 1,
-        "totalValueEUR": 129933.47,
+        "contractCount": 3,
+        "totalValueEUR": 316044.24,
         "ajusteDiretoCount": 0,
         "ajusteDiretoValueEUR": 0,
         "distinctBuyers": 1,
         "firstYear": 2025,
-        "lastYear": 2025,
+        "lastYear": 2026,
         "duringLinkCount": 1,
         "duringLinkValueEUR": 129933.47
       }
@@ -77,15 +77,15 @@
       ],
       "ongoing": true,
       "exposure": {
-        "contractCount": 1,
-        "totalValueEUR": 129933.47,
+        "contractCount": 3,
+        "totalValueEUR": 316044.24,
         "ajusteDiretoCount": 0,
         "ajusteDiretoValueEUR": 0,
         "distinctBuyers": 1,
         "firstYear": 2025,
-        "lastYear": 2025,
-        "duringLinkCount": 1,
-        "duringLinkValueEUR": 129933.47
+        "lastYear": 2026,
+        "duringLinkCount": 3,
+        "duringLinkValueEUR": 316044.24
       }
     }
   ],
@@ -242,8 +242,8 @@
           "valueEUR": 0
         },
         "buyer": {
-          "count": 161,
-          "valueEUR": 9447094.5
+          "count": 167,
+          "valueEUR": 9557304.7
         },
         "competitorCount": 0
       },
@@ -262,31 +262,49 @@
       {
         "year": 2026,
         "supplier": {
-          "count": 0,
-          "valueEUR": 0
+          "count": 2,
+          "valueEUR": 186110.77
         },
         "buyer": {
-          "count": 80,
-          "valueEUR": 5773498.67
+          "count": 133,
+          "valueEUR": 9014593.24
         },
         "competitorCount": 0
       }
     ],
     "byProcedureType": {
       "Contratação excluída II": {
-        "count": 1,
-        "valueEUR": 129933.47
+        "count": 3,
+        "valueEUR": 316044.24
       }
     },
     "supplierTop": [
+      {
+        "id": 15945011,
+        "date": "2026-10-17",
+        "procedureType": "Contratação excluída II",
+        "valueEUR": 139964.28,
+        "otherPartyNif": "511228848",
+        "otherPartyName": "Serviço de Saúde da Região Autónoma da Madeira, EPERAM (SESARAM, EPERAM)",
+        "object": "1SCE20260038 - TRANSPORTE URGENTE DE DOENTES EM SITUAÇÃO DE SOCORRO (BOMBEIROS)"
+      },
       {
         "id": 11334098,
         "date": "2025-03-06",
         "procedureType": "Contratação excluída II",
         "valueEUR": 129933.47,
         "otherPartyNif": "511228848",
-        "otherPartyName": "Serviço de Saúde da Região Autónoma da Madeira, EPE-RAM",
+        "otherPartyName": "Serviço de Saúde da Região Autónoma da Madeira, EPERAM (SESARAM, EPERAM)",
         "object": "1SCE20250037 - REALIZAÇÃO DE TRANSPORTES URGENTES DE DOENTES (BOMBEIROS)"
+      },
+      {
+        "id": 15984933,
+        "date": "2026-05-18",
+        "procedureType": "Contratação excluída II",
+        "valueEUR": 46146.49,
+        "otherPartyNif": "511228848",
+        "otherPartyName": "Serviço de Saúde da Região Autónoma da Madeira, EPERAM (SESARAM, EPERAM)",
+        "object": "1SCE20260095 - TRANSPORTE URGENTE DE DOENTES EM SITUAÇÃO DE SOCORRO (BOMBEIROS)"
       }
     ],
     "buyerTop": [
@@ -365,7 +383,7 @@
         "date": "2025-07-04",
         "procedureType": "Concurso limitado por prévia qualificação",
         "valueEUR": 536129.25,
-        "valueAmendedEUR": 565508.79,
+        "valueAmendedEUR": 653652.56,
         "discountPct": 0.0533,
         "otherPartyNif": "511023723",
         "otherPartyName": "AFAVIAS - Engenharia e Construções, S.A.",
@@ -396,6 +414,7 @@
         "date": "2026-04-06",
         "procedureType": "Concurso público",
         "valueEUR": 473006.88,
+        "valueAmendedEUR": 520496.09,
         "discountPct": 0.3237,
         "otherPartyNif": "511123159",
         "otherPartyName": "Obracentimetro - Construção Civil, Lda.",
@@ -584,6 +603,16 @@
         "object": "Aquisição de Combustível em Regime de Fornecimento Contínuo"
       },
       {
+        "id": 15610569,
+        "date": "2026-09-08",
+        "procedureType": "Concurso público",
+        "valueEUR": 319927.9,
+        "discountPct": -0.1981,
+        "otherPartyNif": "500077568",
+        "otherPartyName": "CTT CORREIOS DE PORTUGAL SA",
+        "object": "Aquisição De Serviços De Impressão, Expedição E Cobranças De Faturas"
+      },
+      {
         "id": 5426922,
         "date": "2019-03-20",
         "procedureType": "Concurso público",
@@ -628,6 +657,7 @@
         "date": "2023-09-13",
         "procedureType": "Concurso público",
         "valueEUR": 307500,
+        "valueAmendedEUR": 307500,
         "discountPct": 0.0081,
         "otherPartyNif": "510261272",
         "otherPartyName": "BREGS - Comércio Industria, Lda",
@@ -648,6 +678,7 @@
         "date": "2026-03-19",
         "procedureType": "Concurso público",
         "valueEUR": 291197.97,
+        "valueAmendedEUR": 291197.97,
         "discountPct": 0.3804,
         "otherPartyNif": "503640549",
         "otherPartyName": "Caravela Companhia de Seguros SA",
@@ -672,6 +703,16 @@
         "otherPartyNif": "513468161",
         "otherPartyName": "ODETE CASTRO & VITOR CASTRO - ACTIVIDADES VETERINÁRIAS, LDA",
         "object": "Aquisição de serviços veterinários para o CRO (Centro de Recolha Oficial) do Município de Santa Cruz"
+      },
+      {
+        "id": 15847645,
+        "date": "2026-10-22",
+        "procedureType": "Concurso público",
+        "valueEUR": 283830,
+        "discountPct": 0.0041,
+        "otherPartyNif": "505051931",
+        "otherPartyName": "NORS VT TRUCKS AND BUSES PORTUGAL, S.A.",
+        "object": "Aquisição de viatura pesada para recolha de RSU com grua"
       },
       {
         "id": 14486879,
@@ -773,26 +814,6 @@
         "otherPartyNif": "502012005",
         "otherPartyName": "AGS - Administração e Gestão de Sistemas de Salubridade, SA",
         "object": "O contrato tem por objeto a aquisição do serviço de gestão das ETAR de Santa Cruz."
-      },
-      {
-        "id": 3702284,
-        "date": "2017-09-21",
-        "procedureType": "Concurso público",
-        "valueEUR": 241377.6,
-        "discountPct": 0.0144,
-        "otherPartyNif": "504615947",
-        "otherPartyName": "Meo-Serviços de Comunicações e Multimédia, S.A",
-        "object": "Aquisição de Serviços de Finishing, Printing, Expedição e Gestão de Cobranças"
-      },
-      {
-        "id": 6844579,
-        "date": "2020-07-22",
-        "procedureType": "Concurso público",
-        "valueEUR": 241351.92,
-        "discountPct": 0.599,
-        "otherPartyNif": "511099177",
-        "otherPartyName": "Tecnovia – Madeira, Sociedade de Empreitadas S.A",
-        "object": "Empreitada de Repavimentação de Diversos Arruamentos e Execução de Passeios"
       }
     ],
     "competitorTop": [],
@@ -801,8 +822,8 @@
       "valueEUR": 0
     },
     "buyerNotShown": {
-      "count": 1504,
-      "valueEUR": 61298840.39
+      "count": 1563,
+      "valueEUR": 64529116.78
     },
     "amendments": {
       "amendedContractCount": 0,
@@ -813,27 +834,27 @@
       "meanDiscountPct": null
     },
     "distinctBuyers": 1,
-    "distinctSuppliers": 329,
+    "distinctSuppliers": 343,
     "topBuyers": [
       {
         "nif": "511228848",
-        "name": "Serviço de Saúde da Região Autónoma da Madeira, EPE-RAM",
-        "count": 1,
-        "valueEUR": 129933.47
+        "name": "Serviço de Saúde da Região Autónoma da Madeira, EPERAM (SESARAM, EPERAM)",
+        "count": 3,
+        "valueEUR": 316044.24
       }
     ],
     "topSuppliers": [
       {
         "nif": "511035896",
         "name": "JAP - José Avelino Pinto Construção e Engenharia, SA",
-        "count": 56,
-        "valueEUR": 5672362.74
+        "count": 57,
+        "valueEUR": 5888262.74
       },
       {
         "nif": "511099177",
         "name": "TECNOVIA - MADEIRA, SOCIEDADE DE EMPREITADAS, S.A.",
-        "count": 47,
-        "valueEUR": 4200837.61
+        "count": 48,
+        "valueEUR": 4251292.3
       },
       {
         "nif": "500246963",
@@ -844,8 +865,8 @@
       {
         "nif": "511024290",
         "name": "SANTOS & ORNELAS, LDA.",
-        "count": 33,
-        "valueEUR": 3554468.81
+        "count": 36,
+        "valueEUR": 4008217.54
       },
       {
         "nif": "503505390",
@@ -862,8 +883,8 @@
       {
         "nif": "511260822",
         "name": "SCTM - Sociedade Construções Técnicas da Madeira, Lda",
-        "count": 28,
-        "valueEUR": 1938311.18
+        "count": 29,
+        "valueEUR": 2010611.18
       },
       {
         "nif": "511031181",

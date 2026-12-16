@@ -7,12 +7,12 @@
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 8,
-    "supplierCount": 8,
-    "supplierTotalEUR": 629451.8,
+    "totalContracts": 9,
+    "supplierCount": 9,
+    "supplierTotalEUR": 738722.15,
     "buyerCount": 0,
     "buyerTotalEUR": 0
   },
@@ -27,15 +27,15 @@
       "roles": [],
       "ongoing": true,
       "exposure": {
-        "contractCount": 7,
-        "totalValueEUR": 565488.99,
+        "contractCount": 8,
+        "totalValueEUR": 674759.34,
         "ajusteDiretoCount": 3,
         "ajusteDiretoValueEUR": 81463.75,
-        "distinctBuyers": 2,
+        "distinctBuyers": 3,
         "firstYear": 2018,
         "lastYear": 2026,
-        "duringLinkCount": 7,
-        "duringLinkValueEUR": 565488.99
+        "duringLinkCount": 8,
+        "duringLinkValueEUR": 674759.34
       }
     }
   ],
@@ -92,8 +92,8 @@
       {
         "year": 2025,
         "supplier": {
-          "count": 1,
-          "valueEUR": 152149.68
+          "count": 2,
+          "valueEUR": 261420.03
         },
         "buyer": {
           "count": 0,
@@ -116,8 +116,8 @@
     ],
     "byProcedureType": {
       "Consulta Prévia": {
-        "count": 3,
-        "valueEUR": 331875.56
+        "count": 4,
+        "valueEUR": 441145.91
       },
       "Concurso público": {
         "count": 1,
@@ -157,6 +157,15 @@
         "otherPartyNif": "501280740",
         "otherPartyName": "Município de Ourém",
         "object": "P048/2018 - Obras de Revisão e Recuperação do Edifício da APDAF (Antigo Edifício da EB1 de Ourém)"
+      },
+      {
+        "id": 15518960,
+        "date": "2025-07-30",
+        "procedureType": "Consulta Prévia",
+        "valueEUR": 109270.35,
+        "otherPartyNif": "501092781",
+        "otherPartyName": "Centro de Cultura e Desporto de Caxarias",
+        "object": "Requalificação do Parque de estacionamento , parques verdes, edifico e substituição de iluminação - CCD Caxarias"
       },
       {
         "id": 5033828,
@@ -302,7 +311,7 @@
         0
       ]
     },
-    "distinctBuyers": 2,
+    "distinctBuyers": 3,
     "distinctSuppliers": 0,
     "topBuyers": [
       {
@@ -316,6 +325,12 @@
         "name": "Juventude Ouriense",
         "count": 1,
         "valueEUR": 138991
+      },
+      {
+        "nif": "501092781",
+        "name": "Centro de Cultura e Desporto de Caxarias",
+        "count": 1,
+        "valueEUR": 109270.35
       }
     ],
     "topSuppliers": []

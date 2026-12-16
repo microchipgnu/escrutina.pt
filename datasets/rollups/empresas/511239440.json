@@ -8,14 +8,14 @@
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 1043,
-    "supplierCount": 3,
-    "supplierTotalEUR": 152343.68,
-    "buyerCount": 1040,
-    "buyerTotalEUR": 49219302.07
+    "totalContracts": 1112,
+    "supplierCount": 4,
+    "supplierTotalEUR": 183310.47,
+    "buyerCount": 1108,
+    "buyerTotalEUR": 51457535.29
   },
   "politicians": [
     {
@@ -30,15 +30,15 @@
       ],
       "ongoing": true,
       "exposure": {
-        "contractCount": 3,
-        "totalValueEUR": 152343.68,
+        "contractCount": 4,
+        "totalValueEUR": 183310.47,
         "ajusteDiretoCount": 1,
         "ajusteDiretoValueEUR": 12000,
         "distinctBuyers": 2,
         "firstYear": 2021,
         "lastYear": 2026,
-        "duringLinkCount": 1,
-        "duringLinkValueEUR": 48188.37
+        "duringLinkCount": 2,
+        "duringLinkValueEUR": 79155.16
       }
     },
     {
@@ -53,8 +53,8 @@
       ],
       "ongoing": false,
       "exposure": {
-        "contractCount": 3,
-        "totalValueEUR": 152343.68,
+        "contractCount": 4,
+        "totalValueEUR": 183310.47,
         "ajusteDiretoCount": 1,
         "ajusteDiretoValueEUR": 12000,
         "distinctBuyers": 2,
@@ -238,20 +238,20 @@
       {
         "year": 2026,
         "supplier": {
-          "count": 1,
-          "valueEUR": 48188.37
+          "count": 2,
+          "valueEUR": 79155.16
         },
         "buyer": {
-          "count": 109,
-          "valueEUR": 4145192.95
+          "count": 161,
+          "valueEUR": 5924530.11
         },
         "competitorCount": 0
       }
     ],
     "byProcedureType": {
       "Contratação excluída II": {
-        "count": 2,
-        "valueEUR": 140343.68
+        "count": 3,
+        "valueEUR": 171310.47
       },
       "Ajuste Direto Regime Geral": {
         "count": 1,
@@ -265,7 +265,7 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 92155.31,
         "otherPartyNif": "511228848",
-        "otherPartyName": "Serviço de Saúde da Região Autónoma da Madeira, EPE-RAM",
+        "otherPartyName": "Serviço de Saúde da Região Autónoma da Madeira, EPERAM (SESARAM, EPERAM)",
         "object": "1SCE20250037 - REALIZAÇÃO DE TRANSPORTES URGENTES DE DOENTES (BOMBEIROS)"
       },
       {
@@ -274,8 +274,17 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 48188.37,
         "otherPartyNif": "511228848",
-        "otherPartyName": "Serviço de Saúde da Região Autónoma da Madeira, EPERAM",
+        "otherPartyName": "Serviço de Saúde da Região Autónoma da Madeira, EPERAM (SESARAM, EPERAM)",
         "object": "1SCE20260038 - TRANSPORTE URGENTE DE DOENTES EM SITUAÇÃO DE SOCORRO (BOMBEIROS)"
+      },
+      {
+        "id": 15985004,
+        "date": "2026-05-18",
+        "procedureType": "Contratação excluída II",
+        "valueEUR": 30966.79,
+        "otherPartyNif": "511228848",
+        "otherPartyName": "Serviço de Saúde da Região Autónoma da Madeira, EPERAM (SESARAM, EPERAM)",
+        "object": "1SCE20260095 - TRANSPORTE URGENTE DE DOENTES EM SITUAÇÃO DE SOCORRO (BOMBEIROS)"
       },
       {
         "id": 8469512,
@@ -293,7 +302,7 @@
         "date": "2023-10-18",
         "procedureType": "Concurso público",
         "valueEUR": 3046000,
-        "valueAmendedEUR": 3046000,
+        "valueAmendedEUR": 3274598.8,
         "otherPartyNif": "511283806",
         "otherPartyName": "Socicorreia - Engenharia, SA",
         "object": "REABILITAÇÃO E RECONSTRUÇÃO DO CEMITÉRIO DO PORTO DA CRUZ"
@@ -324,11 +333,21 @@
         "date": "2025-03-27",
         "procedureType": "Concurso público",
         "valueEUR": 475228.54,
-        "valueAmendedEUR": 475228.54,
+        "valueAmendedEUR": 553336.04,
         "discountPct": 0.1127,
         "otherPartyNif": "511123159",
         "otherPartyName": "Obracentimetro - Construção Civil, Lda.",
         "object": "CONSTRUÇÃO DO CAMINHO DO PASTEL - 2ª FASE - MACHICO"
+      },
+      {
+        "id": 15535171,
+        "date": "2026-08-25",
+        "procedureType": "Concurso público",
+        "valueEUR": 323877.01,
+        "discountPct": 0.122,
+        "otherPartyNif": "511035896",
+        "otherPartyName": "JOSÉ AVELINO PINTO, CONSTRUÇÃO E ENGENHARIA, S.A.",
+        "object": "Empreitada de obras públicas para a Criação de Acesso no Sítio do Lombinho (Caboco) - Porto da Cruz"
       },
       {
         "id": 7827584,
@@ -748,16 +767,6 @@
         "otherPartyNif": "502888539",
         "otherPartyName": "Bricantel-Comércio de Material Eléctrico de Bragança Lda",
         "object": "REQUALIFICAÇÃO / AMPLIAÇÃO DO PARQUE INFANTIL DE MACHICO"
-      },
-      {
-        "id": 10758566,
-        "date": "2024-06-07",
-        "procedureType": "Ajuste Direto Regime Geral",
-        "valueEUR": 143804,
-        "valueAmendedEUR": 143804,
-        "otherPartyNif": "507881982",
-        "otherPartyName": "Máxima Dinâmica-Reparações e Construções, Lda.",
-        "object": "REGULARIZAÇÃO E LIMPEZA DOS TALUDES SOBRANCEIROS ÀS PROMENADES DO CANIÇAL E PORTO DA CRUZ"
       }
     ],
     "competitorTop": [],
@@ -766,8 +775,8 @@
       "valueEUR": 0
     },
     "buyerNotShown": {
-      "count": 870,
-      "valueEUR": 27656452.17
+      "count": 922,
+      "valueEUR": 29255716.32
     },
     "amendments": {
       "amendedContractCount": 0,
@@ -778,13 +787,13 @@
       "meanDiscountPct": null
     },
     "distinctBuyers": 2,
-    "distinctSuppliers": 230,
+    "distinctSuppliers": 241,
     "topBuyers": [
       {
         "nif": "511228848",
-        "name": "Serviço de Saúde da Região Autónoma da Madeira, EPE-RAM",
-        "count": 2,
-        "valueEUR": 140343.68
+        "name": "Serviço de Saúde da Região Autónoma da Madeira, EPERAM (SESARAM, EPERAM)",
+        "count": 3,
+        "valueEUR": 171310.47
       },
       {
         "nif": "600086968",
@@ -797,8 +806,8 @@
       {
         "nif": "511123159",
         "name": "Obracentimetro – Construção Civil, Lda.",
-        "count": 86,
-        "valueEUR": 6937650.87
+        "count": 88,
+        "valueEUR": 7056797.88
       },
       {
         "nif": "511099177",
@@ -809,8 +818,8 @@
       {
         "nif": "510035671",
         "name": "JOÃO LUÍS VIEIRA, UNIPESSOAL, LDA.",
-        "count": 39,
-        "valueEUR": 3125402.84
+        "count": 42,
+        "valueEUR": 3132179.24
       },
       {
         "nif": "511283806",
@@ -821,8 +830,8 @@
       {
         "nif": "515576298",
         "name": "4000K, LDA",
-        "count": 32,
-        "valueEUR": 2229336.67
+        "count": 33,
+        "valueEUR": 2357236.67
       },
       {
         "nif": "511283946",
@@ -838,7 +847,7 @@
       },
       {
         "nif": "510043720",
-        "name": "BC CONTRUÇÕES, UNIPESSOAL, LDA",
+        "name": "BC CONSTRUÇÕES, UNIPESSOAL, LDA.",
         "count": 19,
         "valueEUR": 998835.33
       },

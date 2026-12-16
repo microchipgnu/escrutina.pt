@@ -7,12 +7,12 @@
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 8,
-    "supplierCount": 8,
-    "supplierTotalEUR": 872700,
+    "totalContracts": 9,
+    "supplierCount": 9,
+    "supplierTotalEUR": 888700,
     "buyerCount": 0,
     "buyerTotalEUR": 0
   },
@@ -29,15 +29,15 @@
       ],
       "ongoing": true,
       "exposure": {
-        "contractCount": 8,
-        "totalValueEUR": 872700,
-        "ajusteDiretoCount": 6,
-        "ajusteDiretoValueEUR": 503500,
+        "contractCount": 9,
+        "totalValueEUR": 888700,
+        "ajusteDiretoCount": 7,
+        "ajusteDiretoValueEUR": 519500,
         "distinctBuyers": 2,
         "firstYear": 2020,
-        "lastYear": 2025,
-        "duringLinkCount": 8,
-        "duringLinkValueEUR": 872700
+        "lastYear": 2026,
+        "duringLinkCount": 9,
+        "duringLinkValueEUR": 888700
       }
     }
   ],
@@ -114,12 +114,24 @@
           "valueEUR": 0
         },
         "competitorCount": 1
+      },
+      {
+        "year": 2026,
+        "supplier": {
+          "count": 1,
+          "valueEUR": 16000
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
       }
     ],
     "byProcedureType": {
       "Ajuste Direto Regime Geral": {
-        "count": 6,
-        "valueEUR": 503500
+        "count": 7,
+        "valueEUR": 519500
       },
       "Concurso público": {
         "count": 2,
@@ -133,7 +145,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 415000,
         "otherPartyNif": "504322915",
-        "otherPartyName": "Instituto de Informática, IP",
+        "otherPartyName": "Instituto de Informática, I.P.",
         "object": "2325000261 - Aquisição de solução de atendimento automático com agentes virtuais"
       },
       {
@@ -144,7 +156,7 @@
         "valueAmendedEUR": 354200,
         "discountPct": 0.4047,
         "otherPartyNif": "504322915",
-        "otherPartyName": "Instituto de Informática, I. P.",
+        "otherPartyName": "Instituto de Informática, I.P.",
         "object": "Aquisição de solução de atendimento automático com Agentes Virtuais"
       },
       {
@@ -170,6 +182,15 @@
         "date": "2025-08-06",
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 20000,
+        "otherPartyNif": "502011378",
+        "otherPartyName": "Universidade do Minho",
+        "object": "Licenciamento de solução de software baseada em inteligência artificial (IA) com assistentes virtuais conversacionais"
+      },
+      {
+        "id": 15488404,
+        "date": "2026-08-07",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 16000,
         "otherPartyNif": "502011378",
         "otherPartyName": "Universidade do Minho",
         "object": "Licenciamento de solução de software baseada em inteligência artificial (IA) com assistentes virtuais conversacionais"
@@ -245,15 +266,15 @@
     "topBuyers": [
       {
         "nif": "504322915",
-        "name": "Instituto de Informática, I. P.",
+        "name": "Instituto de Informática, I.P.",
         "count": 2,
         "valueEUR": 769200
       },
       {
         "nif": "502011378",
         "name": "Universidade do Minho",
-        "count": 6,
-        "valueEUR": 103500
+        "count": 7,
+        "valueEUR": 119500
       }
     ],
     "topSuppliers": []

@@ -1,0 +1,121 @@
+{
+  "schemaVersion": 1,
+  "holderId": 12578,
+  "name": "André Hugo da Silva de Oliveira",
+  "nif": null,
+  "oppositionKeys": [],
+  "declarations": [
+    {
+      "declarationId": 15022,
+      "natureType": 1,
+      "natureTypeLabel": "Inicial",
+      "year": 2026,
+      "startDate": "2026-08-24T09:51:00.000Z",
+      "endDate": null,
+      "entity": "Secretaria-Geral do Ministério dos Negócios Estrangeiros",
+      "board": "Departamento Geral de Administração",
+      "role": "Diretor-adjunto",
+      "deliveryDate": "2026-10-23T20:22:10.830Z"
+    }
+  ],
+  "mostRecentDeclarationId": 15022,
+  "content": [
+    {
+      "declarationId": 15022,
+      "fields": [
+        {
+          "uuid": "6a4b3e2d-c82c-49f8-a1c0-5ad86ddb0d67",
+          "label": "Outro Cargo/Função",
+          "type": "Text",
+          "value": "Diretor adjunto"
+        },
+        {
+          "uuid": "d34723dc-dc8f-4515-abc3-eb2a16d58ed1",
+          "label": "Outro Titular",
+          "type": "Text",
+          "value": "André Hugo da Silva de Oliveira"
+        },
+        {
+          "uuid": "b8de313d-cc0d-445d-b211-368794d7a2df",
+          "label": "Exercício de funções em regime de exclusividade",
+          "type": "RadioBtn",
+          "value": "1"
+        },
+        {
+          "uuid": "54854c64-5845-40bb-a536-8c03da55420a",
+          "label": "Sexo",
+          "type": "RadioBtn",
+          "value": "M"
+        },
+        {
+          "uuid": "a5bf96eb-8af0-4c05-bb76-a15f57f8490d",
+          "label": "Naturalidade",
+          "type": "Text",
+          "value": "Braga"
+        },
+        {
+          "uuid": "25fa81a1-70d2-4fca-8292-4717ba2e8cdb",
+          "label": "Data nascimento",
+          "type": "DatePicker",
+          "value": "1978-06-13T00:00:00"
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826211",
+          "label": "Estado Civil",
+          "type": "Multiselect",
+          "value": 4
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826213",
+          "label": "Nome do cônjuge ou unido/a de facto",
+          "type": "Text",
+          "value": "Rosa Isabel Ribeiro do Souto"
+        },
+        {
+          "uuid": "2b75bfd8-392e-49d7-866f-1353a5e765c3",
+          "label": "Concelho",
+          "type": "Text",
+          "value": "Caminha"
+        }
+      ],
+      "lists": [
+        {
+          "templateUuid": "112c6561-4a51-4f79-b637-bbd8d2c0c74c",
+          "rowIndex": 0,
+          "cells": {
+            "col17": "148917829",
+            "col18": "100%"
+          }
+        },
+        {
+          "templateUuid": "112c6561-4a51-4f79-b637-bbd8d2c0c74c",
+          "rowIndex": 2,
+          "cells": {
+            "col17": "148917828",
+            "col18": "100%"
+          }
+        },
+        {
+          "templateUuid": "53168cfb-433e-41e6-9b23-33c1eac7fa6f",
+          "rowIndex": 0,
+          "cells": {
+            "col29": "148917828",
+            "col30": "100%"
+          }
+        }
+      ],
+      "hiddenByReason": {
+        "0": 249,
+        "1": 126,
+        "4": 11,
+        "5": 1
+      }
+    }
+  ],
+  "provenance": {
+    "sourceId": "entidade_transparencia",
+    "sourceUrl": "https://entidadetransparencia.pt/titularidades/holder-12578/declaracoes",
+    "fetchedAt": "2026-12-16T15:47:29.502Z",
+    "extractorVersion": "ept-declarations@0.2.0"
+  }
+}

@@ -2,9 +2,21 @@
   "schemaVersion": 1,
   "holderId": 5500,
   "name": "Sofia Maria Araújo de Canha",
-  "nif": "201078740",
+  "nif": null,
   "oppositionKeys": [],
   "declarations": [
+    {
+      "declarationId": 15007,
+      "natureType": 4,
+      "natureTypeLabel": "Cessação",
+      "year": 2026,
+      "startDate": "2024-03-26T00:00:00.000Z",
+      "endDate": "2025-11-01T00:00:00.000Z",
+      "entity": "Assembleia da República - XVII Legislatura",
+      "board": "Assembleia da República",
+      "role": "Deputado",
+      "deliveryDate": "2026-10-20T17:54:30.863Z"
+    },
     {
       "declarationId": 5329,
       "natureType": 32,
@@ -42,8 +54,114 @@
       "deliveryDate": "2024-04-09T22:21:35.143Z"
     }
   ],
-  "mostRecentDeclarationId": 5329,
+  "mostRecentDeclarationId": 15007,
   "content": [
+    {
+      "declarationId": 15007,
+      "fields": [
+        {
+          "uuid": "6a4b3e2d-c82c-49f8-a1c0-5ad86ddb0d67",
+          "label": "Outro Cargo/Função",
+          "type": "Text",
+          "value": "deputada"
+        },
+        {
+          "uuid": "d34723dc-dc8f-4515-abc3-eb2a16d58ed1",
+          "label": "Outro Titular",
+          "type": "Text",
+          "value": "Sofia Maria Araújo de Canha"
+        },
+        {
+          "uuid": "b8de313d-cc0d-445d-b211-368794d7a2df",
+          "label": "Exercício de funções em regime de exclusividade",
+          "type": "RadioBtn",
+          "value": "1"
+        },
+        {
+          "uuid": "54854c64-5845-40bb-a536-8c03da55420a",
+          "label": "Sexo",
+          "type": "RadioBtn",
+          "value": "F"
+        },
+        {
+          "uuid": "a5bf96eb-8af0-4c05-bb76-a15f57f8490d",
+          "label": "Naturalidade",
+          "type": "Text",
+          "value": "Funchal"
+        },
+        {
+          "uuid": "25fa81a1-70d2-4fca-8292-4717ba2e8cdb",
+          "label": "Data nascimento",
+          "type": "DatePicker",
+          "value": "1970-07-15T00:00:00"
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826211",
+          "label": "Estado Civil",
+          "type": "Multiselect",
+          "value": 2
+        },
+        {
+          "uuid": "2b75bfd8-392e-49d7-866f-1353a5e765c3",
+          "label": "Concelho",
+          "type": "Text",
+          "value": "Calheta"
+        }
+      ],
+      "lists": [
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 0,
+          "cells": {
+            "col1": "Vereadora",
+            "col2": "Câmara Municipal da Calheta",
+            "col3": "Pública/Política",
+            "col4": "Calheta, madeira",
+            "col5": "1",
+            "col6": "2021-10-17T23:00:00Z",
+            "col7": null,
+            "col8": "false",
+            "col9": "\t511233639"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 1,
+          "cells": {
+            "col1": "Deputada",
+            "col2": "Assembleia da República",
+            "col3": "Política",
+            "col4": "Lisboa",
+            "col5": "1",
+            "col6": "2024-04-05T19:06:00Z",
+            "col7": null,
+            "col8": "false",
+            "col9": "201078740"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 2,
+          "cells": {
+            "col1": "Professora",
+            "col2": "Escola Básica e Secundária da Calheta",
+            "col3": "Educação",
+            "col4": "Calheta, Madiera",
+            "col5": "1",
+            "col6": "2023-10-10T19:07:00Z",
+            "col7": "2024-04-05T19:08:00Z",
+            "col8": null,
+            "col9": "201078740"
+          }
+        }
+      ],
+      "hiddenByReason": {
+        "0": 217,
+        "1": 87,
+        "4": 12,
+        "5": 1
+      }
+    },
     {
       "declarationId": 5329,
       "fields": [
@@ -321,7 +439,7 @@
   "provenance": {
     "sourceId": "entidade_transparencia",
     "sourceUrl": "https://entidadetransparencia.pt/titularidades/holder-5500/declaracoes",
-    "fetchedAt": "2026-04-22T17:17:07.602Z",
+    "fetchedAt": "2026-12-16T16:13:55.550Z",
     "extractorVersion": "ept-declarations@0.2.0"
   }
 }

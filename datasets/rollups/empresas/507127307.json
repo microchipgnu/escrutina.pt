@@ -7,14 +7,14 @@
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 4,
+    "totalContracts": 8,
     "supplierCount": 0,
     "supplierTotalEUR": 0,
-    "buyerCount": 4,
-    "buyerTotalEUR": 22307.5
+    "buyerCount": 8,
+    "buyerTotalEUR": 35337.5
   },
   "politicians": [
     {
@@ -52,8 +52,8 @@
           "valueEUR": 0
         },
         "buyer": {
-          "count": 2,
-          "valueEUR": 6420
+          "count": 5,
+          "valueEUR": 15950
         },
         "competitorCount": 0
       }
@@ -69,6 +69,15 @@
         "otherPartyNif": "500266743",
         "otherPartyName": "Sociedade Industrial de Cucujães, S.A.",
         "object": "Requalificação do Parque Infantil do Parque de Lazer do rio Inha"
+      },
+      {
+        "id": 16039734,
+        "date": "2026-11-25",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 7850,
+        "otherPartyNif": "510409580",
+        "otherPartyName": "Agrofeira - Comércio de Máquinas, Lda",
+        "object": "Varredora mecânica hidráulica para acopular no carregador frontal do trator"
       },
       {
         "id": 8853320,
@@ -101,6 +110,24 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 2453.5,
         "object": "Aquisição de Serviços Manutenção e Conservação de Espaços Verdes e Jardins da Freguesia de Escariz"
+      },
+      {
+        "id": 15912553,
+        "date": "2026-10-15",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 1380,
+        "otherPartyNif": "519433262",
+        "otherPartyName": "Terra de Atalhos, Unipessoal, Lda - Sérgio Manuel Moreira Monteiro",
+        "object": "Serviço de mão de obra na conservação de caminho, com colocação de tout-venan e betuminosos, em 45 metros lineares - Sítio de Antela, Lugar "
+      },
+      {
+        "id": 15640477,
+        "date": "2026-09-10",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 300,
+        "otherPartyNif": "519433262",
+        "otherPartyName": "Terra de Atalhos, Unipessoal, Lda - Sérgio Manuel Moreira Monteiro",
+        "object": "Serviço de reparação com reposição de tout-venant e compactagem"
       }
     ],
     "competitorTop": [],
@@ -121,7 +148,7 @@
       "meanDiscountPct": null
     },
     "distinctBuyers": 0,
-    "distinctSuppliers": 2,
+    "distinctSuppliers": 4,
     "topBuyers": [],
     "topSuppliers": [
       {
@@ -131,10 +158,22 @@
         "valueEUR": 11894
       },
       {
+        "nif": "510409580",
+        "name": "Agrofeira - Comércio de Máquinas, Lda",
+        "count": 1,
+        "valueEUR": 7850
+      },
+      {
         "nif": "517448823",
         "name": "FACILITAGRO, UNIPESSOAL LDA",
         "count": 2,
         "valueEUR": 6420
+      },
+      {
+        "nif": "519433262",
+        "name": "Terra de Atalhos, Unipessoal, Lda - Sérgio Manuel Moreira Monteiro",
+        "count": 2,
+        "valueEUR": 1680
       }
     ]
   }

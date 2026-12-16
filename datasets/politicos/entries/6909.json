@@ -2,9 +2,21 @@
   "schemaVersion": 1,
   "holderId": 6909,
   "name": "Sofia de Sequeira Galvão",
-  "nif": "202564290",
+  "nif": null,
   "oppositionKeys": [],
   "declarations": [
+    {
+      "declarationId": 14351,
+      "natureType": 4,
+      "natureTypeLabel": "Cessação",
+      "year": 2026,
+      "startDate": "2024-07-01T17:18:00.000Z",
+      "endDate": "2026-04-22T23:00:00.000Z",
+      "entity": "Conselho Superior do Ministério Público",
+      "board": "Conselho Superior do Ministério Público",
+      "role": "Vogal",
+      "deliveryDate": "2026-07-17T16:16:56.740Z"
+    },
     {
       "declarationId": 2962,
       "natureType": 1,
@@ -18,8 +30,132 @@
       "deliveryDate": "2024-11-22T18:52:21.100Z"
     }
   ],
-  "mostRecentDeclarationId": 2962,
+  "mostRecentDeclarationId": 14351,
   "content": [
+    {
+      "declarationId": 14351,
+      "fields": [
+        {
+          "uuid": "6a4b3e2d-c82c-49f8-a1c0-5ad86ddb0d67",
+          "label": "Outro Cargo/Função",
+          "type": "Text",
+          "value": "Conselheira"
+        },
+        {
+          "uuid": "b8de313d-cc0d-445d-b211-368794d7a2df",
+          "label": "Exercício de funções em regime de exclusividade",
+          "type": "RadioBtn",
+          "value": "0"
+        },
+        {
+          "uuid": "54854c64-5845-40bb-a536-8c03da55420a",
+          "label": "Sexo",
+          "type": "RadioBtn",
+          "value": "F"
+        },
+        {
+          "uuid": "a5bf96eb-8af0-4c05-bb76-a15f57f8490d",
+          "label": "Naturalidade",
+          "type": "Text",
+          "value": "Portuguesa"
+        },
+        {
+          "uuid": "25fa81a1-70d2-4fca-8292-4717ba2e8cdb",
+          "label": "Data nascimento",
+          "type": "DatePicker",
+          "value": "1963-04-06T00:00:00"
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826211",
+          "label": "Estado Civil",
+          "type": "Multiselect",
+          "value": 2
+        },
+        {
+          "uuid": "2b75bfd8-392e-49d7-866f-1353a5e765c3",
+          "label": "Concelho",
+          "type": "Text",
+          "value": "Oeiras"
+        }
+      ],
+      "lists": [
+        {
+          "templateUuid": "70fdd906-58d5-4682-967d-90ae90805436",
+          "rowIndex": 0,
+          "cells": {
+            "col4": 0.6,
+            "col17": null,
+            "col18": null,
+            "col19": null
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 0,
+          "cells": {
+            "col1": "Vogal da Direcção",
+            "col2": "Centro Social e Paroquial de Oeiras",
+            "col3": "IPSS",
+            "col4": "Oeiras",
+            "col5": "0",
+            "col6": "2021-07-01T17:35:00Z",
+            "col7": null,
+            "col8": "false",
+            "col9": "501142444"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 2,
+          "cells": {
+            "col1": "Gerente",
+            "col2": "Alter Focus",
+            "col3": "Consultoria",
+            "col4": "Lisboa",
+            "col5": "0",
+            "col6": "2021-03-31T23:00:00Z",
+            "col7": null,
+            "col8": "false",
+            "col9": "515831050"
+          }
+        },
+        {
+          "templateUuid": "9b58c917-b14c-4eed-9b3c-40c3d99d45da",
+          "rowIndex": 0,
+          "cells": {
+            "col1": "Sofia Galvão, Luís Moitinho de Almeida",
+            "col2": "Advocacia",
+            "col3": "Lisboa",
+            "col4": 400000,
+            "col5": 0.8,
+            "col6": 1,
+            "col7": "510911382",
+            "col8": 1
+          }
+        },
+        {
+          "templateUuid": "9b58c917-b14c-4eed-9b3c-40c3d99d45da",
+          "rowIndex": 1,
+          "cells": {
+            "col1": "Alter Focus, Lda.",
+            "col2": "Consultoria",
+            "col3": "Lisboa",
+            "col4": 60000,
+            "col5": 0.6,
+            "col6": 2,
+            "col7": "515831050",
+            "col8": 1
+          }
+        }
+      ],
+      "hiddenByReason": {
+        "0": 225,
+        "1": 93,
+        "3": 9,
+        "4": 10,
+        "5": 1
+      }
+    },
     {
       "declarationId": 2962,
       "fields": [
@@ -154,7 +290,7 @@
   "provenance": {
     "sourceId": "entidade_transparencia",
     "sourceUrl": "https://entidadetransparencia.pt/titularidades/holder-6909/declaracoes",
-    "fetchedAt": "2026-04-22T17:17:02.485Z",
+    "fetchedAt": "2026-12-16T16:13:53.098Z",
     "extractorVersion": "ept-declarations@0.2.0"
   }
 }

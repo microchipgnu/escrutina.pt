@@ -7,7 +7,7 @@
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
     "totalContracts": 75,
@@ -232,6 +232,8 @@
         "procedureType": "Concurso público",
         "valueEUR": 249339.29,
         "discountPct": 0.9427,
+        "otherPartyNif": "980516340",
+        "otherPartyName": "Museums & Expos International Limited",
         "object": "Campanha Promoção Novas Aplicações Cortiça"
       },
       {
@@ -303,6 +305,8 @@
         "date": "2017-09-05",
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 74900,
+        "otherPartyNif": "980516340",
+        "otherPartyName": "Museums & Expos International Limited",
         "object": "Aquisição de novos serviços adicionais de continuidade relativos à “Promoção de Novas Aplicações de Cortiça”, no âmbito do Projecto aprovado"
       },
       {
@@ -596,9 +600,15 @@
       "meanDiscountPct": null
     },
     "distinctBuyers": 0,
-    "distinctSuppliers": 26,
+    "distinctSuppliers": 27,
     "topBuyers": [],
     "topSuppliers": [
+      {
+        "nif": "980516340",
+        "name": "Museums & Expos International Limited",
+        "count": 2,
+        "valueEUR": 324239.29
+      },
       {
         "nif": "503270865",
         "name": "INFEIRA - GABINETE DE CONSULTADORIA, LDA",
@@ -625,7 +635,7 @@
       },
       {
         "nif": "503768626",
-        "name": "Plenimagem, Lda",
+        "name": "Plenimagem - Comunicação e Imagem, Lda.",
         "count": 5,
         "valueEUR": 85294
       },
@@ -652,12 +662,6 @@
         "name": "Viriato & Viriato, SA",
         "count": 5,
         "valueEUR": 63656.25
-      },
-      {
-        "nif": "504793896",
-        "name": "Lift Consultimg - Consultores Comunicação Lda",
-        "count": 1,
-        "valueEUR": 56341.97
       }
     ]
   }

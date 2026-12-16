@@ -3,18 +3,19 @@
   "nif": "600087212",
   "canonicalName": "Centro Jurídico do Estado",
   "declaredNames": [
+    "CEJURE - Centro Jurídico do Estado",
     "Centro Jurídico do Estado"
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 43,
+    "totalContracts": 47,
     "supplierCount": 0,
     "supplierTotalEUR": 0,
-    "buyerCount": 43,
-    "buyerTotalEUR": 760659.53
+    "buyerCount": 47,
+    "buyerTotalEUR": 795109.53
   },
   "politicians": [
     {
@@ -26,6 +27,19 @@
       ],
       "roles": [
         "Subdiretor"
+      ],
+      "ongoing": false,
+      "exposure": null
+    },
+    {
+      "holderId": 8290,
+      "name": "Joaquim Pedro Formigal Cardoso da Costa",
+      "tier": "B",
+      "kinds": [
+        "activity"
+      ],
+      "roles": [
+        "Diretor"
       ],
       "ongoing": false,
       "exposure": null
@@ -100,8 +114,8 @@
           "valueEUR": 0
         },
         "buyer": {
-          "count": 9,
-          "valueEUR": 107179.38
+          "count": 7,
+          "valueEUR": 106945.68
         },
         "competitorCount": 0
       },
@@ -136,8 +150,8 @@
           "valueEUR": 0
         },
         "buyer": {
-          "count": 3,
-          "valueEUR": 120945.57
+          "count": 6,
+          "valueEUR": 146395.57
         },
         "competitorCount": 0
       }
@@ -250,6 +264,15 @@
         "object": "Prestação de serviços especializados de assessoria técnica, jurídica, administrativa e institucional à Comissão de Acompanhamento constituíd"
       },
       {
+        "id": 15575787,
+        "date": "2026-09-03",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 16250,
+        "otherPartyNif": "506512495",
+        "otherPartyName": "Instituto de Ciências Jurídico-Políticas",
+        "object": "Prestação de serviços especializados de assessoria técnica, jurídica, administrativa e institucional à Comissão de Acompanhamento constituíd"
+      },
+      {
         "id": 9593783,
         "date": "2022-11-03",
         "procedureType": "Concurso público",
@@ -311,6 +334,15 @@
         "otherPartyNif": "502425296",
         "otherPartyName": "Inforlândia, SA",
         "object": "Equipamento informático"
+      },
+      {
+        "id": 15679107,
+        "date": "2026-09-25",
+        "procedureType": "Contratação excluída II",
+        "valueEUR": 6000,
+        "otherPartyNif": "516480430",
+        "otherPartyName": "Instituto Nacional de Administração, I.P. (INA, I.P.)",
+        "object": "Ações de formação do Instituto Nacional de Administração,\nI.P. (INA, I.P.)."
       },
       {
         "id": 11484454,
@@ -376,6 +408,15 @@
         "otherPartyNif": "507477740",
         "otherPartyName": "CANON PORTUGAL, S.A.",
         "object": "Aquisição centralizada de serviços de cópia e impressão em regime de outsourcing"
+      },
+      {
+        "id": 15608217,
+        "date": "2026-09-10",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 3200,
+        "otherPartyNif": "514157607",
+        "otherPartyName": "CRC – Car Rental Company Lda.",
+        "object": "Aquisição de serviços de rent-a–car de viatura de tipologia médio inferior híbrida"
       },
       {
         "id": 10063235,
@@ -504,24 +545,6 @@
         "object": "Procedimento centralizado para a aquisição de papel para cópia e impressão, ao abrigo do Acordo Quadro AQ-Papel-2022"
       },
       {
-        "id": 10635979,
-        "date": "2023-12-16",
-        "procedureType": "Ao abrigo de acordo-quadro (art.º 259.º)",
-        "valueEUR": 149.5,
-        "otherPartyNif": "503789372",
-        "otherPartyName": "Staples Portugal - Equipamento de Escritório SA.",
-        "object": "Procedimento centralizado para a aquisição de papel para cópia e impressão, ao abrigo do Acordo Quadro AQ-Papel-2022"
-      },
-      {
-        "id": 9960847,
-        "date": "2023-03-29",
-        "procedureType": "Ao abrigo de acordo-quadro (art.º 259.º)",
-        "valueEUR": 84.2,
-        "otherPartyNif": "500156760",
-        "otherPartyName": "Inapa Portugal Distribuição de Papel, S.A.",
-        "object": "Procedimento centralizado para a aquisição de papel para cópia e impressão, por 12 meses, ao abrigo do Acordo Quadro AQ-Papel-2022"
-      },
-      {
         "id": 9960847,
         "date": "2023-03-29",
         "procedureType": "Ao abrigo de acordo-quadro (art.º 259.º)",
@@ -576,7 +599,7 @@
       "meanDiscountPct": null
     },
     "distinctBuyers": 0,
-    "distinctSuppliers": 26,
+    "distinctSuppliers": 27,
     "topBuyers": [],
     "topSuppliers": [
       {
@@ -624,8 +647,8 @@
       {
         "nif": "506512495",
         "name": "INST.CIENCIAS JURIDICO-POLITICAS FACULDADE DIREITO DELISBOA",
-        "count": 1,
-        "valueEUR": 19500
+        "count": 2,
+        "valueEUR": 35750
       },
       {
         "nif": "507477740",
@@ -634,10 +657,10 @@
         "valueEUR": 12848.27
       },
       {
-        "nif": "504241729",
-        "name": "CAETANO RENTING, S.A.",
-        "count": 1,
-        "valueEUR": 8400
+        "nif": "514157607",
+        "name": "CRC - Car Rental Comapny",
+        "count": 2,
+        "valueEUR": 8800
       }
     ]
   }

@@ -1,0 +1,133 @@
+{
+  "schemaVersion": 1,
+  "nif": "514967137",
+  "canonicalName": "SARAIVA MATIAS & ASSOCIADOS - SOC. ADVOGADOS, SP, RL",
+  "declaredNames": [
+    "Saraiva Matias e Associados"
+  ],
+  "country": {
+    "name": "Portugal",
+    "code": "PRT"
+  },
+  "lifetime": {
+    "totalContracts": 2,
+    "supplierCount": 2,
+    "supplierTotalEUR": 50800,
+    "buyerCount": 0,
+    "buyerTotalEUR": 0
+  },
+  "politicians": [
+    {
+      "holderId": 8093,
+      "name": "Gonçalo Nuno da Cruz Saraiva Matias",
+      "tier": "B",
+      "kinds": [
+        "activity"
+      ],
+      "roles": [
+        "Sócio"
+      ],
+      "ongoing": false,
+      "exposure": {
+        "contractCount": 2,
+        "totalValueEUR": 50800,
+        "ajusteDiretoCount": 2,
+        "ajusteDiretoValueEUR": 50800,
+        "distinctBuyers": 2,
+        "firstYear": 2020,
+        "lastYear": 2023,
+        "duringLinkCount": 2,
+        "duringLinkValueEUR": 50800
+      }
+    }
+  ],
+  "activity": {
+    "perYear": [
+      {
+        "year": 2020,
+        "supplier": {
+          "count": 1,
+          "valueEUR": 39600
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
+      },
+      {
+        "year": 2023,
+        "supplier": {
+          "count": 1,
+          "valueEUR": 11200
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
+      }
+    ],
+    "byProcedureType": {
+      "Ajuste Direto Regime Geral": {
+        "count": 2,
+        "valueEUR": 50800
+      }
+    },
+    "supplierTop": [
+      {
+        "id": 7213291,
+        "date": "2020-08-17",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 39600,
+        "otherPartyNif": "509767605",
+        "otherPartyName": "MOBI.E, SA",
+        "object": "AD/05/2020 - Assessoria Jurídica nas matérias relacionadas com a transferência do contrato de fornecimento da plataforma informática MOBI.ME"
+      },
+      {
+        "id": 9738052,
+        "date": "2023-01-25",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 11200,
+        "otherPartyNif": "506814343",
+        "otherPartyName": "Município de Mação",
+        "object": "AQUISIÇÃO DE SERVIÇOS DE ELABORAÇÃO E ACOMPANHAMENTO DE PROCEDIMENTOS ATÉ À ENTRADA EM VIGOR DOS RESPETIVOS REGULAMENTOS EM DIVERSAS ÁREAS"
+      }
+    ],
+    "buyerTop": [],
+    "competitorTop": [],
+    "supplierNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "buyerNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "amendments": {
+      "amendedContractCount": 0,
+      "amendmentDeltaEUR": 0
+    },
+    "discounts": {
+      "withAnuncioCount": 0,
+      "meanDiscountPct": null
+    },
+    "distinctBuyers": 2,
+    "distinctSuppliers": 0,
+    "topBuyers": [
+      {
+        "nif": "509767605",
+        "name": "MOBI.E, SA",
+        "count": 1,
+        "valueEUR": 39600
+      },
+      {
+        "nif": "506814343",
+        "name": "Município de Mação",
+        "count": 1,
+        "valueEUR": 11200
+      }
+    ],
+    "topSuppliers": []
+  }
+}

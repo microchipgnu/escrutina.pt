@@ -8,14 +8,14 @@
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 113,
+    "totalContracts": 114,
     "supplierCount": 0,
     "supplierTotalEUR": 0,
-    "buyerCount": 113,
-    "buyerTotalEUR": 9423172.63
+    "buyerCount": 114,
+    "buyerTotalEUR": 9919072.63
   },
   "politicians": [
     {
@@ -78,8 +78,8 @@
           "valueEUR": 0
         },
         "buyer": {
-          "count": 20,
-          "valueEUR": 2993854.35
+          "count": 19,
+          "valueEUR": 451787.79
         },
         "competitorCount": 0
       },
@@ -150,8 +150,8 @@
           "valueEUR": 0
         },
         "buyer": {
-          "count": 3,
-          "valueEUR": 1668740
+          "count": 4,
+          "valueEUR": 2164640
         },
         "competitorCount": 0
       }
@@ -159,15 +159,6 @@
     "byProcedureType": {},
     "supplierTop": [],
     "buyerTop": [
-      {
-        "id": 5765071,
-        "date": "2019-06-27",
-        "procedureType": "Concurso público",
-        "valueEUR": 2542066.56,
-        "otherPartyNif": "502167610",
-        "otherPartyName": "LeasePlan",
-        "object": "Concurso Público para a contratação de 196 veículos elétricos em regime de aluguer operacional de veículos (AOV)"
-      },
       {
         "id": 11473489,
         "date": "2025-05-26",
@@ -193,9 +184,18 @@
         "procedureType": "Concurso público",
         "valueEUR": 600000,
         "discountPct": 0,
-        "otherPartyNif": "500726353",
-        "otherPartyName": "WUNDERMAN JWT Publicidade, Unipessoal, Lda.",
+        "otherPartyNif": "510055540",
+        "otherPartyName": "GET2C, Lda.",
         "object": "Proc. 168/UMC/FA/2017 - Serviços para apoio à elaboração do roteiro para a Neutralidade Carbónica 2050"
+      },
+      {
+        "id": 15758301,
+        "date": "2025-07-23",
+        "procedureType": "Contratação excluída II",
+        "valueEUR": 495900,
+        "otherPartyNif": "501559094",
+        "otherPartyName": "Universidade Nova de Lisboa",
+        "object": "Cooperação entre as Partes para a execução do Plano de Recuperação e Resiliência no âmbito do Aviso TC-C13-i02 – Eficiência Energética em Ed"
       },
       {
         "id": 11408114,
@@ -259,8 +259,8 @@
         "procedureType": "Concurso público",
         "valueEUR": 100000,
         "discountPct": 0.18,
-        "otherPartyNif": "515118761",
-        "otherPartyName": "CIRCULAR - CONSULTORIA EM SUSTENTABILIDADE, UNIPESSOAL LDA",
+        "otherPartyNif": "500912645",
+        "otherPartyName": "Ernst & Young, S.A.",
         "object": "Prestação de serviços de elaboração da estratégia de bioeconomia circular e plano de ação para a região do Pinhal Interior"
       },
       {
@@ -269,6 +269,8 @@
         "procedureType": "Concurso público",
         "valueEUR": 95548.1,
         "discountPct": 0.454,
+        "otherPartyNif": "504615947",
+        "otherPartyName": "Meo-Serviços de Comunicações e Multimédia, S.A.",
         "object": "Aquisição de serviço integrado de atendimento ao público: Voz e IVR; ChatBot, WhatsApp e Facebook Messenger"
       },
       {
@@ -474,7 +476,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 45000,
         "otherPartyNif": "508122996",
-        "otherPartyName": "FUNDEC-ASSOCIAÇÃO P/FORMAÇÃO DESENV",
+        "otherPartyName": "FUNDEC-ASSOCIAÇÃO P\\/FORMAÇÃO DESENV",
         "object": "Aquisição de serviços para o acompanhamento técnico do Programa Living Labs"
       },
       {
@@ -636,20 +638,20 @@
       "meanDiscountPct": null
     },
     "distinctBuyers": 0,
-    "distinctSuppliers": 60,
+    "distinctSuppliers": 59,
     "topBuyers": [],
     "topSuppliers": [
-      {
-        "nif": "502167610",
-        "name": "LeasePlan",
-        "count": 1,
-        "valueEUR": 2542066.56
-      },
       {
         "nif": "501774360",
         "name": "Axianseu II Digital Consulting, S.A.",
         "count": 2,
         "valueEUR": 1269040
+      },
+      {
+        "nif": "501559094",
+        "name": "Universidade Nova de Lisboa",
+        "count": 2,
+        "valueEUR": 1095900
       },
       {
         "nif": "503188620",
@@ -660,12 +662,6 @@
       {
         "nif": "500726353",
         "name": "WUNDERMAN JWT Publicidade, Unipessoal, Lda.",
-        "count": 1,
-        "valueEUR": 600000
-      },
-      {
-        "nif": "501559094",
-        "name": "Universidade Nova de Lisboa",
         "count": 1,
         "valueEUR": 600000
       },
@@ -698,6 +694,12 @@
         "name": "Instituto Superior Técnico",
         "count": 1,
         "valueEUR": 429000
+      },
+      {
+        "nif": "510349080",
+        "name": "Ana Salgueiro, Unipessoal Lda",
+        "count": 9,
+        "valueEUR": 411802.5
       }
     ]
   }

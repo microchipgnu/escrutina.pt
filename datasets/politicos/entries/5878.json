@@ -2,9 +2,33 @@
   "schemaVersion": 1,
   "holderId": 5878,
   "name": "Francisco Manuel de Freitas Gomes",
-  "nif": "212050940",
+  "nif": null,
   "oppositionKeys": [],
   "declarations": [
+    {
+      "declarationId": 15016,
+      "natureType": 16,
+      "natureTypeLabel": "Replace",
+      "year": 2026,
+      "startDate": "2025-06-02T23:00:00.000Z",
+      "endDate": null,
+      "entity": "Assembleia da República - XVII Legislatura",
+      "board": "Assembleia da República",
+      "role": "Deputado",
+      "deliveryDate": "2026-10-22T09:55:30.860Z"
+    },
+    {
+      "declarationId": 15006,
+      "natureType": 16,
+      "natureTypeLabel": "Replace",
+      "year": 2026,
+      "startDate": "2024-03-26T14:13:00.000Z",
+      "endDate": null,
+      "entity": "Assembleia da República",
+      "board": "Assembleia da República",
+      "role": "Deputado",
+      "deliveryDate": "2026-10-20T16:58:49.090Z"
+    },
     {
       "declarationId": 5322,
       "natureType": 32,
@@ -54,8 +78,211 @@
       "deliveryDate": "2024-05-21T14:20:29.797Z"
     }
   ],
-  "mostRecentDeclarationId": 5322,
+  "mostRecentDeclarationId": 15016,
   "content": [
+    {
+      "declarationId": 15016,
+      "fields": [
+        {
+          "uuid": "b8de313d-cc0d-445d-b211-368794d7a2df",
+          "label": "Exercício de funções em regime de exclusividade",
+          "type": "RadioBtn",
+          "value": "1"
+        },
+        {
+          "uuid": "54854c64-5845-40bb-a536-8c03da55420a",
+          "label": "Sexo",
+          "type": "RadioBtn",
+          "value": "M"
+        },
+        {
+          "uuid": "a5bf96eb-8af0-4c05-bb76-a15f57f8490d",
+          "label": "Naturalidade",
+          "type": "Text",
+          "value": "Funchal"
+        },
+        {
+          "uuid": "25fa81a1-70d2-4fca-8292-4717ba2e8cdb",
+          "label": "Data nascimento",
+          "type": "DatePicker",
+          "value": "1980-04-18T23:00:00"
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826211",
+          "label": "Estado Civil",
+          "type": "Multiselect",
+          "value": 2
+        },
+        {
+          "uuid": "2b75bfd8-392e-49d7-866f-1353a5e765c3",
+          "label": "Concelho",
+          "type": "Text",
+          "value": "Funchal"
+        }
+      ],
+      "lists": [
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 0,
+          "cells": {
+            "col1": "Assessor do grupo parlamentar do CHEGA",
+            "col2": "Assembleia Legislativa da Madeira",
+            "col3": "Assessoria",
+            "col4": "Funchal",
+            "col5": "1",
+            "col6": "2023-10-01T13:57:00Z",
+            "col7": "2024-03-10T14:57:00Z",
+            "col8": "false",
+            "col9": "671000624"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 1,
+          "cells": {
+            "col1": "Professor",
+            "col2": "Universidade da Madeira",
+            "col3": "Educação",
+            "col4": "Funchal",
+            "col5": "1",
+            "col6": "2023-10-01T09:52:00Z",
+            "col7": "2023-12-31T10:52:00Z",
+            "col8": "false",
+            "col9": "680041982"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 2,
+          "cells": {
+            "col1": "Deputado",
+            "col2": "Assembleia da República",
+            "col3": "Política",
+            "col4": "Palácio de São Bento",
+            "col5": "1",
+            "col6": "2024-03-26T00:00:00Z",
+            "col7": null,
+            "col8": null,
+            "col9": "600054128"
+          }
+        }
+      ],
+      "hiddenByReason": {
+        "0": 204,
+        "1": 84,
+        "4": 11,
+        "5": 1
+      }
+    },
+    {
+      "declarationId": 15006,
+      "fields": [
+        {
+          "uuid": "b8de313d-cc0d-445d-b211-368794d7a2df",
+          "label": "Exercício de funções em regime de exclusividade",
+          "type": "RadioBtn",
+          "value": "1"
+        },
+        {
+          "uuid": "54854c64-5845-40bb-a536-8c03da55420a",
+          "label": "Sexo",
+          "type": "RadioBtn",
+          "value": "M"
+        },
+        {
+          "uuid": "a5bf96eb-8af0-4c05-bb76-a15f57f8490d",
+          "label": "Naturalidade",
+          "type": "Text",
+          "value": "Funchal"
+        },
+        {
+          "uuid": "25fa81a1-70d2-4fca-8292-4717ba2e8cdb",
+          "label": "Data nascimento",
+          "type": "DatePicker",
+          "value": "1980-04-18T23:00:00"
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826211",
+          "label": "Estado Civil",
+          "type": "Multiselect",
+          "value": 2
+        },
+        {
+          "uuid": "2b75bfd8-392e-49d7-866f-1353a5e765c3",
+          "label": "Concelho",
+          "type": "Text",
+          "value": "Funchal"
+        }
+      ],
+      "lists": [
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 0,
+          "cells": {
+            "col1": "Assessor do grupo parlamentar do CHEGA",
+            "col2": "Assembleia Legislativa da Madeira",
+            "col3": "Assessoria",
+            "col4": "Funchal",
+            "col5": "1",
+            "col6": "2023-10-01T13:57:00Z",
+            "col7": "2024-03-10T14:57:00Z",
+            "col8": "false",
+            "col9": "671000624"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 1,
+          "cells": {
+            "col1": "Técnico Superior",
+            "col2": "Secretaria Regional do Ambiente ",
+            "col3": "Apoio técnico",
+            "col4": "Funchal",
+            "col5": "1",
+            "col6": "2020-01-01T14:58:00Z",
+            "col7": "2023-09-30T14:00:00Z",
+            "col8": "false",
+            "col9": "195563867"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 2,
+          "cells": {
+            "col1": "Professor",
+            "col2": "Universidade da Madeira",
+            "col3": "Educação",
+            "col4": "Funchal",
+            "col5": "1",
+            "col6": "2023-10-01T09:52:00Z",
+            "col7": "2023-12-31T10:52:00Z",
+            "col8": "false",
+            "col9": "680041982"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 3,
+          "cells": {
+            "col1": "Deputado ",
+            "col2": "Assembleia da República",
+            "col3": "Política",
+            "col4": "Palácio de São Bento",
+            "col5": "1",
+            "col6": "2024-03-26T00:00:00Z",
+            "col7": "2025-06-02T23:00:00Z",
+            "col8": null,
+            "col9": "600054128"
+          }
+        }
+      ],
+      "hiddenByReason": {
+        "0": 208,
+        "1": 86,
+        "4": 12,
+        "5": 1
+      }
+    },
     {
       "declarationId": 5322,
       "fields": [
@@ -346,7 +573,7 @@
   "provenance": {
     "sourceId": "entidade_transparencia",
     "sourceUrl": "https://entidadetransparencia.pt/titularidades/holder-5878/declaracoes",
-    "fetchedAt": "2026-04-22T16:45:11.729Z",
+    "fetchedAt": "2026-12-16T15:54:52.480Z",
     "extractorVersion": "ept-declarations@0.2.0"
   }
 }

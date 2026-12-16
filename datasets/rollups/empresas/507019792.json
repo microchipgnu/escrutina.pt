@@ -8,12 +8,12 @@
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 6,
-    "supplierCount": 6,
-    "supplierTotalEUR": 43520.81,
+    "totalContracts": 8,
+    "supplierCount": 8,
+    "supplierTotalEUR": 51732.95,
     "buyerCount": 0,
     "buyerTotalEUR": 0
   },
@@ -30,11 +30,11 @@
       ],
       "ongoing": false,
       "exposure": {
-        "contractCount": 6,
-        "totalValueEUR": 43520.81,
+        "contractCount": 8,
+        "totalValueEUR": 51732.95,
         "ajusteDiretoCount": 2,
         "ajusteDiretoValueEUR": 12511,
-        "distinctBuyers": 3,
+        "distinctBuyers": 4,
         "firstYear": 2016,
         "lastYear": 2025,
         "duringLinkCount": 0,
@@ -54,11 +54,11 @@
       ],
       "ongoing": false,
       "exposure": {
-        "contractCount": 6,
-        "totalValueEUR": 43520.81,
+        "contractCount": 8,
+        "totalValueEUR": 51732.95,
         "ajusteDiretoCount": 2,
         "ajusteDiretoValueEUR": 12511,
-        "distinctBuyers": 3,
+        "distinctBuyers": 4,
         "firstYear": 2016,
         "lastYear": 2025,
         "duringLinkCount": 0,
@@ -127,6 +127,18 @@
           "valueEUR": 0
         },
         "competitorCount": 0
+      },
+      {
+        "year": 2026,
+        "supplier": {
+          "count": 2,
+          "valueEUR": 8212.14
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
       }
     ],
     "byProcedureType": {
@@ -137,6 +149,10 @@
       "Ajuste Direto Regime Geral": {
         "count": 2,
         "valueEUR": 12511
+      },
+      "Ajuste direto simplificado ao abrigo da Lei n.º 30/2021, de 21.05": {
+        "count": 2,
+        "valueEUR": 8212.14
       },
       "Ajuste direto simplificado": {
         "count": 2,
@@ -150,7 +166,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 20800,
         "otherPartyNif": "500860602",
-        "otherPartyName": "Cooperativa de Educação e Reabilitação de Crianças Inadaptadas de Fafe, C. R. L.",
+        "otherPartyName": "Cooperativa de Educação e Reabilitação de Crianças Inadaptadas de Fafe, CRL",
         "object": "Procedimento Nº 02/2021 - Consulta Prévia - “Aquisição de Combustível Rodoviário - Gasóleo Simples”"
       },
       {
@@ -179,6 +195,22 @@
         "otherPartyNif": "516383280",
         "otherPartyName": "AF - Águas de Fafe, EM",
         "object": "Aquisição de vouchers"
+      },
+      {
+        "id": 15886978,
+        "procedureType": "Ajuste direto simplificado ao abrigo da Lei n.º 30/2021, de 21.05",
+        "valueEUR": 4787.75,
+        "otherPartyNif": "501403256",
+        "otherPartyName": "Santa Casa da Misericórdia de Fafe",
+        "object": "Procedimento n.º 10/2026 – Ajuste Direto Simplificado – Aquisição de equipamento para a ERPI Cónego Leite de Araújo"
+      },
+      {
+        "id": 15887010,
+        "procedureType": "Ajuste direto simplificado ao abrigo da Lei n.º 30/2021, de 21.05",
+        "valueEUR": 3424.39,
+        "otherPartyNif": "501403256",
+        "otherPartyName": "Santa Casa da Misericórdia de Fafe",
+        "object": "Procedimento n.º 11/2026 – Aquisição de 27 televisores de 32 polegadas e 27 suportes de braço para a ERPI D. Joaquina Leite Lage"
       },
       {
         "id": 7563668,
@@ -234,12 +266,12 @@
       "withAnuncioCount": 0,
       "meanDiscountPct": null
     },
-    "distinctBuyers": 3,
+    "distinctBuyers": 4,
     "distinctSuppliers": 0,
     "topBuyers": [
       {
         "nif": "500860602",
-        "name": "Cooperativa de Educação e Reabilitação de Crianças Inadaptadas de Fafe, C. R. L.",
+        "name": "Cooperativa de Educação e Reabilitação de Crianças Inadaptadas de Fafe, CRL",
         "count": 1,
         "valueEUR": 20800
       },
@@ -248,6 +280,12 @@
         "name": "Município de Fafe",
         "count": 4,
         "valueEUR": 16770.81
+      },
+      {
+        "nif": "501403256",
+        "name": "Santa Casa da Misericórdia de Fafe",
+        "count": 2,
+        "valueEUR": 8212.14
       },
       {
         "nif": "516383280",

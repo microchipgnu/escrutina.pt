@@ -7,12 +7,12 @@
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 1,
-    "supplierCount": 1,
-    "supplierTotalEUR": 56849,
+    "totalContracts": 2,
+    "supplierCount": 2,
+    "supplierTotalEUR": 86849,
     "buyerCount": 0,
     "buyerTotalEUR": 0
   },
@@ -29,15 +29,15 @@
       ],
       "ongoing": true,
       "exposure": {
-        "contractCount": 1,
-        "totalValueEUR": 56849,
+        "contractCount": 2,
+        "totalValueEUR": 86849,
         "ajusteDiretoCount": 0,
         "ajusteDiretoValueEUR": 0,
         "distinctBuyers": 1,
         "firstYear": 2024,
-        "lastYear": 2024,
-        "duringLinkCount": 0,
-        "duringLinkValueEUR": 0
+        "lastYear": 2026,
+        "duringLinkCount": 1,
+        "duringLinkValueEUR": 30000
       }
     }
   ],
@@ -66,12 +66,24 @@
           "valueEUR": 0
         },
         "competitorCount": 0
+      },
+      {
+        "year": 2026,
+        "supplier": {
+          "count": 1,
+          "valueEUR": 30000
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
       }
     ],
     "byProcedureType": {
       "Consulta Prévia": {
-        "count": 1,
-        "valueEUR": 56849
+        "count": 2,
+        "valueEUR": 86849
       }
     },
     "supplierTop": [
@@ -83,6 +95,15 @@
         "otherPartyNif": "502704977",
         "otherPartyName": "Município de Sever do Vouga",
         "object": "50.2.15/2024 - Construção /Reabilitação de Habitação (Estratégia Local de Habitação) - Elaboração dos Projetos  antiga escola do Borralhal "
+      },
+      {
+        "id": 15585821,
+        "date": "2026-08-12",
+        "procedureType": "Consulta Prévia",
+        "valueEUR": 30000,
+        "otherPartyNif": "502704977",
+        "otherPartyName": "Município de Sever do Vouga",
+        "object": "50.2.32/2026 - Elaboração de projetos de Arquitetura e Especialidade da Requalificação do Novo Arruamento e Largo da Feira"
       }
     ],
     "buyerTop": [],
@@ -120,8 +141,8 @@
       {
         "nif": "502704977",
         "name": "Município de Sever do Vouga",
-        "count": 1,
-        "valueEUR": 56849
+        "count": 2,
+        "valueEUR": 86849
       }
     ],
     "topSuppliers": []

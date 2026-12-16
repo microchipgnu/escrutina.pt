@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
   "nif": "514836644",
-  "canonicalName": "Pais do Amaral, Pereira de Sousa, Botelho & Camilo Lourenço, Sociedade de Advogados e Consultadoria, SP, RL",
+  "canonicalName": "Pais do Amaral, Pereira de Sousa, Botelho & Camilo Lourenço, Soc. Advogados, S. P., R. L.",
   "declaredNames": [
     "Pais do Amaral - Advogados e Consultadoria, SPRL"
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 12,
-    "supplierCount": 12,
-    "supplierTotalEUR": 299850,
+    "totalContracts": 13,
+    "supplierCount": 13,
+    "supplierTotalEUR": 371850,
     "buyerCount": 0,
     "buyerTotalEUR": 0
   },
@@ -27,15 +27,15 @@
       "roles": [],
       "ongoing": true,
       "exposure": {
-        "contractCount": 12,
-        "totalValueEUR": 299850,
-        "ajusteDiretoCount": 11,
-        "ajusteDiretoValueEUR": 266610,
-        "distinctBuyers": 5,
+        "contractCount": 13,
+        "totalValueEUR": 371850,
+        "ajusteDiretoCount": 12,
+        "ajusteDiretoValueEUR": 338610,
+        "distinctBuyers": 6,
         "firstYear": 2020,
-        "lastYear": 2025,
-        "duringLinkCount": 12,
-        "duringLinkValueEUR": 299850
+        "lastYear": 2026,
+        "duringLinkCount": 13,
+        "duringLinkValueEUR": 371850
       }
     }
   ],
@@ -88,12 +88,24 @@
           "valueEUR": 0
         },
         "competitorCount": 0
+      },
+      {
+        "year": 2026,
+        "supplier": {
+          "count": 1,
+          "valueEUR": 72000
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
       }
     ],
     "byProcedureType": {
       "Ajuste Direto Regime Geral": {
-        "count": 11,
-        "valueEUR": 266610
+        "count": 12,
+        "valueEUR": 338610
       },
       "Consulta Prévia": {
         "count": 1,
@@ -101,6 +113,15 @@
       }
     },
     "supplierTop": [
+      {
+        "id": 15491537,
+        "date": "2026-07-09",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 72000,
+        "otherPartyNif": "503797766",
+        "otherPartyName": "EcoBeirão, Sociedade de Tratamento de Resíduos Sólidos do Planalto Beirão, EIM, SA",
+        "object": "Serviços de consultoria jurídica em regime de avença"
+      },
       {
         "id": 11575910,
         "date": "2025-06-27",
@@ -143,7 +164,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 18000,
         "otherPartyNif": "506792382",
-        "otherPartyName": "Município da Mealhada",
+        "otherPartyName": "Município de Mealhada",
         "object": "Prestação de serviços, na modalidade de avença, de assessoria jurídica e de patrocínio judiciário"
       },
       {
@@ -228,7 +249,7 @@
       "withAnuncioCount": 0,
       "meanDiscountPct": null
     },
-    "distinctBuyers": 5,
+    "distinctBuyers": 6,
     "distinctSuppliers": 0,
     "topBuyers": [
       {
@@ -236,6 +257,12 @@
         "name": "Município de Oliveira do Bairro",
         "count": 2,
         "valueEUR": 132000
+      },
+      {
+        "nif": "503797766",
+        "name": "EcoBeirão, Sociedade de Tratamento de Resíduos Sólidos do Planalto Beirão, EIM, SA",
+        "count": 1,
+        "valueEUR": 72000
       },
       {
         "nif": "502788283",
@@ -257,7 +284,7 @@
       },
       {
         "nif": "506792382",
-        "name": "Município da Mealhada",
+        "name": "Município de Mealhada",
         "count": 1,
         "valueEUR": 18000
       }

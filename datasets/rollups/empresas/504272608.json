@@ -3,18 +3,20 @@
   "nif": "504272608",
   "canonicalName": "MARF - Mercado Abastecedor da Região de Faro, SA",
   "declaredNames": [
-    "MARF - MERCADO ABASTECEDOR DA REGIÃO DE FARO SA"
+    "MARF",
+    "MARF - MERCADO ABASTECEDOR DA REGIÃO DE FARO SA",
+    "MARF - Mercado Abastecedor da Região de Faro, SA"
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 121,
+    "totalContracts": 125,
     "supplierCount": 8,
     "supplierTotalEUR": 9041.47,
-    "buyerCount": 113,
-    "buyerTotalEUR": 6222435.16
+    "buyerCount": 117,
+    "buyerTotalEUR": 6544804.92
   },
   "politicians": [
     {
@@ -26,6 +28,32 @@
       ],
       "roles": [
         "VOGAL CONSELHO ADMINISTRAÇÃO"
+      ],
+      "ongoing": false,
+      "exposure": null
+    },
+    {
+      "holderId": 5554,
+      "name": "Jorge Proença dos Reis",
+      "tier": "B",
+      "kinds": [
+        "activity"
+      ],
+      "roles": [
+        "Presidente Conselho Administração"
+      ],
+      "ongoing": false,
+      "exposure": null
+    },
+    {
+      "holderId": 5555,
+      "name": "Rita Margarida Ribeiro e Roda Godinho Saraiva",
+      "tier": "B",
+      "kinds": [
+        "activity"
+      ],
+      "roles": [
+        "Vogal do Conselho de Administração"
       ],
       "ongoing": false,
       "exposure": null
@@ -196,8 +224,8 @@
           "valueEUR": 0
         },
         "buyer": {
-          "count": 6,
-          "valueEUR": 240275.08
+          "count": 8,
+          "valueEUR": 549405.29
         },
         "competitorCount": 0
       }
@@ -224,6 +252,16 @@
         "otherPartyNif": "502877472",
         "otherPartyName": "ECOAMBIENTE - CONSULTORES DE ENGENHARIA GESTÃO E PRESTA",
         "object": "Aquisição de Serviços de Limpeza Exterior e Remoção de Resíduos Sólidos no MARF no Mercado Abastecedor da Região de Faro"
+      },
+      {
+        "id": 15601740,
+        "date": "2026-09-07",
+        "procedureType": "Concurso público",
+        "valueEUR": 279078.96,
+        "discountPct": 0,
+        "otherPartyNif": "502877472",
+        "otherPartyName": "Ecoambiente-serviços e Meio Ambiente, S.A.",
+        "object": "Prestação de Serviços de Remoção de Resíduos Sólidos Indiferenciados"
       },
       {
         "id": 6213305,
@@ -370,6 +408,7 @@
         "date": "2025-11-18",
         "procedureType": "Concurso público",
         "valueEUR": 115232.87,
+        "valueAmendedEUR": 122720.8,
         "discountPct": 0.0631,
         "otherPartyNif": "500177295",
         "otherPartyName": "Manuel António & Jorge Almeida - Construções, S.A.",
@@ -561,6 +600,15 @@
         "object": "Fornecimento de energia elétrica em Média Tensão (MT), Baixa Tensão Especial (BTE) e Baixa Tensão Normal (BTN)"
       },
       {
+        "id": 15650389,
+        "date": "2026-08-28",
+        "procedureType": "Concurso público",
+        "valueEUR": 30051.25,
+        "otherPartyNif": "502124083",
+        "otherPartyName": "Iberdrola Clientes Portugal Unipessoal",
+        "object": "Fornecimento de Energia Elétrica em MT, BTE e BTN"
+      },
+      {
         "id": 10428118,
         "date": "2023-12-19",
         "procedureType": "Consulta Prévia",
@@ -658,25 +706,6 @@
         "otherPartyNif": "504165771",
         "otherPartyName": "CAMPICONTROL AUTOMATIZAÇÃO AGRICOLAS E INDUSTRIAIS LDA",
         "object": "Fornecimento e Montagem de Central de Bombagem do Sistema Combate a Incêndios” no MARF"
-      },
-      {
-        "id": 12416356,
-        "date": "2026-01-01",
-        "procedureType": "Concurso público",
-        "valueEUR": 19179.01,
-        "discountPct": 0.0011,
-        "otherPartyNif": "500940231",
-        "otherPartyName": "Generali Seguros, S.A.",
-        "object": "Aquisição de Apólices de Seguros"
-      },
-      {
-        "id": 11091907,
-        "date": "2024-12-05",
-        "procedureType": "Concurso público",
-        "valueEUR": 18207.26,
-        "otherPartyNif": "980245974",
-        "otherPartyName": "Endesa Energia, S.A. - Sucursal Portugal",
-        "object": "Fornecimento Energia - MT, BTE e BTN"
       }
     ],
     "competitorTop": [],
@@ -685,8 +714,8 @@
       "valueEUR": 0
     },
     "buyerNotShown": {
-      "count": 65,
-      "valueEUR": 406118.4
+      "count": 67,
+      "valueEUR": 443504.67
     },
     "amendments": {
       "amendedContractCount": 0,
@@ -701,16 +730,16 @@
     "topBuyers": [],
     "topSuppliers": [
       {
+        "nif": "502877472",
+        "name": "Ecoambiente SA",
+        "count": 9,
+        "valueEUR": 1549754.96
+      },
+      {
         "nif": "508238595",
         "name": "Rial Engenharia, Lda.",
         "count": 2,
         "valueEUR": 1548998.99
-      },
-      {
-        "nif": "502877472",
-        "name": "Ecoambiente SA",
-        "count": 8,
-        "valueEUR": 1270676
       },
       {
         "nif": "508569974",

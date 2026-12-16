@@ -8,6 +8,15 @@
       "role": "Vogal da Executiva",
       "entity": "CDS - Partido Popular",
       "board": "Comissão Executiva",
+      "startDate": "2026-05-16T23:00:00.000Z",
+      "endDate": null,
+      "natureTypeLabel": "ReElection",
+      "year": 2026
+    },
+    {
+      "role": "Vogal da Executiva",
+      "entity": "CDS - Partido Popular",
+      "board": "Comissão Executiva",
       "startDate": "2024-04-20T23:00:00.000Z",
       "endDate": null,
       "natureTypeLabel": "Inicial",
@@ -32,14 +41,14 @@
       "year": 2024
     }
   ],
-  "declarationCount": 3,
-  "mostRecentDeclarationId": 2379,
+  "declarationCount": 4,
+  "mostRecentDeclarationId": 14286,
   "parliamentary": null,
   "companies": [
     {
       "nif": "501679529",
       "displayName": "Universidade Lusófona",
-      "canonicalName": "COFAC - Cooperativa de Formação e Animação Cultural, CRL",
+      "canonicalName": "COFAC - Cooperativa de Formação e Animação Cultural, Crl.",
       "links": [
         {
           "kind": "activity",
@@ -68,15 +77,15 @@
       ],
       "tier": "C",
       "exposure": {
-        "contractCount": 65,
-        "totalValueEUR": 1888133.35,
-        "ajusteDiretoCount": 49,
-        "ajusteDiretoValueEUR": 877303.28,
-        "distinctBuyers": 42,
+        "contractCount": 69,
+        "totalValueEUR": 2137372.49,
+        "ajusteDiretoCount": 51,
+        "ajusteDiretoValueEUR": 894295.14,
+        "distinctBuyers": 45,
         "firstYear": 2012,
         "lastYear": 2026,
-        "duringLinkCount": 39,
-        "duringLinkValueEUR": 1332216.41,
+        "duringLinkCount": 43,
+        "duringLinkValueEUR": 1581455.55,
         "byYear": [
           [
             2012,
@@ -150,8 +159,8 @@
           ],
           [
             2026,
-            4,
-            118095
+            8,
+            367334.14
           ]
         ]
       }
@@ -222,9 +231,33 @@
       }
     },
     {
+      "nif": "502047046",
+      "displayName": "CONSUL - COMÉRCIO E CONSULTADORIA DE GESTÃO, LIMITADA",
+      "links": [
+        {
+          "kind": "shareholding",
+          "declarationId": 14286,
+          "ongoing": true,
+          "declaredSharePercent": 0.59,
+          "declaredSocialValueEUR": 588582,
+          "declarationYear": 2026
+        }
+      ],
+      "tier": "A",
+      "exposure": null
+    },
+    {
       "nif": "516895524",
       "displayName": "IPDM",
       "links": [
+        {
+          "kind": "activity",
+          "declarationId": 14286,
+          "ongoing": true,
+          "declaredRole": "Presidente",
+          "declaredStartDate": "2022-02-01T16:07:00Z",
+          "declarationYear": 2026
+        },
         {
           "kind": "activity",
           "declarationId": 2379,
@@ -292,8 +325,8 @@
   ],
   "selfContracting": null,
   "totals": {
-    "linkedCompanies": 4,
+    "linkedCompanies": 5,
     "companiesWithContracts": 2,
-    "totalExposureEUR": 2104993.34
+    "totalExposureEUR": 2354232.48
   }
 }

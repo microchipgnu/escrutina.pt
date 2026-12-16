@@ -10,12 +10,21 @@
       "board": "Câmara Municipal",
       "startDate": "2025-11-04T08:40:00.000Z",
       "endDate": null,
+      "natureTypeLabel": "Replace",
+      "year": 2026
+    },
+    {
+      "role": "Presidente",
+      "entity": "Câmara Municipal de Castro Daire",
+      "board": "Câmara Municipal",
+      "startDate": "2025-11-04T08:40:00.000Z",
+      "endDate": null,
       "natureTypeLabel": "ReElection",
       "year": 2026
     }
   ],
-  "declarationCount": 1,
-  "mostRecentDeclarationId": 13530,
+  "declarationCount": 2,
+  "mostRecentDeclarationId": 14897,
   "parliamentary": null,
   "companies": [
     {
@@ -23,6 +32,14 @@
       "displayName": "AIRC",
       "canonicalName": "AIRC - Associação de Informática da Região Centro",
       "links": [
+        {
+          "kind": "activity",
+          "declarationId": 14897,
+          "ongoing": true,
+          "declaredRole": "Vogal Conselho Diretivo",
+          "declaredStartDate": "2025-12-02T17:12:00Z",
+          "declarationYear": 2026
+        },
         {
           "kind": "activity",
           "declarationId": 13530,
@@ -34,15 +51,15 @@
       ],
       "tier": "B",
       "exposure": {
-        "contractCount": 2251,
-        "totalValueEUR": 58247797.98,
-        "ajusteDiretoCount": 2210,
-        "ajusteDiretoValueEUR": 54158470.87,
-        "distinctBuyers": 245,
+        "contractCount": 2319,
+        "totalValueEUR": 59474066.48,
+        "ajusteDiretoCount": 2276,
+        "ajusteDiretoValueEUR": 55358897.37,
+        "distinctBuyers": 250,
         "firstYear": 2012,
         "lastYear": 2026,
-        "duringLinkCount": 217,
-        "duringLinkValueEUR": 5835186.91,
+        "duringLinkCount": 285,
+        "duringLinkValueEUR": 7061455.41,
         "byYear": [
           [
             2012,
@@ -116,8 +133,8 @@
           ],
           [
             2026,
-            182,
-            5084789.16
+            250,
+            6311057.66
           ]
         ]
       }
@@ -127,6 +144,14 @@
       "displayName": "AMR Planalto Beirão",
       "canonicalName": "Associação de Municípios da Região do Planalto Beirão",
       "links": [
+        {
+          "kind": "activity",
+          "declarationId": 14897,
+          "ongoing": true,
+          "declaredRole": "Vogal Conselho Executivo",
+          "declaredStartDate": "2025-11-28T17:13:00Z",
+          "declarationYear": 2026
+        },
         {
           "kind": "activity",
           "declarationId": 13530,
@@ -142,8 +167,16 @@
     {
       "nif": "508047790",
       "displayName": "CIMVDL",
-      "canonicalName": "Comunidade Intermunicipal Viseu Dão Lafões",
+      "canonicalName": "Comunidade Intermunicipal Viseu Dão Lafões-CIMRDL",
       "links": [
+        {
+          "kind": "activity",
+          "declarationId": 14897,
+          "ongoing": true,
+          "declaredRole": "Vice-Presidente",
+          "declaredStartDate": "2025-11-04T17:10:00Z",
+          "declarationYear": 2026
+        },
         {
           "kind": "activity",
           "declarationId": 13530,
@@ -155,12 +188,28 @@
       ],
       "tier": "B",
       "exposure": null
+    },
+    {
+      "nif": "513092170",
+      "displayName": "Almeida e Amaral, Lda",
+      "links": [
+        {
+          "kind": "shareholding",
+          "declarationId": 14897,
+          "ongoing": true,
+          "declaredSharePercent": 0.5,
+          "declaredSocialValueEUR": 250000,
+          "declarationYear": 2026
+        }
+      ],
+      "tier": "A",
+      "exposure": null
     }
   ],
   "selfContracting": null,
   "totals": {
-    "linkedCompanies": 3,
+    "linkedCompanies": 4,
     "companiesWithContracts": 1,
-    "totalExposureEUR": 58247797.98
+    "totalExposureEUR": 59474066.48
   }
 }

@@ -7,12 +7,12 @@
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 5,
-    "supplierCount": 4,
-    "supplierTotalEUR": 124745,
+    "totalContracts": 6,
+    "supplierCount": 5,
+    "supplierTotalEUR": 150035,
     "buyerCount": 1,
     "buyerTotalEUR": 263250.68
   },
@@ -29,15 +29,15 @@
       ],
       "ongoing": true,
       "exposure": {
-        "contractCount": 4,
-        "totalValueEUR": 124745,
+        "contractCount": 5,
+        "totalValueEUR": 150035,
         "ajusteDiretoCount": 0,
         "ajusteDiretoValueEUR": 0,
         "distinctBuyers": 1,
         "firstYear": 2022,
-        "lastYear": 2025,
-        "duringLinkCount": 4,
-        "duringLinkValueEUR": 124745
+        "lastYear": 2026,
+        "duringLinkCount": 5,
+        "duringLinkValueEUR": 150035
       }
     }
   ],
@@ -90,12 +90,24 @@
           "valueEUR": 0
         },
         "competitorCount": 0
+      },
+      {
+        "year": 2026,
+        "supplier": {
+          "count": 1,
+          "valueEUR": 25290
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
       }
     ],
     "byProcedureType": {
       "Consulta Prévia": {
-        "count": 4,
-        "valueEUR": 124745
+        "count": 5,
+        "valueEUR": 150035
       }
     },
     "supplierTop": [
@@ -135,6 +147,15 @@
         "otherPartyNif": "506657957",
         "otherPartyName": "Município de Penacova",
         "object": "Aquisição de Serviços para o Desenvolvimento das Atividades de Enriquecimento Curricular (AEC) de Música e Oficina Criativa para os alunos d"
+      },
+      {
+        "id": 15771079,
+        "date": "2026-10-14",
+        "procedureType": "Consulta Prévia",
+        "valueEUR": 25290,
+        "otherPartyNif": "506657957",
+        "otherPartyName": "Município de Penacova",
+        "object": "Aquisição de serviços para o desenvolvimento das Atividades de Enriquecimento Curricular (AEC) de Música e Oficina Criativa para os alunos d"
       }
     ],
     "buyerTop": [
@@ -173,8 +194,8 @@
       {
         "nif": "506657957",
         "name": "Município de Penacova",
-        "count": 4,
-        "valueEUR": 124745
+        "count": 5,
+        "valueEUR": 150035
       }
     ],
     "topSuppliers": [

@@ -2,9 +2,21 @@
   "schemaVersion": 1,
   "holderId": 4835,
   "name": "Tito Carlos Soares Vieira",
-  "nif": "195858492",
+  "nif": null,
   "oppositionKeys": [],
   "declarations": [
+    {
+      "declarationId": 14663,
+      "natureType": 1,
+      "natureTypeLabel": "Inicial",
+      "year": 2026,
+      "startDate": "2026-06-21T23:00:00.000Z",
+      "endDate": "2030-06-21T21:39:00.000Z",
+      "entity": "Universidade do Porto",
+      "board": "Universidade do Porto Digital",
+      "role": "Diretor",
+      "deliveryDate": "2026-08-24T23:16:49.473Z"
+    },
     {
       "declarationId": 3133,
       "natureType": 16,
@@ -30,8 +42,118 @@
       "deliveryDate": "2024-04-15T10:13:22.463Z"
     }
   ],
-  "mostRecentDeclarationId": 3133,
+  "mostRecentDeclarationId": 14663,
   "content": [
+    {
+      "declarationId": 14663,
+      "fields": [
+        {
+          "uuid": "22cdd43f-aebd-43c1-8b47-0eafedb644c8",
+          "label": "Outro Órgão",
+          "type": "Text",
+          "value": "Direção da Universidade do Porto Digital (UPdigital)"
+        },
+        {
+          "uuid": "6a4b3e2d-c82c-49f8-a1c0-5ad86ddb0d67",
+          "label": "Outro Cargo/Função",
+          "type": "Text",
+          "value": "Diretor da UPdigital"
+        },
+        {
+          "uuid": "d34723dc-dc8f-4515-abc3-eb2a16d58ed1",
+          "label": "Outro Titular",
+          "type": "Text",
+          "value": "Tito Carlos Soares Vieira"
+        },
+        {
+          "uuid": "b8de313d-cc0d-445d-b211-368794d7a2df",
+          "label": "Exercício de funções em regime de exclusividade",
+          "type": "RadioBtn",
+          "value": "1"
+        },
+        {
+          "uuid": "54854c64-5845-40bb-a536-8c03da55420a",
+          "label": "Sexo",
+          "type": "RadioBtn",
+          "value": "M"
+        },
+        {
+          "uuid": "a5bf96eb-8af0-4c05-bb76-a15f57f8490d",
+          "label": "Naturalidade",
+          "type": "Text",
+          "value": "Portugal"
+        },
+        {
+          "uuid": "25fa81a1-70d2-4fca-8292-4717ba2e8cdb",
+          "label": "Data nascimento",
+          "type": "DatePicker",
+          "value": "1972-11-12T00:00:00"
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826211",
+          "label": "Estado Civil",
+          "type": "Multiselect",
+          "value": 1
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826212",
+          "label": "Regime de Bens",
+          "type": "Multiselect",
+          "value": 2
+        },
+        {
+          "uuid": "ed9a8413-b9f0-4d32-89bd-03593c826213",
+          "label": "Nome do cônjuge ou unido/a de facto",
+          "type": "Text",
+          "value": "Ana Isabel Alves Ramos Rodrigues"
+        },
+        {
+          "uuid": "2b75bfd8-392e-49d7-866f-1353a5e765c3",
+          "label": "Concelho",
+          "type": "Text",
+          "value": "MAIA"
+        }
+      ],
+      "lists": [
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 1,
+          "cells": {
+            "col1": "Vogal do Conselho Diretivo",
+            "col2": "AMA – Agência para a Modernização Administrativa, I.P.",
+            "col3": "Administração Pública",
+            "col4": "Rua de Santa Marta, n.º 55, 1150-294 Lisboa",
+            "col5": "1",
+            "col6": "2022-08-31T23:00:00Z",
+            "col7": "2024-02-20T23:07:00Z",
+            "col8": null,
+            "col9": "508 184 509"
+          }
+        },
+        {
+          "templateUuid": "2c6d9562-dea5-488b-9afe-42519c636daf",
+          "rowIndex": 2,
+          "cells": {
+            "col1": "Diretor da UPdigital",
+            "col2": "Universidade do Porto",
+            "col3": "Ensino superior público",
+            "col4": "Rua D. Manuel II, 4050-000 Porto",
+            "col5": "1",
+            "col6": "2024-02-20T23:09:00Z",
+            "col7": "2026-06-21T22:11:00Z",
+            "col8": null,
+            "col9": "501 413 197"
+          }
+        }
+      ],
+      "hiddenByReason": {
+        "0": 227,
+        "1": 93,
+        "3": 9,
+        "4": 10,
+        "5": 1
+      }
+    },
     {
       "declarationId": 3133,
       "fields": [
@@ -157,7 +279,7 @@
   "provenance": {
     "sourceId": "entidade_transparencia",
     "sourceUrl": "https://entidadetransparencia.pt/titularidades/holder-4835/declaracoes",
-    "fetchedAt": "2026-04-22T17:19:01.639Z",
+    "fetchedAt": "2026-12-16T16:14:55.318Z",
     "extractorVersion": "ept-declarations@0.2.0"
   }
 }

@@ -1,21 +1,21 @@
 {
   "schemaVersion": 1,
   "nif": "680031065",
-  "canonicalName": "Serviços Municipalizados de Águas e Transportes da C.M. de Portalegre",
+  "canonicalName": "Serviços Municipalizados de Água e Transportes da Câmara Municipal de Portalegre",
   "declaredNames": [
     "Serviços Municipalizados de Aguas e Transportes",
     "Serviços Municipalizados de Portalegre"
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 167,
-    "supplierCount": 5,
-    "supplierTotalEUR": 194085.74,
-    "buyerCount": 162,
-    "buyerTotalEUR": 5149752.23
+    "totalContracts": 183,
+    "supplierCount": 6,
+    "supplierTotalEUR": 574085.74,
+    "buyerCount": 177,
+    "buyerTotalEUR": 5761879.98
   },
   "politicians": [
     {
@@ -30,13 +30,13 @@
       ],
       "ongoing": false,
       "exposure": {
-        "contractCount": 5,
-        "totalValueEUR": 194085.74,
+        "contractCount": 6,
+        "totalValueEUR": 574085.74,
         "ajusteDiretoCount": 4,
         "ajusteDiretoValueEUR": 29085.74,
         "distinctBuyers": 2,
         "firstYear": 2015,
-        "lastYear": 2025,
+        "lastYear": 2026,
         "duringLinkCount": 1,
         "duringLinkValueEUR": 165000
       }
@@ -53,13 +53,13 @@
       ],
       "ongoing": false,
       "exposure": {
-        "contractCount": 5,
-        "totalValueEUR": 194085.74,
+        "contractCount": 6,
+        "totalValueEUR": 574085.74,
         "ajusteDiretoCount": 4,
         "ajusteDiretoValueEUR": 29085.74,
         "distinctBuyers": 2,
         "firstYear": 2015,
-        "lastYear": 2025,
+        "lastYear": 2026,
         "duringLinkCount": 1,
         "duringLinkValueEUR": 165000
       }
@@ -238,20 +238,20 @@
       {
         "year": 2026,
         "supplier": {
-          "count": 0,
-          "valueEUR": 0
+          "count": 1,
+          "valueEUR": 380000
         },
         "buyer": {
-          "count": 13,
-          "valueEUR": 276221.87
+          "count": 15,
+          "valueEUR": 612127.75
         },
         "competitorCount": 0
       }
     ],
     "byProcedureType": {
       "Contratação excluída II": {
-        "count": 1,
-        "valueEUR": 165000
+        "count": 2,
+        "valueEUR": 545000
       },
       "Ajuste Direto Regime Geral": {
         "count": 4,
@@ -260,12 +260,21 @@
     },
     "supplierTop": [
       {
+        "id": 15952907,
+        "date": "2026-02-23",
+        "procedureType": "Contratação excluída II",
+        "valueEUR": 380000,
+        "otherPartyNif": "508094461",
+        "otherPartyName": "Unidade Local de Saúde do Alto Alentejo, EPE",
+        "object": "Prestação de serviços de fornecimento de água para aos Edifícios do Hospital Dr. José Maria Grande em Portalegre, Armazém Central, Edifício "
+      },
+      {
         "id": 11314035,
         "date": "2025-03-24",
         "procedureType": "Contratação excluída II",
         "valueEUR": 165000,
         "otherPartyNif": "508094461",
-        "otherPartyName": "Unidade Local de Saúde do Alto Alentejo, E. P. E.",
+        "otherPartyName": "Unidade Local de Saúde do Alto Alentejo, EPE",
         "object": "Prestação de serviços para o Fornecimento de água aos edifícios do HDJMG, R/chão da Av.ª Frei Amador Arrais, Extensões e CEntro de Saúde de "
       },
       {
@@ -335,6 +344,16 @@
         "object": "Empreitada: Instalação de Condutas de Abastecimento de Água, Saneamento e Águas Pluviais na Zona Industrial - Fase 1"
       },
       {
+        "id": 15931630,
+        "date": "2026-10-21",
+        "procedureType": "Concurso público",
+        "valueEUR": 257905.88,
+        "discountPct": 0.0833,
+        "otherPartyNif": "516919229",
+        "otherPartyName": "Soberaníndice - Construção Civil e Instalações Especiais Lda",
+        "object": "Empreitada de obras públicas para a remodelação da conduta de distribuição de água na Rua Dr. José Maria Grande, Rua do Carmo e Largo Serpa "
+      },
+      {
         "id": 10347918,
         "date": "2023-09-28",
         "procedureType": "Consulta Prévia",
@@ -371,6 +390,15 @@
         "otherPartyNif": "500906840",
         "otherPartyName": "EPAL - Emprersa Portuguesa das Águas Livres, S.A.",
         "object": "Prestação de serviços de sistema de informação inerentes à gestão comercial de água, saneamento, resíduos sólidos urbanos e serviços diverso"
+      },
+      {
+        "id": 15469117,
+        "date": "2026-07-02",
+        "procedureType": "Ao abrigo de acordo-quadro (art.º 258.º)",
+        "valueEUR": 78000,
+        "otherPartyNif": "500239037",
+        "otherPartyName": "Toyota Caetano Portugal, S.A.",
+        "object": "Aquisição de Duas Viaturas Ligeiras de Passageiros, Ao abrigo do Acordo Quadro para Aquisição de Veículos Ligeiros de Passageiros, Veículos "
       },
       {
         "id": 9943653,
@@ -742,24 +770,6 @@
         "otherPartyNif": "502804858",
         "otherPartyName": "Saneabi - Saneam. Águas Beira Interior, Lda",
         "object": "Aquisição de Bens - Fornecimento de Material para Armazém"
-      },
-      {
-        "id": 15206496,
-        "date": "2026-04-22",
-        "procedureType": "Consulta Prévia",
-        "valueEUR": 23170.94,
-        "otherPartyNif": "502917040",
-        "otherPartyName": "Gavedra - Comercializaçao e Tecnica Gas",
-        "object": "Aquisição de Bens - Fornecimento de Material para o Armazém para o Ano 2026"
-      },
-      {
-        "id": 7634502,
-        "date": "2019-08-12",
-        "procedureType": "Consulta Prévia",
-        "valueEUR": 23170.73,
-        "otherPartyNif": "503808059",
-        "otherPartyName": "AMatosCar - Comércio de Automóveis, S.A.",
-        "object": "Aquisição de uma Viatura Ligeira de Mercadorias"
       }
     ],
     "competitorTop": [],
@@ -768,8 +778,8 @@
       "valueEUR": 0
     },
     "buyerNotShown": {
-      "count": 100,
-      "valueEUR": 1167697.3
+      "count": 102,
+      "valueEUR": 1214038.97
     },
     "amendments": {
       "amendedContractCount": 0,
@@ -780,13 +790,13 @@
       "meanDiscountPct": null
     },
     "distinctBuyers": 2,
-    "distinctSuppliers": 59,
+    "distinctSuppliers": 60,
     "topBuyers": [
       {
         "nif": "508094461",
-        "name": "Unidade Local de Saúde do Alto Alentejo, E. P. E.",
-        "count": 1,
-        "valueEUR": 165000
+        "name": "Unidade Local de Saúde do Alto Alentejo, EPE",
+        "count": 2,
+        "valueEUR": 545000
       },
       {
         "nif": "501143718",
@@ -821,6 +831,12 @@
         "valueEUR": 323498.53
       },
       {
+        "nif": "516919229",
+        "name": "Soberaníndice - Construção Civil e Instalações Especiais Lda",
+        "count": 3,
+        "valueEUR": 300809.93
+      },
+      {
         "nif": "504830864",
         "name": "Urbigav - Construções, Sociedade Unipessoal, Lda",
         "count": 8,
@@ -849,12 +865,6 @@
         "name": "EPAL - Emprersa Portuguesa das Águas Livres, S.A.",
         "count": 4,
         "valueEUR": 124307.1
-      },
-      {
-        "nif": "506394751",
-        "name": "A.C.- Manutenção e Comércio de Veículos, SA",
-        "count": 8,
-        "valueEUR": 114100.26
       }
     ]
   }

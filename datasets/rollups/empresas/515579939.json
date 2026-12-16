@@ -1,12 +1,22 @@
 {
   "schemaVersion": 1,
   "nif": "515579939",
-  "canonicalName": null,
+  "canonicalName": "ALU - Associação de Limpeza Urbana - Parceria para Cidades + Inteligentes e Sustentáveis",
   "declaredNames": [
     "ALU",
     "Associação Limpeza Urbana"
   ],
-  "lifetime": null,
+  "country": {
+    "name": "Portugal",
+    "code": "PRT"
+  },
+  "lifetime": {
+    "totalContracts": 3,
+    "supplierCount": 0,
+    "supplierTotalEUR": 0,
+    "buyerCount": 3,
+    "buyerTotalEUR": 47190
+  },
   "politicians": [
     {
       "holderId": 564,
@@ -36,10 +46,51 @@
     }
   ],
   "activity": {
-    "perYear": [],
+    "perYear": [
+      {
+        "year": 2026,
+        "supplier": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "buyer": {
+          "count": 3,
+          "valueEUR": 47190
+        },
+        "competitorCount": 0
+      }
+    ],
     "byProcedureType": {},
     "supplierTop": [],
-    "buyerTop": [],
+    "buyerTop": [
+      {
+        "id": 15532972,
+        "date": "2026-08-17",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 19190,
+        "otherPartyNif": "508622328",
+        "otherPartyName": "PENHA REALIZAR - EVENTOS E RESTAURACAO, LDA",
+        "object": "Aquisição dos serviços de disponibilização dos espaços MIT Penha e Penha Club e dos serviços complementares necessários à realização da 8.ª "
+      },
+      {
+        "id": 15546546,
+        "date": "2026-08-27",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 19000,
+        "otherPartyNif": "508773911",
+        "otherPartyName": "Wide Travel - Viagens e Turismo, Lda",
+        "object": "Aquisição de serviços de agência de viagens"
+      },
+      {
+        "id": 15425789,
+        "date": "2026-07-23",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 9000,
+        "otherPartyNif": "504046799",
+        "otherPartyName": "CRUZ, SALINAS, MAYER & ASSOCIADOS - SOCIEDADE DE ADVOGADOS, SP, RL",
+        "object": "Apoio jurídico em matérias de Contratação Pública, desde logo a assessoria jurídica necessária à preparação e realização do evento anual pro"
+      }
+    ],
     "competitorTop": [],
     "supplierNotShown": {
       "count": 0,
@@ -58,8 +109,27 @@
       "meanDiscountPct": null
     },
     "distinctBuyers": 0,
-    "distinctSuppliers": 0,
+    "distinctSuppliers": 3,
     "topBuyers": [],
-    "topSuppliers": []
+    "topSuppliers": [
+      {
+        "nif": "508622328",
+        "name": "PENHA REALIZAR - EVENTOS E RESTAURACAO, LDA",
+        "count": 1,
+        "valueEUR": 19190
+      },
+      {
+        "nif": "508773911",
+        "name": "Wide Travel - Viagens e Turismo, Lda",
+        "count": 1,
+        "valueEUR": 19000
+      },
+      {
+        "nif": "504046799",
+        "name": "CRUZ, SALINAS, MAYER & ASSOCIADOS - SOCIEDADE DE ADVOGADOS, SP, RL",
+        "count": 1,
+        "valueEUR": 9000
+      }
+    ]
   }
 }

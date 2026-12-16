@@ -12,10 +12,19 @@
       "endDate": "2025-11-03T00:00:00.000Z",
       "natureTypeLabel": "ReElection",
       "year": 2026
+    },
+    {
+      "role": "Vereadora",
+      "entity": "Câmara Municipal de Lagos",
+      "board": "Câmara Municipal",
+      "startDate": "2021-10-10T23:00:00.000Z",
+      "endDate": null,
+      "natureTypeLabel": "ReElection",
+      "year": 2026
     }
   ],
-  "declarationCount": 1,
-  "mostRecentDeclarationId": 12018,
+  "declarationCount": 2,
+  "mostRecentDeclarationId": 14316,
   "parliamentary": null,
   "companies": [
     {
@@ -23,6 +32,14 @@
       "displayName": "Orquestra do Algarve",
       "canonicalName": "Associação Musical do Algarve",
       "links": [
+        {
+          "kind": "activity",
+          "declarationId": 14316,
+          "ongoing": true,
+          "declaredRole": "Membro da Direção",
+          "declaredStartDate": "2016-04-22T16:42:00Z",
+          "declarationYear": 2026
+        },
         {
           "kind": "activity",
           "declarationId": 12018,
@@ -34,15 +51,15 @@
       ],
       "tier": "C",
       "exposure": {
-        "contractCount": 40,
-        "totalValueEUR": 508620,
-        "ajusteDiretoCount": 40,
-        "ajusteDiretoValueEUR": 508620,
-        "distinctBuyers": 17,
+        "contractCount": 43,
+        "totalValueEUR": 533460,
+        "ajusteDiretoCount": 42,
+        "ajusteDiretoValueEUR": 524460,
+        "distinctBuyers": 18,
         "firstYear": 2012,
         "lastYear": 2026,
-        "duringLinkCount": 37,
-        "duringLinkValueEUR": 463970,
+        "duringLinkCount": 40,
+        "duringLinkValueEUR": 488810,
         "byYear": [
           [
             2012,
@@ -91,8 +108,8 @@
           ],
           [
             2026,
-            6,
-            75000
+            9,
+            99840
           ]
         ]
       }
@@ -113,25 +130,72 @@
       ],
       "tier": "B",
       "exposure": {
-        "contractCount": 2,
-        "totalValueEUR": 135000,
+        "contractCount": 4,
+        "totalValueEUR": 330000,
         "ajusteDiretoCount": 0,
         "ajusteDiretoValueEUR": 0,
         "distinctBuyers": 1,
         "firstYear": 2025,
         "lastYear": 2026,
-        "duringLinkCount": 1,
-        "duringLinkValueEUR": 45000,
+        "duringLinkCount": 2,
+        "duringLinkValueEUR": 120000,
         "byYear": [
           [
             2025,
+            2,
+            210000
+          ],
+          [
+            2026,
+            2,
+            120000
+          ]
+        ]
+      }
+    },
+    {
+      "nif": "507869923",
+      "displayName": "Centro Ciência Viva de Lagos",
+      "canonicalName": "Centro Ciência Viva de Lagos",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 14316,
+          "ongoing": true,
+          "declaredRole": "Presidente da Direção",
+          "declaredStartDate": "2016-04-21T23:00:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "activity",
+          "declarationId": 12018,
+          "ongoing": true,
+          "declaredRole": "Presidente da Direção",
+          "declaredStartDate": "2016-04-21T23:00:00Z",
+          "declarationYear": 2026
+        }
+      ],
+      "tier": "B",
+      "exposure": {
+        "contractCount": 2,
+        "totalValueEUR": 17000,
+        "ajusteDiretoCount": 1,
+        "ajusteDiretoValueEUR": 9000,
+        "distinctBuyers": 1,
+        "firstYear": 2024,
+        "lastYear": 2026,
+        "duringLinkCount": 2,
+        "duringLinkValueEUR": 17000,
+        "byYear": [
+          [
+            2024,
             1,
-            90000
+            9000
           ],
           [
             2026,
             1,
-            45000
+            8000
           ]
         ]
       }
@@ -139,8 +203,17 @@
     {
       "nif": "507725077",
       "displayName": "Lagos em Forma S.A.",
-      "canonicalName": "Lagos em Forma - Gestão Desportiva, EM, SA",
+      "canonicalName": "Lagos em Forma, Gestão Desportiva, EM, SA",
       "links": [
+        {
+          "kind": "activity",
+          "declarationId": 14316,
+          "ongoing": false,
+          "declaredRole": "Administrador não executivo",
+          "declaredStartDate": "2016-04-21T23:00:00Z",
+          "declaredEndDate": "2025-11-13T18:56:00Z",
+          "declarationYear": 2026
+        },
         {
           "kind": "activity",
           "declarationId": 12018,
@@ -200,46 +273,12 @@
           ]
         ]
       }
-    },
-    {
-      "nif": "507869923",
-      "displayName": "Centro Ciência Viva de Lagos",
-      "canonicalName": "Centro Ciência Viva de Lagos",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 12018,
-          "ongoing": true,
-          "declaredRole": "Presidente da Direção",
-          "declaredStartDate": "2016-04-21T23:00:00Z",
-          "declarationYear": 2026
-        }
-      ],
-      "tier": "B",
-      "exposure": {
-        "contractCount": 1,
-        "totalValueEUR": 9000,
-        "ajusteDiretoCount": 1,
-        "ajusteDiretoValueEUR": 9000,
-        "distinctBuyers": 1,
-        "firstYear": 2024,
-        "lastYear": 2024,
-        "duringLinkCount": 1,
-        "duringLinkValueEUR": 9000,
-        "byYear": [
-          [
-            2024,
-            1,
-            9000
-          ]
-        ]
-      }
     }
   ],
   "selfContracting": null,
   "totals": {
     "linkedCompanies": 4,
     "companiesWithContracts": 4,
-    "totalExposureEUR": 665130.23
+    "totalExposureEUR": 892970.23
   }
 }

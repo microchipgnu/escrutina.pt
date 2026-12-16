@@ -1,20 +1,20 @@
 {
   "schemaVersion": 1,
   "nif": "503714577",
-  "canonicalName": "ADIV - Associação para o desenvolvimento e investigação de Viseu",
+  "canonicalName": "Associação para o Desenvolvimento e Investigação de Viseu",
   "declaredNames": [
     "Associação Para o Desenvolvimento e Investigação de Viseu"
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 20,
-    "supplierCount": 20,
-    "supplierTotalEUR": 340318.4,
-    "buyerCount": 0,
-    "buyerTotalEUR": 0
+    "totalContracts": 22,
+    "supplierCount": 21,
+    "supplierTotalEUR": 369818.4,
+    "buyerCount": 1,
+    "buyerTotalEUR": 690337.5
   },
   "politicians": [
     {
@@ -29,13 +29,13 @@
       ],
       "ongoing": false,
       "exposure": {
-        "contractCount": 14,
-        "totalValueEUR": 231132.4,
+        "contractCount": 15,
+        "totalValueEUR": 260632.4,
         "ajusteDiretoCount": 10,
         "ajusteDiretoValueEUR": 99417.97,
-        "distinctBuyers": 9,
+        "distinctBuyers": 10,
         "firstYear": 2015,
-        "lastYear": 2025,
+        "lastYear": 2026,
         "duringLinkCount": 1,
         "duringLinkValueEUR": 31400
       }
@@ -142,24 +142,24 @@
       {
         "year": 2026,
         "supplier": {
-          "count": 0,
-          "valueEUR": 0
+          "count": 1,
+          "valueEUR": 29500
         },
         "buyer": {
-          "count": 0,
-          "valueEUR": 0
+          "count": 1,
+          "valueEUR": 690337.5
         },
         "competitorCount": 1
       }
     ],
     "byProcedureType": {
+      "Consulta Prévia": {
+        "count": 4,
+        "valueEUR": 106078.05
+      },
       "Ajuste Direto Regime Geral": {
         "count": 10,
         "valueEUR": 99417.97
-      },
-      "Consulta Prévia": {
-        "count": 3,
-        "valueEUR": 76578.05
       },
       "Consulta Prévia Simplificada": {
         "count": 1,
@@ -173,7 +173,7 @@
         "procedureType": "Consulta Prévia Simplificada",
         "valueEUR": 55136.38,
         "otherPartyNif": "680033548",
-        "otherPartyName": "Instituto Politécnico de Viseu",
+        "otherPartyName": "Universidade Politécnica de Viseu",
         "object": "Consulta Prévia Simplificada n.º 2/ipv/2022 – Aquisição de serviços especializados de acessória, acompanhamento e monitorização das ações pr"
       },
       {
@@ -191,8 +191,17 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 31400,
         "otherPartyNif": "680033548",
-        "otherPartyName": "Instituto Politécnico de Viseu",
+        "otherPartyName": "Universidade Politécnica de Viseu",
         "object": "Consulta Prévia n.º 22/IPV/2021 – Contratação de serviços de consultoria especializada, mentoria e coaching, para apoio ao desenvolvimento e"
+      },
+      {
+        "id": 15499563,
+        "date": "2026-08-10",
+        "procedureType": "Consulta Prévia",
+        "valueEUR": 29500,
+        "otherPartyNif": "517638754",
+        "otherPartyName": "Comissão de Coordenação e Desenvolvimento Regional do Centro, IP",
+        "object": "Aquisição de serviços especializados para o carregamento, tratamento e validação na base de dados da CCDRC, nos termos do regime da prevençã"
       },
       {
         "id": 10759676,
@@ -218,7 +227,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 13500,
         "otherPartyNif": "506697320",
-        "otherPartyName": "Município de Viseu",
+        "otherPartyName": "Municipio de Viseu",
         "object": "Projeto Viseu Rural com diversas áreas temáticas como Silvicultura. Dendrologia, Sistemas de Informação geográfica, Ecologia"
       },
       {
@@ -227,7 +236,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 9800,
         "otherPartyNif": "507406672",
-        "otherPartyName": "Viseu Novo SRU - Sociedade de Reabilitação Urbana de Viseu, S. A.",
+        "otherPartyName": "Viseu Novo - SRU - Sociedade de Reabilitação Urbana de Viseu, SA",
         "object": "Estudo da Condições Estruturais de Edifício Municipal situado na Travessa de S. Domingos/ Rua Luís Ferreira/ Rua D. Duarte em Viseu"
       },
       {
@@ -254,7 +263,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 6455.28,
         "otherPartyNif": "513419306",
-        "otherPartyName": "Centro Nacional de Competências dos Frutos Secos - Associação CNCFS",
+        "otherPartyName": "CNCFS - Centro Nacional Competencias Frutos Secos",
         "object": "Elaboração de um estudo sobre o estado da produção de avelã"
       },
       {
@@ -272,7 +281,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 5378.05,
         "otherPartyNif": "680033548",
-        "otherPartyName": "Instituto Politécnico de Viseu",
+        "otherPartyName": "Universidade Politécnica de Viseu",
         "object": "Consulta Prévia n.º 6/IPV/2023 – Prestação de serviços de consultoria para apoio a formação à CIMDOURO ministrada pela Escola Superior de Te"
       },
       {
@@ -281,7 +290,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 3845.53,
         "otherPartyNif": "513419306",
-        "otherPartyName": "Centro Nacional de Competências dos Frutos Secos - Associação CNCFS",
+        "otherPartyName": "CNCFS - Centro Nacional Competencias Frutos Secos",
         "object": "Elaboração de um estudo sobre o estado datransformação de avelã"
       },
       {
@@ -290,11 +299,21 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 2544.71,
         "otherPartyNif": "513419306",
-        "otherPartyName": "Centro Nacional de Competências dos Frutos Secos - Associação CNCFS",
+        "otherPartyName": "CNCFS - Centro Nacional Competencias Frutos Secos",
         "object": "Elaboração de um estudo sobre o estado da comercialização de avelã."
       }
     ],
-    "buyerTop": [],
+    "buyerTop": [
+      {
+        "id": 15936711,
+        "date": "2026-11-14",
+        "procedureType": "Contratação excluída II",
+        "valueEUR": 690337.5,
+        "otherPartyNif": "507588363",
+        "otherPartyName": "CELFINFO - Centro de Explicações, de Línguas e Formação Unipessoal, Lda.",
+        "object": "Apoiar o desenvolvimento nos domínios da investigação, ensino, formação, empreendedorismo e noutros que possam contribuir para a prossecução"
+      }
+    ],
     "competitorTop": [
       {
         "id": 14115622,
@@ -313,7 +332,7 @@
         "valueEUR": 84780,
         "discountPct": 0.3673,
         "otherPartyNif": "506697320",
-        "otherPartyName": "Município de Viseu",
+        "otherPartyName": "Municipio de Viseu",
         "object": "PAQ 263/2020 - Avaliação Fitossanitária e Risco de Queda de Árvores 2021/2022"
       },
       {
@@ -352,20 +371,26 @@
       "withAnuncioCount": 0,
       "meanDiscountPct": null
     },
-    "distinctBuyers": 9,
-    "distinctSuppliers": 0,
+    "distinctBuyers": 10,
+    "distinctSuppliers": 1,
     "topBuyers": [
       {
         "nif": "680033548",
-        "name": "Instituto Politécnico de Viseu",
+        "name": "Universidade Politécnica de Viseu",
         "count": 3,
         "valueEUR": 91914.43
       },
       {
         "nif": "506697320",
-        "name": "Município de Viseu",
+        "name": "Municipio de Viseu",
         "count": 2,
         "valueEUR": 53300
+      },
+      {
+        "nif": "517638754",
+        "name": "Comissão de Coordenação e Desenvolvimento Regional do Centro, IP",
+        "count": 1,
+        "valueEUR": 29500
       },
       {
         "nif": "501262997",
@@ -381,13 +406,13 @@
       },
       {
         "nif": "513419306",
-        "name": "Centro Nacional de Competências dos Frutos Secos - Associação CNCFS",
+        "name": "CNCFS - Centro Nacional Competencias Frutos Secos",
         "count": 3,
         "valueEUR": 12845.52
       },
       {
         "nif": "507406672",
-        "name": "Viseu Novo SRU - Sociedade de Reabilitação Urbana de Viseu, S. A.",
+        "name": "Viseu Novo - SRU - Sociedade de Reabilitação Urbana de Viseu, SA",
         "count": 1,
         "valueEUR": 9800
       },
@@ -410,6 +435,13 @@
         "valueEUR": 6400
       }
     ],
-    "topSuppliers": []
+    "topSuppliers": [
+      {
+        "nif": "507588363",
+        "name": "CELFINFO - Centro de Explicações, de Línguas e Formação Unipessoal, Lda.",
+        "count": 1,
+        "valueEUR": 690337.5
+      }
+    ]
   }
 }

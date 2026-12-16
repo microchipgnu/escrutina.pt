@@ -15,14 +15,14 @@
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 359,
+    "totalContracts": 373,
     "supplierCount": 0,
     "supplierTotalEUR": 0,
-    "buyerCount": 359,
-    "buyerTotalEUR": 13981311.01
+    "buyerCount": 373,
+    "buyerTotalEUR": 14348141.19
   },
   "politicians": [
     {
@@ -219,6 +219,32 @@
       ],
       "ongoing": false,
       "exposure": null
+    },
+    {
+      "holderId": 12343,
+      "name": "Ana Maria Sousa de Freitas",
+      "tier": "C",
+      "kinds": [
+        "activity"
+      ],
+      "roles": [
+        "Deputada"
+      ],
+      "ongoing": false,
+      "exposure": null
+    },
+    {
+      "holderId": 12571,
+      "name": "Rafael Fabrício Gomes Nunes",
+      "tier": "B",
+      "kinds": [
+        "activity"
+      ],
+      "roles": [
+        "Deputado/Vice-Presidente"
+      ],
+      "ongoing": true,
+      "exposure": null
     }
   ],
   "activity": {
@@ -398,8 +424,8 @@
           "valueEUR": 0
         },
         "buyer": {
-          "count": 16,
-          "valueEUR": 613134.23
+          "count": 24,
+          "valueEUR": 779590.38
         },
         "competitorCount": 0
       }
@@ -767,6 +793,15 @@
         "object": "Contrato tem por objecto a prestação de serviços regulares de limpeza nas instalações da Assembleia Legislativa da Madeira"
       },
       {
+        "id": 15920502,
+        "date": "2026-11-06",
+        "procedureType": "Consulta Prévia",
+        "valueEUR": 46325.27,
+        "otherPartyNif": "511237219",
+        "otherPartyName": "Tecnaco - Técnicos de Construção, S.A.",
+        "object": "Empreitada de recuperação da capela de Santo António da Mouraria"
+      },
+      {
         "id": 11276661,
         "date": "2025-02-27",
         "procedureType": "Consulta Prévia",
@@ -855,15 +890,6 @@
         "otherPartyNif": "511021380",
         "otherPartyName": "MM Computadores, S.A.",
         "object": "Contrato que tem por objecto a prestação de serviços de manutenção HP"
-      },
-      {
-        "id": 2810644,
-        "date": "2016-06-16",
-        "procedureType": "Ajuste Direto Regime Geral",
-        "valueEUR": 33000,
-        "otherPartyNif": "510345956",
-        "otherPartyName": "RUELA MUSIC MANAGEMENT",
-        "object": "Espectáculo dia da RAM/40 anos autonomia - honorários"
       }
     ],
     "competitorTop": [],
@@ -872,8 +898,8 @@
       "valueEUR": 0
     },
     "buyerNotShown": {
-      "count": 191,
-      "valueEUR": 2487780.16
+      "count": 199,
+      "valueEUR": 2640911.04
     },
     "amendments": {
       "amendedContractCount": 0,
@@ -884,7 +910,7 @@
       "meanDiscountPct": null
     },
     "distinctBuyers": 0,
-    "distinctSuppliers": 79,
+    "distinctSuppliers": 84,
     "topBuyers": [],
     "topSuppliers": [
       {

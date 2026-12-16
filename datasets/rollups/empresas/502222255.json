@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
   "nif": "502222255",
-  "canonicalName": "Te-Ato-Grupo de Teatro de Leiria",
+  "canonicalName": "Te Ato - Grupo Teatro Leiria",
   "declaredNames": [
     "TE - ATO"
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 3,
-    "supplierCount": 3,
-    "supplierTotalEUR": 9336,
+    "totalContracts": 4,
+    "supplierCount": 4,
+    "supplierTotalEUR": 13476,
     "buyerCount": 0,
     "buyerTotalEUR": 0
   },
@@ -29,15 +29,15 @@
       ],
       "ongoing": true,
       "exposure": {
-        "contractCount": 1,
-        "totalValueEUR": 600,
-        "ajusteDiretoCount": 1,
-        "ajusteDiretoValueEUR": 600,
+        "contractCount": 2,
+        "totalValueEUR": 4740,
+        "ajusteDiretoCount": 2,
+        "ajusteDiretoValueEUR": 4740,
         "distinctBuyers": 1,
         "firstYear": 2022,
-        "lastYear": 2022,
-        "duringLinkCount": 1,
-        "duringLinkValueEUR": 600
+        "lastYear": 2026,
+        "duringLinkCount": 2,
+        "duringLinkValueEUR": 4740
       }
     }
   ],
@@ -54,15 +54,36 @@
           "valueEUR": 0
         },
         "competitorCount": 0
+      },
+      {
+        "year": 2026,
+        "supplier": {
+          "count": 1,
+          "valueEUR": 4140
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
       }
     ],
     "byProcedureType": {
       "Ajuste Direto Regime Geral": {
-        "count": 1,
-        "valueEUR": 600
+        "count": 2,
+        "valueEUR": 4740
       }
     },
     "supplierTop": [
+      {
+        "id": 15944008,
+        "date": "2026-11-13",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 4140,
+        "otherPartyNif": "505181266",
+        "otherPartyName": "Município de Leiria",
+        "object": "ADM 452/2026/DICP Aquisição de serviços artísticos e culturais para a realização de 18 sessões de visitas dramatizadas no Castelo de Leiria"
+      },
       {
         "id": 9187874,
         "date": "2022-04-19",
@@ -97,8 +118,8 @@
       {
         "nif": "505181266",
         "name": "Município de Leiria",
-        "count": 1,
-        "valueEUR": 600
+        "count": 2,
+        "valueEUR": 4740
       }
     ],
     "topSuppliers": []

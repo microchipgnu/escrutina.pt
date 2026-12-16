@@ -7,12 +7,12 @@
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 3,
-    "supplierCount": 3,
-    "supplierTotalEUR": 120000,
+    "totalContracts": 4,
+    "supplierCount": 4,
+    "supplierTotalEUR": 220000,
     "buyerCount": 0,
     "buyerTotalEUR": 0
   },
@@ -29,15 +29,15 @@
       ],
       "ongoing": true,
       "exposure": {
-        "contractCount": 3,
-        "totalValueEUR": 120000,
-        "ajusteDiretoCount": 3,
-        "ajusteDiretoValueEUR": 120000,
+        "contractCount": 4,
+        "totalValueEUR": 220000,
+        "ajusteDiretoCount": 4,
+        "ajusteDiretoValueEUR": 220000,
         "distinctBuyers": 1,
         "firstYear": 2021,
-        "lastYear": 2025,
-        "duringLinkCount": 3,
-        "duringLinkValueEUR": 120000
+        "lastYear": 2026,
+        "duringLinkCount": 4,
+        "duringLinkValueEUR": 220000
       }
     }
   ],
@@ -78,22 +78,43 @@
           "valueEUR": 0
         },
         "competitorCount": 0
+      },
+      {
+        "year": 2026,
+        "supplier": {
+          "count": 1,
+          "valueEUR": 100000
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
       }
     ],
     "byProcedureType": {
       "Ajuste Direto Regime Geral": {
-        "count": 3,
-        "valueEUR": 120000
+        "count": 4,
+        "valueEUR": 220000
       }
     },
     "supplierTop": [
+      {
+        "id": 15624032,
+        "date": "2026-09-16",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 100000,
+        "otherPartyNif": "501305912",
+        "otherPartyName": "Câmara Municipal de Matosinhos",
+        "object": "Leça Futebol Clube, Futebol SAD  Equipa Sénior de Futebol  Publicidade época 2026/2027"
+      },
       {
         "id": 8240543,
         "date": "2021-10-19",
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 40000,
         "otherPartyNif": "501305912",
-        "otherPartyName": "Município de Matosinhos",
+        "otherPartyName": "Câmara Municipal de Matosinhos",
         "object": "CONTRATAÇÃO DE SERVIÇOS DE PUBLICIDADE PARA A ÉPOCA DESPORTIVA 2021/2022"
       },
       {
@@ -138,9 +159,9 @@
     "topBuyers": [
       {
         "nif": "501305912",
-        "name": "Município de Matosinhos",
-        "count": 3,
-        "valueEUR": 120000
+        "name": "Câmara Municipal de Matosinhos",
+        "count": 4,
+        "valueEUR": 220000
       }
     ],
     "topSuppliers": []

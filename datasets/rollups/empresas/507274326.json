@@ -7,14 +7,14 @@
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 18,
-    "supplierCount": 7,
-    "supplierTotalEUR": 65557.64,
-    "buyerCount": 11,
-    "buyerTotalEUR": 2704500.83
+    "totalContracts": 20,
+    "supplierCount": 8,
+    "supplierTotalEUR": 86501.44,
+    "buyerCount": 12,
+    "buyerTotalEUR": 2731695.95
   },
   "politicians": [
     {
@@ -29,15 +29,15 @@
       ],
       "ongoing": true,
       "exposure": {
-        "contractCount": 5,
-        "totalValueEUR": 54852.28,
-        "ajusteDiretoCount": 5,
-        "ajusteDiretoValueEUR": 54852.28,
+        "contractCount": 6,
+        "totalValueEUR": 75796.08,
+        "ajusteDiretoCount": 6,
+        "ajusteDiretoValueEUR": 75796.08,
         "distinctBuyers": 1,
         "firstYear": 2020,
-        "lastYear": 2025,
-        "duringLinkCount": 5,
-        "duringLinkValueEUR": 54852.28
+        "lastYear": 2026,
+        "duringLinkCount": 6,
+        "duringLinkValueEUR": 75796.08
       }
     }
   ],
@@ -118,23 +118,32 @@
       {
         "year": 2026,
         "supplier": {
-          "count": 0,
-          "valueEUR": 0
+          "count": 1,
+          "valueEUR": 20943.8
         },
         "buyer": {
-          "count": 4,
-          "valueEUR": 151745.84
+          "count": 5,
+          "valueEUR": 178940.96
         },
         "competitorCount": 0
       }
     ],
     "byProcedureType": {
       "Ajuste Direto Regime Geral": {
-        "count": 5,
-        "valueEUR": 54852.28
+        "count": 6,
+        "valueEUR": 75796.08
       }
     },
     "supplierTop": [
+      {
+        "id": 15497266,
+        "date": "2026-08-13",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 20943.8,
+        "otherPartyNif": "505330768",
+        "otherPartyName": "Município da Covilhã",
+        "object": "Aquisição de serviços de confecção e fornecimento de refeições escolares ao Jardim de Infância e à Escola Básica do Peso, durante o ano leti"
+      },
       {
         "id": 11614287,
         "date": "2025-07-29",
@@ -230,6 +239,15 @@
         "object": "Consulta Prévia – “Aquisição de veículo eléctrico ligeiro de mercadorias com transformação para o serviço de Apoio Domiciliário”"
       },
       {
+        "id": 15912775,
+        "date": "2026-10-23",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 27195.12,
+        "otherPartyNif": "509800696",
+        "otherPartyName": "A Matos Beiras",
+        "object": "Aquisição de viatura nova, 100% elétrica, para transporte de utentes do Centro Social Comunitário do Peso"
+      },
+      {
         "id": 7381427,
         "date": "2021-01-08",
         "procedureType": "Consulta Prévia",
@@ -304,13 +322,13 @@
       "meanDiscountPct": null
     },
     "distinctBuyers": 1,
-    "distinctSuppliers": 11,
+    "distinctSuppliers": 12,
     "topBuyers": [
       {
         "nif": "505330768",
         "name": "Município da Covilhã",
-        "count": 5,
-        "valueEUR": 54852.28
+        "count": 6,
+        "valueEUR": 75796.08
       }
     ],
     "topSuppliers": [
@@ -345,6 +363,12 @@
         "valueEUR": 30844.15
       },
       {
+        "nif": "509800696",
+        "name": "A Matos Beiras",
+        "count": 1,
+        "valueEUR": 27195.12
+      },
+      {
         "nif": "500038996",
         "name": "Automóveis do Mondego, Lda.",
         "count": 1,
@@ -367,12 +391,6 @@
         "name": "P. S. P. Eletricidade, Lda.",
         "count": 1,
         "valueEUR": 15893
-      },
-      {
-        "nif": "502954396",
-        "name": "Sem Barreiras",
-        "count": 1,
-        "valueEUR": 11849.49
       }
     ]
   }

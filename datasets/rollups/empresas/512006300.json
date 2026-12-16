@@ -7,14 +7,14 @@
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 15,
+    "totalContracts": 16,
     "supplierCount": 10,
     "supplierTotalEUR": 285346.68,
-    "buyerCount": 5,
-    "buyerTotalEUR": 400906.4
+    "buyerCount": 6,
+    "buyerTotalEUR": 512170.8
   },
   "politicians": [
     {
@@ -102,6 +102,18 @@
           "valueEUR": 210490.4
         },
         "competitorCount": 0
+      },
+      {
+        "year": 2026,
+        "supplier": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "buyer": {
+          "count": 1,
+          "valueEUR": 111264.4
+        },
+        "competitorCount": 0
       }
     ],
     "byProcedureType": {
@@ -117,7 +129,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 22237.27,
         "otherPartyNif": "600085902",
-        "otherPartyName": "Secretaria Regional da Agricultura e Ambiente",
+        "otherPartyName": "Secretaria Regional da Agricultura e Alimentação",
         "object": "Aluguer de tendas de exposição animal"
       },
       {
@@ -126,7 +138,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 19660,
         "otherPartyNif": "672001012",
-        "otherPartyName": "Secretaria Regional da Economia",
+        "otherPartyName": "Direção Regional de Apoio ao Investimento e à Competitividade",
         "object": "locação de um stand que represente o artesanato dos Açores, bem como acessoriamente a respetiva montagem e desmontagem, na feira Lar, Campo "
       },
       {
@@ -135,7 +147,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 19660,
         "otherPartyNif": "672002728",
-        "otherPartyName": "Vice Presidência do Governo, Emprego e Competitividade Empresarial\n672001012 - Secretaria Regional da Economia",
+        "otherPartyName": "Direção Regional de Apoio ao Investimento e à Competitividade",
         "object": "Alguer e montagem do espaço destinado à MART. do Santo Cristo dos Milagres"
       }
     ],
@@ -149,6 +161,15 @@
         "otherPartyNif": "506090574",
         "otherPartyName": "Plot e Print - Publicidade e Design, Lda",
         "object": "Contrato de Prestação de Serviços de Fornecimento de Plataforma Informática para Gestão do Bairro Comercial Digital do Centro Histórico de P"
+      },
+      {
+        "id": 15922986,
+        "date": "2026-09-17",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 111264.4,
+        "otherPartyNif": "512005761",
+        "otherPartyName": "Marques, SA",
+        "object": "O presente contrato tem por objeto a requalificação e adaptação do sótão do edifício da Escola Profissional da CCIPD, atualmente subaproveit"
       },
       {
         "id": 11103105,
@@ -206,23 +227,23 @@
       "meanDiscountPct": null
     },
     "distinctBuyers": 3,
-    "distinctSuppliers": 4,
+    "distinctSuppliers": 5,
     "topBuyers": [
       {
         "nif": "600085902",
-        "name": "Secretaria Regional da Agricultura e Ambiente",
+        "name": "Secretaria Regional da Agricultura e Alimentação",
         "count": 1,
         "valueEUR": 22237.27
       },
       {
         "nif": "672001012",
-        "name": "Secretaria Regional da Economia",
+        "name": "Direção Regional de Apoio ao Investimento e à Competitividade",
         "count": 1,
         "valueEUR": 19660
       },
       {
         "nif": "672002728",
-        "name": "Vice Presidência do Governo, Emprego e Competitividade Empresarial\n672001012 - Secretaria Regional da Economia",
+        "name": "Direção Regional de Apoio ao Investimento e à Competitividade",
         "count": 1,
         "valueEUR": 19660
       }
@@ -239,6 +260,12 @@
         "name": "Plot e Print - Publicidade e Design, Lda",
         "count": 1,
         "valueEUR": 140491.4
+      },
+      {
+        "nif": "512005761",
+        "name": "Marques, SA",
+        "count": 1,
+        "valueEUR": 111264.4
       },
       {
         "nif": "504615947",

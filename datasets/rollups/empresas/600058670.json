@@ -1,0 +1,106 @@
+{
+  "schemaVersion": 1,
+  "nif": "600058670",
+  "canonicalName": "Registo Nacional de Pessoas Colectivas (RNPC)",
+  "declaredNames": [
+    "Instituto dos Registos e do Notariado, I.P."
+  ],
+  "country": {
+    "name": "Portugal",
+    "code": "PRT"
+  },
+  "lifetime": {
+    "totalContracts": 1,
+    "supplierCount": 1,
+    "supplierTotalEUR": 6225,
+    "buyerCount": 0,
+    "buyerTotalEUR": 0
+  },
+  "politicians": [
+    {
+      "holderId": 11913,
+      "name": "Blandina Maria da Silva Soares",
+      "tier": "C",
+      "kinds": [
+        "activity"
+      ],
+      "roles": [
+        "Membro do Conselho Consultivo"
+      ],
+      "ongoing": true,
+      "exposure": {
+        "contractCount": 1,
+        "totalValueEUR": 6225,
+        "ajusteDiretoCount": 1,
+        "ajusteDiretoValueEUR": 6225,
+        "distinctBuyers": 1,
+        "firstYear": 2014,
+        "lastYear": 2014,
+        "duringLinkCount": 0,
+        "duringLinkValueEUR": 0
+      }
+    }
+  ],
+  "activity": {
+    "perYear": [
+      {
+        "year": 2014,
+        "supplier": {
+          "count": 1,
+          "valueEUR": 6225
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
+      }
+    ],
+    "byProcedureType": {
+      "Ajuste Direto Regime Geral": {
+        "count": 1,
+        "valueEUR": 6225
+      }
+    },
+    "supplierTop": [
+      {
+        "id": 1271142,
+        "date": "2014-10-16",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 6225,
+        "otherPartyNif": "502510439",
+        "otherPartyName": "Centro de Neurociências e Biologia Celular",
+        "object": "Fornecimento de reagentes para cultura de celulas 2"
+      }
+    ],
+    "buyerTop": [],
+    "competitorTop": [],
+    "supplierNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "buyerNotShown": {
+      "count": 0,
+      "valueEUR": 0
+    },
+    "amendments": {
+      "amendedContractCount": 0,
+      "amendmentDeltaEUR": 0
+    },
+    "discounts": {
+      "withAnuncioCount": 0,
+      "meanDiscountPct": null
+    },
+    "distinctBuyers": 1,
+    "distinctSuppliers": 0,
+    "topBuyers": [
+      {
+        "nif": "502510439",
+        "name": "Centro de Neurociências e Biologia Celular",
+        "count": 1,
+        "valueEUR": 6225
+      }
+    ],
+    "topSuppliers": []
+  }
+}

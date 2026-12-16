@@ -1,21 +1,21 @@
 {
   "schemaVersion": 1,
   "nif": "503311332",
-  "canonicalName": "Empresa Municipal de Mobilidade e Estacionamento de Lisboa, E. M., S.A.",
+  "canonicalName": "EMEL - Empresa Municipal de Mobilidade e Estacionamento de Lisboa, EM, SA",
   "declaredNames": [
     "EMEL",
     "emel"
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 1989,
+    "totalContracts": 2052,
     "supplierCount": 11,
     "supplierTotalEUR": 117337.84,
-    "buyerCount": 1978,
-    "buyerTotalEUR": 306425750.5
+    "buyerCount": 2041,
+    "buyerTotalEUR": 316252042.99
   },
   "politicians": [
     {
@@ -27,6 +27,30 @@
       ],
       "roles": [
         "Administradora"
+      ],
+      "ongoing": false,
+      "exposure": {
+        "contractCount": 11,
+        "totalValueEUR": 117337.84,
+        "ajusteDiretoCount": 11,
+        "ajusteDiretoValueEUR": 117337.84,
+        "distinctBuyers": 4,
+        "firstYear": 2017,
+        "lastYear": 2026,
+        "duringLinkCount": 3,
+        "duringLinkValueEUR": 22014.1
+      }
+    },
+    {
+      "holderId": 5843,
+      "name": "Bruno Miguel Pedrosa Ventura",
+      "tier": "C",
+      "kinds": [
+        "activity"
+      ],
+      "roles": [
+        "Director Recursos Humanos",
+        "Director de Recursos Humanos"
       ],
       "ongoing": false,
       "exposure": {
@@ -225,8 +249,8 @@
       {
         "year": 2023,
         "supplier": {
-          "count": 3,
-          "valueEUR": 13756.04
+          "count": 2,
+          "valueEUR": 8634.1
         },
         "buyer": {
           "count": 127,
@@ -265,16 +289,16 @@
           "valueEUR": 11707.2
         },
         "buyer": {
-          "count": 63,
-          "valueEUR": 9605626.51
+          "count": 117,
+          "valueEUR": 17270220.99
         },
         "competitorCount": 0
       }
     ],
     "byProcedureType": {
       "Ajuste Direto Regime Geral": {
-        "count": 12,
-        "valueEUR": 122459.78
+        "count": 11,
+        "valueEUR": 117337.84
       }
     },
     "supplierTop": [
@@ -302,7 +326,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 16900,
         "otherPartyNif": "510832806",
-        "otherPartyName": "Freguesia de Alvalade",
+        "otherPartyName": "Freguesia de Alvalade (Lisboa)",
         "object": "Aquisição de Serviços para gestão e operação do parque de estacionamento à superfície do Mercado de Alvalade Norte"
       },
       {
@@ -311,7 +335,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 14400,
         "otherPartyNif": "510832806",
-        "otherPartyName": "Freguesia de Alvalade",
+        "otherPartyName": "Freguesia de Alvalade (Lisboa)",
         "object": "Aquisição de serviços de gestão e operação do parque de estacionamento do Mercado de Alvalade"
       },
       {
@@ -320,7 +344,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 13380,
         "otherPartyNif": "510832806",
-        "otherPartyName": "Freguesia de Alvalade",
+        "otherPartyName": "Freguesia de Alvalade (Lisboa)",
         "object": "“Aquisição de serviços de gestão e operação do Parque do Mercado de Alvalade” - Processo n.º 69/AJ/JFA/2023"
       },
       {
@@ -340,15 +364,6 @@
         "otherPartyNif": "600082458",
         "otherPartyName": "Gabinete de Planeamento, Políticas e Administração Geral",
         "object": "Aquisição de serviços de estacionamento para 6 veículos no parque de estacionamento da EMEL, no Campo das Cebolas com início previsto a 01/0"
-      },
-      {
-        "id": 10399718,
-        "date": "2023-12-20",
-        "procedureType": "Ajuste Direto Regime Geral",
-        "valueEUR": 5121.94,
-        "otherPartyNif": "600013855",
-        "otherPartyName": "Secretaria-Geral do Ministério das Finanças",
-        "object": "Aquisição de 10 assinaturas mensais no parque de estacionamento do Campo das Cebolas"
       },
       {
         "id": 10399718,
@@ -437,8 +452,8 @@
         "procedureType": "Concurso público",
         "valueEUR": 4331250,
         "discountPct": 0,
-        "otherPartyNif": "504615947",
-        "otherPartyName": "MEO - Serviços e Comunicações e Multimédia, S.A.",
+        "otherPartyNif": "506370836",
+        "otherPartyName": "SOLTRÁFEGO - Soluções de Trânsito, Estacionamento e Comunicações, S.A.",
         "object": "Aquisição de bicicletas elétricas, de forma faseada, incluindo o eventual fornecimento de peças para manutenção do Sistema de Bicicletas Púb"
       },
       {
@@ -537,7 +552,7 @@
         "date": "2021-06-14",
         "procedureType": "Concurso público",
         "valueEUR": 2972579.61,
-        "valueAmendedEUR": 3172694.78,
+        "valueAmendedEUR": 3138074.23,
         "discountPct": 0.1507,
         "otherPartyNif": "500553408",
         "otherPartyName": "ABB - Alexandre Barbosa Borges, SA",
@@ -656,6 +671,16 @@
         "object": "Prestação dos serviços de licenciamento e de suporte à plataforma Google Cloud e Maps, na modalidade de Software-as-a-Service (SaaS)"
       },
       {
+        "id": 15730767,
+        "date": "2026-09-30",
+        "procedureType": "Concurso público",
+        "valueEUR": 2068883.91,
+        "discountPct": 0.1014,
+        "otherPartyNif": "500940231",
+        "otherPartyName": "GENERALI SEGUROS, SA",
+        "object": "CPI 36/ 26 - Aquisição direta de apólices de seguros"
+      },
+      {
         "id": 11835758,
         "date": "2025-05-26",
         "procedureType": "Ao abrigo de acordo-quadro (art.º 259.º)",
@@ -711,6 +736,7 @@
         "date": "2023-03-24",
         "procedureType": "Concurso público",
         "valueEUR": 1768000,
+        "valueAmendedEUR": 1768000,
         "discountPct": 0,
         "otherPartyNif": "506370836",
         "otherPartyName": "SOLTRÁFEGO - Soluções de Trânsito, Estacionamento e Comunicações, S.A.",
@@ -883,19 +909,9 @@
         "procedureType": "Concurso público",
         "valueEUR": 998600,
         "discountPct": 0.0014,
-        "otherPartyNif": "501290567",
-        "otherPartyName": "PROSEGUR - COMPANHIA DE SEGURANÇA, LDA",
+        "otherPartyNif": "513505512",
+        "otherPartyName": "PROSEGUR - LOGÍSTICA E TRATAMENTO DE VALORES, PORTUGAL, S.A.",
         "object": "Aquisição de serviços de vigilância (com VPAP - vigilante de proteção e acompanhamento pessoal), transporte, contagem de valores, reporting,"
-      },
-      {
-        "id": 7320743,
-        "date": "2020-11-24",
-        "procedureType": "Concurso público",
-        "valueEUR": 994286,
-        "discountPct": 0,
-        "otherPartyNif": "504615947",
-        "otherPartyName": "MEO - Serviço de Comunicações e Multimédia, S. A",
-        "object": "Fornecimento de bicicletas e peças para operar no Sistema de Bicicletas Públicas Partilhadas"
       }
     ],
     "competitorTop": [
@@ -933,8 +949,8 @@
       "valueEUR": 0
     },
     "buyerNotShown": {
-      "count": 1796,
-      "valueEUR": 157486439.83
+      "count": 1850,
+      "valueEUR": 164076436.4
     },
     "amendments": {
       "amendedContractCount": 0,
@@ -945,19 +961,19 @@
       "meanDiscountPct": null
     },
     "distinctBuyers": 4,
-    "distinctSuppliers": 683,
+    "distinctSuppliers": 700,
     "topBuyers": [
+      {
+        "nif": "510832806",
+        "name": "Freguesia de Alvalade (Lisboa)",
+        "count": 3,
+        "valueEUR": 44680
+      },
       {
         "nif": "600013855",
         "name": "Secretaria-Geral do Ministério das Finanças",
-        "count": 4,
-        "valueEUR": 47317.06
-      },
-      {
-        "nif": "510832806",
-        "name": "Freguesia de Alvalade",
         "count": 3,
-        "valueEUR": 44680
+        "valueEUR": 42195.12
       },
       {
         "nif": "600082458",
@@ -975,9 +991,9 @@
     "topSuppliers": [
       {
         "nif": "506370836",
-        "name": "SOLTRÁFEGO - SOLUÇÕES TRÂNSITO, ESTACIONAMENTO E COMUNICAÇÕES, SA",
-        "count": 81,
-        "valueEUR": 25652737.28
+        "name": "SOLTRÁFEGO – SOLUÇÕES DE TRÂNSITO, ESTACIONAMENTO E COMUNICAÇÕES, S.A",
+        "count": 83,
+        "valueEUR": 26623025.28
       },
       {
         "nif": "500063591",
@@ -1028,10 +1044,10 @@
         "valueEUR": 6244675.65
       },
       {
-        "nif": "507011724",
-        "name": "Ronsegur, Rondas e Segurança, Lda.",
-        "count": 12,
-        "valueEUR": 5378036.25
+        "nif": "500940231",
+        "name": "GENERALI SEGUROS, SA",
+        "count": 2,
+        "valueEUR": 5918289.39
       }
     ]
   }

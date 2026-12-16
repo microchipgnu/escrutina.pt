@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
   "nif": "515140384",
-  "canonicalName": "GestPub - Gestão Pública e Consultoria Autárquica",
+  "canonicalName": "GESTPUB – GESTÃO PÚBLICA E CONSULTORIA AUTÁRQUICA, LIMITADA",
   "declaredNames": [
     "GestPub"
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 19,
-    "supplierCount": 19,
-    "supplierTotalEUR": 409549,
+    "totalContracts": 28,
+    "supplierCount": 28,
+    "supplierTotalEUR": 692724,
     "buyerCount": 0,
     "buyerTotalEUR": 0
   },
@@ -29,11 +29,11 @@
       ],
       "ongoing": false,
       "exposure": {
-        "contractCount": 22,
-        "totalValueEUR": 531224,
-        "ajusteDiretoCount": 12,
-        "ajusteDiretoValueEUR": 178299,
-        "distinctBuyers": 16,
+        "contractCount": 28,
+        "totalValueEUR": 692724,
+        "ajusteDiretoCount": 17,
+        "ajusteDiretoValueEUR": 308799,
+        "distinctBuyers": 20,
         "firstYear": 2022,
         "lastYear": 2026,
         "duringLinkCount": 7,
@@ -106,28 +106,28 @@
       {
         "year": 2026,
         "supplier": {
-          "count": 7,
-          "valueEUR": 198175
+          "count": 13,
+          "valueEUR": 359675
         },
         "buyer": {
           "count": 0,
           "valueEUR": 0
         },
-        "competitorCount": 3
+        "competitorCount": 7
       }
     ],
     "byProcedureType": {
+      "Ajuste Direto Regime Geral": {
+        "count": 17,
+        "valueEUR": 308799
+      },
       "Concurso público": {
         "count": 7,
         "valueEUR": 277725
       },
-      "Ajuste Direto Regime Geral": {
-        "count": 12,
-        "valueEUR": 178299
-      },
       "Consulta Prévia": {
-        "count": 3,
-        "valueEUR": 75200
+        "count": 4,
+        "valueEUR": 106200
       }
     },
     "supplierTop": [
@@ -140,6 +140,15 @@
         "otherPartyNif": "600086992",
         "otherPartyName": "Fundo Ambiental",
         "object": "Prestação de serviços de análise e avaliação de candidaturas decorrentes da abertura dos avisos constantes do Quadro 5 do Despacho n.º 3143-"
+      },
+      {
+        "id": 16013468,
+        "date": "2026-11-30",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 68400,
+        "otherPartyNif": "501155996",
+        "otherPartyName": "Município de Arronches",
+        "object": "Aquisição de serviços de consultoria na área de recursos humanos por um período de 36 meses"
       },
       {
         "id": 15343926,
@@ -158,7 +167,7 @@
         "valueEUR": 47700,
         "discountPct": 0.4414,
         "otherPartyNif": "510928374",
-        "otherPartyName": "Agência para o Desenvolvimento e Coesão, I. P.",
+        "otherPartyName": "Agência para o Desenvolvimento e Coesão, IP",
         "object": "Aquisição de serviços de audiovisuais e material de apoio para os webinares da AD&C, I.P."
       },
       {
@@ -177,8 +186,17 @@
         "valueEUR": 33700,
         "discountPct": 0.326,
         "otherPartyNif": "506187543",
-        "otherPartyName": "Município de Palmela",
+        "otherPartyName": "MUNICÍPIO DE PALMELA",
         "object": "Aquisição de serviços para criação e implementação de uma Estratégia Municipal e Educativa de acolhimento e integração de alunos migrantes, "
+      },
+      {
+        "id": 15661683,
+        "date": "2026-08-27",
+        "procedureType": "Consulta Prévia",
+        "valueEUR": 31000,
+        "otherPartyNif": "501120149",
+        "otherPartyName": "Município do Entroncamento",
+        "object": "Aquisição de Serviços para a Revisão da Carta Educativa Municipal, Elaboração da Carta Municipal de Habitação e Elaboração da Estratégia Mun"
       },
       {
         "id": 13158862,
@@ -200,6 +218,15 @@
         "object": "Aquisição de serviços de consultoria na área de recursos humanos por um período de 12 meses"
       },
       {
+        "id": 15948948,
+        "date": "2026-07-17",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 19900,
+        "otherPartyNif": "506612287",
+        "otherPartyName": "Município de Nisa",
+        "object": "AQUISIÇÃO DE SERVIÇOS PARA DESENVOLVIMENTO DE PROCEDIMENTOS CONCURSAIS DE RECRUTAMENTO"
+      },
+      {
         "id": 9917160,
         "date": "2023-04-03",
         "procedureType": "Ajuste Direto Regime Geral",
@@ -207,6 +234,15 @@
         "otherPartyNif": "501155996",
         "otherPartyName": "Município de Arronches",
         "object": "Consultoria técnica na área dos Recursos humanos (Procedimentos concursais e Siadap)"
+      },
+      {
+        "id": 15469057,
+        "date": "2026-08-07",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 19200,
+        "otherPartyNif": "506608972",
+        "otherPartyName": "Município de Torres Novas",
+        "object": "Procº 497P/2026 - Consultadoria especializada no âmbito dos Fundos Comunitários, incentivos nacionais e financiamento público"
       },
       {
         "id": 15249563,
@@ -260,7 +296,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 16800,
         "otherPartyNif": "501162941",
-        "otherPartyName": "Município de Fronteira",
+        "otherPartyName": "MUNICÍPIO DE FRONTEIRA",
         "object": "Prestação de Serviços de Consultoria Técnica na Área de Recursos Humanos"
       },
       {
@@ -269,7 +305,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 16800,
         "otherPartyNif": "501162941",
-        "otherPartyName": "Município de Fronteira",
+        "otherPartyName": "MUNICÍPIO DE FRONTEIRA",
         "object": "Prestação de Serviços de Consultoria Técnica na Área de Recursos Humanos"
       },
       {
@@ -300,6 +336,15 @@
         "object": "Aquisição de serviços para \"Seleção e Recrutamento de Recursos Humanos\""
       },
       {
+        "id": 15861929,
+        "date": "2026-10-26",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 14000,
+        "otherPartyNif": "506792382",
+        "otherPartyName": "Município de Mealhada",
+        "object": "Aquisição de serviços de Consultoria para Definição do Modelo de Funcionamento do Balcão Único Municipal"
+      },
+      {
         "id": 11548534,
         "date": "2025-05-22",
         "procedureType": "Ajuste Direto Regime Geral",
@@ -307,6 +352,15 @@
         "otherPartyNif": "509020690",
         "otherPartyName": "Comunidade Intermunicipal do Alto Alentejo",
         "object": "Serviços de seleção e recrutamento de recursos humanos"
+      },
+      {
+        "id": 15908485,
+        "date": "2026-11-04",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 9000,
+        "otherPartyNif": "501174192",
+        "otherPartyName": "Freguesia de Almancil",
+        "object": "Aquisição de serviços de apoio técnico especializado na área de Cemitério e Contratação Pública"
       },
       {
         "id": 13999157,
@@ -347,7 +401,7 @@
         "valueAmendedEUR": 762048,
         "discountPct": 0.3436,
         "otherPartyNif": "509540716",
-        "otherPartyName": "SPMS - Serviços Partilhados do Ministério da Saúde, E. P. E.",
+        "otherPartyName": "Serviços Partilhados do Ministério da Saúde, EPE",
         "object": "Serviços de Design e Comunicação (Linha SNS24) para o Pilar 2 - Reforma dos SI disponibilizados ao Cidadão (PRR)"
       },
       {
@@ -367,8 +421,28 @@
         "valueEUR": 115200,
         "discountPct": 0.3962,
         "otherPartyNif": "510928374",
-        "otherPartyName": "Agência para o Desenvolvimento e Coesão, I. P.",
+        "otherPartyName": "Agência para o Desenvolvimento e Coesão, IP",
         "object": "Aquisição de serviços de meios audiovisuais e apoio técnico para a realização de webinars da Agência, I.P."
+      },
+      {
+        "id": 15423464,
+        "date": "2026-07-31",
+        "procedureType": "Concurso público",
+        "valueEUR": 86400,
+        "discountPct": 0.574,
+        "otherPartyNif": "500715505",
+        "otherPartyName": "Instituto de Gestão Financeira da Segurança Social, IP",
+        "object": "Contratação de serviços externos de acompanhamento dos planos de reestruturação das candidaturas aprovadas pelo Fundo de Restruturação do Se"
+      },
+      {
+        "id": 15417375,
+        "date": "2026-07-27",
+        "procedureType": "Concurso público",
+        "valueEUR": 80000,
+        "discountPct": 0,
+        "otherPartyNif": "501294104",
+        "otherPartyName": "Município de Setúbal",
+        "object": "REALIZAÇÃO DE AÇÕES DE CAPACITAÇÃO DIRIGIDAS À COMUNIDADE EDUCATIVA E PROGRAMA DE LITERACIA DIGITAL  VAGALUME: MUNDOS DENTRO E FORA DE NÓS,"
       },
       {
         "id": 10104484,
@@ -418,7 +492,7 @@
         "valueEUR": 64998,
         "discountPct": 0.2353,
         "otherPartyNif": "506064433",
-        "otherPartyName": "GAIURB - Urbanismo e Habitação, E. E. M.",
+        "otherPartyName": "Gaiurb - Urbanismo e Habitação, EM",
         "object": "Elaboração de Projetos de Arquitetura e Especialidade para os Terrenos sitos na Rua dos Arcos do Sardão Município de Vila Nova de Gaia"
       },
       {
@@ -448,7 +522,7 @@
         "valueEUR": 47243,
         "discountPct": 0.6033,
         "otherPartyNif": "508184258",
-        "otherPartyName": "Instituto dos Registos e do Notariado, IP",
+        "otherPartyName": "iRN - Instituto dos Registos e Notariado",
         "object": "Aquisição de serviços de avaliação psicológica no âmbito do procedimento concursal de admissão à carreira de oficial de registos"
       },
       {
@@ -469,7 +543,7 @@
         "valueAmendedEUR": 35100,
         "discountPct": 0.6286,
         "otherPartyNif": "508666236",
-        "otherPartyName": "Turismo de Portugal, I.P.",
+        "otherPartyName": "Instituto do Turismo de Portugal, IP",
         "object": "Aquisição de serviços de avaliação de 27 imóveis"
       },
       {
@@ -499,7 +573,7 @@
         "valueEUR": 17460.17,
         "discountPct": 0.8001,
         "otherPartyNif": "508069645",
-        "otherPartyName": "Construção Pública, E. P. E.",
+        "otherPartyName": "Construção Pública, EPE",
         "object": "PE_23078_CNS - Aquisição de serviços de avaliação do património da Parque Escolar, E.P.E. - Anos 2023 a 2025 - Lote LN"
       },
       {
@@ -509,8 +583,28 @@
         "valueEUR": 17362.8,
         "discountPct": 0.8013,
         "otherPartyNif": "508069645",
-        "otherPartyName": "Construção Pública, E. P. E.",
+        "otherPartyName": "Construção Pública, EPE",
         "object": "PE_23078_CNS - Aquisição de serviços de avaliação do património da Parque Escolar, E.P.E. - Anos 2023 a 2025 - Lote LS"
+      },
+      {
+        "id": 15767300,
+        "date": "2026-09-24",
+        "procedureType": "Concurso público",
+        "valueEUR": 9000,
+        "discountPct": 0.718,
+        "otherPartyNif": "506741400",
+        "otherPartyName": "Município de Póvoa de Varzim",
+        "object": "Aquisição de serviços especializados, por lotes, para a elaboração e implementação do Plano Municipal de Integração de Migrantes da Póvoa de"
+      },
+      {
+        "id": 15767319,
+        "date": "2026-09-24",
+        "procedureType": "Concurso público",
+        "valueEUR": 8196,
+        "discountPct": 0.7432,
+        "otherPartyNif": "506741400",
+        "otherPartyName": "Município de Póvoa de Varzim",
+        "object": "Aquisição de serviços especializados, por lotes, para a elaboração e implementação do Plano Municipal de Integração de Migrantes da Póvoa de"
       },
       {
         "id": 10034476,
@@ -529,7 +623,7 @@
         "valueEUR": 5000.01,
         "discountPct": 0.5,
         "otherPartyNif": "509540716",
-        "otherPartyName": "SPMS - Serviços Partilhados do Ministério da Saúde, E. P. E.",
+        "otherPartyName": "Serviços Partilhados do Ministério da Saúde, EPE",
         "object": "Serviços de análise de candidaturas para efeitos de exercício de funções de Dirigentes para a SPMS, EPE"
       },
       {
@@ -577,9 +671,15 @@
         4
       ]
     },
-    "distinctBuyers": 16,
+    "distinctBuyers": 20,
     "distinctSuppliers": 0,
     "topBuyers": [
+      {
+        "nif": "501155996",
+        "name": "Município de Arronches",
+        "count": 4,
+        "valueEUR": 128400
+      },
       {
         "nif": "600086992",
         "name": "Fundo Ambiental",
@@ -593,32 +693,26 @@
         "valueEUR": 66875
       },
       {
-        "nif": "501155996",
-        "name": "Município de Arronches",
-        "count": 3,
-        "valueEUR": 60000
-      },
-      {
         "nif": "501162941",
-        "name": "Município de Fronteira",
+        "name": "MUNICÍPIO DE FRONTEIRA",
         "count": 3,
         "valueEUR": 50400
       },
       {
         "nif": "510928374",
-        "name": "Agência para o Desenvolvimento e Coesão, I. P.",
+        "name": "Agência para o Desenvolvimento e Coesão, IP",
         "count": 1,
         "valueEUR": 47700
       },
       {
         "nif": "501174192",
         "name": "Freguesia de Almancil",
-        "count": 1,
-        "valueEUR": 35900
+        "count": 2,
+        "valueEUR": 44900
       },
       {
         "nif": "506187543",
-        "name": "Município de Palmela",
+        "name": "MUNICÍPIO DE PALMELA",
         "count": 1,
         "valueEUR": 33700
       },
@@ -629,16 +723,16 @@
         "valueEUR": 32500
       },
       {
+        "nif": "501120149",
+        "name": "Município do Entroncamento",
+        "count": 1,
+        "valueEUR": 31000
+      },
+      {
         "nif": "504288806",
         "name": "Autoridade Nacional da Aviação Civil",
         "count": 1,
         "valueEUR": 27000
-      },
-      {
-        "nif": "509020690",
-        "name": "Comunidade Intermunicipal do Alto Alentejo",
-        "count": 2,
-        "valueEUR": 23999
       }
     ],
     "topSuppliers": []

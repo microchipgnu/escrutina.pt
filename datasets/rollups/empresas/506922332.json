@@ -8,14 +8,14 @@
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 3,
+    "totalContracts": 4,
     "supplierCount": 0,
     "supplierTotalEUR": 0,
-    "buyerCount": 3,
-    "buyerTotalEUR": 539680.98
+    "buyerCount": 4,
+    "buyerTotalEUR": 577300.62
   },
   "politicians": [
     {
@@ -70,6 +70,18 @@
           "valueEUR": 467650.98
         },
         "competitorCount": 0
+      },
+      {
+        "year": 2026,
+        "supplier": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "buyer": {
+          "count": 1,
+          "valueEUR": 37619.64
+        },
+        "competitorCount": 0
       }
     ],
     "byProcedureType": {},
@@ -101,6 +113,15 @@
         "otherPartyNif": "500276218",
         "otherPartyName": "Sopinal-Indústria de Equipamentos e Contentores, S.A.",
         "object": "Fornecimento de contentores de lixo"
+      },
+      {
+        "id": 15736493,
+        "date": "2026-09-21",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 37619.64,
+        "otherPartyNif": "510315674",
+        "otherPartyName": "Fanha Vieira & Associados, Sociedade de Advogados, RL",
+        "object": "Aquisição de Serviços de Patrocínio Judiciário"
       }
     ],
     "competitorTop": [],
@@ -121,7 +142,7 @@
       "meanDiscountPct": null
     },
     "distinctBuyers": 0,
-    "distinctSuppliers": 3,
+    "distinctSuppliers": 4,
     "topBuyers": [],
     "topSuppliers": [
       {
@@ -141,6 +162,12 @@
         "name": "Sopinal-Indústria de Equipamentos e Contentores, S.A.",
         "count": 1,
         "valueEUR": 72030
+      },
+      {
+        "nif": "510315674",
+        "name": "Fanha Vieira & Associados, Sociedade de Advogados, RL",
+        "count": 1,
+        "valueEUR": 37619.64
       }
     ]
   }

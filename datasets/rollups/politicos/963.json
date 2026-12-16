@@ -37,64 +37,6 @@
   "parliamentary": null,
   "companies": [
     {
-      "nif": "518376419",
-      "displayName": "Agit - Agência Para A Gestão do Sistema Intermodal da Região",
-      "canonicalName": "Agit - Agência Para a Gestão do Sistema Intermodal da Região de Coimbra, E.I.M., S.A",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 13343,
-          "ongoing": false,
-          "declaredRole": "Presidente",
-          "declaredStartDate": "2024-12-20T00:00:00Z",
-          "declaredEndDate": "2026-02-27T00:00:00Z",
-          "declarationYear": 2026
-        },
-        {
-          "kind": "activity",
-          "declarationId": 13341,
-          "ongoing": false,
-          "declaredRole": "Presidente",
-          "declaredStartDate": "2024-12-20T00:00:00Z",
-          "declaredEndDate": "2026-02-27T00:00:00Z",
-          "declarationYear": 2026
-        },
-        {
-          "kind": "activity",
-          "declarationId": 13309,
-          "ongoing": false,
-          "declaredRole": "Presidente",
-          "declaredStartDate": "2024-12-20T00:00:00Z",
-          "declaredEndDate": "2026-02-27T00:00:00Z",
-          "declarationYear": 2026
-        }
-      ],
-      "tier": "B",
-      "exposure": {
-        "contractCount": 4,
-        "totalValueEUR": 208590,
-        "ajusteDiretoCount": 2,
-        "ajusteDiretoValueEUR": 76410,
-        "distinctBuyers": 2,
-        "firstYear": 2025,
-        "lastYear": 2026,
-        "duringLinkCount": 3,
-        "duringLinkValueEUR": 151990,
-        "byYear": [
-          [
-            2025,
-            2,
-            84310
-          ],
-          [
-            2026,
-            2,
-            124280
-          ]
-        ]
-      }
-    },
-    {
       "nif": "508354617",
       "displayName": "CIM-Região de Coimbra",
       "canonicalName": "Comunidade Intermunicipal da Região de Coimbra",
@@ -129,15 +71,15 @@
       ],
       "tier": "B",
       "exposure": {
-        "contractCount": 6,
-        "totalValueEUR": 73837.96,
+        "contractCount": 7,
+        "totalValueEUR": 1568656.04,
         "ajusteDiretoCount": 2,
         "ajusteDiretoValueEUR": 37409.53,
-        "distinctBuyers": 3,
+        "distinctBuyers": 4,
         "firstYear": 2019,
-        "lastYear": 2020,
-        "duringLinkCount": 0,
-        "duringLinkValueEUR": 0,
+        "lastYear": 2025,
+        "duringLinkCount": 1,
+        "duringLinkValueEUR": 1494818.08,
         "byYear": [
           [
             2019,
@@ -148,6 +90,69 @@
             2020,
             5,
             68363.96
+          ],
+          [
+            2025,
+            1,
+            1494818.08
+          ]
+        ]
+      }
+    },
+    {
+      "nif": "518376419",
+      "displayName": "Agit - Agência Para A Gestão do Sistema Intermodal da Região",
+      "canonicalName": "Agit - Agência Para a Gestão do Sistema Intermodal da Região de Coimbra, E.I.M., S.A",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 13343,
+          "ongoing": false,
+          "declaredRole": "Presidente",
+          "declaredStartDate": "2024-12-20T00:00:00Z",
+          "declaredEndDate": "2026-02-27T00:00:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "activity",
+          "declarationId": 13341,
+          "ongoing": false,
+          "declaredRole": "Presidente",
+          "declaredStartDate": "2024-12-20T00:00:00Z",
+          "declaredEndDate": "2026-02-27T00:00:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "activity",
+          "declarationId": 13309,
+          "ongoing": false,
+          "declaredRole": "Presidente",
+          "declaredStartDate": "2024-12-20T00:00:00Z",
+          "declaredEndDate": "2026-02-27T00:00:00Z",
+          "declarationYear": 2026
+        }
+      ],
+      "tier": "B",
+      "exposure": {
+        "contractCount": 5,
+        "totalValueEUR": 291750,
+        "ajusteDiretoCount": 2,
+        "ajusteDiretoValueEUR": 76410,
+        "distinctBuyers": 2,
+        "firstYear": 2025,
+        "lastYear": 2026,
+        "duringLinkCount": 3,
+        "duringLinkValueEUR": 151990,
+        "byYear": [
+          [
+            2025,
+            2,
+            84310
+          ],
+          [
+            2026,
+            3,
+            207440
           ]
         ]
       }
@@ -265,6 +270,6 @@
   "totals": {
     "linkedCompanies": 5,
     "companiesWithContracts": 2,
-    "totalExposureEUR": 282427.96
+    "totalExposureEUR": 1860406.04
   }
 }

@@ -7,12 +7,12 @@
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 28,
-    "supplierCount": 28,
-    "supplierTotalEUR": 1179335.77,
+    "totalContracts": 30,
+    "supplierCount": 30,
+    "supplierTotalEUR": 1254509.4,
     "buyerCount": 0,
     "buyerTotalEUR": 0
   },
@@ -29,15 +29,15 @@
       ],
       "ongoing": true,
       "exposure": {
-        "contractCount": 28,
-        "totalValueEUR": 1179335.77,
-        "ajusteDiretoCount": 19,
-        "ajusteDiretoValueEUR": 602844.31,
-        "distinctBuyers": 4,
+        "contractCount": 30,
+        "totalValueEUR": 1254509.4,
+        "ajusteDiretoCount": 21,
+        "ajusteDiretoValueEUR": 678017.94,
+        "distinctBuyers": 5,
         "firstYear": 2014,
-        "lastYear": 2025,
-        "duringLinkCount": 7,
-        "duringLinkValueEUR": 357078.5
+        "lastYear": 2026,
+        "duringLinkCount": 9,
+        "duringLinkValueEUR": 432252.13
       }
     }
   ],
@@ -162,12 +162,24 @@
           "valueEUR": 0
         },
         "competitorCount": 0
+      },
+      {
+        "year": 2026,
+        "supplier": {
+          "count": 2,
+          "valueEUR": 75173.63
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
       }
     ],
     "byProcedureType": {
       "Ajuste Direto Regime Geral": {
-        "count": 19,
-        "valueEUR": 602844.31
+        "count": 21,
+        "valueEUR": 678017.94
       },
       "Consulta Prévia": {
         "count": 8,
@@ -186,7 +198,7 @@
         "valueEUR": 180960.26,
         "discountPct": 0.0409,
         "otherPartyNif": "502227842",
-        "otherPartyName": "Empreendimentos Hidroeléctricos do Alto Tâmega e Barroso, S. A.",
+        "otherPartyName": "Empreendimentos Hidroeléctricos do Alto Tâmega e Barroso, SA",
         "object": "Empreitada de Melhoria de Acessibilidades (recuperação da acessibilidade do Caminho do Linhõ-Vreia de Bornes"
       },
       {
@@ -213,7 +225,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 117996.7,
         "otherPartyNif": "502227842",
-        "otherPartyName": "Empreendimentos Hidroeléctricos do Alto Tâmega e Barroso, S. A.",
+        "otherPartyName": "Empreendimentos Hidroeléctricos do Alto Tâmega e Barroso, SA",
         "object": "Empreitada de \"Melhoria de Acessibilidades - Pavimentação de Troço do Caminho do Cardal\", em Vila Pouca de Aguiar"
       },
       {
@@ -242,6 +254,24 @@
         "otherPartyNif": "506810267",
         "otherPartyName": "Município de Vila Pouca de Aguiar",
         "object": "Trabalhos de pavimentação em sabroso de Aguiar"
+      },
+      {
+        "id": 15940519,
+        "date": "2026-11-11",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 39835,
+        "otherPartyNif": "507789113",
+        "otherPartyName": "Freguesia de Alfarela de Jales",
+        "object": "Empreitada de Obra Pública - Pavimentação da envolvente às Escolas em Moreira e Reboredo Jales e Repavimentação da Rua Eduardo Moutinho, em "
+      },
+      {
+        "id": 16007372,
+        "date": "2026-11-24",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 35338.63,
+        "otherPartyNif": "502227842",
+        "otherPartyName": "Empreendimentos Hidroeléctricos do Alto Tâmega e Barroso, SA",
+        "object": "Empreitada de “Pavimentação da Rua e Travessa da Estação em Sabroso de Aguiar” em Vila Pouca de Aguiar"
       },
       {
         "id": 11242260,
@@ -506,7 +536,7 @@
         0
       ]
     },
-    "distinctBuyers": 4,
+    "distinctBuyers": 5,
     "distinctSuppliers": 0,
     "topBuyers": [
       {
@@ -523,9 +553,15 @@
       },
       {
         "nif": "502227842",
-        "name": "Empreendimentos Hidroeléctricos do Alto Tâmega e Barroso, S. A.",
-        "count": 2,
-        "valueEUR": 298956.96
+        "name": "Empreendimentos Hidroeléctricos do Alto Tâmega e Barroso, SA",
+        "count": 3,
+        "valueEUR": 334295.59
+      },
+      {
+        "nif": "507789113",
+        "name": "Freguesia de Alfarela de Jales",
+        "count": 1,
+        "valueEUR": 39835
       },
       {
         "nif": "505285304",

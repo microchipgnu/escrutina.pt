@@ -9,6 +9,15 @@
       "entity": "Agência para o Clima, I. P.",
       "board": "Conselho Diretivo",
       "startDate": "2025-02-15T00:00:00.000Z",
+      "endDate": "2026-07-15T17:37:00.000Z",
+      "natureTypeLabel": "Cessação",
+      "year": 2026
+    },
+    {
+      "role": "Vogal",
+      "entity": "Agência para o Clima, I. P.",
+      "board": "Conselho Diretivo",
+      "startDate": "2025-02-15T00:00:00.000Z",
       "endDate": null,
       "natureTypeLabel": "Inicial",
       "year": 2025
@@ -23,8 +32,8 @@
       "year": 2025
     }
   ],
-  "declarationCount": 2,
-  "mostRecentDeclarationId": 5105,
+  "declarationCount": 3,
+  "mostRecentDeclarationId": 14357,
   "parliamentary": null,
   "companies": [
     {
@@ -32,6 +41,15 @@
       "displayName": "Empordef - Tecnologias de Informação, SA",
       "canonicalName": "Empordef - Tecnologias de Informação",
       "links": [
+        {
+          "kind": "activity",
+          "declarationId": 14357,
+          "ongoing": false,
+          "declaredRole": "Presidente do Conselho de Administração",
+          "declaredStartDate": "2022-08-05T13:31:00Z",
+          "declaredEndDate": "2025-01-23T14:32:00Z",
+          "declarationYear": 2026
+        },
         {
           "kind": "activity",
           "declarationId": 5105,
@@ -53,13 +71,13 @@
       ],
       "tier": "B",
       "exposure": {
-        "contractCount": 22,
-        "totalValueEUR": 2099439.3,
-        "ajusteDiretoCount": 21,
-        "ajusteDiretoValueEUR": 1426039.3,
+        "contractCount": 23,
+        "totalValueEUR": 2101115.56,
+        "ajusteDiretoCount": 22,
+        "ajusteDiretoValueEUR": 1427715.56,
         "distinctBuyers": 2,
         "firstYear": 2012,
-        "lastYear": 2025,
+        "lastYear": 2026,
         "duringLinkCount": 5,
         "duringLinkValueEUR": 239051.02,
         "byYear": [
@@ -117,6 +135,11 @@
             2025,
             5,
             1050975.12
+          ],
+          [
+            2026,
+            1,
+            1676.26
           ]
         ]
       }
@@ -198,12 +221,30 @@
       ],
       "tier": "B",
       "exposure": null
+    },
+    {
+      "nif": "518639584",
+      "displayName": "Agência para o Clima, I.P.",
+      "canonicalName": "Agência para o Clima, IP",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 14357,
+          "ongoing": false,
+          "declaredRole": "Vogal do Conselho Diretivo",
+          "declaredStartDate": "2025-02-15T18:52:00Z",
+          "declaredEndDate": "2026-07-15T17:52:00Z",
+          "declarationYear": 2026
+        }
+      ],
+      "tier": "B",
+      "exposure": null
     }
   ],
   "selfContracting": null,
   "totals": {
-    "linkedCompanies": 4,
+    "linkedCompanies": 5,
     "companiesWithContracts": 1,
-    "totalExposureEUR": 2099439.3
+    "totalExposureEUR": 2101115.56
   }
 }

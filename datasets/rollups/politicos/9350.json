@@ -21,7 +21,7 @@
     {
       "nif": "502245816",
       "displayName": "mapfre seguros gerais",
-      "canonicalName": "MAPFRE SEGUROS GERAIS, S.A.",
+      "canonicalName": "Companhia de Seguros Mapfre",
       "links": [
         {
           "kind": "activity",
@@ -34,15 +34,15 @@
       ],
       "tier": "C",
       "exposure": {
-        "contractCount": 136,
-        "totalValueEUR": 9658491.03,
-        "ajusteDiretoCount": 87,
-        "ajusteDiretoValueEUR": 4033278.98,
+        "contractCount": 141,
+        "totalValueEUR": 9721194.26,
+        "ajusteDiretoCount": 90,
+        "ajusteDiretoValueEUR": 4051635.09,
         "distinctBuyers": 51,
         "firstYear": 2012,
         "lastYear": 2026,
-        "duringLinkCount": 136,
-        "duringLinkValueEUR": 9658491.03,
+        "duringLinkCount": 141,
+        "duringLinkValueEUR": 9721194.26,
         "byYear": [
           [
             2012,
@@ -101,8 +101,8 @@
           ],
           [
             2023,
-            12,
-            203618.64
+            11,
+            166877
           ],
           [
             2024,
@@ -116,8 +116,8 @@
           ],
           [
             2026,
-            5,
-            123370.72
+            10,
+            186073.95
           ]
         ]
       }
@@ -153,13 +153,30 @@
         }
       ],
       "tier": "C",
-      "exposure": null
+      "exposure": {
+        "contractCount": 1,
+        "totalValueEUR": 140000,
+        "ajusteDiretoCount": 0,
+        "ajusteDiretoValueEUR": 0,
+        "distinctBuyers": 1,
+        "firstYear": 2026,
+        "lastYear": 2026,
+        "duringLinkCount": 1,
+        "duringLinkValueEUR": 140000,
+        "byYear": [
+          [
+            2026,
+            1,
+            140000
+          ]
+        ]
+      }
     }
   ],
   "selfContracting": null,
   "totals": {
     "linkedCompanies": 2,
-    "companiesWithContracts": 1,
-    "totalExposureEUR": 9658491.03
+    "companiesWithContracts": 2,
+    "totalExposureEUR": 9861194.26
   }
 }

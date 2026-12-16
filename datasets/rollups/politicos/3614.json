@@ -5,6 +5,15 @@
   "eptUrl": "https://entidadetransparencia.pt/titularidades/holder-3614/declaracoes",
   "offices": [
     {
+      "role": "Vogal da Executiva",
+      "entity": "CDS - Partido Popular",
+      "board": "Comissão Executiva",
+      "startDate": "2026-05-17T16:36:00.000Z",
+      "endDate": "2028-07-16T15:26:00.000Z",
+      "natureTypeLabel": "ReElection",
+      "year": 2026
+    },
+    {
       "role": "Vogal",
       "entity": "Penafiel Activa, E.E.M.",
       "board": "Conselho de Administração",
@@ -32,10 +41,53 @@
       "year": 2024
     }
   ],
-  "declarationCount": 3,
-  "mostRecentDeclarationId": 9329,
+  "declarationCount": 4,
+  "mostRecentDeclarationId": 14283,
   "parliamentary": null,
   "companies": [
+    {
+      "nif": "507700651",
+      "displayName": "Camara  Municipal de Penafiel",
+      "canonicalName": "Penafiel Verde, EM",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 14283,
+          "ongoing": false,
+          "declaredRole": "Vereadora CM Penafiel",
+          "declaredStartDate": "2025-10-21T14:42:00Z",
+          "declaredEndDate": "2029-10-19T15:33:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "activity",
+          "declarationId": 960,
+          "ongoing": true,
+          "declaredRole": "Presidente do Conselho de Administração",
+          "declaredStartDate": "2021-10-25T14:42:00Z",
+          "declarationYear": 2024
+        }
+      ],
+      "tier": "B",
+      "exposure": {
+        "contractCount": 1,
+        "totalValueEUR": 278301.89,
+        "ajusteDiretoCount": 0,
+        "ajusteDiretoValueEUR": 0,
+        "distinctBuyers": 1,
+        "firstYear": 2026,
+        "lastYear": 2026,
+        "duringLinkCount": 1,
+        "duringLinkValueEUR": 278301.89,
+        "byYear": [
+          [
+            2026,
+            1,
+            278301.89
+          ]
+        ]
+      }
+    },
     {
       "nif": "501073663",
       "displayName": "Câmara Municipal de Penafiel",
@@ -77,29 +129,12 @@
           ]
         ]
       }
-    },
-    {
-      "nif": "507700651",
-      "displayName": "Penafiel Verde E.M",
-      "canonicalName": "Penafiel Verde, EM",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 960,
-          "ongoing": true,
-          "declaredRole": "Presidente do Conselho de Administração",
-          "declaredStartDate": "2021-10-25T14:42:00Z",
-          "declarationYear": 2024
-        }
-      ],
-      "tier": "B",
-      "exposure": null
     }
   ],
   "selfContracting": null,
   "totals": {
     "linkedCompanies": 2,
-    "companiesWithContracts": 1,
-    "totalExposureEUR": 14015
+    "companiesWithContracts": 2,
+    "totalExposureEUR": 292316.89
   }
 }

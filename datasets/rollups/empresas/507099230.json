@@ -7,14 +7,14 @@
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 1,
+    "totalContracts": 2,
     "supplierCount": 0,
     "supplierTotalEUR": 0,
-    "buyerCount": 1,
-    "buyerTotalEUR": 84899.7
+    "buyerCount": 2,
+    "buyerTotalEUR": 95846.07
   },
   "politicians": [
     {
@@ -26,6 +26,7 @@
         "support"
       ],
       "roles": [
+        "Presidente da Assembleia de Freguesia",
         "Presidente de Junta de Freguesia",
         "Senha de presença"
       ],
@@ -46,6 +47,18 @@
           "valueEUR": 84899.7
         },
         "competitorCount": 0
+      },
+      {
+        "year": 2026,
+        "supplier": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "buyer": {
+          "count": 1,
+          "valueEUR": 10946.37
+        },
+        "competitorCount": 0
       }
     ],
     "byProcedureType": {},
@@ -59,6 +72,15 @@
         "otherPartyNif": "509338658",
         "otherPartyName": "BETUMARTE - CONSTRUTORA DO CENTRO, S.A",
         "object": "EXECUÇÃO DE TRABALHOS DE PAVIMENTAÇÃO COM MISTURAS BETUMINOSAS A QUENTE"
+      },
+      {
+        "id": 15456305,
+        "date": "2026-04-28",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 10946.37,
+        "otherPartyNif": "502159561",
+        "otherPartyName": "JOSÉ LOPES MARQUES, LDA.",
+        "object": "Compra e instalação de um Sistema de som no Auditório"
       }
     ],
     "competitorTop": [],
@@ -79,7 +101,7 @@
       "meanDiscountPct": null
     },
     "distinctBuyers": 0,
-    "distinctSuppliers": 1,
+    "distinctSuppliers": 2,
     "topBuyers": [],
     "topSuppliers": [
       {
@@ -87,6 +109,12 @@
         "name": "BETUMARTE - CONSTRUTORA DO CENTRO, S.A",
         "count": 1,
         "valueEUR": 84899.7
+      },
+      {
+        "nif": "502159561",
+        "name": "JOSÉ LOPES MARQUES, LDA.",
+        "count": 1,
+        "valueEUR": 10946.37
       }
     ]
   }

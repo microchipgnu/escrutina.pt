@@ -8,14 +8,32 @@
       "role": "Vogal Executivo",
       "entity": "AdP - Águas de Portugal, SGPS, S.A.",
       "board": "Conselho de Administração",
+      "startDate": "2026-07-14T23:00:00.000Z",
+      "endDate": null,
+      "natureTypeLabel": "ReElection",
+      "year": 2026
+    },
+    {
+      "role": "Vogal Executiva",
+      "entity": "AdP Valor - Serviços Ambientais, S.A.",
+      "board": "Conselho de Administração",
+      "startDate": "2023-05-07T23:00:00.000Z",
+      "endDate": "2026-03-31T23:00:00.000Z",
+      "natureTypeLabel": "Cessação",
+      "year": 2026
+    },
+    {
+      "role": "Vogal Executivo",
+      "entity": "AdP - Águas de Portugal, SGPS, S.A.",
+      "board": "Conselho de Administração",
       "startDate": "2025-07-25T09:44:00.000Z",
       "endDate": "2025-12-31T10:44:00.000Z",
       "natureTypeLabel": "Inicial",
       "year": 2025
     }
   ],
-  "declarationCount": 1,
-  "mostRecentDeclarationId": 7124,
+  "declarationCount": 3,
+  "mostRecentDeclarationId": 14703,
   "parliamentary": null,
   "companies": [
     {
@@ -23,6 +41,42 @@
       "displayName": "AdP VALOR",
       "canonicalName": "AdP Valor - Serviços Ambientais, SA",
       "links": [
+        {
+          "kind": "activity",
+          "declarationId": 14703,
+          "ongoing": false,
+          "declaredRole": "Presidente do Conselho de Administração",
+          "declaredStartDate": "2023-05-08T11:13:00Z",
+          "declaredEndDate": "2025-07-24T11:26:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "activity",
+          "declarationId": 14703,
+          "ongoing": false,
+          "declaredRole": "Membro do Conselho de Administração",
+          "declaredStartDate": "2025-07-25T11:17:00Z",
+          "declaredEndDate": "2026-03-31T23:00:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "activity",
+          "declarationId": 14698,
+          "ongoing": false,
+          "declaredRole": "Presidente do Conselho de Administração",
+          "declaredStartDate": "2023-05-08T11:13:00Z",
+          "declaredEndDate": "2025-07-24T11:26:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "activity",
+          "declarationId": 14698,
+          "ongoing": false,
+          "declaredRole": "Membro do Conselho de Administração",
+          "declaredStartDate": "2025-07-25T11:17:00Z",
+          "declaredEndDate": "2026-03-31T23:00:00Z",
+          "declarationYear": 2026
+        },
         {
           "kind": "activity",
           "declarationId": 7124,
@@ -86,12 +140,70 @@
           ]
         ]
       }
+    },
+    {
+      "nif": "503093742",
+      "displayName": "AdP SGPS, SA",
+      "canonicalName": "AdP - Águas de Portugal, SGPS, SA",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 14703,
+          "ongoing": false,
+          "declaredRole": "Membro do Conselho de Administração",
+          "declaredStartDate": "2025-07-24T23:00:00Z",
+          "declaredEndDate": "2026-07-13T23:00:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "activity",
+          "declarationId": 14703,
+          "ongoing": false,
+          "declaredRole": "Membro do Conselho de Administração",
+          "declaredStartDate": "2026-07-14T23:00:00Z",
+          "declaredEndDate": "2028-12-31T00:00:00Z",
+          "declarationYear": 2026
+        },
+        {
+          "kind": "activity",
+          "declarationId": 14698,
+          "ongoing": false,
+          "declaredRole": "Membro do Conselho de Administração",
+          "declaredStartDate": "2025-07-24T23:00:00Z",
+          "declaredEndDate": "2026-07-13T23:00:00Z",
+          "declarationYear": 2026
+        }
+      ],
+      "tier": "B",
+      "exposure": {
+        "contractCount": 2,
+        "totalValueEUR": 539936.79,
+        "ajusteDiretoCount": 0,
+        "ajusteDiretoValueEUR": 0,
+        "distinctBuyers": 1,
+        "firstYear": 2024,
+        "lastYear": 2025,
+        "duringLinkCount": 0,
+        "duringLinkValueEUR": 0,
+        "byYear": [
+          [
+            2024,
+            1,
+            289936.79
+          ],
+          [
+            2025,
+            1,
+            250000
+          ]
+        ]
+      }
     }
   ],
   "selfContracting": null,
   "totals": {
-    "linkedCompanies": 1,
-    "companiesWithContracts": 1,
-    "totalExposureEUR": 1532340.05
+    "linkedCompanies": 2,
+    "companiesWithContracts": 2,
+    "totalExposureEUR": 2072276.84
   }
 }

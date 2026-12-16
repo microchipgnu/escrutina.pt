@@ -7,14 +7,14 @@
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 4,
+    "totalContracts": 5,
     "supplierCount": 0,
     "supplierTotalEUR": 0,
-    "buyerCount": 4,
-    "buyerTotalEUR": 631945.16
+    "buyerCount": 5,
+    "buyerTotalEUR": 646214.76
   },
   "politicians": [
     {
@@ -68,6 +68,18 @@
           "valueEUR": 439655.76
         },
         "competitorCount": 0
+      },
+      {
+        "year": 2026,
+        "supplier": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "buyer": {
+          "count": 1,
+          "valueEUR": 14269.6
+        },
+        "competitorCount": 0
       }
     ],
     "byProcedureType": {},
@@ -110,6 +122,15 @@
         "otherPartyNif": "501456040",
         "otherPartyName": "PSAR - PORTUGAL",
         "object": "Aquisição de viatura 100% elétrica ao abrigo do aviso nr. 01/C03 i01/2021 RE –C03 i01.m04 – Mobilidade Verde Social"
+      },
+      {
+        "id": 15632637,
+        "date": "2026-09-16",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 14269.6,
+        "otherPartyNif": "501523375",
+        "otherPartyName": "Areal Editores, SA",
+        "object": "Aquisição de mobiliário para equipar a creche"
       }
     ],
     "competitorTop": [],
@@ -130,7 +151,7 @@
       "meanDiscountPct": null
     },
     "distinctBuyers": 0,
-    "distinctSuppliers": 4,
+    "distinctSuppliers": 5,
     "topBuyers": [],
     "topSuppliers": [
       {
@@ -156,6 +177,12 @@
         "name": "PSAR - PORTUGAL",
         "count": 1,
         "valueEUR": 29956.27
+      },
+      {
+        "nif": "501523375",
+        "name": "Areal Editores, SA",
+        "count": 1,
+        "valueEUR": 14269.6
       }
     ]
   }

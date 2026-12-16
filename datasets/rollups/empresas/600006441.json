@@ -7,14 +7,14 @@
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 245,
+    "totalContracts": 252,
     "supplierCount": 4,
     "supplierTotalEUR": 2883.06,
-    "buyerCount": 241,
-    "buyerTotalEUR": 9951581.57
+    "buyerCount": 248,
+    "buyerTotalEUR": 11164181.93
   },
   "politicians": [
     {
@@ -217,8 +217,8 @@
           "valueEUR": 0
         },
         "buyer": {
-          "count": 26,
-          "valueEUR": 522120.44
+          "count": 24,
+          "valueEUR": 532254.62
         },
         "competitorCount": 0
       },
@@ -241,8 +241,8 @@
           "valueEUR": 0
         },
         "buyer": {
-          "count": 8,
-          "valueEUR": 222498.85
+          "count": 14,
+          "valueEUR": 1409702.27
         },
         "competitorCount": 0
       }
@@ -260,11 +260,21 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 80,
         "otherPartyNif": "510745997",
-        "otherPartyName": "Centro Hospitalar do Algarve, E. P. E.",
+        "otherPartyName": "Unidade Local de Saúde do Algarve, E.P.E",
         "object": "Proc. 68/2921/2016- Apresentação de Declaração Anual -IES"
       }
     ],
     "buyerTop": [
+      {
+        "id": 15619276,
+        "date": "2026-09-14",
+        "procedureType": "Concurso público",
+        "valueEUR": 1185530,
+        "discountPct": 0.3889,
+        "otherPartyNif": "506360237",
+        "otherPartyName": "TIMESTAMP – Sistemas de Informação SA",
+        "object": "Aquisição de Serviços para Conceção, Desenvolvimento e Implementação de um Sistema de Informação e Gestão do Tesouro"
+      },
       {
         "id": 8982370,
         "date": "2022-02-23",
@@ -696,15 +706,6 @@
         "otherPartyNif": "501774360",
         "otherPartyName": "AXIANSEU II DIGITAL CONSULTING, S.A.",
         "object": "Aquisição de serviços de suporte aplicacional e do sistema Webservices do Sistema  de Informação Económica e Financeira (SIRIEF-INTEROP) na "
-      },
-      {
-        "id": 1958873,
-        "date": "2014-10-15",
-        "procedureType": "Ajuste Direto Regime Geral",
-        "valueEUR": 44500,
-        "otherPartyNif": "504655256",
-        "otherPartyName": "Banco de Investimento Global, S.A.",
-        "object": "Prestação de serviços de assessoria económico-financeira ao Estado, através da Direção-Geral do Tesouro e Finanças, visando a avaliação dos "
       }
     ],
     "competitorTop": [],
@@ -713,8 +714,8 @@
       "valueEUR": 0
     },
     "buyerNotShown": {
-      "count": 139,
-      "valueEUR": 1440705.8
+      "count": 143,
+      "valueEUR": 1497013.4
     },
     "amendments": {
       "amendedContractCount": 0,
@@ -725,16 +726,22 @@
       "meanDiscountPct": null
     },
     "distinctBuyers": 1,
-    "distinctSuppliers": 78,
+    "distinctSuppliers": 81,
     "topBuyers": [
       {
         "nif": "510745997",
-        "name": "Centro Hospitalar do Algarve, E. P. E.",
+        "name": "Unidade Local de Saúde do Algarve, E.P.E",
         "count": 1,
         "valueEUR": 80
       }
     ],
     "topSuppliers": [
+      {
+        "nif": "506360237",
+        "name": "TIMESTAMP – Sistemas de Informação SA",
+        "count": 1,
+        "valueEUR": 1185530
+      },
       {
         "nif": "510293298",
         "name": "SALTPAY PORTUGAL",
@@ -788,12 +795,6 @@
         "name": "Novabase Business Solutions, S.A.",
         "count": 3,
         "valueEUR": 201988
-      },
-      {
-        "nif": "510174051",
-        "name": "CARDIGOS E ASSOCIADOS,Sociedade de Advogados, RL",
-        "count": 1,
-        "valueEUR": 189000
       }
     ]
   }

@@ -7,14 +7,14 @@
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 61,
-    "supplierCount": 20,
-    "supplierTotalEUR": 135965.43,
-    "buyerCount": 41,
-    "buyerTotalEUR": 7597.72
+    "totalContracts": 63,
+    "supplierCount": 21,
+    "supplierTotalEUR": 148461.03,
+    "buyerCount": 42,
+    "buyerTotalEUR": 19742.72
   },
   "politicians": [
     {
@@ -29,13 +29,13 @@
       ],
       "ongoing": false,
       "exposure": {
-        "contractCount": 13,
-        "totalValueEUR": 101964.29,
-        "ajusteDiretoCount": 13,
-        "ajusteDiretoValueEUR": 101964.29,
+        "contractCount": 14,
+        "totalValueEUR": 114459.89,
+        "ajusteDiretoCount": 14,
+        "ajusteDiretoValueEUR": 114459.89,
         "distinctBuyers": 3,
         "firstYear": 2012,
-        "lastYear": 2025,
+        "lastYear": 2026,
         "duringLinkCount": 4,
         "duringLinkValueEUR": 17348.36
       }
@@ -186,12 +186,24 @@
           "valueEUR": 0
         },
         "competitorCount": 0
+      },
+      {
+        "year": 2026,
+        "supplier": {
+          "count": 1,
+          "valueEUR": 12495.6
+        },
+        "buyer": {
+          "count": 1,
+          "valueEUR": 12145
+        },
+        "competitorCount": 1
       }
     ],
     "byProcedureType": {
       "Ajuste Direto Regime Geral": {
-        "count": 13,
-        "valueEUR": 101964.29
+        "count": 14,
+        "valueEUR": 114459.89
       }
     },
     "supplierTop": [
@@ -203,6 +215,15 @@
         "otherPartyNif": "506037258",
         "otherPartyName": "Município de Viana do Castelo",
         "object": "Serviço de Limpeza de 4 Pavilhões da Praia Norte"
+      },
+      {
+        "id": 15626898,
+        "date": "2026-09-15",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 12495.6,
+        "otherPartyNif": "503244295",
+        "otherPartyName": "Despertar - Formação e Psicologia, Unipessoal, Lda",
+        "object": "Aquisição de serviços de limpezas, pelo periodo de trinta e seis meses"
       },
       {
         "id": 3063760,
@@ -246,7 +267,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 8199.36,
         "otherPartyNif": "503244295",
-        "otherPartyName": "Despertar - Formação e Psicologia, Unipessoal, L.da",
+        "otherPartyName": "Despertar - Formação e Psicologia, Unipessoal, Lda",
         "object": "Fornecimento de Serviços de Limpeza"
       },
       {
@@ -255,7 +276,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 4077.9,
         "otherPartyNif": "503244295",
-        "otherPartyName": "Despertar - Formação e Psicologia, Unipessoal, L.da",
+        "otherPartyName": "Despertar - Formação e Psicologia, Unipessoal, Lda",
         "object": "Fornecimento de Serviços de Limpeza"
       },
       {
@@ -282,7 +303,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 2800,
         "otherPartyNif": "503244295",
-        "otherPartyName": "Despertar - Formação e Psicologia, Unipessoal, L.da",
+        "otherPartyName": "Despertar - Formação e Psicologia, Unipessoal, Lda",
         "object": "Fornecimento de instalações, equipamento e material de cozinha"
       },
       {
@@ -314,6 +335,15 @@
       }
     ],
     "buyerTop": [
+      {
+        "id": 15799847,
+        "date": "2026-06-22",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 12145,
+        "otherPartyNif": "510294987",
+        "otherPartyName": "LinhArrojada",
+        "object": "Empreitada de conservação e manutenção exterior do edifício, compreendendo trabalhos de montagem de andaimes, lavagem e impermeabilização da"
+      },
       {
         "id": 7667982,
         "procedureType": "Ajuste direto simplificado",
@@ -641,6 +671,15 @@
     ],
     "competitorTop": [
       {
+        "id": 15476713,
+        "date": "2026-06-05",
+        "procedureType": "Consulta Prévia",
+        "valueEUR": 26000,
+        "otherPartyNif": "505552060",
+        "otherPartyName": "APF VianaFestas - Associação Promotora das Festas da Cidade de Viana do Castelo",
+        "object": "Serviços de Limpeza"
+      },
+      {
         "id": 7418299,
         "date": "2021-01-04",
         "procedureType": "Consulta Prévia",
@@ -667,7 +706,7 @@
       "meanDiscountPct": null
     },
     "distinctBuyers": 3,
-    "distinctSuppliers": 9,
+    "distinctSuppliers": 10,
     "topBuyers": [
       {
         "nif": "506037258",
@@ -677,9 +716,9 @@
       },
       {
         "nif": "503244295",
-        "name": "Despertar - Formação e Psicologia, Unipessoal, L.da",
-        "count": 3,
-        "valueEUR": 15077.26
+        "name": "Despertar - Formação e Psicologia, Unipessoal, Lda",
+        "count": 4,
+        "valueEUR": 27572.86
       },
       {
         "nif": "504646885",
@@ -689,6 +728,12 @@
       }
     ],
     "topSuppliers": [
+      {
+        "nif": "510294987",
+        "name": "LinhArrojada",
+        "count": 1,
+        "valueEUR": 12145
+      },
       {
         "nif": "507501888",
         "name": "Abreu E Pedra - Higiene E Bem Estar, Lda",

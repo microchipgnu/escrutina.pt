@@ -1,23 +1,46 @@
 {
   "schemaVersion": 1,
   "nif": "504152980",
-  "canonicalName": "Instituto Politécnico de Castelo Branco",
+  "canonicalName": "Universidade Politécnica de Castelo Branco",
   "declaredNames": [
     "ESALD - IPCB",
     "Instituto Politécnico de Castelo Branco"
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 901,
-    "supplierCount": 47,
-    "supplierTotalEUR": 775772.06,
-    "buyerCount": 854,
-    "buyerTotalEUR": 37394389.46
+    "totalContracts": 932,
+    "supplierCount": 48,
+    "supplierTotalEUR": 806372.06,
+    "buyerCount": 884,
+    "buyerTotalEUR": 38166466.52
   },
   "politicians": [
+    {
+      "holderId": 1341,
+      "name": "Luís Filipe Reis dos Santos",
+      "tier": "C",
+      "kinds": [
+        "activity"
+      ],
+      "roles": [
+        "Professor"
+      ],
+      "ongoing": false,
+      "exposure": {
+        "contractCount": 41,
+        "totalValueEUR": 677428.31,
+        "ajusteDiretoCount": 31,
+        "ajusteDiretoValueEUR": 269575.86,
+        "distinctBuyers": 21,
+        "firstYear": 2014,
+        "lastYear": 2026,
+        "duringLinkCount": 0,
+        "duringLinkValueEUR": 0
+      }
+    },
     {
       "holderId": 5464,
       "name": "Luís Manuel do Carmo Farinha",
@@ -110,6 +133,52 @@
         "duringLinkCount": 2,
         "duringLinkValueEUR": 34742.5
       }
+    },
+    {
+      "holderId": 12413,
+      "name": "Francisco Manuel Peraboa Mendes",
+      "tier": "C",
+      "kinds": [
+        "activity"
+      ],
+      "roles": [
+        "Assistente Convidado"
+      ],
+      "ongoing": false,
+      "exposure": {
+        "contractCount": 41,
+        "totalValueEUR": 677428.31,
+        "ajusteDiretoCount": 31,
+        "ajusteDiretoValueEUR": 269575.86,
+        "distinctBuyers": 21,
+        "firstYear": 2014,
+        "lastYear": 2026,
+        "duringLinkCount": 12,
+        "duringLinkValueEUR": 344406.56
+      }
+    },
+    {
+      "holderId": 12491,
+      "name": "Daniela Dias José",
+      "tier": "C",
+      "kinds": [
+        "activity"
+      ],
+      "roles": [
+        "Assistente Convidada"
+      ],
+      "ongoing": false,
+      "exposure": {
+        "contractCount": 41,
+        "totalValueEUR": 677428.31,
+        "ajusteDiretoCount": 31,
+        "ajusteDiretoValueEUR": 269575.86,
+        "distinctBuyers": 21,
+        "firstYear": 2014,
+        "lastYear": 2026,
+        "duringLinkCount": 8,
+        "duringLinkValueEUR": 275446.56
+      }
     }
   ],
   "activity": {
@@ -121,8 +190,8 @@
           "valueEUR": 0
         },
         "buyer": {
-          "count": 31,
-          "valueEUR": 3655936.23
+          "count": 30,
+          "valueEUR": 3596236.23
         },
         "competitorCount": 0
       },
@@ -193,8 +262,8 @@
           "valueEUR": 15850
         },
         "buyer": {
-          "count": 51,
-          "valueEUR": 1077828.75
+          "count": 54,
+          "valueEUR": 1181590.67
         },
         "competitorCount": 0
       },
@@ -289,8 +358,8 @@
           "valueEUR": 37104.06
         },
         "buyer": {
-          "count": 36,
-          "valueEUR": 1508512.65
+          "count": 54,
+          "valueEUR": 1825588.38
         },
         "competitorCount": 0
       }
@@ -353,7 +422,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 35552.4,
         "otherPartyNif": "501121030",
-        "otherPartyName": "Municipio de Idanha-a-Nova",
+        "otherPartyName": "Município de Idanha-a-Nova",
         "object": "AQUISIÇÃO DE SERVIÇOS PARA A ELABORAÇÃO DE UM PLANO GERONTOLÓGICO DO CONCELHO"
       },
       {
@@ -498,7 +567,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 10207.58,
         "otherPartyNif": "501143530",
-        "otherPartyName": "Câmara Municipal de Castelo Branco",
+        "otherPartyName": "Município de Castelo Branco",
         "object": "Pretende-se a revisão da Carta Educativa"
       },
       {
@@ -534,7 +603,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 6135.95,
         "otherPartyNif": "503310557",
-        "otherPartyName": "Beira Serra - Associação Promotora do Desenvolvimento Rural Integrado",
+        "otherPartyName": "Beira Serra-Associação Promotora do Desenvolvimento Rural Integrado",
         "object": "Aquisição de serviços de consultoria científica."
       },
       {
@@ -543,7 +612,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 5450,
         "otherPartyNif": "600084906",
-        "otherPartyName": "Direção -Geral de Estatisticas da Educação e Ciência",
+        "otherPartyName": "Direção-Geral de Estatísticas da Educação e Ciência",
         "object": "Aquisição de Serviços de Consultoria Especializada para a área da carreira docente em Portugal"
       },
       {
@@ -588,7 +657,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 3243.9,
         "otherPartyNif": "513419306",
-        "otherPartyName": "Centro Nacional de Competências dos Frutos Secos - Associação CNCFS",
+        "otherPartyName": "CNCFS - Centro Nacional Competencias Frutos Secos",
         "object": "Contrato de prestação de serviços para elaboração de um estudo sobre o estado da\nprodução de noz."
       },
       {
@@ -597,7 +666,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 1943.09,
         "otherPartyNif": "513419306",
-        "otherPartyName": "Centro Nacional de Competências dos Frutos Secos - Associação CNCFS",
+        "otherPartyName": "CNCFS - Centro Nacional Competencias Frutos Secos",
         "object": "Contrato de prestação de serviços para elaboração de um estudo sobre o estado da transformação de noz."
       },
       {
@@ -616,7 +685,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 1292.68,
         "otherPartyNif": "513419306",
-        "otherPartyName": "Centro Nacional de Competências dos Frutos Secos - Associação CNCFS",
+        "otherPartyName": "CNCFS - Centro Nacional Competencias Frutos Secos",
         "object": "Contrato de prestação de serviços para elaboração de um estudo sobre o estado da comercialização de noz."
       },
       {
@@ -634,7 +703,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 200,
         "otherPartyNif": "502784083",
-        "otherPartyName": "Faculdade de Arquitetura da Universidade de Lisboa",
+        "otherPartyName": "Faculdade de Arquitetura",
         "object": "Taxa de Inscrição no âmbito “Regional Helix 2016: International Conference on Triple Helix Dynamics \" que se irá realizar entre os dias 29,3"
       },
       {
@@ -643,7 +712,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 200,
         "otherPartyNif": "502784083",
-        "otherPartyName": "Faculdade de Arquitetura da Universidade de Lisboa",
+        "otherPartyName": "Faculdade de Arquitetura",
         "object": "Taxa de Inscrição no âmbito “Regional Helix 2016: International Conference on Triple Helix Dynamics \" que se realiza entre os dias 29 de jun"
       },
       {
@@ -652,7 +721,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 200,
         "otherPartyNif": "502784083",
-        "otherPartyName": "Faculdade de Arquitetura da Universidade de Lisboa",
+        "otherPartyName": "Faculdade de Arquitetura",
         "object": "Taxa de Inscrição no âmbito “Regional Helix 2016: International Conference on Triple Helix Dynamics \" que se realiza entre os dias 29 e 30 d"
       },
       {
@@ -661,7 +730,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 200,
         "otherPartyNif": "502784083",
-        "otherPartyName": "Faculdade de Arquitetura da Universidade de Lisboa",
+        "otherPartyName": "Faculdade de Arquitetura",
         "object": "Taxa de Inscrição no âmbito “Regional Helix 2016: International Conference on Triple Helix Dynamics \" que se irá realizar entre os dias 30 d"
       },
       {
@@ -670,7 +739,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 70,
         "otherPartyNif": "502784083",
-        "otherPartyName": "Faculdade de Arquitetura da Universidade de Lisboa",
+        "otherPartyName": "Faculdade de Arquitetura",
         "object": "Taxa de inscrição no âmbito do paper intitulado \"Color Translation Comunicação dos dados de cor entre designers e produtores\" na Conferência"
       },
       {
@@ -679,7 +748,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 60,
         "otherPartyNif": "502784083",
-        "otherPartyName": "Faculdade de Arquitetura da Universidade de Lisboa",
+        "otherPartyName": "Faculdade de Arquitetura",
         "object": "Taxa de inscrição da Conferência  \"5ª EIMAD – Encontro de Investigação em Músicas Artes e Design \" no âmbito do artigo \"Daciano da Costa e a"
       }
     ],
@@ -911,6 +980,8 @@
         "procedureType": "Concurso público",
         "valueEUR": 155890,
         "discountPct": 0.083,
+        "otherPartyNif": "980420636",
+        "otherPartyName": "ZURICH INSURANCE PLC - SUCURSAL EM PORTUGAL",
         "object": "IPCB-2023CP011 Prestação de serviços de seguros 2024/2026"
       },
       {
@@ -1147,7 +1218,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 106358.62,
         "otherPartyNif": "501560360",
-        "otherPartyName": "Barata &amp",
+        "otherPartyName": "Barata & Marcelino - Engenharia Energética, SA",
         "object": "IPCB 2026CPR09 Reparação de UPAC danificadas com a Tempestade Kristin"
       },
       {
@@ -1178,7 +1249,7 @@
         "valueEUR": 47700,
         "valueAmendedEUR": 59625,
         "otherPartyNif": "503169030",
-        "otherPartyName": "ANIMAR  Associação Portuguesa para o Desenvolvimento Local",
+        "otherPartyName": "ANIMAR - Associação Portuguesa para o Desenvolvimento Local",
         "object": "A prestação de serviços contempla:\na) a realização de ações de consultoria à Animar e às suas organizações associadas em áreas/temas já iden"
       },
       {
@@ -1196,8 +1267,8 @@
       "valueEUR": 0
     },
     "buyerNotShown": {
-      "count": 697,
-      "valueEUR": 12488144.12
+      "count": 717,
+      "valueEUR": 12849281.77
     },
     "amendments": {
       "amendedContractCount": 3,
@@ -1208,7 +1279,7 @@
       "meanDiscountPct": null
     },
     "distinctBuyers": 21,
-    "distinctSuppliers": 333,
+    "distinctSuppliers": 337,
     "topBuyers": [
       {
         "nif": "600017613",
@@ -1315,6 +1386,12 @@
         "valueEUR": 483588.94
       },
       {
+        "nif": "980420636",
+        "name": "Zurich Insurance plc - Sucursal em Portugal",
+        "count": 3,
+        "valueEUR": 439390
+      },
+      {
         "nif": "980393388",
         "name": "Gás Natural Comercializadora, S.A - Sucursal em Portugal",
         "count": 2,
@@ -1325,12 +1402,6 @@
         "name": "Warpcom Services, S.A.",
         "count": 5,
         "valueEUR": 392283.33
-      },
-      {
-        "nif": "502833963",
-        "name": "Barata & Irmãos, Sociedade Agro-Pecuária, Lda.",
-        "count": 7,
-        "valueEUR": 365490.2
       }
     ]
   }

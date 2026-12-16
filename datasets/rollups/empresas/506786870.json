@@ -7,14 +7,14 @@
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 3,
+    "totalContracts": 4,
     "supplierCount": 0,
     "supplierTotalEUR": 0,
-    "buyerCount": 3,
-    "buyerTotalEUR": 105885.04
+    "buyerCount": 4,
+    "buyerTotalEUR": 241023
   },
   "politicians": [
     {
@@ -44,11 +44,32 @@
           "valueEUR": 30250
         },
         "competitorCount": 0
+      },
+      {
+        "year": 2026,
+        "supplier": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "buyer": {
+          "count": 1,
+          "valueEUR": 135137.96
+        },
+        "competitorCount": 0
       }
     ],
     "byProcedureType": {},
     "supplierTop": [],
     "buyerTop": [
+      {
+        "id": 15425749,
+        "date": "2026-04-20",
+        "procedureType": "Consulta Prévia Simplificada",
+        "valueEUR": 135137.96,
+        "otherPartyNif": "505650363",
+        "otherPartyName": "Joaquim Rocha e Filhos , lda",
+        "object": "Condomínio de Aldeia n.º 10  Execução da candidatura (em Codeçais, Gavião, Portela de Cá, Portela de Lá)"
+      },
       {
         "id": 583682,
         "date": "2012-10-11",
@@ -77,9 +98,15 @@
       "meanDiscountPct": null
     },
     "distinctBuyers": 0,
-    "distinctSuppliers": 1,
+    "distinctSuppliers": 2,
     "topBuyers": [],
     "topSuppliers": [
+      {
+        "nif": "505650363",
+        "name": "Joaquim Rocha e Filhos , lda",
+        "count": 1,
+        "valueEUR": 135137.96
+      },
       {
         "nif": "509592570",
         "name": "Ferreira Cunha & Rodrigues,Ldª",

@@ -7,14 +7,14 @@
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 19,
+    "totalContracts": 20,
     "supplierCount": 0,
     "supplierTotalEUR": 0,
-    "buyerCount": 19,
-    "buyerTotalEUR": 575857.34
+    "buyerCount": 20,
+    "buyerTotalEUR": 607557.34
   },
   "politicians": [
     {
@@ -164,6 +164,18 @@
           "valueEUR": 48320.58
         },
         "competitorCount": 0
+      },
+      {
+        "year": 2026,
+        "supplier": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "buyer": {
+          "count": 1,
+          "valueEUR": 31700
+        },
+        "competitorCount": 0
       }
     ],
     "byProcedureType": {},
@@ -210,6 +222,7 @@
         "date": "2025-08-25",
         "procedureType": "Consulta Prévia",
         "valueEUR": 41732.5,
+        "valueAmendedEUR": 58821.65,
         "otherPartyNif": "513025685",
         "otherPartyName": "Nbastos, Lda.",
         "object": "Preparação de terreno para execução de sapatas e muros de suporte em betão armado"
@@ -229,6 +242,15 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 35410.8,
         "object": "Aquisição de trator para limpeza de ruas"
+      },
+      {
+        "id": 16031843,
+        "date": "2026-07-27",
+        "procedureType": "Consulta Prévia",
+        "valueEUR": 31700,
+        "otherPartyNif": "513025685",
+        "otherPartyName": "Nbastos, Lda.",
+        "object": "Incêndios 2024_Substituição de tubagem de abastecimento de água e quadro elétrico"
       },
       {
         "id": 7633169,
@@ -361,8 +383,8 @@
       {
         "nif": "513025685",
         "name": "Nbastos, Lda.",
-        "count": 6,
-        "valueEUR": 154160.83
+        "count": 7,
+        "valueEUR": 185860.83
       },
       {
         "nif": "502288663",

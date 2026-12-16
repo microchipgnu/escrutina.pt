@@ -4,16 +4,17 @@
   "canonicalName": "Companhia das Lezírias, S.A.",
   "declaredNames": [
     "Companhia Das Lezírias",
-    "Companhia das Lezírias"
+    "Companhia das Lezírias",
+    "Companhia das Lezírias, S.A."
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 21,
-    "supplierCount": 15,
-    "supplierTotalEUR": 348187.19,
+    "totalContracts": 22,
+    "supplierCount": 16,
+    "supplierTotalEUR": 353808.33,
     "buyerCount": 6,
     "buyerTotalEUR": 271146.78
   },
@@ -30,15 +31,15 @@
       ],
       "ongoing": true,
       "exposure": {
-        "contractCount": 15,
-        "totalValueEUR": 348187.19,
-        "ajusteDiretoCount": 8,
-        "ajusteDiretoValueEUR": 103270.54,
-        "distinctBuyers": 6,
+        "contractCount": 16,
+        "totalValueEUR": 353808.33,
+        "ajusteDiretoCount": 9,
+        "ajusteDiretoValueEUR": 108891.68,
+        "distinctBuyers": 7,
         "firstYear": 2012,
-        "lastYear": 2025,
-        "duringLinkCount": 0,
-        "duringLinkValueEUR": 0
+        "lastYear": 2026,
+        "duringLinkCount": 1,
+        "duringLinkValueEUR": 5621.14
       }
     },
     {
@@ -53,15 +54,38 @@
       ],
       "ongoing": false,
       "exposure": {
-        "contractCount": 15,
-        "totalValueEUR": 348187.19,
-        "ajusteDiretoCount": 8,
-        "ajusteDiretoValueEUR": 103270.54,
-        "distinctBuyers": 6,
+        "contractCount": 16,
+        "totalValueEUR": 353808.33,
+        "ajusteDiretoCount": 9,
+        "ajusteDiretoValueEUR": 108891.68,
+        "distinctBuyers": 7,
         "firstYear": 2012,
-        "lastYear": 2025,
+        "lastYear": 2026,
         "duringLinkCount": 2,
         "duringLinkValueEUR": 24000
+      }
+    },
+    {
+      "holderId": 12537,
+      "name": "Tiago Manuel Rodrigues Estevinho",
+      "tier": "B",
+      "kinds": [
+        "activity"
+      ],
+      "roles": [
+        "Vogal Conselho Fiscal"
+      ],
+      "ongoing": true,
+      "exposure": {
+        "contractCount": 16,
+        "totalValueEUR": 353808.33,
+        "ajusteDiretoCount": 9,
+        "ajusteDiretoValueEUR": 108891.68,
+        "distinctBuyers": 7,
+        "firstYear": 2012,
+        "lastYear": 2026,
+        "duringLinkCount": 4,
+        "duringLinkValueEUR": 35621.14
       }
     }
   ],
@@ -210,6 +234,18 @@
           "valueEUR": 0
         },
         "competitorCount": 0
+      },
+      {
+        "year": 2026,
+        "supplier": {
+          "count": 1,
+          "valueEUR": 5621.14
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
       }
     ],
     "byProcedureType": {
@@ -218,8 +254,8 @@
         "valueEUR": 199916.65
       },
       "Ajuste Direto Regime Geral": {
-        "count": 8,
-        "valueEUR": 103270.54
+        "count": 9,
+        "valueEUR": 108891.68
       },
       "Consulta Prévia": {
         "count": 1,
@@ -243,7 +279,7 @@
         "procedureType": "Consulta Prévia",
         "valueEUR": 45000,
         "otherPartyNif": "508136644",
-        "otherPartyName": "Instituto de Financiamento da Agricultura e Pescas - IFAP, I. P.",
+        "otherPartyName": "Instituto de Financiamento da Agricultura e Pescas, IP",
         "object": "formação TEAM BUILDING"
       },
       {
@@ -300,7 +336,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 12000,
         "otherPartyNif": "510345271",
-        "otherPartyName": "Instituto Nacional de Investigação Agrária e Veterinária, I. P.",
+        "otherPartyName": "Instituto Nacional de Investigação Agrária e Veterinária, IP",
         "object": "Fornecimento de energia elétrica para o Laboratório de Alter do Chão cedida pela Companhia das Lezírias"
       },
       {
@@ -309,7 +345,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 10829.27,
         "otherPartyNif": "510345271",
-        "otherPartyName": "Instituto Nacional de Investigação Agrária e Veterinária, I. P.",
+        "otherPartyName": "Instituto Nacional de Investigação Agrária e Veterinária, IP",
         "object": "Fornecimento de Energia Electrica"
       },
       {
@@ -318,7 +354,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 10829.27,
         "otherPartyNif": "510345271",
-        "otherPartyName": "Instituto Nacional de Investigação Agrária e Veterinária, I. P.",
+        "otherPartyName": "Instituto Nacional de Investigação Agrária e Veterinária, IP",
         "object": "Fornecimento de energia elétrica Laboratório ALTER - anual"
       },
       {
@@ -327,7 +363,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 9000,
         "otherPartyNif": "510345271",
-        "otherPartyName": "Instituto Nacional de Investigação Agrária e Veterinária, I. P.",
+        "otherPartyName": "Instituto Nacional de Investigação Agrária e Veterinária, IP",
         "object": "Pagamento da cedência de energia para o Laboratório de Alter do Chão"
       },
       {
@@ -350,6 +386,15 @@
         "object": "CONCURSO PÚBLICO N.º 11/USHE/2025 - AQUISIÇÃO DE NOVE (9) SOLÍPEDES DE FILEIRA PARA A UNIDADE DE SEGURANÇA E HONRAS DE ESTADO NO ANO DE 2025"
       },
       {
+        "id": 15701561,
+        "date": "2026-09-24",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 5621.14,
+        "otherPartyNif": "503935107",
+        "otherPartyName": "LUSA - Agência de Notícias de Portugal S.A.",
+        "object": "Fornecimento de serviços destinados à realização do encontro de quadros da Lusa, no dia 26 setembro de 2026"
+      },
+      {
         "id": 728765,
         "date": "2012-12-14",
         "procedureType": "Concurso público",
@@ -365,7 +410,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 762,
         "otherPartyNif": "501442600",
-        "otherPartyName": "Instituto do Emprego e da Formação Profissional, I. P.",
+        "otherPartyName": "Centro de Formação e Reabilitação Profissional de Alcoitão",
         "object": "ESPAÇO - NOÇÕES BÁSICAS 09- 62110ZZ"
       }
     ],
@@ -434,7 +479,7 @@
         5
       ]
     },
-    "distinctBuyers": 6,
+    "distinctBuyers": 7,
     "distinctSuppliers": 1,
     "topBuyers": [
       {
@@ -445,13 +490,13 @@
       },
       {
         "nif": "508136644",
-        "name": "Instituto de Financiamento da Agricultura e Pescas - IFAP, I. P.",
+        "name": "Instituto de Financiamento da Agricultura e Pescas, IP",
         "count": 1,
         "valueEUR": 45000
       },
       {
         "nif": "510345271",
-        "name": "Instituto Nacional de Investigação Agrária e Veterinária, I. P.",
+        "name": "Instituto Nacional de Investigação Agrária e Veterinária, IP",
         "count": 4,
         "valueEUR": 42658.54
       },
@@ -468,8 +513,14 @@
         "valueEUR": 6000
       },
       {
+        "nif": "503935107",
+        "name": "LUSA - Agência de Notícias de Portugal S.A.",
+        "count": 1,
+        "valueEUR": 5621.14
+      },
+      {
         "nif": "501442600",
-        "name": "Instituto do Emprego e da Formação Profissional, I. P.",
+        "name": "Centro de Formação e Reabilitação Profissional de Alcoitão",
         "count": 1,
         "valueEUR": 762
       }

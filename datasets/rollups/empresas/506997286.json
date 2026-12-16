@@ -7,12 +7,12 @@
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 1,
-    "supplierCount": 1,
-    "supplierTotalEUR": 1230,
+    "totalContracts": 2,
+    "supplierCount": 2,
+    "supplierTotalEUR": 1284,
     "buyerCount": 0,
     "buyerTotalEUR": 0
   },
@@ -29,11 +29,11 @@
       ],
       "ongoing": false,
       "exposure": {
-        "contractCount": 1,
-        "totalValueEUR": 1230,
+        "contractCount": 2,
+        "totalValueEUR": 1284,
         "ajusteDiretoCount": 1,
         "ajusteDiretoValueEUR": 1230,
-        "distinctBuyers": 1,
+        "distinctBuyers": 2,
         "firstYear": 2015,
         "lastYear": 2015,
         "duringLinkCount": 0,
@@ -54,12 +54,28 @@
           "valueEUR": 0
         },
         "competitorCount": 0
+      },
+      {
+        "year": 2026,
+        "supplier": {
+          "count": 1,
+          "valueEUR": 54
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
       }
     ],
     "byProcedureType": {
       "Ajuste Direto Regime Geral": {
         "count": 1,
         "valueEUR": 1230
+      },
+      "Ajuste direto simplificado ao abrigo da Lei n.º 30/2021, de 21.05": {
+        "count": 1,
+        "valueEUR": 54
       }
     },
     "supplierTop": [
@@ -69,8 +85,16 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 1230,
         "otherPartyNif": "501390642",
-        "otherPartyName": "Casa Pia de Lisboa, I. P.",
+        "otherPartyName": "Casa Pia de Lisboa, IP",
         "object": "5001/15/0000755 Aluguer de Auditório"
+      },
+      {
+        "id": 15767024,
+        "procedureType": "Ajuste direto simplificado ao abrigo da Lei n.º 30/2021, de 21.05",
+        "valueEUR": 54,
+        "otherPartyNif": "600072231",
+        "otherPartyName": "Agrupamento de Escolas n.º 1 de Abrantes",
+        "object": "Entradas maat"
       }
     ],
     "buyerTop": [],
@@ -91,14 +115,20 @@
       "withAnuncioCount": 0,
       "meanDiscountPct": null
     },
-    "distinctBuyers": 1,
+    "distinctBuyers": 2,
     "distinctSuppliers": 0,
     "topBuyers": [
       {
         "nif": "501390642",
-        "name": "Casa Pia de Lisboa, I. P.",
+        "name": "Casa Pia de Lisboa, IP",
         "count": 1,
         "valueEUR": 1230
+      },
+      {
+        "nif": "600072231",
+        "name": "Agrupamento de Escolas n.º 1 de Abrantes",
+        "count": 1,
+        "valueEUR": 54
       }
     ],
     "topSuppliers": []

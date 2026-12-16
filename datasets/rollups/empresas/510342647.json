@@ -5,19 +5,20 @@
   "declaredNames": [
     "ICNF",
     "ICNF, I.P.",
+    "Instituto de Conservação da Natureza e das Florestas",
     "Observatório Nacional da Desertificaçao (ICNF)",
     "Observatório Nacional da Desertificação  (ICNF)"
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 1539,
-    "supplierCount": 0,
-    "supplierTotalEUR": 0,
-    "buyerCount": 1539,
-    "buyerTotalEUR": 289290450.09
+    "totalContracts": 1628,
+    "supplierCount": 1,
+    "supplierTotalEUR": 1494818.08,
+    "buyerCount": 1627,
+    "buyerTotalEUR": 300157482.93
   },
   "politicians": [
     {
@@ -32,7 +33,17 @@
         "Membro indicado pela ANMP"
       ],
       "ongoing": false,
-      "exposure": null
+      "exposure": {
+        "contractCount": 1,
+        "totalValueEUR": 1494818.08,
+        "ajusteDiretoCount": 0,
+        "ajusteDiretoValueEUR": 0,
+        "distinctBuyers": 1,
+        "firstYear": 2025,
+        "lastYear": 2025,
+        "duringLinkCount": 0,
+        "duringLinkValueEUR": 0
+      }
     },
     {
       "holderId": 5565,
@@ -45,7 +56,17 @@
         "Consultora de Comunicação"
       ],
       "ongoing": false,
-      "exposure": null
+      "exposure": {
+        "contractCount": 1,
+        "totalValueEUR": 1494818.08,
+        "ajusteDiretoCount": 0,
+        "ajusteDiretoValueEUR": 0,
+        "distinctBuyers": 1,
+        "firstYear": 2025,
+        "lastYear": 2025,
+        "duringLinkCount": 0,
+        "duringLinkValueEUR": 0
+      }
     },
     {
       "holderId": 6407,
@@ -58,7 +79,40 @@
         "Diretor Regional da Conservação e Florestas do Algarve"
       ],
       "ongoing": true,
-      "exposure": null
+      "exposure": {
+        "contractCount": 1,
+        "totalValueEUR": 1494818.08,
+        "ajusteDiretoCount": 0,
+        "ajusteDiretoValueEUR": 0,
+        "distinctBuyers": 1,
+        "firstYear": 2025,
+        "lastYear": 2025,
+        "duringLinkCount": 1,
+        "duringLinkValueEUR": 1494818.08
+      }
+    },
+    {
+      "holderId": 7286,
+      "name": "Alexandra Cerveira Pinto Sousa Lima",
+      "tier": "C",
+      "kinds": [
+        "activity"
+      ],
+      "roles": [
+        "Técnico Superior"
+      ],
+      "ongoing": true,
+      "exposure": {
+        "contractCount": 1,
+        "totalValueEUR": 1494818.08,
+        "ajusteDiretoCount": 0,
+        "ajusteDiretoValueEUR": 0,
+        "distinctBuyers": 1,
+        "firstYear": 2025,
+        "lastYear": 2025,
+        "duringLinkCount": 0,
+        "duringLinkValueEUR": 0
+      }
     }
   ],
   "activity": {
@@ -94,8 +148,8 @@
           "valueEUR": 0
         },
         "buyer": {
-          "count": 91,
-          "valueEUR": 5121889
+          "count": 90,
+          "valueEUR": 5103460.96
         },
         "competitorCount": 0
       },
@@ -202,8 +256,8 @@
           "valueEUR": 0
         },
         "buyer": {
-          "count": 165,
-          "valueEUR": 24309277.45
+          "count": 161,
+          "valueEUR": 23668757.16
         },
         "competitorCount": 0
       },
@@ -222,8 +276,8 @@
       {
         "year": 2025,
         "supplier": {
-          "count": 0,
-          "valueEUR": 0
+          "count": 1,
+          "valueEUR": 1494818.08
         },
         "buyer": {
           "count": 143,
@@ -238,20 +292,37 @@
           "valueEUR": 0
         },
         "buyer": {
-          "count": 88,
-          "valueEUR": 32594918.79
+          "count": 146,
+          "valueEUR": 40373859.94
         },
         "competitorCount": 0
       }
     ],
-    "byProcedureType": {},
-    "supplierTop": [],
+    "byProcedureType": {
+      "Contratação excluída II": {
+        "count": 1,
+        "valueEUR": 1494818.08
+      }
+    },
+    "supplierTop": [
+      {
+        "id": 15430350,
+        "date": "2025-12-21",
+        "procedureType": "Contratação excluída II",
+        "valueEUR": 1494818.08,
+        "valueAmendedEUR": 1494818.08,
+        "otherPartyNif": "508184509",
+        "otherPartyName": "ARTE - Agência para a Reforma Tecnológica do Estado",
+        "object": "tem por objeto o desenvolvimento de um gémeo digital da Floresta, FOREST DIGITAL TWIN, com capacidade para ser, em fase posterior, reutiliza"
+      }
+    ],
     "buyerTop": [
       {
         "id": 13730639,
         "date": "2026-02-26",
         "procedureType": "Concurso público",
         "valueEUR": 14101480,
+        "valueAmendedEUR": 14101480,
         "discountPct": 0.3745,
         "otherPartyNif": "518123383",
         "otherPartyName": "Potenzia Sateco - Esquipamentos Agrícolas e Industriais Lda.",
@@ -302,6 +373,7 @@
         "date": "2026-02-26",
         "procedureType": "Concurso público",
         "valueEUR": 4475250,
+        "valueAmendedEUR": 4475250,
         "discountPct": 0.8015,
         "otherPartyNif": "517148676",
         "otherPartyName": "Uniflora, Unipessoal, Lda.",
@@ -377,6 +449,7 @@
         "date": "2026-02-27",
         "procedureType": "Concurso público",
         "valueEUR": 3104596.55,
+        "valueAmendedEUR": 3104596.55,
         "discountPct": 0.2944,
         "otherPartyNif": "506897214",
         "otherPartyName": "Engibox-Engenharia Lda",
@@ -762,20 +835,27 @@
       "valueEUR": 0
     },
     "buyerNotShown": {
-      "count": 1498,
-      "valueEUR": 143320880.56
+      "count": 1551,
+      "valueEUR": 150440873.38
     },
     "amendments": {
-      "amendedContractCount": 0,
+      "amendedContractCount": 1,
       "amendmentDeltaEUR": 0
     },
     "discounts": {
       "withAnuncioCount": 0,
       "meanDiscountPct": null
     },
-    "distinctBuyers": 0,
-    "distinctSuppliers": 533,
-    "topBuyers": [],
+    "distinctBuyers": 1,
+    "distinctSuppliers": 546,
+    "topBuyers": [
+      {
+        "nif": "508184509",
+        "name": "ARTE - Agência para a Reforma Tecnológica do Estado",
+        "count": 1,
+        "valueEUR": 1494818.08
+      }
+    ],
     "topSuppliers": [
       {
         "nif": "500697370",
@@ -810,8 +890,8 @@
       {
         "nif": "500726531",
         "name": "CIMERTEX - Sociedade de Máquinas e Equipamentos S.A",
-        "count": 15,
-        "valueEUR": 11815778.89
+        "count": 16,
+        "valueEUR": 11934242.78
       },
       {
         "nif": "504075233",
@@ -832,10 +912,10 @@
         "valueEUR": 5818016.38
       },
       {
-        "nif": "510874924",
-        "name": "Greenclon, Lda",
-        "count": 2,
-        "valueEUR": 5048042
+        "nif": "500239037",
+        "name": "Toyota Caetano Portugal, S.A.",
+        "count": 9,
+        "valueEUR": 5048915
       }
     ]
   }

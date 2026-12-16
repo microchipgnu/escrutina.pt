@@ -34,15 +34,15 @@
       ],
       "tier": "B",
       "exposure": {
-        "contractCount": 15,
-        "totalValueEUR": 560988.71,
+        "contractCount": 17,
+        "totalValueEUR": 4078144.49,
         "ajusteDiretoCount": 12,
         "ajusteDiretoValueEUR": 134989.26,
-        "distinctBuyers": 2,
+        "distinctBuyers": 3,
         "firstYear": 2016,
         "lastYear": 2025,
-        "duringLinkCount": 2,
-        "duringLinkValueEUR": 416049.45,
+        "duringLinkCount": 4,
+        "duringLinkValueEUR": 3933205.23,
         "byYear": [
           [
             2016,
@@ -71,8 +71,8 @@
           ],
           [
             2025,
-            1,
-            225850
+            3,
+            3743005.78
           ]
         ]
       }
@@ -93,15 +93,15 @@
       ],
       "tier": "B",
       "exposure": {
-        "contractCount": 40,
-        "totalValueEUR": 508620,
-        "ajusteDiretoCount": 40,
-        "ajusteDiretoValueEUR": 508620,
-        "distinctBuyers": 17,
+        "contractCount": 43,
+        "totalValueEUR": 533460,
+        "ajusteDiretoCount": 42,
+        "ajusteDiretoValueEUR": 524460,
+        "distinctBuyers": 18,
         "firstYear": 2012,
         "lastYear": 2026,
-        "duringLinkCount": 29,
-        "duringLinkValueEUR": 350790,
+        "duringLinkCount": 32,
+        "duringLinkValueEUR": 375630,
         "byYear": [
           [
             2012,
@@ -150,8 +150,52 @@
           ],
           [
             2026,
-            6,
-            75000
+            9,
+            99840
+          ]
+        ]
+      }
+    },
+    {
+      "nif": "509890300",
+      "displayName": "Federação Bombeiros do Algarve",
+      "canonicalName": "Federação dos Bombeiros do Algarve",
+      "links": [
+        {
+          "kind": "activity",
+          "declarationId": 10771,
+          "ongoing": true,
+          "declaredRole": "Presidente AG",
+          "declaredStartDate": "2022-09-29T23:00:00Z",
+          "declarationYear": 2025
+        }
+      ],
+      "tier": "B",
+      "exposure": {
+        "contractCount": 3,
+        "totalValueEUR": 169433,
+        "ajusteDiretoCount": 0,
+        "ajusteDiretoValueEUR": 0,
+        "distinctBuyers": 1,
+        "firstYear": 2024,
+        "lastYear": 2026,
+        "duringLinkCount": 3,
+        "duringLinkValueEUR": 169433,
+        "byYear": [
+          [
+            2024,
+            1,
+            47874
+          ],
+          [
+            2025,
+            1,
+            55245
+          ],
+          [
+            2026,
+            1,
+            66314
           ]
         ]
       }
@@ -208,7 +252,7 @@
     {
       "nif": "502971096",
       "displayName": "Comunidade Intermunicipal do Algarve",
-      "canonicalName": "CI-AMAL - Comunidade Intermunicipal do Algarve",
+      "canonicalName": "CI-AMAL-Comunidade Intermunicipal do Algarve",
       "links": [
         {
           "kind": "activity",
@@ -221,20 +265,25 @@
       ],
       "tier": "B",
       "exposure": {
-        "contractCount": 1,
-        "totalValueEUR": 61308,
+        "contractCount": 2,
+        "totalValueEUR": 78137.28,
         "ajusteDiretoCount": 0,
         "ajusteDiretoValueEUR": 0,
         "distinctBuyers": 1,
         "firstYear": 2025,
-        "lastYear": 2025,
-        "duringLinkCount": 1,
-        "duringLinkValueEUR": 61308,
+        "lastYear": 2026,
+        "duringLinkCount": 2,
+        "duringLinkValueEUR": 78137.28,
         "byYear": [
           [
             2025,
             1,
             61308
+          ],
+          [
+            2026,
+            1,
+            16829.28
           ]
         ]
       }
@@ -242,7 +291,7 @@
     {
       "nif": "507236335",
       "displayName": "Taviraverde EM",
-      "canonicalName": "Taviraverde - Empresa Municipal de Ambiente, EM",
+      "canonicalName": "Taviraverde, Empresa Municipal de Ambiente, E.M.",
       "links": [
         {
           "kind": "activity",
@@ -321,28 +370,12 @@
           ]
         ]
       }
-    },
-    {
-      "nif": "509890300",
-      "displayName": "Federação Bombeiros do Algarve",
-      "links": [
-        {
-          "kind": "activity",
-          "declarationId": 10771,
-          "ongoing": true,
-          "declaredRole": "Presidente AG",
-          "declaredStartDate": "2022-09-29T23:00:00Z",
-          "declarationYear": 2025
-        }
-      ],
-      "tier": "B",
-      "exposure": null
     }
   ],
   "selfContracting": null,
   "totals": {
     "linkedCompanies": 7,
-    "companiesWithContracts": 6,
-    "totalExposureEUR": 1354604.88
+    "companiesWithContracts": 7,
+    "totalExposureEUR": 5082862.94
   }
 }

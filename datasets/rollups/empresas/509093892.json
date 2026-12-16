@@ -7,14 +7,14 @@
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 52,
-    "supplierCount": 28,
-    "supplierTotalEUR": 1090553.7,
-    "buyerCount": 24,
-    "buyerTotalEUR": 411135.1
+    "totalContracts": 67,
+    "supplierCount": 32,
+    "supplierTotalEUR": 1295130.52,
+    "buyerCount": 35,
+    "buyerTotalEUR": 703459.65
   },
   "politicians": [
     {
@@ -29,15 +29,15 @@
       ],
       "ongoing": true,
       "exposure": {
-        "contractCount": 27,
-        "totalValueEUR": 1077353.7,
-        "ajusteDiretoCount": 18,
-        "ajusteDiretoValueEUR": 560483.05,
-        "distinctBuyers": 16,
+        "contractCount": 31,
+        "totalValueEUR": 1281930.52,
+        "ajusteDiretoCount": 20,
+        "ajusteDiretoValueEUR": 583883.05,
+        "distinctBuyers": 17,
         "firstYear": 2012,
         "lastYear": 2026,
-        "duringLinkCount": 17,
-        "duringLinkValueEUR": 826538.17
+        "duringLinkCount": 21,
+        "duringLinkValueEUR": 1031114.99
       }
     }
   ],
@@ -182,40 +182,40 @@
           "valueEUR": 445045
         },
         "buyer": {
-          "count": 0,
-          "valueEUR": 0
+          "count": 3,
+          "valueEUR": 49863.1
         },
         "competitorCount": 0
       },
       {
         "year": 2026,
         "supplier": {
-          "count": 2,
-          "valueEUR": 104000
+          "count": 6,
+          "valueEUR": 308576.82
         },
         "buyer": {
-          "count": 0,
-          "valueEUR": 0
+          "count": 8,
+          "valueEUR": 242461.45
         },
         "competitorCount": 0
       }
     ],
     "byProcedureType": {
       "Ajuste Direto Regime Geral": {
-        "count": 18,
-        "valueEUR": 560483.05
+        "count": 20,
+        "valueEUR": 583883.05
       },
       "Contratação excluída II": {
         "count": 4,
         "valueEUR": 291395
       },
       "Consulta Prévia": {
-        "count": 3,
-        "valueEUR": 145916.25
+        "count": 4,
+        "valueEUR": 202443.07
       },
       "Concurso público": {
-        "count": 1,
-        "valueEUR": 69375
+        "count": 2,
+        "valueEUR": 194025
       },
       "Ajuste direto simplificado": {
         "count": 1,
@@ -229,7 +229,7 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 181395,
         "otherPartyNif": "501413197",
-        "otherPartyName": "Universidade do Porto",
+        "otherPartyName": "Universidade do Porto - Escola Superior de Enfermagem (ESEP)",
         "object": "Aquisição de Serviços de Medicina no Trabalho e Higiene e Segurança no Trabalho"
       },
       {
@@ -240,6 +240,16 @@
         "otherPartyNif": "501306099",
         "otherPartyName": "Município do Porto",
         "object": "Aquisição de serviços especializados de Promoção da Alimentação Saudável em Contexto Escolar."
+      },
+      {
+        "id": 16065441,
+        "date": "2026-11-23",
+        "procedureType": "Concurso público",
+        "valueEUR": 124650,
+        "discountPct": 0.0771,
+        "otherPartyNif": "501306099",
+        "otherPartyName": "Município do Porto",
+        "object": "Conceção e avaliação da implementação da Estratégia Municipal de Saúde."
       },
       {
         "id": 10407892,
@@ -279,6 +289,15 @@
         "object": "Estudo sobre Saúde Ocupacional dos Médicos Dentistas"
       },
       {
+        "id": 15730993,
+        "date": "2026-09-30",
+        "procedureType": "Consulta Prévia",
+        "valueEUR": 56526.82,
+        "otherPartyNif": "600037100",
+        "otherPartyName": "Direção-Geral da Saúde",
+        "object": "Análise de dados e realização de relatório epidemiológico do impacto da Lei do Tabaco"
+      },
+      {
         "id": 10305053,
         "date": "2023-09-20",
         "procedureType": "Consulta Prévia",
@@ -293,7 +312,7 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 40000,
         "otherPartyNif": "501427511",
-        "otherPartyName": "Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.",
+        "otherPartyName": "Instituto Nacional de Saúde Doutor Ricardo Jorge, I.P.",
         "object": "20250372 - Estudo da efetividade da vacina contra a COVID-19 e Gripe em Hospitais, VEBIS LOT 1 - Unidade Local de Saúde de São João, EPE (UL"
       },
       {
@@ -302,7 +321,7 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 40000,
         "otherPartyNif": "501427511",
-        "otherPartyName": "Instituto Nacional de Saúde Doutor Ricardo Jorge, IP",
+        "otherPartyName": "Instituto Nacional de Saúde Doutor Ricardo Jorge, I.P.",
         "object": "20260307 - Estudo da efetividade da vacina contra a COVID-19 e Gripe em Hospitais- VEBIS LOT 1"
       },
       {
@@ -321,7 +340,7 @@
         "procedureType": "Contratação excluída II",
         "valueEUR": 30000,
         "otherPartyNif": "501427511",
-        "otherPartyName": "Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.",
+        "otherPartyName": "Instituto Nacional de Saúde Doutor Ricardo Jorge, I.P.",
         "object": "20240415 - Estudo da efetividade da vacina contra a COVID-19 e Gripe em Hospitais, VEBIS LOT 1 - Instituto de Saúde Pública da Universidade "
       },
       {
@@ -366,7 +385,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 19747.08,
         "otherPartyNif": "600037100",
-        "otherPartyName": "DIREÇÃO GERAL DA SAUDE",
+        "otherPartyName": "Direção-Geral da Saúde",
         "object": "Aquisição de serviços para a realização de Estudo de Investigação referente à identificação de barreiras e de facilitadores da implementação"
       },
       {
@@ -377,6 +396,15 @@
         "otherPartyNif": "506149811",
         "otherPartyName": "Município de Montalegre",
         "object": "Aquisição de serviços para elaboração de estratégia Municipal de Saúde em Montalegre"
+      },
+      {
+        "id": 15443145,
+        "date": "2026-08-04",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 17500,
+        "otherPartyNif": "506647498",
+        "otherPartyName": "Município de Alfândega da Fé",
+        "object": "Elaboração da Estratégia Municipal de Saúde 2026-2030"
       },
       {
         "id": 10236296,
@@ -403,7 +431,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 14650,
         "otherPartyNif": "508878462",
-        "otherPartyName": "Unidade Local de Saúde de Entre o Douro e Vouga, E. P. E.",
+        "otherPartyName": "Unidade Local de Saúde de Entre O Douro e Vouga, E.P.E",
         "object": "ESTUDO DE AVALIAÇÃO DE IMPACTO DO PROJETO SAUDE E BEM ESTAR"
       },
       {
@@ -412,7 +440,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 11880,
         "otherPartyNif": "501427511",
-        "otherPartyName": "Instituto Nacional de Saúde Dr. Ricardo Jorge, I.P.",
+        "otherPartyName": "Instituto Nacional de Saúde Doutor Ricardo Jorge, I.P.",
         "object": "Esta contratação destina-se ao desempenho de serviços especializados nde organização gestão e manutenção de planos de calibração do material"
       },
       {
@@ -420,7 +448,7 @@
         "procedureType": "Ajuste direto simplificado",
         "valueEUR": 10184.4,
         "otherPartyNif": "503606251",
-        "otherPartyName": "Instituto Politécnico do Porto",
+        "otherPartyName": "Universidade Técnica do Porto",
         "object": "Aquisição de serviços de fornecimento e aplicação de 1.035 testes serológicos"
       },
       {
@@ -433,12 +461,21 @@
         "object": "Curso de Especialização em Saúde Pública para 1 colaboradora"
       },
       {
+        "id": 15563791,
+        "date": "2026-08-13",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 5900,
+        "otherPartyNif": "515545180",
+        "otherPartyName": "Unidade Local Saúde de Braga, E.P.E.",
+        "object": "Curso de Especialização em Saúde Pública para 1 colaborador"
+      },
+      {
         "id": 11012458,
         "date": "2024-10-10",
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 5600,
         "otherPartyNif": "508786193",
-        "otherPartyName": "Unidade Local de Saúde do Alto Minho, E. P. E.",
+        "otherPartyName": "Unidade Local de Saúde do Alto Minho, EPE (ULSAM)",
         "object": "Curso Especialização em Saúde Pública"
       },
       {
@@ -447,7 +484,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 5600,
         "otherPartyNif": "515545180",
-        "otherPartyName": "Unidade Local de Saúde de Braga, E. P. E.",
+        "otherPartyName": "Unidade Local Saúde de Braga, E.P.E.",
         "object": "Propina CESP/ISPUP 2024 – Dra. Joana Raquel da Silva Paraíso"
       },
       {
@@ -456,7 +493,7 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 2475,
         "otherPartyNif": "502312220",
-        "otherPartyName": "Instituto Nacional Engenharia Biomédica",
+        "otherPartyName": "INEB - Instituto Nacional de Engenharia Biomédica",
         "object": "AQUISIÇÃO DE SERVIÇOS DE SEGURANÇA, HIGIENE E SAÚDE NO TRABALHO"
       },
       {
@@ -465,11 +502,20 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 60,
         "otherPartyNif": "502312220",
-        "otherPartyName": "Instituto Nacional Engenharia Biomédica",
+        "otherPartyName": "INEB - Instituto Nacional de Engenharia Biomédica",
         "object": "Aquisição de serv.de segurança, higiene e saúde no trabalho e de realização de exames de diagnóstico no âmbito da saúde ocupacional"
       }
     ],
     "buyerTop": [
+      {
+        "id": 15965593,
+        "date": "2026-03-12",
+        "procedureType": "Contratação excluída II",
+        "valueEUR": 173490.99,
+        "otherPartyNif": "515915017",
+        "otherPartyName": "NS IT, LDA",
+        "object": "Aquisição de servidores e solução integrada de armazenamento de dados All-Flash"
+      },
       {
         "id": 800224,
         "date": "2013-06-25",
@@ -514,6 +560,15 @@
         "object": "Aquisição de equipamento de rede, no âmbito da medida de atualização da infraestrutura de rede informática e respetivas infraestruturas oper"
       },
       {
+        "id": 15962005,
+        "date": "2025-10-22",
+        "procedureType": "Contratação excluída II",
+        "valueEUR": 19948.5,
+        "otherPartyNif": "504320882",
+        "otherPartyName": "Maxiglobal - Equipamentos e Serviços de Informática, S.A.",
+        "object": "Fornecimento e instalação de rede passiva de comunicações"
+      },
+      {
         "id": 800240,
         "date": "2013-06-25",
         "procedureType": "Ajuste Direto Regime Geral",
@@ -528,6 +583,15 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 16791,
         "object": "Sistema computorizado de algometria de pressão (Cuff Pressure Algometry Research System)"
+      },
+      {
+        "id": 15961594,
+        "date": "2025-10-22",
+        "procedureType": "Contratação excluída II",
+        "valueEUR": 16564.6,
+        "otherPartyNif": "504320882",
+        "otherPartyName": "Maxiglobal - Equipamentos e Serviços de Informática, S.A.",
+        "object": "Fornecimento e instalação de rede passiva de comunicações e respetivas tomadas de energia."
       },
       {
         "id": 799880,
@@ -548,6 +612,15 @@
         "object": "Aquisição de equipamentos para avaliação de ruído e radiação óptica artificial no local de trabalho e de monitorização de radão da qualidade"
       },
       {
+        "id": 15952313,
+        "date": "2026-06-23",
+        "procedureType": "Contratação excluída II",
+        "valueEUR": 16433.2,
+        "otherPartyNif": "506028429",
+        "otherPartyName": "Palmtop - tecnologia informática, Lda",
+        "object": "Aquisição corrente de equipamentos informáticos e eletrónicos"
+      },
+      {
         "id": 3216668,
         "date": "2016-12-23",
         "procedureType": "Ajuste Direto Regime Geral",
@@ -557,6 +630,15 @@
         "object": "Aquisição de Licenciamento de software Microsoft ao abrigo do acordo de licenciamento \"Open Académico\""
       },
       {
+        "id": 15970139,
+        "date": "2025-08-18",
+        "procedureType": "Contratação excluída II",
+        "valueEUR": 13350,
+        "otherPartyNif": "507958861",
+        "otherPartyName": "Frilabo II, Lda.",
+        "object": "Aquisição de Arca ultracongeladora - Foi prevista em sede de candidatura a aquisição de novas arcas congeladoras para manutenção do Biobanco"
+      },
+      {
         "id": 1451768,
         "date": "2015-04-01",
         "procedureType": "Ajuste Direto Regime Geral",
@@ -564,6 +646,24 @@
         "otherPartyNif": "506310167",
         "otherPartyName": "Nova Era - Serviços de Limpeza, Lda.",
         "object": "Serviço de Limpeza e fornecimento de conumíveis"
+      },
+      {
+        "id": 15970087,
+        "date": "2026-06-26",
+        "procedureType": "Contratação excluída II",
+        "valueEUR": 11045.3,
+        "otherPartyNif": "515915017",
+        "otherPartyName": "NS IT, LDA",
+        "object": "Aquisição de firewall Palo Alto PA-440 Professional Bundle"
+      },
+      {
+        "id": 15949467,
+        "date": "2026-05-25",
+        "procedureType": "Contratação excluída II",
+        "valueEUR": 10820,
+        "otherPartyNif": "513196781",
+        "otherPartyName": "Bluestream, Lda",
+        "object": "Aquisição de arca congeladora"
       },
       {
         "id": 10448359,
@@ -584,6 +684,15 @@
         "object": "Equipamento e software de gestão financeira e  gestão documental"
       },
       {
+        "id": 15969408,
+        "date": "2026-06-09",
+        "procedureType": "Contratação excluída II",
+        "valueEUR": 9377.96,
+        "otherPartyNif": "515915017",
+        "otherPartyName": "NS IT, LDA",
+        "object": "Aquisição e instalação de equipamento UPS de 6kVA para a sala de Data Center"
+      },
+      {
         "id": 800188,
         "date": "2013-06-25",
         "procedureType": "Ajuste Direto Regime Geral",
@@ -591,6 +700,13 @@
         "otherPartyNif": "500948208",
         "otherPartyName": "ILC - Instrumentos de Laboratório e Científicos, Lda.",
         "object": "Equipamentos para digestão dos filtros para partículas metálicas"
+      },
+      {
+        "id": 15964199,
+        "date": "2026-05-05",
+        "procedureType": "Contratação excluída II",
+        "valueEUR": 8124,
+        "object": "Aquisição Mobiliário de escritório"
       },
       {
         "id": 1066029,
@@ -618,6 +734,24 @@
         "otherPartyNif": "502152192",
         "otherPartyName": "Eximo - Sociedade de Representações Industriais, Lda",
         "object": "Equipamento para avaliação de conforto e stress térmico"
+      },
+      {
+        "id": 15957244,
+        "date": "2026-03-24",
+        "procedureType": "Contratação excluída II",
+        "valueEUR": 6800,
+        "otherPartyNif": "503842770",
+        "otherPartyName": "VWR International - Material de Laboratório, Soc. Unipessoal, Lda",
+        "object": "Aquisição de câmara de segurança biológica classe II (BIO II ADVANCE 3 PLUS)"
+      },
+      {
+        "id": 15947891,
+        "date": "2026-05-04",
+        "procedureType": "Contratação excluída II",
+        "valueEUR": 6370,
+        "otherPartyNif": "517229439",
+        "otherPartyName": "Fábio André Basto Dos Santos - Climitaziação Unipessoal, Lda.",
+        "object": "Aquisição e instalação de equipamento de ar condicionado"
       },
       {
         "id": 1066030,
@@ -716,36 +850,42 @@
       "amendmentDeltaEUR": 0
     },
     "discounts": {
-      "withAnuncioCount": 1,
-      "meanDiscountPct": 0,
+      "withAnuncioCount": 2,
+      "meanDiscountPct": 0.0386,
       "histogram": [
         0,
         1,
         0,
-        0,
+        1,
         0,
         0,
         0
       ]
     },
-    "distinctBuyers": 16,
-    "distinctSuppliers": 18,
+    "distinctBuyers": 17,
+    "distinctSuppliers": 24,
     "topBuyers": [
       {
         "nif": "501306099",
         "name": "Município do Porto",
-        "count": 4,
-        "valueEUR": 295416.13
+        "count": 5,
+        "valueEUR": 420066.13
       },
       {
         "nif": "501413197",
-        "name": "Universidade do Porto",
+        "name": "Universidade do Porto - Escola Superior de Enfermagem (ESEP)",
         "count": 1,
         "valueEUR": 181395
       },
       {
+        "nif": "600037100",
+        "name": "Direção-Geral da Saúde",
+        "count": 3,
+        "valueEUR": 126190.15
+      },
+      {
         "nif": "501427511",
-        "name": "Instituto Nacional de Saúde Dr. Ricardo Jorge, I.P.",
+        "name": "Instituto Nacional de Saúde Doutor Ricardo Jorge, I.P.",
         "count": 4,
         "valueEUR": 121880
       },
@@ -760,12 +900,6 @@
         "name": "Município de Vila Nova de Gaia",
         "count": 1,
         "valueEUR": 104000
-      },
-      {
-        "nif": "600037100",
-        "name": "DIREÇÃO GERAL DA SAUDE",
-        "count": 2,
-        "valueEUR": 69663.33
       },
       {
         "nif": "502840579",
@@ -794,6 +928,12 @@
     ],
     "topSuppliers": [
       {
+        "nif": "515915017",
+        "name": "NS IT, LDA",
+        "count": 3,
+        "valueEUR": 193914.25
+      },
+      {
         "nif": "509799434",
         "name": "Bruker Portugal Unipessoal, Lda.",
         "count": 2,
@@ -804,6 +944,12 @@
         "name": "ITEN Solutions - Sistemas de Informática, S.A.",
         "count": 1,
         "valueEUR": 41680.47
+      },
+      {
+        "nif": "504320882",
+        "name": "Maxiglobal - Equipamentos e Serviços de Informática, S.A.",
+        "count": 2,
+        "valueEUR": 36513.1
       },
       {
         "nif": "514033045",
@@ -824,34 +970,22 @@
         "valueEUR": 28990.65
       },
       {
+        "nif": "513196781",
+        "name": "Bluestream,Lda",
+        "count": 2,
+        "valueEUR": 21063
+      },
+      {
         "nif": "507350871",
         "name": "Specanalítica - Equpamentos Científicos, Lda",
         "count": 1,
         "valueEUR": 18243.9
       },
       {
-        "nif": "980079659",
-        "name": "Informática El Corte Inglês, S.A.",
+        "nif": "506028429",
+        "name": "Palmtop - tecnologia informática, Lda",
         "count": 1,
-        "valueEUR": 13895.02
-      },
-      {
-        "nif": "506310167",
-        "name": "Nova Era - Serviços de Limpeza, Lda.",
-        "count": 1,
-        "valueEUR": 12710
-      },
-      {
-        "nif": "513196781",
-        "name": "Bluestream,Lda",
-        "count": 1,
-        "valueEUR": 10243
-      },
-      {
-        "nif": "507981472",
-        "name": "Datashow - Consultoria de Gestão, Unipessoal, Lda.",
-        "count": 1,
-        "valueEUR": 10035.28
+        "valueEUR": 16433.2
       }
     ]
   }

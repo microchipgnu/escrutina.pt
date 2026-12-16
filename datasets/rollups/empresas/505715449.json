@@ -8,12 +8,12 @@
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 65,
-    "supplierCount": 0,
-    "supplierTotalEUR": 0,
+    "totalContracts": 66,
+    "supplierCount": 1,
+    "supplierTotalEUR": 15100,
     "buyerCount": 65,
     "buyerTotalEUR": 1149555.5
   },
@@ -29,7 +29,17 @@
         "Vogal"
       ],
       "ongoing": false,
-      "exposure": null
+      "exposure": {
+        "contractCount": 1,
+        "totalValueEUR": 15100,
+        "ajusteDiretoCount": 1,
+        "ajusteDiretoValueEUR": 15100,
+        "distinctBuyers": 1,
+        "firstYear": 2026,
+        "lastYear": 2026,
+        "duringLinkCount": 0,
+        "duringLinkValueEUR": 0
+      }
     },
     {
       "holderId": 9656,
@@ -42,7 +52,17 @@
         "Presidente da Mesa Assembleia Geral"
       ],
       "ongoing": false,
-      "exposure": null
+      "exposure": {
+        "contractCount": 1,
+        "totalValueEUR": 15100,
+        "ajusteDiretoCount": 1,
+        "ajusteDiretoValueEUR": 15100,
+        "distinctBuyers": 1,
+        "firstYear": 2026,
+        "lastYear": 2026,
+        "duringLinkCount": 0,
+        "duringLinkValueEUR": 0
+      }
     }
   ],
   "activity": {
@@ -174,8 +194,8 @@
           "valueEUR": 0
         },
         "buyer": {
-          "count": 3,
-          "valueEUR": 76919
+          "count": 2,
+          "valueEUR": 14519
         },
         "competitorCount": 0
       },
@@ -214,10 +234,37 @@
           "valueEUR": 42928
         },
         "competitorCount": 0
+      },
+      {
+        "year": 2026,
+        "supplier": {
+          "count": 1,
+          "valueEUR": 15100
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
       }
     ],
-    "byProcedureType": {},
-    "supplierTop": [],
+    "byProcedureType": {
+      "Ajuste Direto Regime Geral": {
+        "count": 1,
+        "valueEUR": 15100
+      }
+    },
+    "supplierTop": [
+      {
+        "id": 15428299,
+        "date": "2026-07-29",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 15100,
+        "otherPartyNif": "600082733",
+        "otherPartyName": "Direção-Geral das Artes",
+        "object": "Aquisição de colcha artesanal"
+      }
+    ],
     "buyerTop": [
       {
         "id": 1303637,
@@ -227,15 +274,6 @@
         "otherPartyNif": "502310685",
         "otherPartyName": "ADECCO Recusos Humanos - Empresa de Trabalhos Temporários, Lda.",
         "object": "Prestação de serviços de trabalho temporário para atendimento e acompanhamento no Centro de Cultura Contemporânea de Castelo Branco"
-      },
-      {
-        "id": 9554715,
-        "date": "2022-11-04",
-        "procedureType": "Consulta Prévia",
-        "valueEUR": 62400,
-        "otherPartyNif": "503109797",
-        "otherPartyName": "Rosa Lopes, Gonçalves Mendes Associados, Sroc, Lda.",
-        "object": "Agrupamento de entidades adjudicantes (art.º 39º do CCP: CMCB, SMCB, Albigec e CATAA) Contratação de uma SROC em regime de contrato de prest"
       },
       {
         "id": 1885114,
@@ -664,6 +702,13 @@
         "procedureType": "Ajuste Direto Regime Geral",
         "valueEUR": 1880,
         "object": "Complemento para o funcionamento da Piscina Municipal de Alcains durante a epoca balnear 2012"
+      },
+      {
+        "id": 1484389,
+        "date": "2015-06-18",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 1850,
+        "object": "Cessão de Exploração do Bar da Piscina Municipal de Alcains"
       }
     ],
     "competitorTop": [],
@@ -672,8 +717,8 @@
       "valueEUR": 0
     },
     "buyerNotShown": {
-      "count": 2,
-      "valueEUR": 3600
+      "count": 1,
+      "valueEUR": 1750
     },
     "amendments": {
       "amendedContractCount": 0,
@@ -683,9 +728,16 @@
       "withAnuncioCount": 0,
       "meanDiscountPct": null
     },
-    "distinctBuyers": 0,
+    "distinctBuyers": 1,
     "distinctSuppliers": 15,
-    "topBuyers": [],
+    "topBuyers": [
+      {
+        "nif": "600082733",
+        "name": "Direção-Geral das Artes",
+        "count": 1,
+        "valueEUR": 15100
+      }
+    ],
     "topSuppliers": [
       {
         "nif": "502310685",
@@ -718,12 +770,6 @@
         "valueEUR": 70647.93
       },
       {
-        "nif": "503109797",
-        "name": "Rosa Lopes, Gonçalves Mendes & Associados, SROC, Ld.ª",
-        "count": 3,
-        "valueEUR": 68060
-      },
-      {
         "nif": "501744304",
         "name": "Sociedade de Industrias Químicas, Lda.",
         "count": 6,
@@ -746,6 +792,12 @@
         "name": "António João & Duarte, Lda.",
         "count": 1,
         "valueEUR": 12250
+      },
+      {
+        "nif": "504073249",
+        "name": "Extragás",
+        "count": 1,
+        "valueEUR": 12210
       }
     ]
   }

@@ -3,16 +3,17 @@
   "nif": "501498958",
   "canonicalName": "COMITÉ OLÍMPICO DE PORTUGAL",
   "declaredNames": [
-    "Comité Olimpico de Portugal"
+    "Comité Olimpico de Portugal",
+    "Comité Olímpico de Portugal"
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 1,
-    "supplierCount": 1,
-    "supplierTotalEUR": 1260000,
+    "totalContracts": 2,
+    "supplierCount": 2,
+    "supplierTotalEUR": 1285000,
     "buyerCount": 0,
     "buyerTotalEUR": 0
   },
@@ -29,8 +30,8 @@
       ],
       "ongoing": false,
       "exposure": {
-        "contractCount": 1,
-        "totalValueEUR": 1260000,
+        "contractCount": 2,
+        "totalValueEUR": 1285000,
         "ajusteDiretoCount": 0,
         "ajusteDiretoValueEUR": 0,
         "distinctBuyers": 1,
@@ -39,6 +40,29 @@
         "duringLinkCount": 0,
         "duringLinkValueEUR": 0
       }
+    },
+    {
+      "holderId": 12488,
+      "name": "Rui Manuel Duarte Vieira",
+      "tier": "B",
+      "kinds": [
+        "activity"
+      ],
+      "roles": [
+        "Vogal Executivo"
+      ],
+      "ongoing": true,
+      "exposure": {
+        "contractCount": 2,
+        "totalValueEUR": 1285000,
+        "ajusteDiretoCount": 0,
+        "ajusteDiretoValueEUR": 0,
+        "distinctBuyers": 1,
+        "firstYear": 2026,
+        "lastYear": 2026,
+        "duringLinkCount": 2,
+        "duringLinkValueEUR": 1285000
+      }
     }
   ],
   "activity": {
@@ -46,8 +70,8 @@
       {
         "year": 2026,
         "supplier": {
-          "count": 1,
-          "valueEUR": 1260000
+          "count": 2,
+          "valueEUR": 1285000
         },
         "buyer": {
           "count": 0,
@@ -58,8 +82,8 @@
     ],
     "byProcedureType": {
       "Contratação excluída II": {
-        "count": 1,
-        "valueEUR": 1260000
+        "count": 2,
+        "valueEUR": 1285000
       }
     },
     "supplierTop": [
@@ -71,6 +95,15 @@
         "otherPartyNif": "500745471",
         "otherPartyName": "Santa Casa da Misericórdia de Lisboa",
         "object": "Contrato de Patrocínio ao Comité Olímpico de Portugal (Ciclo Olímpico 2025-2028)"
+      },
+      {
+        "id": 15761991,
+        "date": "2026-10-12",
+        "procedureType": "Contratação excluída II",
+        "valueEUR": 25000,
+        "otherPartyNif": "500745471",
+        "otherPartyName": "Santa Casa da Misericórdia de Lisboa",
+        "object": "​Patrocínio — Cerimónia \"Celebração de 2 Anos para a Participação da Equipa Portugal nos Jogos Olímpicos LA28​​​"
       }
     ],
     "buyerTop": [],
@@ -97,8 +130,8 @@
       {
         "nif": "500745471",
         "name": "Santa Casa da Misericórdia de Lisboa",
-        "count": 1,
-        "valueEUR": 1260000
+        "count": 2,
+        "valueEUR": 1285000
       }
     ],
     "topSuppliers": []

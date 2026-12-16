@@ -7,12 +7,12 @@
   ],
   "country": {
     "name": "Portugal",
-    "code": "PT"
+    "code": "PRT"
   },
   "lifetime": {
-    "totalContracts": 7,
-    "supplierCount": 7,
-    "supplierTotalEUR": 42402.18,
+    "totalContracts": 8,
+    "supplierCount": 8,
+    "supplierTotalEUR": 49878.74,
     "buyerCount": 0,
     "buyerTotalEUR": 0
   },
@@ -29,13 +29,13 @@
       ],
       "ongoing": false,
       "exposure": {
-        "contractCount": 7,
-        "totalValueEUR": 42402.18,
+        "contractCount": 8,
+        "totalValueEUR": 49878.74,
         "ajusteDiretoCount": 1,
         "ajusteDiretoValueEUR": 952,
         "distinctBuyers": 1,
         "firstYear": 2019,
-        "lastYear": 2025,
+        "lastYear": 2026,
         "duringLinkCount": 3,
         "duringLinkValueEUR": 28214.54
       }
@@ -114,12 +114,24 @@
           "valueEUR": 0
         },
         "competitorCount": 0
+      },
+      {
+        "year": 2026,
+        "supplier": {
+          "count": 1,
+          "valueEUR": 7476.56
+        },
+        "buyer": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "competitorCount": 0
       }
     ],
     "byProcedureType": {
       "Concurso público": {
-        "count": 6,
-        "valueEUR": 41450.18
+        "count": 7,
+        "valueEUR": 48926.74
       },
       "Ajuste Direto Regime Geral": {
         "count": 1,
@@ -146,6 +158,16 @@
         "otherPartyNif": "672000687",
         "otherPartyName": "Escola Básica e Secundária das Lajes do Pico",
         "object": "Aquisição de serviços regulares especializados de transporte coletivo de crianças para a Escola Básica e Secundária das Lajes do Pico para o"
+      },
+      {
+        "id": 15777551,
+        "date": "2026-10-15",
+        "procedureType": "Concurso público",
+        "valueEUR": 7476.56,
+        "discountPct": 0.9387,
+        "otherPartyNif": "672000687",
+        "otherPartyName": "Escola Básica e Secundária das Lajes do Pico",
+        "object": "Aquisição de serviços especializados de transporte coletivo de crianças para a Escola Básica e Secundária das Lajes do Pico, de outubro de 2"
       },
       {
         "id": 10947136,
@@ -213,8 +235,8 @@
       "amendmentDeltaEUR": 318.72
     },
     "discounts": {
-      "withAnuncioCount": 6,
-      "meanDiscountPct": 0.9423,
+      "withAnuncioCount": 7,
+      "meanDiscountPct": 0.9418,
       "histogram": [
         0,
         0,
@@ -222,7 +244,7 @@
         0,
         0,
         0,
-        6
+        7
       ]
     },
     "distinctBuyers": 1,
@@ -231,8 +253,8 @@
       {
         "nif": "672000687",
         "name": "Escola Básica e Secundária das Lajes do Pico",
-        "count": 7,
-        "valueEUR": 42402.18
+        "count": 8,
+        "valueEUR": 49878.74
       }
     ],
     "topSuppliers": []

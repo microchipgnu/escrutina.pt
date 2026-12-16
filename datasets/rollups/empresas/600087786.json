@@ -1,11 +1,21 @@
 {
   "schemaVersion": 1,
   "nif": "600087786",
-  "canonicalName": null,
+  "canonicalName": "Gabinete do Secretário de Estado da Cultura",
   "declaredNames": [
     "Secretaria de Estado da Cultura"
   ],
-  "lifetime": null,
+  "country": {
+    "name": "Portugal",
+    "code": "PRT"
+  },
+  "lifetime": {
+    "totalContracts": 2,
+    "supplierCount": 0,
+    "supplierTotalEUR": 0,
+    "buyerCount": 2,
+    "buyerTotalEUR": 41491
+  },
   "politicians": [
     {
       "holderId": 3613,
@@ -22,10 +32,42 @@
     }
   ],
   "activity": {
-    "perYear": [],
+    "perYear": [
+      {
+        "year": 2026,
+        "supplier": {
+          "count": 0,
+          "valueEUR": 0
+        },
+        "buyer": {
+          "count": 2,
+          "valueEUR": 41491
+        },
+        "competitorCount": 0
+      }
+    ],
     "byProcedureType": {},
     "supplierTop": [],
-    "buyerTop": [],
+    "buyerTop": [
+      {
+        "id": 16030759,
+        "date": "2026-11-16",
+        "procedureType": "Ajuste Direto Regime Geral",
+        "valueEUR": 24000,
+        "otherPartyNif": "500886113",
+        "otherPartyName": "Raso - Viagens e Turismo, S.A.",
+        "object": "Aquisição de serviços de viagens e alojamento"
+      },
+      {
+        "id": 15443519,
+        "date": "2026-03-06",
+        "procedureType": "Concurso público",
+        "valueEUR": 17491,
+        "otherPartyNif": "500886113",
+        "otherPartyName": "Raso - Viagens e Turismo, S.A.",
+        "object": "CP/1394/2025- Serviço de viagens e alojamento"
+      }
+    ],
     "competitorTop": [],
     "supplierNotShown": {
       "count": 0,
@@ -44,8 +86,15 @@
       "meanDiscountPct": null
     },
     "distinctBuyers": 0,
-    "distinctSuppliers": 0,
+    "distinctSuppliers": 1,
     "topBuyers": [],
-    "topSuppliers": []
+    "topSuppliers": [
+      {
+        "nif": "500886113",
+        "name": "Raso - Viagens e Turismo, S.A.",
+        "count": 2,
+        "valueEUR": 41491
+      }
+    ]
   }
 }
