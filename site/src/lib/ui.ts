@@ -68,12 +68,22 @@ export function formatCount(n: number | null | undefined): string {
   return new Intl.NumberFormat("pt-PT").format(n);
 }
 
+/** "do 1 contrato", "dos 364 contratos". */
+export function ofContracts(n: number): string {
+  return n === 1 ? "do 1 contrato" : `dos ${formatCount(n)} contratos`;
+}
+
 export function formatPct(fraction: number | null | undefined): string {
   if (fraction == null || !isFinite(fraction)) return "—";
   return new Intl.NumberFormat("pt-PT", {
     style: "percent",
     maximumFractionDigits: 1,
   }).format(fraction);
+}
+
+/** One decimal; a part too small for it is said to be small, not zero. */
+export function formatShare(share: number | null | undefined): string {
+  return share != null && share > 0 && share < 0.0005 ? `<\u00a0${formatPct(0.001)}` : formatPct(share);
 }
 
 export { baseContractUrl, baseEntitySearchUrl } from "../../../src/analysis/lib/base-links.ts";
