@@ -1,0 +1,40 @@
+---
+/** The two records the site puts side by side: whose each one is, and from when. */
+import type { SiteStats } from "../../../../src/analysis/lib/publication";
+import type { Stamp } from "../../../../src/analysis/lib/person-guard";
+import { formatCount } from "../../lib/ui";
+import SourceStamp from "./SourceStamp.astro";
+import TypeBadge from "./TypeBadge.astro";
+
+interface Props {
+  corpus: SiteStats["corpus"];
+  stamp: Stamp;
+}
+
+const { corpus, stamp } = Astro.props;
+---
+
+<div class="ds-cartao ds-guia">
+  <h3 class="ds-titulo">Como ler: dois registos, duas fontes</h3>
+  <div class="ds-guia-fontes">
+    <div data-fonte="EpT">
+      <TypeBadge type="declaracao" />
+      <p class="ds-guia-linha"><strong>Um titular</strong><span><em>declarou</em><svg width="100%" height="10" aria-hidden="true"><line class="g-declarada" x1="0" x2="100%" y1="5" y2="5" /></svg></span><strong>Uma entidade</strong></p>
+      <p>É o que o titular declarou à Entidade para a Transparência: uma função, uma participação ou uma atividade. Não é um contrato.</p>
+      <p>{formatCount(corpus.politicos)} titulares com declarações lidas.</p>
+      <SourceStamp sources={["EpT"]} date={stamp.date} />
+    </div>
+    <div data-fonte="BASE">
+      <TypeBadge type="contrato" />
+      <p class="ds-guia-linha"><strong>Um organismo público</strong><span><em>adjudicou a</em><svg width="100%" height="10" aria-hidden="true"><line class="g-contratada" x1="0" x2="100%" y1="5" y2="5" /><svg x="100%" y="5" width="1" height="1" style="overflow: visible;"><path class="g-serie" d="M0 0-9-5v10z" /></svg></svg></span><strong>Uma entidade</strong></p>
+      <p>É um contrato público registado no Portal BASE, entre quem adjudica e quem fornece. O preço é o desse contrato.</p>
+      <p>{formatCount(corpus.contracts)} contratos lidos, dos ficheiros de {corpus.contractYears[0]} a {corpus.contractYears[1]}.</p>
+      <SourceStamp sources={["BASE"]} date={stamp.date} until={stamp.until} />
+    </div>
+  </div>
+  <p>
+    O escrutina.pt mostra os dois lado a lado quando a entidade é a mesma. Os contratos são da entidade; nenhum é
+    do titular. O que está entre [parênteses retos] é acrescentado por este sítio: títulos, identificadores e datas.
+    <a class="ligacao" href="/about/">Como os dados são lidos e cruzados</a>
+  </p>
+</div>

@@ -1,0 +1,12 @@
+---
+/** Queries that fill the page's search box and open its list. scripts/home.ts runs them. */
+import type { SearchExample } from "../../../../src/analysis/lib/home";
+
+interface Props {
+  examples: readonly SearchExample[];
+}
+---
+
+<p class="ds-exemplos">
+  Experimente{Astro.props.examples.map(({ label, query }) => <>{" "}<button type="button" class="g-accao" data-exemplo={query}>{label}</button></>)}
+</p>

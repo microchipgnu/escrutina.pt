@@ -235,8 +235,6 @@ async function checkRoutes(size) {
     const internal = (await s.page.content()).match(/.{0,40}(?:valueEUR|\btier\b|Exposição total).{0,20}/i);
     check(`${at}: sem termos internos`, !internal, internal?.[0]);
   }
-  await s.open("/");
-  await s.page.screenshot({ path: join(CAPTURES, `inicio-${size}-light.png`) });
   await s.context.close();
 }
 
@@ -1679,9 +1677,6 @@ async function checkNoPersonMoney(size) {
     check(`${label} ${path}: fonte e data`, (await page.locator("main .ds-fonte").first().innerText()).includes("dados de"));
     check(`${label} ${path}: sem deslocamento lateral`, (await page.evaluate(overflowReport)).page <= 0);
   }
-  await s.open("/");
-  const home = await page.locator("main").innerText();
-  check(`${label} início: sem listas de pessoas por valor`, !/Maiores exposições|Movimentos|Todos os pares|\btier\b/i.test(home));
   for (const path of ["/empresas/501082522/"]) {
     await s.open(path);
     const table = page.locator("#tabela-titulares");
@@ -1773,6 +1768,8 @@ const kit = {
   ROOT, DIST, CAPTURES, SIZES, THEMES, ENTITY, STATS, INDEX, EXAMPLES, MEASURES, ACCENT, DATES, DATED, UNTIL, LAST_YEAR, AXIS,
   origin, browser, check, session, themeOf, combobox, inWords, cents, parseCsv, download, plotIn, marksIn, tipState, holderFile, suppliersOf, lisbon,
   contrastReport, targetReport, overflowReport, markColours,
+  searchState, type, MONTHS, total, expectedMarks, EDGES, TITULARES, placeOf, overlapIn, LANES, OFFICE_ENDS, REVERSED,
+  checkFonts, checkSurface, checkOverlap,
 };
 
 try {

@@ -11,19 +11,26 @@ import DiscountBars from "../components/ds/DiscountBars.astro";
 import Disclaimer from "../components/ds/Disclaimer.astro";
 import FilterChip from "../components/ds/FilterChip.astro";
 import Icon from "../components/ds/Icon.astro";
+import IdentifierField from "../components/ds/IdentifierField.astro";
 import IdPill from "../components/ds/IdPill.astro";
 import LinkKindTag from "../components/ds/LinkKindTag.astro";
 import Logo from "../components/ds/Logo.astro";
+import MonthBars from "../components/ds/MonthBars.astro";
+import MoreRows from "../components/ds/MoreRows.astro";
 import Note from "../components/ds/Note.astro";
 import OverlapChart from "../components/ds/OverlapChart.astro";
 import PairTable from "../components/ds/PairTable.astro";
 import ProcedureMix from "../components/ds/ProcedureMix.astro";
+import ReadingGuide from "../components/ds/ReadingGuide.astro";
+import SearchExamples from "../components/ds/SearchExamples.astro";
 import ShareBars from "../components/ds/ShareBars.astro";
+import ShareGroups from "../components/ds/ShareGroups.astro";
 import SourceStamp from "../components/ds/SourceStamp.astro";
 import StatPanel from "../components/ds/StatPanel.astro";
 import Tabs from "../components/ds/Tabs.astro";
 import TypeBadge from "../components/ds/TypeBadge.astro";
 import YearBars from "../components/ds/YearBars.astro";
+import "../components/ds/home.css";
 import { buyerPairs, pairScopes } from "../../../src/analysis/lib/buyer";
 import {
   buyersChart,
@@ -36,6 +43,7 @@ import {
   type EntityActivity,
 } from "../../../src/analysis/lib/entity";
 import { SHARE_ITEMS, type Measure } from "../../../src/analysis/lib/explorer";
+import { identifierLines, monthRows, RECENT_COLUMNS, recentRows, searchExamples, shareGroups } from "../../../src/analysis/lib/home";
 import { overlapEntities, yearCounts as countsByYear } from "../../../src/analysis/lib/overlap";
 import {
   field,
@@ -135,6 +143,9 @@ const buyer = getAdjudicanteRollup(BUYER);
 if (!buyer) throw new Error("galeria: adjudicante em falta");
 const { p, e } = getSearchIndex();
 const pairs = buyerPairs(buyer.tracked, { entity: new Set(e.map(([nif]) => nif)), holder: new Set(p.map(([id]) => id)) });
+const recent = site.feeds.recentTrackedContracts;
+const months = monthRows(site.viz.monthlyTracked, site.corpus.lastContractDate);
+const groups = shareGroups(site.viz.tierAPairs);
 const PATTERNS = [
   { mark: "serie", label: "Série: contratos da entidade" },
   { mark: "parcial", label: "Barra vazia: ano ou mês incompleto" },
@@ -491,6 +502,37 @@ const PALETTE = [
     </div>
   </section>
 
+  <section id="inicio">
+    <h2>Componentes do início</h2>
+    <p class="texto">
+      Os exemplos preenchem a pesquisa da página. Os identificadores em fundo são reais e podem ser parados. Só o
+      gráfico dos meses desliza na sua caixa, e abre nos mais recentes.
+    </p>
+    <div class="amostras" data-larga>
+      {THEMES.map(([theme, suffix, name]) => (
+        <div class="amostra" data-theme={theme}>
+          <h3>{name}</h3>
+          <SearchExamples examples={searchExamples(recent, getSearchIndex())} />
+          <IdentifierField lines={identifierLines(recent, getSearchIndex(), 3, 36)} />
+          <MoreRows param={`rec-${suffix}`} total={recent.length} noun="contratos">
+            <DataTable
+              id={`tabela-recentes-${suffix}`}
+              scope="organisation"
+              caption="Contratos recentes com entidades declaradas"
+              empty="Sem contratos."
+              stamp={stamp}
+              columns={RECENT_COLUMNS}
+              rows={recentRows(recent)}
+            />
+          </MoreRows>
+          <MonthBars group={suffix} rows={months} stamp={stamp} />
+          <ReadingGuide corpus={site.corpus} stamp={stamp} />
+          <ShareGroups group={suffix} groups={groups} pairs={site.viz.tierAPairs} stamp={stamp} />
+        </div>
+      ))}
+    </div>
+  </section>
+
   <section id="padroes">
     <h2>Padrões</h2>
     <p class="texto">
@@ -507,3 +549,7 @@ const PALETTE = [
     </div>
   </section>
 </Base>
+
+<script>
+  import "../scripts/home";
+</script>

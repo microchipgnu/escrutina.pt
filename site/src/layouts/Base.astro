@@ -14,6 +14,8 @@ interface Props {
   ogImage?: string; // pathname like "/og/foo.png"; resolved against Astro.site
   /** Reachable by address only: kept out of search engines. */
   unlisted?: boolean;
+  /** The page puts the one search box in its cover, not in the header. */
+  ownSearch?: boolean;
 }
 
 const {
@@ -21,6 +23,7 @@ const {
   description,
   ogImage = "/og/default.png",
   unlisted = false,
+  ownSearch = false,
 } = Astro.props;
 
 const siteOrigin = Astro.site ?? new URL("https://escrutina.pt");
@@ -107,7 +110,7 @@ const stats = getSiteStats();
         <button type="button" class="botao-icone menu-botao" aria-expanded="false" aria-controls="menu" aria-label="Menu">
           <Icon name="menu" /><Icon name="fechar" />
         </button>
-        <Omnibox snapshotDate={stats?.generatedAt.slice(0, 10)} />
+        {!ownSearch && <Omnibox snapshotDate={stats?.generatedAt.slice(0, 10)} />}
         <nav class="nav" id="menu" aria-label="Principal">
           {NAV.map(([label, href]) => (
             <a href={href} aria-current={Astro.url.pathname.startsWith(href) ? "page" : undefined}>{label}</a>

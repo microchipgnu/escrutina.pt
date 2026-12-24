@@ -1,0 +1,18 @@
+---
+/**
+ * Published identifiers that drift behind a cover, or in a strip where there is
+ * no room beside the text. Decoration, hidden from screen readers; still when
+ * the reader pauses it or asks for less motion. scripts/home.ts runs the button.
+ */
+interface Props {
+  lines: readonly string[];
+}
+
+const { lines } = Astro.props;
+---
+
+<div class="ds-campo" aria-hidden="true" data-campo>{lines.map((line) => <div>{line}</div>)}</div>
+<p class="ds-campo-nota">
+  <span>Números de contrato e NIF de entidades e adjudicantes destes registos.</span>
+  <button type="button" class="g-accao" data-pausar>Pausar movimento</button>
+</p>

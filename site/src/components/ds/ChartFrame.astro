@@ -17,10 +17,12 @@ import SourceStamp from "./SourceStamp.astro";
 type Props = ChartProps & {
   /** False when the drawing is HTML and has no image to download. */
   image?: boolean;
+  /** Name in the address of the part shown, when it is not the id. */
+  param?: string;
 };
 
 assertChart(Astro.props);
-const { id, group = "", title, extent, subject, stamp, scope, unit, image = true } = Astro.props;
+const { id, group = "", title, extent, subject, stamp, scope, unit, image = true, param = id } = Astro.props;
 const uid = ["g", id, group].filter(Boolean).join("-");
 const measures = Astro.props.views.flatMap((v) => (v.measure ? [v.measure as Measure] : []));
 const all = Astro.props.views.at(-1)!;
@@ -49,7 +51,7 @@ const table = (v: (typeof views)[number]) =>
   }) as DataTableProps;
 ---
 
-<figure class="ds-cartao g" id={uid} data-figura data-grupo={group} data-assunto={subject} data-partes={inParts ? id : undefined} aria-labelledby={`${uid}-titulo`}>
+<figure class="ds-cartao g" id={uid} data-figura data-grupo={group} data-assunto={subject} data-partes={inParts ? param : undefined} aria-labelledby={`${uid}-titulo`}>
   <figcaption>
     <div class="g-topo">
       <h3 class="ds-titulo" id={`${uid}-titulo`}>{title}</h3>
@@ -68,6 +70,7 @@ const table = (v: (typeof views)[number]) =>
     </p>
   )}
   {views.map((v) => <div {...v.shown}><ChartLegend id={`${v.name}-legenda`} items={v.legend} /></div>)}
+  <slot name="legenda" />
   <SourceStamp {...stamp} />
   <slot name="nota" />
   <details class="g-tabela" data-ver-tabela>

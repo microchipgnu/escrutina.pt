@@ -30,7 +30,7 @@ function frozen(source: SVGElement): SVGElement {
   [copy, ...copy.querySelectorAll("*")].forEach((e, i) => {
     const style = getComputedStyle(originals[i]!);
     for (const { name } of [...e.attributes]) {
-      if (/^(class|style|role|tabindex|data-.*|aria-.*)$/.test(name)) e.removeAttribute(name);
+      if (/^(class|style|role|tabindex|href|data-.*|aria-.*)$/.test(name)) e.removeAttribute(name);
     }
     for (const name of STYLES) {
       const value = style.getPropertyValue(name);
