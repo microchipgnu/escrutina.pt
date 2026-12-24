@@ -11,10 +11,10 @@ import SourceStamp from "../../components/ds/SourceStamp.astro";
 import StatPanel from "../../components/ds/StatPanel.astro";
 import Tabs from "../../components/ds/Tabs.astro";
 import TypeBadge from "../../components/ds/TypeBadge.astro";
-import { holderTables, isReversed, latestOffice, overlapEntities, REVERSED_NOTE } from "../../../../src/analysis/lib/overlap";
+import { holderTables, latestOffice, overlapEntities } from "../../../../src/analysis/lib/overlap";
 import { field, LINK_LABELS } from "../../../../src/analysis/lib/person-guard";
 import { dataStamp, getFindingsForPolitico, getPoliticoRollup, getSearchIndex, getSiteStats } from "../../lib/data";
-import { formatDataDate } from "../../lib/ui";
+import { formatSpan } from "../../lib/ui";
 
 export async function getStaticPaths() {
   const { p, a } = getSearchIndex();
@@ -48,8 +48,7 @@ const cases = getFindingsForPolitico(holderId);
 const parliament = holder.parliamentary;
 
 const latest = latestOffice(holder.offices);
-const latestDates = latest?.start &&
-  (latest.end ? `${formatDataDate(latest.start)} a ${formatDataDate(latest.end)}${isReversed(latest) ? ` · ${REVERSED_NOTE}` : ""}` : `desde ${formatDataDate(latest.start)}, sem data de fim declarada`);
+const latestDates = latest && formatSpan(latest);
 
 const TABLES = "tabela-ligacoes tabela-entidades tabela-contratos";
 const having = (label: string) => holder.companies.filter((c) => LINK_LABELS[c.tier] === label).length;

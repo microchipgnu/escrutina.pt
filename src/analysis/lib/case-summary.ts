@@ -6,7 +6,10 @@
  * «[…]», with the sentences that only make sense after it. What stays is the
  * reviewer's own wording, never a rewrite.
  */
+import type { DeclaredLink } from "./declared-links.ts";
+import { latestOffice } from "./overlap.ts";
 import { hasCurrencyMarker, normalizeText } from "./person-guard.ts";
+import type { OfficeOut } from "./publication.ts";
 
 export const OMITTED = "[…]";
 
@@ -16,6 +19,11 @@ const LEFT_OUT = /\b(?:valor(?:es)?(?! mobili)|pre[çc]os?|montantes?|dobro|tec?
 const REFERS_BACK = /^(?:[^\s,;:]+ ){0,3}(?:[nd]?(?:est|ess|aquel)[ea]s?|[nd]?(?:isto|isso|aquilo)|tal|tais)\b/u;
 
 export const isSafePassage = (text: string): boolean => !hasCurrencyMarker(text) && !LEFT_OUT.test(normalizeText(text));
+
+const WINDOWS_1252 = new TextDecoder("windows-1252");
+/** BASE keeps some dashes, quotes and signs as Windows-1252 bytes, which have no letter to draw. */
+export const readable = (text: string): string =>
+  text.replace(/[\x80-\x9f]/g, (byte) => WINDOWS_1252.decode(Uint8Array.of(byte.charCodeAt(0))));
 
 const ABBREVIATED = String.raw`(?<!\b(?:Dr|Dra|Lda|Mun|Assoc|Soc|Sec|arts?|n)\.)`;
 const SENTENCE_END = new RegExp(String.raw`(?<=[.!?])${ABBREVIATED}\s+(?=[\p{Lu}«])`, "u");
@@ -37,7 +45,13 @@ export interface CaseSource {
   findingId: string;
   generatedAt: string;
   status?: string;
-  politico: { holderId: number; name: string; officeHistory?: { role: string; endDate: string | null }[] };
+  politico: {
+    holderId: number;
+    name: string;
+    eptTitularUrl: string;
+    officeHistory?: Pick<OfficeOut, "role" | "entity" | "board" | "startDate" | "endDate">[];
+  };
+  declaredLinks?: DeclaredLink[];
   company: { nif: string; declaredNames?: string[]; entidade?: { canonicalName?: string | null } | null };
   contracts: { supplier: CitedContract[] };
   parliamentary?: { matched?: boolean; parties?: string[] } | null;
@@ -84,10 +98,9 @@ export interface CaseSummary {
 const entityNameOf = ({ company }: CaseSource): string =>
   company.entidade?.canonicalName ?? company.declaredNames?.[0] ?? `NIF ${company.nif}`;
 
-/** The office without an end, or the first one declared. */
-function officeOf({ politico: { officeHistory = [] } }: CaseSource): string | null {
-  return (officeHistory.find((o) => !o.endDate) ?? officeHistory[0])?.role ?? null;
-}
+/** The cited offices. The file does not say which declaration gave each one, so none outranks another. */
+export const citedOffices = ({ politico: { officeHistory = [] } }: CaseSource): OfficeOut[] =>
+  officeHistory.map((o) => ({ ...o, natureTypeLabel: "", year: 0 }));
 
 export function caseSummary(f: CaseSource): CaseSummary {
   const rows = f.contracts.supplier;
@@ -99,7 +112,7 @@ export function caseSummary(f: CaseSource): CaseSummary {
     title: title && isSafePassage(title) ? title : `${f.politico.name} e ${entityName}`,
     holderId: f.politico.holderId,
     holderName: f.politico.name,
-    office: officeOf(f),
+    office: latestOffice(citedOffices(f))?.role ?? null,
     parties: f.parliamentary?.matched ? (f.parliamentary.parties ?? []) : [],
     entityNif: f.company.nif,
     entityName,
@@ -145,7 +158,8 @@ export function caseText(f: CaseSource): CaseText {
   const notes = notableContracts.flatMap(({ contractId, annotation }) => {
     const cited = f.contracts.supplier.find((c) => c.contractId === contractId);
     if (!cited) return [];
-    const { signingDate, procedureType, buyerName, object } = cited;
+    const { signingDate, procedureType, buyerName } = cited;
+    const object = cited.object && readable(cited.object);
     return [{
       contract: { contractId, signingDate, procedureType, buyerName, object: object && isSafePassage(object) ? object : null },
       text: safeText(annotation) ?? OMITTED,

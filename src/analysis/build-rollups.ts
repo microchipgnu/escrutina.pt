@@ -41,6 +41,7 @@ import {
 import { canonicalRecord, personKeyOf } from "@/analysis/lib/person-identity";
 import {
   indexText,
+  linkOut,
   projectBuyer,
   projectEntity,
   projectHolder,
@@ -87,9 +88,6 @@ function yearOf(signingDate: string | null): number | null {
 
 // ── politicos ────────────────────────────────────────────────
 
-/** "Território XXI, Lda. (participação social do cônjuge)" and variants. */
-const SPOUSE_RE = /c[ôo]njuge|unid[oa]\s+de\s+facto/i;
-
 interface CompanyLinkAgg {
   links: LinkOut[];
   sources: Set<string>;
@@ -111,22 +109,6 @@ interface PoliticoSummary {
   mostRecentDeclarationId: number | null;
   latestOfficeRole: string | null;
   companies: Map<string, CompanyLinkAgg>;
-}
-
-function linkOut(l: DeclaredLink): LinkOut {
-  const out: LinkOut = {
-    kind: l.kind,
-    declarationId: l.declarationId,
-    ongoing: !l.declaredEndDate,
-  };
-  if (l.declaredRole) out.declaredRole = l.declaredRole;
-  if (l.declaredStartDate) out.declaredStartDate = l.declaredStartDate;
-  if (l.declaredEndDate) out.declaredEndDate = l.declaredEndDate;
-  if (l.declaredSharePercent !== null) out.declaredSharePercent = l.declaredSharePercent;
-  if (SPOUSE_RE.test(l.declaredEntityName ?? "") || SPOUSE_RE.test(l.declaredRole ?? "")) {
-    out.viaSpouse = true;
-  }
-  return out;
 }
 
 async function loadPoliticos(dir: string): Promise<{

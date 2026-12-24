@@ -95,7 +95,7 @@ describe("design system: closed vocabulary", () => {
   test("every known field is accepted as published, and no label carries a marker", () => {
     for (const key of Object.keys(FIELDS) as FieldKey[]) {
       const known = field(key);
-      const value = known.kind === "identifier" && key !== "nif" ? "5204" : values[known.kind];
+      const value = known.kind === "identifier" && !/nif$/i.test(key) ? "5204" : values[known.kind];
       expect([key, factProblem({ ...known, value })]).toEqual([key, null]);
       expect(textProblem(known.label)).toBeNull();
     }

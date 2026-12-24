@@ -3,6 +3,8 @@
  * data loading stays in data.ts.
  */
 
+import { isReversed, REVERSED_NOTE } from "../../../src/analysis/lib/overlap";
+
 export type BadgeVariant = "ok" | "warn" | "danger" | "info" | "purple" | "neutral";
 
 /** Compact label for tight table cells. */
@@ -58,6 +60,13 @@ export function formatDataDate(date: string): string {
   return [day && Number(day), month && MONTHS[Number(month) - 1], year]
     .filter(Boolean)
     .join("\u00a0");
+}
+
+/** «1 mai 2015 a 15 out 2021», with a missing or impossible end said in words; empty without a start. */
+export function formatSpan({ start, end }: { start: string | null; end: string | null }): string {
+  if (!start) return "";
+  if (!end) return `desde ${formatDataDate(start)}, sem data de fim declarada`;
+  return `${formatDataDate(start)} a ${formatDataDate(end)}${isReversed({ start, end }) ? ` · ${REVERSED_NOTE}` : ""}`;
 }
 
 /** Whole euros, or cents when there are any. */

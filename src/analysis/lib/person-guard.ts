@@ -38,14 +38,18 @@ export const FIELDS = {
   declarationId: { kind: "identifier", label: "Declaração EpT" },
   contractId: { kind: "identifier", label: "Contrato BASE" },
   nif: { kind: "identifier", label: "NIF da entidade" },
+  buyerNif: { kind: "identifier", label: "NIF do adjudicante" },
   holder: { kind: "name", label: "Titular" },
   entity: { kind: "name", label: "Entidade" },
   buyer: { kind: "name", label: "Adjudicante" },
+  case: { kind: "name", label: "Caso" },
   office: { kind: "office", label: "Cargo" },
   body: { kind: "office", label: "Organismo" },
   link: { kind: "link", label: "Tipo de ligação" },
   lane: { kind: "lane", label: "Faixa" },
   detail: { kind: "note", label: "O que foi declarado" },
+  object: { kind: "note", label: "Objeto" },
+  procedure: { kind: "note", label: "Procedimento" },
   source: { kind: "source", label: "Fonte" },
   note: { kind: "note", label: "Nota" },
 } as const;
@@ -201,6 +205,7 @@ const IDENTIFIERS: Record<string, RegExp> = {
   contractId: /^\d{1,10}$/,
   // Entities only: numbers starting with 1 to 4 belong to natural persons.
   nif: /^[5-9]\d{8}$/,
+  buyerNif: /^[5-9]\d{8}$/,
 };
 
 const LINK_VALUES: readonly unknown[] = [...Object.values(LINK_LABELS), UNCLASSIFIED_LINK];

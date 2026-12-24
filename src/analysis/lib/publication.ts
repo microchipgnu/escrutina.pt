@@ -7,6 +7,7 @@
  * contract counts. Money stays with organisations, in rows without holders.
  */
 import { hasCurrencyMarker } from "./person-guard.ts";
+import type { DeclaredLink } from "./declared-links.ts";
 import type { Tier } from "./tiers.ts";
 
 const collator = new Intl.Collator("pt", { numeric: true });
@@ -97,7 +98,27 @@ type HolderIn = Omit<HolderRollup, "companies" | "totals"> & {
   companies: readonly (Omit<HolderCompany, "exposure"> & { exposure: (Omit<SupplierCounts, "byYear"> & YearsIn) | null })[];
 };
 
-function link(l: DeclaredLinkOut): DeclaredLinkOut {
+/** «Território XXI, Lda. (participação social do cônjuge)» and variants. */
+const SPOUSE_RE = /c[ôo]njuge|unid[oa]\s+de\s+facto/i;
+
+/** A declared link as read from the declaration; `projectLink` makes it publishable. */
+export function linkOut(l: DeclaredLink): DeclaredLinkOut {
+  const out: DeclaredLinkOut = {
+    kind: l.kind,
+    declarationId: l.declarationId,
+    ongoing: !l.declaredEndDate,
+  };
+  if (l.declaredRole) out.declaredRole = l.declaredRole;
+  if (l.declaredStartDate) out.declaredStartDate = l.declaredStartDate;
+  if (l.declaredEndDate) out.declaredEndDate = l.declaredEndDate;
+  if (l.declaredSharePercent !== null) out.declaredSharePercent = l.declaredSharePercent;
+  if (SPOUSE_RE.test(l.declaredEntityName ?? "") || SPOUSE_RE.test(l.declaredRole ?? "")) {
+    out.viaSpouse = true;
+  }
+  return out;
+}
+
+export function projectLink(l: DeclaredLinkOut): DeclaredLinkOut {
   const role = l.declaredRole && withoutAmounts(l.declaredRole);
   return {
     kind: l.kind,
@@ -117,7 +138,7 @@ function company(c: HolderIn["companies"][number]): HolderCompany {
     nif: c.nif,
     displayName: c.displayName,
     ...(c.canonicalName && { canonicalName: c.canonicalName }),
-    links: c.links.map(link),
+    links: c.links.map(projectLink),
     tier: c.tier,
     ...(c.viaSpouse && { viaSpouse: true as const }),
     exposure: c.exposure && {
