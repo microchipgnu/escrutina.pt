@@ -350,6 +350,31 @@ export default async function inicio(kit) {
     await s.context.close();
   }
 
+  /** The pointer opens the tip of a mark of each chart, and leaving the drawing closes it. */
+  async function checkPointer(size, theme) {
+    const phone = size === "phone";
+    const s = await session(size, theme, { isMobile: phone });
+    const { page } = s;
+    await s.open("/");
+    await page.evaluate(() => document.fonts.ready);
+    for (const [id, key] of [["g-mes", max[0]], ["g-grupos", await page.locator("#g-grupos [data-marca]").first().getAttribute("data-marca")]]) {
+      const spot = await page.locator(`#${id} [data-marca="${key}"]`).evaluate((e) => {
+        e.scrollIntoView({ block: "center", inline: "center" });
+        const { x, y, width, height } = e.getBoundingClientRect();
+        return { x: x + width / 2, y: y + height / 2, tip: e.dataset.tip };
+      });
+      // The scroll that brought it here would close the tip.
+      await page.waitForTimeout(200);
+      const point = (x, y) => (phone ? page.touchscreen.tap(x, y) : page.mouse.move(x, y));
+      await point(spot.x, spot.y);
+      const tip = await lineTip(page);
+      check(`${s.label} início ${id}: o ponteiro mostra a dica da marca`, tip.visible && tip.key === key && tip.text === spot.tip, [tip, spot]);
+      await point(2, spot.y);
+      check(`${s.label} início ${id}: a dica fecha fora do gráfico`, !(await lineTip(page)).visible);
+    }
+    await s.context.close();
+  }
+
   /** The other drawings read the nearest mark by column and then by height, worked out here from the boxes. */
   async function checkColumns(size, theme) {
     const phone = size === "phone";
@@ -562,6 +587,7 @@ export default async function inicio(kit) {
       await checkRecent(size, theme);
       await checkMonths(size, theme);
       await checkGroups(size, theme);
+      await checkPointer(size, theme);
       await checkLines(size, theme);
       await checkColumns(size, theme);
     }
