@@ -7,7 +7,7 @@ const PAD = 16;
 const MIN_WIDTH = 480;
 const PNG_SCALE = 2;
 const STYLES = [
-  "fill", "stroke", "stroke-width", "stroke-dasharray", "stroke-linejoin", "paint-order", "clip-path", "display",
+  "fill", "stroke", "stroke-width", "stroke-dasharray", "stroke-linejoin", "paint-order", "clip-path", "display", "overflow",
   "font-family", "font-size", "font-weight", "letter-spacing", "text-anchor",
 ];
 const TITLE = { font: '700 16px "Arvo"', line: 22 };

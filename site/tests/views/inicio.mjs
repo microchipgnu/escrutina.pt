@@ -6,11 +6,13 @@ export const routes = ["/"];
 
 const PREVIEW = 5;
 const same = (a, b) => JSON.stringify(a) === JSON.stringify(b);
+/** Lines whose box holds part of another line: each one must still be read as itself. */
+const OVERLAPPING = ["6560|510585310", "10197|502141999", "11215|502141999", "7073|507453964"];
 const digits = (text) => text.replace(/\D/g, "");
 
 export default async function inicio(kit) {
   const { ROOT, CAPTURES, SIZES, THEMES, STATS, INDEX, MONTHS, DATES, DATED, UNTIL, ACCENT } = kit;
-  const { check, session, combobox, searchState, tipState, parseCsv, download, contrastReport, targetReport, overflowReport, markColours } = kit;
+  const { check, browser, session, combobox, searchState, tipState, parseCsv, download, contrastReport, targetReport, overflowReport, markColours } = kit;
   const recent = STATS.feeds.recentTrackedContracts;
   const monthly = STATS.viz.monthlyTracked;
   const pairs = STATS.viz.tierAPairs;
@@ -72,6 +74,11 @@ export default async function inicio(kit) {
     await s.open("/");
     await page.evaluate(() => document.fonts.ready);
     check(`${at}: título`, (await page.locator("h1").innerText()).replace(/\s+/g, " ") === "Pesquise nas declarações de interesses e nos contratos públicos");
+    const shell = await page.evaluate(targetReport, ".topo a, .topo button, .topo input, .rodape a");
+    check(`${at}: alvos da moldura`, shell.count > 5 && shell.small.length === 0, shell);
+    check(`${at}: aviso no rodapé`, (await page.locator(".rodape").innerText()).includes("não constitui, por si, indício de ilegalidade"));
+    const header = await page.locator(".topo").boundingBox();
+    check(`${at}: cabeçalho dentro do ecrã`, header.x === 0 && header.width === SIZES[size].width, header);
     const box = await combobox(page).boundingBox();
     check(`${at}: pesquisa à vista sem deslizar`, (await combobox(page).count()) === 1 && box.y > 0 && box.y + box.height <= SIZES[size].height, box);
     await page.screenshot({ path: join(CAPTURES, `inicio-${size}-${theme}-chegada.png`) });
@@ -114,6 +121,7 @@ export default async function inicio(kit) {
       return { out, named: [...main.querySelectorAll("tr")].filter((r) => r.textContent.includes("€") && r.querySelector('a[href^="/politicos/"]')).length };
     });
     check(`${at}: euros só nos contratos e no total`, euros.out.length === 0 && euros.named === 0, euros);
+    check(`${at}: sem listas de pessoas por valor`, !/Maiores exposições|Movimentos|Todos os pares|\btier\b/i.test(await page.locator("main").innerText()));
     check(`${at}: sem os valores mensais nos dados da página`, !(await page.content()).includes(String(max[2])));
     check(`${at}: sem ligações à pesquisa que ainda não existe`, (await page.locator('a[href^="/pesquisa"]').count()) === 0);
 
@@ -282,10 +290,182 @@ export default async function inicio(kit) {
     const ring = document.querySelector("line.g-anel");
     const line = document.querySelector("[data-lida]");
     return {
-      visible: !tip.hidden && box.left >= 0 && box.right <= innerWidth && box.top >= 0 && box.bottom <= innerHeight, text: tip.textContent,
+      key: line?.dataset.marca, visible: !tip.hidden && box.left >= 0 && box.right <= innerWidth && box.top >= 0 && box.bottom <= innerHeight, text: tip.textContent,
       ends: ring && ["x1", "y1", "x2", "y2"].map((k) => ring.getAttribute(k)).join(), ring: ring && getComputedStyle(ring).stroke, line: line && getComputedStyle(line).stroke,
     };
   });
+
+  /** Points along every line drawn in a group, in the window, with the distance to the nearest other line. */
+  const pointsOf = (svg) => {
+    svg.scrollIntoView({ block: "center" });
+    const lines = [...svg.querySelectorAll("[data-marca]")].map((line) => {
+      const { a, d, e, f } = line.getScreenCTM();
+      const [x1, x2] = [line.x1, line.x2].map((v) => v.baseVal.value * a + e);
+      const [y1, y2] = [line.y1, line.y2].map((v) => v.baseVal.value * d + f);
+      const at = (t) => [x1 + (x2 - x1) * t, y1 + (y2 - y1) * t];
+      return { key: line.dataset.marca, tip: line.dataset.tip, ends: ["x1", "y1", "x2", "y2"].map((k) => line.getAttribute(k)).join(), at };
+    });
+    return lines.flatMap(({ key, tip, ends, at }) => [0.2, 0.35, 0.5, 0.65, 0.8].map((t) => {
+      const [x, y] = at(t);
+      const others = lines.filter((l) => l.key !== key).flatMap((l) => Array.from({ length: 1001 }, (_, i) => l.at(i / 1000)));
+      return { key, tip, ends, t, x, y, close: others.some(([p, q]) => Math.hypot(p - x, q - y) <= 3) };
+    }));
+  };
+
+  async function checkLines(size, theme) {
+    const phone = size === "phone";
+    const s = await session(size, theme, { isMobile: phone });
+    const { page } = s;
+    const at = `${s.label} grupos`;
+    await s.open("/?grp=todos");
+    await page.evaluate(() => document.fonts.ready);
+    const plots = page.locator("#g-grupos [data-grafico]");
+    const read = new Set();
+    const wrong = [];
+    let [tried, close] = [0, 0];
+    for (let i = 0; i < (await plots.count()); i++) {
+      const points = await plots.nth(i).evaluate(pointsOf);
+      // The scroll that brought it here would close the tip.
+      await page.waitForTimeout(150);
+      for (const { key, tip, ends, t, x, y, ...point } of points) {
+        if (point.close) {
+          close++;
+          continue;
+        }
+        tried++;
+        // Nothing may be left from the point before.
+        await page.keyboard.press("Escape");
+        if (phone) await page.touchscreen.tap(x, y);
+        else await page.mouse.move(x, y);
+        const got = await lineTip(page);
+        if (got.visible && got.key === key && got.text === tip && got.ends === ends) read.add(key);
+        else wrong.push([key, t, got.key, got.text]);
+      }
+    }
+    console.log(`${at}: ${tried} pontos lidos nas linhas, ${close} de fora por outra linha passar a 3 px ou menos`);
+    check(`${at}: cada ponto de uma linha lê essa linha, com o seu realce`, tried > 0 && wrong.length === 0, wrong);
+    check(`${at}: todas as linhas lidas`, same([...read].sort(), linked), [read.size, linked.length]);
+    for (const key of OVERLAPPING) check(`${at}: linha ${key} lida como ela própria`, read.has(key) && !wrong.some(([k]) => k === key));
+    check(`${at}: tocar nas linhas não sai da página`, new URL(page.url()).pathname === "/", page.url());
+    await s.context.close();
+  }
+
+  /** The other drawings read the nearest mark by column and then by height, worked out here from the boxes. */
+  async function checkColumns(size, theme) {
+    const phone = size === "phone";
+    const s = await session(size, theme, { isMobile: phone });
+    const { page } = s;
+    for (const [path, name, selector] of [
+      ["/design/", "anos", "#g-anos-escuro [data-medida]:not([hidden]) [data-grafico]"],
+      ["/design/", "partes", "#g-adj-escuro [data-medida]:not([hidden]) [data-grafico]"],
+      ["/politicos/5204/", "sobreposição", "#g-sob [data-grafico]"],
+    ]) {
+      await s.open(path);
+      await page.evaluate(() => document.fonts.ready);
+      const points = await page.locator(selector).first().evaluate((plot) => {
+        plot.scrollIntoView({ block: "center" });
+        const frame = plot.getBoundingClientRect();
+        const marks = [...plot.querySelectorAll("[data-marca]")].map((m) => [m.dataset.marca, m.getBoundingClientRect()]);
+        const gap = (value, from, to) => Math.max(from - value, value - to, 0);
+        const across = [0.03, 0.17, 0.31, 0.45, 0.59, 0.73, 0.87, 0.97];
+        const down = [0.06, 0.2, 0.34, 0.5, 0.66, 0.8, 0.94];
+        const grid = across.flatMap((h) => down.map((v) => [frame.x + frame.width * h, frame.y + frame.height * v]));
+        // A tap on a name, or beside it, opens its page.
+        const names = [...document.querySelectorAll("a")].map((e) => e.getBoundingClientRect());
+        const free = grid.filter(([x, y]) => plot.contains(document.elementFromPoint(x, y)) &&
+          names.every((b) => gap(x, b.left, b.right) + gap(y, b.top, b.bottom) > 12));
+        return free.map(([x, y]) => {
+          const [[key]] = marks.map(([k, b]) => [k, gap(x, b.left, b.right) * 1000 + gap(y, b.top, b.bottom)]).sort((a, b) => a[1] - b[1]);
+          return { x, y, key };
+        });
+      });
+      await page.waitForTimeout(150);
+      const wrong = [];
+      for (const { x, y, key } of points) {
+        await page.keyboard.press("Escape");
+        if (phone) await page.touchscreen.tap(x, y);
+        else await page.mouse.move(x, y);
+        const got = await page.evaluate(() => {
+          const [tip, mark] = [document.querySelector("[data-dica]"), document.querySelector("[data-lida]")];
+          return !tip.hidden && mark?.dataset.tip === tip.textContent && mark.dataset.marca;
+        });
+        if (got !== key) wrong.push([x, y, key, got]);
+      }
+      const keys = new Set(points.map((p) => p.key)).size;
+      check(`${s.label} ${name}: lê a marca mais próxima por coluna e depois por altura`, points.length >= 15 && keys > 3 && wrong.length === 0, [points.length, keys, wrong]);
+    }
+    await s.context.close();
+  }
+
+  /** The file drawn by itself: what is left of each mark after clipping, per group. */
+  const drawnGroups = () => {
+    const root = document.querySelector("body > svg");
+    const origin = root.getBoundingClientRect();
+    const seen = (e) => {
+      const { left, top, right, bottom } = e.getBoundingClientRect();
+      const box = { left, top, right, bottom };
+      for (let p = e.parentElement; p !== root; p = p.parentElement) {
+        if (!(p instanceof SVGSVGElement) || getComputedStyle(p).overflow === "visible") continue;
+        // The matrix of a nested drawing starts at its own corner.
+        const { e: x, f: y } = p.getScreenCTM();
+        box.left = Math.max(box.left, x);
+        box.top = Math.max(box.top, y);
+        box.right = Math.min(box.right, x + p.width.baseVal.value);
+        box.bottom = Math.min(box.bottom, y + p.height.baseVal.value);
+      }
+      return { x: (left + right) / 2 - origin.x, y: (top + bottom) / 2 - origin.y, width: box.right - box.left, height: box.bottom - box.top, fill: getComputedStyle(e).fill };
+    };
+    return [...root.children].filter((e) => e.matches("svg") && e.querySelector("text")).map((panel) => {
+      const { e: x, f: y } = panel.getScreenCTM();
+      const line = ({ x1, y1, x2, y2 }) => [x1, y1, x2, y2].map((v, i) => v.baseVal.value + (i % 2 ? y - origin.y : x - origin.x));
+      return {
+        squares: [...panel.querySelectorAll("rect")].filter((r) => getComputedStyle(r).fill !== "none").map(seen),
+        circles: [...panel.querySelectorAll("circle")].map(seen),
+        lines: [...panel.querySelectorAll("line")].map(line),
+      };
+    });
+  };
+
+  /** Colours of the PNG at some offsets from the middle of each mark, in units of the drawing. */
+  const pixelsAt = async ([data, spots, offsets]) => {
+    const image = new Image();
+    image.src = `data:image/png;base64,${data}`;
+    await image.decode();
+    const canvas = document.createElement("canvas");
+    [canvas.width, canvas.height] = [image.width, image.height];
+    const context = canvas.getContext("2d");
+    context.drawImage(image, 0, 0);
+    const scale = image.width / document.querySelector("body > svg").getBoundingClientRect().width;
+    const colour = (x, y) => `rgb(${[...context.getImageData(Math.floor(x * scale), Math.floor(y * scale), 1, 1).data.slice(0, 3)].join(", ")})`;
+    return spots.map(({ x, y }) => offsets.map(([dx, dy]) => colour(x + dx, y + dy)));
+  };
+
+  /** Every entity a square, every holder a circle and every declaration a line, in both files. */
+  async function checkGroupImage(at, svg, png) {
+    const context = await browser.newContext({ offline: true });
+    const alone = await context.newPage();
+    await alone.setContent(`<body style="margin:0">${svg}</body>`);
+    const groups = await alone.evaluate(drawnGroups);
+    const [squares, circles, lines] = ["squares", "circles", "lines"].map((kind) => groups.flatMap((g) => g[kind]));
+    const count = (part) => new Set(linked.map((key) => key.split("|")[part])).size;
+    const [holders, entities] = [count(0), count(1)];
+    const counts = [squares.length, circles.length, lines.length];
+    check(`${at}: um quadrado por entidade, um círculo por titular, uma linha por par`, same(counts, [entities, holders, linked.length]), [counts, entities, holders]);
+    const near = (a, b) => Math.abs(a - b) < 0.1;
+    check(`${at}: quadrados inteiros no SVG, de 10×10`, squares.length > 0 && squares.every((q) => near(q.width, 10) && near(q.height, 10)), squares.slice(0, 3));
+    check(`${at}: círculos inteiros no SVG`, circles.length > 0 && circles.every((c) => near(c.width, 11) && near(c.height, 11)), circles.slice(0, 3));
+    check(`${at}: cada linha vai de um quadrado a um círculo`, groups.every((g) => g.lines.every(([x1, y1, x2, y2]) =>
+      g.squares.some((q) => near(q.x, x1) && near(q.y, y1)) && g.circles.some((c) => near(c.x, x2) && near(c.y, y2)))));
+    const card = await alone.locator("body > svg > rect").first().evaluate((e) => getComputedStyle(e).fill);
+    const data = png.toString("base64");
+    // The corners tell a square from the end of a line; the last point is just outside, on the side without lines.
+    const corners = await alone.evaluate(pixelsAt, [data, squares, [[-4, -4], [4, -4], [-4, 4], [4, 4], [-7, 0]]]);
+    const missing = corners.filter((colours, i) => !same(colours, [...Array(4).fill(squares[i].fill), card]));
+    check(`${at}: um quadrado pintado no PNG em cada entidade`, corners.length === entities && missing.length === 0, [missing.length, missing[0], squares[0]?.fill, card]);
+    const round = await alone.evaluate(pixelsAt, [data, circles, [[0, 0], [5, -5]]]);
+    check(`${at}: um círculo pintado no PNG em cada titular`, round.length === holders && round.every((colours, i) => same(colours, [circles[i].fill, card])), round[0]);
+    await context.close();
+  }
 
   async function checkGroups(size, theme) {
     const s = await session(size, theme, { permissions: ["clipboard-read", "clipboard-write"], isMobile: size === "phone" });
@@ -369,6 +549,7 @@ export default async function inicio(kit) {
     check(`${at}: SVG com todos os grupos, sem ligações nem dependências`, (svg.match(/<circle/g) ?? []).length >= total && svg.includes("participação social declarada") && !/var\(|class=|href=/.test(svg));
     const png = await download(page, () => page.locator("#g-grupos [data-imagem=png]").click());
     writeFileSync(join(CAPTURES, `grupos-${size}-${theme}-imagem.png`), png.bytes);
+    await checkGroupImage(`${at} imagem`, svg, png.bytes);
     await page.locator("#g-grupos [data-nome]").last().click();
     await page.waitForURL(/\/politicos\/\d+\/$/);
     check(`${at}: o nome abre a página`, true);
@@ -381,6 +562,8 @@ export default async function inicio(kit) {
       await checkRecent(size, theme);
       await checkMonths(size, theme);
       await checkGroups(size, theme);
+      await checkLines(size, theme);
+      await checkColumns(size, theme);
     }
     await checkMotion(size);
   }

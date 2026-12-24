@@ -208,10 +208,22 @@ function showTip(target: Element, at?: { clientX: number; clientY: number }): vo
   place(target, at);
 }
 
-/** The nearest mark: first by column, then by height. */
+/** From a point of the window to a drawn line. */
+function distanceToLine(line: SVGLineElement, x: number, y: number): number {
+  const screen = line.getScreenCTM()!;
+  const end = (px: SVGAnimatedLength, py: SVGAnimatedLength) => new DOMPoint(px.baseVal.value, py.baseVal.value).matrixTransform(screen);
+  const [from, to] = [end(line.x1, line.y1), end(line.x2, line.y2)];
+  const [dx, dy] = [to.x - from.x, to.y - from.y];
+  const along = ((x - from.x) * dx + (y - from.y) * dy) / (dx * dx + dy * dy);
+  const at = Math.min(Math.max(along, 0), 1);
+  return Math.hypot(from.x + at * dx - x, from.y + at * dy - y);
+}
+
+/** The nearest mark: first by column, then by height. The boxes of slanted lines overlap, so a line is measured itself. */
 function nearest(plot: Element, { clientX, clientY }: PointerEvent): Element | undefined {
   const gap = (value: number, from: number, to: number) => Math.max(from - value, value - to, 0);
   const distance = (mark: Element) => {
+    if (mark instanceof SVGLineElement) return distanceToLine(mark, clientX, clientY);
     const box = mark.getBoundingClientRect();
     return gap(clientX, box.left, box.right) * 1000 + gap(clientY, box.top, box.bottom);
   };
