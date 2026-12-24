@@ -11,12 +11,12 @@ const CASES = {
 const pathOf = (id) => `/findings/${id}/`;
 export const routes = ["/findings/", ...Object.keys(CASES).map(pathOf)];
 
-const MONEY = /.{0,30}(?:\p{Sc}|\beuros?\b|\beur\b|valueEUR|contractValue|\btier\b).{0,20}/iu;
+const MONEY = /.{0,30}(?:\p{Sc}|\beuros?\b|\beur\b|valueEUR|contractValue|\btier\b|Exposição total).{0,20}/iu;
 const count = (rows, key) => rows.reduce((all, row) => all.set(key(row), (all.get(key(row)) ?? 0) + 1), new Map());
 const day = (iso) => iso.slice(0, 10);
 
 export default async function checkCases(kit) {
-  const { ROOT, DIST, CAPTURES, SIZES, THEMES, STATS, check, session, inWords, contrastReport, targetReport, overflowReport, parseCsv, download, overlapIn, tipState } = kit;
+  const { ROOT, DIST, CAPTURES, SIZES, THEMES, STATS, INDEX, check, session, inWords, contrastReport, targetReport, overflowReport, parseCsv, download, overlapIn, tipState } = kit;
   const words = (date) => inWords(day(date).split("-"));
   const files = readdirSync(join(ROOT, "findings")).filter((f) => f.endsWith(".json")).map((f) => JSON.parse(readFileSync(join(ROOT, "findings", f), "utf8")));
   const fileOf = (id) => files.find((f) => f.findingId === id);
@@ -40,12 +40,29 @@ export default async function checkCases(kit) {
     check(`${at}: sem dinheiro no que a página envia`, !found, found?.[0]);
   };
 
+  /** The first stamp of the page, in view: where the data comes from and its day. */
+  const stamped = async (at, page, date) => {
+    const stamp = await page.locator("main .ds-fonte").first().innerText();
+    check(`${at}: fonte e data`, stamp.startsWith("EpT · ") && stamp.endsWith(`dados de ${words(date)}`), stamp);
+  };
+  /** Header and footer, whole and in place. */
+  const framed = async (at, page, size) => {
+    const shell = await page.evaluate(targetReport, ".topo a, .topo button, .topo input, .rodape a");
+    check(`${at}: alvos da moldura`, shell.count > 5 && shell.small.length === 0, shell);
+    check(`${at}: aviso no rodapé`, (await page.locator(".rodape").innerText()).includes("não constitui, por si, indício de ilegalidade"));
+    const header = await page.locator(".topo").boundingBox();
+    check(`${at}: cabeçalho dentro do ecrã`, header.x === 0 && header.width === SIZES[size].width, header);
+  };
+
   async function checkList(size, theme) {
     const s = await session(size, theme);
     const { page } = s;
     const at = `${s.label} lista de casos`;
     await s.open("/findings/");
+    await framed(at, page, size);
     await inOrder(at, page, [".capa h1", "main .ds-aviso", "#tabela-casos"]);
+    // The list is as old as its oldest case.
+    await stamped(at, page, Object.keys(CASES).map((id) => fileOf(id).generatedAt).sort()[0]);
     const rows = await tableRows(page, "tabela-casos");
     check(`${at}: só os publicados, com registos, contratos e datas`, rows.length === 2 && rows.every((row) => {
       const id = Object.keys(CASES).find((one) => row.case.href === pathOf(one));
@@ -180,6 +197,7 @@ export default async function checkCases(kit) {
     await s.open(pathOf(id));
     await page.evaluate(() => document.fonts.ready);
     await inOrder(at, page, [".capa h1", "#declarado", "main .ds-aviso", "#citacao", "#g-sob", "#texto"]);
+    await stamped(at, page, fileOf(id).generatedAt);
     await checkDates(at, page, id);
     await checkText(at, page, id);
     await checkOverlap(at, page, id);
@@ -235,6 +253,24 @@ export default async function checkCases(kit) {
     await s.context.close();
   }
 
+  /** The cards that lead to a case count what the case counts. */
+  async function checkCards(size) {
+    const s = await session(size, "dark");
+    // A duplicate holder number only redirects.
+    const canonical = new Map(INDEX.a);
+    for (const [id, { said }] of Object.entries(CASES)) {
+      const { politico, company, contracts } = fileOf(id);
+      const years = contracts.supplier.map((c) => c.signingDate.slice(0, 4)).sort();
+      const wanted = `${said} da entidade no caso, ${years[0]}–${years.at(-1)}`;
+      for (const path of ["/", `/politicos/${canonical.get(politico.holderId) ?? politico.holderId}/`, `/empresas/${company.nif}/`]) {
+        await s.open(path);
+        const lines = await s.page.locator(`main article:has(a[href="${pathOf(id)}"]) p`).allTextContents();
+        check(`${s.label} ${path}: cartão do caso ${id}`, lines.some((line) => line.trim() === wanted), lines);
+      }
+    }
+    await s.context.close();
+  }
+
   /** Reads the whole site. A failure gives numbers only: the cases concern named people. */
   function checkUnpublished() {
     const hidden = files.filter((f) => f.status !== "published").map((f) => f.findingId);
@@ -256,6 +292,7 @@ export default async function checkCases(kit) {
       for (const id of Object.keys(CASES)) await checkCase(size, theme, id);
     }
     for (const id of Object.keys(CASES)) await checkAddress(size, id);
+    await checkCards(size);
   }
   for (const id of Object.keys(CASES)) await checkPreview(id);
 }
