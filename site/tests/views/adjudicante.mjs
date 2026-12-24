@@ -124,6 +124,8 @@ export default async function adjudicante(kit) {
       all.map((row) => wanted.map((k) => row.querySelector(`[data-coluna=${k}]`).dataset.valor)), keys);
     const listed = await cells("tabela-entidades", ["nif", "contratos", "valor_eur", "link"]);
     check(`${at}: todas as entidades, com os seus valores`, same(listed.map((r) => r.join()).toSorted(), tracked.companies.map((c) => [c.nif, c.contractCount, c.totalValueEUR, CLASSES[c.tier]].join()).toSorted()), listed[0]);
+    const cited = await page.locator("#entidades .ds-fonte").first().innerText();
+    check(`${at}: as entidades citam a EpT, de onde vem o tipo de ligação, e o BASE`, cited.includes("EpT") && cited.includes("BASE"), cited);
     check(`${at}: Por ano = ficheiro`, same((await cells("tabela-anos", ["ano", "contratos", "valor_eur"])).map((r) => r.map(Number)), tracked.perYear));
     await page.screenshot({ path: join(CAPTURES, `adjudicante-${nif}-tabelas-${size}-${theme}.png`), fullPage: true });
     await s.context.close();
@@ -208,7 +210,7 @@ export default async function adjudicante(kit) {
     await s.context.close();
   }
 
-  /** Every built buyer page: what it links to exists, and no priced line names a holder. */
+  /** Every built buyer page: what it links to exists, no priced line names a holder, and its sentences are true of it. */
   function checkEveryPage() {
     const exists = new Map();
     const built = (path) => {
@@ -216,7 +218,9 @@ export default async function adjudicante(kit) {
       return exists.get(path);
     };
     const all = readdirSync(join(DIST, "adjudicantes"), { withFileTypes: true }).filter((e) => /^\d{9}$/.test(e.name)).map((e) => e.name);
-    const faults = { missing: [], priced: [], described: [], words: [] };
+    const faults = { missing: [], priced: [], described: [], words: [], registry: [] };
+    const saysNoYears = [];
+    let registries = 0;
     for (const nif of all) {
       const html = readFileSync(join(DIST, "adjudicantes", nif, "index.html"), "utf8");
       for (const [, path] of html.matchAll(/href="(\/(?:politicos|empresas|adjudicantes|findings|about)\/[^"#?]*)/g)) if (!built(path)) faults.missing.push([nif, path]);
@@ -224,11 +228,19 @@ export default async function adjudicante(kit) {
       if (html.match(/<meta[^>]*>/g).some((tag) => MONEY.test(tag))) faults.described.push(nif);
       const words = html.replace(/<script[^]*?<\/script>/g, "");
       if (/empresas seguidas/i.test(words) || /(?<![\d\u00a0])1 (?:contratos|entidades|titulares|linhas)\b|\b(?:NaN|undefined)\b/.test(words)) faults.words.push(nif);
+      if (words.includes("Por isso não há contratos por ano a mostrar")) saysNoYears.push(nif);
+      const [, registry] = words.match(/<section id="historico"[^>]*>([^]*?)<\/section>/) ?? [];
+      if (registry && !(registry.includes("Ficha no Portal BASE, como adjudicante") && registry.includes("É outra contagem, feita pelo Portal BASE: pode não coincidir com a dos contratos lidos por este sítio.") &&
+        !/todos os contratos/i.test(registry))) faults.registry.push(nif);
+      registries += Number(!!registry);
     }
     check("adjudicantes: todas as fichas construídas", all.length === INDEX.b.length && all.length > 2000, all.length);
     check("adjudicantes: só ligações para páginas que existem", faults.missing.length === 0 && exists.size > 1000, faults.missing.slice(0, 5));
     check("adjudicantes: nenhuma linha com valor nomeia um titular", faults.priced.length === 0, faults.priced.slice(0, 5));
     check("adjudicantes: descrições sem dinheiro", faults.described.length === 0, faults.described.slice(0, 5));
+    const undated = all.filter((nif) => fileOf(nif).perYear.length === 0);
+    check("adjudicantes: só as seis fichas sem contratos com data o dizem", undated.length === 6 && same(saysNoYears.toSorted(), undated.toSorted()), [saysNoYears.length, undated]);
+    check("adjudicantes: a ficha do Portal BASE é outra contagem", registries > 1000 && faults.registry.length === 0, [registries, faults.registry.slice(0, 5)]);
     check("adjudicantes: singular e palavras", faults.words.length === 0, faults.words.slice(0, 5));
   }
 
