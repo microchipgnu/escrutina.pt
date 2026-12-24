@@ -23,6 +23,7 @@ const TYPES = {
 const LEGACY = [
   "/", "/politicos/", "/politicos/pagina/2/", "/politicos/5204/",
   "/empresas/", "/empresas/501082522/", "/adjudicantes/", "/adjudicantes/501442600/", "/findings/",
+  "/adjudicantes/pagina/2/", "/findings/2026-04-celia-marques-odraude/", "/findings/2026-04-rodrigues-pinheiro-territorio-xxi/",
 ];
 const DELIVERED = ["/design/", "/about/"];
 const ENTITY = JSON.parse(readFileSync(join(ROOT, "datasets/rollups/empresas/501082522.json"), "utf8"));
@@ -31,6 +32,10 @@ const INDEX = JSON.parse(readFileSync(join(ROOT, "datasets/rollups/search-index.
 const VIEW_DIR = join(ROOT, "site/tests/views");
 const VIEWS = await Promise.all((existsSync(VIEW_DIR) ? readdirSync(VIEW_DIR) : []).filter((f) => f.endsWith(".mjs")).sort().map((f) => import(join(VIEW_DIR, f))));
 const VIEW_ROUTES = VIEWS.flatMap((v) => v.routes);
+/** Every route, whether or not a view file has taken it over. */
+const ROUTES = [...new Set([...LEGACY, ...DELIVERED, ...VIEW_ROUTES])];
+/** Lists that wait for their own section to say their source. */
+const UNSTAMPED = ["/adjudicantes/", "/adjudicantes/pagina/2/"];
 
 let passed = 0;
 const failures = [];
@@ -205,9 +210,10 @@ async function checkSurface(size, theme, path) {
   await s.context.close();
 }
 
-async function checkLegacyRoutes(size) {
+/** The frame of the site and its dated sources, on every route: no view has to repeat these. */
+async function checkRoutes(size) {
   const s = await session(size, "light");
-  for (const path of LEGACY.filter((p) => !VIEW_ROUTES.includes(p))) {
+  for (const path of ROUTES) {
     const response = await s.open(path);
     const at = `${s.label} ${path}`;
     check(`${at}: responde 200`, response.status() === 200, response.status());
@@ -220,6 +226,14 @@ async function checkLegacyRoutes(size) {
     check(`${at}: cabeçalho dentro do ecrã`, header.x === 0 && header.width === SIZES[size].width, header);
     const { page: sideways } = await s.page.evaluate(overflowReport);
     check(`${at}: sem deslocamento lateral`, sideways <= 0, sideways);
+    // A case has the date of its own data; the footer has that of the site.
+    const stamps = await s.page.locator("main .ds-fonte, .rodape .ds-fonte").evaluateAll((all) => all.map((e) => ({
+      text: e.textContent, source: !!e.querySelector("abbr"), dated: /dados de \d{1,2}\u00a0[a-z]{3}\u00a0\d{4}/.test(e.textContent), body: !!e.closest("main"),
+    })));
+    check(`${at}: cada fonte com a data dos dados`, (UNSTAMPED.includes(path) || stamps.some((e) => e.body)) && stamps.some((e) => !e.body) &&
+      stamps.every((e) => e.source && e.dated) && stamps.at(-1).text.includes(DATED), stamps.filter((e) => !e.source || !e.dated).slice(0, 3));
+    const internal = (await s.page.content()).match(/.{0,40}(?:valueEUR|\btier\b|Exposição total).{0,20}/i);
+    check(`${at}: sem termos internos`, !internal, internal?.[0]);
   }
   await s.open("/");
   await s.page.screenshot({ path: join(CAPTURES, `inicio-${size}-light.png`) });
@@ -240,7 +254,7 @@ async function checkUnlisted() {
   const s = await session("desktop", "dark");
   await s.open("/design/");
   check("/design/: noindex", (await s.page.locator('meta[name=robots][content="noindex"]').count()) === 1);
-  for (const path of [...LEGACY, ...DELIVERED]) {
+  for (const path of ROUTES) {
     await s.open(path);
     check(`${path}: não aponta para /design/`, (await s.page.locator('a[href^="/design"]').count()) === 0);
   }
@@ -1681,7 +1695,7 @@ async function checkNoPersonMoney(size) {
 /** Every shared card exists, at the size the page says. */
 async function checkPreviews() {
   const s = await session("desktop", "dark");
-  for (const path of ["/", "/politicos/5204/", "/findings/2026-04-celia-marques-odraude/", "/findings/2026-04-rodrigues-pinheiro-territorio-xxi/"]) {
+  for (const path of ROUTES) {
     await s.open(path);
     const meta = await s.page.locator("meta[property^='og:'], meta[name^='twitter:'], meta[name=description]").evaluateAll((all) => all.map((m) => m.content).join(" "));
     check(`partilha ${path}: texto sem dinheiro`, !/€|\beuros?\b/i.test(meta), meta);
@@ -1691,19 +1705,66 @@ async function checkPreviews() {
   await s.context.close();
 }
 
-/** Bare [data-tip] marks of the page bodies that keep their own markup for now. */
+/** Every tab id the entity page had before the redesign, on two entities that together have them all. */
+const OLD_TABS = {
+  501517227: ["fornecedor", "concorrente", "por-ano", "politicos", "procedimentos", "casos"],
+  680041982: ["fornecedor", "adjudicante", "concorrente", "por-ano", "politicos", "procedimentos"],
+};
+
+/** Controls of the earlier pages: bare tips, addresses of tabs, sorting and the next page of a list. */
 async function checkLegacyControls() {
-  const path = "/adjudicantes/501442600/";
-  if (VIEW_ROUTES.includes(path)) return;
   const s = await session("desktop", "dark");
   const { page } = s;
-  await s.open(path);
-  const old = page.locator("svg [data-tip]").first();
-  await old.hover();
-  const tip = await tipState(page);
-  check("ficha: a dica serve os gráficos antigos", tip.visible && tip.inside && tip.text === (await old.getAttribute("data-tip")), tip);
-  await page.mouse.move(2, 2);
-  check("ficha: a dica fecha fora do gráfico", !(await tipState(page)).visible);
+  // Only the home page still has marks outside the chart kit.
+  if (!VIEW_ROUTES.includes("/")) {
+    await s.open("/");
+    const old = page.locator("svg [data-tip]").first();
+    // Scrolling closes a tip: bring the mark into view first.
+    await old.scrollIntoViewIfNeeded();
+    await page.waitForTimeout(150);
+    await old.hover();
+    const tip = await tipState(page);
+    check("início: a dica serve os gráficos antigos", tip.visible && tip.inside && tip.text === (await old.getAttribute("data-tip")), tip);
+    await page.mouse.move(2, 2);
+    check("início: a dica fecha fora do gráfico", !(await tipState(page)).visible);
+  }
+
+  const shown = () => page.locator("[role=tabpanel]:not([hidden])").evaluateAll((all) => all.map((e) => e.id).join());
+  // The buyer page had no tabs then; its addresses are the ones it has now.
+  const addresses = [...Object.entries(OLD_TABS).map(([nif, ids]) => [`/empresas/${nif}/`, ids]), ["/adjudicantes/501442600/", ["entidades", "titulares", "anos"]]];
+  for (const [path, ids] of addresses) {
+    for (const id of ids) {
+      await s.open("/about/");
+      await s.open(`${path}#${id}`);
+      check(`${path}#${id}: abre o separador`, (await shown()) === id, await shown());
+    }
+    // The first tab is open anyway: ask for it from another one.
+    await page.evaluate((id) => (location.hash = id), ids[0]);
+    await page.waitForFunction((id) => !document.getElementById(id).hidden, ids[0], { timeout: 3000 }).catch(() => {});
+    check(`${path}#${ids[0]}: volta ao primeiro separador`, (await shown()) === ids[0], await shown());
+  }
+
+  for (const [path, table] of [["/empresas/501082522/", "tabela-fornecedora"], ["/adjudicantes/501442600/", "tabela-entidades"]]) {
+    await s.open(path);
+    const values = () => page.locator(`#${table} tbody tr:visible [data-coluna=valor_eur]`).evaluateAll((all) => all.map((e) => Number(e.dataset.valor)));
+    const before = await values();
+    for (const [way, sign] of [["descending", 1], ["ascending", -1]]) {
+      const header = page.locator(`#${table} th[data-coluna=valor_eur]`);
+      for (let i = 0; i < 2 && (await header.getAttribute("aria-sort")) !== way; i++) await header.locator("button").click();
+      const now = await values();
+      check(`${path} ${table}: ordena por valor, ${way}`, (await header.getAttribute("aria-sort")) === way && now.length === before.length && now.length > 25 &&
+        now[0] !== now.at(-1) && now.every((v, i) => i === 0 || sign * (now[i - 1] - v) >= 0), now.slice(0, 5));
+    }
+  }
+
+  for (const list of ["/politicos/", "/empresas/", "/adjudicantes/"]) {
+    const first = () => page.locator("main tbody tr a").first().getAttribute("href");
+    await s.open(list);
+    const before = await first();
+    await page.locator("nav[aria-label='Paginação'] a", { hasText: "seguinte" }).click();
+    await page.waitForURL(new RegExp(`${list}pagina/2/?$`));
+    check(`${list}: página seguinte`, (await first()) !== before, before);
+  }
   await s.context.close();
 }
 
@@ -1724,7 +1785,7 @@ try {
       await checkEdgeCases(size, theme);
       for (const id of Object.keys(TITULARES)) await checkTitular(size, theme, Number(id));
     }
-    await checkLegacyRoutes(size);
+    await checkRoutes(size);
     await checkTheme(size);
     await checkAnchors(size);
     await checkKeyboard(size);
