@@ -109,10 +109,14 @@ export interface ShareRow extends OpenRow {
 export const SHARE_ITEMS = 5;
 const REST_KEY = "outros";
 
+/** Largest first by one measure, then by name and number: the same order on every build. */
+export const byLargest = (measure: Measure) => (a: Part, b: Part): number =>
+  amount(b, measure) - amount(a, measure) || a.name.localeCompare(b.name, "pt") || (a.nif < b.nif ? -1 : 1);
+
 /**
- * The largest parts by value, whatever their sign, and all the others in one
- * row. The selection does not follow the measure: the same names answer both
- * questions.
+ * The largest parts, whatever their sign, and all the others in one row. They
+ * are chosen by value unless `by` says otherwise. The selection does not follow
+ * the measure: the same names answer both questions.
  *
  * Corrections can leave a row, or the others together, at zero or below. It
  * keeps its net value and has no share: shares are of the sum of the rows above
@@ -122,13 +126,15 @@ export function shareRows(
   parts: readonly Part[],
   whole: Amount & { distinct: number },
   measure: Measure,
-  noun: { key: string; label: string; rest: (n: number) => string },
+  /** `last` names a remainder of one in the legend. */
+  noun: { key: string; label: string; rest: (n: number) => string; last?: string },
+  by: Measure = "valor",
 ): { columns: OpenColumn[]; rows: ShareRow[]; legend: { mark: Mark; label: string }[] } {
   // Money is summed in cents.
   const unit = measure === "valor" ? 100 : 1;
   const sum = (values: readonly number[]) => values.reduce((n, v) => n + Math.round(v * unit), 0) / unit;
   const known = [...parts]
-    .sort((a, b) => b.valueEUR - a.valueEUR || a.name.localeCompare(b.name, "pt") || (a.nif < b.nif ? -1 : 1))
+    .sort(byLargest(by))
     .map((part) => ({ ...part, value: amount(part, measure) }));
 
   // Parts that were not given are known only by their number and joint net.
@@ -164,15 +170,15 @@ export function shareRows(
       { key: "parte", label: measure === "valor" ? "Parte do valor" : "Parte dos contratos", type: "share" },
     ],
     rows,
-    legend: shareLegend(rows, measure, unlisted),
+    legend: shareLegend(rows, measure, unlisted === 1 ? (noun.last ?? "o restante") : "restantes, em conjunto"),
   };
 }
 
 /** Only what these rows draw. */
-function shareLegend(rows: readonly ShareRow[], measure: Measure, others: number): { mark: Mark; label: string }[] {
+function shareLegend(rows: readonly ShareRow[], measure: Measure, others: string): { mark: Mark; label: string }[] {
   const legend: { mark: Mark; label: string }[] = [];
   if (rows.some((r) => !r.rest && r.value > 0)) legend.push({ mark: "serie", label: measure === "valor" ? "parte do valor" : "parte dos contratos" });
-  if (rows.some((r) => r.rest)) legend.push({ mark: "segundo", label: others === 1 ? "o restante" : "restantes, em conjunto" });
+  if (rows.some((r) => r.rest)) legend.push({ mark: "segundo", label: others });
   if (rows.some((r) => r.value <= 0)) legend.push({ mark: "vazia", label: "sem barra: zero ou menos" });
   return legend;
 }
@@ -293,7 +299,7 @@ function csvField(value: unknown): string {
 }
 
 /** The header, then the rows drawn in their order; each one carries its source and dates. */
-export function chartCsvLines(view: ChartView, stamp: Stamp): string[] {
+export function chartCsvLines(view: Pick<ChartView, "columns" | "rows">, stamp: Stamp): string[] {
   const keys = view.columns.map((c) => c.key);
   const origin = [stamp.sources.map((s) => SOURCES[s]).join(" · "), stamp.date, stamp.until];
   const lines = [

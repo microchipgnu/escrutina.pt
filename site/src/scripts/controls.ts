@@ -162,7 +162,7 @@ function mountDataTable(root: HTMLElement): void {
 }
 
 /** Every filtered table reads the chips again. */
-const FILTERED = "filtrado";
+export const FILTERED = "filtrado";
 
 function mountFilters(): void {
   const chips = [...document.querySelectorAll<HTMLElement>("[data-filtro]")];

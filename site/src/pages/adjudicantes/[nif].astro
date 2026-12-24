@@ -1,143 +1,268 @@
 ---
 import Base from "../../layouts/Base.astro";
-import Badge from "../../components/Badge.astro";
 import DataTable from "../../components/ds/DataTable.astro";
 import Disclaimer from "../../components/ds/Disclaimer.astro";
+import FilterChip from "../../components/ds/FilterChip.astro";
 import IdPill from "../../components/ds/IdPill.astro";
-import LinkKindTag from "../../components/ds/LinkKindTag.astro";
-import StatPanel from "../../components/StatPanel.astro";
-import Sparkline from "../../components/viz/Sparkline.astro";
-import { field, linkLabel } from "../../../../src/analysis/lib/person-guard";
+import Note from "../../components/ds/Note.astro";
+import PairTable from "../../components/ds/PairTable.astro";
+import ShareBars from "../../components/ds/ShareBars.astro";
+import SourceStamp from "../../components/ds/SourceStamp.astro";
+import StatPanel from "../../components/ds/StatPanel.astro";
+import Tabs from "../../components/ds/Tabs.astro";
+import TypeBadge from "../../components/ds/TypeBadge.astro";
+import YearBars from "../../components/ds/YearBars.astro";
+import { buyerEntities, buyerPairs, buyerShares, buyerYears, linkFilters, pairScopes, type Pages } from "../../../../src/analysis/lib/buyer";
+import { SHARE_ITEMS, yearRows, type Measure } from "../../../../src/analysis/lib/explorer";
+import { field } from "../../../../src/analysis/lib/person-guard";
 import { isPersonalNif } from "../../../../src/analysis/lib/publication";
-import { dataStamp, getSearchIndex, getAdjudicanteRollup, formatEUR, contractPeriod } from "../../lib/data";
-import {
-  formatCompactEUR,
-  formatCount,
-  baseEntitySearchUrl,
-} from "../../lib/ui";
+import { dataStamp, getAdjudicanteRollup, getSearchIndex, getSiteStats } from "../../lib/data";
+import { baseEntitySearchUrl, formatCompactEUR, formatCount, formatExactEUR, ofContracts } from "../../lib/ui";
 
 export async function getStaticPaths() {
-  return getSearchIndex().b.map(([nif]) => ({ params: { nif: String(nif) } }));
+  const { p, e, b } = getSearchIndex();
+  const pages: Pages = { entity: new Set(e.map(([nif]) => nif)), holder: new Set(p.map(([id]) => id)) };
+  return b.map(([nif]) => ({ params: { nif: String(nif) }, props: { pages } }));
 }
 
+const { pages } = Astro.props as { pages: Pages };
 const nif = String(Astro.params.nif);
-const a = getAdjudicanteRollup(nif);
-if (!a) throw new Error(`rollup em falta para o adjudicante ${nif}`);
+const buyer = getAdjudicanteRollup(nif);
+if (!buyer) throw new Error(`rollup em falta para o adjudicante ${nif}`);
 
-const { companies, holders, perYear } = a.tracked;
-/** One row per declared entity and holder, by the holder's name. */
-const nameOf = new Map(companies.map((c) => [c.nif, c]));
-const pairs = holders
-  .flatMap(({ nif: entity, holders: named }) => named.map((h) => ({ ...h, entity: nameOf.get(entity)! })))
-  .sort((x, y) => x.name.localeCompare(y.name, "pt") || x.holderId - y.holderId || x.entity.name.localeCompare(y.entity.name, "pt"));
-const holderCount = new Set(pairs.map((p) => p.holderId)).size;
+const { name, tracked, lifetime } = buyer;
+const { contractYears, lastContractDate } = getSiteStats().corpus;
+const [from, to] = contractYears;
+const stamp = dataStamp("EpT", "BASE");
+const baseStamp = dataStamp("BASE");
+const shownNif = isPersonalNif(nif) ? null : nif;
 
-const description =
-  `${a.name}: ${formatEUR(a.tracked.totalValueEUR)} adjudicados a ` +
-  `${companies.length} empresas declaradas por titulares de cargos políticos.`;
+const contracts = (n: number) => `${formatCount(n)} ${n === 1 ? "contrato" : "contratos"}`;
+/** Millions fit a phone in one line; the exact sum goes below. */
+const amount = (n: number) => (n >= 1e6
+  ? { value: formatCompactEUR(n), note: `soma do preço contratual: ${formatExactEUR(n)}` }
+  : { value: formatExactEUR(n), note: "soma do preço contratual" });
+const declared = (n: number) => `${formatCount(n)} ${n === 1 ? "entidade declarada" : "entidades declaradas"}`;
+
+const { series, dated, undated, withoutBar } = buyerYears(tracked);
+const entities = buyerEntities(tracked, pages);
+const pairs = buyerPairs(tracked, pages);
+const holders = pairScopes(pairs)[0]!.holders;
+const filters = linkFilters(entities);
+
+/** What has no year, in words, for beside the chart and the table of years. */
+const outside = undated.count === 0
+  ? ""
+  : `Há mais ${contracts(undated.count)} sem data de assinatura, no valor de ${formatExactEUR(undated.valueEUR)}: ${undated.count === 1 ? "não entra" : "não entram"} em nenhum ano.`;
+const undatedOnly = tracked.contractCount === 1
+  ? `O único contrato com uma entidade declarada, no valor de ${formatExactEUR(tracked.totalValueEUR)}, não tem data de assinatura. Por isso não há contratos por ano a mostrar.`
+  : `Nenhum dos ${contracts(tracked.contractCount)} com entidades declaradas, no valor total de ${formatExactEUR(tracked.totalValueEUR)}, tem data de assinatura. Por isso não há contratos por ano a mostrar.`;
+const noBar = withoutBar.length === 0
+  ? ""
+  : `Em ${new Intl.ListFormat("pt").format(withoutBar.map(String))}, o valor líquido é zero ou menos: fica sem barra.`;
+
+const MEASURES: Measure[] = ["valor", "contratos"];
+const chart = {
+  subject: `${name}${shownNif ? ` (NIF ${nif})` : ""}`,
+  stamp: baseStamp,
+  file: shownNif ? `adjudicante-${nif}` : "adjudicante",
+};
+const YEARS_TITLE = "Contratos com entidades declaradas, por ano";
+const party = `em que ${name} é a entidade adjudicante e a fornecedora é uma entidade declarada`;
+const years = dated.count > 0 && {
+  ...chart,
+  id: "anos",
+  title: YEARS_TITLE,
+  extent: `${from}–${to}`,
+  unit: "um ano de assinatura",
+  views: MEASURES.map((measure) => ({
+    measure,
+    ...yearRows(series, contractYears, measure, lastContractDate),
+    sentence: [
+      measure === "valor"
+        ? `Soma do preço contratual, em euros, ${ofContracts(dated.count)} com data de assinatura ${party}, por ano de assinatura.`
+        : `Número de contratos, num total de ${formatCount(dated.count)} com data de assinatura, ${party}, por ano de assinatura.`,
+      outside,
+      measure === "valor" ? noBar : "",
+    ].filter(Boolean).join(" "),
+    filter: `${undated.count > 0 ? `Só contratos com data de assinatura: ${formatCount(dated.count)} de ${formatCount(tracked.contractCount)}.` : "Nenhum."} Todos os anos do período, também os que não têm contratos.`,
+    order: "Do ano mais antigo para o mais recente",
+    legend: [
+      { mark: "serie", label: measure === "valor" ? "preço contratual no ano" : "contratos no ano" },
+      { mark: "parcial", label: `${to}: ano incompleto` },
+    ] as const,
+  })),
+};
+
+const everyone = entities.length <= SHARE_ITEMS;
+const single = entities.length - SHARE_ITEMS === 1;
+const others = single ? "a restante" : "as restantes";
+const shares = {
+  ...chart,
+  id: "ent",
+  title: "Entidades declaradas com mais contratos",
+  extent: everyone ? (entities.length === 1 ? "uma só entidade" : `todas as ${entities.length}`) : `as ${SHARE_ITEMS} com mais contratos e ${others}`,
+  unit: everyone || single ? "uma entidade declarada" : "uma entidade declarada, ou as restantes em conjunto",
+  views: MEASURES.map((measure) => ({
+    measure,
+    ...buyerShares(tracked, measure, pages),
+    sentence:
+      (measure === "valor"
+        ? `Soma do preço contratual, em euros, ${ofContracts(tracked.contractCount)} ${party}, por entidade.`
+        : `Número de contratos, num total de ${formatCount(tracked.contractCount)}, ${party}, por entidade.`) +
+      (everyone ? "" : ` As ${SHARE_ITEMS} entidades são as que têm mais contratos, nas duas medidas.`),
+    filter: everyone
+      ? "Nenhum. Todas as entidades declaradas, uma a uma."
+      : `As ${SHARE_ITEMS} entidades declaradas com mais contratos, uma a uma; ${others} ${single ? "na última" : "numa só"} linha.`,
+    order: `Do maior número de contratos para o menor, nas duas medidas; em caso de empate, por nome${everyone ? "" : `; ${others} no fim`}`,
+  })),
+};
+
+const TABLES = "tabela-entidades tabela-titulares";
+const tabs = [
+  { id: "entidades", label: "Entidades contratadas", count: entities.length },
+  { id: "titulares", label: "Por titular", count: holders },
+  { id: "anos", label: "Por ano", count: series.length },
+];
+
+const description = `${name}: ${contracts(tracked.contractCount)} com ${declared(entities.length)}, como adjudicante no Portal BASE. Dados de ${stamp.date}.`;
 ---
 
-<Base title={a.name} description={description}>
-  <a href="/adjudicantes" class="backlink">adjudicantes / {nif}</a>
-
-  <div style="display:flex; align-items:center; gap:0.5rem; flex-wrap:wrap; margin-bottom:0.5rem;">
-    <Badge variant="ok" label="adjudicante" />
-  </div>
-  <h1 style="margin-bottom:0.5rem;">{a.name}</h1>
-  <div style="display:flex; gap:0.5rem; flex-wrap:wrap; margin-bottom:0.5rem;">
-    <IdPill value={nif} label={`NIF ${nif}`} />
-    <IdPill
-      value={nif}
-      label="Portal BASE"
-      href={baseEntitySearchUrl(nif)}
-      external
-      copy={false}
-    />
-  </div>
-
-  <StatPanel
-    items={[
-      {
-        label: "Adjudicado a empresas seguidas",
-        value: formatEUR(a.tracked.totalValueEUR),
-        note: `${formatCount(a.tracked.contractCount)} contratos · ${contractPeriod()}${
-          a.lifetime
-            ? ` · registo BASE completo como adjudicante: ${formatCount(a.lifetime.buyerCount)} / ${formatCompactEUR(a.lifetime.buyerTotalEUR)}`
-            : ""
-        }`,
-      },
-      {
-        label: "Empresas seguidas",
-        value: formatCount(companies.length),
-        note: "com ligação declarada por titular de cargo político",
-      },
-      {
-        label: "Titulares",
-        value: formatCount(holderCount),
-        note: "com ligação declarada a estas entidades",
-      },
-    ]}
-  />
-
-  {perYear.length > 0 && (
-    <div class="viz-card" style="margin-bottom:2rem; max-width:480px;">
-      <p class="viz-title">Adjudicações a empresas seguidas · por ano</p>
-      <Sparkline series={perYear} width={420} height={64} />
-    </div>
+<Base title={name} description={description}>
+  <a href="/adjudicantes/" class="ligacao">Adjudicantes</a>
+  <p style="margin: 0;"><TypeBadge type="adjudicante" /></p>
+  <h1 style="margin-bottom: 0.35rem;">{name}</h1>
+  <p style="margin: 0 0 var(--e2);">Contratos deste adjudicante com entidades que constam de declarações de titulares.</p>
+  {shownNif && (
+    <p style="margin: 0 0 var(--e4);">
+      <IdPill value={nif} label={`NIF ${nif}`} />
+      <a class="ligacao" href={baseEntitySearchUrl(nif)} rel="external noopener" target="_blank">Entidade no Portal BASE</a>
+    </p>
   )}
 
-  <h2>Empresas seguidas adjudicatárias</h2>
-  <p class="small muted" style="max-width:68ch;">
-    Entidades declaradas por titulares a quem este adjudicante atribuiu
-    contratos. O tipo de ligação é atribuído automaticamente a partir do
-    texto declarado.
-  </p>
-  <div class="table-wrap">
-    <table class="data">
-      <thead>
-        <tr>
-          <th>Empresa</th>
-          <th>Tipo de ligação</th>
-          <th class="num">Contratos</th>
-          <th class="num">Valor</th>
-        </tr>
-      </thead>
-      <tbody>
-        {companies.map((c) => (
-          <tr>
-            <td>
-              <a class="cell-main" href={`/empresas/${c.nif}`}>{c.name}</a>
-              {!isPersonalNif(c.nif) && <span class="cell-sub mono">{c.nif}</span>}
-            </td>
-            <td>
-              {c.tier ? (
-                <LinkKindTag label={linkLabel(c.tier)} />
-              ) : (
-                <span class="muted tiny">—</span>
-              )}
-            </td>
-            <td class="num">{formatCount(c.contractCount)}</td>
-            <td class="num">{formatCompactEUR(c.totalValueEUR)}</td>
-          </tr>
-        ))}
-      </tbody>
-    </table>
+  <div class="g-lado">
+    {years ? <YearBars {...years} /> : (
+      <section class="ds-cartao" id="sem-anos">
+        <h3 class="ds-titulo">{YEARS_TITLE}</h3>
+        <p>{undatedOnly}</p>
+        <SourceStamp {...baseStamp} />
+      </section>
+    )}
+    <ShareBars {...shares} />
   </div>
 
-  <h2>Titulares e entidades declaradas</h2>
-  <div class="ds-limitada">
-  <DataTable
-    id="tabela-titulares"
-    scope="person"
-    caption="Titulares com ligação declarada a estas entidades"
-    empty="Sem titulares."
-    stamp={dataStamp("EpT", "BASE")}
-    columns={[field("holder"), field("holderId"), field("entity")]}
-    rows={pairs.map((p) => ({
-      cells: { holder: p.name, holderId: String(p.holderId), entity: p.entity.name },
-      hrefs: { holder: `/politicos/${p.holderId}/`, entity: `/empresas/${p.entity.nif}/` },
-    }))}
+  <h2>Contratos com entidades declaradas</h2>
+  <StatPanel
+    scope="organisation"
+    stamp={baseStamp}
+    items={[
+      {
+        label: "Contratos",
+        value: formatCount(tracked.contractCount),
+        note: undated.count > 0 ? `${dated.count > 0 ? formatCount(dated.count) : "nenhum"} com data de assinatura, ${formatCount(undated.count)} sem data` : `${from}–${to}`,
+      },
+      { label: "Valor", ...amount(tracked.totalValueEUR) },
+      { label: "Entidades declaradas", value: formatCount(entities.length), note: "contratadas por este adjudicante" },
+    ]}
   />
+  <StatPanel
+    scope="person"
+    stamp={stamp}
+    items={[
+      { ...field("holders"), value: holders, note: "que declararam alguma destas entidades" },
+      { ...field("pairs"), value: pairs.length, note: "um titular pode ter declarado várias entidades" },
+    ]}
+  />
+  <p>
+    <a class="ligacao" href="#entidades">{entities.length === 1 ? "Ver a entidade contratada" : `Ver as ${formatCount(entities.length)} entidades contratadas`}</a>{" · "}
+    <a class="ligacao" href="#titulares">{holders === 1 ? "Ver o titular" : `Ver os ${formatCount(holders)} titulares`}</a>{" · "}
+    <a class="ligacao" href="#anos">Ver por ano</a>
+  </p>
+
+  {lifetime && (
+    <section id="historico">
+      <h2>Todo o histórico no Portal BASE</h2>
+      <p class="texto">Todos os contratos em que é adjudicante, com qualquer fornecedora. É outro conjunto: não é o total dos gráficos nem das tabelas desta página.</p>
+      <StatPanel
+        scope="organisation"
+        stamp={{ sources: ["BASE"], date: stamp.date }}
+        items={[
+          { label: "Todos os contratos como adjudicante", value: formatCount(lifetime.buyerCount) },
+          { label: "Valor de todos esses contratos", ...amount(lifetime.buyerTotalEUR) },
+        ]}
+      />
+    </section>
+  )}
+
+  <h2>Entidades, titulares e anos</h2>
+  <p style="margin: 0 0 var(--e2);">Tipo de ligação da entidade</p>
+  <div class="ds-chips" role="group" aria-label="Filtrar entidades e titulares pelo tipo de ligação da entidade">
+    <FilterChip label="Todos os tipos" table={TABLES} column="link" param="lig" count={entities.length} />
+    {filters.map(({ code, label, count }) => <FilterChip label={label} table={TABLES} column="link" value={label} param="lig" code={code} count={count} />)}
+  </div>
+
+  <div class="ds-limitada">
+  <Tabs tabs={tabs}>
+    <section role="tabpanel" id="entidades" aria-labelledby="tab-entidades">
+      <h3 class="tabs-title">Entidades contratadas</h3>
+      <DataTable
+        id="tabela-entidades"
+        scope="organisation"
+        caption="Entidades declaradas contratadas"
+        empty="Nenhuma entidade com este tipo de ligação."
+        stamp={baseStamp}
+        columns={[
+          { key: "entity", label: "Entidade", type: "text" },
+          { key: "nif", label: "NIF", type: "identifier" },
+          { key: "link", label: "Tipo de ligação", type: "link" },
+          { key: "contratos", label: "Contratos", type: "count" },
+          { key: "valor_eur", label: "Valor (€)", type: "eur" },
+        ]}
+        rows={entities}
+      />
+      <Note scope="organisation" text="Contratos deste adjudicante com cada entidade, em todo o período. O tipo de ligação é atribuído automaticamente a partir do que os titulares declararam." />
+    </section>
+
+    <section role="tabpanel" id="titulares" aria-labelledby="tab-titulares">
+      <h3 class="tabs-title">Por titular</h3>
+      <PairTable
+        id="tabela-titulares"
+        caption="Titulares e entidades declaradas"
+        subject={`Entidades contratadas por ${chart.subject}`}
+        stamp={stamp}
+        file={chart.file}
+        pairs={pairs}
+      />
+      <Note scope="person" text="Cada linha é um titular e uma entidade que declarou. O tipo de ligação é o da entidade, considerando todas as declarações; não descreve cada titular. Os contratos são das entidades; nenhum é do titular." />
+    </section>
+
+    <section role="tabpanel" id="anos" aria-labelledby="tab-anos">
+      <h3 class="tabs-title">Por ano</h3>
+      <DataTable
+        id="tabela-anos"
+        scope="organisation"
+        caption="Contratos com entidades declaradas, por ano de assinatura"
+        empty={undatedOnly}
+        stamp={baseStamp}
+        columns={[
+          { key: "ano", label: "Ano", type: "date" },
+          { key: "contratos", label: "Contratos", type: "count" },
+          { key: "valor_eur", label: "Valor (€)", type: "eur" },
+          { key: "periodo", label: "Período", type: "text" },
+        ]}
+        rows={series.map((y) => ({
+          cells: { ano: String(y.year), contratos: y.count, valor_eur: y.valueEUR, periodo: lastContractDate < `${y.year}-12-31` ? "incompleto" : "completo" },
+        }))}
+      />
+      <Note
+        scope="organisation"
+        text={[
+          ...(outside && dated.count > 0 ? [outside] : []),
+          "Só os anos com contratos, com entidades de qualquer tipo de ligação: o filtro não altera esta tabela.",
+        ]}
+      />
+    </section>
+  </Tabs>
   </div>
   <Disclaimer />
 </Base>
