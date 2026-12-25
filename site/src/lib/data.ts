@@ -98,6 +98,11 @@ export function getSearchIndex(): SearchIndex {
   return (_searchIndex = index);
 }
 
+/** Buyers in the order of their pages: by value, then by name. */
+export function listBuyers(): SearchIndex["b"] {
+  return [...getSearchIndex().b].sort((a, b) => (b[2] || 0) - (a[2] || 0) || a[1].localeCompare(b[1], "pt"));
+}
+
 let _siteStats: SiteStats | undefined;
 
 export function getSiteStats(): SiteStats {

@@ -1,42 +1,40 @@
 ---
-/** List-page table over search-index adjudicante tuples. */
-import IdPill from "./ds/IdPill.astro";
-import { formatCompactEUR, formatCount } from "../lib/ui";
+/** Buyers of one index page, in the order of the index, and the way to the other pages. */
+import { publicNif } from "../../../src/analysis/lib/nif";
+import type { OpenColumn, OpenRow } from "../../../src/analysis/lib/person-guard";
+import type { SearchIndex } from "../../../src/analysis/lib/publication";
+import { dataStamp } from "../lib/data";
+import DataTable from "./ds/DataTable.astro";
+import Note from "./ds/Note.astro";
+import Pager from "./ds/Pager.astro";
 
 interface Props {
-  /** [nif, name, tracked EUR, tracked companies] */
-  rows: [string, string, number, number][];
-  startRank: number;
+  rows: SearchIndex["b"];
+  page: number;
+  lastPage: number;
 }
 
-const { rows, startRank } = Astro.props;
+const { page, lastPage } = Astro.props;
+const columns: OpenColumn[] = [
+  { key: "adjudicante", label: "Adjudicante", type: "text" },
+  { key: "nif", label: "NIF", type: "identifier" },
+  { key: "entidades", label: "Entidades declaradas contratadas", type: "count" },
+  { key: "valor_eur", label: "Valor adjudicado", type: "eur" },
+];
+const rows: OpenRow[] = Astro.props.rows.map(([nif, name, valueEUR, entities]) => ({
+  cells: { adjudicante: name, nif: publicNif(nif), entidades: entities, valor_eur: valueEUR },
+  hrefs: { adjudicante: `/adjudicantes/${nif}/` },
+}));
 ---
 
-<div class="table-wrap">
-  <table class="data">
-    <thead>
-      <tr>
-        <th class="num">#</th>
-        <th>Adjudicante</th>
-        <th>NIF</th>
-        <th class="num">Empresas seguidas</th>
-        <th class="num">Valor adjudicado (seguidas)</th>
-      </tr>
-    </thead>
-    <tbody>
-      {
-        rows.map(([nif, name, valueEUR, companyCount], i) => (
-          <tr>
-            <td class="num mono tiny">{startRank + i}</td>
-            <td>
-              <a class="cell-main" href={`/adjudicantes/${nif}`}>{name}</a>
-            </td>
-            <td><IdPill value={nif} href={`/adjudicantes/${nif}`} copy={false} /></td>
-            <td class="num">{formatCount(companyCount)}</td>
-            <td class="num">{valueEUR > 0 ? formatCompactEUR(valueEUR) : "—"}</td>
-          </tr>
-        ))
-      }
-    </tbody>
-  </table>
-</div>
+<DataTable
+  id="adjudicantes"
+  scope="organisation"
+  caption="Adjudicantes"
+  empty="Sem adjudicantes."
+  stamp={dataStamp("EpT", "BASE")}
+  columns={columns}
+  rows={rows}
+/>
+<Note scope="organisation" text="Só os contratos com entidades declaradas por titulares de cargos políticos, e não tudo o que o adjudicante contratou." />
+<Pager page={page} lastPage={lastPage} address={(n) => (n === 1 ? "/adjudicantes/" : `/adjudicantes/pagina/${n}/`)} />

@@ -5,9 +5,9 @@ import { publicNif } from "../../../src/analysis/lib/nif";
 import { linkLabel, type OpenColumn, type OpenRow } from "../../../src/analysis/lib/person-guard";
 import type { SearchIndex } from "../../../src/analysis/lib/publication";
 import { dataStamp, getEmpresaRollup, getSiteStats } from "../lib/data";
-import { formatCount } from "../lib/ui";
 import DataTable from "./ds/DataTable.astro";
 import Note from "./ds/Note.astro";
+import Pager from "./ds/Pager.astro";
 
 interface Props {
   rows: SearchIndex["e"];
@@ -43,7 +43,6 @@ const rows: OpenRow[] = Astro.props.rows.map(([nif, name, , holders, link]) => {
     hrefs: { entidade: `/empresas/${nif}/` },
   };
 });
-const address = (n: number) => (n === 1 ? "/empresas/" : `/empresas/pagina/${n}/`);
 ---
 
 <DataTable
@@ -59,10 +58,4 @@ const address = (n: number) => (n === 1 ? "/empresas/" : `/empresas/pagina/${n}/
   scope="organisation"
   text="Contratos em que a entidade é fornecedora, por ano de registo no Portal BASE. O tipo de ligação é atribuído automaticamente a partir do texto declarado."
 />
-{lastPage > 1 && (
-  <nav class="amostra-linha" aria-label="Paginação">
-    {page > 1 && <a class="ligacao" rel="prev" href={address(page - 1)}>Página anterior</a>}
-    <span class="mono">Página {formatCount(page)} de {formatCount(lastPage)}</span>
-    {page < lastPage && <a class="ligacao" rel="next" href={address(page + 1)}>Página seguinte</a>}
-  </nav>
-)}
+<Pager page={page} lastPage={lastPage} address={(n) => (n === 1 ? "/empresas/" : `/empresas/pagina/${n}/`)} />

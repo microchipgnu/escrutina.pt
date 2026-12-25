@@ -1,44 +1,21 @@
 ---
 import Base from "../../../layouts/Base.astro";
 import AdjudicantesTable from "../../../components/AdjudicantesTable.astro";
-import { getSearchIndex } from "../../../lib/data";
+import { listBuyers } from "../../../lib/data";
 
 export async function getStaticPaths({ paginate }: { paginate: any }) {
-  const all = getSearchIndex().b
-    .slice()
-    .sort((a, b) => (b[2] || 0) - (a[2] || 0) || a[1].localeCompare(b[1], "pt"));
-  // Page 1 lives at /adjudicantes.
-  return paginate(all, { pageSize: 100 }).slice(1);
+  // Page 1 lives at /adjudicantes/.
+  return paginate(listBuyers(), { pageSize: 100 }).slice(1);
 }
 
 const { page } = Astro.props;
-const prevHref = page.currentPage === 2 ? "/adjudicantes" : page.url.prev;
 ---
 
 <Base
-  title={`Adjudicantes — página ${page.currentPage}`}
-  description="Entidades públicas ordenadas pelo valor adjudicado a empresas declaradas por titulares."
+  title={`Adjudicantes, página ${page.currentPage}`}
+  description="Entidades públicas que adjudicaram contratos a entidades declaradas por titulares de cargos políticos."
 >
-  <p class="eyebrow">Índice · entidades adjudicantes</p>
   <h1>Adjudicantes</h1>
 
-  <AdjudicantesTable rows={page.data} startRank={page.start + 1} />
-
-  <nav class="table-pager" aria-label="Paginação">
-    <span>
-      página {page.currentPage} de {page.lastPage.toLocaleString("pt-PT")}
-    </span>
-    <span class="pager-btns">
-      {prevHref && (
-        <a class="btn btn-ghost" style="padding:0.3rem 0.7rem; font-size:0.72rem;" href={prevHref}>
-          ← anterior
-        </a>
-      )}
-      {page.url.next && (
-        <a class="btn btn-ghost" style="padding:0.3rem 0.7rem; font-size:0.72rem;" href={page.url.next}>
-          seguinte →
-        </a>
-      )}
-    </span>
-  </nav>
+  <AdjudicantesTable rows={page.data} page={page.currentPage} lastPage={page.lastPage} />
 </Base>

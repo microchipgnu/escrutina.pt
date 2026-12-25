@@ -136,6 +136,10 @@
   width: var(--alvo); height: var(--alvo); padding: 0; border: 0;
   background: var(--lig); color: var(--papel); cursor: pointer;
 }
+.pesquisa-grande .pesquisa-botao { width: auto; padding: 0 var(--e4); font: 600 var(--t-pequeno) var(--sans); }
+.pesquisa-grande .pesquisa-botao .icone { display: none; }
+.pesquisa-todos { display: flex; padding: 0 var(--e3) 0 13px; font-size: var(--t-pequeno); }
+.pesquisa-todos[hidden] { display: none; }
 .pesquisa-painel {
   position: absolute; z-index: 30; top: calc(100% + 6px); left: 0;
   width: max(100%, min(460px, calc(100vw - 32px)));
@@ -288,6 +292,9 @@ th[aria-sort="descending"] .ds-ordenar .sobe { opacity: 0; }
 
 /* The long tables of one record scroll in their box, so what follows stays near. */
 .ds-limitada .ds-tabela-corpo { max-height: max(420px, 75vh); overflow-y: auto; }
+
+.ds-paginas { display: flex; flex-wrap: wrap; align-items: center; gap: var(--e2) var(--e4); margin: 0 0 var(--e4); }
+.ds-paginas .botao { text-decoration: none; }
 
 /* ─── Tabs ─── */
 
