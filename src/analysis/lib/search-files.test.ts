@@ -1,16 +1,12 @@
 import { describe, expect, test } from "bun:test";
-import { readdirSync, readFileSync } from "node:fs";
-import { join } from "node:path";
 import { eptHolderUrl } from "./base-links.ts";
-import { caseSummary, type CaseSource } from "./case-summary.ts";
+import { caseSummary } from "./case-summary.ts";
 import { isPersonalNif } from "./nif.ts";
 import { hasCurrencyMarker } from "./person-guard.ts";
-import type { HolderRollup, SearchIndex, SiteStats } from "./publication.ts";
+import type { SearchIndex } from "./publication.ts";
+import { publishedFiles } from "./published-files.ts";
 import { buildContracts, buildExplorer, checkContracts, checkExplorer, type EntityFile } from "./search-files.ts";
 import { checkSearchIndex, fold, OtherDayError } from "./search-suggestions.ts";
-
-const ROOT = join(import.meta.dir, "../../..");
-const read = (path: string) => JSON.parse(readFileSync(join(ROOT, path), "utf8"));
 
 const DAY = "2026-12-16";
 const index: SearchIndex = {
@@ -143,21 +139,6 @@ describe("search files: check", () => {
     expect(() => checkSearchIndex(explorer(), "2026-12-15")).toThrow(OtherDayError);
   });
 });
-
-/** The published files, as the site build puts them together. */
-export function publishedFiles() {
-  const real = read("datasets/rollups/search-index.json") as SearchIndex;
-  const stats = read("datasets/rollups/stats.json") as SiteStats;
-  const sources = readdirSync(join(ROOT, "findings")).filter((f) => f.endsWith(".json")).map((f) => read(`findings/${f}`) as CaseSource).filter((f) => f.status === "published");
-  const files = real.e.map(([nif]) => read(`datasets/rollups/empresas/${nif}.json`) as EntityFile);
-  const people = real.p.map(([id]) => read(`datasets/rollups/politicos/${id}.json`) as HolderRollup);
-  const cases = sources.map(caseSummary);
-  return {
-    real, stats, sources, files, people,
-    index: buildExplorer(real, files, people, cases),
-    contracts: buildContracts(real, files, stats.feeds.recentTrackedContracts, sources.map((f, i) => ({ summary: cases[i]!, contracts: f.contracts.supplier }))),
-  };
-}
 
 describe("search files: the published snapshot", () => {
   const { real, stats, sources, files, people, index: built, contracts: listed } = publishedFiles();
