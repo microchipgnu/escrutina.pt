@@ -4,7 +4,7 @@
  * the index says of money is about organisations, and is not kept here.
  */
 import { baseContractUrl, baseEntitySearchUrl } from "./base-links.ts";
-import { isPersonalNif, publicNif } from "./nif.ts";
+import { publicNif } from "./nif.ts";
 import type { SearchIndex } from "./publication.ts";
 
 export interface Suggestion {
@@ -142,7 +142,7 @@ function externalSuggestions(digits: string): Suggestion[] {
     detail: `Contrato n.º ${digits}`,
     href: baseContractUrl(digits),
   };
-  if (digits.length !== 9 || isPersonalNif(digits)) return [contract];
+  if (!publicNif(digits)) return [contract];
   return [
     {
       key: `n${digits}`,

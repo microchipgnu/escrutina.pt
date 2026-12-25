@@ -7,6 +7,8 @@ export const routes = ["/politicos/", "/politicos/pagina/2/", "/adjudicantes/", 
 const SIZE = 100;
 /** Said again here, so that a mistake in the rule of the site is not repeated by its check. */
 const isPersonalNif = (nif) => ["1", "2", "3", "4", "8"].includes(nif[0]) || ["70", "74", "75"].includes(nif.slice(0, 2));
+/** Fillers such as 000000000 are nobody's and are not shown either. */
+const shownNif = (nif) => (isPersonalNif(nif) || !/^[5-9]/.test(nif) ? "" : nif);
 const same = (a, b) => JSON.stringify(a) === JSON.stringify(b);
 
 export default async function listas(kit) {
@@ -15,11 +17,11 @@ export default async function listas(kit) {
   /** Rows as published, in the order of the pages. */
   const LISTS = {
     "/politicos/": { key: "holder", rows: INDEX.p.map(([id, name, , , entities, , suppliers]) => [`/politicos/${id}/`, { holder: name, holderId: String(id), entities: String(entities), suppliers: String(suppliers) }]) },
-    "/empresas/": { key: "entidade", rows: INDEX.e.map(([nif, name, , holders]) => [`/empresas/${nif}/`, { entidade: name, nif: isPersonalNif(nif) ? "" : nif, titulares: String(holders) }]) },
+    "/empresas/": { key: "entidade", rows: INDEX.e.map(([nif, name, , holders]) => [`/empresas/${nif}/`, { entidade: name, nif: shownNif(nif), titulares: String(holders) }]) },
     "/adjudicantes/": {
       key: "adjudicante",
       rows: INDEX.b.toSorted((a, b) => b[2] - a[2] || a[1].localeCompare(b[1], "pt"))
-        .map(([nif, name, value, entities]) => [`/adjudicantes/${nif}/`, { adjudicante: name, nif: isPersonalNif(nif) ? "" : nif, entidades: String(entities), valor_eur: String(value) }]),
+        .map(([nif, name, value, entities]) => [`/adjudicantes/${nif}/`, { adjudicante: name, nif: shownNif(nif), entidades: String(entities), valor_eur: String(value) }]),
     },
   };
   const addressOf = (list, n) => (n === 1 ? list : `${list}pagina/${n}/`);
@@ -108,11 +110,11 @@ export default async function listas(kit) {
    * names the page, never the number.
    */
   function checkPersonalNumbers() {
-    const personal = new Set([...INDEX.e, ...INDEX.b].map(([nif]) => nif).filter(isPersonalNif));
+    const personal = new Set([...INDEX.e, ...INDEX.b].map(([nif]) => nif).filter((nif) => !shownNif(nif)));
     for (const [nif] of INDEX.e) {
       const { activity: a } = JSON.parse(readFileSync(join(kit.ROOT, `datasets/rollups/empresas/${nif}.json`), "utf8"));
       const parties = [...a.supplierTop, ...a.buyerTop, ...a.competitorTop].map((c) => c.otherPartyNif).concat(a.topBuyers.map((b) => b.nif));
-      for (const other of parties) if (other && isPersonalNif(other)) personal.add(other);
+      for (const other of parties) if (other && !shownNif(other)) personal.add(other);
     }
     check("NIF pessoais: há casos para procurar", personal.size > 300, personal.size);
     let pages = 0;

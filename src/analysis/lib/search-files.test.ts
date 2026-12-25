@@ -182,7 +182,7 @@ describe("search files: the published snapshot", () => {
   test("aliases never repeat the name, and no figure of money or personal number is added", () => {
     const { entities: added } = built.explorer;
     expect(added.filter((a, i) => a.aliases.some((alias) => fold(alias) === fold(real.e[i]![1])))).toEqual([]);
-    expect(added.filter((a) => a.nif === null)).toHaveLength(real.e.filter(([nif]) => isPersonalNif(nif)).length);
+    expect(added.filter((a) => a.nif === null)).toHaveLength(real.e.filter(([nif]) => isPersonalNif(nif) || !/^[5-9]/.test(nif)).length);
     const personal = new Set(real.e.map(([nif]) => nif).filter(isPersonalNif));
     const text = JSON.stringify([built.explorer, listed]);
     expect((text.match(/(?<!\d)\d{9}(?!\d)/g) ?? []).filter((n) => personal.has(n)).length).toBe(0);

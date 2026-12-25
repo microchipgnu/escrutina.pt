@@ -20,15 +20,22 @@ const all = <T>(folder: string): T[] => readdirSync(join(ROLLUPS, folder)).map((
 type Activity = EntityActivity & Record<"supplierTop" | "buyerTop" | "competitorTop", EntityContract[]>;
 interface Entity { nif: string; canonicalName: string | null; declaredNames: string[]; activity: Activity }
 
-test("personal numbers: 1 to 4, 70, 74, 75 and 8; the others may be shown", () => {
+test("only an organisation's own number is shown", () => {
+  expect(["501082522", "600037100", "103783792", "299999990", "000000000", "50108252", "", null, undefined].map(publicNif))
+    .toEqual(["501082522", "600037100", null, null, null, null, null, null, null]);
+});
+
+test("personal numbers: 1 to 4, 70, 74, 75 and 8; of the others, those from 5 to 9 may be shown", () => {
   for (const start of ["1", "2", "3", "4", "70", "74", "75", "80", "81", "87", "89"]) {
     const nif = start.padEnd(9, "0");
     expect([start, isPersonalNif(nif), publicNif(nif)]).toEqual([start, true, null]);
   }
-  for (const start of ["0", "5", "6", "71", "72", "77", "79", "90", "91", "98", "99"]) {
+  for (const start of ["5", "6", "71", "72", "77", "79", "90", "91", "98", "99"]) {
     const nif = start.padEnd(9, "0");
     expect([start, isPersonalNif(nif), publicNif(nif)]).toEqual([start, false, nif]);
   }
+  // Nobody's number, and not one to show.
+  for (const filler of ["000000000", "081000000"]) expect([isPersonalNif(filler), publicNif(filler)]).toEqual([false, null]);
   for (const other of [null, undefined, "", "ES12345678", "50108252", "5010825220", " 501082522"]) expect(publicNif(other)).toBeNull();
 });
 

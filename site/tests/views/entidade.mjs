@@ -441,7 +441,7 @@ export default async function entidade(kit) {
         const entity = fileOf(nif);
         const total = wholeOf(entity, "count");
         const years = entity.activity.perYear.filter((y) => y.supplier.count > 0).map((y) => y.year);
-        const shown = isPersonal(nif) ? "" : nif;
+        const shown = isPersonal(nif) || !/^[5-9]/.test(nif) ? "" : nif;
         if (r.nif !== shown || r.contracts !== total || !same(r.years, years)) return true;
         if (total === 0) return r.label !== null || r.value !== "";
         return !r.seen || !r.label.startsWith(`${AXIS.join("–")}: ${contracts(total)}, máximo de `) || Number(r.value) !== wholeOf(entity, "valueEUR") || r.caption !== (size === "phone");
