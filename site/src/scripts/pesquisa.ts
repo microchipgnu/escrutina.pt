@@ -3,7 +3,7 @@
  * writes it and `show` draws what it says from the files read so far, so a late
  * answer can only fill in the view that is on screen.
  */
-import { checkContracts, checkExplorer, type ContractsFile, type ExplorerIndex } from "../../../src/analysis/lib/search-files";
+import { checkContracts, type ContractsFile, type ExplorerIndex } from "../../../src/analysis/lib/search-files";
 import {
   addressOf, asksForContracts, EMPTY_CATALOG, hasLinks, normalQuery, ordersOf, PAGE_SIZE, readQuery, search, TYPE_NAMES, TYPES, withContracts, withIndex,
   type LinkCode, type Order, type Query, type Results, type Type,
@@ -14,7 +14,8 @@ import { formatCount, formatDataDate } from "../lib/ui";
 import { announce, answer } from "./announce";
 import { SEARCH_EVENT } from "./omnibox";
 import { drawTable, element, link } from "./results-table";
-import { reader, searchIndex } from "./search-data";
+import { reader } from "./reader";
+import { searchIndex } from "./search-data";
 
 const PREVIEW = 5;
 
@@ -43,16 +44,10 @@ const contractsFile = reader("/search-contracts.json", checkContracts);
 const index: Source<ExplorerIndex> = {
   state: "unread",
   async read() {
-    const read = await searchIndex.read(day);
-    try {
-      const whole = checkExplorer(read);
-      if (whole.explorer.entities.some((e) => e.byYear.some(([year]) => year < from || year > to))) throw new Error("ano fora do intervalo");
-      return whole;
-    } catch (error) {
-      // Good enough for the suggestions, but not for this page.
-      searchIndex.forget();
-      throw error;
-    }
+    const { whole } = await searchIndex.read(day);
+    if (whole && whole.explorer.entities.every((e) => e.byYear.every(([year]) => year >= from && year <= to))) return whole;
+    searchIndex.forget();
+    throw new Error("índice sem os dados desta página");
   },
   use: (file) => (catalog = withIndex(catalog, file)),
   drop() {

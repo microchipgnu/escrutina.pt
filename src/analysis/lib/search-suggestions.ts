@@ -5,6 +5,7 @@
  */
 import { baseContractUrl, baseEntitySearchUrl } from "./base-links.ts";
 import { publicNif } from "./nif.ts";
+import { rowProblem } from "./person-guard.ts";
 import type { SearchIndex } from "./publication.ts";
 
 export interface Suggestion {
@@ -64,16 +65,22 @@ const TUPLES = {
 
 export const allDifferent = (values: readonly unknown[]): boolean => new Set(values).size === values.length;
 
+/** The texts of a holder by the rule of the tables that show them, so that no suggestion shows what they refuse. */
+const isShowable = ([id, name, office]: SearchIndex["p"][number]): boolean =>
+  rowProblem(["holder", "holderId", "office"], { cells: { holder: name, holderId: String(id), office: office?.trim() || null } }) === null;
+
 function assertTuples(index: Record<string, unknown>): void {
   for (const [key, checks] of Object.entries(TUPLES)) {
     const rows = index[key];
-    const valid = Array.isArray(rows) &&
+    // Only the repeated numbers may be none.
+    const valid = Array.isArray(rows) && (rows.length > 0 || key === "a") &&
       rows.every((row) => Array.isArray(row) && checks.every((check, i) => check(row[i]))) &&
       allDifferent(rows.map(([id]) => id));
     if (!valid) throw new Error("índice inválido");
   }
   // A number that repeats a person leads to one who is there, and has no row of its own.
   const { p, a } = index as unknown as SearchIndex;
+  if (!p.every(isShowable)) throw new Error("índice inválido");
   const holders = new Set(p.map(([id]) => id));
   if (!a.every(([other, kept]) => holders.has(kept) && !holders.has(other))) throw new Error("índice inválido");
 }

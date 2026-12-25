@@ -3,24 +3,16 @@
  * input. `active` alone decides the highlight, aria-activedescendant, the
  * announcement and what Enter opens, so they cannot disagree.
  */
-import {
-  suggest,
-  suggestionIndex,
-  type Suggestion,
-  type SuggestionIndex,
-} from "../../../src/analysis/lib/search-suggestions";
+import { suggest, type Suggestion, type SuggestionIndex } from "../../../src/analysis/lib/search-suggestions";
 import { formatDataDate } from "../lib/ui";
 import { searchIndex } from "./search-data";
 
 const LOADING_DELAY_MS = 150;
 const MAX_HEIGHT = 420;
 
-let index: SuggestionIndex | null = null;
+const FAILED = "Não foi possível ler o índice de pesquisa.";
 
-async function loadIndex(snapshotDate: string): Promise<SuggestionIndex> {
-  const read = await searchIndex.read(snapshotDate);
-  return (index ??= suggestionIndex(read));
-}
+const loadIndex = async (snapshotDate: string): Promise<SuggestionIndex> => (await searchIndex.read(snapshotDate)).suggestions();
 
 /** Asked on the search box; the search page answers it in place. */
 export const SEARCH_EVENT = "pesquisar";
@@ -73,6 +65,8 @@ export function mountOmnibox(root: HTMLElement): void {
   let active: string | null = null;
   /** Bumped by every edit and dismissal; a read holding an older one is stale. */
   let ticket = 0;
+  /** The ticket of the last query asked: while it is the current one, an answer is on its way or on screen. */
+  let asked = -1;
 
   function setActive(key: string | null): void {
     active = key;
@@ -162,7 +156,7 @@ export function mountOmnibox(root: HTMLElement): void {
     const mine = ++ticket;
     const query = input.value.trim();
     if (!query) return clear();
-    if (index) return show(index, query);
+    asked = mine;
     // Whatever is on screen answers an older query.
     clear();
     const slow = setTimeout(() => {
@@ -172,7 +166,7 @@ export function mountOmnibox(root: HTMLElement): void {
       const loaded = await loadIndex(snapshotDate);
       if (mine === ticket) show(loaded, query);
     } catch {
-      if (mine === ticket) showNotice("Não foi possível ler o índice de pesquisa.", true);
+      if (mine === ticket) showNotice(FAILED, true);
     } finally {
       clearTimeout(slow);
     }
@@ -201,6 +195,13 @@ export function mountOmnibox(root: HTMLElement): void {
     open?.click();
     close();
   }
+
+  // What is on screen, or about to be, came from an index that was refused.
+  searchIndex.onForget(() => {
+    if (asked !== ticket) return;
+    asked = ++ticket;
+    showNotice(FAILED, true);
+  });
 
   input.addEventListener("input", () => void refresh());
   input.addEventListener("keydown", (event) => {

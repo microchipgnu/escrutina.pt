@@ -6,7 +6,7 @@
  */
 import type { CaseSource, CaseSummary } from "./case-summary.ts";
 import { isPersonalNif, publicNif } from "./nif.ts";
-import { isDataDate } from "./person-guard.ts";
+import { isDataDate, rowProblem } from "./person-guard.ts";
 import type { HolderRollup, RecentContract, SearchIndex } from "./publication.ts";
 import { allDifferent, fold, OtherDayError } from "./search-suggestions.ts";
 
@@ -176,7 +176,9 @@ type Row = Record<string, any>;
 const isEntity = (row: Row, nif: string | undefined) =>
   row.nif === publicNif(nif) && every(row.aliases, isText) && allDifferent(row.aliases) &&
   every(row.byYear, isYear) && allDifferent(row.byYear.map(([year]: [number]) => year));
-const isCase = (row: Row) => /^[a-z0-9-]+$/.test(String(row.id)) && [row.title, row.holder, row.entity].every(isText) && isDay(row.generatedAt);
+const isCase = (row: Row) => /^[a-z0-9-]+$/.test(String(row.id)) && [row.title, row.holder, row.entity].every(isText) && isDay(row.generatedAt) &&
+  // By the rule of the table that shows it.
+  rowProblem(["case", "holder", "entity"], { cells: { case: row.title, holder: row.holder, entity: row.entity }, hrefs: { case: `/findings/${row.id}/` } }) === null;
 
 function explorerIsWhole({ entities, cases, declarations }: Row, { e, p }: SearchIndex): boolean {
   const holders = new Set(p.map(([id]) => id));
@@ -184,7 +186,8 @@ function explorerIsWhole({ entities, cases, declarations }: Row, { e, p }: Searc
     e.every(([nif, , valueEUR]) => !isPersonalNif(nif) || valueEUR === 0) &&
     every(entities, (row, i) => isRecord(row) && isEntity(row, e[i]?.[0])) && entities.length === e.length &&
     every(cases, (row) => isRecord(row) && isCase(row)) && allDifferent(cases.map((row: Row) => row.id)) &&
-    every(declarations, (row) => isRecord(row) && isId(row.id) && holders.has(row.holderId as number)) &&
+    // There may be no published case; the rest is never empty.
+    declarations?.length > 0 && every(declarations, (row) => isRecord(row) && isId(row.id) && holders.has(row.holderId as number)) &&
     // The same declaration may be filed under two holders, once under each.
     allDifferent(declarations.map((row: Row) => `${row.id} ${row.holderId}`))
   );

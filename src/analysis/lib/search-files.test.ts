@@ -2,7 +2,7 @@ import { describe, expect, test } from "bun:test";
 import { eptHolderUrl } from "./base-links.ts";
 import { caseSummary } from "./case-summary.ts";
 import { isPersonalNif } from "./nif.ts";
-import { hasCurrencyMarker } from "./person-guard.ts";
+import { hasCurrencyMarker, rowProblem } from "./person-guard.ts";
 import type { SearchIndex } from "./publication.ts";
 import { publishedFiles } from "./published-files.ts";
 import { buildContracts, buildExplorer, checkContracts, checkExplorer, type EntityFile } from "./search-files.ts";
@@ -131,9 +131,21 @@ describe("search files: check", () => {
     ["the same case twice", { cases: [one, { ...one, title: "Outro título" }] }],
     ["a declaration twice under one holder", { declarations: [{ id: 40, holderId: 7 }, { id: 40, holderId: 9 }, { id: 40, holderId: 7 }] }],
     ["the same year twice", { entities: [{ ...first, byYear: [[2026, 2], [2025, 1], [2026, 2]] }, second] }],
+    ["no declarations", { declarations: [] }],
+    ["an amount in the title of a case", { cases: [{ ...one, title: "Um caso de 5 euros" }] }],
+    ["an amount in the address of a case", { cases: [{ ...one, id: "caso-de-5-euros" }] }],
+    ["an amount beside the holder of a case", { cases: [{ ...one, holder: "Ana Porto · 5 €" }] }],
+    ["an amount beside the entity of a case", { cases: [{ ...one, entity: "Bertrand, 5 EUR" }] }],
     ["the same alias twice", { entities: [{ ...first, aliases: ["Bertrand", "Bertrand"] }, second] }],
   ])("explorer with %s is refused", (_, over) => {
     expect(() => change(over)).toThrow("sem os dados da pesquisa");
+  });
+
+  test("there may be no published case, and an organisation may have «Euro» in its name", () => {
+    expect(change({ cases: [] }).explorer.cases).toEqual([]);
+    change({ entities: [{ ...first, aliases: ["Euro Livros"] }, second] });
+    const made = contracts();
+    checkContracts({ ...made, names: made.names.map((name) => `Euro ${name}`) }, DAY);
   });
 
   test("an amount beside a personal number is refused", () => {
@@ -203,6 +215,16 @@ describe("search files: the published snapshot", () => {
     expect(built.explorer.entities[now]!.byYear.length).toBe(1);
     expect(checkExplorer(checkSearchIndex(built, day))).toBe(built);
     expect(checkContracts(listed, day)).toBe(listed);
+  });
+
+  test("no name, office or case of the snapshot is refused, row by row", () => {
+    const refused = (rows: [keys: Parameters<typeof rowProblem>[0], cells: object][]) => rows.filter(([keys, cells]) => rowProblem(keys, { cells }) !== null);
+    expect(built.p).toHaveLength(8286);
+    expect(refused(built.p.map(([id, holder, office]) => [["holder", "holderId", "office"], { holder, holderId: String(id), office }]))).toEqual([]);
+    expect(refused(built.explorer.cases.map((c) => [["case", "holder", "entity"], { case: c.title, holder: c.holder, entity: c.entity }]))).toEqual([]);
+    // One bad row anywhere is enough, the last one included.
+    const last = built.p.length - 1;
+    for (const at of [1, 2]) expect(() => checkSearchIndex({ ...built, p: built.p.map((row, i) => (i === last ? row.map((cell, j) => (j === at ? "Vogal · 5 euros" : cell)) : row)) }, day)).toThrow("índice inválido");
   });
 
   test("a repeated record or year in the snapshot is refused, and the whole one keeps its sums", () => {

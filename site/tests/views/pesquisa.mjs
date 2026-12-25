@@ -1,5 +1,6 @@
 /** Search page: what the address asks for, the two files behind it and what is said when one fails. */
 import { readdirSync, readFileSync } from "node:fs";
+import { stripTypeScriptTypes } from "node:module";
 import { join } from "node:path";
 
 export const routes = ["/pesquisa/"];
@@ -409,6 +410,8 @@ export default async function pesquisa(kit) {
       "declaração em texto": explorer({ declarations: [{ id: "5204", holderId: 5708 }] }),
       "caso repetido": explorer({ cases: [...served.index.explorer.cases, served.index.explorer.cases[0]] }),
       "declaração repetida no mesmo titular": explorer({ declarations: [...served.index.explorer.declarations, served.index.explorer.declarations[0]] }),
+      "sem declarações": explorer({ declarations: [] }),
+      "sem adjudicantes": change("index", "b", []),
       "ano repetido": explorer({ entities: [{ ...firstEntity, byYear: [...firstEntity.byYear, firstEntity.byYear[0]] }, ...otherEntities] }),
       "adjudicante repetido": change("index", "b", [...served.index.b, served.index.b[0]]),
       "montante junto de um NIF pessoal": change("index", "e", served.index.e.map((row) => (isPersonal(row[0]) ? row.with(2, 5) : row))),
@@ -541,6 +544,153 @@ export default async function pesquisa(kit) {
     }
   }
 
+  /** The box and the results page have one index: what one of them refused is not in the other, whoever asks for the new one. */
+  async function checkOneIndex(size, theme) {
+    const { p } = served.index;
+    const [holderId, title, office] = p[0];
+    const holder = (cell, text) => change("index", "p", p.map((row) => (row[0] === holderId ? row.with(cell, text) : row)));
+    const list = (page) => page.locator(".pesquisa-lista");
+    const boxRetry = (page) => page.locator(".pesquisa-aviso button");
+    const pageRetry = (page) => page.locator("[data-falha=indice] [data-tentar]");
+    const ask = async (page, query) => {
+      await box(page).fill("");
+      await box(page).fill(query);
+      await page.locator("[role=option], .pesquisa-aviso button").filter({ visible: true }).first().waitFor();
+    };
+    /** Serves `state.body`, or the real file without one. */
+    const serveIndex = async (page) => {
+      const state = { body: null, asked: 0 };
+      await page.route(INDEX_FILE, (route) => { state.asked++; return state.body ? route.fulfill({ json: state.body }) : route.continue(); });
+      return state;
+    };
+    const table = (page) => page.locator("[data-grupo=p] tbody tr").first().waitFor();
+
+    for (const [what, body] of [["cargo", holder(2, "Cargo · 5 euros")], ["nome", holder(1, `${title} · 5 euros`)]]) {
+      for (const where of ["página", "caixa"]) {
+        const s = await session(size, theme);
+        const { page } = s;
+        const name = `${s.label} pesquisa, montante no ${what}, nova tentativa na ${where}`;
+        const state = await serveIndex(page);
+        state.body = body;
+        await at(s, "/pesquisa/?q=zzzzzzzzzzzz&tipo=p");
+        await ask(page, title);
+        check(`${name}: a caixa não o sugere e avisa`, (await searchState(page)).options === 0 && (await boxRetry(page).isVisible()), await list(page).innerText());
+        state.body = null;
+        state.asked = 0;
+        if (where === "caixa" && (await boxRetry(page).isVisible())) {
+          await boxRetry(page).click();
+          await list(page).locator("[role=option]").first().waitFor();
+          check(`${name}: a caixa responde com o índice novo`, (await list(page).innerText()).includes(office) && !(await list(page).innerText()).includes("5 euros"), await list(page).innerText());
+        } else await button(page).click();
+        await box(page).fill(title);
+        await page.keyboard.press("Escape");
+        if (await pageRetry(page).isVisible()) await pageRetry(page).click();
+        else await button(page).click();
+        await table(page);
+        const now = await read(page);
+        check(`${name}: a tabela é a do índice novo`, !now.fault && now.groups.p.rows[0].cells.holder === title && now.groups.p.rows[0].cells.office === office, now.groups.p.rows[0]);
+        await ask(page, title);
+        const suggested = await list(page).innerText();
+        check(`${name}: as sugestões também`, suggested.includes(office) && !suggested.includes("5 euros"), suggested);
+        check(`${name}: um só pedido depois da recusa`, state.asked === 1, state.asked);
+        await s.context.close();
+      }
+    }
+
+    // A year that the page has no room for: enough for the box, refused by the page.
+    const old = { ...holder(2, "Cargo antigo"), explorer: { ...served.index.explorer, entities: [{ ...firstEntity, byYear: [[1999, 1]] }, ...otherEntities] } };
+    const s = await session(size, theme);
+    const { page } = s;
+    const name = `${s.label} pesquisa, sugestões de um índice recusado`;
+    const state = await serveIndex(page);
+    state.body = old;
+    await at(s, "/pesquisa/?q=zzzzzzzzzzzz&tipo=p");
+    await submit(page, "yyyyyyyyyyyy");
+    await page.waitForFunction(() => !document.querySelector("[data-falha=indice]").hidden);
+    await ask(page, title);
+    check(`${name}: abertas antes da recusa`, (await list(page).innerText()).includes("Cargo antigo"));
+    // Back asks the page again while the list is open: it refuses the reading the list came from.
+    await page.evaluate(() => history.back());
+    await boxRetry(page).waitFor({ timeout: 5000 }).catch(() => {});
+    const refused = await searchState(page);
+    check(`${name}: saem do ecrã, com aviso`, refused.options === 0 && refused.expanded === "false" && (await boxRetry(page).isVisible()) && !(await list(page).innerText()).includes("Cargo antigo"), refused);
+    await surface(page, name);
+    state.body = null;
+    state.asked = 0;
+    await pageRetry(page).click();
+    await settled(page);
+    await ask(page, title);
+    check(`${name}: depois, só o índice novo`, (await list(page).innerText()).includes(office) && !(await list(page).innerText()).includes("Cargo antigo") && state.asked === 1, state.asked);
+
+    // Both waiting for the same answer, and the page refuses it.
+    let release;
+    const held = new Promise((done) => (release = done));
+    await page.unroute(INDEX_FILE);
+    await page.route(INDEX_FILE, async (route) => { await held; await route.fulfill({ json: old }); });
+    await s.open("/pesquisa/?q=zzzzzzzzzzzz&tipo=p");
+    await box(page).fill(title);
+    release();
+    await pageRetry(page).waitFor();
+    check(`${name}: à espera com a página, também não aparecem`, (await searchState(page)).options === 0 && (await boxRetry(page).isVisible()));
+    await s.context.close();
+  }
+
+  /**
+   * A first answer that arrives after a good retry. No control of the site can ask
+   * again while an answer is due, so this drives the shipped reader by itself.
+   */
+  async function checkSlowAnswer(size, theme) {
+    const source = stripTypeScriptTypes(readFileSync(join(ROOT, "site/src/scripts/reader.ts"), "utf8"));
+    for (const [what, slow] of [["boa", { json: { from: "old" } }], ["com erro 503", { status: 503, body: "" }]]) {
+      const s = await session(size, theme);
+      const { page } = s;
+      await s.open("/about/");
+      let release;
+      const held = new Promise((done) => (release = done));
+      let asked = 0;
+      await page.route(INDEX_FILE, async (route) => {
+        if (++asked > 1) return route.fulfill({ json: { from: "new" } });
+        await held;
+        return route.fulfill(slow);
+      });
+      const newer = await page.evaluate(async (code) => {
+        const { reader } = await import(URL.createObjectURL(new Blob([code], { type: "text/javascript" })));
+        const file = reader("/search-index.json", (raw) => raw.from);
+        const first = file.read("");
+        file.forget();
+        const second = await file.read("");
+        window.late = async () => [await first, await file.read("")];
+        return second;
+      }, source);
+      release();
+      const late = await page.evaluate(() => window.late());
+      check(`${s.label} leitura abandonada, resposta tardia ${what}: fica a mais recente`, newer === "new" && same(late, ["new", "new"]) && asked === 2, [newer, late, asked]);
+      await s.context.close();
+    }
+  }
+
+  async function checkOneRequest(size, theme) {
+    const s = await session(size, theme);
+    const { page } = s;
+    let asked = [];
+    page.on("request", (r) => /search-(index|contracts)\.json/.test(r.url()) && asked.push(new URL(r.url()).pathname));
+    for (const [path, wanted] of [["/", ["/search-index.json"]], ["/empresas/501082522/", ["/search-index.json"]], ["/pesquisa/", ["/search-contracts.json", "/search-index.json"]]]) {
+      asked = [];
+      await s.open(path);
+      for (const query of ["porto", "Marina Sola", "lisboa"]) {
+        await box(page).fill(query);
+        await page.locator("[role=option]").first().waitFor();
+        await page.keyboard.press("Escape");
+        if (path === "/pesquisa/") {
+          await button(page).click();
+          await settled(page);
+        } else await box(page).blur();
+      }
+      check(`${s.label} ${path}: um pedido por ficheiro em várias pesquisas`, same(asked.toSorted(), wanted), asked);
+    }
+    await s.context.close();
+  }
+
   async function checkKeyboard(size, theme) {
     const s = await session(size, theme);
     const { page } = s;
@@ -626,6 +776,9 @@ export default async function pesquisa(kit) {
       await checkFaults(size, theme);
       await checkUnread(size, theme);
       await checkGuard(size, theme);
+      await checkOneIndex(size, theme);
+      await checkSlowAnswer(size, theme);
+      await checkOneRequest(size, theme);
       await checkKeyboard(size, theme);
       await checkBox(size, theme);
       await checkWithoutScripts(size, theme);

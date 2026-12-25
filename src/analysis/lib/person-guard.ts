@@ -306,7 +306,8 @@ export function factProblem(fact: unknown): string | null {
   return fact.kind === "count" ? periodProblem(fact.period) : "período sem contagem";
 }
 
-function rowProblem(keys: readonly FieldKey[], row: unknown): string | null {
+/** Why a row of a protected table is refused, or null: also asked of the search files when they are read. */
+export function rowProblem(keys: readonly FieldKey[], row: unknown): string | null {
   if (!isRecord(row) || !isRecord(row.cells)) return "linha inválida";
   const hrefs = row.hrefs ?? {};
   if (!isRecord(hrefs)) return "linha inválida";
