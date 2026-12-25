@@ -30,7 +30,8 @@ describe("search suggestions", () => {
   test("people show office and EpT number; personal tax numbers stay out", () => {
     expect(suggest(small, "ana porto")[0]!.detail).toBe("Cargo não indicado · titular EpT 7");
     expect(suggest(small, "oficina")[0]!.detail).toBe("Entidade");
-    expect(suggest(small, "201000003").every((s) => s.kind === "externa")).toBe(true);
+    // Nor is one looked up as an entity.
+    expect(suggest(small, "201000003").map((s) => s.name)).toEqual(["Abrir como contrato no Portal BASE"]);
   });
 
   test("numbers match a NIF prefix, or offer Portal BASE", () => {

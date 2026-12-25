@@ -4,33 +4,30 @@
  * announcement and what Enter opens, so they cannot disagree.
  */
 import {
-  parseSearchIndex,
   suggest,
+  suggestionIndex,
   type Suggestion,
   type SuggestionIndex,
 } from "../../../src/analysis/lib/search-suggestions";
 import { formatDataDate } from "../lib/ui";
+import { searchIndex } from "./search-data";
 
 const LOADING_DELAY_MS = 150;
 const MAX_HEIGHT = 420;
 
 let index: SuggestionIndex | null = null;
-let request: Promise<SuggestionIndex> | null = null;
 
-/** One request per page, shared; a failure is forgotten so it can be retried. */
-function loadIndex(snapshotDate: string): Promise<SuggestionIndex> {
-  // Revalidated, or a retry could be answered with the same outdated copy.
-  request ??= fetch("/search-index.json", { cache: "no-cache" })
-    .then((response) => {
-      if (!response.ok) throw new Error(`índice: ${response.status}`);
-      return response.json();
-    })
-    .then((raw) => (index = parseSearchIndex(raw, snapshotDate)))
-    .catch((error) => {
-      request = null;
-      throw error;
-    });
-  return request;
+async function loadIndex(snapshotDate: string): Promise<SuggestionIndex> {
+  const read = await searchIndex.read(snapshotDate);
+  return (index ??= suggestionIndex(read));
+}
+
+/** Asked on the search box; the search page answers it in place. */
+export const SEARCH_EVENT = "pesquisar";
+
+function resultsAddress(query: string): string {
+  const q = query.trim();
+  return q ? `/pesquisa/?q=${encodeURIComponent(q)}` : "/pesquisa/";
 }
 
 function optionId(suggestion: Suggestion): string {
@@ -66,6 +63,7 @@ export function mountOmnibox(root: HTMLElement): void {
   const list = find(".pesquisa-lista");
   const notice = find(".pesquisa-aviso");
   const retry = find(".pesquisa-aviso button");
+  const all = find<HTMLAnchorElement>(".pesquisa-todos");
   const stamp = find(".ds-fonte");
   const status = find("[role=status]");
   // Absent when the page has no data; then no index matches it.
@@ -117,6 +115,7 @@ export function mountOmnibox(root: HTMLElement): void {
     list.replaceChildren();
     input.setAttribute("aria-expanded", "false");
     notice.hidden = true;
+    all.hidden = true;
     stamp.hidden = true;
     panel.hidden = true;
   }
@@ -154,6 +153,9 @@ export function mountOmnibox(root: HTMLElement): void {
     const found = suggest(from, query);
     if (found.length) showOptions(found, from);
     else showNotice(`Sem resultados para «${query}».`);
+    // The list has the closest names; the search page looks in every record.
+    all.href = resultsAddress(query);
+    all.hidden = false;
   }
 
   async function refresh(): Promise<void> {
@@ -226,12 +228,14 @@ export function mountOmnibox(root: HTMLElement): void {
   input.addEventListener("click", () => {
     if (panel.hidden) void refresh();
   });
-  for (const control of [button, retry]) {
-    control.addEventListener("click", () => {
-      if (document.activeElement === input) void refresh();
-      else input.focus();
-    });
-  }
+  retry.addEventListener("click", () => {
+    if (document.activeElement === input) void refresh();
+    else input.focus();
+  });
+  button.addEventListener("click", () => {
+    close();
+    if (root.dispatchEvent(new CustomEvent(SEARCH_EVENT, { cancelable: true }))) location.assign(resultsAddress(input.value));
+  });
   // Pressing anywhere in the panel keeps focus in the input.
   panel.addEventListener("mousedown", (event) => event.preventDefault());
   root.addEventListener("focusout", (event) => {
