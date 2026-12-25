@@ -21,6 +21,7 @@ type Value = string | number | SafeText | YearCounts | null | undefined;
 
 assertDataTable(Astro.props);
 const { id, caption, empty, stamp } = Astro.props;
+const absent = (Astro.props.scope === "organisation" && Astro.props.absent) || {};
 
 const isSeries = (value: Value): value is YearCounts => typeof value === "object" && value !== null && "counts" in value;
 /** What sorting reads; a series is ordered by its total. */
@@ -42,7 +43,7 @@ const rows = Astro.props.rows.map((row) => {
   const hrefs = (row.hrefs ?? {}) as Record<string, string | undefined>;
   return columns.map((column) => {
     const value = cells[column.key];
-    return { column, value, href: hrefs[column.key], text: format(column.type, value) };
+    return { column, value, href: hrefs[column.key], text: (value == null && absent[column.key]) || format(column.type, value) };
   });
 });
 ---

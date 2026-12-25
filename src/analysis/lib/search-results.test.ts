@@ -100,13 +100,13 @@ describe("search results: matching", () => {
 
   test.each<[string, Type[]]>([
     ["EpT 5204", ["p", "d"]], ["ept n.º 5204", ["p", "d"]], ["titular 5204", ["p"]], ["Titular EpT 5204", ["p"]], ["declaração 5204", ["d"]], ["Declaração EpT n.º 5204", ["d"]],
-    ["BASE 5204", ["k"]], ["contrato n.º 5204", ["k"]], ["Contrato BASE: 5 204", ["k"]], ["NIF 5204", ["e", "b"]], ["nif5204", ["e", "b"]], ["NIPC #5204", ["e", "b"]],
+    ["BASE 5204", ["k"]], ["contrato n.º 5204", ["k"]], ["Contrato BASE: 5 204", ["k"]], ["BASE: n.º 5204", ["k"]], ["BASE-5204", ["k"]], ["contratos 5204", ["k"]], ["NIF 5204", ["e", "b"]], ["nif5204", ["e", "b"]], ["NIPC #5204", ["e", "b"]],
   ])("«%s» is only the number of those", (q, types) => {
     expect(readTerms(q)).toEqual({ blank: false, words: [], digits: "5204", types });
   });
 
   test("a prefix without a number, or with more text, is text", () => {
-    for (const q of ["base", "contrato de obra", "nif 5204 porto", "5204 porto"]) expect([q, readTerms(q).digits]).toEqual([q, null]);
+    for (const q of ["base", "contrato de obra", "nif 5204 porto", "5204 porto", "contratos", "BASE-", "BASE-5204 porto", "-5204"]) expect([q, readTerms(q).digits]).toEqual([q, null]);
     expect(ask("q=EpT 5204").outside.contract).toBeNull();
     expect(ask("q=BASE 77").outside.contract!.id).toBe("77");
     expect(ask("q=BASE 77").total).toBe(0);

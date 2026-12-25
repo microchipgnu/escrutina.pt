@@ -234,7 +234,7 @@ const PREFIX_TYPES: [prefix: RegExp, types: readonly Type[]][] = [
   [/ni[fp]/, ["e", "b"]],
   [/./, ["k"]],
 ];
-const NUMBER = /^((?:(?:titular|declaracao|ept|nif|nipc|contrato|portal|base)\s*)*)(?:n\.?\s*[ºo°]?\.?\s*)?[:#]?\s*(\d[\d\s]*)$/;
+const NUMBER = /^((?:(?:titular|declaracao|ept|nif|nipc|contratos?|portal|base)\s*[:-]?\s*)*)(?:n\.?\s*[ºo°]?\.?\s*)?[:#]?\s*(\d[\d\s]*)$/;
 
 export interface Terms {
   /** Nothing was typed: every record answers. */

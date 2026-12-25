@@ -163,6 +163,7 @@ export default async function pesquisa(kit) {
             rows: rows.map((row) => (type === "e" ? row.querySelector("a").pathname : type === "c" ? row.querySelector("a").pathname.split("/")[2]
               : keys.map((k) => row.querySelector(`[data-coluna=${k}]`).dataset.valor).join("|"))),
             range: document.querySelector(`[data-grupo=${type}] [data-intervalo]`).textContent,
+            amounts: type === "e" ? rows.map((row) => row.querySelector("[data-coluna=valor_eur]").textContent) : [],
           });
           const next = document.querySelector("[data-paginas] [rel=next]");
           if (next.hidden || next.closest("[hidden]")) return out;
@@ -176,6 +177,10 @@ export default async function pesquisa(kit) {
       const twice = pages.filter((p, i) => p.rows.some((row, j) => p.rows.indexOf(row) !== j || pages.slice(0, i).some((before) => before.rows.includes(row)))).map((p) => p.address);
       check(`${name}: nenhuma linha repetida`, twice.length === 0 && new Set(joined).size === joined.length, twice);
       check(`${name}: nenhuma linha em falta`, joined.length === wanted[type].length && same(joined.toSorted(), wanted[type].toSorted()), [joined.length, wanted[type].length]);
+      if (type === "e") {
+        const says = new Map(INDEX.e.map(([nif], i) => [`/empresas/${nif}/`, contractsOf[i] === 0 ? /^sem contratos$/ : isPersonal(nif) ? /^valor não mostrado$/ : /^[\d\s.,]+€$/]));
+        check(`${name}: as palavras do valor, como em /empresas/`, pages.every((p) => p.rows.every((row, j) => says.get(row).test(p.amounts[j]))));
+      }
       if (type === "k") {
         const dates = new Map(served.contracts.c.map(([id, date]) => [String(id), date ?? ""]));
         check(`${name}: do mais recente ao mais antigo, sem data no fim`, joined.every((id, i) => i === 0 || dates.get(id) <= dates.get(joined[i - 1])) && dates.get(joined.at(-1)) === "");
@@ -355,6 +360,13 @@ export default async function pesquisa(kit) {
 
   /** Under Contratos a number has its link to Portal BASE, whatever else it is and whichever file was read. In Todos a listed NIF has none. */
   async function checkContractNumbers(size, theme) {
+    // In Contratos the summary does not wait for the index, and what is outside the lists does.
+    const whole = async (s, address) => {
+      await s.open(address);
+      await settled(s.page);
+      await s.page.waitForFunction(() => document.querySelector("button[data-tipo=p] [data-conta]").textContent !== "" || !document.querySelector("[data-falha=indice]").hidden);
+      return read(s.page);
+    };
     const LISTED = ["501082522", "501442600", "511025971"];
     const CONTROL = "987654321";
     for (const [what, path] of [["tudo lido", null], ["índice 503", INDEX_FILE], ["contratos 503", CONTRACTS_FILE]]) {
@@ -364,7 +376,7 @@ export default async function pesquisa(kit) {
       for (const nif of [...LISTED, CONTROL]) {
         const name = `${s.label} pesquisa «${nif}», ${what}`;
         const isUnlisted = nif === CONTROL && path !== INDEX_FILE;
-        const now = await at(s, `/pesquisa/?q=${nif}&tipo=k`);
+        const now = await whole(s, `/pesquisa/?q=${nif}&tipo=k`);
         check(`${name}, em Contratos: a ligação exata`, now.outside.includes(`${BASE}${nif}`) && now.said.includes(`${nif} como n.º de contrato`), now.said);
         check(`${name}, em Contratos: fora das listas só o que está fora`, now.said.includes("fora destas listas") === isUnlisted && now.outside.length === (isUnlisted ? 2 : 1), now.said);
         check(`${name}, em Contratos: ${path === CONTRACTS_FILE ? "por ler, sem zero" : "nada nesta parte do Portal BASE"}`, path === CONTRACTS_FILE
@@ -374,7 +386,7 @@ export default async function pesquisa(kit) {
           await surface(page, `${name}, em Contratos`);
           if (!path) await page.screenshot({ path: join(CAPTURES, `resultados-contrato-${size}-${theme}.png`), fullPage: true });
         }
-        const all = await at(s, `/pesquisa/?q=${nif}`);
+        const all = await whole(s, `/pesquisa/?q=${nif}`);
         check(`${name}, em Todos: ${isUnlisted ? "as duas ligações" : "nenhuma"}`, all.outside.length === (isUnlisted ? 2 : 0) && all.said.includes("fora destas listas") === isUnlisted, all.said);
       }
       await s.context.close();

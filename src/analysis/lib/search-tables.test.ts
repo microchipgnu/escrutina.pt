@@ -25,6 +25,7 @@ describe("search tables", () => {
     for (const [type, { columns }] of all) expect([type, columns.some((c) => "type" in c && c.type === "eur")]).toEqual([type, type === "e"]);
     const rows = Object.fromEntries(all).e!.rows as { cells: Record<string, unknown> }[];
     expect(rows.every(({ cells }) => (cells.valor_eur === null) === (cells.contratos === 0) && (cells.por_ano === null) === (cells.contratos === 0))).toBe(true);
+    expect(table("e", "").absent).toEqual({ valor_eur: "sem contratos" });
     expect(table("e", "q=511025971").rows[0]!.cells).toMatchObject({ contratos: 1, valor_eur: 0 });
   });
 

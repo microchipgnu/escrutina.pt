@@ -408,7 +408,11 @@ export type DataTableProps = {
   stamp: Stamp;
 } & (
   | { scope: ProtectedScope; columns: readonly ProtectedField[]; rows: readonly ProtectedRow[] }
-  | { scope: "organisation"; columns: readonly OpenColumn[]; rows: readonly OpenRow[] }
+  | {
+      scope: "organisation"; columns: readonly OpenColumn[]; rows: readonly OpenRow[];
+      /** By column: said instead of a dash where a cell has nothing. It sorts as nothing. */
+      absent?: Readonly<Record<string, string>>;
+    }
 );
 
 export interface NoteProps {

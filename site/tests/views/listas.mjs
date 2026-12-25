@@ -11,10 +11,11 @@ const isPersonalNif = (nif) => ["1", "2", "3", "4", "8"].includes(nif[0]) || ["7
 const valueOf = ([nif, , value]) => (isPersonalNif(nif) ? 0 : value);
 /** Fillers such as 000000000 are nobody's and are not shown either. */
 const shownNif = (nif) => (isPersonalNif(nif) || !/^[5-9]/.test(nif) ? "" : nif);
+const euros = (n) => new Intl.NumberFormat("pt-PT", { style: "currency", currency: "EUR", minimumFractionDigits: Number.isInteger(n) ? 0 : 2 }).format(n);
 const same = (a, b) => JSON.stringify(a) === JSON.stringify(b);
 
 export default async function listas(kit) {
-  const { DIST, SIZES, THEMES, INDEX, DATED, check, session, contrastReport, targetReport, overflowReport } = kit;
+  const { ROOT, DIST, SIZES, THEMES, INDEX, DATED, cents, check, session, contrastReport, targetReport, overflowReport } = kit;
 
   /** Rows as published, in the order of the pages. */
   const LISTS = {
@@ -26,6 +27,16 @@ export default async function listas(kit) {
         .map(([nif, name, value, entities]) => [`/adjudicantes/${nif}/`, { adjudicante: name, nif: shownNif(nif), entidades: String(entities), valor_eur: String(value) }]),
     },
   };
+  /** What the value cell of each entity says and what sorting reads there, by its own supplier contracts. */
+  const AMOUNTS = new Map(INDEX.e.map(([nif]) => {
+    const years = JSON.parse(readFileSync(join(ROOT, `datasets/rollups/empresas/${nif}.json`), "utf8")).activity.perYear.map((y) => y.supplier);
+    const who = isPersonalNif(nif) ? "NIF pessoal" : "organização";
+    const value = cents(years.reduce((sum, y) => sum + y.valueEUR, 0));
+    const [state, text, sort] = !years.some((y) => y.count > 0) ? ["sem contratos", "sem contratos", ""]
+      : isPersonalNif(nif) ? ["com contratos", "valor não mostrado", ""] : ["com contratos", euros(value), String(value)];
+    return [`/empresas/${nif}/`, { state: `${who} ${state}`, text, sort }];
+  }));
+  const STATES = { "organização sem contratos": 3560, "NIF pessoal sem contratos": 300, "NIF pessoal com contratos": 1, "organização com contratos": 1885 };
   const addressOf = (list, n) => (n === 1 ? list : `${list}pagina/${n}/`);
 
   /** Every page of every list, as it was built. */
@@ -44,6 +55,7 @@ export default async function listas(kit) {
           rows: [...main.querySelectorAll("tbody tr")].map((row) => [
             row.querySelector(`[data-coluna=${key}] a`)?.getAttribute("href"),
             Object.fromEntries([...row.cells].map((c) => [c.dataset.coluna, c.dataset.valor ?? ""])),
+            Object.fromEntries([...row.cells].map((c) => [c.dataset.coluna, c.textContent.trim()])),
           ]),
           stamps: [...main.querySelectorAll(".ds-fonte")].map((e) => e.textContent),
           neighbours: [...main.querySelectorAll("nav[aria-label='Paginação'] a")].map((a) => [a.rel, a.getAttribute("href")]),
@@ -55,6 +67,7 @@ export default async function listas(kit) {
       const folders = readdirSync(join(DIST, list, "pagina")).map(Number).sort((a, b) => a - b);
       check(`lista ${list}: as páginas 2 a ${last}, e só essas`, last > 1 && same(folders, Array.from({ length: last - 1 }, (_, i) => i + 2)), folders.length);
       const seen = new Map();
+      const states = {};
       read.forEach(({ address, ok, money, rows: found, stamps, neighbours, where, old }, i) => {
         const at = `lista ${address}`;
         const wanted = rows.slice(i * SIZE, (i + 1) * SIZE);
@@ -66,9 +79,18 @@ export default async function listas(kit) {
         check(`${at}: fonte e data dos dados`, stamps.length === 1 && ["EpT", "BASE"].every((t) => stamps[0].includes(t)) && stamps[0].includes(DATED), stamps);
         check(`${at}: páginas vizinhas`, same(neighbours, [i > 0 && ["prev", addressOf(list, i)], i + 1 < last && ["next", addressOf(list, i + 2)]].filter(Boolean)) &&
           where === `Página ${i + 1} de ${last}`, [neighbours, where]);
+        if (list === "/empresas/") {
+          // By position: a failure never names the entity.
+          const other = found.flatMap(([href, sorts, says], j) => (says.valor_eur === AMOUNTS.get(href)?.text && sorts.valor_eur === AMOUNTS.get(href).sort ? [] : [j]));
+          check(`${at}: o valor, «sem contratos» ou «valor não mostrado», e a sua ordem`, other.length === 0, other);
+          const blank = found.flatMap(([, sorts, says], j) => (Object.keys(sorts).every((k) => k === "valor_eur" || sorts[k] !== "" || says[k] === "—") ? [] : [j]));
+          check(`${at}: nas outras colunas, o que falta é um traço`, blank.length === 0, blank);
+          for (const [href, , says] of found) if (says.valor_eur === AMOUNTS.get(href)?.text) states[AMOUNTS.get(href).state] = (states[AMOUNTS.get(href).state] ?? 0) + 1;
+        }
         if (list === "/politicos/") check(`${at}: sem dinheiro junto de pessoas`, !money);
         check(`${at}: sem peças do desenho antigo`, old === 0, old);
       });
+      if (list === "/empresas/") check(`lista ${list}: entidades em cada estado`, Object.entries(STATES).every(([state, n]) => states[state] === n), states);
       check(`lista ${list}: cada linha uma vez`, seen.size === rows.length, [seen.size, rows.length]);
     }
     await s.context.close();

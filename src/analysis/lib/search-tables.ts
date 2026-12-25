@@ -30,6 +30,8 @@ const ENTITY_COLUMNS: OpenColumn[] = [
   { key: "por_ano", label: "Contratos por ano", type: "series" },
   { key: "valor_eur", label: "Valor dos contratos", type: "eur" },
 ];
+/** An entity has no amount only when it has no contracts. The list pages say it too. */
+export const ENTITY_ABSENT: ResultTable["absent"] = { valor_eur: "sem contratos" };
 const BUYER_COLUMNS: OpenColumn[] = [
   { key: "adjudicante", label: "Adjudicante", type: "text" },
   { key: "nif", label: "NIF", type: "identifier" },
@@ -80,7 +82,7 @@ export function resultTable(type: Type, hits: Rows, axis: Axis): ResultTable {
         absent: { office: "Cargo não indicado", link: "sem entidades com contratos" },
       };
     case "e":
-      return { scope: "organisation", notes, columns: ENTITY_COLUMNS, rows: recordsOf<EntityRecord>(hits).map(entityRow(axis)), absent: { valor_eur: "sem contratos" } };
+      return { scope: "organisation", notes, columns: ENTITY_COLUMNS, rows: recordsOf<EntityRecord>(hits).map(entityRow(axis)), absent: ENTITY_ABSENT };
     case "b":
       return { scope: "organisation", notes, columns: BUYER_COLUMNS, rows: recordsOf<BuyerRecord>(hits).map(buyerRow), absent: {} };
     case "k":
