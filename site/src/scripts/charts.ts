@@ -115,6 +115,9 @@ function shareUrl(figure: HTMLElement): string {
   for (const name of [...url.searchParams.keys()]) if (!SHARED.test(name)) url.searchParams.delete(name);
   // Said even when it is the usual one: another window may have another usual part.
   if (figure.dataset.partes) url.searchParams.set(partParam(figure), partOf(figure));
+  // The figure takes the place of a tab named by the fragment.
+  const panel = document.getElementById(url.hash.slice(1));
+  if (panel?.matches("[role=tabpanel]")) url.searchParams.set(panel.closest<HTMLElement>("[data-tabs]")!.dataset.tabs!, panel.id);
   url.hash = figure.id;
   return url.href;
 }
@@ -258,7 +261,7 @@ function mountTip(): void {
 
 /* ──────────── Tools ──────────── */
 
-function save(blob: Blob, name: string): void {
+export function save(blob: Blob, name: string): void {
   const link = document.createElement("a");
   link.href = URL.createObjectURL(blob);
   link.download = name;

@@ -16,6 +16,7 @@ import LinkKindTag from "../components/ds/LinkKindTag.astro";
 import Logo from "../components/ds/Logo.astro";
 import Note from "../components/ds/Note.astro";
 import OverlapChart from "../components/ds/OverlapChart.astro";
+import PairTable from "../components/ds/PairTable.astro";
 import ProcedureMix from "../components/ds/ProcedureMix.astro";
 import ShareBars from "../components/ds/ShareBars.astro";
 import SourceStamp from "../components/ds/SourceStamp.astro";
@@ -23,6 +24,7 @@ import StatPanel from "../components/ds/StatPanel.astro";
 import Tabs from "../components/ds/Tabs.astro";
 import TypeBadge from "../components/ds/TypeBadge.astro";
 import YearBars from "../components/ds/YearBars.astro";
+import { buyerPairs, pairScopes } from "../../../src/analysis/lib/buyer";
 import {
   buyersChart,
   discountChart,
@@ -42,12 +44,13 @@ import {
   type ProtectedRow,
   type Stamp,
 } from "../../../src/analysis/lib/person-guard";
-import { adjudicantesWithPages, dataStamp, getEmpresaRollup, getPoliticoRollup, getSiteStats } from "../lib/data";
+import { adjudicantesWithPages, dataStamp, getAdjudicanteRollup, getEmpresaRollup, getPoliticoRollup, getSearchIndex, getSiteStats } from "../lib/data";
 import { ICONS, type IconName } from "../lib/icons";
 import { baseContractUrl, formatCount } from "../lib/ui";
 
 const HOLDER = 5204;
 const ENTITY = "501082522";
+const BUYER = "500734623";
 
 const site = getSiteStats();
 const holder = getPoliticoRollup(HOLDER);
@@ -128,6 +131,10 @@ const listed = LISTED.map((nif) => {
   const { name, activity } = entityOf(nif);
   return { cells: { entidade: name, por_ano: supplierSeries(activity, site.corpus.contractYears) }, hrefs: { entidade: `/empresas/${nif}/` } };
 });
+const buyer = getAdjudicanteRollup(BUYER);
+if (!buyer) throw new Error("galeria: adjudicante em falta");
+const { p, e } = getSearchIndex();
+const pairs = buyerPairs(buyer.tracked, { entity: new Set(e.map(([nif]) => nif)), holder: new Set(p.map(([id]) => id)) });
 const PATTERNS = [
   { mark: "serie", label: "Série: contratos da entidade" },
   { mark: "parcial", label: "Barra vazia: ano ou mês incompleto" },
@@ -337,6 +344,34 @@ const PALETTE = [
               />
             </section>
           </Tabs>
+        </div>
+      ))}
+    </div>
+  </section>
+
+  <section id="pares">
+    <h2>Pares titular–entidade</h2>
+    <p class="texto">
+      Um titular pode ter declarado várias entidades: conta uma vez como titular e uma vez em cada par. O filtro
+      é pelo tipo de ligação da entidade, e o ficheiro leva só as linhas do filtro. Sem linhas, não há ficheiro.
+    </p>
+    <div class="amostras" data-larga>
+      {THEMES.map(([theme, suffix, name]) => (
+        <div class="amostra" data-theme={theme}>
+          <h3>{name}</h3>
+          <div class="ds-chips" role="group" aria-label="Filtrar pares por tipo de ligação da entidade">
+            {pairScopes(pairs).slice(0, 4).map(({ link, pairs: count }) => (
+              <FilterChip label={link || "Todos"} table={`tabela-pares-${suffix}`} column="link" value={link} count={count} />
+            ))}
+          </div>
+          <PairTable
+            id={`tabela-pares-${suffix}`}
+            caption="Titulares e entidades declaradas"
+            subject={`Entidades contratadas por ${buyer.name} (NIF ${BUYER})`}
+            stamp={stamp}
+            file={`adjudicante-${BUYER}`}
+            pairs={pairs}
+          />
         </div>
       ))}
     </div>

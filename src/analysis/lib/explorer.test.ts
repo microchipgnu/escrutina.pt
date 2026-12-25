@@ -86,6 +86,18 @@ describe("chart rows: shares", () => {
     }
   });
 
+  test("chosen by count: the same names in both measures, ties by name and number, and the default untouched", () => {
+    const parts = [part("500000004", "D", 1, 90), part("500000003", "C", 2, 1), part("500000002", "B", 2, 5), part("500000001", "B", 2, 5),
+      part("500000005", "E", 3, 0), part("500000006", "F", 4, 2), part("500000007", "G", 1, 80)];
+    const all = { count: 15, valueEUR: 183, distinct: 7 };
+    const keys = (measure: "valor" | "contratos", by?: "contratos") => shareRows(parts, all, measure, noun, by).rows.map((r) => r.key);
+    const five = ["500000006", "500000005", "500000001", "500000002", "500000003", "outros"];
+    expect(keys("valor", "contratos")).toEqual(five);
+    expect(keys("contratos", "contratos")).toEqual(five);
+    expect(shareRows(parts, all, "valor", noun, "contratos").rows.at(-1)).toMatchObject({ value: 170, share: 170 / 183 });
+    expect(keys("contratos")).toEqual(["500000004", "500000007", "500000001", "500000002", "500000006", "outros"]);
+  });
+
   test("a whole of zero has no shares, not invented ones", () => {
     const parts = [part("500000001", "A", 1, 0)];
     expect(shareRows(parts, { count: 1, valueEUR: 0, distinct: 1 }, "valor", noun).rows[0]!.share).toBeNull();

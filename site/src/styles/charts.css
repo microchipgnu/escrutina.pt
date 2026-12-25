@@ -68,6 +68,9 @@ html:not([data-js]) .g-mais { display: none; }
   [data-js] [data-partes]:not([data-pronta]) .g-painel:nth-child(n + 3) { display: none; }
 }
 
+/* Two figures side by side when there is room. */
+.g-lado { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr)); gap: 0 var(--e4); }
+
 /* Inside a table cell. */
 .g-mini { display: inline-block; width: 100%; min-width: 92px; max-width: 160px; }
 .g-mini svg { display: block; }
