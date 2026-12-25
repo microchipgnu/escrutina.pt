@@ -5,7 +5,7 @@
  */
 import { baseContractUrl } from "./base-links.ts";
 import type { ChartProps } from "./explorer.ts";
-import { publicNif } from "./nif.ts";
+import { amountOf, publicNif } from "./nif.ts";
 import { field, isDataDate, type OpenColumn, type OpenRow } from "./person-guard.ts";
 import type { RecentContract, SearchIndex, SharePair } from "./publication.ts";
 
@@ -182,7 +182,7 @@ export function recentRows(contracts: readonly RecentContract[]): OpenRow[] {
       fornecedora: c.companyName,
       procedimento: c.procedureType ?? null,
       titulares: c.holderCount,
-      preco: c.valueEUR ?? null,
+      preco: amountOf(c.companyNif, c.valueEUR ?? null),
     },
     hrefs: { contrato: baseContractUrl(c.contractId), fornecedora: `/empresas/${c.companyNif}/` },
   }));

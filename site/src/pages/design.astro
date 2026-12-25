@@ -45,6 +45,7 @@ import {
 } from "../../../src/analysis/lib/entity";
 import { SHARE_ITEMS, type Measure } from "../../../src/analysis/lib/explorer";
 import { identifierLines, monthRows, RECENT_COLUMNS, recentRows, searchExamples, shareGroups } from "../../../src/analysis/lib/home";
+import { amountOf } from "../../../src/analysis/lib/nif";
 import { overlapEntities, yearCounts as countsByYear } from "../../../src/analysis/lib/overlap";
 import {
   field,
@@ -94,7 +95,7 @@ const contracts = site.feeds.recentTrackedContracts.slice(0, 6).map((c) => ({
     date: c.date,
     buyer: c.buyerName ?? null,
     supplier: c.companyName,
-    value: c.valueEUR ?? null,
+    value: amountOf(c.companyNif, c.valueEUR ?? null),
   },
   hrefs: { id: baseContractUrl(c.contractId), supplier: `/empresas/${c.companyNif}/` },
 }));

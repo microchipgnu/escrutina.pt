@@ -1,7 +1,7 @@
 /** A table of results, checked and drawn as ds/DataTable does it; it is ordered by the address and not by its columns. */
 import { assertDataTable, assertNote, type DataTableProps, type LinkLabel, type Stamp, type YearCounts } from "../../../src/analysis/lib/person-guard";
 import type { ResultTable } from "../../../src/analysis/lib/search-tables";
-import { formatCell, isNumeric, SPARK_HEIGHT, sparkline } from "../lib/ui";
+import { formatCell, isNumeric, sortValue, SPARK_HEIGHT, sparkline } from "../lib/ui";
 
 type Value = string | number | YearCounts | null | undefined;
 type Attributes = Record<string, string | number | false | undefined>;
@@ -58,7 +58,7 @@ export function drawTable(table: ResultTable, { labelledBy, caption, stamp }: { 
         const note = at === 0 && notes[i];
         return element("td", {
           role: "cell", "data-coluna": key, "data-rotulo": label, "data-num": num(type), "data-mono": type === "identifier" && "",
-          "data-valor": isSeries(value) ? undefined : (value ?? ""),
+          "data-valor": isSeries(value) ? undefined : sortValue(String(value ?? "")),
         }, content(type, value, hrefs[key], absent[key]), ...(note ? [element("span", { class: "ds-porque" }, note)] : []));
       }));
     })));

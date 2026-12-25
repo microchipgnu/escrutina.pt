@@ -3,6 +3,7 @@
  * ds/DataTable takes: holders, cases and declarations through the closed
  * vocabulary of person-guard.ts, which has no money.
  */
+import { amountOf } from "./nif.ts";
 import { yearCounts } from "./overlap.ts";
 import { field, type DataTableProps, type OpenColumn, type OpenRow, type ProtectedRow } from "./person-guard.ts";
 import { hrefOf, type CaseRecord, type ContractRecord, type BuyerRecord, type DeclarationRecord, type EntityRecord, type Hit, type HolderRecord, type Type } from "./search-results.ts";
@@ -50,7 +51,7 @@ const entityRow = (axis: Axis) => (r: EntityRecord): OpenRow => ({
   cells: {
     entidade: r.name, nif: r.nif, ligacao: r.link, titulares: r.links, contratos: r.contracts,
     por_ano: r.contracts > 0 ? yearCounts(r.byYear, axis) : null,
-    valor_eur: r.contracts > 0 ? r.valueEUR : null,
+    valor_eur: r.contracts > 0 ? amountOf(String(r.id), r.valueEUR) : null,
   },
   hrefs: { entidade: hrefOf(r) },
 });

@@ -1,11 +1,11 @@
 ---
 import Base from "../../../layouts/Base.astro";
 import EmpresasTable from "../../../components/EmpresasTable.astro";
-import { getSearchIndex } from "../../../lib/data";
+import { listEntities } from "../../../lib/data";
 
 export async function getStaticPaths({ paginate }: { paginate: any }) {
   // Page 1 lives at /empresas/.
-  return paginate(getSearchIndex().e, { pageSize: 100 }).slice(1);
+  return paginate(listEntities(), { pageSize: 100 }).slice(1);
 }
 
 const { page } = Astro.props;

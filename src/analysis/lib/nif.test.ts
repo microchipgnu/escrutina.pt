@@ -5,10 +5,10 @@
 import { describe, expect, test } from "bun:test";
 import { readdirSync, readFileSync } from "node:fs";
 import { join } from "node:path";
-import { buyerEntities, buyerPairs, buyerShares } from "./buyer.ts";
-import { buyersChart, buyerTable, contractTable, discountChart, procedureChart, suppliedTotal, yearsChart, type EntityActivity, type EntityContract } from "./entity.ts";
+import { buyerEntities, buyerPairs, buyerShares, shareMeasures } from "./buyer.ts";
+import { buyersChart, buyerTable, contractTable, discountChart, hasAmounts, procedureChart, procedureTypes, suppliedTotal, yearsChart, yearTable, type EntityActivity, type EntityContract } from "./entity.ts";
 import { groupViews, recentRows, shareGroups } from "./home.ts";
-import { isPersonalNif, publicNif } from "./nif.ts";
+import { AMOUNT_NOT_SHOWN, amountOf, isPersonalNif, publicNif } from "./nif.ts";
 import { holderTables, overlapEntities, overlapViews } from "./overlap.ts";
 import type { BuyerRollup, HolderRollup, SearchIndex, SiteStats } from "./publication.ts";
 import { parseSearchIndex, suggest } from "./search-suggestions.ts";
@@ -39,6 +39,15 @@ test("personal numbers: 1 to 4, 70, 74, 75 and 8; of the others, those from 5 to
   for (const other of [null, undefined, "", "ES12345678", "50108252", "5010825220", " 501082522"]) expect(publicNif(other)).toBeNull();
 });
 
+test("an amount beside a personal number is not shown; one that is not known stays unknown", () => {
+  expect(["740000002", "100000000", "501082522", "000000000", null, undefined].map((nif) => amountOf(nif, 5))).toEqual([AMOUNT_NOT_SHOWN, AMOUNT_NOT_SHOWN, 5, 5, 5, 5]);
+  expect(amountOf("740000002", null)).toBeNull();
+  expect(amountOf("740000002", 0)).toBe(AMOUNT_NOT_SHOWN);
+});
+
+type Company = BuyerRollup["tracked"]["companies"][number];
+const byCount = (a: Company, b: Company) => b.contractCount - a.contractCount || a.name.localeCompare(b.name, "pt") || (a.nif < b.nif ? -1 : 1);
+
 describe("personal numbers in the snapshot", () => {
   const entities = all<Entity>("empresas");
   const buyers = all<BuyerRollup>("adjudicantes");
@@ -67,20 +76,57 @@ describe("personal numbers in the snapshot", () => {
     expect(leaks([...personal])).toBe(personal.size);
   });
 
-  test("entity pages: subject, charts, files and every other party", () => {
-    const written = entities.map(({ nif, canonicalName, declaredNames, activity: a }) => {
-      const subject = { nif, name: canonicalName ?? declaredNames[0] ?? "", stamp, activity: a };
-      const charts = suppliedTotal(a).count > 0
+  /** Every chart and list of a page, as the page asks for them. */
+  const pageOf = ({ nif, canonicalName, declaredNames, activity: a }: Entity) => {
+    const subject = { nif, name: canonicalName ?? declaredNames[0] ?? "", stamp, activity: a };
+    const amounts = hasAmounts(nif);
+    return {
+      charts: suppliedTotal(a).count > 0
         ? [yearsChart(subject, axis, until), procedureChart(subject), buyersChart(subject, buyerPages), discountChart(subject, stats.viz.discountBucketBounds, stats.viz.discountBaseline)]
-        : [];
-      return leaks([declaredNames, charts, buyerTable(a, buyerPages), contractTable(a.supplierTop, "Adjudicante", buyerPages), contractTable(a.buyerTop, "Fornecedora", buyerPages), contractTable(a.competitorTop, "Adjudicante", buyerPages)]);
-    });
+        : [],
+      others: [buyerTable(a, buyerPages, amounts), yearTable(a, amounts), procedureTypes(a.byProcedureType, amounts)],
+      contracts: [contractTable(a.supplierTop, "Adjudicante", buyerPages, amounts), contractTable(a.buyerTop, "Fornecedora", buyerPages, amounts), contractTable(a.competitorTop, "Adjudicante", buyerPages, amounts)],
+    };
+  };
+
+  test("entity pages: subject, charts, files and every other party", () => {
+    const written = entities.map((e) => leaks([e.declaredNames, pageOf(e)]));
     expect(written.filter(Boolean).length).toBe(0);
+  });
+
+  test("no published row has a personal number, and an entity with one has no amount", () => {
+    const own = entities.filter((e) => isPersonalNif(e.nif));
+    expect([own.length, own.filter((e) => e.activity.perYear.length > 0).length]).toEqual([301, 1]);
+    const priced = own.map(pageOf).filter((page) => /€|\beuros?\b|_eur\b|"eur"|valor/i.test(JSON.stringify(page)));
+    expect(priced.length).toBe(0);
+
+    // The rows of the other pages, found again by the number of the contract.
+    let rows = 0;
+    const amounts = new Set<unknown>();
+    let place = 0;
+    for (const e of entities.filter((each) => !isPersonalNif(each.nif))) {
+      const { contracts } = pageOf(e);
+      [e.activity.supplierTop, e.activity.buyerTop, e.activity.competitorTop].forEach((list, i) => {
+        const hidden = new Set(list.filter((c) => c.otherPartyNif && isPersonalNif(c.otherPartyNif)).map((c) => String(c.id)));
+        const { columns, rows: made } = contracts[i]!;
+        made.forEach((row, at) => {
+          if (!hidden.has(String(row.cells.id))) return;
+          rows++;
+          for (const { key } of columns.filter((c) => c.type === "eur")) if (row.cells[key] !== null) amounts.add(row.cells[key]);
+          if (at < made.length - hidden.size) place++;
+        });
+      });
+    }
+    expect([rows, [...amounts], place]).toEqual([5, [AMOUNT_NOT_SHOWN], 0]);
+
+    const beside = buyers.flatMap(({ tracked }) => buyerEntities(tracked, pages).filter((_, i) => isPersonalNif([...tracked.companies].sort(byCount)[i]!.nif)));
+    expect(beside.map((r) => r.cells.valor_eur)).toEqual([AMOUNT_NOT_SHOWN]);
+    expect(recentRows(stats.feeds.recentTrackedContracts.map((c) => ({ ...c, valueEUR: 5, companyNif: "740000002" }))).every((r) => r.cells.preco === AMOUNT_NOT_SHOWN)).toBe(true);
   });
 
   test("buyer pages: bars, tables and pairs", () => {
     const written = buyers.map(({ tracked }) =>
-      leaks([buyerShares(tracked, "valor", pages), buyerShares(tracked, "contratos", pages), buyerEntities(tracked, pages), buyerPairs(tracked, pages)]));
+      leaks([shareMeasures(tracked).map((measure) => buyerShares(tracked, measure, pages)), buyerEntities(tracked, pages), buyerPairs(tracked, pages)]));
     expect(written.filter(Boolean).length).toBe(0);
   });
 

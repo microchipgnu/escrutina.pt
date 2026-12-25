@@ -3,6 +3,7 @@
  * data loading stays in data.ts.
  */
 
+import { AMOUNT_NOT_SHOWN } from "../../../src/analysis/lib/nif";
 import { isReversed, REVERSED_NOTE } from "../../../src/analysis/lib/overlap";
 import type { YearCounts } from "../../../src/analysis/lib/person-guard";
 import { contracts } from "../../../src/analysis/lib/words.ts";
@@ -83,12 +84,16 @@ export function formatExactEUR(n: number): string {
 /** Text of a table cell. */
 export function formatCell(type: string, value: string | number | null | undefined): string {
   if (value == null) return "—";
+  if (value === AMOUNT_NOT_SHOWN) return value;
   if (type === "count") return formatCount(value as number);
   if (type === "eur") return formatExactEUR(value as number);
   if (type === "share") return formatShare(value as number);
   if (type === "date") return formatDataDate(value as string);
   return String(value);
 }
+
+/** What sorting reads: an amount that is not shown goes last, with those that are missing. */
+export const sortValue = (value: string): string => (value === AMOUNT_NOT_SHOWN ? "" : value);
 
 export const isNumeric = (type: string): boolean => ["count", "eur", "share"].includes(type);
 

@@ -7,7 +7,7 @@
 import { readdirSync, readFileSync, existsSync } from "node:fs";
 import { join, resolve } from "node:path";
 import { caseSummary, type CaseSource, type CaseSummary } from "../../../src/analysis/lib/case-summary";
-import { buildContracts, buildExplorer, type ContractsFile, type EntityFile, type ExplorerIndex } from "../../../src/analysis/lib/search-files";
+import { buildContracts, buildExplorer, listedEntities, type ContractsFile, type EntityFile, type ExplorerIndex } from "../../../src/analysis/lib/search-files";
 import type { SourceKey, Stamp } from "../../../src/analysis/lib/person-guard";
 import type { BuyerRollup, HolderRollup, SearchIndex, SiteStats } from "../../../src/analysis/lib/publication";
 
@@ -96,6 +96,11 @@ export function getSearchIndex(): SearchIndex {
     throw new Error("search-index.json: índice em falta ou de outra versão");
   }
   return (_searchIndex = index);
+}
+
+/** Entities in the order of their pages. */
+export function listEntities(): SearchIndex["e"] {
+  return listedEntities(getSearchIndex().e);
 }
 
 /** Buyers in the order of their pages: by value, then by name. */

@@ -11,7 +11,7 @@ import {
   type SafeText,
   type YearCounts,
 } from "../../../../src/analysis/lib/person-guard";
-import { formatCell, formatCount, isNumeric } from "../../lib/ui";
+import { formatCell, formatCount, isNumeric, sortValue } from "../../lib/ui";
 import LinkKindTag from "./LinkKindTag.astro";
 import SourceStamp from "./SourceStamp.astro";
 import Sparkline from "./Sparkline.astro";
@@ -84,7 +84,7 @@ const rows = Astro.props.rows.map((row) => {
                   role="cell"
                   data-coluna={column.key}
                   data-rotulo={column.label}
-                  data-valor={plain(value)}
+                  data-valor={sortValue(plain(value))}
                   data-num={column.numeric ? "" : undefined}
                   data-mono={column.type === "identifier" ? "" : undefined}
                 >

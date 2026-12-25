@@ -50,6 +50,14 @@ describe("search files: build", () => {
     });
   });
 
+  test("an entity with a personal number has no value and no place by value; the explorer follows the order", () => {
+    const priced: SearchIndex = { ...index, e: [["740000002", "Herança Lima", 9, 1, "C"], index.e[0]!, ["600000003", "Zero", 0, 1, "C"]] };
+    const made = buildExplorer(priced, [entities[1]!, entities[0]!, entity("600000003", [])], holders, []);
+    expect(made.e).toEqual([index.e[0]!, ["600000003", "Zero", 0, 1, "C"], ["740000002", "Herança Lima", 0, 1, "C"]]);
+    expect(made.explorer.entities.map((e) => e.nif)).toEqual(["501000001", "600000003", null]);
+    expect(checkExplorer(made)).toBe(made);
+  });
+
   test("one row per contract: listed data first, every supplier, the day of the case only for what is just cited", () => {
     expect(told(contracts())).toEqual([
       [10, "2019-03-04", "2026-05-03", "Escola B", ["Bertrand"]],
@@ -128,6 +136,11 @@ describe("search files: check", () => {
     expect(() => change(over)).toThrow("sem os dados da pesquisa");
   });
 
+  test("an amount beside a personal number is refused", () => {
+    const e: SearchIndex["e"] = [index.e[0]!, ["740000002", "Herança Lima", 7, 1, "C"]];
+    expect(() => checkExplorer({ ...explorer(), e } as SearchIndex)).toThrow("sem os dados da pesquisa");
+  });
+
   test("a declaration under two holders is two rows", () => {
     expect(change({ declarations: [{ id: 40, holderId: 7 }, { id: 40, holderId: 9 }] }).explorer.declarations).toHaveLength(2);
   });
@@ -174,8 +187,20 @@ describe("search files: the published snapshot", () => {
   const day = real.generatedAt.slice(0, 10);
 
   test("every existing field is as published, and the browser accepts both files", () => {
-    const { explorer: _, ...rest } = built;
-    expect(rest).toEqual(real);
+    const { explorer: _, e, ...rest } = built;
+    const { e: before, ...others } = real;
+    expect(rest).toEqual(others);
+    // One entity with a personal number had a value. It has none now, nor a place among those that do.
+    const priced = before.flatMap(([nif, , value], at) => (isPersonalNif(nif) && value !== 0 ? [at] : []));
+    expect(priced).toHaveLength(1);
+    const [nif, name, , ...counts] = before[priced[0]!]!;
+    const without = (all: SearchIndex["e"]) => all.filter((row) => row[0] !== nif);
+    expect(JSON.stringify(without(e)) === JSON.stringify(without(before))).toBe(true);
+    const now = e.findIndex((row) => row[0] === nif);
+    expect(JSON.stringify(e[now]) === JSON.stringify([nif, name, 0, ...counts])).toBe(true);
+    expect([e[now - 1]![2], e[now - 1]![0] < nif, nif < e[now + 1]![0]]).toEqual([0, true, true]);
+    expect(e.filter((row) => isPersonalNif(row[0]) && row[2] !== 0).length).toBe(0);
+    expect(built.explorer.entities[now]!.byYear.length).toBe(1);
     expect(checkExplorer(checkSearchIndex(built, day))).toBe(built);
     expect(checkContracts(listed, day)).toBe(listed);
   });
@@ -223,7 +248,7 @@ describe("search files: the published snapshot", () => {
 
   test("aliases never repeat the name, and no figure of money or personal number is added", () => {
     const { entities: added } = built.explorer;
-    expect(added.filter((a, i) => a.aliases.some((alias) => fold(alias) === fold(real.e[i]![1])))).toEqual([]);
+    expect(added.filter((a, i) => a.aliases.some((alias) => fold(alias) === fold(built.e[i]![1])))).toEqual([]);
     expect(added.filter((a) => a.nif === null)).toHaveLength(real.e.filter(([nif]) => isPersonalNif(nif) || !/^[5-9]/.test(nif)).length);
     const personal = new Set(real.e.map(([nif]) => nif).filter(isPersonalNif));
     const text = JSON.stringify([built.explorer, listed]);

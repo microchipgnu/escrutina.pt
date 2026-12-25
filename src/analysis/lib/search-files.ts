@@ -5,7 +5,7 @@
  * identifiers and counts only.
  */
 import type { CaseSource, CaseSummary } from "./case-summary.ts";
-import { publicNif } from "./nif.ts";
+import { isPersonalNif, publicNif } from "./nif.ts";
 import { isDataDate } from "./person-guard.ts";
 import type { HolderRollup, RecentContract, SearchIndex } from "./publication.ts";
 import { allDifferent, fold, OtherDayError } from "./search-suggestions.ts";
@@ -68,17 +68,30 @@ function declarationsOf({ holderId, mostRecentDeclarationId, companies }: Holder
   return [...ids].map((id) => ({ id, holderId }));
 }
 
+/**
+ * The entities as they are listed: the largest value first, then by number. One
+ * with a personal number has no value, here or in its place on the list.
+ */
+export function listedEntities(e: SearchIndex["e"]): SearchIndex["e"] {
+  return e
+    .map(([nif, name, valueEUR, holders, link]): SearchIndex["e"][number] => [nif, name, isPersonalNif(nif) ? 0 : valueEUR, holders, link])
+    .sort((a, b) => b[2] - a[2] || (a[0] < b[0] ? -1 : 1));
+}
+
 /** `entities` are the files of the rows of `e`, in their order. */
 export function buildExplorer(index: SearchIndex, entities: readonly EntityFile[], holders: readonly HolderFile[], cases: readonly CaseSummary[]): ExplorerIndex {
   required("entidades", entities);
   required("titulares", holders);
   if (entities.length !== index.e.length || holders.length !== index.p.length) throw new Error("pesquisa: fichas e índice não têm as mesmas linhas");
+  if (index.e.some(([nif], i) => entities[i]!.nif !== nif)) throw new Error("pesquisa: fichas e índice não têm a mesma ordem");
+  const files = new Map(entities.map((file) => [file.nif, file]));
+  const e = listedEntities(index.e);
   return {
     ...index,
+    e,
     explorer: {
-      entities: index.e.map(([nif, name], i) => {
-        const { nif: own, declaredNames, activity } = entities[i]!;
-        if (own !== nif) throw new Error("pesquisa: fichas e índice não têm a mesma ordem");
+      entities: e.map(([nif, name]) => {
+        const { declaredNames, activity } = files.get(nif)!;
         return {
           nif: publicNif(nif),
           aliases: declaredNames.filter((alias) => fold(alias) !== fold(name)),
@@ -168,6 +181,7 @@ const isCase = (row: Row) => /^[a-z0-9-]+$/.test(String(row.id)) && [row.title, 
 function explorerIsWhole({ entities, cases, declarations }: Row, { e, p }: SearchIndex): boolean {
   const holders = new Set(p.map(([id]) => id));
   return (
+    e.every(([nif, , valueEUR]) => !isPersonalNif(nif) || valueEUR === 0) &&
     every(entities, (row, i) => isRecord(row) && isEntity(row, e[i]?.[0])) && entities.length === e.length &&
     every(cases, (row) => isRecord(row) && isCase(row)) && allDifferent(cases.map((row: Row) => row.id)) &&
     every(declarations, (row) => isRecord(row) && isId(row.id) && holders.has(row.holderId as number)) &&

@@ -12,7 +12,7 @@ import StatPanel from "../../components/ds/StatPanel.astro";
 import Tabs from "../../components/ds/Tabs.astro";
 import TypeBadge from "../../components/ds/TypeBadge.astro";
 import YearBars from "../../components/ds/YearBars.astro";
-import { buyerEntities, buyerPairs, buyerShares, buyerYears, linkFilters, pairScopes, type Pages } from "../../../../src/analysis/lib/buyer";
+import { buyerEntities, buyerPairs, buyerShares, buyerYears, linkFilters, pairScopes, shareMeasures, type Pages } from "../../../../src/analysis/lib/buyer";
 import { SHARE_ITEMS, yearRows, type Measure } from "../../../../src/analysis/lib/explorer";
 import { field } from "../../../../src/analysis/lib/person-guard";
 import { publicNif } from "../../../../src/analysis/lib/nif";
@@ -97,24 +97,27 @@ const years = dated.count > 0 && {
 const everyone = entities.length <= SHARE_ITEMS;
 const single = entities.length - SHARE_ITEMS === 1;
 const others = single ? "a restante" : "as restantes";
+const measures = shareMeasures(tracked);
+const inBoth = measures.length > 1 ? ", nas duas medidas" : "";
 const shares = {
   ...chart,
   id: "ent",
   title: "Entidades declaradas com mais contratos",
   extent: everyone ? (entities.length === 1 ? "uma só entidade" : `todas as ${entities.length}`) : `as ${SHARE_ITEMS} com mais contratos e ${others}`,
   unit: everyone || single ? "uma entidade declarada" : "uma entidade declarada, ou as restantes em conjunto",
-  views: MEASURES.map((measure) => ({
+  views: measures.map((measure) => ({
     measure,
     ...buyerShares(tracked, measure, pages),
     sentence:
       (measure === "valor"
         ? `Soma do preço contratual, em euros, ${ofContracts(tracked.contractCount)} ${party}, por entidade.`
         : `Número de contratos, num total de ${formatCount(tracked.contractCount)}, ${party}, por entidade.`) +
-      (everyone ? "" : ` As ${SHARE_ITEMS} entidades são as que têm mais contratos, nas duas medidas.`),
+      (everyone ? "" : ` As ${SHARE_ITEMS} entidades são as que têm mais contratos${inBoth}.`) +
+      (inBoth ? "" : " O gráfico só conta contratos porque uma das entidades tem o valor não mostrado."),
     filter: everyone
       ? "Nenhum. Todas as entidades declaradas, uma a uma."
       : `As ${SHARE_ITEMS} entidades declaradas com mais contratos, uma a uma; ${others} ${single ? "na última" : "numa só"} linha.`,
-    order: `Do maior número de contratos para o menor, nas duas medidas; em caso de empate, por nome${everyone ? "" : `; ${others} no fim`}`,
+    order: `Do maior número de contratos para o menor${inBoth}; em caso de empate, por nome${everyone ? "" : `; ${others} no fim`}`,
   })),
 };
 

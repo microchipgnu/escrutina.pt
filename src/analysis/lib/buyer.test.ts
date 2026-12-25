@@ -2,8 +2,8 @@ import { describe, expect, test } from "bun:test";
 import { readdirSync, readFileSync } from "node:fs";
 import { join } from "node:path";
 import index from "../../../datasets/rollups/search-index.json";
-import { buyerEntities, buyerPairs, buyerShares, buyerYears, linkFilters, pairScopes, type Pages } from "./buyer.ts";
-import { publicNif } from "./nif.ts";
+import { buyerEntities, buyerPairs, buyerShares, buyerYears, linkFilters, pairScopes, shareMeasures, type Pages } from "./buyer.ts";
+import { AMOUNT_NOT_SHOWN, isPersonalNif, publicNif } from "./nif.ts";
 import type { BuyerRollup } from "./publication.ts";
 
 const DIR = join(import.meta.dir, "../../../datasets/rollups/adjudicantes");
@@ -49,13 +49,18 @@ describe("buyer: every published buyer", () => {
 
   test("the same five entities in both measures, whatever the order of the file, and rows that close the total", () => {
     let ties = 0;
+    let counted = 0;
     for (const { nif, tracked: t } of buyers) {
       const wanted = [...t.companies]
         .sort((a, b) => b.contractCount - a.contractCount || a.name.localeCompare(b.name, "pt") || (a.nif < b.nif ? -1 : 1));
       if (wanted.length > 5 && wanted[4]!.contractCount === wanted[5]!.contractCount) ties++;
       const keys = [...wanted.slice(0, 5).map((c, i) => publicNif(c.nif) ?? `linha-${i + 1}`), ...(wanted.length > 5 ? ["outros"] : [])];
       expect([nif, buyerEntities(t, pages).map((r) => r.cells.nif)]).toEqual([nif, wanted.map((c) => publicNif(c.nif))]);
-      for (const measure of MEASURES) {
+      // Only beside a personal number is there no value to draw.
+      const measures = shareMeasures(t);
+      expect([nif, measures]).toEqual([nif, t.companies.some((c) => isPersonalNif(c.nif)) ? ["contratos"] : [...MEASURES]]);
+      if (measures.length === 1) counted++;
+      for (const measure of measures) {
         for (const companies of [t.companies, [...t.companies].reverse()]) {
           const { rows } = buyerShares({ ...t, companies }, measure, pages);
           expect([nif, measure, rows.map((r) => r.key)]).toEqual([nif, measure, keys]);
@@ -64,7 +69,7 @@ describe("buyer: every published buyer", () => {
         }
       }
     }
-    expect(ties).toBe(549);
+    expect([ties, counted]).toEqual([549, 1]);
   }, 60_000);
 
   test("one row per pair, holders counted once, and only links to pages that exist", () => {
@@ -125,10 +130,18 @@ describe("buyer: entities", () => {
   test("a sole trader's number is in no row, key or address", () => {
     const t = made([["200000004", "Ana Lopes", 3, 10], ["500000001", "B", 1, 5]], { holders: [{ nif: "200000004", holders: [{ holderId: 7, name: "Rui" }] }] });
     const all = { entity: new Set(["200000004", "500000001"]), holder: new Set([7]) };
-    const said = JSON.stringify([buyerShares(t, "valor", all).rows, buyerEntities(t, all), buyerPairs(t, all)]);
+    const said = JSON.stringify([buyerShares(t, "contratos", all).rows, buyerEntities(t, all), buyerPairs(t, all)]);
     expect(said).toContain("Ana Lopes");
     expect(said).not.toContain("200000004");
     expect(said).toContain("/empresas/500000001/");
+  });
+
+  test("beside a personal number there is no amount, and the chart of parts only counts", () => {
+    const t = made([["740000004", "Herança Lopes", 3, 10], ["500000001", "B", 1, 5]]);
+    expect(buyerEntities(t, pages).map((r) => r.cells.valor_eur)).toEqual([AMOUNT_NOT_SHOWN, 5]);
+    expect(shareMeasures(t)).toEqual(["contratos"]);
+    expect(() => buyerShares(t, "valor", pages)).toThrow("número pessoal");
+    expect(shareMeasures(made([["500000001", "B", 1, 5]]))).toEqual(["valor", "contratos"]);
   });
 
   test("no link to a page that does not exist", () => {
