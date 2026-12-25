@@ -235,7 +235,7 @@ function drawNotes({ query, counts, total, outside }: Results): void {
   const nothing = get("[data-nada]");
   nothing.hidden = total > 0 || !typesOf(query).every((type) => counts[type] !== null);
   const filtered = query.type !== null || query.links.length > 0 || query.withContracts;
-  get("strong", nothing).textContent = `Nenhum resultado${query.q ? ` para «${query.q}»` : ""}${filtered ? " com este tipo e estes filtros" : ""}.`;
+  get("strong", nothing).textContent = `Nenhum resultado${query.q ? ` para «${query.q}»` : ""}${query.type === "k" ? " nos contratos desta pesquisa, só uma parte do Portal BASE" : filtered ? " com este tipo e estes filtros" : ""}.`;
   const clear = get<HTMLAnchorElement>("a", nothing);
   clear.hidden = !filtered;
   clear.href = addressOf({ ...query, type: null, links: [], withContracts: false, order: "rel", page: 1 });

@@ -122,7 +122,8 @@ describe("search results: matching", () => {
   test("a NIF that a filter hides is still in the lists, and an index that was not read says nothing of one", () => {
     const nothing = { contract: null, entity: null };
     for (const q of ["501000001", "NIF 501 000 001", "501000002", "600000001"]) {
-      for (const rest of ["", "&lig=C", "&lig=C&com=1", "&tipo=e&lig=C", "&tipo=e&com=1", "&tipo=b", "&tipo=k"]) expect([q, rest, ask(`q=${q}${rest}`).outside]).toEqual([q, rest, nothing]);
+      for (const rest of ["", "&lig=C", "&lig=C&com=1", "&tipo=e&lig=C", "&tipo=e&com=1", "&tipo=b"]) expect([q, rest, ask(`q=${q}${rest}`).outside]).toEqual([q, rest, nothing]);
+      expect([q, ask(`q=${q}&tipo=k`).outside]).toMatchObject([q, { contract: { id: q.replace(/\D/g, "") }, entity: null }]);
     }
     for (const unread of [EMPTY_CATALOG, withContracts(EMPTY_CATALOG, listed)]) {
       for (const q of ["501000001", "600000001", "999999990"]) expect([q, ask(`q=${q}`, unread).outside]).toEqual([q, nothing]);
@@ -132,6 +133,36 @@ describe("search results: matching", () => {
     }
     // The control: in no list, whatever the filters.
     for (const rest of ["", "&lig=A", "&tipo=e&com=1"]) expect(ask(`q=999999990${rest}`).outside.entity!.nif).toBe("999999990");
+  });
+
+  // In a view that is not of contracts, and without «BASE», the number alone is offered as a contract: never, once the index is read, or always.
+  test.each<[what: string, number: string, elsewhere: "never" | "read" | "always", isContract: boolean, isUnlisted: boolean]>([
+    ["NIF of a listed entity", "501000002", "never", true, false],
+    ["NIF of a listed buyer", "600000001", "never", true, false],
+    ["NIF in neither list", "999999990", "read", true, true],
+    ["personal number", "201000003", "read", true, false],
+    ["number of a holder and of a declaration", "5204", "always", true, false],
+    ["contract of the subset", "30", "always", true, false],
+    ["contract outside it", "77", "always", true, false],
+    ["longest number of a contract", "1234567890", "always", true, false],
+    ["zero", "0", "never", false, false],
+    ["nine zeros", "000000000", "never", false, false],
+    ["too long", "12345678901", "never", false, false],
+    ["with a letter", "77a", "never", false, false],
+  ])("%s, %s: its links in every view, with every prefix, read or not", (_, number, elsewhere, isContract, isUnlisted) => {
+    for (const isRead of [true, false]) {
+      for (const catalog of isRead ? [small, withIndex(EMPTY_CATALOG, index)] : [EMPTY_CATALOG, withContracts(EMPTY_CATALOG, listed)]) {
+        for (const type of [null, ...TYPES]) {
+          for (const prefix of ["", "NIF ", "EpT ", "BASE "]) {
+            const { contract, entity } = ask(`q=${prefix}${number}${type ? `&tipo=${type}` : ""}`, catalog).outside;
+            const offered = type === "k" || prefix === "BASE " ? isContract : prefix === "" && (elsewhere === "always" || (elsewhere === "read" && isRead));
+            const unlisted = isUnlisted && isRead && (prefix === "" || prefix === "NIF ");
+            const view = [type, prefix, isRead];
+            expect([...view, contract?.href, entity?.nif]).toEqual([...view, offered ? `https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=${number}` : undefined, unlisted ? number : undefined]);
+          }
+        }
+      }
+    }
   });
 
   test("a published case is found by its ID", () => {

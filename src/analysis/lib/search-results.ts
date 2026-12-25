@@ -349,17 +349,16 @@ export interface Results {
 }
 
 /** By every entity and buyer, filtered out or not. Until they are read nothing is said of a NIF. */
-function outsideOf({ digits, types }: Terms, { e, b }: Catalog["records"]): Results["outside"] {
-  const none = { contract: null, entity: null };
-  if (digits === null) return none;
+function outsideOf({ digits, types }: Terms, { e, b }: Catalog["records"], type: Type | null): Results["outside"] {
+  if (digits === null) return { contract: null, entity: null };
   const isNif = digits.length === 9 && types.includes("e");
-  if (isNif && (!e || !b)) return none;
-  const known = isNif && [...e!, ...b!].some((r) => r.nif === digits);
+  const unlisted = isNif && e !== null && b !== null && ![...e, ...b].some((r) => r.nif === digits);
+  // Asked for among the contracts it is one, whatever else it may be; elsewhere a NIF of the lists is not.
+  const asContract = type === "k" || (types.includes("k") && (!isNif || unlisted));
   const id = String(Number(digits));
   return {
-    // The number of a known entity is not a contract.
-    contract: types.includes("k") && !known && digits.length <= 10 && Number(digits) > 0 ? { id, href: baseContractUrl(id) } : null,
-    entity: isNif && !known && publicNif(digits) ? { nif: digits, href: baseEntitySearchUrl(digits) } : null,
+    contract: asContract && digits.length <= 10 && Number(digits) > 0 ? { id, href: baseContractUrl(id) } : null,
+    entity: unlisted && publicNif(digits) ? { nif: digits, href: baseEntitySearchUrl(digits) } : null,
   };
 }
 
@@ -379,7 +378,7 @@ export function search({ records, kept }: Catalog, asked: Query): Results {
     hits[each] = found;
     counts[each] = records[each] && found.length;
   }
-  const outside = outsideOf(terms, records);
+  const outside = outsideOf(terms, records, type);
 
   const seen = TYPES.filter((each) => (type === null ? !links.length || hasLinks(each) : each === type));
   for (const each of TYPES) {

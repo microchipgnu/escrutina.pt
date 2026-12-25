@@ -353,6 +353,34 @@ export default async function pesquisa(kit) {
     await s.context.close();
   }
 
+  /** Under Contratos a number has its link to Portal BASE, whatever else it is and whichever file was read. In Todos a listed NIF has none. */
+  async function checkContractNumbers(size, theme) {
+    const LISTED = ["501082522", "501442600", "511025971"];
+    const CONTROL = "987654321";
+    for (const [what, path] of [["tudo lido", null], ["índice 503", INDEX_FILE], ["contratos 503", CONTRACTS_FILE]]) {
+      const s = await session(size, theme);
+      const { page } = s;
+      if (path) await page.route(path, (route) => route.fulfill({ status: 503, body: "" }));
+      for (const nif of [...LISTED, CONTROL]) {
+        const name = `${s.label} pesquisa «${nif}», ${what}`;
+        const isUnlisted = nif === CONTROL && path !== INDEX_FILE;
+        const now = await at(s, `/pesquisa/?q=${nif}&tipo=k`);
+        check(`${name}, em Contratos: a ligação exata`, now.outside.includes(`${BASE}${nif}`) && now.said.includes(`${nif} como n.º de contrato`), now.said);
+        check(`${name}, em Contratos: fora das listas só o que está fora`, now.said.includes("fora destas listas") === isUnlisted && now.outside.length === (isUnlisted ? 2 : 1), now.said);
+        check(`${name}, em Contratos: ${path === CONTRACTS_FILE ? "por ler, sem zero" : "nada nesta parte do Portal BASE"}`, path === CONTRACTS_FILE
+          ? !now.nothing && now.groups.k.fault !== "" && !/(?<!\d)0 resultados/.test(now.summary)
+          : now.nothing === `Nenhum resultado para «${nif}» nos contratos desta pesquisa, só uma parte do Portal BASE.` && now.summary.startsWith("0 resultados"), [now.nothing, now.summary]);
+        if (nif === LISTED[0]) {
+          await surface(page, `${name}, em Contratos`);
+          if (!path) await page.screenshot({ path: join(CAPTURES, `resultados-contrato-${size}-${theme}.png`), fullPage: true });
+        }
+        const all = await at(s, `/pesquisa/?q=${nif}`);
+        check(`${name}, em Todos: ${isUnlisted ? "as duas ligações" : "nenhuma"}`, all.outside.length === (isUnlisted ? 2 : 0) && all.said.includes("fora destas listas") === isUnlisted, all.said);
+      }
+      await s.context.close();
+    }
+  }
+
   /** The files: one request each, only when needed, and what is said while they are read. */
   async function checkLate(size, theme) {
     const s = await session(size, theme);
@@ -772,6 +800,7 @@ export default async function pesquisa(kit) {
       await checkAddress(size, theme);
       await checkInvalid(size, theme);
       await checkNumbers(size, theme);
+      await checkContractNumbers(size, theme);
       await checkLate(size, theme);
       await checkFaults(size, theme);
       await checkUnread(size, theme);
