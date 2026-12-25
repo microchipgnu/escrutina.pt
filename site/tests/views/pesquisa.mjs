@@ -170,8 +170,8 @@ export default async function pesquisa(kit) {
       check(`${name}: ${last} páginas de ${SIZE}, cada uma com o seu endereço`, pages.length === last && pages.every((p, i) => p.rows.length === (i + 1 < last ? SIZE : TOTALS[type] - SIZE * (last - 1)) &&
         p.address === `?tipo=${type}${i ? `&page=${i + 1}` : ""}` && number(p.range.split(" de ")[1]) === TOTALS[type]), [pages.length, pages.at(-1)]);
       const joined = pages.flatMap((p) => p.rows);
-      const twice = pages.filter((p, i) => p.rows.some((row) => pages.slice(0, i).some((before) => before.rows.includes(row)))).map((p) => p.address);
-      check(`${name}: nenhuma linha repetida entre páginas`, twice.length === 0 && new Set(joined).size === joined.length, twice);
+      const twice = pages.filter((p, i) => p.rows.some((row, j) => p.rows.indexOf(row) !== j || pages.slice(0, i).some((before) => before.rows.includes(row)))).map((p) => p.address);
+      check(`${name}: nenhuma linha repetida`, twice.length === 0 && new Set(joined).size === joined.length, twice);
       check(`${name}: nenhuma linha em falta`, joined.length === wanted[type].length && same(joined.toSorted(), wanted[type].toSorted()), [joined.length, wanted[type].length]);
       if (type === "k") {
         const dates = new Map(served.contracts.c.map(([id, date]) => [String(id), date ?? ""]));

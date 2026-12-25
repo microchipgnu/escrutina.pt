@@ -33,6 +33,8 @@ const JUDGING = /\b(risco|suspeit\w*|alerta|irregular\b|anómal\w*|concentraç\w
 
 const same = (a, b) => JSON.stringify(a) === JSON.stringify(b);
 
+const isPersonal = (nif) => /^(?:[1-4]|7[045]|8)/.test(nif);
+
 export default async function entidade(kit) {
   const { ROOT, CAPTURES, DIST, SIZES, THEMES, STATS, INDEX, MEASURES, ACCENT, AXIS, DATES, EXAMPLES, LAST_YEAR, origin, check, session, cents, parseCsv, download,
     contrastReport, targetReport, overflowReport, markColours } = kit;
@@ -289,10 +291,10 @@ export default async function entidade(kit) {
 
   /** A sole trader's number is only in the page's own address. */
   function checkSoleTraders() {
-    const own = INDEX.e.map(([nif]) => nif).filter((nif) => /^(?:[1-4]|7[045]|8)/.test(nif));
+    const own = INDEX.e.map(([nif]) => nif).filter(isPersonal);
     const leaks = own.filter((nif) => {
       const html = readFileSync(join(DIST, "empresas", nif, "index.html"), "utf8").replaceAll(`/empresas/${nif}/`, "");
-      return html.includes(nif) || /data-copiar|type=entidades/.test(html);
+      return html.includes(nif) || /data-copiar=|type=entidades/.test(html);
     });
     check(`entidades com número pessoal: ${own.length} páginas sem o número`, own.length > 200 && leaks.length === 0, leaks.length);
   }
@@ -439,12 +441,12 @@ export default async function entidade(kit) {
         const entity = fileOf(nif);
         const total = wholeOf(entity, "count");
         const years = entity.activity.perYear.filter((y) => y.supplier.count > 0).map((y) => y.year);
-        const shown = /^[5-9]/.test(nif) ? nif : "";
+        const shown = isPersonal(nif) ? "" : nif;
         if (r.nif !== shown || r.contracts !== total || !same(r.years, years)) return true;
         if (total === 0) return r.label !== null || r.value !== "";
         return !r.seen || !r.label.startsWith(`${AXIS.join("–")}: ${contracts(total)}, máximo de `) || Number(r.value) !== wholeOf(entity, "valueEUR") || r.caption !== (size === "phone");
       });
-      check(`${at}: contratos por ano = ficheiros, também a zero euros`, wrong.length === 0, wrong.slice(0, 2));
+      check(`${at}: contratos por ano = ficheiros, também a zero euros`, wrong.length === 0, wrong.map((r) => rows.indexOf(r)));
       if (wanted.some(([nif]) => nif === "511025971")) check(`${at}: 511025971, um contrato a zero euros, tem a sua barra`, rows.find((r) => r.nif === "511025971").years.length === 1);
       const links = await page.locator("nav[aria-label='Paginação'] a").evaluateAll((all) => all.map((a) => a.pathname));
       const address = (to) => (to === 1 ? "/empresas/" : `/empresas/pagina/${to}/`);
