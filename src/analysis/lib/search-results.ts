@@ -4,7 +4,7 @@
  * amount only exists on the row of an entity.
  */
 import { baseContractUrl, baseEntitySearchUrl, eptHolderUrl } from "./base-links.ts";
-import { publicNif } from "./nif.ts";
+import { amountOf, publicNif } from "./nif.ts";
 import { linkLabel, type LinkLabel } from "./person-guard.ts";
 import type { ContractsFile, ExplorerIndex } from "./search-files.ts";
 import { fold } from "./search-suggestions.ts";
@@ -124,7 +124,8 @@ export interface EntityRecord extends Common {
   links: number;
   contracts: number;
   byYear: readonly [number, number][];
-  valueEUR: number;
+  /** What its value cell says: null without contracts, words beside a personal number. Only a number has a place by value. */
+  amount: ReturnType<typeof amountOf>;
 }
 export interface BuyerRecord extends Common {
   type: "b";
@@ -185,10 +186,11 @@ export function withIndex({ records }: Catalog, { p, e, b, a, explorer }: Explor
       }))),
       e: placed(e.map(([nif, name, valueEUR, links, code], i): EntityRecord => {
         const { nif: shown, aliases, byYear } = explorer.entities[i]!;
+        const contracts = byYear.reduce((n, [, count]) => n + count, 0);
         return {
           type: "e", id: nif, nif: shown, href: `/empresas/${nif}/`, name, text: fold(name), place: 0,
           aliases: aliases.map((alias) => ({ name: alias, text: fold(alias) })),
-          link: linkLabel(code), links, contracts: byYear.reduce((n, [, count]) => n + count, 0), byYear, valueEUR,
+          link: linkLabel(code), links, contracts, byYear, amount: contracts > 0 ? amountOf(nif, valueEUR) : null,
         };
       })),
       b: placed(b.map(([nif, name, , links]): BuyerRecord => ({ type: "b", id: nif, nif: publicNif(nif), href: `/adjudicantes/${nif}/`, name, text: fold(name), place: 0, links }))),
@@ -234,7 +236,8 @@ const PREFIX_TYPES: [prefix: RegExp, types: readonly Type[]][] = [
   [/ni[fp]/, ["e", "b"]],
   [/./, ["k"]],
 ];
-const NUMBER = /^((?:(?:titular|declaracao|ept|nif|nipc|contratos?|portal|base)\s*[:-]?\s*)*)(?:n\.?\s*[ºo°]?\.?\s*)?[:#]?\s*(\d[\d\s]*)$/;
+/** The space after the mark goes with the mark: if it could match on either side, repeated prefixes would take exponential time. */
+const NUMBER = /^((?:(?:titular|declaracao|ept|nif|nipc|contratos?|portal|base)\s*(?:[:-]\s*)?)*)(?:n\.?\s*[ºo°]?\.?\s*)?[:#]?\s*(\d[\d\s]*)$/;
 
 export interface Terms {
   /** Nothing was typed: every record answers. */
@@ -323,12 +326,17 @@ function passes(record: SearchRecord, links: readonly LinkLabel[], onlyWithContr
 type Compare = (a: Hit, b: Hit) => number;
 const byPlace: Compare = (a, b) => a.record.place - b.record.place;
 const linksOf = ({ record }: Hit) => ("links" in record ? record.links : 0);
-const valueOf = ({ record }: Hit) => (record.type === "e" ? record.valueEUR : 0);
+const valueOf = ({ record }: Hit) => (record.type === "e" && typeof record.amount === "number" ? record.amount : null);
+/** Largest first; without an amount, after every amount, 0 € included. */
+const byValue: Compare = (a, b) => {
+  const [x, y] = [valueOf(a), valueOf(b)];
+  return x === y ? 0 : x === null ? 1 : y === null ? -1 : y - x;
+};
 const ORDER_BY: Record<Order, Compare> = {
   rel: (a, b) => a.rank - b.rank || (a.record.type === "k" ? byDate(a.record, b.record as ContractRecord) : 0) || byPlace(a, b),
   nome: byPlace,
   lig: (a, b) => linksOf(b) - linksOf(a) || byPlace(a, b),
-  valor: (a, b) => valueOf(b) - valueOf(a) || byPlace(a, b),
+  valor: (a, b) => byValue(a, b) || byPlace(a, b),
 };
 
 /* ──────────── Results ──────────── */

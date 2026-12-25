@@ -264,6 +264,45 @@ export default async function pesquisa(kit) {
     await s.context.close();
   }
 
+  /** By value, the last amount is the 0 € of an organisation with one contract; after it, who has none, by name. */
+  async function checkValueOrder(size, theme) {
+    const s = await session(size, theme);
+    const { page } = s;
+    const LAST = "/empresas/511025971/";
+    const facts = new Map(INDEX.e.map(([nif, title], i) => [`/empresas/${nif}/`, { title, says: contractsOf[i] === 0 ? "sem contratos" : isPersonal(nif) ? "valor não mostrado" : null }]));
+    const withAmount = [...facts.values()].filter((f) => f.says === null).length;
+    const names = new Intl.Collator("pt", { numeric: true });
+    for (const [more, total] of [["", TOTALS.e], ["&com=1", contractsOf.filter((n) => n > 0).length]]) {
+      const name = `${s.label} pesquisa por valor${more}`;
+      const own = Math.ceil(withAmount / SIZE);
+      await at(s, `/pesquisa/?tipo=e${more}&ord=valor&page=${own}`);
+      // The keys stay as text: an empty one is not a zero.
+      const rows = await page.locator("[data-grupo=e] tbody tr").evaluateAll((all) => all.map((row) => {
+        const cell = row.querySelector("[data-coluna=valor_eur]");
+        return { href: row.querySelector("a").pathname, key: cell.dataset.valor, text: cell.innerText.replace(/\s+/g, " ").trim() };
+      }));
+      const cut = withAmount - SIZE * (own - 1);
+      const [amounts, none] = [rows.slice(0, cut), rows.slice(cut)];
+      const last = amounts.at(-1);
+      check(`${name}: o último montante é 0 €`, last.href === LAST && last.key === "0" && last.text === "0 €", [last.key, last.text]);
+      check(`${name}: até aí, só montantes, do maior ao menor`, amounts.every((r, i) => r.key !== "" && r.text.endsWith("€") && (i === 0 || Number(r.key) <= Number(amounts[i - 1].key))), amounts.map((r) => r.key));
+      check(`${name}: depois, só quem não tem montante, por nome`, none.length === Math.min(SIZE * own, total) - withAmount && none.length > 0 &&
+        none.every((r, i) => r.key === "" && r.text === facts.get(r.href).says && (i === 0 || names.compare(facts.get(none[i - 1].href).title, facts.get(r.href).title) <= 0)), none.map((r) => [r.key, r.text]));
+    }
+    await s.context.close();
+  }
+
+  /** Many prefixes and no number: words like any others, and the page does not stop. */
+  async function checkRepeatedPrefix(size, theme) {
+    const s = await session(size, theme);
+    const one = await at(s, "/pesquisa/?q=base&tipo=e");
+    const from = performance.now();
+    const many = await at(s, `/pesquisa/?q=${encodeURIComponent(Array(39).fill("base").join(" "))}&tipo=e`);
+    const took = Math.round(performance.now() - from);
+    check(`${s.label} pesquisa com 39 prefixos repetidos: responde logo, como texto`, took < 5000 && number(many.counts.e) === number(one.counts.e) && number(one.counts.e) > 0 && many.outside.length === 0, [took, many.counts.e, one.counts.e]);
+    await s.context.close();
+  }
+
   async function checkInvalid(size, theme) {
     const s = await session(size, theme);
     for (const [asked, wanted, order, pressed] of [
@@ -810,6 +849,8 @@ export default async function pesquisa(kit) {
       await checkGroups(size, theme);
       await checkEveryPage(size, theme, size === "desktop" && theme === "dark" ? Object.keys(TYPES) : ["b", "c"]);
       await checkAddress(size, theme);
+      await checkValueOrder(size, theme);
+      await checkRepeatedPrefix(size, theme);
       await checkInvalid(size, theme);
       await checkNumbers(size, theme);
       await checkContractNumbers(size, theme);

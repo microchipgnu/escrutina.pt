@@ -34,10 +34,10 @@ describe("search tables", () => {
     const rows = Object.fromEntries(all).e!.rows as { cells: Record<string, unknown> }[];
     const own = hits.flatMap((h, i) => (isPersonalNif(String(h.record.id)) && rows[i]!.cells.contratos !== 0 ? [rows[i]!.cells.valor_eur] : []));
     expect(own).toEqual([AMOUNT_NOT_SHOWN]);
-    // By value it is among those at zero, by name.
-    const ordered = Array.from({ length: 58 }, (_, i) => find(`tipo=e&ord=valor&page=${i + 1}`).hits.e).flat().map((h) => h.record as unknown as { id: string; valueEUR: number; place: number; contracts: number });
+    // By value it is after every amount, 0 € included, among those without one, by name.
+    const ordered = Array.from({ length: 58 }, (_, i) => find(`tipo=e&ord=valor&page=${i + 1}`).hits.e).flat().map((h) => h.record as unknown as { id: string; place: number; contracts: number });
     const at = ordered.findIndex((r) => isPersonalNif(r.id) && r.contracts > 0);
-    expect([ordered.length, ordered[at]!.valueEUR, ordered[at - 1]!.valueEUR, ordered[at - 1]!.place < ordered[at]!.place]).toEqual([5746, 0, 0, true]);
+    expect([ordered.length, ordered.findIndex((r) => r.id === "511025971") < at, ordered[at - 1]!.contracts, ordered[at - 1]!.place < ordered[at]!.place, ordered[at]!.place < ordered[at + 1]!.place]).toEqual([5746, true, 0, true, true]);
   });
 
   test("no cell has a personal number", () => {

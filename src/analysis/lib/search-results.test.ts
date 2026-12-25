@@ -1,4 +1,5 @@
 import { describe, expect, test } from "bun:test";
+import { isPersonalNif } from "./nif.ts";
 import { hasCurrencyMarker } from "./person-guard.ts";
 import type { ContractsFile, ExplorerIndex } from "./search-files.ts";
 import {
@@ -112,6 +113,22 @@ describe("search results: matching", () => {
     expect(ask("q=BASE 77").total).toBe(0);
   });
 
+  test("every prefix, with every space and mark before the number, is still read", () => {
+    for (const prefix of ["titular", "declaração", "EpT", "NIF", "NIPC", "contrato", "contratos", "portal", "BASE", "Portal BASE", "Contrato: BASE", "Portal-BASE"]) {
+      for (const mark of ["", " ", ":", "-", ": ", "- ", " :", " - ", " : "]) {
+        for (const sign of ["", "n.º ", "nº", "n ", "#"]) expect([prefix, mark, sign, readTerms(`${prefix}${mark}${sign}5 204`)]).toMatchObject([prefix, mark, sign, { words: [], digits: "5204" }]);
+      }
+    }
+  });
+
+  test("200 characters of repeated prefixes are text, and are read at once", () => {
+    const typed = ["titular", "declaração", "ept", "nif", "nipc", "contratos", "portal", "base", "nif ept"].flatMap((some) => ["x", "-"].map((end) => `${some} `.repeat(60).slice(0, 199) + end));
+    // In a process of its own, stopped after 4 s. Bun gives up on a stalled pattern after about 1 s, and browsers do not: together the 18 take far longer.
+    const code = `import { readTerms } from ${JSON.stringify(new URL("./search-results.ts", import.meta.url).href)}; console.log(${JSON.stringify(typed)}.filter((q) => readTerms(q).digits === null).length);`;
+    const { exitCode, stdout } = Bun.spawnSync([process.execPath, "-e", code], { timeout: 4000 });
+    expect([typed.every((q) => q.length === 200), exitCode, stdout.toString().trim()]).toEqual([true, 0, "18"]);
+  }, 10_000);
+
   test("a number that is a NIF is not a contract; one that is in no list is offered at its source", () => {
     expect(ask("q=501000001").outside).toEqual({ contract: null, entity: null });
     const { outside } = ask("q=999999990");
@@ -198,7 +215,8 @@ describe("search results: filters, order and pages", () => {
   test("orders end in name and number, and only entities go by value", () => {
     expect(ids(ask("tipo=p&ord=nome"), "p")).toEqual([7, 5204, 9, 20]);
     expect(ids(ask("tipo=p&ord=lig"), "p")).toEqual([20, 7, 9, 5204]);
-    expect(ids(ask("tipo=e&ord=valor"), "e")).toEqual(["501000002", "501000001", "201000003", "511025971"]);
+    // A real amount, a contract at 0 €, and then who has no contracts, whatever its number in the index.
+    expect(ids(ask("tipo=e&ord=valor"), "e")).toEqual(["501000001", "511025971", "201000003", "501000002"]);
     expect(ids(ask("tipo=b&ord=lig"), "b")).toEqual(["600000001", "501000001"]);
     expect(ids(ask("tipo=d"), "d")).toEqual([40, 5204, 40]);
     // Under every type, declarations have no number of links to go by.
@@ -260,6 +278,26 @@ describe("search results: the published snapshot", () => {
       }
     }
   }, 180_000);
+
+  // The organisation has one contract, at 0 €: the last amount.
+  test.each<[selection: string, rows: number, withAmount: number, hasZero: boolean]>([
+    ["", 5746, 1885, true], ["&com=1", 1886, 1885, true], ["&lig=A,B,C", 5746, 1885, true], ["&com=1&lig=A,B,C", 1886, 1885, true], ["&lig=B", 2670, 922, true], ["&q=porto", 108, 62, false],
+  ])("by value, «%s»: every amount down to 0 €, then who has none by name and number", (selection, count, withAmount, hasZero) => {
+    const joined = (order: string) => {
+      const { lastPage } = find(`tipo=e${selection}&ord=${order}`);
+      return Array.from({ length: lastPage }, (_, i) => ids(find(`tipo=e${selection}&ord=${order}&page=${i + 1}`), "e") as string[]).flat();
+    };
+    const names = new Intl.Collator("pt", { numeric: true });
+    const own = new Map(e.map(([nif, name, value], i) => [nif, { name, amount: explorer.entities[i]!.byYear.length > 0 && !isPersonalNif(nif) ? value : null }]));
+    const ofName = (x: string, y: string) => names.compare(own.get(x)!.name, own.get(y)!.name) || (x < y ? -1 : 1);
+    const selected = joined("nome");
+    const amounts = selected.filter((nif) => own.get(nif)!.amount !== null).sort((x, y) => own.get(y)!.amount! - own.get(x)!.amount! || ofName(x, y));
+    const none = selected.filter((nif) => own.get(nif)!.amount === null).sort(ofName);
+    const ordered = joined("valor");
+    // By position: a failure does not print a personal number.
+    expect([ordered.length, new Set(ordered).size, amounts.length, ordered.indexOf("511025971") + 1]).toEqual([count, count, withAmount, hasZero ? withAmount : 0]);
+    expect([...amounts, ...none].findIndex((nif, i) => ordered[i] !== nif)).toBe(-1);
+  });
 
   test("every combination of class and contracts agrees with a count made here", () => {
     const contractsOf = explorer.entities.map(({ byYear }) => byYear.reduce((n, [, c]) => n + c, 0));
