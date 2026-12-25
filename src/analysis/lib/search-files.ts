@@ -8,7 +8,7 @@ import type { CaseSource, CaseSummary } from "./case-summary.ts";
 import { publicNif } from "./nif.ts";
 import { isDataDate } from "./person-guard.ts";
 import type { HolderRollup, RecentContract, SearchIndex } from "./publication.ts";
-import { fold, OtherDayError } from "./search-suggestions.ts";
+import { allDifferent, fold, OtherDayError } from "./search-suggestions.ts";
 
 /* ──────────── Shapes ──────────── */
 
@@ -143,7 +143,8 @@ export function buildContracts(
     generatedAt,
     dates,
     names,
-    c: rows.map((c) => [c.id, c.date, dates.indexOf(c.dataDate), c.buyer === null ? null : place.get(c.buyer)!, ...[...c.suppliers.values()].map((s) => place.get(s)!)]),
+    c: rows.map((c) => [c.id, c.date, dates.indexOf(c.dataDate), c.buyer === null ? null : place.get(c.buyer)!, // Two suppliers of one name are told once.
+      ...new Set([...c.suppliers.values()].map((s) => place.get(s)!))]),
   };
 }
 
@@ -158,13 +159,20 @@ const every = (rows: unknown, check: (row: any, i: number) => boolean): boolean 
 const isYear = (pair: unknown) =>
   Array.isArray(pair) && pair.length === 2 && isId(pair[1]) && Number.isInteger(pair[0]) && pair[0] >= 1900 && pair[0] < 2200;
 
-function explorerIsWhole({ entities, cases, declarations }: Record<string, unknown>, { e, p }: SearchIndex): boolean {
+type Row = Record<string, any>;
+const isEntity = (row: Row, nif: string | undefined) =>
+  row.nif === publicNif(nif) && every(row.aliases, isText) && allDifferent(row.aliases) &&
+  every(row.byYear, isYear) && allDifferent(row.byYear.map(([year]: [number]) => year));
+const isCase = (row: Row) => /^[a-z0-9-]+$/.test(String(row.id)) && [row.title, row.holder, row.entity].every(isText) && isDay(row.generatedAt);
+
+function explorerIsWhole({ entities, cases, declarations }: Row, { e, p }: SearchIndex): boolean {
   const holders = new Set(p.map(([id]) => id));
   return (
-    every(entities, (row, i) => isRecord(row) && row.nif === publicNif(e[i]?.[0]) && every(row.aliases, isText) && every(row.byYear, isYear)) &&
-    (entities as unknown[]).length === e.length &&
-    every(cases, (row) => isRecord(row) && /^[a-z0-9-]+$/.test(String(row.id)) && [row.title, row.holder, row.entity].every(isText) && isDay(row.generatedAt)) &&
-    every(declarations, (row) => isRecord(row) && isId(row.id) && holders.has(row.holderId as number))
+    every(entities, (row, i) => isRecord(row) && isEntity(row, e[i]?.[0])) && entities.length === e.length &&
+    every(cases, (row) => isRecord(row) && isCase(row)) && allDifferent(cases.map((row: Row) => row.id)) &&
+    every(declarations, (row) => isRecord(row) && isId(row.id) && holders.has(row.holderId as number)) &&
+    // The same declaration may be filed under two holders, once under each.
+    allDifferent(declarations.map((row: Row) => `${row.id} ${row.holderId}`))
   );
 }
 
@@ -182,11 +190,11 @@ export function checkContracts(raw: unknown, snapshotDate: string): ContractsFil
   const { dates, names, c } = raw;
   const within = (list: unknown) => (at: unknown) => Number.isInteger(at) && (at as number) >= 0 && (at as number) < (list as unknown[]).length;
   let last = 0;
-  const whole = every(dates, isDay) && every(names, isText) && every(c, (row) => {
+  const whole = every(dates, isDay) && allDifferent(dates as string[]) && every(names, isText) && allDifferent(names as string[]) && every(c, (row) => {
     if (!Array.isArray(row) || row.length < 5 || !isId(row[0]) || row[0] <= last) return false;
     last = row[0];
     const [, date, dataDate, buyer, ...suppliers] = row;
-    return (date === null || isDay(date)) && within(dates)(dataDate) && (buyer === null || within(names)(buyer)) && suppliers.every(within(names));
+    return (date === null || isDay(date)) && within(dates)(dataDate) && (buyer === null || within(names)(buyer)) && suppliers.every(within(names)) && allDifferent(suppliers);
   });
   if (!whole || !last) throw new Error("contratos inválidos");
   return raw as unknown as ContractsFile;

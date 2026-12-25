@@ -60,6 +60,13 @@ describe("search files: build", () => {
     expect(contracts().generatedAt).toBe(index.generatedAt);
   });
 
+  test("two suppliers of one name are told once", () => {
+    const twins: SearchIndex = { ...index, e: index.e.map(([nif, , ...rest]) => [nif, "Porto Editora", ...rest]) };
+    const made = buildContracts(twins, entities, recent, []);
+    expect(told(made).find(([id]) => id === 30)![4]).toEqual(["Porto Editora"]);
+    expect(checkContracts(made, DAY)).toBe(made);
+  });
+
   test("of two cases that cite a contract, the newest extraction is told, with both suppliers", () => {
     const old = { summary: { ...summary, entityNif: "501000008", entityName: "Antiga", extractedDate: "2025-01-01" }, contracts: [{ contractId: 10, signingDate: null, buyerName: "Escola Z" }] };
     for (const order of [[old, ...cited], [...cited, old]]) {
@@ -113,8 +120,28 @@ describe("search files: check", () => {
     ["declarations missing", { declarations: {} }],
     ["a negative declaration", { declarations: [{ id: -4, holderId: 7 }] }],
     ["a declaration of nobody", { declarations: [{ id: 4, holderId: 77 }] }],
+    ["the same case twice", { cases: [one, { ...one, title: "Outro título" }] }],
+    ["a declaration twice under one holder", { declarations: [{ id: 40, holderId: 7 }, { id: 40, holderId: 9 }, { id: 40, holderId: 7 }] }],
+    ["the same year twice", { entities: [{ ...first, byYear: [[2026, 2], [2025, 1], [2026, 2]] }, second] }],
+    ["the same alias twice", { entities: [{ ...first, aliases: ["Bertrand", "Bertrand"] }, second] }],
   ])("explorer with %s is refused", (_, over) => {
     expect(() => change(over)).toThrow("sem os dados da pesquisa");
+  });
+
+  test("a declaration under two holders is two rows", () => {
+    expect(change({ declarations: [{ id: 40, holderId: 7 }, { id: 40, holderId: 9 }] }).explorer.declarations).toHaveLength(2);
+  });
+
+  test.each<[string, Partial<SearchIndex>]>([
+    ["a holder twice", { p: [...index.p, index.p[0]!] }],
+    ["an entity twice", { e: [...index.e, index.e[0]!] }],
+    ["a buyer twice", { b: [...index.b, index.b[0]!] }],
+    ["the same number leading to two holders", { a: [[8, 7], [8, 9]] }],
+    ["a number that leads to nobody", { a: [[8, 77]] }],
+    ["a repeated number with a row of its own", { a: [[9, 7]] }],
+  ])("index with %s is refused", (_, over) => {
+    expect(checkSearchIndex(index, DAY)).toBe(index);
+    expect(() => checkSearchIndex({ ...index, ...over }, DAY)).toThrow("índice inválido");
   });
 
   const file = contracts();
@@ -130,6 +157,8 @@ describe("search files: check", () => {
     ["a day that does not exist", { ...file, c: [[10, "2026-02-30", ...row.slice(2)]] }], ["a year alone", { ...file, c: [[10, "2026", ...row.slice(2)]] }],
     ["a data date out of the list", { ...file, c: [[10, null, 9, ...row.slice(3)]] }], ["a buyer out of the list", { ...file, c: [[10, null, 0, 99, 0]] }],
     ["a negative supplier", { ...file, c: [[10, null, 0, 0, -1]] }],
+    ["the same supplier twice", { ...file, c: [[10, null, 0, 0, 1, 1]] }], ["the same name twice", { ...file, names: [...file.names, file.names[0]] }],
+    ["the same data date twice", { ...file, dates: [...file.dates, file.dates[0]] }],
   ])("contracts with %s are refused", (_, raw) => {
     expect(() => checkContracts(raw, DAY)).toThrow("contratos inválidos");
   });
@@ -149,6 +178,19 @@ describe("search files: the published snapshot", () => {
     expect(rest).toEqual(real);
     expect(checkExplorer(checkSearchIndex(built, day))).toBe(built);
     expect(checkContracts(listed, day)).toBe(listed);
+  });
+
+  test("a repeated record or year in the snapshot is refused, and the whole one keeps its sums", () => {
+    const at = built.e.findIndex(([nif]) => nif === "500697370");
+    const { byYear } = built.explorer.entities[at]!;
+    expect(byYear.reduce((n, [, count]) => n + count, 0)).toBe(7476);
+    const again = (over: Partial<typeof built.explorer>) => () => checkExplorer({ ...built, explorer: { ...built.explorer, ...over } } as SearchIndex);
+    const { entities: own, cases, declarations } = built.explorer;
+    expect(again({})).not.toThrow();
+    expect(again({ entities: own.map((row, i) => (i === at ? { ...row, byYear: [...byYear, byYear[0]!] } : row)) })).toThrow("sem os dados da pesquisa");
+    expect(again({ cases: [...cases, cases[0]!] })).toThrow("sem os dados da pesquisa");
+    expect(again({ declarations: [...declarations, declarations[0]!] })).toThrow("sem os dados da pesquisa");
+    expect(declarations.filter((d) => d.id === 12834).map((d) => d.holderId)).toEqual([10480, 11726]);
   });
 
   test("declarations: 10 563 numbers, 20 of them under two holders, each with its row", () => {

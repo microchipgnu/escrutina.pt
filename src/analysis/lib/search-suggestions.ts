@@ -62,13 +62,20 @@ const TUPLES = {
   a: [isId, isId],
 } satisfies Record<string, Check[]>;
 
+export const allDifferent = (values: readonly unknown[]): boolean => new Set(values).size === values.length;
+
 function assertTuples(index: Record<string, unknown>): void {
   for (const [key, checks] of Object.entries(TUPLES)) {
     const rows = index[key];
     const valid = Array.isArray(rows) &&
-      rows.every((row) => Array.isArray(row) && checks.every((check, i) => check(row[i])));
+      rows.every((row) => Array.isArray(row) && checks.every((check, i) => check(row[i]))) &&
+      allDifferent(rows.map(([id]) => id));
     if (!valid) throw new Error("índice inválido");
   }
+  // A number that repeats a person leads to one who is there, and has no row of its own.
+  const { p, a } = index as unknown as SearchIndex;
+  const holders = new Set(p.map(([id]) => id));
+  if (!a.every(([other, kept]) => holders.has(kept) && !holders.has(other))) throw new Error("índice inválido");
 }
 
 function holderEntry([id, name, office]: SearchIndex["p"][number]): Entry {
