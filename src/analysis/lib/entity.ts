@@ -16,8 +16,8 @@ import {
   type ShareRow,
   type YearRow,
 } from "./explorer.ts";
+import { publicNif } from "./nif.ts";
 import type { OpenColumn, OpenRow, Stamp, YearCounts } from "./person-guard.ts";
-import { isPersonalNif } from "./publication.ts";
 import { contracts, number, ofContracts } from "./words.ts";
 
 export interface EntityContract {
@@ -39,10 +39,6 @@ export interface EntityActivity {
   distinctBuyers: number;
   discounts: { withAnuncioCount: number; histogram?: readonly number[] };
 }
-
-/** A number that may be shown: not a sole trader's own, nor one that is not a Portuguese NIF. */
-export const publicNif = (nif: string | null | undefined): string | null =>
-  nif && /^[5-9]\d{8}$/.test(nif) && !isPersonalNif(nif) ? nif : null;
 
 /* ──────────── Words ──────────── */
 

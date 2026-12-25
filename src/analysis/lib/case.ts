@@ -6,6 +6,7 @@
 import { baseContractUrl } from "./base-links.ts";
 import { caseSummary, citedOffices, isSafePassage, OMITTED, readable, type CaseSource, type CaseSummary, type CitedContract } from "./case-summary.ts";
 import { LANE, overlapEntities, overlapViews, type OverlapEntity } from "./overlap.ts";
+import { publicNif } from "./nif.ts";
 import { field, textProblem, type ProtectedField, type ProtectedRow } from "./person-guard.ts";
 import { linkOut, projectLink, type DeclaredLinkOut } from "./publication.ts";
 import { classifyTier } from "./tiers.ts";
@@ -122,7 +123,6 @@ const asRecords = ({ legend, columns, rows }: ProtectedView) => ({
 
 /* ──────────── Tables ──────────── */
 
-const ORGANISATION = /^[5-9]\d{8}$/;
 /** Keeps the published order, by the first row of each group. */
 function groupBy<K>(rows: readonly CitedContract[], key: (c: CitedContract) => K): Map<K, CitedContract[]> {
   const groups = new Map<K, CitedContract[]>();
@@ -177,7 +177,7 @@ export function caseTables(f: CaseSource, hasPage: (nif: string) => boolean) {
     .map(({ name, nif, records, contracts: distinct }): ProtectedRow => ({
       cells: {
         buyer: name,
-        buyerNif: nif && ORGANISATION.test(nif) ? nif : null,
+        buyerNif: publicNif(nif),
         ...(repeated.length > 0 && { records }),
         contracts: distinct,
       },

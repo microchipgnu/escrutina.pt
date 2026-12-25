@@ -4,8 +4,9 @@
  * and entity never carry an amount.
  */
 import { byLargest, shareRows, type Amount, type Measure, type Part, type ShareRow } from "./explorer.ts";
+import { publicNif } from "./nif.ts";
 import { field, LINK_LABELS, linkLabel, UNCLASSIFIED_LINK, type LinkLabel, type ProtectedRow } from "./person-guard.ts";
-import { isPersonalNif, type BuyerRollup } from "./publication.ts";
+import type { BuyerRollup } from "./publication.ts";
 
 type Tracked = BuyerRollup["tracked"];
 
@@ -17,7 +18,7 @@ export interface Pages {
 
 /** The address of an entity carries its number, so a sole trader has no link. */
 const entityHref = (nif: string, pages: Pages): string | undefined =>
-  !isPersonalNif(nif) && pages.entity.has(nif) ? `/empresas/${nif}/` : undefined;
+  publicNif(nif) && pages.entity.has(nif) ? `/empresas/${nif}/` : undefined;
 
 /* ──────────── Years ──────────── */
 
@@ -53,14 +54,14 @@ export function buyerShares(tracked: Tracked, measure: Measure, pages: Pages) {
   };
   const shares = shareRows(parts(tracked, pages) as Part[], whole, measure, noun, "contratos");
   const rows = shares.rows.map((row, i): ShareRow =>
-    isPersonalNif(row.key) ? { ...row, key: `linha-${i + 1}`, cells: { ...row.cells, nif: null } } : row);
+    row.rest || publicNif(row.key) ? row : { ...row, key: `linha-${i + 1}`, cells: { ...row.cells, nif: null } });
   return { ...shares, rows };
 }
 
 /** Every entity, in the order of the chart. */
 export function buyerEntities(tracked: Tracked, pages: Pages) {
   return parts(tracked, pages).sort(byLargest("contratos")).map(({ nif, name, count, valueEUR, href, link }) => ({
-    cells: { entity: name, nif: isPersonalNif(nif) ? null : nif, link, contratos: count, valor_eur: valueEUR },
+    cells: { entity: name, nif: publicNif(nif), link, contratos: count, valor_eur: valueEUR },
     ...(href && { hrefs: { entity: href } }),
   }));
 }
@@ -92,7 +93,7 @@ export function buyerPairs({ companies, holders }: Tracked, pages: Pages): PairR
           holder: holder.name,
           holderId: String(holder.holderId),
           entity: entity.name,
-          nif: isPersonalNif(entity.nif) ? null : entity.nif,
+          nif: publicNif(entity.nif),
           link: linkLabel(entity.tier),
         },
         hrefs: {

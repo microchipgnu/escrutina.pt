@@ -3,6 +3,7 @@ import { readdirSync, readFileSync } from "node:fs";
 import { join } from "node:path";
 import index from "../../../datasets/rollups/search-index.json";
 import { buyerEntities, buyerPairs, buyerShares, buyerYears, linkFilters, pairScopes, type Pages } from "./buyer.ts";
+import { publicNif } from "./nif.ts";
 import type { BuyerRollup } from "./publication.ts";
 
 const DIR = join(import.meta.dir, "../../../datasets/rollups/adjudicantes");
@@ -52,8 +53,8 @@ describe("buyer: every published buyer", () => {
       const wanted = [...t.companies]
         .sort((a, b) => b.contractCount - a.contractCount || a.name.localeCompare(b.name, "pt") || (a.nif < b.nif ? -1 : 1));
       if (wanted.length > 5 && wanted[4]!.contractCount === wanted[5]!.contractCount) ties++;
-      const keys = [...wanted.slice(0, 5).map((c) => c.nif), ...(wanted.length > 5 ? ["outros"] : [])];
-      expect([nif, buyerEntities(t, pages).map((r) => r.cells.nif)]).toEqual([nif, wanted.map((c) => c.nif)]);
+      const keys = [...wanted.slice(0, 5).map((c, i) => publicNif(c.nif) ?? `linha-${i + 1}`), ...(wanted.length > 5 ? ["outros"] : [])];
+      expect([nif, buyerEntities(t, pages).map((r) => r.cells.nif)]).toEqual([nif, wanted.map((c) => publicNif(c.nif))]);
       for (const measure of MEASURES) {
         for (const companies of [t.companies, [...t.companies].reverse()]) {
           const { rows } = buyerShares({ ...t, companies }, measure, pages);
@@ -69,14 +70,15 @@ describe("buyer: every published buyer", () => {
   test("one row per pair, holders counted once, and only links to pages that exist", () => {
     for (const { nif, tracked: t } of buyers) {
       const pairs = buyerPairs(t, pages);
-      const given = t.holders.flatMap((h) => h.holders.map((p) => `${p.holderId}|${h.nif}`));
+      const given = t.holders.flatMap((h) => h.holders.map((p) => `${p.holderId}|${publicNif(h.nif)}`));
       expect([nif, pairs.map((p) => `${p.cells.holderId}|${p.cells.nif}`).sort()]).toEqual([nif, [...new Set(given)].sort()]);
       const [all, ...each] = pairScopes(pairs);
       expect([nif, all!.holders, all!.pairs]).toEqual([nif, new Set(given.map((g) => g.split("|")[0])).size, pairs.length]);
       expect([nif, sum(each.map((s) => s.pairs))]).toEqual([nif, pairs.length]);
-      for (const { hrefs } of pairs) {
+      for (const { cells, hrefs } of pairs) {
         expect(pages.holder.has(Number(hrefs!.holder!.split("/")[2]))).toBe(true);
-        expect(pages.entity.has(hrefs!.entity!.split("/")[2]!)).toBe(true);
+        if (cells.nif) expect(pages.entity.has(hrefs!.entity!.split("/")[2]!)).toBe(true);
+        else expect(hrefs!.entity).toBeUndefined();
       }
       expect(JSON.stringify(pairs)).not.toMatch(/€|EUR"|totalValue|contractCount/);
     }

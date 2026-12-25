@@ -4,7 +4,7 @@
  * the index says of money is about organisations, and is not kept here.
  */
 import { baseContractUrl, baseEntitySearchUrl } from "./base-links.ts";
-import { isPersonalNif } from "./publication.ts";
+import { publicNif } from "./nif.ts";
 
 export interface Suggestion {
   key: string;
@@ -87,8 +87,8 @@ function holderEntry([id, name, office]: HolderTuple): Entry {
 }
 
 function organisationEntry(kind: "entidade" | "adjudicante", [nif, name]: OrganisationTuple): Entry {
-  // A sole trader's number is personal and is not shown.
-  const isPersonal = isPersonalNif(nif);
+  // A personal number is neither shown nor searched.
+  const shown = publicNif(nif);
   const type = kind === "entidade" ? "Entidade" : "Adjudicante";
   return {
     key: `${kind[0]}${nif}`,
@@ -96,8 +96,8 @@ function organisationEntry(kind: "entidade" | "adjudicante", [nif, name]: Organi
     kind,
     name,
     folded: fold(name),
-    nif: isPersonal ? null : nif,
-    detail: isPersonal ? type : `${type} · NIF ${nif}`,
+    nif: shown,
+    detail: shown ? `${type} · NIF ${shown}` : type,
     href: `/${kind === "entidade" ? "empresas" : "adjudicantes"}/${nif}/`,
   };
 }

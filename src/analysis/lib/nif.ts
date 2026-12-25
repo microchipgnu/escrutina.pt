@@ -1,0 +1,11 @@
+/**
+ * Which tax numbers may be shown. No imports: every part of the site that
+ * writes a number, in the build or in the browser, asks here.
+ */
+
+/** Numbers of natural persons, of non-resident persons and of undivided estates, and the former sole traders. */
+export const isPersonalNif = (nif: string): boolean => /^(?:[1-4]|7[045]|8)/.test(nif);
+
+/** The number when it may be shown; null for a personal one and for what is not a Portuguese number. */
+export const publicNif = (nif: string | null | undefined): string | null =>
+  nif && /^\d{9}$/.test(nif) && !isPersonalNif(nif) ? nif : null;

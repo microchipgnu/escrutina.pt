@@ -15,7 +15,7 @@ import YearBars from "../../components/ds/YearBars.astro";
 import { buyerEntities, buyerPairs, buyerShares, buyerYears, linkFilters, pairScopes, type Pages } from "../../../../src/analysis/lib/buyer";
 import { SHARE_ITEMS, yearRows, type Measure } from "../../../../src/analysis/lib/explorer";
 import { field } from "../../../../src/analysis/lib/person-guard";
-import { isPersonalNif } from "../../../../src/analysis/lib/publication";
+import { publicNif } from "../../../../src/analysis/lib/nif";
 import { dataStamp, getAdjudicanteRollup, getSearchIndex, getSiteStats } from "../../lib/data";
 import { baseEntitySearchUrl, formatCompactEUR, formatCount, formatExactEUR, ofContracts } from "../../lib/ui";
 
@@ -35,7 +35,7 @@ const { contractYears, lastContractDate } = getSiteStats().corpus;
 const [from, to] = contractYears;
 const stamp = dataStamp("EpT", "BASE");
 const baseStamp = dataStamp("BASE");
-const shownNif = isPersonalNif(nif) ? null : nif;
+const shownNif = publicNif(nif);
 
 const contracts = (n: number) => `${formatCount(n)} ${n === 1 ? "contrato" : "contratos"}`;
 /** Millions fit a phone in one line; the exact sum goes below. */

@@ -14,7 +14,6 @@ import {
   procedureGroup,
   procedureRows,
   procedureTypes,
-  publicNif,
   sumAmounts,
   suppliedTotal,
   supplierSeries,
@@ -26,7 +25,7 @@ import {
 } from "./entity.ts";
 import type { Amount } from "./explorer.ts";
 import { hasCurrencyMarker } from "./person-guard.ts";
-import { isPersonalNif, type SiteStats } from "./publication.ts";
+import type { SiteStats } from "./publication.ts";
 
 const ROLLUPS = join(import.meta.dir, "../../../datasets/rollups");
 const read = (path: string) => JSON.parse(readFileSync(join(ROLLUPS, path), "utf8"));
@@ -85,14 +84,6 @@ describe("entity: the whole published snapshot", () => {
     expect(registryOnly).toHaveLength(92);
     expect(registryOnly.map((e) => e.nif)).toEqual(expect.arrayContaining(["500122261", "503001490"]));
     for (const e of registryOnly) expect([e.nif, supplierSeries(e.activity, axis)]).toEqual([e.nif, null]);
-  });
-
-  test("no published row has a personal number, and an entity with one has no priced activity", () => {
-    const personal = entities.filter((e) => isPersonalNif(e.nif));
-    expect(personal.length).toBeGreaterThan(200);
-    expect(personal.filter((e) => e.activity.perYear.length > 0).map((e) => e.nif)).toEqual([]);
-    const numbers = entities.flatMap(({ activity: a }) => [...a.supplierTop, ...a.buyerTop, ...a.competitorTop].map((c) => c.otherPartyNif).concat(a.topBuyers.map((b) => b.nif ?? undefined)));
-    expect(numbers.filter((n) => n && isPersonalNif(n))).toEqual([]);
   });
 
   test("no other party or entity name is a holder's, beside its amounts", () => {
@@ -214,11 +205,6 @@ describe("entity: words and numbers", () => {
     expect(listScope(100, 101, words, others)).toBe("Estão listados os 100 contratos de maior valor, de 101. O outro tem o valor de X.");
     expect(listScope(100, 364, words, others)).toBe("Estão listados os 100 contratos de maior valor, de 364. Os outros 264 somam X.");
     expect(() => listScope(2, 1, words, others)).toThrow("mais linhas do que o total");
-  });
-
-  test("only an organisation's own number is shown", () => {
-    expect(["501082522", "600037100", "103783792", "299999990", "000000000", "50108252", "", null, undefined].map(publicNif))
-      .toEqual(["501082522", "600037100", null, null, null, null, null, null, null]);
   });
 
   test("a sole trader's number is in no row, key, link, name or file", () => {

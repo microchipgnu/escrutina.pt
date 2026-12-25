@@ -289,12 +289,12 @@ export default async function entidade(kit) {
 
   /** A sole trader's number is only in the page's own address. */
   function checkSoleTraders() {
-    const own = INDEX.e.map(([nif]) => nif).filter((nif) => /^[1-4]/.test(nif));
+    const own = INDEX.e.map(([nif]) => nif).filter((nif) => /^(?:[1-4]|7[045]|8)/.test(nif));
     const leaks = own.filter((nif) => {
       const html = readFileSync(join(DIST, "empresas", nif, "index.html"), "utf8").replaceAll(`/empresas/${nif}/`, "");
       return html.includes(nif) || /data-copiar|type=entidades/.test(html);
     });
-    check(`entidades com número pessoal: ${own.length} páginas sem o número`, own.length > 200 && leaks.length === 0, leaks.slice(0, 5));
+    check(`entidades com número pessoal: ${own.length} páginas sem o número`, own.length > 200 && leaks.length === 0, leaks.length);
   }
 
   const tipOf = (page) => page.evaluate(() => {

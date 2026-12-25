@@ -51,7 +51,7 @@ const tipOf = (m: OverlapMark) =>
     : `${LANE[m.lane]}: ${m.detail}${dates(m)}${m.declarationId === undefined ? "" : ` · declaração EpT ${m.declarationId}`}`;
 
 const panels = entities.map((entity) => {
-  const uid = ["g-sob", group, entity.nif].filter(Boolean).join("-");
+  const uid = ["g-sob", group, entity.id].filter(Boolean).join("-");
   const lane = (name: OverlapMark["lane"]) => entity.marks.filter((m) => m.lane === name);
   let y = 0;
   const heading = (text: string) => ({ text, y: (y += LINE) - 4 });
