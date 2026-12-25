@@ -11,6 +11,7 @@ import { experimental_AstroContainer as AstroContainer } from "astro/container";
 import corrected from "../../datasets/rollups/empresas/504134353.json";
 import { discountChart, procedureChart } from "../../src/analysis/lib/entity";
 import { shareRows, yearRows, type Part } from "../../src/analysis/lib/explorer";
+import { caseOverlap, citedNoun } from "../../src/analysis/lib/case";
 import { overlapEntities } from "../../src/analysis/lib/overlap";
 import { field } from "../../src/analysis/lib/person-guard";
 import { formatExactEUR, formatShare, ofContracts } from "../src/lib/ui";
@@ -294,6 +295,24 @@ describe("design system: charts", () => {
     expect(Object.entries(files).map(([part, f]: any) => [part, f.rows, f.lines?.length])).toEqual([["2", 8, undefined], ["4", 16, undefined], ["todas", 20, 21]]);
     await expect(render("OverlapChart", { ...props, stamp: { ...stamp, date: "" } })).rejects.toThrow("data dos dados inválida");
     await expect(render("OverlapChart", { ...props, subject: "Ana, 5 €" })).rejects.toThrow("marca de moeda");
+  });
+
+  test("overlap of a case: the rows outside the axis are said beside the figure and before the download", async () => {
+    const supplier = ["2024-02-01", "2024-02-01", null].map((signingDate) => ({
+      contractId: 1, signingDate, procedureType: null, buyerName: "Município de Exemplo", buyerNif: "500000001", object: null,
+    }));
+    const { entity, axis, views, outside } = caseOverlap({
+      findingId: "exemplo", generatedAt: "2026-05-03", sources: [], contracts: { supplier },
+      politico: { holderId: 1, name: "Ana Exemplo", eptTitularUrl: "" }, company: { nif: "500000009", declaredNames: ["Exemplo, Lda"] },
+    }, 2012);
+    const html = await render("OverlapChart", {
+      subject: "Ana Exemplo", stamp, file: "caso-exemplo", entities: [entity], axis, views, eptUrl: "https://entidadetransparencia.pt/x",
+      noun: citedNoun({ contracts: 3, uniqueContracts: 1 }), remark: outside,
+    });
+    expect(html).toContain('data-tip="2024 · 2 registos de contrato da entidade"');
+    expect(html).toContain("Registos de contrato, máx. 2 por ano");
+    expect(html).toContain("3 registos, 1 contrato distinto");
+    expect(html.match(/Fora do eixo: 1 registo sem data de assinatura\. Conta no total citado, não nas barras\./g)).toHaveLength(2);
   });
 
   test("sparkline: a total and a peak in words, and no bar for a zero", async () => {

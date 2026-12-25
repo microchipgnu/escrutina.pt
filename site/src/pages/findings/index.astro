@@ -1,259 +1,67 @@
 ---
 import Base from "../../layouts/Base.astro";
-import Badge from "../../components/Badge.astro";
+import DataTable from "../../components/ds/DataTable.astro";
 import Disclaimer from "../../components/ds/Disclaimer.astro";
-import SourceStamp from "../../components/ds/SourceStamp.astro";
-import StatPanel from "../../components/ds/StatPanel.astro";
+import Note from "../../components/ds/Note.astro";
+import { counted } from "../../../../src/analysis/lib/case";
 import { field } from "../../../../src/analysis/lib/person-guard";
-import { listFindings } from "../../lib/data";
-import { formatCount, formatDataDate } from "../../lib/ui";
+import { canonicalHolderId, dataStamp, listFindings } from "../../lib/data";
+import { formatDataDate } from "../../lib/ui";
 
-const findings = listFindings();
+const cases = listFindings();
+const siteDate = dataStamp("BASE").date;
 /** Each case has its own extraction; together they are as old as the oldest. */
-const extracted = findings.map((f) => f.extractedDate).sort()[0];
-
-const partyCounts = new Map<string, number>();
-for (const p of findings.flatMap((f) => f.parties)) partyCounts.set(p, (partyCounts.get(p) ?? 0) + 1);
-const parties = [...partyCounts.entries()].sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0], "pt"));
+const oldest = cases.map((c) => c.extractedDate).sort()[0] ?? siteDate;
+const said = counted(cases.length, "caso publicado", "casos publicados");
 ---
 
 <Base
   title="Casos"
-  description="Casos publicados: ligações declaradas por titulares e contratos públicos das mesmas entidades."
+  description={`${said}: ligações declaradas por titulares e contratos públicos das mesmas entidades.`}
 >
-  <section data-reveal>
-    <p class="eyebrow">Registo</p>
-    <h1>Casos documentados</h1>
-    <p class="lede">
-      {findings.length} casos com ligações declaradas por titulares e contratos
-      públicos das mesmas entidades. Cada um cita a sua extração dos dados e as
-      fontes.
-    </p>
-
-    {extracted && (
-      <StatPanel
-        scope="case"
-        stamp={{ sources: ["EpT", "BASE"], date: extracted }}
-        items={[
-          { ...field("holders"), value: new Set(findings.map((f) => f.holderId)).size },
-          { ...field("contracts"), value: findings.reduce((sum, f) => sum + f.contracts, 0), note: "das entidades, nas extrações citadas" },
-        ]}
-      />
-    )}
-  </section>
-
-  <section data-reveal>
-    <div class="toolbar" id="findings-toolbar">
-      <div class="toolbar-row">
-        <input
-          type="text"
-          id="findings-search"
-          aria-label="Filtrar os casos desta página"
-          placeholder="Filtrar por título, titular, entidade ou NIF…"
-          class="search"
-          autocomplete="off"
-        />
-        <label class="sort-label">
-          <span class="sr-only">Ordenar</span>
-          <select id="findings-sort">
-            <option value="name-asc">Titular A–Z</option>
-            <option value="contracts-desc">Mais contratos</option>
-            <option value="year-desc">Ano mais recente</option>
-          </select>
-        </label>
-      </div>
-
-      {parties.length > 0 && (
-        <div class="chip-row">
-          <button type="button" class="chip active" data-party="">
-            Todos <span class="chip-count">{findings.length}</span>
-          </button>
-          {parties.map(([p, n]) => (
-            <button type="button" class="chip" data-party={p}>
-              {p} <span class="chip-count">{n}</span>
-            </button>
-          ))}
-        </div>
-      )}
-
-      <div class="toolbar-status">
-        <span id="findings-count">{findings.length}</span> de {findings.length} casos
-        <button type="button" id="findings-reset" class="reset-link" hidden>
-          limpar filtros
-        </button>
-      </div>
+  <div class="capa ink" slot="capa">
+    <div class="envolve">
+      <p class="sobretitulo">Casos</p>
+      <h1>Casos publicados</h1>
+      <p>
+        {said}. Cada caso junta o que um titular declarou sobre uma entidade e os contratos públicos dessa entidade,
+        com as fontes.
+      </p>
     </div>
-  </section>
-
-  <section data-reveal>
-    {findings.length === 0 ? (
-      <p class="muted">Sem casos ainda.</p>
-    ) : (
-      <div class="table-wrap">
-        <table class="data" id="findings-table">
-          <thead>
-            <tr>
-              <th>Caso</th>
-              <th>Entidade</th>
-              <th>Partido</th>
-              <th class="num">Anos</th>
-              <th class="num">Contratos</th>
-              <th>Extração</th>
-            </tr>
-          </thead>
-          <tbody id="findings-list">
-            {findings.map((f) => {
-              const searchBlob = [f.title, f.holderName, f.entityName, f.entityNif, f.office ?? ""].join(" ").toLowerCase();
-              return (
-                <tr
-                  data-contracts={f.contracts}
-                  data-year={f.years?.[1] ?? 0}
-                  data-name={f.holderName}
-                  data-parties={f.parties.join(",")}
-                  data-search={searchBlob}
-                >
-                  <td>
-                    <a class="cell-main" href={`/findings/${f.findingId}`}>{f.title}</a>
-                    <span class="cell-sub">{f.holderName}</span>
-                  </td>
-                  <td>
-                    <a class="cell-main" style="max-width:26ch;" href={`/empresas/${f.entityNif}`}>{f.entityName}</a>
-                    <span class="cell-sub mono">{f.entityNif}</span>
-                  </td>
-                  <td>
-                    {f.parties.length > 0 ? (
-                      <Badge variant="info" label={f.parties.join("/")} />
-                    ) : (
-                      <span class="muted tiny">—</span>
-                    )}
-                  </td>
-                  <td class="num mono tiny">{f.years ? `${f.years[0]}–${f.years[1]}` : "—"}</td>
-                  <td class="num">{formatCount(f.contracts)}</td>
-                  <td class="mono tiny">{formatDataDate(f.extractedDate)}</td>
-                </tr>
-              );
-            })}
-          </tbody>
-        </table>
-      </div>
-    )}
-
-    {extracted && <SourceStamp sources={["EpT", "BASE"]} date={extracted} />}
-
-    <p id="findings-empty" class="muted" hidden style="margin-top:2rem;">
-      Nenhum caso corresponde aos filtros atuais.
-    </p>
-  </section>
+  </div>
 
   <Disclaimer />
 
-  <script is:inline>
-    (function () {
-      var list = document.getElementById("findings-list");
-      var search = document.getElementById("findings-search");
-      var sort = document.getElementById("findings-sort");
-      var toolbar = document.getElementById("findings-toolbar");
-      var countEl = document.getElementById("findings-count");
-      var emptyEl = document.getElementById("findings-empty");
-      var resetBtn = document.getElementById("findings-reset");
-      if (!list) return;
-
-      var rows = Array.prototype.slice.call(
-        list.querySelectorAll("tr[data-search]"),
-      );
-      var state = { q: "", party: "", sort: "name-asc" };
-
-      function apply() {
-        var q = state.q.trim().toLowerCase();
-        var party = state.party;
-        var visible = 0;
-
-        rows.forEach(function (c) {
-          var blob = c.getAttribute("data-search") || "";
-          var parties = (c.getAttribute("data-parties") || "")
-            .split(",")
-            .filter(Boolean);
-          var matchQ = !q || blob.indexOf(q) !== -1;
-          var matchP = !party || parties.indexOf(party) !== -1;
-          if (matchQ && matchP) {
-            c.hidden = false;
-            visible++;
-          } else {
-            c.hidden = true;
-          }
-        });
-
-        var sorted = rows.slice().sort(function (a, b) {
-          switch (state.sort) {
-            case "contracts-desc":
-              return num(b, "contracts") - num(a, "contracts");
-            case "year-desc":
-              return num(b, "year") - num(a, "year");
-            default:
-              return (a.getAttribute("data-name") || "").localeCompare(
-                b.getAttribute("data-name") || "",
-                "pt",
-              );
-          }
-        });
-        sorted.forEach(function (c) {
-          list.appendChild(c);
-        });
-
-        if (countEl) countEl.textContent = String(visible);
-        if (emptyEl) emptyEl.hidden = visible !== 0;
-        var dirty = !!q || !!party || state.sort !== "name-asc";
-        if (resetBtn) resetBtn.hidden = !dirty;
-      }
-
-      function num(el, key) {
-        return parseFloat(el.getAttribute("data-" + key) || "0") || 0;
-      }
-
-      if (search)
-        search.addEventListener("input", function (e) {
-          state.q = e.target.value || "";
-          apply();
-        });
-      if (sort)
-        sort.addEventListener("change", function (e) {
-          state.sort = e.target.value || "name-asc";
-          apply();
-        });
-
-      if (toolbar) {
-        toolbar.querySelectorAll(".chip").forEach(function (chip) {
-          chip.addEventListener("click", function () {
-            var p = chip.getAttribute("data-party") || "";
-            state.party = p;
-            toolbar.querySelectorAll(".chip").forEach(function (c) {
-              c.classList.toggle(
-                "active",
-                (c.getAttribute("data-party") || "") === p,
-              );
-            });
-            apply();
-          });
-        });
-      }
-
-      if (resetBtn)
-        resetBtn.addEventListener("click", function () {
-          state.q = "";
-          state.party = "";
-          state.sort = "name-asc";
-          if (search) search.value = "";
-          if (sort) sort.value = "name-asc";
-          if (toolbar) {
-            toolbar.querySelectorAll(".chip").forEach(function (c) {
-              c.classList.toggle(
-                "active",
-                (c.getAttribute("data-party") || "") === "",
-              );
-            });
-          }
-          apply();
-        });
-    })();
-  </script>
+  <DataTable
+    id="tabela-casos"
+    scope="case"
+    caption="Casos, por titular"
+    empty="Ainda não há casos publicados."
+    stamp={{ sources: ["EpT", "BASE"], date: oldest }}
+    columns={[field("case"), field("holder"), field("entity"), field("records"), field("contracts"), field("buyers"), field("extractedDate"), field("reviewedDate")]}
+    rows={cases.map((c) => ({
+      cells: {
+        case: c.title,
+        holder: c.holderName,
+        entity: c.entityName,
+        records: c.contracts,
+        contracts: c.uniqueContracts,
+        buyers: c.buyers,
+        extractedDate: c.extractedDate,
+        reviewedDate: c.reviewedDate,
+      },
+      hrefs: {
+        case: `/findings/${c.findingId}/`,
+        holder: `/politicos/${canonicalHolderId(c.holderId)}/`,
+        entity: `/empresas/${c.entityNif}/`,
+      },
+    }))}
+  />
+  <Note
+    scope="case"
+    text={[
+      "Cada linha é um caso. Os registos são as linhas de contratos da entidade, como fornecedora, na extração que o caso cita; os contratos são os números BASE distintos nesses registos. Nenhum contrato é do titular.",
+      `Cada caso cita a sua própria extração. A data ao pé da tabela é a da mais antiga. Os dados do resto do sítio são de ${formatDataDate(siteDate)}.`,
+    ]}
+  />
 </Base>

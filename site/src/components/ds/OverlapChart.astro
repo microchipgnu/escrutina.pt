@@ -5,6 +5,7 @@
  * share one, and nothing marks a coincidence. Positions are percentages, so the
  * drawing follows its box while the text keeps its size.
  */
+import type { Noun } from "../../../../src/analysis/lib/case";
 import type { ChartProps } from "../../../../src/analysis/lib/explorer";
 import { labelLines, LANE, overlapViews, type OverlapEntity, type OverlapMark } from "../../../../src/analysis/lib/overlap";
 import { formatCount, formatDataDate } from "../../lib/ui";
@@ -19,13 +20,19 @@ interface Props extends Pick<ChartProps, "group" | "subject" | "stamp" | "file">
   /** First and last year of the axis. */
   axis: readonly [number, number];
   eptUrl: string;
+  /** The words and rows of a chart that is not of all the holder's entities. */
+  views?: ReturnType<typeof overlapViews>;
+  /** What the yearly counts are of. */
+  noun?: Noun;
+  /** Said beside the figure, after the usual note. */
+  remark?: string | null;
 }
 
-const { entities, axis, eptUrl, group = "", ...rest } = Astro.props;
+const { entities, axis, eptUrl, group = "", noun = { one: "contrato", many: "contratos", heading: LANE.contratos }, remark, views: own, ...rest } = Astro.props;
 const [first, last] = axis;
 const years = Array.from({ length: last - first + 1 }, (_, i) => first + i);
 const step = 100 / years.length;
-const views = overlapViews(entities, eptUrl, String(last));
+const views = own ?? overlapViews(entities, eptUrl, String(last));
 
 const LINE = 15;
 const BAR = 8;
@@ -37,7 +44,7 @@ function dates({ start, end }: OverlapMark): string {
   if (!start) return "";
   return end ? ` · ${formatDataDate(start)} a ${formatDataDate(end)}` : ` · desde ${formatDataDate(start)}`;
 }
-const contracts = (n: number) => `${formatCount(n)} ${n === 1 ? "contrato" : "contratos"} da entidade`;
+const contracts = (n: number) => `${formatCount(n)} ${n === 1 ? noun.one : noun.many} da entidade`;
 const tipOf = (m: OverlapMark) =>
   m.lane === "contratos"
     ? [m.year, contracts(m.count!), m.detail].filter(Boolean).join(" · ")
@@ -64,7 +71,7 @@ const panels = entities.map((entity) => {
   ];
   const counted = lane("contratos");
   const max = Math.max(...counted.map((m) => m.count!));
-  const plot = heading(`Contratos da entidade, máx. ${formatCount(max)} por ano`);
+  const plot = heading(`${noun.heading}, máx. ${formatCount(max)} por ano`);
   const base = y + 2 + PLOT;
   const bars = counted.map((m) => {
     const height = (m.count! / max) * PLOT;
@@ -170,6 +177,7 @@ const percent = (n: number) => `${n * 100}%`;
   }
   <Fragment slot="nota">
     <Note scope="person" text="O gráfico põe datas lado a lado: não mede influência nem causa. Os contratos são das entidades; nenhum é do titular." />
+    {remark && <Note scope="person" text={remark} />}
     <Disclaimer />
   </Fragment>
 </ChartFrame>

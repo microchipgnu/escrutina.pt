@@ -6,8 +6,9 @@ import { readFileSync } from "node:fs";
 import { join } from "node:path";
 import { Resvg } from "@resvg/resvg-js";
 import satori from "satori";
+import { citedText } from "../../../src/analysis/lib/case";
 import type { CaseSummary } from "../../../src/analysis/lib/case-summary";
-import { DISCLAIMER, formatCount, formatDataDate } from "./ui";
+import { DISCLAIMER, formatDataDate } from "./ui";
 
 const FONTS_DIR = join(process.cwd(), "src", "assets", "fonts");
 /** Satori reads TrueType only: the same letters as public/fonts, unpacked. */
@@ -56,13 +57,12 @@ export function renderDefaultOg(): Promise<Uint8Array<ArrayBuffer>> {
 export function renderFindingOg(c: CaseSummary): Promise<Uint8Array<ArrayBuffer>> {
   const named = (label: string, name: string) =>
     box({ marginTop: 14 }, [box({ width: 150, flexShrink: 0, color: SOFT }, label), box({ flex: 1 }, name)]);
-  const contracts = `${formatCount(c.contracts)} ${c.contracts === 1 ? "contrato" : "contratos"} da entidade`;
   return card("caso publicado", [
     heading(c.title, c.title.length > 70 ? 36 : 56),
     box({ height: 14 }),
     named("Titular", c.holderName),
     named("Entidade", c.entityName),
-    named("Contratos", [contracts, c.years?.join("–")].filter(Boolean).join(" · ")),
+    named("Contratos", [`${citedText(c)} da entidade`, c.years?.join("–")].filter(Boolean).join(" · ")),
     named("Dados", `EpT · BASE · extração de ${formatDataDate(c.extractedDate)}`),
   ], DISCLAIMER);
 }

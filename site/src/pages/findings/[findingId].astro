@@ -1,13 +1,21 @@
 ---
 import Base from "../../layouts/Base.astro";
-import Badge from "../../components/Badge.astro";
+import DataTable from "../../components/ds/DataTable.astro";
 import Disclaimer from "../../components/ds/Disclaimer.astro";
 import IdPill from "../../components/ds/IdPill.astro";
+import Note from "../../components/ds/Note.astro";
+import OverlapChart from "../../components/ds/OverlapChart.astro";
+import SourceStamp from "../../components/ds/SourceStamp.astro";
 import StatPanel from "../../components/ds/StatPanel.astro";
-import { caseSummary, caseText, omissionNotice } from "../../../../src/analysis/lib/case-summary";
+import Tabs from "../../components/ds/Tabs.astro";
+import TypeBadge from "../../components/ds/TypeBadge.astro";
+import { baseContractUrl } from "../../../../src/analysis/lib/base-links";
+import { caseOverlap, caseTables, citedNoun, citedText, counted } from "../../../../src/analysis/lib/case";
+import { caseSummary, caseText, citedOffices, omissionNotice, OMITTED } from "../../../../src/analysis/lib/case-summary";
+import { latestOffice, overlapRows } from "../../../../src/analysis/lib/overlap";
 import { field, type ProtectedFact } from "../../../../src/analysis/lib/person-guard";
-import { canonicalHolderId, formatDate, getFinding, listFindings } from "../../lib/data";
-import { baseContractUrl, formatCount, formatDataDate, shortProcedure } from "../../lib/ui";
+import { adjudicantesWithPages, canonicalHolderId, dataStamp, getFinding, getSiteStats, listFindings } from "../../lib/data";
+import { formatDataDate, formatSpan } from "../../lib/ui";
 
 export const prerender = true;
 
@@ -23,143 +31,217 @@ if (!source) throw new Error(`Finding not found: ${findingId}`);
 const f = caseSummary(source);
 const text = caseText(source);
 const notice = omissionNotice(text.omitted);
+const lede = source.editorial?.lede ? (f.excerpt ?? OMITTED) : null;
 
-const KINDS: Record<string, string> = { role: "cargo", contract: "contrato", declaration: "declaração", context: "contexto" };
-const timeline = text.timeline.map((event, i, all) => ({
-  ...event,
-  year: event.date.slice(0, 4),
-  opensYear: event.date.slice(0, 4) !== all[i - 1]?.date.slice(0, 4),
-  label: event.kind && (KINDS[event.kind] ?? event.kind),
-}));
+const extracted = formatDataDate(f.extractedDate);
+const siteDate = dataStamp("BASE").date;
+const stamp = { sources: ["EpT", "BASE"] as const, date: f.extractedDate };
+const said = citedText(f);
+const noun = citedNoun(f);
+const repeated = f.uniqueContracts < f.contracts;
+
+const { entity, axis, views, outside } = caseOverlap(source, getSiteStats().corpus.contractYears[0]);
+const eptUrl = source.politico.eptTitularUrl;
+const declared = overlapRows([{ ...entity, marks: entity.marks.filter((m) => m.lane === "ligacao") }], eptUrl)
+  .map(({ cells: { detail, startDate, endDate, declarationId }, hrefs }) => ({
+    cells: { detail, startDate, endDate, declarationId },
+    hrefs: { declarationId: hrefs?.declarationId },
+  }));
+const office = latestOffice(citedOffices(source));
+
+const pages = adjudicantesWithPages();
+const tables = caseTables(source, (nif) => pages.has(nif));
+const buyers = tables.buyers.length;
+
 const facts: ProtectedFact[] = [
+  ...(repeated ? [{ ...field("records"), value: f.contracts, note: "linhas de contratos da entidade, como fornecedora" }] : []),
   {
     ...field("contracts"),
-    value: f.contracts,
+    value: f.uniqueContracts,
     ...(f.years && { period: { from: f.years[0], to: f.years[1] } }),
-    note: f.uniqueContracts < f.contracts
-      ? `registos da entidade como fornecedora, com ${formatCount(f.uniqueContracts)} números BASE diferentes`
-      : "da entidade como fornecedora",
+    note: repeated ? "números BASE distintos" : "da entidade, como fornecedora",
   },
   { ...field("buyers"), value: f.buyers },
-  { ...field("extractedDate"), value: f.extractedDate },
-  ...(f.reviewedDate ? [{ ...field("reviewedDate"), value: f.reviewedDate }] : []),
+  { ...field("extractedDate"), value: f.extractedDate, note: "dos contratos e declarações deste caso" },
+  ...(f.reviewedDate ? [{ ...field("reviewedDate"), value: f.reviewedDate, note: "do texto" }] : []),
+  { ...field("dataDate"), value: siteDate, note: "do resto do sítio, que não entram neste caso" },
 ];
-const description = `${f.holderName} e ${f.entityName}: ${formatCount(f.contracts)} contratos públicos da entidade, extração de ${f.extractedDate}.`;
+
+const KINDS: Record<string, string> = { role: "cargo", contract: "contrato", declaration: "declaração", context: "contexto" };
+const tabs = [
+  { id: "texto", label: "Texto revisto" },
+  { id: "contratos", label: repeated ? "Registos de contrato" : "Contratos", count: f.contracts },
+  { id: "adjudicantes", label: "Adjudicantes", count: buyers },
+  { id: "fontes", label: "Fontes", count: source.sources.length },
+];
+// The count comes first: a shared description is cut at its end.
+const description = `${said} na extração de ${extracted}: ${f.holderName} e ${f.entityName}.`;
 ---
 
 <Base title={f.title} description={description} ogImage={`/og/${f.findingId}.png`}>
-  <a href="/findings" class="backlink">casos / {f.findingId}</a>
-
-  {f.parties.length > 0 && (
-    <div style="margin-bottom:1.25rem;">
-      <span class="pill deputy">deputado · {f.parties.join(" · ")}</span>
+  <div class="capa ink" slot="capa">
+    <div class="envolve">
+      <p class="sobretitulo">Caso</p>
+      <h1>{f.title}</h1>
+      <p>O que um titular declarou sobre uma entidade e os contratos públicos dessa entidade.</p>
     </div>
-  )}
+  </div>
 
-  <section>
-    <dl class="entity-strip">
-      <div>
-        <dt>Titular</dt>
-        <dd><a href={`/politicos/${canonicalHolderId(f.holderId)}`}>{f.holderName}</a></dd>
-      </div>
-      <div>
-        <dt>Entidade</dt>
-        <dd style="display:flex; align-items:center; gap:0.5rem; flex-wrap:wrap;">
-          <a href={`/empresas/${f.entityNif}`}>{f.entityName}</a>
-          <IdPill value={f.entityNif} href={`/empresas/${f.entityNif}`} />
-        </dd>
-      </div>
-    </dl>
+  <a href="/findings/" class="ligacao">Casos</a>
 
-    <h1 class="finding-hero-title" lang="pt">{f.title}</h1>
-    {f.excerpt && <p class="finding-lede">{f.excerpt}</p>}
+  <section id="declarado" aria-labelledby="declarado-titulo">
+    <div class="ds-cartao">
+      <h2 class="ds-titulo" id="declarado-titulo">O que foi declarado</h2>
+      <p>
+        <TypeBadge type="titular" />
+        <a class="ligacao" href={`/politicos/${canonicalHolderId(f.holderId)}/`}>{f.holderName}</a>
+        <IdPill value={f.holderId} label={`EpT ${f.holderId}`} href={eptUrl} external copy={false} />
+      </p>
+      {office && <p>Cargo mais recente na extração: {[office.role, office.body, formatSpan(office)].filter(Boolean).join(" · ")}.</p>}
+      {f.parties.length > 0 && <p>Partido no registo do Parlamento: {f.parties.join(", ")}.</p>}
+      <p>
+        <TypeBadge type="entidade" />
+        <a class="ligacao" href={entity.href}>{f.entityName}</a>
+        <IdPill value={f.entityNif} label={`NIF ${f.entityNif}`} />
+      </p>
+      <SourceStamp sources={f.parties.length > 0 ? ["EpT", "Parlamento"] : ["EpT"]} date={f.extractedDate} />
+    </div>
+    <DataTable
+      id="tabela-declarado"
+      scope="case"
+      caption="Ligações declaradas à entidade"
+      empty="Nenhuma ligação na extração citada."
+      stamp={{ sources: ["EpT"], date: f.extractedDate }}
+      columns={[field("detail"), field("startDate"), field("endDate"), field("declarationId")]}
+      rows={declared}
+    />
   </section>
 
-  <StatPanel scope="case" stamp={{ sources: ["EpT", "BASE"], date: f.extractedDate }} items={facts} />
   <Disclaimer />
 
-  {notice && <p id="omissoes" class="small muted" style="max-width:62ch;">{notice}</p>}
+  <section id="citacao" aria-labelledby="citacao-titulo">
+    <h2 id="citacao-titulo">Dados citados</h2>
+    <p class="texto">
+      Este caso cita a extração de {extracted}: {said}, em que a entidade é fornecedora. Só esses dados entram no gráfico
+      e nas tabelas desta página.
+    </p>
+    <StatPanel scope="case" stamp={stamp} items={facts} />
+  </section>
 
-  {text.narrative.length > 0 && (
-    <section>
-      <p class="eyebrow">Registo</p>
-      <div class="narrative">{text.narrative.map((paragraph) => <p>{paragraph}</p>)}</div>
-    </section>
+  {views ? (
+    <OverlapChart
+      subject={`${f.holderName} (EpT ${f.holderId})`}
+      stamp={stamp}
+      file={`caso-${f.findingId}`}
+      entities={[entity]}
+      axis={axis}
+      eptUrl={eptUrl}
+      views={views}
+      noun={noun}
+      remark={outside}
+    />
+  ) : (
+    <Note scope="case" text={["Nenhum contrato citado tem um ano de assinatura que se possa mostrar, por isso não há sobreposição temporal.", outside ?? []].filter((t) => t.length > 0)} />
   )}
 
-  {timeline.length > 0 && (
-    <section>
-      <h2>Cronologia</h2>
-      <ol class="timeline">
-        {timeline.map((event) => (
-          <>
-            {event.opensYear && <li class="timeline-year" aria-hidden="true"><span>{event.year}</span></li>}
-            <li class={`timeline-item kind-${event.kind ?? "other"}`}>
-              <span class="timeline-dot" aria-hidden="true"></span>
-              <div class="timeline-meta">
-                <time class="mono tiny" datetime={event.date}>{event.date}</time>
-                {event.label && <span class={`pill kind-${event.kind}`}>{event.label}</span>}
-              </div>
-              <div class="timeline-event">{event.event}</div>
-            </li>
-          </>
-        ))}
-      </ol>
-    </section>
-  )}
+  <div class="ds-limitada">
+    <Tabs tabs={tabs}>
+      <section role="tabpanel" id="texto" aria-labelledby="tab-texto">
+        <h3 class="tabs-title">Texto revisto</h3>
+        <div class="texto">
+          <p class="mono">{f.reviewedDate ? `Texto revisto em ${formatDataDate(f.reviewedDate)}.` : "A data da revisão do texto não está registada."}</p>
+          {notice && <p id="omissoes">{notice}</p>}
+          {lede && <p id="resumo"><strong>{lede}</strong></p>}
+          <div id="narrativa">{text.narrative.map((paragraph) => <p>{paragraph}</p>)}</div>
 
-  {text.notes.length > 0 && (
-    <section>
-      <h2>Contratos anotados</h2>
-      <p class="small muted" style="max-width:62ch;">
-        Contratos da entidade a que o texto se refere. Cada número abre o registo no Portal BASE.
-      </p>
-      <div style="display: flex; flex-direction: column; gap: 0.75rem; margin-top: 1rem;">
-        {text.notes.map(({ contract, text: note }) => (
-          <div class="card" style="padding: 1rem 1.25rem;">
-            <div style="display:flex; align-items:center; gap:0.6rem; flex-wrap:wrap;">
-              <span class="mono tiny muted">{formatDate(contract.signingDate)}</span>
-              <Badge variant="neutral" label={shortProcedure(contract.procedureType)} title={contract.procedureType ?? undefined} />
-            </div>
-            <div style="font-weight: 600; color: var(--fg); margin-top: 0.35rem;">{contract.buyerName}</div>
-            {contract.object && <p class="small" style="margin: 0.6rem 0 0.4rem;">{contract.object}</p>}
-            <p class="small" style="margin: 0.6rem 0 0;"><strong>Nota:</strong> {note}</p>
-            <p class="tiny" style="margin: 0.6rem 0 0;">
-              <IdPill
-                value={contract.contractId}
-                label={`BASE ${contract.contractId}`}
-                href={baseContractUrl(contract.contractId)}
-                external
-                copy={false}
-              />
-            </p>
-          </div>
-        ))}
-      </div>
-    </section>
-  )}
+          {text.timeline.length > 0 && (
+            <>
+              <h3>Cronologia</h3>
+              <ul id="cronologia">
+                {text.timeline.map(({ date, kind, event }) => (
+                  <li><time class="mono" datetime={date}>{date}</time>{kind && ` · ${KINDS[kind] ?? kind}`}<br />{event}</li>
+                ))}
+              </ul>
+            </>
+          )}
 
-  {text.questions.length > 0 && (
-    <section>
-      <h2>Linhas por verificar</h2>
-      <p class="small muted" style="max-width:62ch;">O que este registo não responde.</p>
-      <ul class="todo-list" aria-label="Linhas por verificar">
-        {text.questions.map((question) => (
-          <li>
-            <span class="todo-status" aria-hidden="true"><span class="todo-dot"></span></span>
-            <span class="todo-text">{question}</span>
-            <span class="todo-badge">em aberto</span>
-          </li>
-        ))}
-      </ul>
-    </section>
-  )}
+          {text.notes.length > 0 && (
+            <>
+              <h3>Contratos anotados</h3>
+              <p>Contratos da entidade a que o texto se refere. Cada número abre o registo no Portal BASE.</p>
+              <ul id="anotados">
+                {text.notes.map(({ contract, text: note }) => (
+                  <li>
+                    <IdPill value={contract.contractId} label={`BASE ${contract.contractId}`} href={baseContractUrl(contract.contractId)} external copy={false} />
+                    <br />{[contract.signingDate && formatDataDate(contract.signingDate.slice(0, 10)), contract.buyerName, contract.procedureType].filter(Boolean).join(" · ")}
+                    {contract.object && <><br />{contract.object}</>}
+                    <br /><strong>Nota:</strong> {note}
+                  </li>
+                ))}
+              </ul>
+            </>
+          )}
 
-  <h2>Fontes</h2>
-  <ul class="mono small" style="line-height: 1.9; overflow-wrap: anywhere;">
-    {source.sources.map((url) => (
-      <li><a href={url} rel="external noopener" target="_blank" class="subtle-link">{url} ↗</a></li>
-    ))}
-  </ul>
-  {f.reviewedDate && <p class="mono tiny muted">texto revisto em {formatDataDate(f.reviewedDate)}</p>}
+          {text.questions.length > 0 && (
+            <>
+              <h3>Linhas por verificar</h3>
+              <p>O que este registo não responde.</p>
+              <ul id="perguntas">{text.questions.map((question) => <li>{question}</li>)}</ul>
+            </>
+          )}
+        </div>
+      </section>
+
+      <section role="tabpanel" id="contratos" aria-labelledby="tab-contratos">
+        <h3 class="tabs-title">{repeated ? "Registos de contrato" : "Contratos"}</h3>
+        <DataTable
+          id="tabela-contratos"
+          scope="case"
+          caption="Contratos da entidade na extração citada"
+          empty="Nenhum contrato na extração citada."
+          stamp={stamp}
+          columns={tables.contractColumns}
+          rows={tables.contracts}
+        />
+        <Note
+          scope="case"
+          text={[
+            `Cada linha é um ${noun.one} em que a entidade é fornecedora. Lista completa da extração citada: ${said}. Nenhum é do titular.`,
+            ...tables.repeated.map(({ contractId, times }) => `O contrato ${contractId} está em ${times} registos.`),
+            ...(tables.omitted ? [`«${OMITTED}» marca um texto do registo que fala de montantes ou preços.`] : []),
+          ]}
+        />
+      </section>
+
+      <section role="tabpanel" id="adjudicantes" aria-labelledby="tab-adjudicantes">
+        <h3 class="tabs-title">Adjudicantes</h3>
+        <DataTable
+          id="tabela-adjudicantes"
+          scope="case"
+          caption="Adjudicantes na extração citada"
+          empty="Nenhum adjudicante na extração citada."
+          stamp={stamp}
+          columns={tables.buyerColumns}
+          rows={tables.buyers}
+        />
+        <Note
+          scope="case"
+          text={`Cada linha é um adjudicante, identificado pelo NIF, com os contratos que assinou com a entidade. Lista completa da extração citada: ${counted(buyers, "adjudicante", "adjudicantes")}.`}
+        />
+      </section>
+
+      <section role="tabpanel" id="fontes" aria-labelledby="tab-fontes">
+        <h3 class="tabs-title">Fontes</h3>
+        <p>Cada linha é uma fonte que o caso cita. Lista completa: {counted(source.sources.length, "fonte", "fontes")}.</p>
+        <ul class="texto">
+          {source.sources.map((url) => (
+            <li><a href={url} class="ligacao mono" style="overflow-wrap: anywhere;" rel="external noopener" target="_blank">{url}</a></li>
+          ))}
+        </ul>
+        <p>Identificador do caso: <span class="mono" style="overflow-wrap: anywhere;">{f.findingId}</span></p>
+        <p><a class="ligacao" href="/about/">Metodologia</a></p>
+        <SourceStamp {...stamp} />
+      </section>
+    </Tabs>
+  </div>
 </Base>

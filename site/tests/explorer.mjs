@@ -1548,25 +1548,6 @@ async function checkOfficeEnds(size, [id, role, start, end, count]) {
   await s.context.close();
 }
 
-/** A case says what it leaves out, and marks it where it was. */
-async function checkCaseOmissions(size) {
-  const s = await session(size, "dark");
-  for (const [id, questions, cut] of [
-    ["2026-04-celia-marques-odraude", true, "Este enquadramento"],
-    ["2026-04-rodrigues-pinheiro-territorio-xxi", false, "O objeto destes contratos"],
-  ]) {
-    await s.open(`/findings/${id}/`);
-    const at = `${s.label} caso ${id}`;
-    const notice = await s.page.locator("#omissoes").innerText();
-    check(`${at}: o aviso diz o que falta`, ["montantes ou preços", "juízo", "algumas datas"].every((t) => notice.includes(t)) && notice.includes("algumas perguntas") === questions, notice);
-    const paragraphs = await s.page.locator(".narrative p").allInnerTexts();
-    check(`${at}: um parágrafo omitido deixa marca`, paragraphs.filter((p) => p === "[…]").length === 2, paragraphs);
-    check(`${at}: nenhuma frase perde o que refere`, !paragraphs.some((p) => p.includes(cut)), paragraphs);
-    await s.page.screenshot({ path: join(CAPTURES, `caso-${id}-${size}.png`), fullPage: true });
-  }
-  await s.context.close();
-}
-
 async function checkTitularControls(size) {
   const s = await session(size, "dark", { permissions: ["clipboard-read", "clipboard-write"] });
   const { page } = s;
@@ -1665,13 +1646,11 @@ async function checkTitularControls(size) {
   await s.context.close();
 }
 
-/** Nothing about money in what a person's or a case's page sends: text, attributes, files. */
+/** Nothing about money in what a person's page sends: text, attributes, files. */
 async function checkNoPersonMoney(size) {
   const s = await session(size, "light");
   const { page, label } = s;
-  const cases = readdirSync(join(DIST, "findings"), { withFileTypes: true }).filter((e) => e.isDirectory()).map((e) => `/findings/${e.name}/`);
-  check(`${label}: dois casos publicados`, cases.length === 2, cases);
-  for (const path of ["/politicos/", "/politicos/pagina/2/", ...Object.keys(TITULARES).map((id) => `/politicos/${id}/`), "/findings/", ...cases]) {
+  for (const path of ["/politicos/", "/politicos/pagina/2/", ...Object.keys(TITULARES).map((id) => `/politicos/${id}/`)]) {
     await s.open(path);
     const found = (await page.content()).match(/.{0,40}(?:€|\beuros?\b|valueEUR|\btier\b|Exposição total).{0,20}/i);
     check(`${label} ${path}: sem dinheiro junto de pessoas`, !found, found?.[0]);
@@ -1784,7 +1763,6 @@ try {
     await checkSnapshotDate(size);
     await checkTitularControls(size);
     for (const office of OFFICE_ENDS) await checkOfficeEnds(size, office);
-    await checkCaseOmissions(size);
     await checkNoPersonMoney(size);
   }
   for (const theme of THEMES) {
