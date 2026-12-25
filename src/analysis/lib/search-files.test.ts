@@ -1,0 +1,212 @@
+import { describe, expect, test } from "bun:test";
+import { readdirSync, readFileSync } from "node:fs";
+import { join } from "node:path";
+import { eptHolderUrl } from "./base-links.ts";
+import { caseSummary, type CaseSource } from "./case-summary.ts";
+import { isPersonalNif } from "./nif.ts";
+import { hasCurrencyMarker } from "./person-guard.ts";
+import type { HolderRollup, SearchIndex, SiteStats } from "./publication.ts";
+import { buildContracts, buildExplorer, checkContracts, checkExplorer, type EntityFile } from "./search-files.ts";
+import { checkSearchIndex, fold, OtherDayError } from "./search-suggestions.ts";
+
+const ROOT = join(import.meta.dir, "../../..");
+const read = (path: string) => JSON.parse(readFileSync(join(ROOT, path), "utf8"));
+
+const DAY = "2026-12-16";
+const index: SearchIndex = {
+  v: 2, generatedAt: `${DAY}T16:24:49.903Z`,
+  p: [[7, "Ana Porto", "Vogal", null, 1, "A", 1], [9, "Rui Lima", null, null, 0, null, 0]],
+  e: [["501000001", "Porto Editora", 5, 1, "A"], ["740000002", "Herança Lima", 0, 1, "C"]],
+  b: [["600000001", "Município do Porto", 5, 1]],
+  a: [[8, 7]],
+};
+const entity = (nif: string, declaredNames: string[], supplierTop: EntityFile["activity"]["supplierTop"] = [], perYear: [number, number][] = []): EntityFile =>
+  ({ nif, declaredNames, activity: { supplierTop, perYear: perYear.map(([year, count]) => ({ year, supplier: { count } })) } });
+const entities = [
+  entity("501000001", ["PORTO  EDITORA", "Pôrto Editora", "Bertrand"], [{ id: 30, date: "2026-01-02", otherPartyName: "Escola A" }, { id: 20, otherPartyName: "Escola B" }], [[2024, 0], [2026, 2]]),
+  entity("740000002", ["Herança Lima"], [{ id: 30, date: "2026-01-02", otherPartyName: "Escola A" }]),
+];
+const holder = (holderId: number, mostRecentDeclarationId: number | null, ...declarations: number[]) =>
+  ({ holderId, mostRecentDeclarationId, companies: [{ links: declarations.map((declarationId) => ({ declarationId })) }] });
+const holders = [holder(7, 50, 50, 40, 40), holder(9, 40)];
+const recent = [{ contractId: 31, date: "2026-02-01", companyNif: "501000001", companyName: "Porto Editora", holderCount: 1, buyerName: "Escola C" }];
+const summary = { findingId: "caso-1", title: "Um caso", holderName: "Ana Porto", entityNif: "501000009", entityName: "Bertrand", extractedDate: "2026-05-03" };
+const cited = [{ summary, contracts: [
+  { contractId: 20, signingDate: "2020-01-01T00:00:00.000Z", buyerName: "Outro nome" },
+  { contractId: 10, signingDate: "2019-03-04T00:00:00.000Z", buyerName: "Escola B" },
+  { contractId: 10, signingDate: "2019-03-04T00:00:00.000Z", buyerName: "Escola B" },
+] }];
+
+const explorer = () => buildExplorer(index, entities, holders, [summary as never]);
+const contracts = () => buildContracts(index, entities, recent, cited);
+/** The rows with their names and dates written out. */
+const told = ({ c, names, dates }: ReturnType<typeof contracts>) =>
+  c.map(([id, date, at, buyer, ...suppliers]) => [id, date, dates[at], buyer === null ? null : names[buyer], suppliers.map((s) => names[s])]);
+
+describe("search files: build", () => {
+  test("the index keeps every field and gains the explorer", () => {
+    const { explorer: added, ...rest } = explorer();
+    expect(rest).toEqual(index);
+    expect(added).toEqual({
+      entities: [{ nif: "501000001", aliases: ["Bertrand"], byYear: [[2026, 2]] }, { nif: null, aliases: [], byYear: [] }],
+      cases: [{ id: "caso-1", title: "Um caso", holder: "Ana Porto", entity: "Bertrand", generatedAt: "2026-05-03" }],
+      declarations: [{ id: 40, holderId: 7 }, { id: 40, holderId: 9 }, { id: 50, holderId: 7 }],
+    });
+  });
+
+  test("one row per contract: listed data first, every supplier, the day of the case only for what is just cited", () => {
+    expect(told(contracts())).toEqual([
+      [10, "2019-03-04", "2026-05-03", "Escola B", ["Bertrand"]],
+      [20, null, DAY, "Escola B", ["Porto Editora", "Bertrand"]],
+      [30, "2026-01-02", DAY, "Escola A", ["Porto Editora", "Herança Lima"]],
+      [31, "2026-02-01", DAY, "Escola C", ["Porto Editora"]],
+    ]);
+    expect(contracts().generatedAt).toBe(index.generatedAt);
+  });
+
+  test("of two cases that cite a contract, the newest extraction is told, with both suppliers", () => {
+    const old = { summary: { ...summary, entityNif: "501000008", entityName: "Antiga", extractedDate: "2025-01-01" }, contracts: [{ contractId: 10, signingDate: null, buyerName: "Escola Z" }] };
+    for (const order of [[old, ...cited], [...cited, old]]) {
+      expect(told(buildContracts(index, entities, recent, order))[0]).toEqual([10, "2019-03-04", "2026-05-03", "Escola B", ["Bertrand", "Antiga"]]);
+    }
+  });
+
+  test("a missing collection stops the build", () => {
+    expect(() => buildExplorer(index, [], holders, [])).toThrow("entidades");
+    expect(() => buildExplorer(index, entities, [], [])).toThrow("titulares");
+    expect(() => buildExplorer(index, entities.slice(1), holders, [])).toThrow("mesmas linhas");
+    expect(() => buildExplorer(index, [...entities].reverse(), holders, [])).toThrow("mesma ordem");
+    expect(() => buildExplorer(index, entities, [holder(7, null), holder(9, null)], [])).toThrow("declarações");
+    expect(() => buildContracts(index, [], recent, [])).toThrow("entidades");
+    expect(() => buildContracts(index, entities, undefined as never, [])).toThrow("contratos recentes");
+  });
+});
+
+describe("search files: check", () => {
+  const change = (over: object) => checkExplorer({ ...explorer(), explorer: { ...explorer().explorer, ...over } } as SearchIndex);
+  const [first, second] = explorer().explorer.entities;
+  const one = explorer().explorer.cases[0]!;
+
+  test("what was built passes, also with fields this version does not know", () => {
+    expect(checkExplorer(JSON.parse(JSON.stringify(explorer())))).toEqual(explorer());
+    change({ more: 1, cases: [{ ...one, more: 1 }] });
+    expect(checkContracts(JSON.parse(JSON.stringify(contracts())), DAY)).toEqual(contracts());
+    checkContracts({ ...contracts(), more: 1 }, DAY);
+  });
+
+  test.each([
+    ["no explorer", index as object],
+    ["a list instead of the explorer", { ...index, explorer: [] }],
+  ])("index with %s is refused", (_, raw) => {
+    expect(() => checkExplorer(raw as SearchIndex)).toThrow("sem os dados da pesquisa");
+  });
+
+  test.each<[string, object]>([
+    ["entities missing", { entities: undefined }],
+    ["an entity missing", { entities: [first] }],
+    ["entities in another order", { entities: [second, first] }],
+    ["a personal number", { entities: [first, { ...second, nif: "740000002" }] }],
+    ["an alias that is not text", { entities: [{ ...first, aliases: [5] }, second] }],
+    ["a year in text", { entities: [{ ...first, byYear: [["2026", 2]] }, second] }],
+    ["a negative count", { entities: [{ ...first, byYear: [[2026, -2]] }, second] }],
+    ["a short year", { entities: [{ ...first, byYear: [[2026]] }, second] }],
+    ["cases missing", { cases: null }],
+    ["a case address that is not one", { cases: [{ ...one, id: "../x" }] }],
+    ["a case without a title", { cases: [{ ...one, title: null }] }],
+    ["a case without a day", { cases: [{ ...one, generatedAt: "2026" }] }],
+    ["declarations missing", { declarations: {} }],
+    ["a negative declaration", { declarations: [{ id: -4, holderId: 7 }] }],
+    ["a declaration of nobody", { declarations: [{ id: 4, holderId: 77 }] }],
+  ])("explorer with %s is refused", (_, over) => {
+    expect(() => change(over)).toThrow("sem os dados da pesquisa");
+  });
+
+  const file = contracts();
+  const row = file.c[0]!;
+  test.each<[string, unknown]>([
+    ["nothing", null], ["a list", []], ["another version", { ...file, v: 2 }], ["no time", { ...file, generatedAt: undefined }], ["a bad time", { ...file, generatedAt: "ontem" }],
+    ["no names", { ...file, names: undefined }], ["a name that is not text", { ...file, names: [...file.names.slice(1), 5] }],
+    ["no dates", { ...file, dates: "x" }], ["a bad date in the list", { ...file, dates: ["2026-13-01"] }],
+    ["no rows", { ...file, c: undefined }], ["an empty list", { ...file, c: [] }],
+    ["a short row", { ...file, c: [row.slice(0, 4)] }], ["a row that is not one", { ...file, c: [{}] }],
+    ["a number in text", { ...file, c: [["10", ...row.slice(1)]] }], ["a negative number", { ...file, c: [[-10, ...row.slice(1)]] }],
+    ["the same contract twice", { ...file, c: [row, row] }],
+    ["a day that does not exist", { ...file, c: [[10, "2026-02-30", ...row.slice(2)]] }], ["a year alone", { ...file, c: [[10, "2026", ...row.slice(2)]] }],
+    ["a data date out of the list", { ...file, c: [[10, null, 9, ...row.slice(3)]] }], ["a buyer out of the list", { ...file, c: [[10, null, 0, 99, 0]] }],
+    ["a negative supplier", { ...file, c: [[10, null, 0, 0, -1]] }],
+  ])("contracts with %s are refused", (_, raw) => {
+    expect(() => checkContracts(raw, DAY)).toThrow("contratos inválidos");
+  });
+
+  test("a file from another day is told apart from a broken one", () => {
+    expect(() => checkContracts(contracts(), "2026-12-15")).toThrow(OtherDayError);
+    expect(() => checkSearchIndex(explorer(), "2026-12-15")).toThrow(OtherDayError);
+  });
+});
+
+/** The published files, as the site build puts them together. */
+export function publishedFiles() {
+  const real = read("datasets/rollups/search-index.json") as SearchIndex;
+  const stats = read("datasets/rollups/stats.json") as SiteStats;
+  const sources = readdirSync(join(ROOT, "findings")).filter((f) => f.endsWith(".json")).map((f) => read(`findings/${f}`) as CaseSource).filter((f) => f.status === "published");
+  const files = real.e.map(([nif]) => read(`datasets/rollups/empresas/${nif}.json`) as EntityFile);
+  const people = real.p.map(([id]) => read(`datasets/rollups/politicos/${id}.json`) as HolderRollup);
+  const cases = sources.map(caseSummary);
+  return {
+    real, stats, sources, files, people,
+    index: buildExplorer(real, files, people, cases),
+    contracts: buildContracts(real, files, stats.feeds.recentTrackedContracts, sources.map((f, i) => ({ summary: cases[i]!, contracts: f.contracts.supplier }))),
+  };
+}
+
+describe("search files: the published snapshot", () => {
+  const { real, stats, sources, files, people, index: built, contracts: listed } = publishedFiles();
+  const day = real.generatedAt.slice(0, 10);
+
+  test("every existing field is as published, and the browser accepts both files", () => {
+    const { explorer: _, ...rest } = built;
+    expect(rest).toEqual(real);
+    expect(checkExplorer(checkSearchIndex(built, day))).toBe(built);
+    expect(checkContracts(listed, day)).toBe(listed);
+  });
+
+  test("declarations: 10 563 numbers, 20 of them under two holders, each with its row", () => {
+    const { declarations } = built.explorer;
+    const filed = new Map<number, typeof declarations>();
+    for (const d of declarations) filed.set(d.id, [...(filed.get(d.id) ?? []), d]);
+    expect([filed.size, declarations.length, [...filed.values()].filter((d) => d.length === 2).length]).toEqual([10563, 10583, 20]);
+    const name = new Map(real.p.map(([id, own]) => [id, own]));
+    expect([...filed].filter(([, d]) => new Set(d.map((r) => name.get(r.holderId))).size > 1).map(([id]) => id)).toEqual([12834, 12962]);
+    expect([...filed].filter(([id, d]) => name.has(id) && d.every((r) => r.holderId !== id))).toHaveLength(5706);
+    for (const { holderId, eptUrl } of people) expect(eptUrl).toBe(eptHolderUrl(holderId));
+  });
+
+  test("contracts: the union, once each, with its dates and every supplier", () => {
+    const names = new Map(real.e.map(([nif, own]) => [nif, own]));
+    const wanted = new Map<number, Set<string>>();
+    const add = (id: number, nif: string) => wanted.set(id, (wanted.get(id) ?? new Set()).add(nif));
+    files.forEach((f) => f.activity.supplierTop.forEach((c) => add(c.id, f.nif)));
+    stats.feeds.recentTrackedContracts.forEach((c) => add(c.contractId, c.companyNif));
+    const current = new Set(wanted.keys());
+    const citedNames = new Map(sources.flatMap((f) => f.contracts.supplier.filter((c) => !current.has(c.contractId)).map((c) => [c.contractId, caseSummary(f).entityName])));
+    for (const f of sources) for (const c of f.contracts.supplier) add(c.contractId, f.company.nif);
+    expect(listed.c.map(([id, , , , ...suppliers]) => [id, suppliers.map((s) => listed.names[s]).sort()]))
+      .toEqual([...wanted].sort(([a], [b]) => a - b).map(([id, suppliers]) => [id, citedNames.has(id) ? [citedNames.get(id)] : [...suppliers].map((nif) => names.get(nif)).sort()]));
+    const count = (check: (row: (typeof listed.c)[number]) => boolean) => listed.c.filter(check).length;
+    expect([listed.c.length, count((c) => c[1] === null), count((c) => c.length > 5), count((c) => c[2] > 0)]).toEqual([37667, 542, 167, 81]);
+    const asWritten = new Map(files.flatMap((f) => f.activity.supplierTop.map((c) => [c.id, c.otherPartyName])));
+    expect(count(([id, , , buyer]) => asWritten.has(id) && asWritten.get(id) !== listed.names[buyer!])).toBe(0);
+  });
+
+  test("aliases never repeat the name, and no figure of money or personal number is added", () => {
+    const { entities: added } = built.explorer;
+    expect(added.filter((a, i) => a.aliases.some((alias) => fold(alias) === fold(real.e[i]![1])))).toEqual([]);
+    expect(added.filter((a) => a.nif === null)).toHaveLength(real.e.filter(([nif]) => isPersonalNif(nif)).length);
+    const personal = new Set(real.e.map(([nif]) => nif).filter(isPersonalNif));
+    const text = JSON.stringify([built.explorer, listed]);
+    expect((text.match(/(?<!\d)\d{9}(?!\d)/g) ?? []).filter((n) => personal.has(n)).length).toBe(0);
+    const keys = [...new Set([...text.matchAll(/"(\w+)":/g)].map((m) => m[1]))].sort();
+    expect(keys).toEqual(["aliases", "byYear", "c", "cases", "dates", "declarations", "entities", "entity", "generatedAt", "holder", "holderId", "id", "names", "nif", "title", "v"]);
+    expect(built.explorer.cases.filter((c) => hasCurrencyMarker(c.title))).toEqual([]);
+  });
+});

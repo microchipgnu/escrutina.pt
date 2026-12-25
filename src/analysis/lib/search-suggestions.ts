@@ -5,6 +5,7 @@
  */
 import { baseContractUrl, baseEntitySearchUrl } from "./base-links.ts";
 import { publicNif } from "./nif.ts";
+import type { SearchIndex } from "./publication.ts";
 
 export interface Suggestion {
   key: string;
@@ -61,9 +62,6 @@ const TUPLES = {
   a: [isId, isId],
 } satisfies Record<string, Check[]>;
 
-type HolderTuple = [id: number, name: string, office: string | null];
-type OrganisationTuple = [nif: string, name: string];
-
 function assertTuples(index: Record<string, unknown>): void {
   for (const [key, checks] of Object.entries(TUPLES)) {
     const rows = index[key];
@@ -73,7 +71,7 @@ function assertTuples(index: Record<string, unknown>): void {
   }
 }
 
-function holderEntry([id, name, office]: HolderTuple): Entry {
+function holderEntry([id, name, office]: SearchIndex["p"][number]): Entry {
   return {
     key: `p${id}`,
     id: String(id),
@@ -86,7 +84,7 @@ function holderEntry([id, name, office]: HolderTuple): Entry {
   };
 }
 
-function organisationEntry(kind: "entidade" | "adjudicante", [nif, name]: OrganisationTuple): Entry {
+function organisationEntry(kind: "entidade" | "adjudicante", [nif, name]: SearchIndex["e"][number] | SearchIndex["b"][number]): Entry {
   // A personal number is neither shown nor searched.
   const shown = publicNif(nif);
   const type = kind === "entidade" ? "Entidade" : "Adjudicante";
@@ -102,11 +100,14 @@ function organisationEntry(kind: "entidade" | "adjudicante", [nif, name]: Organi
   };
 }
 
+/** The file is whole, but from another day than the page. */
+export class OtherDayError extends Error {}
+
 /**
  * Throws on anything but a complete v2 index generated on the day of the page's
  * own data (YYYY-MM-DD); the caller offers a retry.
  */
-export function parseSearchIndex(raw: unknown, snapshotDate: string): SuggestionIndex {
+export function checkSearchIndex(raw: unknown, snapshotDate: string): SearchIndex {
   const index = raw as Record<string, unknown> | null;
   if (typeof index !== "object" || index === null || index.v !== 2) {
     throw new Error("índice inválido");
@@ -115,17 +116,23 @@ export function parseSearchIndex(raw: unknown, snapshotDate: string): Suggestion
   if (typeof generatedAt !== "string" || Number.isNaN(Date.parse(generatedAt))) {
     throw new Error("índice inválido");
   }
-  if (generatedAt.slice(0, 10) !== snapshotDate) throw new Error("índice de outra data");
+  if (generatedAt.slice(0, 10) !== snapshotDate) throw new OtherDayError("índice de outra data");
   assertTuples(index);
+  return index as unknown as SearchIndex;
+}
+
+export function suggestionIndex({ generatedAt, p, e, b }: SearchIndex): SuggestionIndex {
   return {
     generatedAt,
     entries: [
-      ...(index.p as HolderTuple[]).map(holderEntry),
-      ...(index.e as OrganisationTuple[]).map((t) => organisationEntry("entidade", t)),
-      ...(index.b as OrganisationTuple[]).map((t) => organisationEntry("adjudicante", t)),
+      ...p.map(holderEntry),
+      ...e.map((t) => organisationEntry("entidade", t)),
+      ...b.map((t) => organisationEntry("adjudicante", t)),
     ],
   };
 }
+
+export const parseSearchIndex = (raw: unknown, snapshotDate: string): SuggestionIndex => suggestionIndex(checkSearchIndex(raw, snapshotDate));
 
 function externalSuggestions(digits: string): Suggestion[] {
   const contract: Suggestion = {
