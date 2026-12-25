@@ -4,8 +4,9 @@
  * and entity never carry an amount.
  */
 import { byLargest, shareRows, type Amount, type Measure, type Part, type ShareRow } from "./explorer.ts";
+import { amountOf, isPersonalNif, publicNif } from "./nif.ts";
 import { field, LINK_LABELS, linkLabel, UNCLASSIFIED_LINK, type LinkLabel, type ProtectedRow } from "./person-guard.ts";
-import { isPersonalNif, type BuyerRollup } from "./publication.ts";
+import type { BuyerRollup } from "./publication.ts";
 
 type Tracked = BuyerRollup["tracked"];
 
@@ -17,7 +18,7 @@ export interface Pages {
 
 /** The address of an entity carries its number, so a sole trader has no link. */
 const entityHref = (nif: string, pages: Pages): string | undefined =>
-  !isPersonalNif(nif) && pages.entity.has(nif) ? `/empresas/${nif}/` : undefined;
+  publicNif(nif) && pages.entity.has(nif) ? `/empresas/${nif}/` : undefined;
 
 /* ──────────── Years ──────────── */
 
@@ -42,8 +43,12 @@ export function buyerYears({ contractCount, totalValueEUR, perYear }: Tracked) {
 const parts = ({ companies }: Tracked, pages: Pages) =>
   companies.map((c) => ({ nif: c.nif, name: c.name, count: c.contractCount, valueEUR: c.totalValueEUR, href: entityHref(c.nif, pages), link: linkLabel(c.tier) }));
 
+/** With a personal number among the entities they are only counted: the other parts would give its amount away. */
+export const shareMeasures = ({ companies }: Tracked): Measure[] => (companies.some((c) => isPersonalNif(c.nif)) ? ["contratos"] : ["valor", "contratos"]);
+
 /** The five with most contracts and all the others, against the whole of `tracked`. */
 export function buyerShares(tracked: Tracked, measure: Measure, pages: Pages) {
+  if (!shareMeasures(tracked).includes(measure)) throw new Error("adjudicante: valor junto de um número pessoal");
   const whole = { count: tracked.contractCount, valueEUR: tracked.totalValueEUR, distinct: tracked.companies.length };
   const noun = {
     key: "entidade",
@@ -53,14 +58,14 @@ export function buyerShares(tracked: Tracked, measure: Measure, pages: Pages) {
   };
   const shares = shareRows(parts(tracked, pages) as Part[], whole, measure, noun, "contratos");
   const rows = shares.rows.map((row, i): ShareRow =>
-    isPersonalNif(row.key) ? { ...row, key: `linha-${i + 1}`, cells: { ...row.cells, nif: null } } : row);
+    row.rest || publicNif(row.key) ? row : { ...row, key: `linha-${i + 1}`, cells: { ...row.cells, nif: null } });
   return { ...shares, rows };
 }
 
 /** Every entity, in the order of the chart. */
 export function buyerEntities(tracked: Tracked, pages: Pages) {
   return parts(tracked, pages).sort(byLargest("contratos")).map(({ nif, name, count, valueEUR, href, link }) => ({
-    cells: { entity: name, nif: isPersonalNif(nif) ? null : nif, link, contratos: count, valor_eur: valueEUR },
+    cells: { entity: name, nif: publicNif(nif), link, contratos: count, valor_eur: amountOf(nif, valueEUR) },
     ...(href && { hrefs: { entity: href } }),
   }));
 }
@@ -92,7 +97,7 @@ export function buyerPairs({ companies, holders }: Tracked, pages: Pages): PairR
           holder: holder.name,
           holderId: String(holder.holderId),
           entity: entity.name,
-          nif: isPersonalNif(entity.nif) ? null : entity.nif,
+          nif: publicNif(entity.nif),
           link: linkLabel(entity.tier),
         },
         hrefs: {

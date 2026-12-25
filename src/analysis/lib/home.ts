@@ -5,8 +5,9 @@
  */
 import { baseContractUrl } from "./base-links.ts";
 import type { ChartProps } from "./explorer.ts";
+import { amountOf, publicNif } from "./nif.ts";
 import { field, isDataDate, type OpenColumn, type OpenRow } from "./person-guard.ts";
-import { isPersonalNif, type RecentContract, type SearchIndex, type SharePair } from "./publication.ts";
+import type { RecentContract, SearchIndex, SharePair } from "./publication.ts";
 
 const nf = new Intl.NumberFormat("pt-PT");
 const collator = new Intl.Collator("pt", { numeric: true });
@@ -152,7 +153,7 @@ export function groupViews(groups: readonly ShareGroup[], pairs: readonly ShareP
       rows: rows.map((p) => ({
         key: pairKey(p),
         // A sole trader's number is personal and is not shown.
-        cells: { entity: p.companyName, nif: isPersonalNif(p.companyNif) ? null : p.companyNif, holder: p.politicoName, holderId: String(p.holderId) },
+        cells: { entity: p.companyName, nif: publicNif(p.companyNif), holder: p.politicoName, holderId: String(p.holderId) },
         hrefs: { entity: `/empresas/${p.companyNif}/`, holder: `/politicos/${p.holderId}/` },
       })),
     };
@@ -181,7 +182,7 @@ export function recentRows(contracts: readonly RecentContract[]): OpenRow[] {
       fornecedora: c.companyName,
       procedimento: c.procedureType ?? null,
       titulares: c.holderCount,
-      preco: c.valueEUR ?? null,
+      preco: amountOf(c.companyNif, c.valueEUR ?? null),
     },
     hrefs: { contrato: baseContractUrl(c.contractId), fornecedora: `/empresas/${c.companyNif}/` },
   }));

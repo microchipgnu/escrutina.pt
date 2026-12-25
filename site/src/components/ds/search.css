@@ -1,0 +1,61 @@
+/* The search page: summary, filters and groups of results. */
+
+main .pesquisa-grande { max-width: 720px; }
+html:not([data-js]) .ds-pesquisa { display: none; }
+noscript .ds-aviso { margin-top: var(--e4); }
+@media (min-width: 961px) {
+  .topo-linha > .menu-botao + .nav { grid-column: 2 / -1; }
+}
+@media (max-width: 960px) {
+  :root:has(.ds-pesquisa) { --cabecalho: 69px; }
+}
+
+.ds-resumo { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0 var(--e3); margin: var(--e3) 0; }
+.ds-resumo p { margin: 0; }
+.ds-resumo [data-resumo] { font-size: var(--t-destaque); overflow-wrap: anywhere; }
+.ds-resumo [data-resumo]:focus { outline: none; box-shadow: none; }
+
+.ds-pesquisa .ds-conta:empty { display: none; }
+.ds-pesquisa [hidden] { display: none; }
+.ds-chips > span:first-child:not([class]), .ds-escolha > span { align-self: center; font-size: var(--t-legenda); color: var(--tinta2); }
+.ds-controlos { display: flex; flex-wrap: wrap; align-items: center; gap: var(--e2) var(--e3); margin: 0 0 var(--e4); }
+.ds-filtros { display: flex; flex: 1; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: var(--e2) var(--e3); }
+.ds-filtros .ds-chips { margin: 0; }
+.ds-escolha { display: inline-flex; gap: var(--e2); margin-left: auto; }
+.ds-escolha select {
+  height: var(--alvo); min-width: 150px; padding: 0 var(--e2); border: 1px solid var(--regua2); border-radius: var(--raio);
+  background: var(--sup); color: var(--tinta); font: var(--t-pequeno) var(--sans);
+}
+.ds-tipos-lista, .ds-abre-filtros { display: none; }
+@media (max-width: 760px) {
+  .ds-tipos { display: none; }
+  .ds-tipos-lista { display: flex; flex: 1 1 100%; margin: 0; }
+  .ds-tipos-lista select { flex: 1; min-width: 0; }
+  .ds-abre-filtros { display: inline-flex; flex: 1; }
+  .ds-controlos > [data-partilhar] { flex: 1; }
+  .ds-filtros { display: none; order: 1; flex: 1 1 100%; }
+  .ds-abre-filtros[aria-expanded="true"] + .ds-filtros { display: flex; }
+  .ds-filtros .ds-escolha { margin: 0; }
+}
+
+.ds-falha { padding: var(--e3); }
+.ds-falha p { margin: 0 0 var(--e2); }
+.ds-resultado-topo { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 0 var(--e4); min-height: 48px; padding: 0 var(--e3); }
+.ds-resultado-topo h2 { display: flex; align-items: center; margin: 0; font: inherit; }
+.ds-resultado-topo .ds-conta { margin-left: var(--e1); font-size: var(--t-pequeno); }
+.ds-resultado-nota { max-width: 92ch; margin: 0; padding: 0 var(--e3) var(--e2); font-size: var(--t-legenda); color: var(--tinta2); }
+.ds-resultado th { padding: var(--e2) var(--e3); font: 500 12px var(--sans); letter-spacing: 0.06em; text-transform: uppercase; color: var(--tinta2); vertical-align: bottom; }
+.ds-resultado th[data-num] { white-space: normal; }
+.ds-porque { display: block; font: var(--t-legenda)/1.5 var(--sans); letter-spacing: 0; white-space: normal; color: var(--tinta2); }
+/* The column names are beside each value in the cards. */
+@container (max-width: 640px) {
+  .ds-resultado thead { display: none !important; }
+  .ds-resultado .ds-porque { grid-column: 2; }
+}
+@media (max-width: 760px) {
+  .ds-resultado[data-previa] tbody tr:nth-child(n + 4) { display: none; }
+}
+
+.ds-como { max-width: 92ch; font-size: var(--t-pequeno); }
+.ds-como summary { min-height: var(--alvo); padding: 11px 0; cursor: pointer; }
+.ds-listas { display: flex; flex-wrap: wrap; align-items: center; gap: 0 var(--e4); font-size: var(--t-pequeno); }

@@ -14,19 +14,20 @@ import {
   procedureGroup,
   procedureRows,
   procedureTypes,
-  publicNif,
   sumAmounts,
   suppliedTotal,
   supplierSeries,
   yearsChart,
   yearTable,
+  hasAmounts,
   type EntityActivity,
   type EntityContract,
   type EntitySubject,
 } from "./entity.ts";
 import type { Amount } from "./explorer.ts";
+import { AMOUNT_NOT_SHOWN } from "./nif.ts";
 import { hasCurrencyMarker } from "./person-guard.ts";
-import { isPersonalNif, type SiteStats } from "./publication.ts";
+import type { SiteStats } from "./publication.ts";
 
 const ROLLUPS = join(import.meta.dir, "../../../datasets/rollups");
 const read = (path: string) => JSON.parse(readFileSync(join(ROLLUPS, path), "utf8"));
@@ -66,11 +67,14 @@ describe("entity: the whole published snapshot", () => {
     for (const e of suppliers) {
       const { activity, nif } = e;
       const whole = suppliedTotal(activity);
+      const amounts = hasAmounts(nif);
       const charts = [yearsChart(subjectOf(e), axis, until), procedureChart(subjectOf(e)), buyersChart(subjectOf(e), pages)];
       for (const chart of charts) {
         expect([nif, chart.id, chartProblem({ ...chart, scope: "organisation" } as ChartProps)]).toEqual([nif, chart.id, null]);
-        const [byValue, byCount] = chart.views;
-        expect([nif, chart.id, sumOf(byValue!.rows), sumOf(byCount!.rows)]).toEqual([nif, chart.id, whole.valueEUR, whole.count]);
+        expect([nif, chart.views.map((v) => v.measure as string)]).toEqual([nif, amounts ? ["valor", "contratos"] : ["contratos"]]);
+        const byCount = chart.views.at(-1);
+        const byValue = amounts ? chart.views[0] : byCount;
+        expect([nif, chart.id, sumOf(byValue!.rows), sumOf(byCount!.rows)]).toEqual([nif, chart.id, amounts ? whole.valueEUR : whole.count, whole.count]);
         expect([nif, byCount!.rows.map((r) => r.key)]).toEqual([nif, byValue!.rows.map((r) => r.key)]);
       }
       const listed = sumAmounts([...activity.supplierTop.map((c) => ({ count: 1, valueEUR: c.valueEUR! })), activity.supplierNotShown]);
@@ -85,14 +89,6 @@ describe("entity: the whole published snapshot", () => {
     expect(registryOnly).toHaveLength(92);
     expect(registryOnly.map((e) => e.nif)).toEqual(expect.arrayContaining(["500122261", "503001490"]));
     for (const e of registryOnly) expect([e.nif, supplierSeries(e.activity, axis)]).toEqual([e.nif, null]);
-  });
-
-  test("no published row has a personal number, and an entity with one has no priced activity", () => {
-    const personal = entities.filter((e) => isPersonalNif(e.nif));
-    expect(personal.length).toBeGreaterThan(200);
-    expect(personal.filter((e) => e.activity.perYear.length > 0).map((e) => e.nif)).toEqual([]);
-    const numbers = entities.flatMap(({ activity: a }) => [...a.supplierTop, ...a.buyerTop, ...a.competitorTop].map((c) => c.otherPartyNif).concat(a.topBuyers.map((b) => b.nif ?? undefined)));
-    expect(numbers.filter((n) => n && isPersonalNif(n))).toEqual([]);
   });
 
   test("no other party or entity name is a holder's, beside its amounts", () => {
@@ -216,11 +212,6 @@ describe("entity: words and numbers", () => {
     expect(() => listScope(2, 1, words, others)).toThrow("mais linhas do que o total");
   });
 
-  test("only an organisation's own number is shown", () => {
-    expect(["501082522", "600037100", "103783792", "299999990", "000000000", "50108252", "", null, undefined].map(publicNif))
-      .toEqual(["501082522", "600037100", null, null, null, null, null, null, null]);
-  });
-
   test("a sole trader's number is in no row, key, link, name or file", () => {
     const person = "207487510";
     const amount = { count: 1, valueEUR: 10 };
@@ -288,6 +279,44 @@ describe("entity: lists", () => {
     const keys = (list: EntityContract[]) => contractTable(list, "Fornecedora", pages).columns.map((c) => c.key).slice(7);
     expect(keys([{ id: 1 }])).toEqual([]);
     expect(keys([{ id: 1 }, { id: 2, valueAmendedEUR: 0, discountPct: 0 }])).toEqual(["modificado_eur", "desconto"]);
+  });
+
+  test("a contract with a person has no amount, in the last place and by date; the others keep theirs", () => {
+    const list: EntityContract[] = [
+      { id: 1, valueEUR: 900, valueAmendedEUR: 950, otherPartyNif: "501000001" },
+      { id: 2, valueEUR: 800, valueAmendedEUR: 850, otherPartyNif: "740000002", date: "2020-01-01", object: "Renda de 800 € por mês" },
+      { id: 3, valueEUR: 700, otherPartyNif: "200000003", date: "2021-01-01" },
+      { id: 4, valueEUR: 600 },
+      { id: 5, otherPartyNif: "200000003" },
+    ];
+    const { rows, columns } = contractTable(list, "Fornecedora", pages);
+    expect(columns.filter((c) => c.type === "eur").map((c) => c.key)).toEqual(["valor_eur", "modificado_eur"]);
+    expect(rows.map(({ cells: c }) => [c.id, c.valor_eur, c.modificado_eur])).toEqual([
+      ["1", 900, 950], ["4", 600, null], ["3", AMOUNT_NOT_SHOWN, null], ["2", AMOUNT_NOT_SHOWN, AMOUNT_NOT_SHOWN], ["5", null, null],
+    ]);
+    expect(rows[3]!.cells.objeto).toBe("Renda de […] por mês");
+  });
+
+  test("the page of a person counts: no amount, share of value or order by value in any list or chart", () => {
+    const [few, many] = [{ count: 1, valueEUR: 77.89 }, { count: 2, valueEUR: 22.98 }];
+    const activity: EntityActivity = {
+      perYear: [{ year: 2020, supplier: { count: 3, valueEUR: 100.87 }, buyer: { count: 1, valueEUR: 44.98 }, competitorCount: 0 }],
+      byProcedureType: { "Concurso público": few, "Consulta Prévia": many },
+      topBuyers: [{ ...few, nif: "505120151", name: "A" }, { ...many, nif: "501000001", name: "B" }],
+      distinctBuyers: 8,
+      discounts: { withAnuncioCount: 0 },
+    };
+    const own = { nif: "740000002", name: "Herança Lima", stamp, activity: { ...activity, perYear: [{ ...activity.perYear[0]!, supplier: { count: 30, valueEUR: 100.87 } }], byProcedureType: { "Concurso público": few, "Consulta Prévia": { count: 29, valueEUR: 22.98 } } } };
+    const list: EntityContract[] = [{ id: 1, valueEUR: 77.89, date: "2019-01-01" }, { id: 2, valueEUR: 22.98, valueAmendedEUR: 24.98, date: "2020-01-01" }];
+    const tables = [procedureTypes(activity.byProcedureType, false), buyerTable(activity, pages, false), yearTable(activity, false), contractTable(list, "Adjudicante", pages, false)];
+    const charts = [yearsChart(own, axis, until), procedureChart(own), buyersChart(own, pages)];
+    const said = JSON.stringify([tables, charts]);
+    expect(said).not.toMatch(/77[.,]89|22[.,]98|24[.,]98|44[.,]98|100[.,]87|eur\b|euros|valor/i);
+    expect(tables.map((t) => t.rows.map((r) => Object.values(r.cells)[0]))).toEqual([["Consulta Prévia", "Concurso público"], ["B", "A"], ["2020"], ["2", "1"]]);
+    expect(charts.map((c) => c.views.map((v) => v.measure as string))).toEqual([["contratos"], ["contratos"], ["contratos"]]);
+    const buyers = charts[2]!.views[0]!;
+    expect(buyers.rows.map((r) => [r.cells.adjudicante, r.value])).toEqual([["B", 2], ["A", 1], ["Outros 6 adjudicantes", 27]]);
+    for (const chart of charts) expect(chartProblem({ ...chart, scope: "organisation" } as ChartProps)).toBeNull();
   });
 
   test("contracts at zero euros still have their year; none at all has no series", () => {

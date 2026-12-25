@@ -16,8 +16,9 @@ import {
   type ShareRow,
   type YearRow,
 } from "./explorer.ts";
+import { amountOf, isPersonalNif, publicNif } from "./nif.ts";
 import type { OpenColumn, OpenRow, Stamp, YearCounts } from "./person-guard.ts";
-import { isPersonalNif } from "./publication.ts";
+import { withoutAmounts } from "./publication.ts";
 import { contracts, number, ofContracts } from "./words.ts";
 
 export interface EntityContract {
@@ -40,9 +41,8 @@ export interface EntityActivity {
   discounts: { withAnuncioCount: number; histogram?: readonly number[] };
 }
 
-/** A number that may be shown: not a sole trader's own, nor one that is not a Portuguese NIF. */
-export const publicNif = (nif: string | null | undefined): string | null =>
-  nif && /^[5-9]\d{8}$/.test(nif) && !isPersonalNif(nif) ? nif : null;
+/** Whether the page of an entity says what its contracts are worth. With a personal number it only counts them. */
+export const hasAmounts = (nif: string): boolean => !isPersonalNif(nif);
 
 /* ──────────── Words ──────────── */
 
@@ -135,22 +135,23 @@ export function procedureRows(byType: Readonly<Record<string, Amount>>, whole: A
   };
 }
 
-/** The types as BASE names them, with the group each one is drawn in. */
-export function procedureTypes(byType: Readonly<Record<string, Amount>>): { columns: OpenColumn[]; rows: OpenRow[]; note: string } {
-  const types = Object.entries(byType).sort(([a, x], [b, y]) => y.valueEUR - x.valueEUR || a.localeCompare(b, "pt"));
-  const shares = partsOf(types.map(([, a]) => a.valueEUR));
+/** The types as BASE names them, with the group each one is drawn in. The largest first, by value when there are amounts. */
+export function procedureTypes(byType: Readonly<Record<string, Amount>>, amounts = true): { columns: OpenColumn[]; rows: OpenRow[]; note: string } {
+  const measured = (a: Amount) => (amounts ? a.valueEUR : a.count);
+  const types = Object.entries(byType).sort(([a, x], [b, y]) => measured(y) - measured(x) || a.localeCompare(b, "pt"));
+  const shares = partsOf(types.map(([, a]) => measured(a)));
   return {
     columns: [
       { key: "tipo", label: "Tipo de procedimento", type: "text" },
       { key: "grupo", label: "Grupo no gráfico", type: "text" },
       COUNT,
-      VALUE,
-      { key: "parte", label: "Parte do valor", type: "share" },
+      ...(amounts ? [VALUE] : []),
+      { key: "parte", label: amounts ? "Parte do valor" : "Parte dos contratos", type: "share" },
     ],
     rows: types.map(([type, { count, valueEUR }], i) => ({
-      cells: { tipo: type, grupo: PROCEDURE_GROUPS[procedureGroup(type)].label, contratos: count, valor_eur: valueEUR, parte: shares[i]! },
+      cells: { tipo: type, grupo: PROCEDURE_GROUPS[procedureGroup(type)].label, contratos: count, ...(amounts && { valor_eur: valueEUR }), parte: shares[i]! },
     })),
-    note: positiveNote(types.map(([, a]) => ({ value: a.valueEUR }))),
+    note: positiveNote(types.map(([, a]) => ({ value: measured(a) }))),
   };
 }
 
@@ -169,6 +170,7 @@ export interface EntitySubject {
 }
 
 const MEASURE_ORDER = Object.keys(MEASURES) as Measure[];
+const measuresOf = ({ nif }: EntitySubject): Measure[] => (hasAmounts(nif) ? MEASURE_ORDER : ["contratos"]);
 const OF_POSITIVE = " As percentagens são da soma das linhas acima de zero.";
 /** With nothing above zero there are no percentages to explain. */
 const positiveNote = (rows: readonly { value: number }[]) => (rows.some((r) => r.value <= 0) && rows.some((r) => r.value > 0) ? OF_POSITIVE : "");
@@ -194,7 +196,7 @@ export function yearsChart(entity: EntitySubject, axis: readonly [number, number
     title: "Contratos por ano",
     extent: axis.join("–"),
     unit: "um ano de registo no Portal BASE",
-    views: MEASURE_ORDER.map((measure) => {
+    views: measuresOf(entity).map((measure) => {
       const { columns, rows } = yearRows(series, axis, measure, until);
       const below = measure === "valor" && series.some((y) => y.count > 0 && y.valueEUR <= 0);
       return {
@@ -227,7 +229,7 @@ export function procedureChart(entity: EntitySubject): EntityChart<ProcedureRow>
     title: "Procedimentos",
     extent: `${types.length} ${types.length === 1 ? "tipo" : "tipos"}, em ${groups} ${groups === 1 ? "grupo" : "grupos"}`,
     unit: "um grupo de tipos de procedimento",
-    views: MEASURE_ORDER.map((measure) => {
+    views: measuresOf(entity).map((measure) => {
       const { columns, rows } = procedureRows(activity.byProcedureType, whole, measure);
       return {
         measure,
@@ -254,20 +256,21 @@ export function buyersChart(entity: EntitySubject, pages: ReadonlySet<string>): 
     ...(buyerHref(b.nif, pages) && { href: buyerHref(b.nif, pages)! }),
   }));
   const everyone = distinct <= SHARE_ITEMS;
+  const amounts = hasAmounts(entity.nif);
   const single = distinct - SHARE_ITEMS === 1;
   const others = single ? "o restante" : "os restantes";
   return {
     ...identity(entity),
     id: "adj",
     title: "Adjudicantes",
-    extent: everyone ? (distinct === 1 ? "um só adjudicante" : `todos os ${distinct}`) : `os ${SHARE_ITEMS} com maior valor e ${others}`,
+    extent: everyone ? (distinct === 1 ? "um só adjudicante" : `todos os ${distinct}`) : amounts ? `os ${SHARE_ITEMS} com maior valor e ${others}` : `${SHARE_ITEMS} adjudicantes e ${others}`,
     unit: everyone || single ? "um adjudicante" : "um adjudicante, ou os restantes em conjunto",
-    views: MEASURE_ORDER.map((measure) => {
+    views: measuresOf(entity).map((measure) => {
       const { columns, rows, legend } = shareRows(parts, whole, measure, {
         key: "adjudicante",
         label: "Adjudicante",
         rest: (n) => (n === 1 ? "Outro adjudicante" : `Outros ${number(n)} adjudicantes`),
-      });
+      }, amounts ? "valor" : "contratos");
       return {
         measure,
         columns,
@@ -275,12 +278,12 @@ export function buyersChart(entity: EntitySubject, pages: ReadonlySet<string>): 
         legend,
         sentence:
           `${supplies(whole, name, measure)}, por adjudicante.` +
-          (measure === "contratos" && !everyone ? " Os adjudicantes são os mesmos: a escolha é feita pelo valor." : "") +
+          (measure === "contratos" && amounts && !everyone ? " Os adjudicantes são os mesmos: a escolha é feita pelo valor." : "") +
           positiveNote(rows),
         filter: everyone
           ? "Nenhum. Todos os adjudicantes, um a um."
-          : `Os ${SHARE_ITEMS} adjudicantes com maior valor, um a um; ${others} ${single ? "na última" : "numa só"} linha.`,
-        order: `Do maior valor para o menor${everyone ? "" : `; ${others} no fim`}`,
+          : `${amounts ? `Os ${SHARE_ITEMS} adjudicantes com maior valor` : `${SHARE_ITEMS} adjudicantes`}, um a um; ${others} ${single ? "na última" : "numa só"} linha.`,
+        order: `Do maior ${amounts ? "valor" : "número de contratos"} para o menor${everyone ? "" : `; ${others} no fim`}`,
       };
     }),
   };
@@ -357,8 +360,16 @@ const buyerHref = (nif: string | null | undefined, pages: ReadonlySet<string>) =
   return shown && pages.has(shown) ? `/adjudicantes/${shown}/` : undefined;
 };
 
-/** Contracts one by one. A date, name or price that BASE does not give stays empty. */
-export function contractTable(list: readonly EntityContract[], party: "Adjudicante" | "Fornecedora", pages: ReadonlySet<string>): { columns: OpenColumn[]; rows: OpenRow[] } {
+const newestFirst = (a: EntityContract, b: EntityContract) => (a.date === b.date ? b.id - a.id : (a.date ?? "") < (b.date ?? "") ? 1 : -1);
+
+/**
+ * Contracts one by one. A date, name or price that BASE does not give stays
+ * empty. The list comes by value: a contract whose price is not shown leaves
+ * its place there and goes to the end, by date.
+ */
+export function contractTable(contracts: readonly EntityContract[], party: "Adjudicante" | "Fornecedora", pages: ReadonlySet<string>, amounts = true): { columns: OpenColumn[]; rows: OpenRow[] } {
+  const unpriced = (c: EntityContract) => !amounts || (!!c.otherPartyNif && isPersonalNif(c.otherPartyNif));
+  const list = [...contracts.filter((c) => !unpriced(c)), ...contracts.filter(unpriced).sort(newestFirst)];
   const some = (key: keyof EntityContract) => list.some((c) => c[key] != null);
   return {
     columns: [
@@ -368,8 +379,8 @@ export function contractTable(list: readonly EntityContract[], party: "Adjudican
       { key: "nif", label: "NIF", type: "identifier" },
       { key: "objeto", label: "Objeto", type: "text" },
       { key: "procedimento", label: "Procedimento", type: "text" },
-      { key: "valor_eur", label: "Preço contratual", type: "eur" },
-      ...(some("valueAmendedEUR") ? [{ key: "modificado_eur", label: "Após modificações", type: "eur" } as const] : []),
+      ...(amounts ? [{ key: "valor_eur", label: "Preço contratual", type: "eur" } as const] : []),
+      ...(amounts && some("valueAmendedEUR") ? [{ key: "modificado_eur", label: "Após modificações", type: "eur" } as const] : []),
       ...(some("discountPct") ? [{ key: "desconto", label: "Desconto", type: "share" } as const] : []),
     ],
     rows: list.map((c) => {
@@ -380,10 +391,12 @@ export function contractTable(list: readonly EntityContract[], party: "Adjudican
           data: c.date ?? null,
           parte: c.otherPartyName ?? null,
           nif: publicNif(c.otherPartyNif),
-          objeto: c.object ?? null,
+          objeto: (unpriced(c) && c.object ? withoutAmounts(c.object) : c.object) ?? null,
           procedimento: c.procedureType ?? null,
-          valor_eur: c.valueEUR ?? null,
-          modificado_eur: c.valueAmendedEUR ?? null,
+          ...(amounts && {
+            valor_eur: amountOf(c.otherPartyNif, c.valueEUR ?? null),
+            modificado_eur: amountOf(c.otherPartyNif, c.valueAmendedEUR ?? null),
+          }),
           desconto: c.discountPct ?? null,
         },
         hrefs: { id: baseContractUrl(c.id), ...(href && { parte: href }) },
@@ -392,13 +405,14 @@ export function contractTable(list: readonly EntityContract[], party: "Adjudican
   };
 }
 
-export function buyerTable(activity: Pick<EntityActivity, "topBuyers">, pages: ReadonlySet<string>): { columns: OpenColumn[]; rows: OpenRow[] } {
+export function buyerTable({ topBuyers }: Pick<EntityActivity, "topBuyers">, pages: ReadonlySet<string>, amounts = true): { columns: OpenColumn[]; rows: OpenRow[] } {
+  const buyers = amounts ? topBuyers : [...topBuyers].sort((a, b) => b.count - a.count || a.name.localeCompare(b.name, "pt"));
   return {
-    columns: [{ key: "adjudicante", label: "Adjudicante", type: "text" }, { key: "nif", label: "NIF", type: "identifier" }, COUNT, VALUE],
-    rows: activity.topBuyers.map((b) => {
+    columns: [{ key: "adjudicante", label: "Adjudicante", type: "text" }, { key: "nif", label: "NIF", type: "identifier" }, COUNT, ...(amounts ? [VALUE] : [])],
+    rows: buyers.map((b) => {
       const href = buyerHref(b.nif, pages);
       return {
-        cells: { adjudicante: b.name, nif: publicNif(b.nif), contratos: b.count, valor_eur: b.valueEUR },
+        cells: { adjudicante: b.name, nif: publicNif(b.nif), contratos: b.count, ...(amounts && { valor_eur: amountOf(b.nif, b.valueEUR) }) },
         ...(href && { hrefs: { adjudicante: href } }),
       };
     }),
@@ -406,12 +420,12 @@ export function buyerTable(activity: Pick<EntityActivity, "topBuyers">, pages: R
 }
 
 /** Every year with activity. The roles the entity never had get no column. */
-export function yearTable(activity: Pick<EntityActivity, "perYear">): { columns: OpenColumn[]; rows: OpenRow[] } {
+export function yearTable(activity: Pick<EntityActivity, "perYear">, amounts = true): { columns: OpenColumn[]; rows: OpenRow[] } {
   const some = (count: (y: EntityActivity["perYear"][number]) => number) => activity.perYear.some((y) => count(y) > 0);
   const columns: OpenColumn[] = [{ key: "ano", label: "Ano", type: "date" }];
-  if (some((y) => y.supplier.count)) columns.push({ ...COUNT, label: "Como fornecedora" }, { ...VALUE, label: "Valor como fornecedora" });
+  if (some((y) => y.supplier.count)) columns.push({ ...COUNT, label: "Como fornecedora" }, ...(amounts ? [{ ...VALUE, label: "Valor como fornecedora" }] : []));
   if (some((y) => y.buyer.count)) {
-    columns.push({ key: "adjudicante", label: "Como adjudicante", type: "count" }, { key: "adjudicante_eur", label: "Valor como adjudicante", type: "eur" });
+    columns.push({ key: "adjudicante", label: "Como adjudicante", type: "count" }, ...(amounts ? [{ key: "adjudicante_eur", label: "Valor como adjudicante", type: "eur" } as const] : []));
   }
   if (some((y) => y.competitorCount)) columns.push({ key: "concorrente", label: "Como concorrente", type: "count" });
   return {
@@ -420,9 +434,8 @@ export function yearTable(activity: Pick<EntityActivity, "perYear">): { columns:
       cells: {
         ano: String(y.year),
         contratos: y.supplier.count,
-        valor_eur: y.supplier.valueEUR,
         adjudicante: y.buyer.count,
-        adjudicante_eur: y.buyer.valueEUR,
+        ...(amounts && { valor_eur: y.supplier.valueEUR, adjudicante_eur: y.buyer.valueEUR }),
         concorrente: y.competitorCount,
       },
     })),

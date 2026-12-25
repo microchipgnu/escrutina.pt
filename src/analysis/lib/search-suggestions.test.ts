@@ -2,7 +2,10 @@ import { describe, expect, test } from "bun:test";
 import published from "../../../datasets/rollups/search-index.json";
 import { SUGGESTION_LIMIT, parseSearchIndex, suggest } from "./search-suggestions.ts";
 
-const base = { v: 2, generatedAt: "2026-12-16T16:24:49.903Z", p: [], e: [], b: [], a: [] };
+const base = {
+  v: 2, generatedAt: "2026-12-16T16:24:49.903Z",
+  p: [[7, "Ana Porto", null, null, 1, "A", 1]], e: [["501000001", "Porto Editora", 1, 1, null]], b: [["501000001", "Porto Editora", 1, 1]], a: [],
+};
 const small = parseSearchIndex({
   ...base,
   p: [
@@ -31,6 +34,9 @@ describe("search suggestions", () => {
     expect(suggest(small, "ana porto")[0]!.detail).toBe("Cargo não indicado · titular EpT 7");
     expect(suggest(small, "oficina")[0]!.detail).toBe("Entidade");
     expect(suggest(small, "201000003").every((s) => s.kind === "externa")).toBe(true);
+    // Nor is one looked up as an entity, and neither is a filler that is nobody's.
+    expect(suggest(small, "000000000").map((s) => s.name)).toEqual(["Abrir como contrato no Portal BASE"]);
+    expect(suggest(small, "201000003").map((s) => s.name)).toEqual(["Abrir como contrato no Portal BASE"]);
   });
 
   test("numbers match a NIF prefix, or offer Portal BASE", () => {
@@ -62,6 +68,21 @@ describe("search suggestions", () => {
   ];
   test("refuses anything but a complete v2 index", () => {
     for (const raw of malformed) expect(() => parseSearchIndex(raw, "2026-12-16")).toThrow("índice inválido");
+  });
+
+  test.each(["p", "e", "b"])("refuses an index with an empty list: %s", (key) => {
+    expect(() => parseSearchIndex({ ...base, [key]: [] }, "2026-12-16")).toThrow("índice inválido");
+  });
+
+  test("refuses an amount in the name or the office of any holder, and not a word in the name of an organisation", () => {
+    const holders = (...last: unknown[]) => ({ ...base, p: [...base.p, [9, ...last, null, 1, "A", 1]] });
+    for (const text of ["Rui · 5 euros", "Rui 5 €", "Rui, 5 EUR", "Rui ５ ＥＵＲＯＳ"]) {
+      expect(() => parseSearchIndex(holders(text, "Vogal"), "2026-12-16")).toThrow("índice inválido");
+      expect(() => parseSearchIndex(holders("Rui", text), "2026-12-16")).toThrow("índice inválido");
+    }
+    for (const office of [null, "", "Vogal da ARS Norte"]) expect(parseSearchIndex(holders("Rui Bob", office), "2026-12-16").entries).toHaveLength(4);
+    const named = { ...base, e: [["501000001", "Euro Norte", 1, 1, null]], b: [["501000001", "Casa do Euro", 1, 1]] };
+    expect(suggest(parseSearchIndex(named, "2026-12-16"), "euro").map((s) => s.name)).toEqual(["Euro Norte", "Casa do Euro"]);
   });
 
   // One cell of an otherwise valid published index at a time.

@@ -1,15 +1,19 @@
 ---
-/** Titulares of one index page: counts only, in the order of the index. */
+/** Titulares of one index page, counts only, in the order of the index, and the way to the other pages. */
 import { field, linkLabel } from "../../../src/analysis/lib/person-guard";
 import type { HolderTuple } from "../../../src/analysis/lib/publication";
 import { dataStamp } from "../lib/data";
 import DataTable from "./ds/DataTable.astro";
 import Note from "./ds/Note.astro";
+import Pager from "./ds/Pager.astro";
 
 interface Props {
   rows: readonly HolderTuple[];
+  page: number;
+  lastPage: number;
 }
 
+const { page, lastPage } = Astro.props;
 const rows = Astro.props.rows.map(([id, name, office, , entities, link, suppliers]) => ({
   cells: { holder: name, holderId: String(id), office, link: suppliers > 0 ? linkLabel(link) : null, entities, suppliers },
   hrefs: { holder: `/politicos/${id}/` },
@@ -26,3 +30,4 @@ const rows = Astro.props.rows.map(([id, name, office, , entities, link, supplier
   rows={rows}
 />
 <Note scope="person" text="O tipo de ligação é atribuído automaticamente a partir do texto declarado e refere-se às entidades com contratos. Os contratos são das entidades; nenhum é do titular." />
+<Pager page={page} lastPage={lastPage} address={(n) => (n === 1 ? "/politicos/" : `/politicos/pagina/${n}/`)} />

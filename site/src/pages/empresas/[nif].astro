@@ -18,10 +18,10 @@ import {
   buyerTable,
   contractTable,
   discountChart,
+  hasAmounts,
   listScope,
   procedureChart,
   procedureTypes,
-  publicNif,
   sumAmounts,
   suppliedTotal,
   yearsChart,
@@ -29,6 +29,7 @@ import {
   type EntityActivity,
 } from "../../../../src/analysis/lib/entity";
 import type { Amount } from "../../../../src/analysis/lib/explorer";
+import { AMOUNT_NOT_SHOWN, publicNif } from "../../../../src/analysis/lib/nif";
 import { linkKind, SPOUSE } from "../../../../src/analysis/lib/overlap";
 import { field, linkLabel } from "../../../../src/analysis/lib/person-guard";
 import type { LinkedHolder } from "../../../../src/analysis/lib/publication";
@@ -62,20 +63,27 @@ const bought = sumAmounts(perYear.map((y) => y.buyer));
 const competed = perYear.reduce((n, y) => n + y.competitorCount, 0);
 const suppliedYears = perYear.filter((y) => y.supplier.count > 0).map((y) => y.year);
 const isSupplier = supplied.count > 0;
+/** Beside a person there are names, dates and counts. */
+const amounts = hasAmounts(nif);
+const priced = (text: string) => (amounts ? text : undefined);
 
 const subject = { nif, name, stamp, activity };
 const discounts = isSupplier ? discountChart(subject, viz.discountBucketBounds, viz.discountBaseline) : null;
-const types = procedureTypes(activity.byProcedureType);
+const types = procedureTypes(activity.byProcedureType, amounts);
 const listedBuyers = sumAmounts(activity.topBuyers);
 
+/** What the rows of a capped list have in common. */
+const chosen = (byValue: string) => (amounts ? byValue : "desta lista");
 const contractScope = (shown: number, rest: Amount) => {
+  if (!amounts) return listScope(shown, shown + rest.count, ["contrato", "contratos", "desta lista"], { one: "não está listado", many: "não estão listados" });
   const value = formatExactEUR(rest.valueEUR);
   return listScope(shown, shown + rest.count, ["contrato", "contratos", "de maior valor"], { one: `tem o valor de ${value}`, many: `somam ${value}` });
 };
 const buyerScope = () => {
   const count = supplied.count - listedBuyers.count;
-  const rest = `${contracts(count)} e ${formatExactEUR(sumAmounts([supplied, { count: 0, valueEUR: -listedBuyers.valueEUR }]).valueEUR)}`;
-  return listScope(activity.topBuyers.length, activity.distinctBuyers, ["adjudicante", "adjudicantes", "com maior valor"], {
+  const value = formatExactEUR(sumAmounts([supplied, { count: 0, valueEUR: -listedBuyers.valueEUR }]).valueEUR);
+  const rest = contracts(count) + (amounts ? ` e ${value}` : "");
+  return listScope(activity.topBuyers.length, activity.distinctBuyers, ["adjudicante", "adjudicantes", chosen("com maior valor")], {
     one: `tem ${rest}`,
     many: `têm, em conjunto, ${rest}`,
   });
@@ -90,17 +98,17 @@ const stats = [
           value: formatCount(supplied.count),
           note: [...new Set([suppliedYears[0], suppliedYears.at(-1)])].join("–"),
         },
-        { label: "Valor desses contratos", value: formatCompactEUR(supplied.valueEUR), note: `${formatExactEUR(supplied.valueEUR)}, soma do preço contratual` },
+        ...(amounts ? [{ label: "Valor desses contratos", value: formatCompactEUR(supplied.valueEUR), note: `${formatExactEUR(supplied.valueEUR)}, soma do preço contratual` }] : []),
         { label: "Adjudicantes", value: formatCount(activity.distinctBuyers), note: "que contrataram a entidade" },
       ]
     : []),
-  ...(bought.count > 0 ? [{ label: "Contratos como adjudicante", value: formatCount(bought.count), note: formatExactEUR(bought.valueEUR) }] : []),
+  ...(bought.count > 0 ? [{ label: "Contratos como adjudicante", value: formatCount(bought.count), note: priced(formatExactEUR(bought.valueEUR)) }] : []),
   ...(lifetime?.supplierCount > 0
     ? [
         {
           label: "Ficha no Portal BASE, como fornecedora",
           value: formatCount(lifetime.supplierCount),
-          note: `${formatExactEUR(lifetime.supplierTotalEUR)}. É outra contagem, feita pelo Portal BASE: pode não coincidir com a dos contratos lidos por este sítio.`,
+          note: `${amounts ? `${formatExactEUR(lifetime.supplierTotalEUR)}. ` : ""}É outra contagem, feita pelo Portal BASE: pode não coincidir com a dos contratos lidos por este sítio.`,
         },
       ]
     : []),
@@ -145,6 +153,9 @@ const description =
   )}
 
   {stats.length > 0 && <StatPanel scope="organisation" stamp={stamp} items={stats} />}
+  {stats.length > 0 && !amounts && (
+    <Note scope="person" text={`Contratos com ${AMOUNT_NOT_SHOWN}: este sítio não mostra montantes junto de pessoas, incluindo heranças indivisas.`} />
+  )}
 
   <h2>Contratos e declarações</h2>
   <div class="ds-limitada">
@@ -158,7 +169,7 @@ const description =
           caption="Contratos como fornecedora"
           empty="Sem contratos."
           stamp={stamp}
-          {...contractTable(activity.supplierTop, "Adjudicante", pages)}
+          {...contractTable(activity.supplierTop, "Adjudicante", pages, amounts)}
         />
         <Note scope="organisation" text={contractScope(activity.supplierTop.length, activity.supplierNotShown)} />
       </section>
@@ -206,7 +217,7 @@ const description =
           caption="Adjudicantes que contrataram a entidade"
           empty="Sem adjudicantes."
           stamp={stamp}
-          {...buyerTable(activity, pages)}
+          {...buyerTable(activity, pages, amounts)}
         />
         <Note scope="organisation" text={buyerScope()} />
       </section>
@@ -215,7 +226,7 @@ const description =
     {perYear.length > 0 && (
       <section role="tabpanel" id="por-ano" aria-labelledby="tab-por-ano">
         <h3 class="tabs-title">Por ano</h3>
-        <DataTable id="tabela-anos" scope="organisation" caption="Contratos por ano e papel" empty="Sem contratos." stamp={stamp} {...yearTable(activity)} />
+        <DataTable id="tabela-anos" scope="organisation" caption="Contratos por ano e papel" empty="Sem contratos." stamp={stamp} {...yearTable(activity, amounts)} />
         <Note
           scope="organisation"
           text={[
@@ -251,7 +262,7 @@ const description =
             stamp={stamp}
             items={[
               { label: "Contratos com modificações", value: formatCount(amendedContractCount), note: "registadas no Portal BASE" },
-              { label: "Variação do preço", value: formatCompactEUR(amendmentDeltaEUR), note: `${formatExactEUR(amendmentDeltaEUR)}, soma das diferenças para o preço contratual` },
+              ...(amounts ? [{ label: "Variação do preço", value: formatCompactEUR(amendmentDeltaEUR), note: `${formatExactEUR(amendmentDeltaEUR)}, soma das diferenças para o preço contratual` }] : []),
             ]}
           />
         )}
@@ -267,7 +278,7 @@ const description =
           caption="Contratos como adjudicante"
           empty="Sem contratos."
           stamp={stamp}
-          {...contractTable(activity.buyerTop, "Fornecedora", pages)}
+          {...contractTable(activity.buyerTop, "Fornecedora", pages, amounts)}
         />
         <Note scope="organisation" text={contractScope(activity.buyerTop.length, activity.buyerNotShown)} />
       </section>
@@ -282,11 +293,11 @@ const description =
           caption="Contratos a que concorreu, adjudicados a outra entidade"
           empty="Sem contratos."
           stamp={stamp}
-          {...contractTable(activity.competitorTop, "Adjudicante", pages)}
+          {...contractTable(activity.competitorTop, "Adjudicante", pages, amounts)}
         />
         <Note
           scope="organisation"
-          text={listScope(activity.competitorTop.length, competed, ["contrato", "contratos", "de maior valor"], { one: "não está listado", many: "não estão listados" })}
+          text={listScope(activity.competitorTop.length, competed, ["contrato", "contratos", chosen("de maior valor")], { one: "não está listado", many: "não estão listados" })}
         />
       </section>
     )}

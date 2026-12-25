@@ -33,10 +33,14 @@ const JUDGING = /\b(risco|suspeit\w*|alerta|irregular\b|anómal\w*|concentraç\w
 
 const same = (a, b) => JSON.stringify(a) === JSON.stringify(b);
 
+const isPersonal = (nif) => /^(?:[1-4]|7[045]|8)/.test(nif);
+
 export default async function entidade(kit) {
   const { ROOT, CAPTURES, DIST, SIZES, THEMES, STATS, INDEX, MEASURES, ACCENT, AXIS, DATES, EXAMPLES, LAST_YEAR, origin, check, session, cents, parseCsv, download,
     contrastReport, targetReport, overflowReport, markColours } = kit;
   const fileOf = (nif) => JSON.parse(readFileSync(join(ROOT, `datasets/rollups/empresas/${nif}.json`), "utf8"));
+  /** As they are listed: by value, and at zero, by number, for whoever has a personal number. */
+  const LISTED = INDEX.e.map(([nif, name, value, ...rest]) => [nif, name, isPersonal(nif) ? 0 : value, ...rest]).toSorted((a, b) => b[2] - a[2] || (a[0] < b[0] ? -1 : 1));
   const buyerPages = new Set(INDEX.b.map(([nif]) => nif));
   const wholeOf = ({ activity }, key) => cents(activity.perYear.reduce((n, y) => n + y.supplier[key], 0));
   const pct = (part) => (part === null ? "—" : part > 0 && part < 0.0005 ? "<\u00a00,1%" : part.toLocaleString("pt-PT", { style: "percent", maximumFractionDigits: 1 }));
@@ -289,12 +293,12 @@ export default async function entidade(kit) {
 
   /** A sole trader's number is only in the page's own address. */
   function checkSoleTraders() {
-    const own = INDEX.e.map(([nif]) => nif).filter((nif) => /^[1-4]/.test(nif));
+    const own = INDEX.e.map(([nif]) => nif).filter(isPersonal);
     const leaks = own.filter((nif) => {
       const html = readFileSync(join(DIST, "empresas", nif, "index.html"), "utf8").replaceAll(`/empresas/${nif}/`, "");
-      return html.includes(nif) || /data-copiar|type=entidades/.test(html);
+      return html.includes(nif) || /data-copiar=|type=entidades/.test(html);
     });
-    check(`entidades com número pessoal: ${own.length} páginas sem o número`, own.length > 200 && leaks.length === 0, leaks.slice(0, 5));
+    check(`entidades com número pessoal: ${own.length} páginas sem o número`, own.length > 200 && leaks.length === 0, leaks.length);
   }
 
   const tipOf = (page) => page.evaluate(() => {
@@ -417,17 +421,17 @@ export default async function entidade(kit) {
   async function checkLists100(size, theme) {
     const s = await session(size, theme);
     const { page } = s;
-    const place = INDEX.e.findIndex(([nif]) => nif === "511025971");
+    const place = LISTED.findIndex(([nif]) => nif === "511025971");
     const last = Math.ceil(INDEX.e.length / 100);
     for (const n of [1, 2, Math.floor(place / 100) + 1, last]) {
       const at = `${s.label} lista de entidades, página ${n}`;
       const response = await s.open(n === 1 ? "/empresas/" : `/empresas/pagina/${n}/`);
-      const wanted = INDEX.e.slice((n - 1) * 100, n * 100);
+      const wanted = LISTED.slice((n - 1) * 100, n * 100);
       const rows = await page.locator("#entidades tbody tr").evaluateAll((all) => all.map((row) => {
         const cell = (key) => row.querySelector(`[data-coluna=${key}]`);
         const svg = cell("por_ano").querySelector("svg");
         return {
-          href: cell("entidade").querySelector("a").pathname, nif: cell("nif").dataset.valor, contracts: Number(cell("contratos").dataset.valor), value: cell("valor_eur").dataset.valor,
+          href: cell("entidade").querySelector("a").pathname, nif: cell("nif").dataset.valor, contracts: Number(cell("contratos").dataset.valor), value: cell("valor_eur").dataset.valor, amount: cell("valor_eur").innerText.trim(),
           label: svg?.getAttribute("aria-label") ?? null, seen: !!svg && svg.getBoundingClientRect().width > 80 && svg.checkVisibility(),
           years: [...cell("por_ano").querySelectorAll("[data-ano-contado]")].map((b) => Number(b.dataset.anoContado)),
           caption: !!cell("por_ano").querySelector(".g-mini-anos")?.checkVisibility(),
@@ -439,12 +443,13 @@ export default async function entidade(kit) {
         const entity = fileOf(nif);
         const total = wholeOf(entity, "count");
         const years = entity.activity.perYear.filter((y) => y.supplier.count > 0).map((y) => y.year);
-        const shown = /^[5-9]/.test(nif) ? nif : "";
+        const shown = isPersonal(nif) || !/^[5-9]/.test(nif) ? "" : nif;
         if (r.nif !== shown || r.contracts !== total || !same(r.years, years)) return true;
         if (total === 0) return r.label !== null || r.value !== "";
-        return !r.seen || !r.label.startsWith(`${AXIS.join("–")}: ${contracts(total)}, máximo de `) || Number(r.value) !== wholeOf(entity, "valueEUR") || r.caption !== (size === "phone");
+        return !r.seen || !r.label.startsWith(`${AXIS.join("–")}: ${contracts(total)}, máximo de `) ||
+          (isPersonal(nif) ? r.value !== "" || r.amount !== "valor não mostrado" : r.value === "" || Number(r.value) !== wholeOf(entity, "valueEUR")) || r.caption !== (size === "phone");
       });
-      check(`${at}: contratos por ano = ficheiros, também a zero euros`, wrong.length === 0, wrong.slice(0, 2));
+      check(`${at}: contratos por ano = ficheiros, também a zero euros`, wrong.length === 0, wrong.map((r) => rows.indexOf(r)));
       if (wanted.some(([nif]) => nif === "511025971")) check(`${at}: 511025971, um contrato a zero euros, tem a sua barra`, rows.find((r) => r.nif === "511025971").years.length === 1);
       const links = await page.locator("nav[aria-label='Paginação'] a").evaluateAll((all) => all.map((a) => a.pathname));
       const address = (to) => (to === 1 ? "/empresas/" : `/empresas/pagina/${to}/`);

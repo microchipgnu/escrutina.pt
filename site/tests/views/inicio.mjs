@@ -123,7 +123,7 @@ export default async function inicio(kit) {
     check(`${at}: euros só nos contratos e no total`, euros.out.length === 0 && euros.named === 0, euros);
     check(`${at}: sem listas de pessoas por valor`, !/Maiores exposições|Movimentos|Todos os pares|\btier\b/i.test(await page.locator("main").innerText()));
     check(`${at}: sem os valores mensais nos dados da página`, !(await page.content()).includes(String(max[2])));
-    check(`${at}: sem ligações à pesquisa que ainda não existe`, (await page.locator('a[href^="/pesquisa"]').count()) === 0);
+    check(`${at}: botão da pesquisa com o nome escrito`, (await page.locator("main .pesquisa-botao").innerText()) === "Pesquisar");
 
     const published = readdirSync(join(ROOT, "findings")).filter((f) => f.endsWith(".json")).map((f) => JSON.parse(readFileSync(join(ROOT, "findings", f), "utf8")))
       .filter((f) => f.status === "published").map((f) => `/findings/${f.findingId}/`).sort();

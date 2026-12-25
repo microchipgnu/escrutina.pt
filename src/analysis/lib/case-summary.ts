@@ -96,7 +96,7 @@ export interface CaseSummary {
 }
 
 const entityNameOf = ({ company }: CaseSource): string =>
-  company.entidade?.canonicalName ?? company.declaredNames?.[0] ?? `NIF ${company.nif}`;
+  company.entidade?.canonicalName ?? company.declaredNames?.[0] ?? "Entidade sem nome publicado";
 
 /** The cited offices. The file does not say which declaration gave each one, so none outranks another. */
 export const citedOffices = ({ politico: { officeHistory = [] } }: CaseSource): OfficeOut[] =>

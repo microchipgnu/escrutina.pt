@@ -13,9 +13,11 @@ const LABELS = {
 
 interface Props {
   type: keyof typeof LABELS;
+  /** Instead of the name of one record, that of a group of them. */
+  label?: string;
 }
 
-const { type } = Astro.props;
+const { type, label = LABELS[Astro.props.type] } = Astro.props;
 ---
 
-<span class="ds-tipo"><Icon name={type} /><span>{LABELS[type]}</span></span>
+<span class="ds-tipo"><Icon name={type} /><span>{label}</span></span>

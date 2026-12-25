@@ -3,7 +3,10 @@
  * data loading stays in data.ts.
  */
 
+import { AMOUNT_NOT_SHOWN } from "../../../src/analysis/lib/nif";
 import { isReversed, REVERSED_NOTE } from "../../../src/analysis/lib/overlap";
+import type { YearCounts } from "../../../src/analysis/lib/person-guard";
+import { contracts } from "../../../src/analysis/lib/words.ts";
 
 export type BadgeVariant = "ok" | "warn" | "danger" | "info" | "purple" | "neutral";
 
@@ -76,6 +79,38 @@ export function formatExactEUR(n: number): string {
     currency: "EUR",
     minimumFractionDigits: Number.isInteger(n) ? 0 : 2,
   }).format(n);
+}
+
+/** Text of a table cell. */
+export function formatCell(type: string, value: string | number | null | undefined): string {
+  if (value == null) return "—";
+  if (value === AMOUNT_NOT_SHOWN) return value;
+  if (type === "count") return formatCount(value as number);
+  if (type === "eur") return formatExactEUR(value as number);
+  if (type === "share") return formatShare(value as number);
+  if (type === "date") return formatDataDate(value as string);
+  return String(value);
+}
+
+/** What sorting reads: an amount that is not shown goes last, with those that are missing. */
+export const sortValue = (value: string): string => (value === AMOUNT_NOT_SHOWN ? "" : value);
+
+export const isNumeric = (type: string): boolean => ["count", "eur", "share"].includes(type);
+
+export const SPARK_HEIGHT = 22;
+
+/** Contracts per year without axis: the bars, in percent of the width, and the series in words. */
+export function sparkline({ from, to, counts }: YearCounts) {
+  const max = Math.max(...counts);
+  const total = counts.reduce((sum, n) => sum + n, 0);
+  const step = 100 / counts.length;
+  return {
+    label:
+      `${from}–${to}: ${contracts(total)}` + (max > 0 ? `, máximo de ${formatCount(max)} em ${from + counts.indexOf(max)}` : ""),
+    bars: counts.flatMap((n, i) => (n > 0
+      ? [{ year: from + i, x: `${(i + 0.12) * step}%`, y: (1 - n / max) * (SPARK_HEIGHT - 2), width: `${0.76 * step}%`, height: (n / max) * (SPARK_HEIGHT - 2) }]
+      : [])),
+  };
 }
 
 export const DISCLAIMER =

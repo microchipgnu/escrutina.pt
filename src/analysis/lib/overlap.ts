@@ -4,8 +4,9 @@
  * marks in the same order. Counts and dates only.
  */
 import type { ChartProps, ChartView } from "./explorer.ts";
+import { publicNif } from "./nif.ts";
 import { field, linkLabel, type LaneLabel, type LinkLabel, type ProtectedRow, type YearCounts } from "./person-guard.ts";
-import { byContracts, isPersonalNif, type DeclaredLinkOut, type HolderCompany, type HolderRollup, type OfficeOut } from "./publication.ts";
+import { byContracts, type DeclaredLinkOut, type HolderCompany, type HolderRollup, type OfficeOut } from "./publication.ts";
 
 /* ──────────── Dates ──────────── */
 
@@ -190,6 +191,8 @@ export interface OverlapMark {
 }
 
 export interface OverlapEntity {
+  /** Names the entity in keys and ids, which reach the page: its number, or its place when that is personal. */
+  id: string;
   nif: string;
   name: string;
   href: string;
@@ -224,9 +227,9 @@ function uniqueKeys(marks: readonly OverlapMark[]): OverlapMark[] {
   });
 }
 
-function marksOf(company: HolderCompany, spans: readonly OfficeSpan[], axis: readonly [number, number], until: string): OverlapMark[] {
+function marksOf(id: string, company: HolderCompany, spans: readonly OfficeSpan[], axis: readonly [number, number], until: string): OverlapMark[] {
   const offices = spans.map((s): OverlapMark => ({
-    key: JSON.stringify([company.nif, "cargo", s.role, s.body, s.start, s.end]),
+    key: JSON.stringify([id, "cargo", s.role, s.body, s.start, s.end]),
     lane: "cargo",
     detail: `${s.role} · ${s.body}${dateNote(s)}`,
     start: s.start,
@@ -236,7 +239,7 @@ function marksOf(company: HolderCompany, spans: readonly OfficeSpan[], axis: rea
   const links = company.links.map((l): OverlapMark => {
     const dates = { start: declaredDay(l.declaredStartDate), end: declaredDay(l.declaredEndDate) };
     return {
-      key: JSON.stringify([company.nif, "ligacao", l.declarationId, linkText(l), dates.start, dates.end]),
+      key: JSON.stringify([id, "ligacao", l.declarationId, linkText(l), dates.start, dates.end]),
       lane: "ligacao",
       detail: `${linkText(l)}${dateNote(dates)}`,
       ...dates,
@@ -249,7 +252,7 @@ function marksOf(company: HolderCompany, spans: readonly OfficeSpan[], axis: rea
   const years = (company.exposure?.byYear ?? []).map(([year, count]): OverlapMark => {
     const partial = until < `${year}-12-31`;
     return {
-      key: JSON.stringify([company.nif, "contratos", year]),
+      key: JSON.stringify([id, "contratos", year]),
       lane: "contratos",
       detail: partial ? "ano incompleto" : null,
       start: null,
@@ -266,8 +269,6 @@ function marksOf(company: HolderCompany, spans: readonly OfficeSpan[], axis: rea
 export const OVERLAP_COLUMNS = (["entity", "nif", "lane", "detail", "declarationId", "startDate", "endDate", "year", "contracts"] as const).map(field);
 
 const entityHref = (nif: string) => `/empresas/${nif}/`;
-/** An entity's number, or null for a sole trader's own and for one that is not Portuguese. */
-const entityNif = (nif: string) => (/^[5-9]\d{8}$/.test(nif) && !isPersonalNif(nif) ? nif : null);
 
 /** One row per mark, in the order drawn. */
 export function overlapRows(entities: readonly OverlapEntity[], eptUrl: string): (ProtectedRow & { key: string })[] {
@@ -276,7 +277,7 @@ export function overlapRows(entities: readonly OverlapEntity[], eptUrl: string):
       key: m.key,
       cells: {
         entity: e.name,
-        nif: entityNif(e.nif),
+        nif: publicNif(e.nif),
         lane: LANE[m.lane],
         detail: m.detail,
         declarationId: m.declarationId === undefined ? null : String(m.declarationId),
@@ -298,14 +299,18 @@ export function overlapEntities(holder: Holder, axis: readonly [number, number],
   return holder.companies
     .filter((c) => c.exposure)
     .sort(byContracts)
-    .map((c) => ({
-      nif: c.nif,
-      name: c.displayName,
-      href: entityHref(c.nif),
-      link: linkLabel(c.tier),
-      contracts: c.exposure!.contractCount,
-      marks: marksOf(c, spans, axis, until),
-    }));
+    .map((c, i) => {
+      const id = publicNif(c.nif) ?? `sem-nif-${i + 1}`;
+      return {
+        id,
+        nif: c.nif,
+        name: c.displayName,
+        href: entityHref(c.nif),
+        link: linkLabel(c.tier),
+        contracts: c.exposure!.contractCount,
+        marks: marksOf(id, c, spans, axis, until),
+      };
+    });
 }
 
 /** Breaks a label between words, so that it can be read whole at any width. */
@@ -386,7 +391,7 @@ export function holderTables(holder: Holder, axis: readonly [number, number]) {
         };
       })),
     entities: companies.map((c): ProtectedRow => ({
-      cells: { ...own(c), nif: entityNif(c.nif), yearly: c.exposure && yearCounts(c.exposure.byYear, axis) },
+      cells: { ...own(c), nif: publicNif(c.nif), yearly: c.exposure && yearCounts(c.exposure.byYear, axis) },
       hrefs: hrefs(c),
     })),
     contracts: companies.flatMap((c) =>

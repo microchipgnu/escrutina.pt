@@ -4,7 +4,9 @@
  * the index says of money is about organisations, and is not kept here.
  */
 import { baseContractUrl, baseEntitySearchUrl } from "./base-links.ts";
-import { isPersonalNif } from "./publication.ts";
+import { publicNif } from "./nif.ts";
+import { rowProblem } from "./person-guard.ts";
+import type { SearchIndex } from "./publication.ts";
 
 export interface Suggestion {
   key: string;
@@ -61,19 +63,29 @@ const TUPLES = {
   a: [isId, isId],
 } satisfies Record<string, Check[]>;
 
-type HolderTuple = [id: number, name: string, office: string | null];
-type OrganisationTuple = [nif: string, name: string];
+export const allDifferent = (values: readonly unknown[]): boolean => new Set(values).size === values.length;
+
+/** The texts of a holder by the rule of the tables that show them, so that no suggestion shows what they refuse. */
+const isShowable = ([id, name, office]: SearchIndex["p"][number]): boolean =>
+  rowProblem(["holder", "holderId", "office"], { cells: { holder: name, holderId: String(id), office: office?.trim() || null } }) === null;
 
 function assertTuples(index: Record<string, unknown>): void {
   for (const [key, checks] of Object.entries(TUPLES)) {
     const rows = index[key];
-    const valid = Array.isArray(rows) &&
-      rows.every((row) => Array.isArray(row) && checks.every((check, i) => check(row[i])));
+    // Only the repeated numbers may be none.
+    const valid = Array.isArray(rows) && (rows.length > 0 || key === "a") &&
+      rows.every((row) => Array.isArray(row) && checks.every((check, i) => check(row[i]))) &&
+      allDifferent(rows.map(([id]) => id));
     if (!valid) throw new Error("índice inválido");
   }
+  // A number that repeats a person leads to one who is there, and has no row of its own.
+  const { p, a } = index as unknown as SearchIndex;
+  if (!p.every(isShowable)) throw new Error("índice inválido");
+  const holders = new Set(p.map(([id]) => id));
+  if (!a.every(([other, kept]) => holders.has(kept) && !holders.has(other))) throw new Error("índice inválido");
 }
 
-function holderEntry([id, name, office]: HolderTuple): Entry {
+function holderEntry([id, name, office]: SearchIndex["p"][number]): Entry {
   return {
     key: `p${id}`,
     id: String(id),
@@ -86,9 +98,9 @@ function holderEntry([id, name, office]: HolderTuple): Entry {
   };
 }
 
-function organisationEntry(kind: "entidade" | "adjudicante", [nif, name]: OrganisationTuple): Entry {
-  // A sole trader's number is personal and is not shown.
-  const isPersonal = isPersonalNif(nif);
+function organisationEntry(kind: "entidade" | "adjudicante", [nif, name]: SearchIndex["e"][number] | SearchIndex["b"][number]): Entry {
+  // A personal number is neither shown nor searched.
+  const shown = publicNif(nif);
   const type = kind === "entidade" ? "Entidade" : "Adjudicante";
   return {
     key: `${kind[0]}${nif}`,
@@ -96,17 +108,20 @@ function organisationEntry(kind: "entidade" | "adjudicante", [nif, name]: Organi
     kind,
     name,
     folded: fold(name),
-    nif: isPersonal ? null : nif,
-    detail: isPersonal ? type : `${type} · NIF ${nif}`,
+    nif: shown,
+    detail: shown ? `${type} · NIF ${shown}` : type,
     href: `/${kind === "entidade" ? "empresas" : "adjudicantes"}/${nif}/`,
   };
 }
+
+/** The file is whole, but from another day than the page. */
+export class OtherDayError extends Error {}
 
 /**
  * Throws on anything but a complete v2 index generated on the day of the page's
  * own data (YYYY-MM-DD); the caller offers a retry.
  */
-export function parseSearchIndex(raw: unknown, snapshotDate: string): SuggestionIndex {
+export function checkSearchIndex(raw: unknown, snapshotDate: string): SearchIndex {
   const index = raw as Record<string, unknown> | null;
   if (typeof index !== "object" || index === null || index.v !== 2) {
     throw new Error("índice inválido");
@@ -115,17 +130,23 @@ export function parseSearchIndex(raw: unknown, snapshotDate: string): Suggestion
   if (typeof generatedAt !== "string" || Number.isNaN(Date.parse(generatedAt))) {
     throw new Error("índice inválido");
   }
-  if (generatedAt.slice(0, 10) !== snapshotDate) throw new Error("índice de outra data");
+  if (generatedAt.slice(0, 10) !== snapshotDate) throw new OtherDayError("índice de outra data");
   assertTuples(index);
+  return index as unknown as SearchIndex;
+}
+
+export function suggestionIndex({ generatedAt, p, e, b }: SearchIndex): SuggestionIndex {
   return {
     generatedAt,
     entries: [
-      ...(index.p as HolderTuple[]).map(holderEntry),
-      ...(index.e as OrganisationTuple[]).map((t) => organisationEntry("entidade", t)),
-      ...(index.b as OrganisationTuple[]).map((t) => organisationEntry("adjudicante", t)),
+      ...p.map(holderEntry),
+      ...e.map((t) => organisationEntry("entidade", t)),
+      ...b.map((t) => organisationEntry("adjudicante", t)),
     ],
   };
 }
+
+export const parseSearchIndex = (raw: unknown, snapshotDate: string): SuggestionIndex => suggestionIndex(checkSearchIndex(raw, snapshotDate));
 
 function externalSuggestions(digits: string): Suggestion[] {
   const contract: Suggestion = {
@@ -135,7 +156,7 @@ function externalSuggestions(digits: string): Suggestion[] {
     detail: `Contrato n.º ${digits}`,
     href: baseContractUrl(digits),
   };
-  if (digits.length !== 9) return [contract];
+  if (!publicNif(digits)) return [contract];
   return [
     {
       key: `n${digits}`,

@@ -7,6 +7,7 @@
 import { readdirSync, readFileSync, existsSync } from "node:fs";
 import { join, resolve } from "node:path";
 import { caseSummary, type CaseSource, type CaseSummary } from "../../../src/analysis/lib/case-summary";
+import { buildContracts, buildExplorer, listedEntities, type ContractsFile, type EntityFile, type ExplorerIndex } from "../../../src/analysis/lib/search-files";
 import type { SourceKey, Stamp } from "../../../src/analysis/lib/person-guard";
 import type { BuyerRollup, HolderRollup, SearchIndex, SiteStats } from "../../../src/analysis/lib/publication";
 
@@ -97,6 +98,16 @@ export function getSearchIndex(): SearchIndex {
   return (_searchIndex = index);
 }
 
+/** Entities in the order of their pages. */
+export function listEntities(): SearchIndex["e"] {
+  return listedEntities(getSearchIndex().e);
+}
+
+/** Buyers in the order of their pages: by value, then by name. */
+export function listBuyers(): SearchIndex["b"] {
+  return [...getSearchIndex().b].sort((a, b) => (b[2] || 0) - (a[2] || 0) || a[1].localeCompare(b[1], "pt"));
+}
+
 let _siteStats: SiteStats | undefined;
 
 export function getSiteStats(): SiteStats {
@@ -128,6 +139,33 @@ export function getAdjudicanteRollup(nif: string): BuyerRollup | null {
   const path = join(ROLLUPS_DIR, "adjudicantes", `${nif}.json`);
   if (!existsSync(path)) return null;
   return JSON.parse(readFileSync(path, "utf8"));
+}
+
+let _searchFiles: { index: ExplorerIndex; contracts: ContractsFile } | undefined;
+
+/** The two files of the search page. Reads every entity and holder once; keeps only the result. */
+export function getSearchFiles(): { index: ExplorerIndex; contracts: ContractsFile } {
+  if (_searchFiles) return _searchFiles;
+  const index = getSearchIndex();
+  const cases = listFindings();
+  const entities = index.e.map(([nif]): EntityFile => {
+    const { declaredNames, activity } = fileOf(getEmpresaRollup(nif), "entidade");
+    return { nif, declaredNames, activity: { perYear: activity.perYear, supplierTop: activity.supplierTop } };
+  });
+  const holders = index.p.map(([id]) => {
+    const { holderId, mostRecentDeclarationId, companies } = fileOf(getPoliticoRollup(id), "titular");
+    return { holderId, mostRecentDeclarationId, companies };
+  });
+  const cited = cases.map((summary) => ({ summary, contracts: getFinding(summary.findingId)!.contracts.supplier }));
+  return (_searchFiles = {
+    index: buildExplorer(index, entities, holders, cases),
+    contracts: buildContracts(index, entities, getSiteStats().feeds.recentTrackedContracts, cited),
+  });
+}
+
+function fileOf<T>(rollup: T | null, kind: string): T {
+  if (!rollup) throw new Error(`pesquisa: falta a ficha de um registo do índice (${kind})`);
+  return rollup;
 }
 
 let _adjudicanteSet: Set<string> | null = null;

@@ -13,9 +13,6 @@ import type { Tier } from "./tiers.ts";
 const collator = new Intl.Collator("pt", { numeric: true });
 const byText = (a: string, b: string) => collator.compare(a, b) || (a < b ? -1 : a > b ? 1 : 0);
 
-/** Numbers starting with 1 to 4 belong to natural persons. */
-export const isPersonalNif = (nif: string): boolean => /^[1-4]/.test(nif);
-
 const FIGURE = String.raw`\d(?:[\d.,\s]*\d)?`;
 const AMOUNT = new RegExp(String.raw`(?:€|\beuros?\b)\s*:?\s*${FIGURE}|${FIGURE}\s*(?:€|\beuros?\b)`, "giu");
 

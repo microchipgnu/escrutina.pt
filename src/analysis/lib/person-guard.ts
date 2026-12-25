@@ -7,6 +7,7 @@
  * outside the closed vocabulary, a figure that is not a typed count. It does
  * not read prose; an amount written without a marker is for reviewers.
  */
+import { publicNif } from "./nif.ts";
 
 export const PROTECTED_SCOPES = ["person", "case", "declaration"] as const;
 export type ProtectedScope = (typeof PROTECTED_SCOPES)[number];
@@ -199,13 +200,13 @@ export function isDataDate(value: unknown): value is string {
   return !Number.isNaN(time) && new Date(time).toISOString().startsWith(full);
 }
 
-const IDENTIFIERS: Record<string, RegExp> = {
-  holderId: /^\d{1,7}$/,
-  declarationId: /^\d{1,7}$/,
-  contractId: /^\d{1,10}$/,
-  // Entities only: numbers starting with 1 to 4 belong to natural persons.
-  nif: /^[5-9]\d{8}$/,
-  buyerNif: /^[5-9]\d{8}$/,
+const IDENTIFIERS: Record<string, (value: string) => boolean> = {
+  holderId: (value) => /^\d{1,7}$/.test(value),
+  declarationId: (value) => /^\d{1,7}$/.test(value),
+  contractId: (value) => /^\d{1,10}$/.test(value),
+  // Entities only: a personal number is refused.
+  nif: (value) => publicNif(value) !== null,
+  buyerNif: (value) => publicNif(value) !== null,
 };
 
 const LINK_VALUES: readonly unknown[] = [...Object.values(LINK_LABELS), UNCLASSIFIED_LINK];
@@ -230,7 +231,7 @@ function valueProblem(key: FieldKey, value: unknown): string | null {
     case "date":
       return isDataDate(value) ? null : "data inválida";
     case "identifier":
-      return typeof value === "string" && IDENTIFIERS[key]!.test(value)
+      return typeof value === "string" && IDENTIFIERS[key]!(value)
         ? null
         : "identificador inválido";
     case "link":
@@ -305,7 +306,8 @@ export function factProblem(fact: unknown): string | null {
   return fact.kind === "count" ? periodProblem(fact.period) : "período sem contagem";
 }
 
-function rowProblem(keys: readonly FieldKey[], row: unknown): string | null {
+/** Why a row of a protected table is refused, or null: also asked of the search files when they are read. */
+export function rowProblem(keys: readonly FieldKey[], row: unknown): string | null {
   if (!isRecord(row) || !isRecord(row.cells)) return "linha inválida";
   const hrefs = row.hrefs ?? {};
   if (!isRecord(hrefs)) return "linha inválida";
@@ -406,7 +408,11 @@ export type DataTableProps = {
   stamp: Stamp;
 } & (
   | { scope: ProtectedScope; columns: readonly ProtectedField[]; rows: readonly ProtectedRow[] }
-  | { scope: "organisation"; columns: readonly OpenColumn[]; rows: readonly OpenRow[] }
+  | {
+      scope: "organisation"; columns: readonly OpenColumn[]; rows: readonly OpenRow[];
+      /** By column: said instead of a dash where a cell has nothing. It sorts as nothing. */
+      absent?: Readonly<Record<string, string>>;
+    }
 );
 
 export interface NoteProps {

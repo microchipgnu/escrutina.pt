@@ -12,6 +12,7 @@ import TypeBadge from "../../components/ds/TypeBadge.astro";
 import { baseContractUrl } from "../../../../src/analysis/lib/base-links";
 import { caseOverlap, caseTables, citedNoun, citedText, counted } from "../../../../src/analysis/lib/case";
 import { caseSummary, caseText, citedOffices, omissionNotice, OMITTED } from "../../../../src/analysis/lib/case-summary";
+import { publicNif } from "../../../../src/analysis/lib/nif";
 import { latestOffice, overlapRows } from "../../../../src/analysis/lib/overlap";
 import { field, type ProtectedFact } from "../../../../src/analysis/lib/person-guard";
 import { adjudicantesWithPages, canonicalHolderId, dataStamp, getFinding, getSiteStats, listFindings } from "../../lib/data";
@@ -48,6 +49,7 @@ const declared = overlapRows([{ ...entity, marks: entity.marks.filter((m) => m.l
     hrefs: { declarationId: hrefs?.declarationId },
   }));
 const office = latestOffice(citedOffices(source));
+const shownNif = publicNif(f.entityNif);
 
 const pages = adjudicantesWithPages();
 const tables = caseTables(source, (nif) => pages.has(nif));
@@ -102,7 +104,7 @@ const description = `${said} na extração de ${extracted}: ${f.holderName} e ${
       <p>
         <TypeBadge type="entidade" />
         <a class="ligacao" href={entity.href}>{f.entityName}</a>
-        <IdPill value={f.entityNif} label={`NIF ${f.entityNif}`} />
+        {shownNif && <IdPill value={shownNif} label={`NIF ${shownNif}`} />}
       </p>
       <SourceStamp sources={f.parties.length > 0 ? ["EpT", "Parlamento"] : ["EpT"]} date={f.extractedDate} />
     </div>

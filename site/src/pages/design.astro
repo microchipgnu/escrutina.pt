@@ -19,6 +19,7 @@ import MonthBars from "../components/ds/MonthBars.astro";
 import MoreRows from "../components/ds/MoreRows.astro";
 import Note from "../components/ds/Note.astro";
 import OverlapChart from "../components/ds/OverlapChart.astro";
+import Pager from "../components/ds/Pager.astro";
 import PairTable from "../components/ds/PairTable.astro";
 import ProcedureMix from "../components/ds/ProcedureMix.astro";
 import ReadingGuide from "../components/ds/ReadingGuide.astro";
@@ -44,6 +45,7 @@ import {
 } from "../../../src/analysis/lib/entity";
 import { SHARE_ITEMS, type Measure } from "../../../src/analysis/lib/explorer";
 import { identifierLines, monthRows, RECENT_COLUMNS, recentRows, searchExamples, shareGroups } from "../../../src/analysis/lib/home";
+import { amountOf } from "../../../src/analysis/lib/nif";
 import { overlapEntities, yearCounts as countsByYear } from "../../../src/analysis/lib/overlap";
 import {
   field,
@@ -93,7 +95,7 @@ const contracts = site.feeds.recentTrackedContracts.slice(0, 6).map((c) => ({
     date: c.date,
     buyer: c.buyerName ?? null,
     supplier: c.companyName,
-    value: c.valueEUR ?? null,
+    value: amountOf(c.companyNif, c.valueEUR ?? null),
   },
   hrefs: { id: baseContractUrl(c.contractId), supplier: `/empresas/${c.companyNif}/` },
 }));
@@ -298,7 +300,7 @@ const PALETTE = [
     <h2>Separadores, filtros e tabelas</h2>
     <p class="texto">
       Cada coluna ordena a tabela, e o separador aberto fica no endereço. Num ecrã estreito, cada linha
-      passa a cartão.
+      passa a cartão. Uma lista longa divide-se em páginas, cada uma com o seu endereço.
     </p>
     <div class="amostras" data-larga>
       {THEMES.map(([theme, suffix, name]) => (
@@ -355,6 +357,7 @@ const PALETTE = [
               />
             </section>
           </Tabs>
+          <Pager page={2} lastPage={83} address={(page) => (page === 1 ? "/politicos/" : `/politicos/pagina/${page}/`)} />
         </div>
       ))}
     </div>

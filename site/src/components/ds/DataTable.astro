@@ -11,7 +11,7 @@ import {
   type SafeText,
   type YearCounts,
 } from "../../../../src/analysis/lib/person-guard";
-import { formatCount, formatDataDate, formatExactEUR, formatShare } from "../../lib/ui";
+import { formatCell, formatCount, isNumeric, sortValue } from "../../lib/ui";
 import LinkKindTag from "./LinkKindTag.astro";
 import SourceStamp from "./SourceStamp.astro";
 import Sparkline from "./Sparkline.astro";
@@ -21,6 +21,7 @@ type Value = string | number | SafeText | YearCounts | null | undefined;
 
 assertDataTable(Astro.props);
 const { id, caption, empty, stamp } = Astro.props;
+const absent = (Astro.props.scope === "organisation" && Astro.props.absent) || {};
 
 const isSeries = (value: Value): value is YearCounts => typeof value === "object" && value !== null && "counts" in value;
 /** What sorting reads; a series is ordered by its total. */
@@ -30,25 +31,19 @@ const plain = (value: Value): string => {
   return typeof value === "object" ? value.map(plain).join(" ") : String(value);
 };
 
-function format(type: string, value: Value): string {
-  if (value == null) return "—";
-  if (type === "count") return formatCount(value as number);
-  if (type === "eur") return formatExactEUR(value as number);
-  if (type === "share") return formatShare(value as number);
-  if (type === "date") return formatDataDate(value as string);
-  return plain(value);
-}
+const format = (type: string, value: Value): string =>
+  formatCell(type, value == null || typeof value === "number" ? value : plain(value));
 
 const columns = Astro.props.columns.map((c) => {
   const type = "kind" in c ? c.kind : c.type;
-  return { key: c.key, label: c.label, type, numeric: ["count", "eur", "share"].includes(type) };
+  return { key: c.key, label: c.label, type, numeric: isNumeric(type) };
 });
 const rows = Astro.props.rows.map((row) => {
   const cells = row.cells as Record<string, Value>;
   const hrefs = (row.hrefs ?? {}) as Record<string, string | undefined>;
   return columns.map((column) => {
     const value = cells[column.key];
-    return { column, value, href: hrefs[column.key], text: format(column.type, value) };
+    return { column, value, href: hrefs[column.key], text: (value == null && absent[column.key]) || format(column.type, value) };
   });
 });
 ---
@@ -90,7 +85,7 @@ const rows = Astro.props.rows.map((row) => {
                   role="cell"
                   data-coluna={column.key}
                   data-rotulo={column.label}
-                  data-valor={plain(value)}
+                  data-valor={sortValue(plain(value))}
                   data-num={column.numeric ? "" : undefined}
                   data-mono={column.type === "identifier" ? "" : undefined}
                 >

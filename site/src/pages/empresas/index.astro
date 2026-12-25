@@ -1,11 +1,11 @@
 ---
 import Base from "../../layouts/Base.astro";
 import EmpresasTable from "../../components/EmpresasTable.astro";
-import { getSearchIndex } from "../../lib/data";
+import { listEntities } from "../../lib/data";
 import { formatCount } from "../../lib/ui";
 
 const PAGE_SIZE = 100;
-const all = getSearchIndex().e;
+const all = listEntities();
 ---
 
 <Base
