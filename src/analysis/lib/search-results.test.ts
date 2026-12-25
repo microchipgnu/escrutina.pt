@@ -50,6 +50,16 @@ describe("search results: address", () => {
     expect(readQuery(new URLSearchParams("tipo=p&page=99999999999999999999")).page).toBe(1);
   });
 
+  test("a long query is cut by whole characters, and every query has an address", () => {
+    const usual = readQuery(new URLSearchParams());
+    const typed = (q: string) => new URL(addressOf({ ...usual, q }), "http://x").searchParams.get("q");
+    expect(typed("a".repeat(250))).toBe("a".repeat(200));
+    expect(typed(`${"a".repeat(199)}\u{1F600}b`)).toBe(`${"a".repeat(199)}\u{1F600}`);
+    expect(typed("\u{1F600}".repeat(250))).toBe("\u{1F600}".repeat(200));
+    expect(typed("porto \ud83d")).toBe("porto");
+    expect(typed("\ude00porto")).toBe("porto");
+  });
+
   test("the contracts are asked for where they are shown or counted", () => {
     const asks = (address: string) => asksForContracts(readQuery(new URLSearchParams(address)));
     expect(["", "q=a", "tipo=k", "com=1"].map(asks)).toEqual([true, true, true, true]);
@@ -107,6 +117,26 @@ describe("search results: matching", () => {
     const { outside } = ask("q=999999990");
     expect([outside.contract!.id, outside.entity!.nif]).toEqual(["999999990", "999999990"]);
     expect(ask("q=000000000").outside.contract).toBeNull();
+  });
+
+  test("a NIF that a filter hides is still in the lists, and an index that was not read says nothing of one", () => {
+    const nothing = { contract: null, entity: null };
+    for (const q of ["501000001", "NIF 501 000 001", "501000002", "600000001"]) {
+      for (const rest of ["", "&lig=C", "&lig=C&com=1", "&tipo=e&lig=C", "&tipo=e&com=1", "&tipo=b", "&tipo=k"]) expect([q, rest, ask(`q=${q}${rest}`).outside]).toEqual([q, rest, nothing]);
+    }
+    for (const unread of [EMPTY_CATALOG, withContracts(EMPTY_CATALOG, listed)]) {
+      for (const q of ["501000001", "600000001", "999999990"]) expect([q, ask(`q=${q}`, unread).outside]).toEqual([q, nothing]);
+      // What cannot be a NIF, or is said to be a contract, does not wait for the index.
+      expect(ask("q=5204", unread).outside.contract!.id).toBe("5204");
+      expect(ask("q=BASE 999999990", unread).outside).toMatchObject({ contract: { id: "999999990" }, entity: null });
+    }
+    // The control: in no list, whatever the filters.
+    for (const rest of ["", "&lig=A", "&tipo=e&com=1"]) expect(ask(`q=999999990${rest}`).outside.entity!.nif).toBe("999999990");
+  });
+
+  test("a published case is found by its ID", () => {
+    for (const q of ["caso-1", "CASO-1", "caso 1"]) expect([q, ask(`q=${q}`).hits.c.map((h) => [h.record.id, h.rank, h.why])]).toEqual([q, [["caso-1", 0, "É o identificador deste caso"]]]);
+    expect(ask("q=caso-2").hits.c).toEqual([]);
   });
 
   test("a personal number finds nothing and is not looked up", () => {
@@ -178,6 +208,11 @@ describe("search results: the published snapshot", () => {
     c: explorer.cases.map((c) => c.id), d: explorer.declarations.map((d) => `${d.id} ${d.holderId}`),
   };
   const keyOf = ({ record }: Results["hits"][Type][number]) => (record.type === "d" ? `${record.id} ${record.holderId}` : String(record.id));
+
+  test("both published cases by their ID; a listed entity that a filter hides is not outside the lists", () => {
+    for (const { id } of real.explorer.cases) expect([id, find(`q=${id}`).hits.c.map((h) => h.record.id), find(`q=${id}`).total]).toEqual([id, [id], 1]);
+    for (const address of ["q=501082522&tipo=e&lig=A", "q=500002274&com=1", "q=501442600&tipo=p"]) expect([address, find(address).total, find(address).outside]).toEqual([address, 0, { contract: null, entity: null }]);
+  });
 
   test("the pages of every type, in every order, have each row once", () => {
     for (const type of TYPES) {

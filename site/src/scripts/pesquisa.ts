@@ -108,17 +108,17 @@ function drawSummary({ query, total }: Results): void {
   const types = typesOf(query);
   const states = types.map((type) => fileOf(type).state);
   const pending = states.some((state) => state === "reading" || state === "unread");
-  const unread = types.includes("k") && query.type === null && contracts.state !== "ready";
   const where = query.type ? ` em ${TYPE_NAMES[query.type].toLowerCase()}` : "";
   const term = query.q ? quoted(query.q) : [];
   const parts: (Node | string)[] = [];
   if (!states.includes("ready")) parts.push(pending ? "A carregar os dados da pesquisa…" : "Sem dados para mostrar resultados", ...(pending ? [] : term));
   else {
     // Nothing found so far is not nothing at all.
-    if (total || !unread) parts.push(element("strong", {}, formatCount(total)), total === 1 ? " resultado" : " resultados", ...term, where);
-    else parts.push("Sem resultados nos outros tipos", ...term);
-    if (unread) parts.push(pending ? " · contratos a carregar" : " · contratos por ler");
-    if (index.state !== "ready" && query.type === null) parts.push(pending ? " · os outros tipos a carregar" : " · os outros tipos por ler");
+    if (total || states.every((state) => state === "ready")) parts.push(element("strong", {}, formatCount(total)), total === 1 ? " resultado" : " resultados", ...term, where);
+    else parts.push("Nada encontrado no que foi lido até agora", ...term);
+    const late = (source: Source<unknown>) => (isFault(source.state) ? "por ler" : "a carregar");
+    if (types.some((type) => fileOf(type) === contracts) && contracts.state !== "ready") parts.push(` · contratos ${late(contracts)}`);
+    if (types.some((type) => fileOf(type) === index) && index.state !== "ready") parts.push(` · os outros tipos ${late(index)}`);
   }
   const summary = get("[data-resumo]");
   const next = element("p", {}, ...parts);

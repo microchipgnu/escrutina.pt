@@ -57,7 +57,8 @@ export function normalQuery(asked: Query): Query {
   const { type } = asked;
   const filters = hasLinks(type);
   return {
-    q: asked.q.replace(/\s+/g, " ").trim().slice(0, 200),
+    // By whole characters: half of one, typed or cut, has no address.
+    q: [...asked.q.replace(/\p{Surrogate}/gu, "").replace(/\s+/g, " ").trim()].slice(0, 200).join(""),
     type,
     links: filters ? LINK_CODES.filter((code) => asked.links.includes(code)) : [],
     withContracts: filters && asked.withContracts,
@@ -302,6 +303,7 @@ function numberIn(record: SearchRecord, digits: string, kept: Catalog["kept"]): 
 
 function hitOf(record: SearchRecord, { blank, words, digits, types }: Terms, kept: Catalog["kept"]): { rank: number; why: string | null } | null {
   if (blank) return { rank: WITHOUT_QUERY, why: null };
+  if (record.type === "c" && words.join("-") === record.id) return { rank: EXACT, why: "É o identificador deste caso" };
   const number = digits !== null && types.includes(record.type) ? numberIn(record, digits, kept) : null;
   if (number) return number;
   const rank = wordRank(record.text, words);
@@ -346,11 +348,13 @@ export interface Results {
   outside: { contract: { id: string; href: string } | null; entity: { nif: string; href: string } | null };
 }
 
-function outsideOf({ digits, types }: Terms, hits: Results["hits"]): Results["outside"] {
+/** By every entity and buyer, filtered out or not. Until they are read nothing is said of a NIF. */
+function outsideOf({ digits, types }: Terms, { e, b }: Catalog["records"]): Results["outside"] {
   const none = { contract: null, entity: null };
   if (digits === null) return none;
   const isNif = digits.length === 9 && types.includes("e");
-  const known = isNif && [...hits.e, ...hits.b].some((h) => h.rank === EXACT);
+  if (isNif && (!e || !b)) return none;
+  const known = isNif && [...e!, ...b!].some((r) => r.nif === digits);
   const id = String(Number(digits));
   return {
     // The number of a known entity is not a contract.
@@ -375,7 +379,7 @@ export function search({ records, kept }: Catalog, asked: Query): Results {
     hits[each] = found;
     counts[each] = records[each] && found.length;
   }
-  const outside = outsideOf(terms, hits);
+  const outside = outsideOf(terms, records);
 
   const seen = TYPES.filter((each) => (type === null ? !links.length || hasLinks(each) : each === type));
   for (const each of TYPES) {
