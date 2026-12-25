@@ -1,5 +1,6 @@
 ---
 import "../styles/globals.css";
+import ExportPanel from "../components/ds/ExportPanel.astro";
 import Icon from "../components/ds/Icon.astro";
 import Logo from "../components/ds/Logo.astro";
 import Omnibox from "../components/ds/Omnibox.astro";
@@ -16,6 +17,8 @@ interface Props {
   unlisted?: boolean;
   /** The page puts the one search box in its cover, not in the header. */
   ownSearch?: boolean;
+  /** False when there is nothing to export, or the page has the panel in its body. */
+  exportPanel?: boolean;
 }
 
 const {
@@ -24,6 +27,7 @@ const {
   ogImage = "/og/default.png",
   unlisted = false,
   ownSearch = false,
+  exportPanel = true,
 } = Astro.props;
 
 const siteOrigin = Astro.site ?? new URL("https://escrutina.pt");
@@ -131,6 +135,7 @@ const stats = getSiteStats();
       </div>
     </main>
 
+    {exportPanel && <ExportPanel />}
     <VizTip />
 
     <footer class="rodape ink">

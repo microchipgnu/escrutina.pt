@@ -65,8 +65,6 @@ const contracts: Source<ContractsFile> = {
 
 async function need<T>(source: Source<T>): Promise<void> {
   if (source.state === "ready" || source.state === "reading") return;
-  // Since it was refused the search box may have read the same file again: a retry asks for a new one.
-  if (isFault(source.state)) source.drop();
   source.state = "reading";
   try {
     source.use(await source.read());

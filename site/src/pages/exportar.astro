@@ -3,7 +3,7 @@
 import Base from "../layouts/Base.astro";
 import CasesTable from "../components/CasesTable.astro";
 import RecentTable from "../components/RecentTable.astro";
-import ExportList from "../components/ds/ExportList.astro";
+import ExportList from "../components/ExportList.astro";
 import SourceStamp from "../components/ds/SourceStamp.astro";
 import { dataStamp } from "../lib/data";
 ---
@@ -11,6 +11,7 @@ import { dataStamp } from "../lib/data";
 <Base
   title="Exportar e citar"
   description="Listas de titulares, entidades declaradas, adjudicantes, contratos e casos em CSV e JSON, com o âmbito, as fontes, as datas e a citação de cada ficheiro."
+  exportPanel={false}
 >
   <h1>Exportar e citar</h1>
   <p class="texto">

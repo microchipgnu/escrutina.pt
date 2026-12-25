@@ -13,10 +13,16 @@ export const searchIndex = reader("/search-index.json", (raw, snapshotDate) => {
 
 export const contractsFile = reader("/search-contracts.json", checkContracts);
 
-/** The index with all that the explorer needs, for the years of the page; when it is not, nobody keeps it. */
+/**
+ * The index with all that the explorer needs, for the years of the page. What
+ * is not is kept by nobody; if it was a reading of someone else, such as the
+ * search box, the file is asked for once more before giving up.
+ */
 export async function readExplorer(day: string, [from, to]: readonly [number, number]): Promise<ExplorerIndex> {
+  const held = searchIndex.held();
   const { whole } = await searchIndex.read(day);
   if (whole && whole.explorer.entities.every((e) => e.byYear.every(([year]) => year >= from && year <= to))) return whole;
   searchIndex.forget();
+  if (held) return readExplorer(day, [from, to]);
   throw new Error("índice sem os dados desta página");
 }

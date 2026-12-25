@@ -308,7 +308,7 @@ const PALETTE = [
       {THEMES.map(([theme, suffix, name]) => (
         <div class="amostra" data-theme={theme}>
           <h3>{name}</h3>
-          <ExportAction file="exemplo" panel={theme === "dark"} />
+          <ExportAction file="exemplo" />
           <Tabs
             label={`Exemplo, ${name.toLowerCase()}`}
             param={`tab-${suffix}`}
@@ -378,7 +378,7 @@ const PALETTE = [
       {THEMES.map(([theme, suffix, name]) => (
         <div class="amostra" data-theme={theme}>
           <h3>{name}</h3>
-          <ExportAction subject={`${buyer.name} (NIF ${BUYER})`} file={`adjudicante-${BUYER}`} panel={false} />
+          <ExportAction subject={`${buyer.name} (NIF ${BUYER})`} file={`adjudicante-${BUYER}`} />
           <div class="ds-chips" role="group" aria-label="Filtrar pares por tipo de ligação da entidade">
             {pairScopes(pairs).slice(0, 4).map(({ link, pairs: count }) => (
               <FilterChip label={link || "Todos"} table={`tabela-pares-${suffix}`} column="link" value={link} count={count} />

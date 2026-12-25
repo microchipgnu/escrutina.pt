@@ -1,6 +1,8 @@
 /** A static file read when it is first asked for, and once for everyone who asks. */
 export interface Reader<T> {
   read(snapshotDate: string): Promise<T>;
+  /** Whether someone has already asked: the next reading is that one. */
+  held(): boolean;
   /** What was read is not usable: the next reading asks for the file again. */
   forget(): void;
   /** Called when a reading is forgotten: nothing that came from it may stay in use. */
@@ -12,6 +14,7 @@ export function reader<T>(path: string, check: (raw: unknown, snapshotDate: stri
   let current: Promise<T> | null = null;
   const listeners: (() => void)[] = [];
   return {
+    held: () => current !== null,
     onForget: (listener) => void listeners.push(listener),
     forget() {
       current = null;

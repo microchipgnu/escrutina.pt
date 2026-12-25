@@ -10,6 +10,7 @@ import { transform } from "@astrojs/compiler";
 import { experimental_AstroContainer as AstroContainer } from "astro/container";
 import corrected from "../../datasets/rollups/empresas/504134353.json";
 import { discountChart, procedureChart } from "../../src/analysis/lib/entity";
+import { exportFile, factsOf, type Dataset } from "../../src/analysis/lib/export";
 import { shareRows, yearRows, type Part } from "../../src/analysis/lib/explorer";
 import { caseOverlap, citedNoun } from "../../src/analysis/lib/case";
 import { overlapEntities } from "../../src/analysis/lib/overlap";
@@ -100,6 +101,9 @@ describe("design system: charts", () => {
   const noun = { key: "adjudicante", label: "Adjudicante", rest: (n: number) => `Outros ${n}` };
   const shares = { ...frame, id: "adj", views: measures.map((measure) => ({ ...words, measure, ...shareRows(parts, whole, measure, noun) })) };
 
+  /** What a chart gives the export panel: the scope of each view, without the rows. */
+  const vistas = (html: string) => html.split("data-vistas>")[1]!.split("</script>")[0]!;
+
   test.each([["YearBars", years], ["ShareBars", shares]] as const)("%s does not render without a source and a date", async (name, props) => {
     expect(await render(name, props)).toContain("16\u00a0dez\u00a02026");
     await expect(render(name, { ...props, stamp: undefined })).rejects.toThrow("fonte em falta");
@@ -121,7 +125,7 @@ describe("design system: charts", () => {
     expect(html).toContain(`width="${(1 / 364) * 100}%"`);
     expect(html).toContain(`width="${(2 / 364) * 100}%"`);
     expect(html).not.toContain("data-imagem");
-    expect(html.split("data-ficheiros>")[1]!.split("</script>")[0]).not.toContain("<");
+    expect(vistas(html)).not.toContain("<");
   });
 
   const published = corrected.activity;
@@ -153,14 +157,22 @@ describe("design system: charts", () => {
   /** The same rows as read from the drawing, the table and the file: [NIF, value]. */
   const readShares = async (nif: string, measure: (typeof measures)[number]) => {
     const { buyers, total } = activityOf(nif);
-    const html = await render("ShareBars", { ...shares, views: [{ ...words, measure, ...shareRows(buyers, total, measure, noun) }] });
+    const view = shareRows(buyers, total, measure, noun);
+    const html = await render("ShareBars", { ...shares, views: [{ ...words, measure, ...view }] });
+    const dataset = {
+      scope: "organisation", name: shares.title, subject: shares.subject, unit: shares.unit, measure, filters: [], order: words.order, coverage: "Tudo", stamp, file: "x",
+      columns: view.columns, rows: view.rows,
+    } as unknown as Dataset;
     const column = measure === "valor" ? "valor_eur" : "contratos";
     const plot = [...html.matchAll(/<li data-marca="([^"]+)" data-valor="([^"]+)" data-tip="([^"]+)"[^]*?class="g-barra[^>]*width="([^"]+)%"/g)];
     const table = [...html.matchAll(/data-coluna="nif"[^>]*?data-valor(?:="([^"]*)")?[^]*?data-coluna="(?:valor_eur|contratos)"[^>]*data-valor="([^"]+)"/g)];
-    const { csv } = Object.values(JSON.parse(html.split("data-ficheiros>")[1]!.split("</script>")[0]!))[0] as { csv: string };
+    const csv = exportFile(dataset, "csv").text;
     const [head, ...lines] = csv.trimEnd().split("\r\n").map((line) => [...line.matchAll(/(?:^|,)("(?:[^"]|"")*"|[^,]*)/g)].map((m) => m[1]!));
+    // The panel takes as many rows of the table as the view says.
+    expect(JSON.parse(vistas(html)).views[measure].rows).toBe(lines.length);
     return {
       html,
+      said: Object.fromEntries(factsOf(dataset)),
       buyers,
       total: total.distinct,
       plot: plot.map((m) => [m[1]!, Number(m[2])] as const),
@@ -263,9 +275,10 @@ describe("design system: charts", () => {
 
   test("counts agree in number", async () => {
     expect([0, 1, 2, 12345].map(ofContracts)).toEqual(["dos 0 contratos", "do 1 contrato", "dos 2 contratos", "dos 12\u00a0345 contratos"]);
-    const { html } = await readShares("511025971", "valor");
-    expect(html).toMatch(/<strong[^>]*>1 linha<\/strong>, é um ano/);
-    expect(await render("ShareBars", shares)).toMatch(/<strong[^>]*>6 linhas<\/strong>, cada uma é um ano/);
+    const one = await readShares("511025971", "valor");
+    expect([one.said.Linhas, one.html.includes("Exportar CSV · 1 linha<")]).toEqual(["1 linha, é um ano", true]);
+    const six = await readShares("500851875", "valor");
+    expect([six.said.Linhas, six.html.includes("Exportar CSV · 6 linhas<")]).toEqual(["6 linhas, cada uma é um ano", true]);
   });
 
   test("a share below the decimal shown is said to be small, not zero", () => {
@@ -291,8 +304,8 @@ describe("design system: charts", () => {
     expect(html.match(/· sem datas\s*<\/text>|sem datas declaradas<\/text>/g)).toHaveLength(5);
     expect(html).toContain("não mede influência nem causa");
     expect(html).toContain("Mostrar 5 entidades com contratos");
-    const files = JSON.parse(html.split("data-ficheiros>")[1]!.split("</script>")[0]!);
-    expect(Object.entries(files).map(([part, f]: any) => [part, f.rows, f.lines?.length])).toEqual([["2", 8, undefined], ["4", 16, undefined], ["todas", 20, 21]]);
+    const { views } = JSON.parse(vistas(html));
+    expect(Object.entries(views).map(([part, f]: any) => [part, f.rows])).toEqual([["2", 8], ["4", 16], ["todas", 20]]);
     await expect(render("OverlapChart", { ...props, stamp: { ...stamp, date: "" } })).rejects.toThrow("data dos dados inválida");
     await expect(render("OverlapChart", { ...props, subject: "Ana, 5 €" })).rejects.toThrow("marca de moeda");
   });

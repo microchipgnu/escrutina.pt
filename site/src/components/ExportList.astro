@@ -1,9 +1,9 @@
 ---
 /** The export action of a list whose rows are in several pages. scripts/export-lists.ts reads the whole list, when it is asked for. */
-import type { List } from "../../../../src/analysis/lib/search-export";
-import { dataStamp, getSiteStats } from "../../lib/data";
-import ExportAction from "./ExportAction.astro";
-import ExportPanel from "./ExportPanel.astro";
+import type { List } from "../../../src/analysis/lib/search-export";
+import { dataStamp, getSiteStats } from "../lib/data";
+import ExportAction from "./ds/ExportAction.astro";
+import ExportPanel from "./ds/ExportPanel.astro";
 
 interface Props {
   /** Without one it is /exportar/: the panel in the page, with every list. */

@@ -193,7 +193,10 @@ export function mountExport(): void {
     else if (button.matches("[data-copiar-citacao]")) copyCitation(button);
     else if (button.matches("[data-copiar-vista]") && offered) void copyLink(button, offered.address, get(".g-ligacao"));
   });
-  dialog?.addEventListener("close", () => opener?.focus({ preventScroll: true }));
+  // The browser gives the focus back to the button, if a click gives it any.
+  dialog?.addEventListener("close", () => {
+    if (document.activeElement === document.body) opener?.focus({ preventScroll: true });
+  });
   // Going back shows another view: the panel was about this one.
   window.addEventListener("popstate", () => dialog?.close());
 }
