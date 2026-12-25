@@ -156,8 +156,8 @@ export function buildContracts(
     generatedAt,
     dates,
     names,
-    c: rows.map((c) => [c.id, c.date, dates.indexOf(c.dataDate), c.buyer === null ? null : place.get(c.buyer)!, // Two suppliers of one name are told once.
-      ...new Set([...c.suppliers.values()].map((s) => place.get(s)!))]),
+    // Two suppliers of one name are told once.
+    c: rows.map((c) => [c.id, c.date, dates.indexOf(c.dataDate), c.buyer === null ? null : place.get(c.buyer)!, ...new Set([...c.suppliers.values()].map((s) => place.get(s)!))]),
   };
 }
 
