@@ -7,6 +7,8 @@ export const routes = ["/politicos/", "/politicos/pagina/2/", "/adjudicantes/", 
 const SIZE = 100;
 /** Said again here, so that a mistake in the rule of the site is not repeated by its check. */
 const isPersonalNif = (nif) => ["1", "2", "3", "4", "8"].includes(nif[0]) || ["70", "74", "75"].includes(nif.slice(0, 2));
+/** Whoever has a personal number is not listed by value. */
+const valueOf = ([nif, , value]) => (isPersonalNif(nif) ? 0 : value);
 /** Fillers such as 000000000 are nobody's and are not shown either. */
 const shownNif = (nif) => (isPersonalNif(nif) || !/^[5-9]/.test(nif) ? "" : nif);
 const same = (a, b) => JSON.stringify(a) === JSON.stringify(b);
@@ -17,7 +19,7 @@ export default async function listas(kit) {
   /** Rows as published, in the order of the pages. */
   const LISTS = {
     "/politicos/": { key: "holder", rows: INDEX.p.map(([id, name, , , entities, , suppliers]) => [`/politicos/${id}/`, { holder: name, holderId: String(id), entities: String(entities), suppliers: String(suppliers) }]) },
-    "/empresas/": { key: "entidade", rows: INDEX.e.map(([nif, name, , holders]) => [`/empresas/${nif}/`, { entidade: name, nif: shownNif(nif), titulares: String(holders) }]) },
+    "/empresas/": { key: "entidade", rows: INDEX.e.toSorted((a, b) => valueOf(b) - valueOf(a) || (a[0] < b[0] ? -1 : 1)).map(([nif, name, , holders]) => [`/empresas/${nif}/`, { entidade: name, nif: shownNif(nif), titulares: String(holders) }]) },
     "/adjudicantes/": {
       key: "adjudicante",
       rows: INDEX.b.toSorted((a, b) => b[2] - a[2] || a[1].localeCompare(b[1], "pt"))

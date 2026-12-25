@@ -24,6 +24,7 @@ const INDEX_FILE = "**/search-index.json";
 const CONTRACTS_FILE = "**/search-contracts.json";
 const same = (a, b) => JSON.stringify(a) === JSON.stringify(b);
 const bare = (text) => text.normalize("NFD").replace(/\p{M}/gu, "").toLowerCase();
+const isPersonal = (nif) => /^(?:[1-4]|7[045]|8)/.test(nif);
 const number = (text) => (text === "" ? null : Number(text.replace(/\D/g, "")));
 
 export default async function pesquisa(kit) {
@@ -68,6 +69,7 @@ export default async function pesquisa(kit) {
       }])),
       fault: [...document.querySelectorAll("[data-falha=indice]")].filter(seen).map((f) => text(f.querySelector("p"))).join(),
       nothing: [...document.querySelectorAll("[data-nada]")].filter(seen).map((f) => text(f.querySelector("strong"))).join(),
+      said: [...document.querySelectorAll("[data-fora]")].filter(seen).map(text).join(),
       outside: [...document.querySelectorAll("[data-fora]")].filter(seen).flatMap((f) => [...f.querySelectorAll("a")].map((a) => a.href)),
       pages: [...document.querySelectorAll("[data-paginas]")].filter(seen).map((n) => [text(n.querySelector("span")), ...[...n.querySelectorAll("a")].filter(seen).map((a) => a.rel)]).flat(),
       menu: [...document.querySelectorAll(".nav a[aria-current=page]")].map(text).join(),
@@ -186,7 +188,8 @@ export default async function pesquisa(kit) {
     const s = await session(size, theme, { permissions: ["clipboard-read", "clipboard-write"] });
     const { page } = s;
     const name = `${s.label} pesquisa, endereço`;
-    const entityRows = INDEX.e.map(([nif, title, value, , code], i) => ({ href: `/empresas/${nif}/`, title, value, code, contracts: contractsOf[i] }));
+    // Whoever has a personal number has no value to go by, and shows none.
+    const entityRows = INDEX.e.map(([nif, title, value, , code], i) => ({ href: `/empresas/${nif}/`, title, value: isPersonal(nif) ? 0 : value, code, contracts: contractsOf[i] }));
     const chosen = (codes) => entityRows.filter((r) => codes.includes(r.code) && r.contracts > 0);
     const filters = async () => {
       if (size === "phone" && (await page.locator("[data-abre-filtros]").getAttribute("aria-expanded")) === "false") await page.locator("[data-abre-filtros]").click();
@@ -320,6 +323,22 @@ export default async function pesquisa(kit) {
     check(`${name("BASE 77")}: fora da lista, com a ligação e sem inventar`, missing.nothing.startsWith("Nenhum resultado para «BASE 77»") && same(missing.outside, [`${BASE}77`]) && missing.summary.startsWith("0 resultados"), missing);
     await surface(page, name("BASE 77"));
 
+    // Listed, whatever a filter hides: nothing is said of it as if it were not.
+    for (const [address, of] of [["q=501082522&tipo=e&lig=A", "entidade de outro tipo"], ["q=500002274&tipo=e&com=1", "entidade sem contratos"], ["q=500002274&com=1", "entidade sem contratos"], ["q=501442600&tipo=p", "adjudicante"]]) {
+      const now = await at(s, `/pesquisa/?${address}`);
+      check(`${s.label} pesquisa ${address}: ${of}, não está fora das listas`, now.summary.startsWith("0 resultados") && now.outside.length === 0 && !now.said, [now.summary, now.said]);
+    }
+    const free = ["599999999", "599999998", "599999997"].find((nif) => ![...INDEX.e, ...INDEX.b].some(([own]) => own === nif));
+    const unlisted = await ask(free);
+    check(`${name(free)}: fora das listas, com a ligação`, unlisted.said.startsWith(`NIF ${free}, fora destas listas`) && unlisted.outside.length === 2, unlisted.said);
+    for (const { findingId } of cases) {
+      const now = await ask(findingId);
+      check(`${name(findingId)}: o caso`, now.summary.startsWith("1 resultado para") && now.groups.c.rows[0].href === `/findings/${findingId}/` && now.groups.c.rows[0].why === "É o identificador deste caso", now.summary);
+    }
+    const long = `${"a".repeat(199)}\u{1F600}`;
+    const cut = await ask(`${long}b`);
+    check(`${s.label} pesquisa longa: cortada entre caracteres, com resposta`, cut.summary.startsWith("0 resultados") && cut.address === `/pesquisa/?q=${encodeURIComponent(long)}`, cut.summary);
+
     const [personal] = INDEX.e.find(([nif]) => nif.startsWith("74"));
     const hidden = await ask(personal);
     check(`${s.label} pesquisa por um NIF pessoal: nada`, number(hidden.summary.split(" ")[0]) === 0 && Object.keys(hidden.groups).length === 0 && hidden.outside.every((href) => href.includes("type=contratos")));
@@ -388,6 +407,11 @@ export default async function pesquisa(kit) {
       "contagem negativa": explorer({ entities: [{ ...firstEntity, byYear: [[2020, -1]] }, ...otherEntities] }),
       "titular com três campos": change("index", "p", served.index.p.map((row, i) => (i ? row : row.slice(0, 3)))),
       "declaração em texto": explorer({ declarations: [{ id: "5204", holderId: 5708 }] }),
+      "caso repetido": explorer({ cases: [...served.index.explorer.cases, served.index.explorer.cases[0]] }),
+      "declaração repetida no mesmo titular": explorer({ declarations: [...served.index.explorer.declarations, served.index.explorer.declarations[0]] }),
+      "ano repetido": explorer({ entities: [{ ...firstEntity, byYear: [...firstEntity.byYear, firstEntity.byYear[0]] }, ...otherEntities] }),
+      "adjudicante repetido": change("index", "b", [...served.index.b, served.index.b[0]]),
+      "montante junto de um NIF pessoal": change("index", "e", served.index.e.map((row) => (isPersonal(row[0]) ? row.with(2, 5) : row))),
     },
     contracts: {
       "erro 503": null,
@@ -396,6 +420,7 @@ export default async function pesquisa(kit) {
       "n.º negativo": change("contracts", "c", [firstRow.with(0, -firstRow[0]), ...otherRows]),
       "data que não é data": change("contracts", "c", [firstRow.with(1, 2020), ...otherRows]),
       "nome que não existe": change("contracts", "c", [firstRow.with(4, 1e6), ...otherRows]),
+      "fornecedora repetida": change("contracts", "c", [[...firstRow, firstRow[4]], ...otherRows]),
     },
   };
 
@@ -438,6 +463,81 @@ export default async function pesquisa(kit) {
         check(`${name}: o foco fica na página`, await page.evaluate(() => document.activeElement.matches("[data-resumo]")));
         await s.context.close();
       }
+    }
+  }
+
+  /** One file has not answered well: what was found is told, and nothing found is never «0 resultados». */
+  async function checkUnread(size, theme) {
+    const TERMS = { porto: true, "EpT 5204": false, "Marina Sola": false };
+    for (const [file, path] of [["index", INDEX_FILE], ["contracts", CONTRACTS_FILE]]) {
+      for (const [state, late] of [["a carregar", "a carregar"], ["falhou", "por ler"], ["de outro dia", "por ler"]]) {
+        const s = await session(size, theme);
+        const { page } = s;
+        let release;
+        const wait = new Promise((done) => (release = done));
+        await page.route(path, async (route) => {
+          if (state === "falhou") return route.fulfill({ status: 503, body: "" });
+          if (state === "de outro dia") return route.fulfill({ json: { ...served[file], generatedAt: "2020-01-01T00:00:00.000Z" } });
+          await wait;
+          return route.continue();
+        });
+        const answered = file === "index" ? "k" : "p";
+        const open = async (query) => {
+          await s.open(`/pesquisa/?q=${encodeURIComponent(query)}`);
+          await page.waitForFunction(({ type, late }) => document.querySelector(`button[data-tipo=${type}] [data-conta]`).textContent !== "" && document.querySelector("[data-resumo]").textContent.includes(late), { type: answered, late });
+          return read(page);
+        };
+        for (const [query, inContracts] of Object.entries(TERMS)) {
+          const now = await open(query);
+          const name = `${s.label} pesquisa «${query}», ${file === "index" ? "índice" : "contratos"} ${state}`;
+          const some = file === "contracts" || inContracts;
+          check(`${name}: ${some ? "o que já se encontrou" : "nada encontrado até agora, sem zero"}`, (some ? number(now.summary.split(" resultado")[0]) > 0 : now.summary.startsWith(`Nada encontrado no que foi lido até agora para «${query}»`)) &&
+            !/(?<!\d)0 resultados/.test(now.summary) && now.summary.endsWith(file === "index" ? `os outros tipos ${late}` : `contratos ${late}`) && !now.nothing, now.summary);
+        }
+        const none = await open("palavra inexistente");
+        check(`${s.label} pesquisa sem resposta, ${file} ${state}: também não é zero`, none.summary.startsWith("Nada encontrado no que foi lido até agora") && !none.nothing, none.summary);
+        for (const nif of file === "index" ? ["501082522", "501442600", "999999990"] : []) {
+          const now = await open(nif);
+          check(`${s.label} pesquisa «${nif}», índice ${state}: nada se diz do NIF`, now.outside.length === 0 && !now.said, now.said);
+        }
+        release();
+        await s.context.close();
+      }
+    }
+    const s = await session(size, theme);
+    const now = await at(s, "/pesquisa/?q=palavra inexistente");
+    check(`${s.label} pesquisa sem resposta, tudo lido: 0 resultados`, now.summary.startsWith("0 resultados") && now.nothing !== "", now.summary);
+    await s.context.close();
+  }
+
+  /** A row that the guard of person-guard.ts refuses: no table of that file, its notice, and a retry that answers. */
+  async function checkGuard(size, theme) {
+    const { p, explorer: { cases: own } } = served.index;
+    const [holderId] = p[0];
+    const holder = (cell, text) => change("index", "p", p.map((row) => (row[0] === holderId ? row.with(cell, text) : row)));
+    const found = served.index.explorer.declarations.find((d) => d.holderId === holderId);
+    for (const [what, body, address, type] of [
+      ["cargo de titular", holder(2, "Cargo · 5 euros"), `/pesquisa/?q=EpT ${holderId}`, "p"],
+      ["cargo de titular, num só tipo", change("index", "p", p.map((row) => row.with(2, "Cargo · 5 €"))), "/pesquisa/?tipo=p", "p"],
+      ["título de caso", explorer({ cases: own.map((c, i) => (i ? c : { ...c, title: "5 euros" })) }), "/pesquisa/?tipo=c", "c"],
+      ["título de caso, em todos os tipos", explorer({ cases: own.map((c, i) => (i ? c : { ...c, title: "5 euros" })) }), "/pesquisa/", "c"],
+      ["nome numa declaração", holder(1, "Ana · 5 euros"), `/pesquisa/?q=declaração ${found.id}&tipo=d`, "d"],
+    ]) {
+      const s = await session(size, theme);
+      const { page } = s;
+      const name = `${s.label} pesquisa, montante em ${what}`;
+      await page.route(INDEX_FILE, (route) => route.fulfill({ json: body }));
+      const now = await at(s, address);
+      const main = await page.locator("[data-resultados]").innerHTML();
+      check(`${name}: aviso do índice, nenhuma tabela dele`, now.fault === "Não foi possível ler o índice de pesquisa." && Object.keys(now.groups).every((t) => t === "k") && now.counts[type] === "" && !/5 (?:euros|€)/.test(main), [now.fault, Object.keys(now.groups), now.summary]);
+      check(`${name}: não fica a carregar nem dá zero`, !/carregar|(?<!\d)0 resultados/.test(now.summary) && !now.nothing, now.summary);
+      if (address === "/pesquisa/") check(`${name}: os contratos respondem`, number(now.counts.k) === TOTALS.k && now.groups.k.rows.length === PREVIEW, now.counts);
+      await page.unroute(INDEX_FILE);
+      await page.locator("[data-tentar]").filter({ visible: true }).click();
+      await page.locator(`[data-grupo=${type}] tbody tr`).first().waitFor();
+      const again = await read(page);
+      check(`${name}: tentar de novo mostra a tabela`, !again.fault && again.groups[type].rows.length > 0, again.fault);
+      await s.context.close();
     }
   }
 
@@ -524,6 +624,8 @@ export default async function pesquisa(kit) {
       await checkNumbers(size, theme);
       await checkLate(size, theme);
       await checkFaults(size, theme);
+      await checkUnread(size, theme);
+      await checkGuard(size, theme);
       await checkKeyboard(size, theme);
       await checkBox(size, theme);
       await checkWithoutScripts(size, theme);

@@ -30,7 +30,9 @@ describe("search suggestions", () => {
   test("people show office and EpT number; personal tax numbers stay out", () => {
     expect(suggest(small, "ana porto")[0]!.detail).toBe("Cargo não indicado · titular EpT 7");
     expect(suggest(small, "oficina")[0]!.detail).toBe("Entidade");
-    // Nor is one looked up as an entity.
+    expect(suggest(small, "201000003").every((s) => s.kind === "externa")).toBe(true);
+    // Nor is one looked up as an entity, and neither is a filler that is nobody's.
+    expect(suggest(small, "000000000").map((s) => s.name)).toEqual(["Abrir como contrato no Portal BASE"]);
     expect(suggest(small, "201000003").map((s) => s.name)).toEqual(["Abrir como contrato no Portal BASE"]);
   });
 
