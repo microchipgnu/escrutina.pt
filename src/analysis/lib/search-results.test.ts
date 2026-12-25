@@ -1,8 +1,8 @@
 import { describe, expect, test } from "bun:test";
 import { hasCurrencyMarker } from "./person-guard.ts";
-import type { ExplorerIndex } from "./search-files.ts";
+import type { ContractsFile, ExplorerIndex } from "./search-files.ts";
 import {
-  addressOf, asksForContracts, buildCatalog, hrefOf, LINK_CODES, NO_BUYER, ordersOf, PAGE_SIZE, readQuery, readTerms, search, TYPES, withContracts,
+  addressOf, asksForContracts, EMPTY_CATALOG, hrefOf, LINK_CODES, NO_BUYER, ordersOf, PAGE_SIZE, readQuery, readTerms, search, TYPES, withContracts, withIndex,
   type Catalog, type Results, type Type,
 } from "./search-results.ts";
 import { publishedFiles } from "./published-files.ts";
@@ -24,10 +24,11 @@ const index: ExplorerIndex = {
     declarations: [{ id: 40, holderId: 7 }, { id: 40, holderId: 9 }, { id: 5204, holderId: 7 }],
   },
 };
-const small = withContracts(buildCatalog(index), {
+const listed: ContractsFile = {
   v: 1, generatedAt: index.generatedAt, dates: ["2026-12-16", "2026-05-03"], names: ["Escola A", "Escola B", "Porto Editora", "Lima, Lda."],
   c: [[10, null, 0, 0, 2], [20, "2026-01-02", 1, 1, 2, 3], [30, "2026-01-02", 0, 0, 2], [40, "2026-02-01", 0, null, 3]],
-});
+};
+const small = withContracts(withIndex(EMPTY_CATALOG, index), listed);
 const ask = (address: string, catalog: Catalog = small) => search(catalog, readQuery(new URLSearchParams(address)));
 const ids = (results: Results, type: Type) => results.hits[type].map((h) => h.record.id);
 const all = (results: Results) => Object.fromEntries(TYPES.map((t) => [t, ids(results, t)]));
@@ -156,14 +157,20 @@ describe("search results: filters, order and pages", () => {
   });
 
   test("contracts that were not read are not zero", () => {
-    const { counts, total, hits } = ask("q=porto", buildCatalog(index));
+    const { counts, total, hits } = ask("q=porto", withIndex(EMPTY_CATALOG, index));
     expect([counts.k, total, hits.k]).toEqual([null, 8, []]);
+  });
+
+  test("contracts answer without the index, and the types of the index are not zero", () => {
+    const { counts, hits } = ask("tipo=k&q=lima", withContracts(EMPTY_CATALOG, listed));
+    expect(counts).toEqual({ p: null, e: null, b: null, k: 2, c: null, d: null });
+    expect(hits.k.map((h) => h.record.id)).toEqual([40, 20]);
   });
 });
 
 describe("search results: the published snapshot", () => {
   const { index: real, contracts } = publishedFiles();
-  const catalog = withContracts(buildCatalog(real), contracts);
+  const catalog = withContracts(withIndex(EMPTY_CATALOG, real), contracts);
   const { p, e, b, explorer } = real;
   const find = (address: string) => ask(address, catalog);
   const rows: Record<Type, string[]> = {
@@ -238,7 +245,7 @@ describe("search results: the published snapshot", () => {
   });
 
   test("no personal number matches or is shown, and only entities have an amount", () => {
-    const hidden = catalog.records.e.filter((r) => r.nif === null);
+    const hidden = catalog.records.e!.filter((r) => r.nif === null);
     expect(hidden.length).toBeGreaterThan(300);
     expect(hidden.filter((r) => search(catalog, readQuery(new URLSearchParams({ q: String(r.id) }))).total > 0).length).toBe(0);
     for (const type of ["p", "b", "k", "c", "d"] as const) {

@@ -1,0 +1,135 @@
+---
+/** Results of a search. The address says what is shown; scripts/pesquisa.ts reads it. */
+import Base from "../layouts/Base.astro";
+import Omnibox from "../components/ds/Omnibox.astro";
+import Pager from "../components/ds/Pager.astro";
+import SourceStamp from "../components/ds/SourceStamp.astro";
+import TypeBadge from "../components/ds/TypeBadge.astro";
+import "../components/ds/search.css";
+import { LINK_CODES, TYPES, TYPE_NAMES, type Type } from "../../../src/analysis/lib/search-results";
+import { linkLabel, type SourceKey } from "../../../src/analysis/lib/person-guard";
+import { dataStamp, getSiteStats, listFindings } from "../lib/data";
+
+const stamp = dataStamp("EpT", "BASE");
+const { contractYears } = getSiteStats().corpus;
+const BADGES = { p: "titular", e: "entidade", b: "adjudicante", k: "contrato", c: "caso", d: "declaracao" } as const;
+const SOURCES: Record<Type, SourceKey[]> = { p: ["EpT", "BASE"], e: ["EpT", "BASE"], b: ["EpT", "BASE"], k: ["BASE"], c: ["EpT", "BASE"], d: ["EpT"] };
+/** Each case has its own extraction; together they are as old as the oldest. */
+const oldest = listFindings().map((c) => c.extractedDate).sort()[0] ?? stamp.date;
+const stampOf = (type: Type) => ({ sources: SOURCES[type], date: type === "c" ? oldest : stamp.date });
+const LISTS = [
+  ["Titulares", "/politicos/"],
+  ["Entidades", "/empresas/"],
+  ["Adjudicantes", "/adjudicantes/"],
+  ["Casos publicados", "/findings/"],
+];
+---
+
+<Base
+  title="Pesquisa"
+  description="Pesquisa por nome, NIF ou número em titulares, entidades declaradas, adjudicantes, contratos, casos e declarações."
+  ownSearch
+>
+  <h1 class="sr-only">Pesquisa</h1>
+  <Omnibox snapshotDate={stamp.date} large />
+
+  <noscript>
+    <p class="ds-aviso">A pesquisa precisa de JavaScript. As listas completas, ao fundo desta página, abrem sem ele.</p>
+  </noscript>
+
+  <div class="ds-pesquisa" data-resultados data-snapshot={stamp.date} data-anos={contractYears.join("-")}>
+    <div class="ds-resumo">
+      <p role="status" tabindex="-1" data-resumo>A carregar o índice de pesquisa…</p>
+      <SourceStamp {...stamp} />
+    </div>
+
+    <div class="ds-chips ds-tipos" role="group" aria-label="Tipo de registo">
+      {[null, ...TYPES].map((type) => (
+        <button type="button" class="ds-chip" aria-pressed="false" data-tipo={type ?? ""}>
+          {type ? TYPE_NAMES[type] : "Todos"}<span class="ds-conta" data-conta></span>
+        </button>
+      ))}
+    </div>
+
+    <div class="ds-controlos">
+      <label class="ds-escolha ds-tipos-lista"><span>Tipo</span>
+        <select data-escolhe-tipo>
+          {[null, ...TYPES].map((type) => <option value={type ?? ""}>{type ? TYPE_NAMES[type] : "Todos"}</option>)}
+        </select>
+      </label>
+      <button type="button" class="botao ds-abre-filtros" aria-expanded="false" aria-controls="filtros" data-abre-filtros>Filtros</button>
+      <div class="ds-filtros" id="filtros">
+        <div class="ds-chips" role="group" aria-label="Tipo de ligação declarada" data-filtros-ligacao>
+          <span>Ligação declarada</span>
+          {LINK_CODES.map((code) => <button type="button" class="ds-chip" aria-pressed="false" data-lig={code}>{linkLabel(code)}</button>)}
+          <button type="button" class="ds-chip" aria-pressed="false" data-com>Só com contratos</button>
+        </div>
+        <label class="ds-escolha"><span>Ordenar</span><select data-ordem></select></label>
+      </div>
+      <button type="button" class="botao" data-partilhar>Partilhar pesquisa</button>
+    </div>
+    <label class="g-ligacao" hidden data-ligacao>Copie esta ligação <input type="text" readonly /></label>
+
+    <div class="ds-aviso ds-falha" hidden data-falha="indice">
+      <p></p>
+      <button type="button" class="botao" data-tentar>Tentar de novo</button>
+    </div>
+    <p class="ds-nota" hidden data-fora></p>
+    <div class="ds-cartao" hidden data-nada>
+      <p><strong></strong></p>
+      <p>
+        A pesquisa procura por nome (palavras em qualquer ordem, com ou sem acentos), NIF de entidades (com ou sem
+        espaços), n.º de titular ou de declaração na EpT e n.º de contrato no Portal BASE.
+      </p>
+      <a class="ligacao" href="/pesquisa/">Retirar tipo e filtros</a>
+    </div>
+
+    {TYPES.map((type) => (
+      <section class="ds-tabela ds-resultado" aria-labelledby={`resultado-${type}`} hidden data-grupo={type}>
+        <div class="ds-resultado-topo">
+          <h2 id={`resultado-${type}`}><TypeBadge type={BADGES[type]} label={TYPE_NAMES[type]} /> <span class="ds-conta" data-conta></span></h2>
+          <a class="ligacao" href={`/pesquisa/?tipo=${type}`} data-ver></a>
+        </div>
+        {type === "k" && (
+          <p class="ds-resultado-nota">
+            Só uma parte do Portal BASE: os contratos recentes com entidades declaradas, os que constam das páginas das
+            fornecedoras e os citados nos casos publicados.
+          </p>
+        )}
+        <div class="ds-tabela-corpo" data-linhas></div>
+        {type === "k" && (
+          <div class="ds-falha" hidden data-falha="contratos">
+            <p></p>
+            <button type="button" class="botao" data-tentar>Tentar de novo</button>
+          </div>
+        )}
+        <div class="ds-tabela-pe"><p data-intervalo></p><SourceStamp {...stampOf(type)} /></div>
+      </section>
+    ))}
+    <p class="ds-nota" hidden data-outros></p>
+    <div hidden data-paginas><Pager page={2} lastPage={3} address={(page) => `/pesquisa/?page=${page}`} /></div>
+  </div>
+
+  <details class="ds-como">
+    <summary>Como funciona a pesquisa</summary>
+    <p>
+      Procura por nome (palavras em qualquer ordem, maiúsculas e acentos indiferentes), nomes alternativos declarados,
+      NIF de entidades com ou sem espaços, n.º de titular e n.º de declaração na Entidade para a Transparência (EpT) e
+      n.º de contrato no Portal BASE. Também aceita «EpT 5204», «NIF 501 082 522» ou «BASE 9327388».
+    </p>
+    <p>
+      O mesmo número pode ser de um titular e de uma declaração de outra pessoa: cada resultado diz o que é. Os NIF de
+      pessoas singulares não aparecem nem se pesquisam. O tipo de ligação é atribuído automaticamente a partir do texto
+      declarado; o de um titular refere-se às entidades com contratos.
+    </p>
+  </details>
+
+  <nav class="ds-listas" aria-label="Listas completas">
+    <span>Listas completas:</span>
+    {LISTS.map(([name, href]) => <a class="ligacao" href={href}>{name}</a>)}
+  </nav>
+</Base>
+
+<script>
+  import "../scripts/pesquisa";
+</script>

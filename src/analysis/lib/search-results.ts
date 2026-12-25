@@ -154,8 +154,8 @@ export type SearchRecord = HolderRecord | EntityRecord | BuyerRecord | ContractR
 type RecordOf<T extends Type> = Extract<SearchRecord, { type: T }>;
 
 export interface Catalog {
-  /** Null while the contracts have not been read. */
-  records: { [T in Exclude<Type, "k">]: readonly RecordOf<T>[] } & { k: readonly ContractRecord[] | null };
+  /** Null for the types whose file has not been read. */
+  records: { [T in Type]: readonly RecordOf<T>[] | null };
   /** Holder number that repeats a person, and the one kept. */
   kept: ReadonlyMap<number, number>;
 }
@@ -171,7 +171,9 @@ function placed<T extends Common>(records: T[]): T[] {
   return records;
 }
 
-export function buildCatalog({ p, e, b, a, explorer }: ExplorerIndex): Catalog {
+export const EMPTY_CATALOG: Catalog = { records: { p: null, e: null, b: null, k: null, c: null, d: null }, kept: new Map() };
+
+export function withIndex({ records }: Catalog, { p, e, b, a, explorer }: ExplorerIndex): Catalog {
   const names = new Map(p.map(([id, name]) => [id, name]));
   return {
     kept: new Map(a),
@@ -189,7 +191,7 @@ export function buildCatalog({ p, e, b, a, explorer }: ExplorerIndex): Catalog {
         };
       })),
       b: placed(b.map(([nif, name, , links]): BuyerRecord => ({ type: "b", id: nif, nif: publicNif(nif), href: `/adjudicantes/${nif}/`, name, text: fold(name), place: 0, links }))),
-      k: null,
+      k: records.k,
       c: placed(explorer.cases.map((c): CaseRecord => ({
         type: "c", id: c.id, name: c.title, text: fold(`${c.title} ${c.holder} ${c.entity}`), place: 0, holder: c.holder, entity: c.entity, date: c.generatedAt,
       }))),
@@ -335,7 +337,7 @@ export interface Results {
   query: Query;
   /** Of each type, with the filters that apply to it; null when it was not read. */
   counts: Record<Type, number | null>;
-  /** What the view adds up. Contracts that were not read are not in it. */
+  /** What the view adds up. Types that were not read are not in it. */
   total: number;
   /** The rows of a type: a page of them when it is the one asked for, all of them otherwise. */
   hits: Record<Type, readonly Hit[]>;

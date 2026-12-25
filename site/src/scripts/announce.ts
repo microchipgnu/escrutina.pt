@@ -10,3 +10,13 @@ export function announce(text: string): void {
   }
   live.textContent = text;
 }
+
+const FEEDBACK_MS = 1600;
+
+/** The button itself says what it has just done, for a moment. */
+export function answer(button: HTMLElement, text: string): void {
+  button.dataset.texto ??= button.textContent!;
+  button.textContent = text;
+  announce(text);
+  setTimeout(() => (button.textContent = button.dataset.texto!), FEEDBACK_MS);
+}

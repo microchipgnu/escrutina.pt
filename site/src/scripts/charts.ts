@@ -2,10 +2,8 @@
  * Charts: which measure, part and table are open (always read from the address), the
  * tip, and the tools. The rows, marks and files were prepared at build time.
  */
-import { announce } from "./announce";
+import { announce, answer } from "./announce";
 import { chartImage } from "./chart-image";
-
-const FEEDBACK_MS = 1600;
 
 /* ──────────── Address ──────────── */
 
@@ -299,14 +297,6 @@ export function save(blob: Blob, name: string): void {
   link.click();
   setTimeout(() => URL.revokeObjectURL(link.href), 10_000);
   announce(`Descarregado: ${name}`);
-}
-
-/** Says on the button itself what happened, for a moment. */
-function answer(button: HTMLElement, text: string): void {
-  button.dataset.texto ??= button.textContent!;
-  button.textContent = text;
-  announce(text);
-  setTimeout(() => (button.textContent = button.dataset.texto!), FEEDBACK_MS);
 }
 
 async function copyLink(figure: HTMLElement, button: HTMLElement): Promise<void> {
