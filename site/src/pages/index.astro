@@ -1,141 +1,92 @@
 ---
 import Base from "../layouts/Base.astro";
 import CaseCards from "../components/CaseCards.astro";
-import Disclaimer from "../components/ds/Disclaimer.astro";
-import SourceStamp from "../components/ds/SourceStamp.astro";
-import StatPanel from "../components/StatPanel.astro";
-import ClusterCards from "../components/viz/ClusterCards.astro";
-import RhythmChart from "../components/viz/RhythmChart.astro";
-import { dataStamp, formatDate, getSiteStats, listFindings } from "../lib/data";
-import { formatCompactEUR, formatCount, shortProcedure } from "../lib/ui";
+import DataTable from "../components/ds/DataTable.astro";
+import IdentifierField from "../components/ds/IdentifierField.astro";
+import MonthBars from "../components/ds/MonthBars.astro";
+import MoreRows from "../components/ds/MoreRows.astro";
+import Omnibox from "../components/ds/Omnibox.astro";
+import ReadingGuide from "../components/ds/ReadingGuide.astro";
+import SearchExamples from "../components/ds/SearchExamples.astro";
+import ShareGroups from "../components/ds/ShareGroups.astro";
+import StatPanel from "../components/ds/StatPanel.astro";
+import "../components/ds/home.css";
+import { identifierLines, monthRows, RECENT_COLUMNS, recentRows, searchExamples, shareGroups } from "../../../src/analysis/lib/home";
+import { dataStamp, getSearchIndex, getSiteStats, listFindings } from "../lib/data";
+import { formatCompactEUR, formatCount, formatDataDate } from "../lib/ui";
 
 const { corpus, feeds, viz } = getSiteStats();
+const index = getSearchIndex();
+const recent = feeds.recentTrackedContracts;
+const months = monthRows(viz.monthlyTracked, corpus.lastContractDate);
+const groups = shareGroups(viz.tierAPairs);
 const cases = listFindings();
-const recentContracts = feeds.recentTrackedContracts.slice(0, 8);
-const { tierAPairs, monthlyTracked: monthly } = viz;
+const stamp = dataStamp("EpT", "BASE");
 ---
 
 <Base
   title="escrutina.pt"
-  description="Explorador de referências cruzadas entre as declarações de titulares de cargos políticos e os contratos públicos adjudicados desde 2012."
+  description="Pesquise nas declarações de interesses dos titulares de cargos políticos e nos contratos públicos das entidades que declararam."
+  ownSearch
 >
-  <section class="hero" data-reveal>
-    <p class="eyebrow with-dot">
-      <span class="live-dot" aria-hidden="true"></span>
-      Dados públicos · Portugal
-      <span class="sep" aria-hidden="true">·</span>
-      contratos até <time datetime={corpus.lastContractDate}>{corpus.lastContractDate}</time>
-    </p>
-
-    <h1 class="display">
-      O que os titulares declaram,<br />
-      <em>e os contratos públicos das mesmas entidades.</em>
-    </h1>
-
-    <p class="deck">
-      Cruzamos as declarações dos titulares de cargos políticos com os
-      contratos públicos adjudicados desde 2012. Pesquise um titular, uma
-      entidade ou um NIF: cada página diz a fonte e a data dos dados.
-    </p>
-
-    <p class="tiny muted" style="margin-bottom: 0;">
-      Prima <kbd>/</kbd> em qualquer página para pesquisar.
-    </p>
-  </section>
-
-  <section data-reveal>
-    <StatPanel
-      columns={4}
-      items={[
-        {
-          label: "Contratos públicos",
-          value: formatCount(corpus.contracts),
-          note: `Portal BASE · ${corpus.contractYears[0]}–${corpus.contractYears[1]}`,
-        },
-        {
-          label: "Titulares",
-          value: formatCount(corpus.politicos),
-          note: `${formatCount(corpus.politicosWithLinks)} com entidades declaradas`,
-        },
-        {
-          label: "Entidades declaradas",
-          value: formatCount(corpus.companiesTracked),
-          note: `${formatCount(corpus.companiesWithContracts)} com contratos públicos`,
-        },
-        {
-          label: "Valor dos contratos",
-          value: formatCompactEUR(corpus.totalTrackedSupplierEUR),
-          note: "das entidades declaradas, como fornecedoras",
-        },
-      ]}
-    />
-    <SourceStamp {...dataStamp("EpT", "BASE")} />
-  </section>
-
-  {recentContracts.length > 0 && (
-    <section data-reveal>
-      <div class="feed">
-        <div class="feed-head">
-          <h3>Contratos recentes · entidades declaradas</h3>
-          <a href="/empresas" class="subtle-link">ver entidades →</a>
-        </div>
-        {recentContracts.map((c) => (
-          <a class="feed-row" href={`/empresas/${c.companyNif}`}>
-            <span class="feed-icon" aria-hidden="true">C</span>
-            <span class="feed-main">
-              <span class="feed-title">{c.companyName}</span>
-              <span class="feed-meta">
-                {formatDate(c.date)} · {shortProcedure(c.procedureType)} ·{" "}
-                {c.buyerName}
-              </span>
-            </span>
-            <span class="feed-value">{formatCompactEUR(c.valueEUR)}</span>
-          </a>
-        ))}
-      </div>
-      <SourceStamp {...dataStamp("BASE")} />
-    </section>
-  )}
-
-  {tierAPairs.length > 0 && (
-    <section data-reveal>
-      <div class="section-head">
-        <h2>Participações sociais declaradas em comum</h2>
-      </div>
-      <p class="small muted" style="max-width:68ch;">
-        Grupos de três ou mais, entre as {formatCount(tierAPairs.length)}{" "}
-        participações sociais declaradas em entidades com contratos.
-        Quadrados: entidades. Círculos: titulares. Uma linha é uma
-        participação declarada.
+  <div class="capa capa-inicio ink" slot="capa">
+    <div class="envolve">
+      <p class="sobretitulo">Explorador de registos públicos · Portugal</p>
+      <h1>Pesquise nas declarações de interesses e nos contratos públicos</h1>
+      <p>
+        O que os titulares de cargos políticos declararam à Entidade para a Transparência, e os contratos
+        que o Portal BASE regista para as mesmas entidades.
       </p>
-      <ClusterCards pairs={tierAPairs} max={8} />
-      <SourceStamp {...dataStamp("EpT", "BASE")} />
-    </section>
-  )}
-
-  {monthly.length > 0 && (
-    <section data-reveal>
-      <div class="section-head">
-        <h2>Contratos por mês · entidades declaradas</h2>
-      </div>
-      <p class="small muted" style="max-width:68ch;">
-        Contratos adjudicados por mês às entidades declaradas por titulares,
-        com as eleições assinaladas.
-      </p>
-      <RhythmChart monthly={monthly} />
-      <SourceStamp {...dataStamp("BASE")} />
-    </section>
-  )}
-
-  <section data-reveal>
-    <div class="section-head">
-      <h2>Casos publicados</h2>
-      <a href="/findings" class="mono small subtle-link">
-        ver todos →
-      </a>
+      <Omnibox snapshotDate={stamp.date} />
+      <SearchExamples examples={searchExamples(recent, index)} />
+      <IdentifierField lines={identifierLines(recent, index, 24, 36)} />
+      <StatPanel
+        scope="organisation"
+        stamp={stamp}
+        items={[
+          { label: "Contratos públicos", value: formatCount(corpus.contracts), note: `${corpus.contractYears[0]}–${corpus.contractYears[1]}` },
+          { label: "Último contrato", value: formatDataDate(corpus.lastContractDate), note: "data de assinatura" },
+          { label: "Valor dos contratos", value: formatCompactEUR(corpus.totalTrackedSupplierEUR), note: "das entidades declaradas, como fornecedoras" },
+          { label: "Entidades declaradas", value: formatCount(corpus.companiesTracked), note: `${formatCount(corpus.companiesWithContracts)} com contratos públicos` },
+          { label: "Titulares", value: formatCount(corpus.politicos), note: `${formatCount(corpus.politicosWithLinks)} com entidades declaradas` },
+        ]}
+      />
     </div>
-    {cases.length === 0 ? <p class="muted">Sem casos ainda.</p> : <CaseCards cases={cases.slice(0, 6)} />}
-  </section>
+  </div>
 
-  <Disclaimer />
+  {recent.length > 0 && (
+    <section id="contratos-recentes">
+      <MoreRows param="rec" total={recent.length} noun="contratos">
+        <DataTable
+          id="tabela-recentes"
+          scope="organisation"
+          caption="Contratos recentes com entidades declaradas"
+          empty="Sem contratos."
+          stamp={stamp}
+          columns={RECENT_COLUMNS}
+          rows={recentRows(recent)}
+        />
+      </MoreRows>
+      <p class="ds-previa-nota">
+        O preço é o do contrato entre o adjudicante e a fornecedora. A coluna «Titulares» diz quantos titulares
+        declararam uma ligação à fornecedora.
+      </p>
+    </section>
+  )}
+
+  {months.length > 0 && <MonthBars rows={months} stamp={stamp} />}
+
+  <ReadingGuide corpus={corpus} stamp={stamp} />
+
+  {groups.length > 0 && <ShareGroups groups={groups} pairs={viz.tierAPairs} stamp={stamp} />}
+
+  <section id="casos">
+    <h2>Casos publicados</h2>
+    {cases.length === 0 ? <p>Sem casos publicados.</p> : <CaseCards cases={cases} />}
+    <a class="ligacao" href="/findings/">Todos os casos publicados</a>
+  </section>
 </Base>
+
+<script>
+  import "../scripts/home";
+</script>

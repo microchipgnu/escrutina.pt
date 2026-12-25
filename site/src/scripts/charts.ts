@@ -10,7 +10,7 @@ const FEEDBACK_MS = 1600;
 /* ──────────── Address ──────────── */
 
 /** What a copied link may carry; each name may end in "-<group>". */
-const SHARED = /^(tab|med|gt|sob|grp|q|tipo|lig|com|ord|page)(-|$)/;
+const SHARED = /^(tab|med|gt|sob|grp|rec|q|tipo|lig|com|ord|page)(-|$)/;
 
 const figures = () => [...document.querySelectorAll<HTMLElement>("[data-figura]")];
 const measureParam = (figure: HTMLElement) => (figure.dataset.grupo ? `med-${figure.dataset.grupo}` : "med");
@@ -132,6 +132,8 @@ let byKeys = false;
 
 const plotOf = (target: EventTarget | null) => (target as Element | null)?.closest?.("[data-grafico]") ?? null;
 const marksOf = (plot: Element) => [...plot.querySelectorAll("[data-marca]")];
+/** Where the keyboard starts: the first mark, or the last in a drawing that opens on its end. */
+const startOf = (plot: Element) => (plot.getAttribute("data-inicio") === "fim" ? marksOf(plot).length - 1 : 0);
 
 function hideTip(): void {
   tip.hidden = true;
@@ -155,6 +157,16 @@ function highlight(mark: Element): void {
   };
   const svg = mark.ownerSVGElement!;
   svg.append(layer);
+  if (mark instanceof SVGLineElement) {
+    // Two crossing lines have the same box, so a line is followed, not framed.
+    for (const name of ["g-anel", "g-anel-tinta"]) {
+      const line = document.createElementNS(SVG, "line");
+      line.setAttribute("class", name);
+      for (const end of ["x1", "x2", "y1", "y2"]) line.setAttribute(end, mark.getAttribute(end)!);
+      layer.append(line);
+    }
+    return;
+  }
   frame("g-anel", mark.getBBox(), 2.75);
   frame("g-anel-tinta", mark.getBBox(), 1);
   const key = mark.getAttribute("data-do-ano") ?? mark.getAttribute("data-marca")!;
@@ -183,6 +195,7 @@ function place(target: Element, at?: { clientX: number; clientY: number }): void
 
 function showTip(target: Element, at?: { clientX: number; clientY: number }): void {
   byKeys = !at;
+  if (byKeys && target.closest("[data-desliza]")) target.scrollIntoView({ block: "nearest", inline: "center" });
   if (read !== target) {
     hideTip();
     read = target;
@@ -195,10 +208,22 @@ function showTip(target: Element, at?: { clientX: number; clientY: number }): vo
   place(target, at);
 }
 
-/** The nearest mark: first by column, then by height. */
+/** From a point of the window to a drawn line. */
+function distanceToLine(line: SVGLineElement, x: number, y: number): number {
+  const screen = line.getScreenCTM()!;
+  const end = (px: SVGAnimatedLength, py: SVGAnimatedLength) => new DOMPoint(px.baseVal.value, py.baseVal.value).matrixTransform(screen);
+  const [from, to] = [end(line.x1, line.y1), end(line.x2, line.y2)];
+  const [dx, dy] = [to.x - from.x, to.y - from.y];
+  const along = ((x - from.x) * dx + (y - from.y) * dy) / (dx * dx + dy * dy);
+  const at = Math.min(Math.max(along, 0), 1);
+  return Math.hypot(from.x + at * dx - x, from.y + at * dy - y);
+}
+
+/** The nearest mark: first by column, then by height. The boxes of slanted lines overlap, so a line is measured itself. */
 function nearest(plot: Element, { clientX, clientY }: PointerEvent): Element | undefined {
   const gap = (value: number, from: number, to: number) => Math.max(from - value, value - to, 0);
   const distance = (mark: Element) => {
+    if (mark instanceof SVGLineElement) return distanceToLine(mark, clientX, clientY);
     const box = mark.getBoundingClientRect();
     return gap(clientX, box.left, box.right) * 1000 + gap(clientY, box.top, box.bottom);
   };
@@ -220,7 +245,13 @@ function readWithKeys(event: KeyboardEvent): void {
   const marks = marksOf(plot);
   const last = marks.length - 1;
   const now = read ? marks.indexOf(read) : -1;
-  const next = { ArrowRight: Math.min(now + 1, last), ArrowLeft: Math.max(now - 1, 0), Home: 0, End: last }[event.key];
+  const start = startOf(plot);
+  const next = {
+    ArrowRight: now < 0 ? start : Math.min(now + 1, last),
+    ArrowLeft: now < 0 ? start : Math.max(now - 1, 0),
+    Home: 0,
+    End: last,
+  }[event.key];
   if (next === undefined) return;
   event.preventDefault();
   showTip(marks[next]!);
@@ -247,7 +278,7 @@ function mountTip(): void {
   document.addEventListener("focusin", (event) => {
     const target = event.target as Element;
     if (!target.matches(":focus-visible")) return;
-    const first = target.matches("[data-grafico]") ? marksOf(target)[0] : target.closest("[data-tip]:not([data-marca])");
+    const first = target.matches("[data-grafico]") ? marksOf(target)[startOf(target)] : target.closest("[data-tip]:not([data-marca])");
     if (first) showTip(first);
   });
   document.addEventListener("focusout", followFocus);

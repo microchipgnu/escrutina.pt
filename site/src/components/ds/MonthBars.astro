@@ -1,0 +1,133 @@
+---
+/**
+ * Contracts per month, one bar each, with the elections as lines of reference
+ * behind them. The one drawing that scrolls in its box when there is no room;
+ * it then opens on the latest months.
+ */
+import { MONTH_COLUMNS, type MonthRow } from "../../../../src/analysis/lib/home";
+import type { Stamp } from "../../../../src/analysis/lib/person-guard";
+import { formatCount, formatDataDate } from "../../lib/ui";
+import ChartFrame from "./ChartFrame.astro";
+
+interface Props {
+  rows: readonly MonthRow[];
+  stamp: Stamp;
+  group?: string;
+}
+
+const { rows, stamp, group } = Astro.props;
+const HEIGHT = 216;
+const TOP = 58;
+const BASE = 192;
+const EDGE = 2;
+/** Months that a year written beside its line takes up in the narrowest drawing. */
+const LABEL = 7;
+
+const contracts = (n: number) => `${formatCount(n)} ${n === 1 ? "contrato" : "contratos"}`;
+const uid = ["g-mes", group].filter(Boolean).join("-");
+const step = (100 - 2 * EDGE) / rows.length;
+const top = rows.reduce((a, b) => (b.value > a.value ? b : a));
+const [first, last] = [rows[0]!, rows.at(-1)!];
+const total = rows.reduce((n, r) => n + r.value, 0);
+
+const bars = rows.map((row, at) => {
+  const height = top.value > 0 ? (row.value / top.value) * (BASE - TOP) : 0;
+  return {
+    ...row,
+    box: { x: `${EDGE + (at + 0.1) * step}%`, y: BASE - height, width: `${0.8 * step}%`, height },
+    tip: [formatDataDate(row.key), contracts(row.value), row.election && `eleições ${row.election}`, row.partial && "mês incompleto"].filter(Boolean).join(" · "),
+  };
+});
+const marked = rows.flatMap((row, at) => (row.election ? [{ at, key: row.key, election: row.election }] : []));
+const elections = marked.map(({ at, key, election }, i) => {
+  const local = election === "autárquicas";
+  const before = (marked[i + 1]?.at ?? Infinity) - at < LABEL;
+  return {
+    election, year: key.slice(0, 4), x: `${EDGE + (at + 0.5) * step}%`,
+    y: local ? 12 : 28, dx: before ? -5 : 5, anchor: before ? "end" : "start",
+    mark: local ? "g-autarquicas" : "g-legislativas",
+  };
+});
+const years = Map.groupBy(rows.map((row, at) => ({ at, year: row.key.slice(0, 4) })), (m) => m.year);
+
+const legend = [
+  { mark: "serie", label: "contratos assinados no mês" } as const,
+  ...(last.partial ? [{ mark: "parcial", label: `mês incompleto${stamp.until ? `: contratos até ${formatDataDate(stamp.until)}` : ""}` } as const] : []),
+];
+---
+
+<ChartFrame
+  id="mes"
+  group={group}
+  title="Contratos por mês com entidades declaradas"
+  extent={`${formatDataDate(first.key)} a ${formatDataDate(last.key)}`}
+  subject="Entidades declaradas por titulares"
+  scope="organisation"
+  stamp={stamp}
+  file="inicio"
+  unit="um mês de assinatura"
+  views={[{
+    sentence:
+      `Número de contratos públicos, por mês de assinatura, em que a fornecedora é uma entidade declarada por pelo menos um titular: ${formatCount(total)} no total. ` +
+      `O mês com mais contratos é ${formatDataDate(top.key)}, com ${formatCount(top.value)}. ` +
+      "As linhas verticais são eleições: servem de referência de calendário, não de explicação.",
+    filter: "Nenhum. Todos os meses do período.",
+    order: "Do mês mais antigo para o mais recente",
+    legend, columns: MONTH_COLUMNS, rows,
+  }]}
+>
+  <div class="g-desliza" data-desliza>
+    <svg
+      class="g-svg"
+      width="100%"
+      height={HEIGHT}
+      role="group"
+      aria-roledescription="gráfico"
+      aria-label="Contratos por mês com entidades declaradas. Setas para percorrer os meses."
+      tabindex="0"
+      data-grafico
+      data-inicio="fim"
+    >
+      <defs>
+        {bars.filter((b) => b.partial).map((b) => <clipPath id={`${uid}-${b.key}`}><rect {...b.box} /></clipPath>)}
+      </defs>
+      <g aria-hidden="true">
+        {elections.map((e) => (
+          <>
+            <line class={e.mark} data-eleicao={e.election} x1={e.x} x2={e.x} y1={e.y - 10} y2={BASE} />
+            <text x={e.x} dx={e.dx} y={e.y} text-anchor={e.anchor}>{e.year}</text>
+          </>
+        ))}
+      </g>
+      <line class="g-eixo" x1="0" x2="100%" y1={TOP - 0.5} y2={TOP - 0.5} />
+      <text x="0" y={TOP - 8}>máx. {formatCount(top.value)} por mês</text>
+      <text class="g-max-fim" x="100%" y={TOP - 8} text-anchor="end">máx. {formatCount(top.value)}</text>
+      <line class="g-eixo" x1="0" x2="100%" y1={BASE + 0.5} y2={BASE + 0.5} />
+      {[...years].map(([year, months]) => (
+        <>
+          <line class="g-eixo" x1={`${EDGE + months[0]!.at * step}%`} x2={`${EDGE + months[0]!.at * step}%`} y1={BASE} y2={BASE + 5} />
+          <text class="g-ano" x={`${EDGE + ((months[0]!.at + months.at(-1)!.at + 1) / 2) * step}%`} y={HEIGHT - 6} text-anchor="middle" data-ano={year}>{year}</text>
+        </>
+      ))}
+      {/* The outline is clipped to the bar, so its box is the true height. */}
+      {bars.map((b) => (
+        <rect
+          class={b.partial ? "g-parcial" : "g-serie"}
+          {...b.box}
+          clip-path={b.partial ? `url(#${uid}-${b.key})` : undefined}
+          role="img"
+          aria-label={b.tip}
+          data-marca={b.key}
+          data-do-ano={b.key.slice(0, 4)}
+          data-valor={b.value}
+          data-tip={b.tip}
+        />
+      ))}
+    </svg>
+  </div>
+  <p class="g-deslize">Abre nos meses mais recentes. Deslize o gráfico para recuar até {formatDataDate(first.key)}.</p>
+  <ul class="g-legenda" slot="legenda">
+    <li><svg width="22" height="12" aria-hidden="true"><line class="g-autarquicas" x1="0" y1="6" x2="22" y2="6" /></svg><span>eleições autárquicas</span></li>
+    <li><svg width="22" height="12" aria-hidden="true"><line class="g-legislativas" x1="0" y1="6" x2="22" y2="6" /></svg><span>eleições legislativas</span></li>
+  </ul>
+</ChartFrame>

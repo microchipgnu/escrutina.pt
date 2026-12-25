@@ -226,8 +226,9 @@ async function checkRoutes(size) {
     check(`${at}: cabeçalho dentro do ecrã`, header.x === 0 && header.width === SIZES[size].width, header);
     const { page: sideways } = await s.page.evaluate(overflowReport);
     check(`${at}: sem deslocamento lateral`, sideways <= 0, sideways);
-    // A case has the date of its own data; the footer has that of the site.
-    const stamps = await s.page.locator("main .ds-fonte, .rodape .ds-fonte").evaluateAll((all) => all.map((e) => ({
+    // A case has the date of its own data; the footer has that of the site. The search panel, which the home page
+    // has in its body and the others in the header, gets its date when it opens (checkSnapshotDate).
+    const stamps = await s.page.locator("main .ds-fonte, .rodape .ds-fonte").evaluateAll((all) => all.filter((e) => !e.closest(".pesquisa-painel")).map((e) => ({
       text: e.textContent, source: !!e.querySelector("abbr"), dated: /dados de \d{1,2}\u00a0[a-z]{3}\u00a0\d{4}/.test(e.textContent), body: !!e.closest("main"),
     })));
     check(`${at}: cada fonte com a data dos dados`, (UNSTAMPED.includes(path) || stamps.some((e) => e.body)) && stamps.some((e) => !e.body) &&
@@ -235,8 +236,6 @@ async function checkRoutes(size) {
     const internal = (await s.page.content()).match(/.{0,40}(?:valueEUR|\btier\b|Exposição total).{0,20}/i);
     check(`${at}: sem termos internos`, !internal, internal?.[0]);
   }
-  await s.open("/");
-  await s.page.screenshot({ path: join(CAPTURES, `inicio-${size}-light.png`) });
   await s.context.close();
 }
 
@@ -1679,9 +1678,6 @@ async function checkNoPersonMoney(size) {
     check(`${label} ${path}: fonte e data`, (await page.locator("main .ds-fonte").first().innerText()).includes("dados de"));
     check(`${label} ${path}: sem deslocamento lateral`, (await page.evaluate(overflowReport)).page <= 0);
   }
-  await s.open("/");
-  const home = await page.locator("main").innerText();
-  check(`${label} início: sem listas de pessoas por valor`, !/Maiores exposições|Movimentos|Todos os pares|\btier\b/i.test(home));
   for (const path of ["/empresas/501082522/"]) {
     await s.open(path);
     const table = page.locator("#tabela-titulares");
@@ -1711,24 +1707,10 @@ const OLD_TABS = {
   680041982: ["fornecedor", "adjudicante", "concorrente", "por-ano", "politicos", "procedimentos"],
 };
 
-/** Controls of the earlier pages: bare tips, addresses of tabs, sorting and the next page of a list. */
+/** Controls of the earlier pages: addresses of tabs, sorting and the next page of a list. */
 async function checkLegacyControls() {
   const s = await session("desktop", "dark");
   const { page } = s;
-  // Only the home page still has marks outside the chart kit.
-  if (!VIEW_ROUTES.includes("/")) {
-    await s.open("/");
-    const old = page.locator("svg [data-tip]").first();
-    // Scrolling closes a tip: bring the mark into view first.
-    await old.scrollIntoViewIfNeeded();
-    await page.waitForTimeout(150);
-    await old.hover();
-    const tip = await tipState(page);
-    check("início: a dica serve os gráficos antigos", tip.visible && tip.inside && tip.text === (await old.getAttribute("data-tip")), tip);
-    await page.mouse.move(2, 2);
-    check("início: a dica fecha fora do gráfico", !(await tipState(page)).visible);
-  }
-
   const shown = () => page.locator("[role=tabpanel]:not([hidden])").evaluateAll((all) => all.map((e) => e.id).join());
   // The buyer page had no tabs then; its addresses are the ones it has now.
   const addresses = [...Object.entries(OLD_TABS).map(([nif, ids]) => [`/empresas/${nif}/`, ids]), ["/adjudicantes/501442600/", ["entidades", "titulares", "anos"]]];
@@ -1773,6 +1755,8 @@ const kit = {
   ROOT, DIST, CAPTURES, SIZES, THEMES, ENTITY, STATS, INDEX, EXAMPLES, MEASURES, ACCENT, DATES, DATED, UNTIL, LAST_YEAR, AXIS,
   origin, browser, check, session, themeOf, combobox, inWords, cents, parseCsv, download, plotIn, marksIn, tipState, holderFile, suppliersOf, lisbon,
   contrastReport, targetReport, overflowReport, markColours,
+  searchState, type, MONTHS, total, expectedMarks, EDGES, TITULARES, placeOf, overlapIn, LANES, OFFICE_ENDS, REVERSED,
+  checkFonts, checkSurface, checkOverlap,
 };
 
 try {

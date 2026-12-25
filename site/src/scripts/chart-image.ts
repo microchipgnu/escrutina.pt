@@ -7,7 +7,7 @@ const PAD = 16;
 const MIN_WIDTH = 480;
 const PNG_SCALE = 2;
 const STYLES = [
-  "fill", "stroke", "stroke-width", "stroke-dasharray", "stroke-linejoin", "paint-order", "clip-path", "display",
+  "fill", "stroke", "stroke-width", "stroke-dasharray", "stroke-linejoin", "paint-order", "clip-path", "display", "overflow",
   "font-family", "font-size", "font-weight", "letter-spacing", "text-anchor",
 ];
 const TITLE = { font: '700 16px "Arvo"', line: 22 };
@@ -30,7 +30,7 @@ function frozen(source: SVGElement): SVGElement {
   [copy, ...copy.querySelectorAll("*")].forEach((e, i) => {
     const style = getComputedStyle(originals[i]!);
     for (const { name } of [...e.attributes]) {
-      if (/^(class|style|role|tabindex|data-.*|aria-.*)$/.test(name)) e.removeAttribute(name);
+      if (/^(class|style|role|tabindex|href|data-.*|aria-.*)$/.test(name)) e.removeAttribute(name);
     }
     for (const name of STYLES) {
       const value = style.getPropertyValue(name);

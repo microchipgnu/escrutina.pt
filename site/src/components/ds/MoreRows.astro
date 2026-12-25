@@ -1,0 +1,25 @@
+---
+/**
+ * The first rows of the DataTable in the slot, and the rest on request. The
+ * choice stays in the address, as ?<param>=todos. scripts/home.ts runs it;
+ * without it every row shows.
+ */
+import { formatCount } from "../../lib/ui";
+
+interface Props {
+  param: string;
+  total: number;
+  /** What the rows are, in the plural. */
+  noun: string;
+}
+
+const { param, total, noun } = Astro.props;
+---
+
+<div class="ds-previa" data-previa={param}>
+  <slot />
+  <p class="g-mais">
+    <button type="button" class="botao" data-mostra="todos">Mostrar os {formatCount(total)} {noun}</button>
+    <button type="button" class="botao" data-mostra="" hidden>Mostrar menos</button>
+  </p>
+</div>

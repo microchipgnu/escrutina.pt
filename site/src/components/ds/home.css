@@ -1,0 +1,112 @@
+/* Components of the home page: cover, months, groups, guide and preview. */
+
+/* ─── Cover ─── */
+
+/* Over the body, so that the list of results is too. */
+.capa-inicio { position: relative; z-index: 1; }
+.capa-inicio h1 { max-width: 800px; }
+.capa-inicio .pesquisa { max-width: 640px; margin: var(--e4) auto 0; text-align: left; }
+.capa-inicio :is(.pesquisa, .ds-stats) p { max-width: none; margin: 0; font-size: var(--t-legenda); }
+.capa-inicio .ds-stats { margin: var(--e4) 0 0; background: var(--papel); text-align: left; }
+.capa-inicio .ds-stats .ds-fonte { padding: var(--e2) 0; }
+.capa .ds-exemplos, .ds-exemplos { margin: var(--e1) auto 0; font-size: var(--t-pequeno); }
+.ds-exemplos .g-accao { margin-left: var(--e2); }
+html:not([data-js]) .ds-exemplos { display: none; }
+/* Without the search the header is one line. */
+@media (min-width: 961px) {
+  .topo-linha > .menu-botao + .nav { grid-column: 2 / -1; }
+}
+@media (max-width: 960px) {
+  :root:has(.capa-inicio) { --cabecalho: 69px; }
+}
+
+.ds-campo {
+  height: 5.7em; margin-top: var(--e3); overflow: hidden; opacity: 0.45; color: var(--tinta2);
+  font: var(--t-legenda)/1.9 var(--mono); letter-spacing: 0; text-align: left; white-space: pre;
+  pointer-events: none; user-select: none;
+}
+.ds-campo div { width: max-content; }
+[data-js] .ds-campo div { animation: ds-campo 120s linear infinite alternate; }
+[data-js] .ds-campo div:nth-child(even) { animation-direction: alternate-reverse; }
+[data-js] .ds-campo[data-pausado] div { animation-play-state: paused; }
+@keyframes ds-campo { to { transform: translateX(-25%); } }
+.capa .ds-campo-nota, .ds-campo-nota { max-width: none; margin: 0; font-size: var(--t-legenda); color: var(--tinta2); }
+.ds-campo-nota .g-accao { margin-left: var(--e2); font-size: var(--t-legenda); }
+html:not([data-js]) .ds-campo-nota .g-accao { display: none; }
+@media (prefers-reduced-motion: reduce) {
+  [data-js] .ds-campo div { animation: none; }
+  .ds-campo-nota .g-accao { display: none; }
+}
+/* Beside the text, never under it. */
+@media (min-width: 1101px) {
+  .capa-inicio .ds-campo {
+    position: absolute; z-index: -1; inset: 0; height: auto; margin: 0;
+    mask-image: linear-gradient(90deg, black, transparent calc(50% - 400px), transparent calc(50% + 400px), black);
+  }
+}
+
+/* ─── Months ─── */
+
+/* Right to left, so that it opens on the latest months. */
+.g-desliza { direction: rtl; overflow-x: auto; overflow-y: hidden; }
+.g-desliza .g-svg { direction: ltr; min-width: 1000px; touch-action: pan-x pan-y; }
+.g-desliza .g-parcial { stroke-width: 2; }
+.g-svg .g-max-fim { display: none; }
+.g-deslize { display: none; margin: var(--e2) 0 0; font-size: var(--t-legenda); color: var(--tinta2); }
+@container (max-width: 999px) {
+  .g-deslize, .g-svg .g-max-fim { display: block; }
+}
+.g-autarquicas { stroke: var(--g2); stroke-width: 1.5; stroke-dasharray: 9 4; }
+.g-legislativas { stroke: var(--g2); stroke-width: 2; stroke-dasharray: 2 4; }
+/* Marks that only these charts have, after those of the kit. */
+.g > .g-legenda { margin-top: calc(-1 * var(--e2)); }
+
+/* ─── Groups ─── */
+
+.g-grupos { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--e3); margin-bottom: var(--e3); }
+.g-grupo { min-width: 0; padding: var(--e3); border: 1px solid var(--regua); }
+.g-grupo h4 { margin: 0 0 var(--e2); font: var(--t-legenda)/1.5 var(--mono); letter-spacing: -0.02em; text-transform: none; color: var(--tinta2); }
+@container (max-width: 960px) {
+  .g-grupos { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@container (max-width: 680px) {
+  .g-grupos { grid-template-columns: minmax(0, 1fr); }
+}
+.g-declarada { stroke: var(--g1); stroke-width: 1.5; stroke-dasharray: 4 3; }
+/* A finger on a line reads it instead of opening the nearest name. */
+.g-grupo .g-svg:hover { cursor: default; }
+.g-alvo { fill: none; pointer-events: all; }
+.g-no { overflow: visible; }
+.g-svg [data-nome] text { fill: var(--tinta); text-decoration: underline; text-decoration-color: var(--regua2); text-underline-offset: 3px; }
+.g-svg [data-nome]:hover text { text-decoration-color: currentColor; }
+/* The line being read: a band under a whole line of ink. */
+.g-lido line.g-anel { stroke-width: 7; }
+.g-lido line.g-anel-tinta { stroke-width: 1.5; }
+/* Until the script reads the address, the usual part of each width. */
+[data-js] [data-partes="grp"]:not([data-pronta]) .g-grupo:nth-child(n + 7) { display: none; }
+@media (max-width: 760px) {
+  [data-js] [data-partes="grp"]:not([data-pronta]) .g-grupo:nth-child(n + 3) { display: none; }
+}
+
+/* ─── Preview of a table ─── */
+
+.ds-previa-nota { max-width: 92ch; font-size: var(--t-legenda); color: var(--tinta2); }
+.ds-previa [hidden] { display: none; }
+.ds-previa .ds-tabela { margin-bottom: var(--e3); }
+[data-js] .ds-previa:not([data-pronta]) tbody tr:nth-child(n + 6) { display: none; }
+
+/* ─── Guide ─── */
+
+.ds-guia > p { max-width: 92ch; margin: var(--e3) 0 0; font-size: var(--t-pequeno); }
+.ds-guia-fontes { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--e3); }
+.ds-guia-fontes > div { min-width: 0; padding: var(--e3) var(--e4); border: 1px solid var(--regua2); }
+.ds-guia-fontes > [data-fonte="EpT"] { border-style: dashed; }
+.ds-guia-fontes p { margin: 0 0 var(--e2); font-size: var(--t-pequeno); }
+.ds-guia-fontes .ds-guia-linha { display: grid; grid-template-columns: auto minmax(64px, 140px) auto; justify-content: start; align-items: center; gap: var(--e3); margin: var(--e2) 0; font-size: var(--t-corpo); }
+.ds-guia-linha span { text-align: center; font-size: var(--t-legenda); color: var(--tinta2); }
+.ds-guia-linha em { font-style: normal; }
+.ds-guia-linha svg { display: block; }
+.g-contratada { stroke: var(--g1); stroke-width: 1.5; }
+@media (max-width: 760px) {
+  .ds-guia-fontes { grid-template-columns: minmax(0, 1fr); }
+}
