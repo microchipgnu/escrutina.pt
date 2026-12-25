@@ -40,7 +40,7 @@ html:not([data-js]) .ds-pesquisa { display: none; }
 .ds-falha { padding: var(--e3); }
 .ds-falha p { margin: 0 0 var(--e2); }
 .ds-resultado-topo { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 0 var(--e4); min-height: 48px; padding: 0 var(--e3); }
-.ds-resultado-topo h2 { margin: 0; font: inherit; }
+.ds-resultado-topo h2 { display: flex; align-items: center; margin: 0; font: inherit; }
 .ds-resultado-topo .ds-conta { margin-left: var(--e1); font-size: var(--t-pequeno); }
 .ds-resultado-nota { max-width: 92ch; margin: 0; padding: 0 var(--e3) var(--e2); font-size: var(--t-legenda); color: var(--tinta2); }
 .ds-resultado th { padding: var(--e2) var(--e3); font: 500 12px var(--sans); letter-spacing: 0.06em; text-transform: uppercase; color: var(--tinta2); vertical-align: bottom; }

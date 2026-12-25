@@ -34,8 +34,6 @@ const VIEWS = await Promise.all((existsSync(VIEW_DIR) ? readdirSync(VIEW_DIR) : 
 const VIEW_ROUTES = VIEWS.flatMap((v) => v.routes);
 /** Every route, whether or not a view file has taken it over. */
 const ROUTES = [...new Set([...LEGACY, ...DELIVERED, ...VIEW_ROUTES])];
-/** Lists that wait for their own section to say their source. */
-const UNSTAMPED = ["/adjudicantes/", "/adjudicantes/pagina/2/"];
 
 let passed = 0;
 const failures = [];
@@ -231,7 +229,7 @@ async function checkRoutes(size) {
     const stamps = await s.page.locator("main .ds-fonte, .rodape .ds-fonte").evaluateAll((all) => all.filter((e) => !e.closest(".pesquisa-painel")).map((e) => ({
       text: e.textContent, source: !!e.querySelector("abbr"), dated: /dados de \d{1,2}\u00a0[a-z]{3}\u00a0\d{4}/.test(e.textContent), body: !!e.closest("main"),
     })));
-    check(`${at}: cada fonte com a data dos dados`, (UNSTAMPED.includes(path) || stamps.some((e) => e.body)) && stamps.some((e) => !e.body) &&
+    check(`${at}: cada fonte com a data dos dados`, stamps.some((e) => e.body) && stamps.some((e) => !e.body) &&
       stamps.every((e) => e.source && e.dated) && stamps.at(-1).text.includes(DATED), stamps.filter((e) => !e.source || !e.dated).slice(0, 3));
     const internal = (await s.page.content()).match(/.{0,40}(?:valueEUR|\btier\b|Exposição total).{0,20}/i);
     check(`${at}: sem termos internos`, !internal, internal?.[0]);
@@ -266,7 +264,7 @@ async function checkNavigation() {
   const links = await s.page.locator(".nav a").evaluateAll((all) => all.map((a) => [a.textContent, a.getAttribute("href")]));
   const wanted = [
     ["Titulares", "/politicos/"], ["Entidades", "/empresas/"], ["Adjudicantes", "/adjudicantes/"],
-    ["Casos", "/findings/"], ["Metodologia", "/about/"],
+    ["Contratos", "/pesquisa/?tipo=k"], ["Casos", "/findings/"], ["Metodologia", "/about/"],
   ];
   check("menu: destinos", JSON.stringify(links) === JSON.stringify(wanted), links);
   check("menu: página atual", (await s.page.locator(".nav a[aria-current=page]").innerText()) === "Entidades");
@@ -292,7 +290,7 @@ async function checkPhoneMenu(theme) {
   check(`${label} menu: abre`, (await menu.isVisible()) && (await button.getAttribute("aria-expanded")) === "true");
   const boxes = await menu.locator("a, button").evaluateAll((all) =>
     all.map((e) => e.getBoundingClientRect()).map(({ left, right, top, bottom, height }) => ({ left, right, top, bottom, height })));
-  check(`${label} menu: numa coluna dentro do ecrã`, boxes.length === 6 && boxes.every((b, i) =>
+  check(`${label} menu: numa coluna dentro do ecrã`, boxes.length === 7 && boxes.every((b, i) =>
     b.left >= 0 && b.right <= 390 && b.bottom <= 844 && b.height >= 44 && b.left === boxes[0].left &&
     (i === 0 || b.top >= boxes[i - 1].bottom - 1)), boxes);
   await page.screenshot({ path: join(CAPTURES, `menu-phone-${theme}.png`) });
