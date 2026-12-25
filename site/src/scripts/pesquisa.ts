@@ -34,6 +34,8 @@ interface Source<T> {
   state: State;
   read(): Promise<T>;
   use(file: T): void;
+  /** What was read is not to be shown: a retry asks for the file again. */
+  drop(): void;
 }
 
 let catalog = EMPTY_CATALOG;
@@ -53,11 +55,19 @@ const index: Source<ExplorerIndex> = {
     }
   },
   use: (file) => (catalog = withIndex(catalog, file)),
+  drop() {
+    searchIndex.forget();
+    catalog = { ...EMPTY_CATALOG, records: { ...EMPTY_CATALOG.records, k: catalog.records.k } };
+  },
 };
 const contracts: Source<ContractsFile> = {
   state: "unread",
   read: () => contractsFile.read(day),
   use: (file) => (catalog = withContracts(catalog, file)),
+  drop() {
+    contractsFile.forget();
+    catalog = { ...catalog, records: { ...catalog.records, k: null } };
+  },
 };
 
 async function need<T>(source: Source<T>): Promise<void> {
@@ -163,7 +173,29 @@ function drawControls(results: Results): void {
   orders.value = query.order;
 }
 
-function drawGroup(type: Type, { query, counts, hits }: Results): void {
+const rowsOf = (type: Type, { query, hits }: Results) => (query.type === type ? hits[type] : hits[type].slice(0, PREVIEW));
+
+/** Every table of the view, or null when the guard refuses one: then its whole file failed. */
+function tablesOf(results: Results): Map<Type, HTMLTableElement> | null {
+  const tables = new Map<Type, HTMLTableElement>();
+  for (const type of typesOf(results.query)) {
+    const rows = rowsOf(type, results);
+    if (!rows.length) continue;
+    try {
+      const stamp = { sources: type === "k" ? ["BASE" as const] : ["EpT" as const, "BASE" as const], date: day };
+      tables.set(type, drawTable(resultTable(type, rows, [from, to]), { labelledBy: `resultado-${type}`, caption: TYPE_NAMES[type], stamp }));
+    } catch {
+      const source = fileOf(type);
+      source.state = "failed";
+      source.drop();
+      return null;
+    }
+  }
+  return tables;
+}
+
+function drawGroup(type: Type, results: Results, table: HTMLTableElement | undefined): void {
+  const { query, counts } = results;
   const group = get(`[data-grupo=${type}]`);
   const { state } = fileOf(type);
   const single = query.type === type;
@@ -171,14 +203,14 @@ function drawGroup(type: Type, { query, counts, hits }: Results): void {
   // In the view of every type, one that has nothing takes no room. A file that failed is not nothing.
   group.hidden = !typesOf(query).includes(type) || (total === null ? type !== "k" : total === 0);
   if (group.hidden) return void get("[data-linhas]", group).replaceChildren();
-  const rows = single ? hits[type] : hits[type].slice(0, PREVIEW);
+  const rows = rowsOf(type, results);
   group.toggleAttribute("data-previa", !single);
   get("[data-conta]", group).textContent = total === null ? "" : formatCount(total);
   const more = get<HTMLAnchorElement>("[data-ver]", group);
   more.hidden = single || !total;
   more.href = addressOf({ ...query, type, page: 1 });
   more.textContent = total === 1 ? "Ver o resultado" : `Ver ${type === "e" || type === "d" ? "as" : "os"} ${formatCount(total)}`;
-  get("[data-linhas]", group).replaceChildren(...(rows.length ? [drawTable(resultTable(type, rows, [from, to]), `resultado-${type}`)] : []));
+  get("[data-linhas]", group).replaceChildren(...(table ? [table] : []));
   const start = (query.page - 1) * PAGE_SIZE;
   get("[data-intervalo]", group).textContent = total === null
     ? isFault(state) ? "" : "A carregar os contratos…"
@@ -243,6 +275,9 @@ function drawMenu({ type }: Query): void {
 
 function draw(): void {
   const results = search(catalog, asked());
+  const tables = tablesOf(results);
+  // Without the refused file.
+  if (!tables) return draw();
   const { query, counts } = results;
   // What does not exist leaves the address; the last page is known only once its file is read.
   const known = query.type === null || counts[query.type] !== null;
@@ -251,7 +286,7 @@ function draw(): void {
   drawSummary(results);
   drawControls(results);
   drawFault("indice", index.state, "índice de pesquisa");
-  for (const type of TYPES) drawGroup(type, results);
+  for (const type of TYPES) drawGroup(type, results, tables.get(type));
   drawNotes(results);
   drawPages(results);
   drawMenu(query);

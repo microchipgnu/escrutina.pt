@@ -1,5 +1,5 @@
-/** A table of results, drawn as ds/DataTable draws one; it is ordered by the address and not by its columns. */
-import type { LinkLabel, YearCounts } from "../../../src/analysis/lib/person-guard";
+/** A table of results, checked and drawn as ds/DataTable does it; it is ordered by the address and not by its columns. */
+import { assertDataTable, assertNote, type DataTableProps, type LinkLabel, type Stamp, type YearCounts } from "../../../src/analysis/lib/person-guard";
 import type { ResultTable } from "../../../src/analysis/lib/search-tables";
 import { formatCell, isNumeric, SPARK_HEIGHT, sparkline } from "../lib/ui";
 
@@ -40,7 +40,11 @@ function content(type: string, value: Value, href: string | undefined, absent: s
   return href ? link(href, text) : element("span", {}, text);
 }
 
-export function drawTable({ columns, rows, absent, notes }: ResultTable, labelledBy: string): HTMLTableElement {
+/** Throws when the guard refuses the rows, before any of them is made. */
+export function drawTable(table: ResultTable, { labelledBy, caption, stamp }: { labelledBy: string; caption: string; stamp: Stamp }): HTMLTableElement {
+  const { scope, columns, rows, absent, notes } = table;
+  assertDataTable({ scope, columns, rows, id: labelledBy, caption, empty: "Sem resultados.", stamp } as DataTableProps);
+  for (const text of notes) if (text) assertNote({ scope, text });
   const heads = columns.map((c) => ({ key: c.key as string, label: c.label as string, type: "kind" in c ? c.kind : c.type }));
   const num = (type: string) => isNumeric(type) && "";
   return element("table", { role: "table", "aria-labelledby": labelledBy },
