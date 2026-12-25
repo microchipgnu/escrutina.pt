@@ -265,6 +265,18 @@ async function checkNavigation() {
     ["Contratos", "/pesquisa/?tipo=k"], ["Casos", "/findings/"], ["Exportar", "/exportar/"], ["Metodologia", "/about/"],
   ];
   check("menu: destinos", JSON.stringify(links) === JSON.stringify(wanted), links);
+  for (const width of [961, 1100, 1101, 1200, 1440]) {
+    await s.page.setViewportSize({ width, height: 900 });
+    const { shown, tight, sideways } = await s.page.locator(".nav").evaluate((nav) => {
+      const all = [...nav.querySelectorAll("a")].filter((a) => a.checkVisibility());
+      const range = document.createRange();
+      const words = all.map((a) => { range.selectNodeContents(a); return range.getBoundingClientRect(); });
+      return { shown: all.length, tight: words.filter((w, i) => i > 0 && w.left < words[i - 1].right + 8).length, sideways: document.documentElement.scrollWidth - innerWidth };
+    });
+    const button = await s.page.getByRole("button", { name: "Menu" }).isVisible();
+    check(`menu a ${width} px: numa linha sem nomes sobrepostos, ou atrás do botão`, tight === 0 && sideways <= 0 && (button ? shown === 0 : shown === wanted.length), [shown, tight, sideways, button]);
+  }
+  await s.page.setViewportSize(SIZES.desktop);
   check("menu: página atual", (await s.page.locator(".nav a[aria-current=page]").innerText()) === "Entidades");
   await s.page.keyboard.press("Tab");
   check("teclado: saltar para o conteúdo", await s.page.locator(".saltar").evaluate((e) => e === document.activeElement));

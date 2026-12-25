@@ -13,10 +13,10 @@
 .ds-exemplos .g-accao { margin-left: var(--e2); }
 html:not([data-js]) .ds-exemplos { display: none; }
 /* Without the search the header is one line. */
-@media (min-width: 961px) {
+@media (min-width: 1101px) {
   .topo-linha > .menu-botao + .nav { grid-column: 2 / -1; }
 }
-@media (max-width: 960px) {
+@media (max-width: 1100px) {
   :root:has(.capa-inicio) { --cabecalho: 69px; }
 }
 
