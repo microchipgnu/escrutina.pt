@@ -101,11 +101,11 @@ export default async function checkCases(kit) {
     check(`${at}: nada a amarelo`, !now.accent);
 
     await page.locator("#g-sob [data-exportar]:visible").click();
-    const dialog = page.locator("#g-sob dialog");
+    const dialog = page.locator("dialog[open]");
     const scope = await dialog.innerText();
     check(`${at}: exportar diz o âmbito`, scope.includes("Só a extração citada pelo caso") && scope.includes(`${now.table.length} linhas`) && scope.includes(words(f.generatedAt)), scope);
-    const got = await download(page, () => dialog.getByRole("button", { name: "Descarregar CSV" }).click());
-    await dialog.getByRole("button", { name: "Voltar ao gráfico" }).click();
+    const got = await download(page, () => dialog.getByRole("button", { name: /^Descarregar · .+ · CSV$/ }).click());
+    await dialog.getByRole("button", { name: "Voltar à página" }).click();
     const csv = got.bytes.toString("utf8");
     const rows = parseCsv(csv);
     check(`${at}: CSV = tabela`, rows.length === now.table.length && rows.every((row, i) => Object.entries(now.table[i]).every(([key, value]) => row[key] === value)), rows[0]);

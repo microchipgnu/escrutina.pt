@@ -5,6 +5,7 @@
  */
 import { citationOf, datasetProblem, exportFile, factsOf, fieldsOf, fileNameOf, FORMATS, previewOf, type Dataset, type Format } from "../../../src/analysis/lib/export";
 import { counted, number } from "../../../src/analysis/lib/words";
+import { answer } from "./announce";
 import { element } from "./element";
 import { choicesIn, type Choice } from "./export-data";
 import { copy, copyLink, save } from "./share";
@@ -27,10 +28,10 @@ function today(): string {
 }
 
 function drawChoices(): void {
-  const groups = Map.groupBy(choices, (c) => c.group);
-  get("[data-conjuntos]").replaceChildren(...[...groups].flatMap(([group, own]) => [
-    ...(groups.size > 1 ? [element("h4", {}, group)] : []),
-    ...own.map((c) => element("label", { class: "ds-conjunto" },
+  const groups = [...new Set(choices.map((c) => c.group))];
+  get("[data-conjuntos]").replaceChildren(...groups.flatMap((group) => [
+    ...(groups.length > 1 ? [element("h4", {}, group)] : []),
+    ...choices.filter((c) => c.group === group).map((c) => element("label", { class: "ds-conjunto" },
       element("input", { type: "radio", name: "conjunto", value: c.key, checked: c.key === chosen && "" }),
       element("span", {}, c.name, ...(c.detail ? [element("small", {}, c.detail)] : [])))),
   ]));
@@ -132,11 +133,19 @@ export function offerInstead(own: NonNullable<typeof provide>): void {
 
 /** What the reader has in front of them: the table of the open tab, or else the first one on screen. */
 function inFront(area: ParentNode, all: readonly Choice[]): string | null {
-  const seen = all.filter((c) => document.getElementById(c.key)?.checkVisibility());
+  const seen = all.filter((c) => document.getElementById(c.key)?.getClientRects().length);
   return (seen.find((c) => document.getElementById(c.key)!.closest("[role=tabpanel]")) ?? seen[0] ?? all[0])?.key ?? null;
 }
 
-function openPage(button: HTMLElement): void {
+async function openPage(button: HTMLElement): Promise<void> {
+  // What reads the whole of a list is asked for with it, not with every page.
+  if (!provide && document.querySelector("[data-ficheiros-da-pesquisa]")) {
+    try {
+      await import("./export-lists");
+    } catch {
+      return answer(button, "Não foi possível abrir");
+    }
+  }
   if (provide) {
     const own = provide();
     return open(button, own.choices, own.chosen);
@@ -159,7 +168,7 @@ export function mountExport(): void {
   if (!panel) return;
   document.addEventListener("click", (event) => {
     const button = (event.target as Element).closest<HTMLElement>("button");
-    if (button?.matches("[data-exportar-pagina]")) openPage(button);
+    if (button?.matches("[data-exportar-pagina]")) void openPage(button);
     else if (button?.matches("[data-exportar]")) openChart(button);
   });
   panel.addEventListener("change", (event) => {

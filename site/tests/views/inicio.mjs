@@ -46,10 +46,10 @@ export default async function inicio(kit) {
   };
   const file = async (page, id) => {
     await page.locator(`#${id} [data-exportar]:visible`).click();
-    const dialog = page.locator(`#${id} dialog`);
+    const dialog = page.locator("dialog[open]");
     const scope = await dialog.innerText();
-    const got = await download(page, () => dialog.getByRole("button", { name: "Descarregar CSV" }).click());
-    await dialog.getByRole("button", { name: "Voltar ao gráfico" }).click();
+    const got = await download(page, () => dialog.getByRole("button", { name: /^Descarregar · .+ · CSV$/ }).click());
+    await dialog.getByRole("button", { name: "Voltar à página" }).click();
     return { scope, name: got.name, rows: parseCsv(got.bytes.toString("utf8")) };
   };
   const agree = (rows, table) => rows.length === table.length && rows.every((row, i) => Object.entries(table[i]).every(([key, value]) => row[key] === value));
@@ -581,6 +581,26 @@ export default async function inicio(kit) {
     await s.context.close();
   }
 
+  /** Names of the groups on the narrowest phones: inside the drawing, or at 320 px inside its card. */
+  async function checkGroupNames() {
+    for (const [width, frame] of [[1440, "svg"], [390, "svg"], [375, "svg"], [360, "svg"], [320, ".g-grupo"]]) {
+      const s = await session("phone", "light", { viewport: { width, height: 800 } });
+      await s.open("/?grp=todos");
+      await s.page.evaluate(() => document.fonts.ready);
+      const { count, out, unnamed } = await s.page.locator("#g-grupos").evaluate((figure, frame) => {
+        const names = [...figure.querySelectorAll("[data-nome]")];
+        const texts = names.flatMap((a) => [...a.querySelectorAll("text")]);
+        return {
+          count: texts.length,
+          out: texts.filter((t) => { const [box, edge] = [t.getBoundingClientRect(), t.closest(frame).getBoundingClientRect()]; return box.right > edge.right + 0.5 || box.left < edge.left - 0.5; }).map((t) => t.textContent),
+          unnamed: names.filter((a) => !a.getAttribute("aria-label").replace(/\s/g, "").startsWith(a.querySelector("text").textContent.replace(/[\s…]/g, ""))).length,
+        };
+      }, frame);
+      check(`${width} px grupos: nomes dentro ${frame === "svg" ? "do desenho" : "do cartão"}, e por inteiro na ligação`, count > 60 && out.length === 0 && unnamed === 0, [count, out, unnamed]);
+      await s.context.close();
+    }
+  }
+
   for (const size of Object.keys(SIZES)) {
     for (const theme of THEMES) {
       await checkCover(size, theme);
@@ -593,4 +613,5 @@ export default async function inicio(kit) {
     }
     await checkMotion(size);
   }
+  await checkGroupNames();
 }

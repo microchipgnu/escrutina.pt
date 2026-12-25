@@ -17,7 +17,3 @@ const { date, until } = dataStamp("EpT", "BASE");
 <div data-ficheiros-da-pesquisa data-lista={list} data-snapshot={date} data-ate={until} data-anos={getSiteStats().corpus.contractYears.join("-")}>
   {list ? <ExportAction /> : <ExportPanel inline />}
 </div>
-
-<script>
-  import "../../scripts/export-lists";
-</script>

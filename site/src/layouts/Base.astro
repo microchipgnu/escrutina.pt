@@ -158,33 +158,5 @@ const stats = getSiteStats();
     <script>
       import "../scripts/shell";
     </script>
-
-    <script is:inline>
-      (function () {
-        if (!("IntersectionObserver" in window)) {
-          document.querySelectorAll("[data-reveal]").forEach(function (el) {
-            el.classList.add("in");
-          });
-          return;
-        }
-        var observer = new IntersectionObserver(
-          function (entries) {
-            entries.forEach(function (entry) {
-              if (entry.isIntersecting) {
-                entry.target.classList.add("in");
-                observer.unobserve(entry.target);
-              }
-            });
-          },
-          { rootMargin: "0px 0px -10% 0px", threshold: 0.05 },
-        );
-        document
-          .querySelectorAll("[data-reveal]")
-          .forEach(function (el, i) {
-            el.style.setProperty("--reveal-index", String(i % 4));
-            observer.observe(el);
-          });
-      })();
-    </script>
   </body>
 </html>

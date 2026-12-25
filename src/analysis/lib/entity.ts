@@ -39,6 +39,8 @@ export interface EntityActivity {
   topBuyers: readonly (Amount & { nif: string | null; name: string })[];
   distinctBuyers: number;
   discounts: { withAnuncioCount: number; histogram?: readonly number[] };
+  /** The listed contracts, those of the largest price. */
+  supplierTop?: readonly EntityContract[];
 }
 
 /** Whether the page of an entity says what its contracts are worth. With a personal number it only counts them. */
@@ -313,6 +315,8 @@ export function discountChart(entity: EntitySubject, bounds: readonly number[], 
   const all = sum(baseline);
   const bands = discountBands(bounds);
   if (histogram.length !== bands.length || baseline.length !== bands.length || !(all > 0)) throw new Error("gráfico: escalões de desconto inválidos");
+  // The histogram has them in its last band; which they are is known only of the listed contracts.
+  const below = (activity.supplierTop ?? []).filter((c) => c.discountPct != null && c.discountPct > 1).length;
   const one = (1 / sample).toLocaleString("pt-PT", { style: "percent", maximumFractionDigits: 1 });
   return {
     ...identity(entity),
@@ -326,7 +330,8 @@ export function discountChart(entity: EntitySubject, bounds: readonly number[], 
         `em que a entidade ${name} é fornecedora e há os dois preços. Cada contrato pesa ${one}. ` +
         (withAnuncioCount === sample ? "" : `Com preço base publicado há ${contracts(withAnuncioCount)}. `) +
         `O traço interrompido mostra a mesma distribuição nos ${contracts(all)} de todas as entidades declaradas. ` +
-        "Abaixo de 0%, o preço contratual é superior ao preço base.",
+        "Abaixo de 0%, o preço contratual é superior ao preço base." +
+        (below > 0 ? ` «${bands.at(-1)}» inclui ${contracts(below)} cuja correção deixou o preço abaixo de zero.` : ""),
       filter: "Só os contratos com preço base publicado no anúncio e preço contratual.",
       order: "Do menor desconto para o maior",
       legend: [

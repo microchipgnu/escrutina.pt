@@ -72,6 +72,10 @@ html:not([data-js]) .ds-campo-nota .g-accao { display: none; }
 @container (max-width: 680px) {
   .g-grupos { grid-template-columns: minmax(0, 1fr); }
 }
+/* The longest line of a name still fits beside the lines. */
+@container (max-width: 300px) {
+  .g-grupo .g-svg text { font-size: 10px; }
+}
 .g-declarada { stroke: var(--g1); stroke-width: 1.5; stroke-dasharray: 4 3; }
 /* A finger on a line reads it instead of opening the nearest name. */
 .g-grupo .g-svg:hover { cursor: default; }

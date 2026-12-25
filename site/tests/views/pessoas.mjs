@@ -84,7 +84,7 @@ export default async function pessoas(kit) {
   };
   const csvOf = async (page, id) => {
     await page.locator(`#${id} [data-exportar]:visible`).click();
-    const dialog = page.locator(`#${id} dialog`);
+    const dialog = page.locator("dialog[open]");
     const file = await download(page, () => dialog.locator("[data-descarregar]").click());
     await dialog.locator("[data-voltar]").click();
     return file.bytes.toString("utf8");

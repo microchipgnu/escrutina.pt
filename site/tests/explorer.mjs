@@ -20,20 +20,18 @@ const TYPES = {
   ".html": "text/html; charset=utf-8", ".css": "text/css", ".js": "text/javascript",
   ".json": "application/json", ".svg": "image/svg+xml", ".woff2": "font/woff2", ".png": "image/png",
 };
-const LEGACY = [
+const PAGES = [
   "/", "/politicos/", "/politicos/pagina/2/", "/politicos/5204/",
   "/empresas/", "/empresas/501082522/", "/adjudicantes/", "/adjudicantes/501442600/", "/findings/",
-  "/adjudicantes/pagina/2/", "/findings/2026-04-celia-marques-odraude/", "/findings/2026-04-rodrigues-pinheiro-territorio-xxi/",
+  "/adjudicantes/pagina/2/", "/exportar/", "/design/", "/about/", "/findings/2026-04-celia-marques-odraude/", "/findings/2026-04-rodrigues-pinheiro-territorio-xxi/",
 ];
-const DELIVERED = ["/design/", "/about/"];
 const ENTITY = JSON.parse(readFileSync(join(ROOT, "datasets/rollups/empresas/501082522.json"), "utf8"));
 const STATS = JSON.parse(readFileSync(join(ROOT, "datasets/rollups/stats.json"), "utf8"));
 const INDEX = JSON.parse(readFileSync(join(ROOT, "datasets/rollups/search-index.json"), "utf8"));
 const VIEW_DIR = join(ROOT, "site/tests/views");
 const VIEWS = await Promise.all((existsSync(VIEW_DIR) ? readdirSync(VIEW_DIR) : []).filter((f) => f.endsWith(".mjs")).sort().map((f) => import(join(VIEW_DIR, f))));
 const VIEW_ROUTES = VIEWS.flatMap((v) => v.routes);
-/** Every route, whether or not a view file has taken it over. */
-const ROUTES = [...new Set([...LEGACY, ...DELIVERED, ...VIEW_ROUTES])];
+const ROUTES = [...new Set([...PAGES, ...VIEW_ROUTES])];
 
 let passed = 0;
 const failures = [];
@@ -264,7 +262,7 @@ async function checkNavigation() {
   const links = await s.page.locator(".nav a").evaluateAll((all) => all.map((a) => [a.textContent, a.getAttribute("href")]));
   const wanted = [
     ["Titulares", "/politicos/"], ["Entidades", "/empresas/"], ["Adjudicantes", "/adjudicantes/"],
-    ["Contratos", "/pesquisa/?tipo=k"], ["Casos", "/findings/"], ["Metodologia", "/about/"],
+    ["Contratos", "/pesquisa/?tipo=k"], ["Casos", "/findings/"], ["Exportar", "/exportar/"], ["Metodologia", "/about/"],
   ];
   check("menu: destinos", JSON.stringify(links) === JSON.stringify(wanted), links);
   check("menu: página atual", (await s.page.locator(".nav a[aria-current=page]").innerText()) === "Entidades");
@@ -290,7 +288,7 @@ async function checkPhoneMenu(theme) {
   check(`${label} menu: abre`, (await menu.isVisible()) && (await button.getAttribute("aria-expanded")) === "true");
   const boxes = await menu.locator("a, button").evaluateAll((all) =>
     all.map((e) => e.getBoundingClientRect()).map(({ left, right, top, bottom, height }) => ({ left, right, top, bottom, height })));
-  check(`${label} menu: numa coluna dentro do ecrã`, boxes.length === 7 && boxes.every((b, i) =>
+  check(`${label} menu: numa coluna dentro do ecrã`, boxes.length === 8 && boxes.every((b, i) =>
     b.left >= 0 && b.right <= 390 && b.bottom <= 844 && b.height >= 44 && b.left === boxes[0].left &&
     (i === 0 || b.top >= boxes[i - 1].bottom - 1)), boxes);
   await page.screenshot({ path: join(CAPTURES, `menu-phone-${theme}.png`) });
@@ -891,19 +889,19 @@ async function checkChartRows(size, theme) {
         }), [now.marks[0], now.shown[0]]);
 
         await page.locator(`#${id} [data-exportar]:visible`).click();
-        const dialog = page.locator(`#${id} dialog`);
+        const dialog = page.locator("dialog[open]");
         const scope = await dialog.innerText();
         check(`${at}: âmbito antes de descarregar`, [`${wanted.length} linhas`, "Filtros", "Ordem", "BASE", DATED, measure === "valor" ? "Valor (€)" : "Contratos"]
           .every((part) => scope.includes(part)), scope);
         const box = await dialog.boundingBox();
         check(`${at}: âmbito dentro do ecrã`, box.x >= 0 && box.x + box.width <= SIZES[size].width && box.y >= 0 && box.y + box.height <= SIZES[size].height, box);
-        const file = await download(page, () => dialog.getByRole("button", { name: "Descarregar CSV" }).click());
+        const file = await download(page, () => dialog.getByRole("button", { name: /^Descarregar · .+ · CSV$/ }).click());
         const rows = parseCsv(file.bytes.toString("utf8"));
         check(`${at}: CSV = marcas`, same(pairs(rows, column), wanted), rows);
         check(`${at}: CSV com fonte e datas`, file.name.includes(measure) && rows.every((r) =>
           r.fonte === "Portal BASE" && r.data_dos_dados === DATES[0] && r.contratos_ate === DATES[1]), file.name);
         const address = page.url();
-        await dialog.getByRole("button", { name: "Voltar ao gráfico" }).click();
+        await dialog.getByRole("button", { name: "Voltar à página" }).click();
         check(`${at}: voltar mantém a vista`, page.url() === address && !(await dialog.isVisible()) &&
           (await page.locator(`#${id} [data-exportar]:visible`).evaluate((e) => e === document.activeElement)));
         check(`${at}: o botão conta as linhas`, now.button === `Exportar CSV · ${wanted.length} linhas`, now.button);
@@ -1113,16 +1111,16 @@ async function checkEdgeCases(size, theme) {
         check(`${at}: legenda só do que há`, same(now.legend, legend), now.legend);
 
         await page.locator(`#${id} [data-exportar]:visible`).click();
-        const dialog = page.locator(`#${id} dialog`);
+        const dialog = page.locator("dialog[open]");
         const words = `${await page.locator(`#${id} figcaption`).innerText()} ${await dialog.innerText()}`;
         check(`${at}: restantes só quando os há, e no singular quando é um`,
           words.includes("restantes") === others > 1 && words.includes("o restante") === (others === 1), words);
         check(`${at}: linhas no singular e no plural`, words.includes(wanted.length === 1 ? "1 linha, é um" : `${wanted.length} linhas, cada uma é um`), words);
         check(`${at}: contratos no singular e no plural`, !/\b1 contratos/.test(words) &&
           (measure !== "valor" || words.includes(contracts === 1 ? "do 1 contrato " : `dos ${contracts} contratos `)), words);
-        const file = await download(page, () => dialog.getByRole("button", { name: "Descarregar CSV" }).click());
+        const file = await download(page, () => dialog.getByRole("button", { name: /^Descarregar · .+ · CSV$/ }).click());
         check(`${at}: CSV = marcas`, file.name.includes(nif) && same(pairs(parseCsv(file.bytes.toString("utf8"))), wanted), file.name);
-        await dialog.getByRole("button", { name: "Voltar ao gráfico" }).click();
+        await dialog.getByRole("button", { name: "Voltar à página" }).click();
         await page.locator(`#${id} [data-copiar-ligacao]`).click();
         await page.locator(`#${id}`).getByRole("button", { name: "Ligação copiada" }).waitFor();
         const link = new URL(await page.evaluate(() => navigator.clipboard.readText()));
@@ -1164,11 +1162,11 @@ async function checkSingleMeasure(size) {
       check(`${at}: exportar à vista`, (await button.count()) === 1);
       if (!(await button.count())) continue;
       await button.click();
-      const dialog = page.locator(`#${id} dialog`);
+      const dialog = page.locator("dialog[open]");
       check(`${at}: âmbito com a medida`, /Medida\s+Contratos/.test(await dialog.innerText()));
-      const file = await download(page, () => dialog.getByRole("button", { name: "Descarregar CSV" }).click());
+      const file = await download(page, () => dialog.getByRole("button", { name: /^Descarregar · .+ · CSV$/ }).click());
       check(`${at}: CSV = marcas`, file.name.includes("contagem-contratos") && pairs(parseCsv(file.bytes.toString("utf8"))) === wanted, file.name);
-      await dialog.getByRole("button", { name: "Voltar ao gráfico" }).click();
+      await dialog.getByRole("button", { name: "Voltar à página" }).click();
       if (chart === "adj") continue;
       const svg = (await download(page, () => page.locator(`#${id} [data-imagem=svg]`).click())).bytes.toString("utf8");
       check(`${at}: SVG com a medida e as barras`, /· Contratos</.test(svg.replace(/<\/text><text[^>]*>/g, " ")) && (svg.match(/<rect/g) ?? []).length >= now.marks.length);
@@ -1539,7 +1537,7 @@ async function checkOfficeEnds(size, [id, role, start, end, count]) {
     check(`${at}, na barra e na dica`, rows.every(({ mark }) => note ? !mark.bar && mark.tip.includes(note) && mark.text.includes(note) : mark.closed === !!end && Math.abs(mark.bar.to - (end ? placeOf(end, 1) : 1)) < 0.003 &&
       (end ? mark.tip.includes(inWords(end.split("-"))) : mark.tip.includes("sem data de fim"))), rows.map((r) => r.mark));
     await page.locator("#g-sob [data-exportar]:visible").click();
-    const got = await download(page, () => page.locator("#g-sob dialog").getByRole("button", { name: "Descarregar CSV" }).click());
+    const got = await download(page, () => page.locator("dialog[open]").getByRole("button", { name: /^Descarregar · .+ · CSV$/ }).click());
     const saved = parseCsv(got.bytes.toString("utf8")).filter((r) => r.lane === LANES.cargo && r.detail.startsWith(`${role} · `) && r.startDate === start);
     check(`${at}, no ficheiro`, saved.length === rows.length && saved.every((r) => r.endDate === end && r.detail.includes(REVERSED) === !!note), saved);
   }
@@ -1559,10 +1557,10 @@ async function checkTitularControls(size) {
   check(`${at}: ${usual} entidades à chegada`, (await shown()) === usual);
   const file = async () => {
     await page.locator("#g-sob [data-exportar]:visible").click();
-    const dialog = page.locator("#g-sob dialog");
+    const dialog = page.locator("dialog[open]");
     const scope = await dialog.innerText();
-    const got = await download(page, () => dialog.getByRole("button", { name: "Descarregar CSV" }).click());
-    await dialog.getByRole("button", { name: "Voltar ao gráfico" }).click();
+    const got = await download(page, () => dialog.getByRole("button", { name: /^Descarregar · .+ · CSV$/ }).click());
+    await dialog.getByRole("button", { name: "Voltar à página" }).click();
     return { scope, name: got.name, rows: parseCsv(got.bytes.toString("utf8")) };
   };
   const same = (rows, table) => rows.length === table.length && rows.every((row, i) => Object.entries(table[i]).every(([key, value]) => row[key] === value));
@@ -1684,8 +1682,8 @@ const OLD_TABS = {
   680041982: ["fornecedor", "adjudicante", "concorrente", "por-ano", "politicos", "procedimentos"],
 };
 
-/** Controls of the earlier pages: addresses of tabs, sorting and the next page of a list. */
-async function checkLegacyControls() {
+/** Addresses of tabs, sorting and the next page of a list. */
+async function checkControls() {
   const s = await session("desktop", "dark");
   const { page } = s;
   const shown = () => page.locator("[role=tabpanel]:not([hidden])").evaluateAll((all) => all.map((e) => e.id).join());
@@ -1739,7 +1737,7 @@ const kit = {
 try {
   for (const size of Object.keys(SIZES)) {
     for (const theme of THEMES) {
-      for (const path of [...DELIVERED, ...VIEW_ROUTES]) await checkSurface(size, theme, path);
+      for (const path of ROUTES) await checkSurface(size, theme, path);
       await checkHomonyms(size, theme);
       await checkLateRead(size, theme);
       await checkChartRows(size, theme);
@@ -1772,7 +1770,7 @@ try {
   await checkNavigation();
   await checkBackNavigation();
   await checkPreviews();
-  await checkLegacyControls();
+  await checkControls();
   for (const view of VIEWS) await view.default(kit);
 } catch (error) {
   check("execução completa", false, String(error?.stack ?? error));

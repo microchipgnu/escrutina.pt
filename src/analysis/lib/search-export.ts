@@ -6,7 +6,11 @@
 import { fileBase, type Dataset } from "./export.ts";
 import { field, linkLabel, type Stamp } from "./person-guard.ts";
 import { listedBuyers, type ContractsFile, type ExplorerIndex } from "./search-files.ts";
-import { EMPTY_CATALOG, TYPE_NAMES, readQuery, search, withContracts, withIndex, type Hit, type Order, type Query, type Results, type Type } from "./search-results.ts";
+import {
+  EMPTY_CATALOG, NO_BUYER, readQuery, readTerms, search, TYPE_NAMES, withContracts, withIndex,
+  type Hit, type Order, type Query, type Results, type Type,
+} from "./search-results.ts";
+import { fold } from "./search-suggestions.ts";
 import { BUYER_LIST_COLUMNS, buyerListRow, resultTable } from "./search-tables.ts";
 
 type Axis = readonly [from: number, to: number];
@@ -46,7 +50,7 @@ const TIES: Record<Exclude<Order, "rel">, string> = {
   valor: "do maior para o menor, depois por nome; sem valor, no fim",
 };
 function orderText({ type, q, order }: Query): string {
-  const tie = order !== "rel" ? TIES[order] : type !== "k" ? "depois por nome" : q ? "depois por data, da mais recente para a mais antiga" : "sem data de assinatura no fim";
+  const tie = order !== "rel" ? TIES[order] : type !== "k" ? "depois por nome" : q ? "depois por data, da mais recente para a mais antiga; sem data de assinatura no fim" : "na mesma data por nome do adjudicante; sem data de assinatura no fim";
   const name = orderName(order, { type, q });
   return `${type === null ? `Por tipo; em cada um, ${name.replace(/^[RV]|^Nome/, (start) => start.toLowerCase())}` : name}, ${tie}`;
 }
@@ -64,16 +68,25 @@ function typed(type: Type, hits: readonly Hit[], axis: Axis): Pick<Dataset, "sco
 const ALL_FIELDS = "Esta vista mistura tipos de registo, por isso o ficheiro só tem quatro campos. Com um tipo escolhido na pesquisa, leva todos os campos desse tipo.";
 const NAMES = "O nome de um contrato é o do adjudicante; o de um caso, o seu título; o de uma declaração, o do titular";
 
+/** A contract and a case also answer by names that the four fields do not have: those are said. */
+function reason({ record: r, why }: Hit, words: readonly string[]): string | null {
+  if (why !== null || !words.length || (r.type !== "k" && r.type !== "c")) return why;
+  const name = fold(r.name);
+  if (words.every((word) => name.includes(word))) return null;
+  return r.type === "k" ? `Fornecedora: ${r.suppliers.join(" · ")}` : `Titular: ${r.holder} · Entidade: ${r.entity}`;
+}
+
 /** Results of every type: what each one is and its name, and nothing that only some of them have. */
-function mixed(hits: readonly Hit[], { links }: Query): Pick<Dataset, "scope" | "unit" | "coverage" | "columns" | "rows" | "bare"> {
+function mixed(hits: readonly Hit[], { q, links }: Query): Pick<Dataset, "scope" | "unit" | "coverage" | "columns" | "rows" | "bare"> {
+  const { words } = readTerms(q);
   return {
     scope: "person",
     unit: "um resultado: um registo de um dos tipos",
     coverage: `${ALL_FIELDS} ${NAMES}. ${links.length ? "O tipo de ligação só existe em titulares e entidades: os outros tipos ficam de fora" : `Contratos: ${CONTRACTS_LISTED.replace("Só", "só")}`}`,
     columns: [field("tipo"), field("identificador"), field("nome"), field("porque")],
-    rows: hits.map(({ record: r, why }) => ({
+    rows: hits.map(({ record: r, ...hit }) => ({
       // The number of an entity or a buyer only when it may be shown.
-      cells: { tipo: ONE[r.type], identificador: "nif" in r ? r.nif : String(r.id), nome: r.name, porque: why },
+      cells: { tipo: ONE[r.type], identificador: "nif" in r ? r.nif : String(r.id), nome: r.name === NO_BUYER ? null : r.name, porque: reason({ record: r, ...hit }, words) },
     })),
     bare: true,
   };
