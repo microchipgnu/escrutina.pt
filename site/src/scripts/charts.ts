@@ -2,13 +2,13 @@
  * Charts: which measure, part and table are open (always read from the address), the
  * tip, and the tools. The rows, marks and files were prepared at build time.
  */
-import { announce, answer } from "./announce";
+import type { Dataset } from "../../../src/analysis/lib/export";
+import { answer } from "./announce";
 import { chartImage } from "./chart-image";
+import { published } from "./controls";
+import { copyLink, save, viewUrl } from "./share";
 
 /* ──────────── Address ──────────── */
-
-/** What a copied link may carry; each name may end in "-<group>". */
-const SHARED = /^(tab|med|gt|sob|grp|rec|q|tipo|lig|com|ord|page)(-|$)/;
 
 const figures = () => [...document.querySelectorAll<HTMLElement>("[data-figura]")];
 const measureParam = (figure: HTMLElement) => (figure.dataset.grupo ? `med-${figure.dataset.grupo}` : "med");
@@ -35,23 +35,29 @@ function partOf(figure: HTMLElement): string {
   return partsOf(figure).find((p) => p === wanted) ?? usualPart(figure);
 }
 
-const viewOf = (figure: HTMLElement) => (figure.dataset.partes ? partOf(figure) : measureOf(figure));
+/** What the export panel says of a view: its rows are those of the table, in the order drawn. */
+export interface ChartFacts {
+  scope: Dataset["scope"];
+  unit: string;
+  views: Record<string, Pick<Dataset, "file" | "extent" | "order"> & { filter: string; rows: number }>;
+}
+export const factsOf = (figure: HTMLElement) => JSON.parse(figure.querySelector("[data-vistas]")!.textContent!) as ChartFacts;
 
-/** A chart in parts has the lines of its last part, and how many each one takes. */
-type Files = Record<string, { name: string; csv?: string; rows?: number; lines?: string[] }>;
-const filesOf = (figure: HTMLElement) => JSON.parse(figure.querySelector("[data-ficheiros]")!.textContent!) as Files;
-
-/** Published order of the rows, kept from before any sorting. */
-const rowsOf = new WeakMap<HTMLElement, HTMLTableRowElement[]>();
+/** The measure or part on screen, and its rows. */
+export function drawnView(figure: HTMLElement) {
+  const key = figure.dataset.partes ? partOf(figure) : measureOf(figure);
+  const { views, ...facts } = factsOf(figure);
+  const view = views[key]!;
+  const table = [...figure.querySelectorAll<HTMLElement>("[data-tabela]")].find((t) => figure.dataset.partes || (t.closest<HTMLElement>("[data-medida]")?.dataset.medida ?? "") === key)!;
+  return { ...facts, ...view, key, table, lines: published(table).slice(0, view.rows) };
+}
 
 function showPart(figure: HTMLElement): void {
   const part = partOf(figure);
   const last = partsOf(figure).at(-1)!;
   for (const view of figure.querySelectorAll<HTMLElement>("[data-parte]")) view.hidden = view.dataset.parte !== part;
-  const rows = filesOf(figure)[part]!.rows!;
-  const all = rowsOf.get(figure) ?? [...figure.querySelectorAll<HTMLTableRowElement>("tbody tr")];
-  rowsOf.set(figure, all);
-  all.forEach((row, i) => (row.hidden = i >= rows));
+  const { rows } = factsOf(figure).views[part]!;
+  published(figure.querySelector("[data-tabela]")!).forEach((row, i) => (row.hidden = i >= rows));
   figure.querySelector("[data-estado]")!.textContent = `${rows.toLocaleString("pt-PT")} linhas`;
   for (const panel of figure.querySelectorAll<HTMLElement>("[data-painel]")) {
     panel.hidden = part !== last && Number(panel.dataset.painel) >= Number(part);
@@ -108,14 +114,10 @@ function showTable(figure: HTMLElement, open: boolean): void {
   });
 }
 
-function shareUrl(figure: HTMLElement): string {
-  const url = new URL(location.href);
-  for (const name of [...url.searchParams.keys()]) if (!SHARED.test(name)) url.searchParams.delete(name);
+export function shareUrl(figure: HTMLElement): string {
+  const url = viewUrl(figure);
   // Said even when it is the usual one: another window may have another usual part.
   if (figure.dataset.partes) url.searchParams.set(partParam(figure), partOf(figure));
-  // The figure takes the place of a tab named by the fragment.
-  const panel = document.getElementById(url.hash.slice(1));
-  if (panel?.matches("[role=tabpanel]")) url.searchParams.set(panel.closest<HTMLElement>("[data-tabs]")!.dataset.tabs!, panel.id);
   url.hash = figure.id;
   return url.href;
 }
@@ -290,40 +292,10 @@ function mountTip(): void {
 
 /* ──────────── Tools ──────────── */
 
-export function save(blob: Blob, name: string): void {
-  const link = document.createElement("a");
-  link.href = URL.createObjectURL(blob);
-  link.download = name;
-  link.click();
-  setTimeout(() => URL.revokeObjectURL(link.href), 10_000);
-  announce(`Descarregado: ${name}`);
-}
-
-async function copyLink(figure: HTMLElement, button: HTMLElement): Promise<void> {
-  const url = shareUrl(figure);
-  const manual = figure.querySelector<HTMLElement>(".g-ligacao")!;
-  try {
-    await navigator.clipboard.writeText(url);
-    manual.hidden = true;
-    answer(button, "Ligação copiada");
-  } catch {
-    const input = manual.querySelector("input")!;
-    manual.hidden = false;
-    input.value = url;
-    input.select();
-    announce("Não foi possível copiar. A ligação ficou selecionada.");
-  }
-}
-
 function mountTools(figure: HTMLElement): void {
-  const files = filesOf(figure);
-  const file = () => files[viewOf(figure)]!;
-  const csv = () => file().csv ?? files[partsOf(figure).at(-1)!]!.lines!.slice(0, file().rows! + 1).join("");
-  const dialog = figure.querySelector("dialog")!;
-
   async function image(button: HTMLElement, type: string): Promise<void> {
     try {
-      save(await chartImage(figure, type), `${file().name}.${type}`);
+      save(await chartImage(figure, type), `${drawnView(figure).file}.${type}`);
     } catch {
       answer(button, "Não foi possível gerar a imagem");
     }
@@ -336,12 +308,7 @@ function mountTools(figure: HTMLElement): void {
     if (escolheMedida) chooseMeasure(figure, escolheMedida);
     else if (mostraParte !== undefined) choosePart(figure, mostraParte);
     else if (imagem) void image(button, imagem);
-    else if (button.matches("[data-exportar]")) dialog.showModal();
-    else if (button.matches("[data-voltar]")) dialog.close();
-    else if (button.matches("[data-copiar-ligacao]")) void copyLink(figure, button);
-    else if (button.matches("[data-descarregar]")) {
-      save(new Blob([csv()], { type: "text/csv;charset=utf-8" }), `${file().name}.csv`);
-    }
+    else if (button.matches("[data-copiar-ligacao]")) void copyLink(button, shareUrl(figure), figure.querySelector<HTMLElement>(".g-ligacao")!);
   });
   const details = figure.querySelector("details")!;
   details.addEventListener("toggle", () => showTable(figure, details.open));

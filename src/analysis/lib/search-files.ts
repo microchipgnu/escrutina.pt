@@ -78,6 +78,9 @@ export function listedEntities(e: SearchIndex["e"]): SearchIndex["e"] {
     .sort((a, b) => b[2] - a[2] || (a[0] < b[0] ? -1 : 1));
 }
 
+/** The buyers as they are listed: the largest value first, then by name. */
+export const listedBuyers = (b: SearchIndex["b"]): SearchIndex["b"] => [...b].sort((x, y) => (y[2] || 0) - (x[2] || 0) || x[1].localeCompare(y[1], "pt"));
+
 /** `entities` are the files of the rows of `e`, in their order. */
 export function buildExplorer(index: SearchIndex, entities: readonly EntityFile[], holders: readonly HolderFile[], cases: readonly CaseSummary[]): ExplorerIndex {
   required("entidades", entities);

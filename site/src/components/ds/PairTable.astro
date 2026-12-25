@@ -1,15 +1,12 @@
 ---
 /**
  * Holders and the entities they declared, one row per pair, without amounts.
- * FilterChips that name this table choose the class; the two counts, the export
- * scope and the file follow it. scripts/pairs.ts runs it.
+ * FilterChips that name this table choose the class; the two counts follow it.
+ * scripts/pairs.ts runs it.
  */
 import { PAIR_COLUMNS, pairScopes, type PairRow } from "../../../../src/analysis/lib/buyer";
-import { chartCsvLines } from "../../../../src/analysis/lib/explorer";
 import { field, type Stamp } from "../../../../src/analysis/lib/person-guard";
-import { formatCount } from "../../lib/ui";
 import DataTable from "./DataTable.astro";
-import SourceStamp from "./SourceStamp.astro";
 import StatPanel from "./StatPanel.astro";
 
 interface Props {
@@ -18,21 +15,11 @@ interface Props {
   /** Whose contracts put these entities here. */
   subject: string;
   stamp: Stamp;
-  /** Start of the name of the file. */
-  file: string;
   pairs: readonly PairRow[];
 }
 
-const { id, caption, subject, stamp, file, pairs } = Astro.props;
-const slug = (link: string) => link.normalize("NFD").replace(/\p{M}/gu, "").toLowerCase().replaceAll(" ", "-");
-const scopes = pairScopes(pairs).map((s, i) => ({
-  ...s,
-  shown: { "data-ambito": s.link, hidden: i > 0 },
-  lines: `${formatCount(s.pairs)} ${s.pairs === 1 ? "linha" : "linhas"}`,
-  name: `${["escrutina", file, "titulares", s.link && slug(s.link), stamp.date].filter(Boolean).join("-")}.csv`,
-}));
-const [header, ...lines] = chartCsvLines({ columns: PAIR_COLUMNS, rows: pairs.map((p, i) => ({ key: String(i), ...p })) }, stamp);
-const data = { header, rows: lines.map((line, i) => [pairs[i]!.cells.link, line]) };
+const { id, caption, subject, stamp, pairs } = Astro.props;
+const scopes = pairScopes(pairs).map((s, i) => ({ ...s, shown: { "data-ambito": s.link, hidden: i > 0 } }));
 ---
 
 <div class="g" data-pares>
@@ -49,31 +36,9 @@ const data = { header, rows: lines.map((line, i) => [pairs[i]!.cells.link, line]
     stamp={stamp}
     columns={PAIR_COLUMNS}
     rows={pairs}
+    exportar={{
+      unit: "um par titular–entidade", order: "Por nome do titular, depois por entidade", file: "titulares", subject, filterName: "Tipo de ligação da entidade",
+      coverage: "Todos os titulares que declararam alguma destas entidades. Os contratos são das entidades; nenhum é do titular",
+    }}
   />
-  <div class="g-accoes">
-    {scopes.map((s) => <button type="button" class="g-accao" data-exportar {...s.shown}>Exportar CSV · {s.lines}</button>)}
-  </div>
-  <dialog class="g-exportar" aria-labelledby={`${id}-exportar`}>
-    <h4 class="ds-titulo" id={`${id}-exportar`}>Exportar CSV</h4>
-    {scopes.map((s) => (
-      <div {...s.shown}>
-        <dl>
-          <div><dt>Dados</dt><dd>{caption}</dd></div>
-          <div><dt>De</dt><dd>{subject}</dd></div>
-          <div><dt>Filtros</dt><dd>{s.link ? `Tipo de ligação da entidade: ${s.link}` : "Nenhum. Todos os tipos de ligação."}</dd></div>
-          <div><dt>Ordem</dt><dd>Por nome do titular, depois por entidade</dd></div>
-          <div><dt>Linhas</dt><dd><strong>{s.lines}</strong>{s.pairs === 0 ? ": não há nada a descarregar com este filtro" : `, ${s.pairs > 1 ? "cada uma " : ""}é um par titular–entidade`}</dd></div>
-          <div><dt>Titulares</dt><dd>{formatCount(s.holders)}</dd></div>
-          <div><dt>Colunas</dt><dd>{PAIR_COLUMNS.map((c) => c.label).join(", ")}, fonte e datas</dd></div>
-          {s.pairs > 0 && <div><dt>Ficheiro</dt><dd class="mono">{s.name}</dd></div>}
-        </dl>
-      </div>
-    ))}
-    <SourceStamp {...stamp} />
-    <div class="g-accoes">
-      {scopes.map((s) => <button type="button" class="botao" data-descarregar={s.name} disabled={s.pairs === 0} {...s.shown}>Descarregar CSV</button>)}
-      <button type="button" class="botao" data-voltar>Voltar à tabela</button>
-    </div>
-  </dialog>
-  <script is:inline type="application/json" data-linhas set:html={JSON.stringify(data).replaceAll("<", "\\u003c")} />
 </div>

@@ -2,6 +2,7 @@
 import Base from "../../layouts/Base.astro";
 import DataTable from "../../components/ds/DataTable.astro";
 import Disclaimer from "../../components/ds/Disclaimer.astro";
+import ExportAction from "../../components/ds/ExportAction.astro";
 import IdPill from "../../components/ds/IdPill.astro";
 import Note from "../../components/ds/Note.astro";
 import OverlapChart from "../../components/ds/OverlapChart.astro";
@@ -10,7 +11,8 @@ import StatPanel from "../../components/ds/StatPanel.astro";
 import Tabs from "../../components/ds/Tabs.astro";
 import TypeBadge from "../../components/ds/TypeBadge.astro";
 import { baseContractUrl } from "../../../../src/analysis/lib/base-links";
-import { caseOverlap, caseTables, citedNoun, citedText, counted } from "../../../../src/analysis/lib/case";
+import { caseOverlap, caseTables, citedNoun, citedText } from "../../../../src/analysis/lib/case";
+import { counted } from "../../../../src/analysis/lib/words";
 import { caseSummary, caseText, citedOffices, omissionNotice, OMITTED } from "../../../../src/analysis/lib/case-summary";
 import { publicNif } from "../../../../src/analysis/lib/nif";
 import { latestOffice, overlapRows } from "../../../../src/analysis/lib/overlap";
@@ -91,6 +93,8 @@ const description = `${said} na extração de ${extracted}: ${f.holderName} e ${
 
   <a href="/findings/" class="ligacao">Casos</a>
 
+  <ExportAction subject={`${f.title} (caso ${f.findingId})`} file={`caso-${f.findingId}`} />
+
   <section id="declarado" aria-labelledby="declarado-titulo">
     <div class="ds-cartao">
       <h2 class="ds-titulo" id="declarado-titulo">O que foi declarado</h2>
@@ -116,6 +120,7 @@ const description = `${said} na extração de ${extracted}: ${f.holderName} e ${
       stamp={{ sources: ["EpT"], date: f.extractedDate }}
       columns={[field("detail"), field("startDate"), field("endDate"), field("declarationId")]}
       rows={declared}
+      exportar={{ unit: "uma ligação numa declaração", order: "Da mais antiga para a mais recente; sem data de início, no fim", file: "ligacoes", coverage: "Todas as ligações à entidade na extração que o caso cita" }}
     />
   </section>
 
@@ -204,6 +209,10 @@ const description = `${said} na extração de ${extracted}: ${f.holderName} e ${
           stamp={stamp}
           columns={tables.contractColumns}
           rows={tables.contracts}
+          exportar={{
+            unit: `um ${noun.one}`, order: "A da extração citada", file: "contratos",
+            coverage: `Lista completa da extração que o caso cita: ${said}, em que a entidade é fornecedora. Nenhum é do titular`,
+          }}
         />
         <Note
           scope="case"
@@ -225,6 +234,10 @@ const description = `${said} na extração de ${extracted}: ${f.holderName} e ${
           stamp={stamp}
           columns={tables.buyerColumns}
           rows={tables.buyers}
+          exportar={{
+            unit: "um adjudicante", order: `Do maior número de ${repeated ? "registos" : "contratos"} para o menor, depois por nome`, file: "adjudicantes",
+            coverage: "Lista completa da extração que o caso cita",
+          }}
         />
         <Note
           scope="case"

@@ -8,11 +8,10 @@ import type { ChartProps } from "./explorer.ts";
 import { amountOf, publicNif } from "./nif.ts";
 import { field, isDataDate, type OpenColumn, type OpenRow } from "./person-guard.ts";
 import type { RecentContract, SearchIndex, SharePair } from "./publication.ts";
+import { counted } from "./words.ts";
 
-const nf = new Intl.NumberFormat("pt-PT");
 const collator = new Intl.Collator("pt", { numeric: true });
 const byText = (a: string, b: string) => collator.compare(a, b) || (a < b ? -1 : a > b ? 1 : 0);
-const counted = (n: number, one: string, many: string) => `${nf.format(n)} ${n === 1 ? one : many}`;
 
 /* ──────────── Months ──────────── */
 

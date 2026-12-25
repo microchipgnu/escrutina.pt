@@ -1,0 +1,27 @@
+---
+/** The datasets of no single profile, with the panel in the page. scripts/export-lists.ts reads ?conjunto=. */
+import Base from "../layouts/Base.astro";
+import CasesTable from "../components/CasesTable.astro";
+import RecentTable from "../components/RecentTable.astro";
+import ExportList from "../components/ds/ExportList.astro";
+---
+
+<Base
+  title="Exportar e citar"
+  description="Listas de titulares, entidades declaradas, adjudicantes, contratos e casos em CSV e JSON, com o âmbito, as fontes, as datas e a citação de cada ficheiro."
+>
+  <h1>Exportar e citar</h1>
+  <p class="texto">
+    Para exportar um titular, uma entidade, um adjudicante, um caso ou uma pesquisa, abra essa página e use «Exportar e citar».
+  </p>
+  <noscript>
+    <p class="ds-aviso">
+      Exportar precisa de JavaScript. As listas completas abrem sem ele: <a class="ligacao" href="/politicos/">titulares</a>,
+      <a class="ligacao" href="/empresas/">entidades</a>, <a class="ligacao" href="/adjudicantes/">adjudicantes</a> e
+      <a class="ligacao" href="/findings/">casos</a>.
+    </p>
+  </noscript>
+  <ExportList />
+  <template data-conjunto-da-pagina="casos"><CasesTable /></template>
+  <template data-conjunto-da-pagina="recentes"><RecentTable /></template>
+</Base>

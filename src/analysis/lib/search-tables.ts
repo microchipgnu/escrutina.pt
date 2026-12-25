@@ -3,8 +3,10 @@
  * ds/DataTable takes: holders, cases and declarations through the closed
  * vocabulary of person-guard.ts, which has no money.
  */
+import { publicNif } from "./nif.ts";
 import { yearCounts } from "./overlap.ts";
 import { field, type DataTableProps, type OpenColumn, type OpenRow, type ProtectedRow } from "./person-guard.ts";
+import type { SearchIndex } from "./publication.ts";
 import { hrefOf, type CaseRecord, type ContractRecord, type BuyerRecord, type DeclarationRecord, type EntityRecord, type Hit, type HolderRecord, type Type } from "./search-results.ts";
 
 type TableOf<P> = P extends unknown ? Omit<P, "id" | "caption" | "empty" | "stamp"> : never;
@@ -36,6 +38,12 @@ const BUYER_COLUMNS: OpenColumn[] = [
   { key: "nif", label: "NIF", type: "identifier" },
   { key: "entidades", label: "Entidades declaradas contratadas", type: "count" },
 ];
+/** In its list a buyer has the value of its contracts too. */
+export const BUYER_LIST_COLUMNS: OpenColumn[] = [...BUYER_COLUMNS, { key: "valor_eur", label: "Valor adjudicado", type: "eur" }];
+export const buyerListRow = ([nif, name, valueEUR, entities]: SearchIndex["b"][number]): OpenRow => ({
+  cells: { adjudicante: name, nif: publicNif(nif), entidades: entities, valor_eur: valueEUR },
+  hrefs: { adjudicante: `/adjudicantes/${nif}/` },
+});
 const CONTRACT_COLUMNS: OpenColumn[] = [
   { key: "contrato", label: "Contrato BASE", type: "identifier" },
   { key: "data", label: "Data do contrato", type: "date" },

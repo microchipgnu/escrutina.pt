@@ -175,7 +175,8 @@ const OF_POSITIVE = " As percentagens são da soma das linhas acima de zero.";
 /** With nothing above zero there are no percentages to explain. */
 const positiveNote = (rows: readonly { value: number }[]) => (rows.some((r) => r.value <= 0) && rows.some((r) => r.value > 0) ? OF_POSITIVE : "");
 
-function identity({ nif, name, stamp }: EntitySubject) {
+/** How the page is named in its charts and files, without a personal number. */
+export function identity({ nif, name, stamp }: EntitySubject) {
   const shown = publicNif(nif);
   return { subject: shown ? `${name} (NIF ${shown})` : name, stamp, file: shown ? `entidade-${shown}` : "entidade" };
 }

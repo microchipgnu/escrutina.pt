@@ -4,6 +4,7 @@ import CaseCards from "../../components/CaseCards.astro";
 import DataTable from "../../components/ds/DataTable.astro";
 import Disclaimer from "../../components/ds/Disclaimer.astro";
 import DiscountBars from "../../components/ds/DiscountBars.astro";
+import ExportAction from "../../components/ds/ExportAction.astro";
 import Icon from "../../components/ds/Icon.astro";
 import IdPill from "../../components/ds/IdPill.astro";
 import Note from "../../components/ds/Note.astro";
@@ -19,6 +20,7 @@ import {
   contractTable,
   discountChart,
   hasAmounts,
+  identity,
   listScope,
   procedureChart,
   procedureTypes,
@@ -79,6 +81,7 @@ const contractScope = (shown: number, rest: Amount) => {
   const value = formatExactEUR(rest.valueEUR);
   return listScope(shown, shown + rest.count, ["contrato", "contratos", "de maior valor"], { one: `tem o valor de ${value}`, many: `somam ${value}` });
 };
+const competedScope = listScope(activity.competitorTop.length, competed, ["contrato", "contratos", chosen("de maior valor")], { one: "não está listado", many: "não estão listados" });
 const buyerScope = () => {
   const count = supplied.count - listedBuyers.count;
   const value = formatExactEUR(sumAmounts([supplied, { count: 0, valueEUR: -listedBuyers.valueEUR }]).valueEUR);
@@ -88,6 +91,16 @@ const buyerScope = () => {
     many: `têm, em conjunto, ${rest}`,
   });
 };
+
+const { subject: whose, file } = identity(subject);
+/** A sentence of the page, inside another. */
+const inner = (text: string) => text.replace(/\.$/, "");
+const oneContract = (part: string, coverage: string) => ({
+  unit: "um contrato", file: part, noted: amounts, coverage: inner(coverage),
+  order: amounts
+    ? "Do maior preço contratual para o menor; os de valor não mostrado no fim, do mais recente para o mais antigo"
+    : "Do mais recente para o mais antigo; sem data de assinatura no fim",
+});
 
 const { amendedContractCount, amendmentDeltaEUR } = activity.amendments;
 const stats = [
@@ -142,6 +155,8 @@ const description =
     </p>
   )}
 
+  <ExportAction subject={whose} file={file} />
+
   {isSupplier ? (
     <div class="g-tira">
       <YearBars {...yearsChart(subject, axis, corpus.lastContractDate)} />
@@ -170,6 +185,7 @@ const description =
           empty="Sem contratos."
           stamp={stamp}
           {...contractTable(activity.supplierTop, "Adjudicante", pages, amounts)}
+          exportar={oneContract("fornecedora", contractScope(activity.supplierTop.length, activity.supplierNotShown))}
         />
         <Note scope="organisation" text={contractScope(activity.supplierTop.length, activity.supplierNotShown)} />
       </section>
@@ -197,6 +213,7 @@ const description =
           },
           hrefs: { holder: `/politicos/${h.holderId}/` },
         }))}
+        exportar={{ unit: "um titular", order: "Por nome", file: "titulares", coverage: "Todos os titulares que declararam esta entidade" }}
       />
       <Note
         scope="person"
@@ -218,6 +235,10 @@ const description =
           empty="Sem adjudicantes."
           stamp={stamp}
           {...buyerTable(activity, pages, amounts)}
+          exportar={{
+            unit: "um adjudicante", order: amounts ? "Do maior valor para o menor" : "Do maior número de contratos para o menor, depois por nome", file: "adjudicantes",
+            noted: amounts, coverage: inner(buyerScope()),
+          }}
         />
         <Note scope="organisation" text={buyerScope()} />
       </section>
@@ -226,7 +247,15 @@ const description =
     {perYear.length > 0 && (
       <section role="tabpanel" id="por-ano" aria-labelledby="tab-por-ano">
         <h3 class="tabs-title">Por ano</h3>
-        <DataTable id="tabela-anos" scope="organisation" caption="Contratos por ano e papel" empty="Sem contratos." stamp={stamp} {...yearTable(activity, amounts)} />
+        <DataTable
+          id="tabela-anos"
+          scope="organisation"
+          caption="Contratos por ano e papel"
+          empty="Sem contratos."
+          stamp={stamp}
+          {...yearTable(activity, amounts)}
+          exportar={{ unit: "um ano de registo no Portal BASE", order: "Do ano mais antigo para o mais recente", file: "anos", coverage: "Só os anos com contratos" }}
+        />
         <Note
           scope="organisation"
           text={[
@@ -248,6 +277,7 @@ const description =
           stamp={stamp}
           columns={types.columns}
           rows={types.rows}
+          exportar={{ unit: "um tipo de procedimento", order: `Do maior ${amounts ? "valor" : "número de contratos"} para o menor`, file: "procedimentos", coverage: "Todos os contratos da entidade como fornecedora" }}
         />
         <Note
           scope="organisation"
@@ -279,6 +309,7 @@ const description =
           empty="Sem contratos."
           stamp={stamp}
           {...contractTable(activity.buyerTop, "Fornecedora", pages, amounts)}
+          exportar={oneContract("adjudicante", contractScope(activity.buyerTop.length, activity.buyerNotShown))}
         />
         <Note scope="organisation" text={contractScope(activity.buyerTop.length, activity.buyerNotShown)} />
       </section>
@@ -294,10 +325,11 @@ const description =
           empty="Sem contratos."
           stamp={stamp}
           {...contractTable(activity.competitorTop, "Adjudicante", pages, amounts)}
+          exportar={oneContract("concorrente", competedScope)}
         />
         <Note
           scope="organisation"
-          text={listScope(activity.competitorTop.length, competed, ["contrato", "contratos", chosen("de maior valor")], { one: "não está listado", many: "não estão listados" })}
+          text={competedScope}
         />
       </section>
     )}

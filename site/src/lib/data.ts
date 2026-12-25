@@ -7,7 +7,7 @@
 import { readdirSync, readFileSync, existsSync } from "node:fs";
 import { join, resolve } from "node:path";
 import { caseSummary, type CaseSource, type CaseSummary } from "../../../src/analysis/lib/case-summary";
-import { buildContracts, buildExplorer, listedEntities, type ContractsFile, type EntityFile, type ExplorerIndex } from "../../../src/analysis/lib/search-files";
+import { buildContracts, buildExplorer, listedBuyers, listedEntities, type ContractsFile, type EntityFile, type ExplorerIndex } from "../../../src/analysis/lib/search-files";
 import type { SourceKey, Stamp } from "../../../src/analysis/lib/person-guard";
 import type { BuyerRollup, HolderRollup, SearchIndex, SiteStats } from "../../../src/analysis/lib/publication";
 
@@ -103,9 +103,9 @@ export function listEntities(): SearchIndex["e"] {
   return listedEntities(getSearchIndex().e);
 }
 
-/** Buyers in the order of their pages: by value, then by name. */
+/** Buyers in the order of their pages. */
 export function listBuyers(): SearchIndex["b"] {
-  return [...getSearchIndex().b].sort((a, b) => (b[2] || 0) - (a[2] || 0) || a[1].localeCompare(b[1], "pt"));
+  return listedBuyers(getSearchIndex().b);
 }
 
 let _siteStats: SiteStats | undefined;
@@ -233,19 +233,4 @@ export function listParlamentoLegislatures(): LegislatureIndex[] {
       interventionCount: v.interventionCount,
     }),
   );
-}
-
-/* ──────────── Formatters ──────────── */
-
-export function formatEUR(n: number): string {
-  return new Intl.NumberFormat("pt-PT", {
-    style: "currency",
-    currency: "EUR",
-    maximumFractionDigits: 0,
-  }).format(n);
-}
-
-export function formatDate(iso: string | null | undefined): string {
-  if (!iso) return "—";
-  return iso.slice(0, 10);
 }

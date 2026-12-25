@@ -5,10 +5,12 @@
  * theme, so the two specimens never share state.
  */
 import Base from "../layouts/Base.astro";
+import RecentTable from "../components/RecentTable.astro";
 import DataTable from "../components/ds/DataTable.astro";
 import ChartLegend from "../components/ds/ChartLegend.astro";
 import DiscountBars from "../components/ds/DiscountBars.astro";
 import Disclaimer from "../components/ds/Disclaimer.astro";
+import ExportAction from "../components/ds/ExportAction.astro";
 import FilterChip from "../components/ds/FilterChip.astro";
 import Icon from "../components/ds/Icon.astro";
 import IdentifierField from "../components/ds/IdentifierField.astro";
@@ -44,7 +46,7 @@ import {
   type EntityActivity,
 } from "../../../src/analysis/lib/entity";
 import { SHARE_ITEMS, type Measure } from "../../../src/analysis/lib/explorer";
-import { identifierLines, monthRows, RECENT_COLUMNS, recentRows, searchExamples, shareGroups } from "../../../src/analysis/lib/home";
+import { identifierLines, monthRows, searchExamples, shareGroups } from "../../../src/analysis/lib/home";
 import { amountOf } from "../../../src/analysis/lib/nif";
 import { overlapEntities, yearCounts as countsByYear } from "../../../src/analysis/lib/overlap";
 import {
@@ -306,6 +308,7 @@ const PALETTE = [
       {THEMES.map(([theme, suffix, name]) => (
         <div class="amostra" data-theme={theme}>
           <h3>{name}</h3>
+          <ExportAction file="exemplo" panel={theme === "dark"} />
           <Tabs
             label={`Exemplo, ${name.toLowerCase()}`}
             param={`tab-${suffix}`}
@@ -336,6 +339,7 @@ const PALETTE = [
                 stamp={stamp}
                 columns={[field("entity"), field("link"), field("contracts"), field("yearly")]}
                 rows={holderRows}
+                exportar={{ unit: "uma entidade declarada", order: "A do exemplo", file: "entidades", coverage: "As entidades deste exemplo" }}
               />
             </section>
             <section role="tabpanel" id={`contratos-${suffix}`} aria-labelledby={`tab-contratos-${suffix}`}>
@@ -354,6 +358,7 @@ const PALETTE = [
                   { key: "value", label: "Preço contratual", type: "eur" },
                 ]}
                 rows={contracts}
+                exportar={{ unit: "um contrato", order: "Do mais recente para o mais antigo", file: "contratos", noted: true, coverage: "Os contratos deste exemplo" }}
               />
             </section>
           </Tabs>
@@ -373,6 +378,7 @@ const PALETTE = [
       {THEMES.map(([theme, suffix, name]) => (
         <div class="amostra" data-theme={theme}>
           <h3>{name}</h3>
+          <ExportAction subject={`${buyer.name} (NIF ${BUYER})`} file={`adjudicante-${BUYER}`} panel={false} />
           <div class="ds-chips" role="group" aria-label="Filtrar pares por tipo de ligação da entidade">
             {pairScopes(pairs).slice(0, 4).map(({ link, pairs: count }) => (
               <FilterChip label={link || "Todos"} table={`tabela-pares-${suffix}`} column="link" value={link} count={count} />
@@ -383,7 +389,6 @@ const PALETTE = [
             caption="Titulares e entidades declaradas"
             subject={`Entidades contratadas por ${buyer.name} (NIF ${BUYER})`}
             stamp={stamp}
-            file={`adjudicante-${BUYER}`}
             pairs={pairs}
           />
         </div>
@@ -518,15 +523,7 @@ const PALETTE = [
           <SearchExamples examples={searchExamples(recent, getSearchIndex())} />
           <IdentifierField lines={identifierLines(recent, getSearchIndex(), 3, 36)} />
           <MoreRows param={`rec-${suffix}`} total={recent.length} noun="contratos">
-            <DataTable
-              id={`tabela-recentes-${suffix}`}
-              scope="organisation"
-              caption="Contratos recentes com entidades declaradas"
-              empty="Sem contratos."
-              stamp={stamp}
-              columns={RECENT_COLUMNS}
-              rows={recentRows(recent)}
-            />
+            <RecentTable id={`tabela-recentes-${suffix}`} />
           </MoreRows>
           <MonthBars group={suffix} rows={months} stamp={stamp} />
           <ReadingGuide corpus={site.corpus} stamp={stamp} />

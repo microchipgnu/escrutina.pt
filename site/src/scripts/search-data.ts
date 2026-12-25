@@ -1,5 +1,5 @@
-/** The search index, one reading for the search box and the results page. */
-import { checkExplorer, type ExplorerIndex } from "../../../src/analysis/lib/search-files";
+/** The two files of the search, one reading of each for everyone in the page who asks. */
+import { checkContracts, checkExplorer, type ExplorerIndex } from "../../../src/analysis/lib/search-files";
 import { checkSearchIndex, suggestionIndex, type SuggestionIndex } from "../../../src/analysis/lib/search-suggestions";
 import { reader } from "./reader";
 
@@ -10,3 +10,13 @@ export const searchIndex = reader("/search-index.json", (raw, snapshotDate) => {
   let made: SuggestionIndex | null = null;
   return { whole, suggestions: () => (made ??= suggestionIndex(index)) };
 });
+
+export const contractsFile = reader("/search-contracts.json", checkContracts);
+
+/** The index with all that the explorer needs, for the years of the page; when it is not, nobody keeps it. */
+export async function readExplorer(day: string, [from, to]: readonly [number, number]): Promise<ExplorerIndex> {
+  const { whole } = await searchIndex.read(day);
+  if (whole && whole.explorer.entities.every((e) => e.byYear.every(([year]) => year >= from && year <= to))) return whole;
+  searchIndex.forget();
+  throw new Error("índice sem os dados desta página");
+}

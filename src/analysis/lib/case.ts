@@ -10,9 +10,7 @@ import { publicNif } from "./nif.ts";
 import { field, textProblem, type ProtectedField, type ProtectedRow } from "./person-guard.ts";
 import { linkOut, projectLink, type DeclaredLinkOut } from "./publication.ts";
 import { classifyTier } from "./tiers.ts";
-
-const nf = new Intl.NumberFormat("pt-PT");
-export const counted = (n: number, one: string, many: string): string => `${nf.format(n)} ${n === 1 ? one : many}`;
+import { counted } from "./words.ts";
 
 type Cited = Pick<CaseSummary, "contracts" | "uniqueContracts">;
 const repeats = (c: Cited): boolean => c.uniqueContracts < c.contracts;

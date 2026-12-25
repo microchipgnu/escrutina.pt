@@ -53,6 +53,11 @@ export const FIELDS = {
   procedure: { kind: "note", label: "Procedimento" },
   source: { kind: "source", label: "Fonte" },
   note: { kind: "note", label: "Nota" },
+  // The mixed results of a search: one row for each, whatever it is.
+  tipo: { kind: "name", label: "Tipo" },
+  identificador: { kind: "identifier", label: "Identificador" },
+  nome: { kind: "name", label: "Nome" },
+  porque: { kind: "name", label: "Porque aparece" },
 } as const;
 
 type Fields = typeof FIELDS;
@@ -207,6 +212,8 @@ const IDENTIFIERS: Record<string, (value: string) => boolean> = {
   // Entities only: a personal number is refused.
   nif: (value) => publicNif(value) !== null,
   buyerNif: (value) => publicNif(value) !== null,
+  // A number of a source, a NIF that may be shown, or the short name of a case.
+  identificador: (value) => /^[a-z0-9-]{1,200}$/.test(value) && (!/^\d{9}$/.test(value) || publicNif(value) !== null),
 };
 
 const LINK_VALUES: readonly unknown[] = [...Object.values(LINK_LABELS), UNCLASSIFIED_LINK];

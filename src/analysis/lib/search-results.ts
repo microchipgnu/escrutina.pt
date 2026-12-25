@@ -351,6 +351,8 @@ export interface Results {
   total: number;
   /** The rows of a type: a page of them when it is the one asked for, all of them otherwise. */
   hits: Record<Type, readonly Hit[]>;
+  /** All that the view adds up, on every page, in the order shown. */
+  selection: readonly Hit[];
   lastPage: number;
   /** Where to look for a number at its source, whether or not it is among the rows. */
   outside: { contract: { id: string; href: string } | null; entity: { nif: string; href: string } | null };
@@ -393,11 +395,12 @@ export function search({ records, kept }: Catalog, asked: Query): Results {
     // Under every type, an order that this one does not have leaves it in its usual one.
     hits[each] = seen.includes(each) ? [...hits[each]].sort(ORDER_BY[ordersOf(each).includes(order) ? order : "rel"]) : [];
   }
-  const total = seen.reduce((n, each) => n + hits[each].length, 0);
+  const selection = seen.flatMap((each) => hits[each]);
+  const total = selection.length;
   const lastPage = type === null ? 1 : Math.max(1, Math.ceil(total / PAGE_SIZE));
   const page = Math.min(query.page, lastPage);
   if (type !== null) hits[type] = hits[type].slice((page - 1) * PAGE_SIZE, page * PAGE_SIZE);
-  return { query: { ...query, page }, counts, total, hits, lastPage, outside };
+  return { query: { ...query, page }, counts, total, hits, selection, lastPage, outside };
 }
 
 /** Where a row leads. Contracts and declarations open at their source. */

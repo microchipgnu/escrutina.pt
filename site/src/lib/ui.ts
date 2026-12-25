@@ -6,24 +6,9 @@
 import { AMOUNT_NOT_SHOWN } from "../../../src/analysis/lib/nif";
 import { isReversed, REVERSED_NOTE } from "../../../src/analysis/lib/overlap";
 import type { YearCounts } from "../../../src/analysis/lib/person-guard";
-import { contracts } from "../../../src/analysis/lib/words.ts";
+import { contracts, dateInWords as formatDataDate } from "../../../src/analysis/lib/words.ts";
 
-export type BadgeVariant = "ok" | "warn" | "danger" | "info" | "purple" | "neutral";
-
-/** Compact label for tight table cells. */
-export function shortProcedure(procedureType: string | null | undefined): string {
-  const t = procedureType ?? "—";
-  const lower = t.toLowerCase();
-  if (lower.includes("ajuste direto")) return "Ajuste Direto";
-  if (lower.includes("consulta prévia") || lower.includes("consulta previa"))
-    return "Consulta Prévia";
-  if (lower.startsWith("concurso público") || lower.startsWith("concurso publico"))
-    return "Concurso Público";
-  if (lower.includes("concurso limitado")) return "Concurso Limitado";
-  return t.length > 28 ? t.slice(0, 26) + "…" : t;
-}
-
-/** "€30,1 M" style for tight cells. Full values keep data.ts formatEUR. */
+/** "€30,1 M" style for tight cells. */
 export function formatCompactEUR(n: number | null | undefined): string {
   if (n == null) return "—";
   return new Intl.NumberFormat("pt-PT", {
@@ -53,17 +38,7 @@ export function formatShare(share: number | null | undefined): string {
 }
 
 export { baseContractUrl, baseEntitySearchUrl } from "../../../src/analysis/lib/base-links.ts";
-export { contracts, ofContracts } from "../../../src/analysis/lib/words.ts";
-
-const MONTHS = ["jan", "fev", "mar", "abr", "mai", "jun", "jul", "ago", "set", "out", "nov", "dez"];
-
-/** "2026-12-05" → "5 dez 2026"; also accepts YYYY-MM and YYYY. */
-export function formatDataDate(date: string): string {
-  const [year, month, day] = date.split("-");
-  return [day && Number(day), month && MONTHS[Number(month) - 1], year]
-    .filter(Boolean)
-    .join("\u00a0");
-}
+export { contracts, dateInWords as formatDataDate, ofContracts } from "../../../src/analysis/lib/words.ts";
 
 /** «1 mai 2015 a 15 out 2021», with a missing or impossible end said in words; empty without a start. */
 export function formatSpan({ start, end }: { start: string | null; end: string | null }): string {
