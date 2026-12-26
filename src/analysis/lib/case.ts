@@ -101,6 +101,8 @@ export function caseOverlap(f: CaseSource, firstYear: number): CaseOverlap {
       `Só entra o que está na extração citada: ${said}. Nenhum contrato é do titular.`,
     filter: ["Só a extração citada pelo caso.", outside].filter(Boolean).join(" "),
     order: "Cargos, ligações e anos",
+    // A case counts by signing date, not by filing year.
+    coverage: undefined,
     ...(repeats(summary) && asRecords(view as ProtectedView)),
   })) as ReturnType<typeof overlapViews>;
   return { entity: entities[0]!, axis, views, outside };

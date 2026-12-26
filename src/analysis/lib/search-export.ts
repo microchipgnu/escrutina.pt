@@ -12,6 +12,7 @@ import {
 } from "./search-results.ts";
 import { fold } from "./search-suggestions.ts";
 import { BUYER_LIST_COLUMNS, buyerListRow, resultTable } from "./search-tables.ts";
+import { FILING_YEAR } from "./words.ts";
 
 type Axis = readonly [from: number, to: number];
 
@@ -32,7 +33,7 @@ const CONTRACTS_LISTED =
 const SUPPLIED = "Os contratos contados são aqueles em que a entidade declarada é fornecedora";
 const COVERAGE: Record<Type, string> = {
   p: `Titulares com declarações na Entidade para a Transparência. ${SUPPLIED}`,
-  e: `Entidades com NIF nas declarações dos titulares. ${SUPPLIED}`,
+  e: `Entidades com NIF nas declarações dos titulares. ${SUPPLIED}. ${FILING_YEAR}`,
   b: "Adjudicantes que contrataram entidades declaradas. Só conta essas entidades, e não tudo o que o adjudicante contratou",
   k: CONTRACTS_LISTED,
   c: "Casos publicados. Cada um cita a sua própria extração",

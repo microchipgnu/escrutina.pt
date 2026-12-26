@@ -83,6 +83,12 @@ describe("export: search and lists of the published files", () => {
     expect(keys(e!)).toContain("contratos_por_ano");
   });
 
+  test("only the yearly counts of entities say which year they are of", () => {
+    const says = (d: Dataset) => d.coverage.includes("ano de registo no Portal BASE");
+    expect([found("tipo=e"), found("tipo=e&q=porto"), listDataset("entidades", index, years, stamp)].map(says)).toEqual([true, true, true]);
+    expect([found(""), ...TYPES.filter((type) => type !== "e").map((type) => found(`tipo=${type}`)), listDataset("titulares", index, years, stamp), listDataset("adjudicantes", index, years, stamp)].some(says)).toBe(false);
+  });
+
   test("no file has the number of a person", () => {
     const personal = new Set([...index.e, ...index.b].map(([nif]) => nif).filter(isPersonalNif));
     expect(personal.size).toBeGreaterThan(0);

@@ -136,8 +136,9 @@ function chartChoice(figure: HTMLElement): Choice {
     name,
     detail: counted(drawnView(figure).rows, "linha", "linhas"),
     offer() {
-      const { scope, unit, file, extent, filter, order, table, lines, key } = drawnView(figure);
+      const { scope, unit, file, extent, filter, order, coverage, table, lines, key } = drawnView(figure);
       const all = filter.replace(NO_FILTER, "");
+      const drawn = `Só o que está desenhado no gráfico${NO_FILTER.test(filter) && all ? `. ${all}` : ""}`;
       return {
         address: shareUrl(figure),
         dataset: {
@@ -146,7 +147,7 @@ function chartChoice(figure: HTMLElement): Choice {
           ...(Object.hasOwn(MEASURES, key) && { measure: key as Dataset["measure"] }),
           subject: figure.dataset.assunto!,
           filters: NO_FILTER.test(filter) ? [] : [filter.replace(/\.$/, "")],
-          coverage: `Só o que está desenhado no gráfico${NO_FILTER.test(filter) && all ? `. ${all}` : ""}`,
+          coverage: coverage ? `${drawn.replace(/\.$/, "")}. ${coverage}` : drawn,
           stamp: readStamp(figure.querySelector(".ds-fonte")!),
         },
       };

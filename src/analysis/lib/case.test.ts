@@ -100,6 +100,12 @@ describe("case: published", () => {
     const sum = (values: readonly unknown[]) => values.reduce<number>((n, v) => n + Number(v ?? 0), 0);
     expect(sum(yearsOf(f, key).map(([, n]) => n))).toBe(records);
     expect(outside).toBeNull();
+    // A case counts by signing date: the words of a titular's page are not its own.
+    expect(JSON.stringify(views)).not.toContain("ano de registo");
+    expect(views![0]!.sentence).toBe(
+      "Cargos do titular, ligações que declarou a esta entidade e contratos públicos da entidade como fornecedora, no mesmo eixo de tempo. " +
+      `Só entra o que está na extração citada: ${citedText({ contracts: records, uniqueContracts: contracts })}. Nenhum contrato é do titular.`,
+    );
     expect(views![0]!.columns.map((c) => c.key)).toContain(key);
     const tables = caseTables(f, () => true);
     expect([tables.contracts.length, tables.buyers.length, sum(tables.buyers.map((b) => b.cells.contracts)), tables.omitted]).toEqual([records, buyers, contracts, false]);

@@ -7,6 +7,7 @@ import type { ChartProps, ChartView } from "./explorer.ts";
 import { publicNif } from "./nif.ts";
 import { field, linkLabel, type LaneLabel, type LinkLabel, type ProtectedRow, type YearCounts } from "./person-guard.ts";
 import { byContracts, type DeclaredLinkOut, type HolderCompany, type HolderRollup, type OfficeOut } from "./publication.ts";
+import { FILING_YEAR } from "./words.ts";
 
 /* ──────────── Dates ──────────── */
 
@@ -348,7 +349,8 @@ export function overlapViews(entities: readonly OverlapEntity[], eptUrl: string,
       extent: some ? `${shown} de ${total} entidades com contratos` : plural(total, "entidade com contratos", "entidades com contratos"),
       sentence:
         "Cargos do titular, ligações que declarou e contratos públicos das entidades declaradas, no mesmo eixo de tempo. " +
-        "Os contratos são da entidade, como fornecedora; nenhum é do titular.",
+        `Os contratos são da entidade, como fornecedora; nenhum é do titular. ${FILING_YEAR}.`,
+      coverage: FILING_YEAR,
       filter: some
         ? `As ${shown} entidades declaradas com mais contratos, de ${total} que os têm.`
         : "Nenhum. Todas as entidades declaradas que têm contratos.",

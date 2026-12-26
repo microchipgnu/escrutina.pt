@@ -203,6 +203,8 @@ interface ViewText {
   /** What the rows include and leave out, said before the download. */
   filter: string;
   order: string;
+  /** Said in the scope of the export, after what is drawn. */
+  coverage?: string;
   legend: readonly { mark: Mark; label: string }[];
 }
 
@@ -230,7 +232,7 @@ const blank = (text: unknown) => typeof text !== "string" || !text.trim();
 const repeated = (values: readonly unknown[]) => new Set(values).size !== values.length;
 
 function viewProblem(view: ChartView): string | null {
-  if ([view.sentence, view.filter, view.order, view.extent ?? "x"].some(blank)) return "texto em falta";
+  if ([view.sentence, view.filter, view.order, view.extent ?? "x", view.coverage ?? "x"].some(blank)) return "texto em falta";
   if (!view.legend?.length || view.legend.some((l) => blank(l.label) || !MARKS.includes(l.mark))) return "legenda inválida";
   if (!view.columns?.length || repeated(view.columns.map((c) => c.key))) return "colunas inválidas";
   if (!view.rows?.length) return "sem linhas";
@@ -242,7 +244,7 @@ function protectedProblem(chart: ChartProps): string | null {
   const texts = [chart.title, chart.extent, chart.subject, chart.unit];
   for (const view of chart.views) {
     if (view.measure) return "medida num gráfico com pessoas";
-    texts.push(view.sentence, view.filter, view.order, ...view.legend.map((l) => l.label), ...(view.extent === undefined ? [] : [view.extent]));
+    texts.push(view.sentence, view.filter, view.order, ...view.legend.map((l) => l.label), ...[view.extent, view.coverage].filter((t) => t !== undefined));
     const rows = view.rows.map(({ cells, hrefs }) => ({ cells, ...(hrefs && { hrefs }) }));
     const problem = tableProblem({ caption: chart.title, empty: chart.title, columns: view.columns, rows });
     if (problem) return problem;

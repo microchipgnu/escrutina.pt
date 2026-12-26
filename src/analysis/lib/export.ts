@@ -66,18 +66,21 @@ const HIDDEN_NUMBER = "[número não mostrado]";
 /**
  * What the reader typed, without any personal tax number: neighbouring groups
  * of digits, with no letter between them, that make nine digits and are not a
- * number the site may show.
+ * number the site may show. Digits of every script count, and only 0-9 can be
+ * a number that may be shown.
  */
 export function withoutPersonalNumbers(text: string): string {
-  return text.replace(/\d\P{L}*/gu, (run) => {
-    const groups = [...run.matchAll(/\d+/g)];
+  return text.replace(/\p{Nd}\P{L}*/gu, (run) => {
+    const groups = [...run.matchAll(/\p{Nd}+/gu)];
+    // In characters: a digit of some scripts takes two places in a string.
+    const sizes = groups.map(([group]) => [...group].length);
     let said = "";
     let end = 0;
     groups.forEach(({ index }, first) => {
-      let digits = "";
+      let size = 0;
       let last = first;
-      while (digits.length < 9 && last < groups.length) digits += groups[last++]![0];
-      if (digits.length !== 9 || publicNif(digits) !== null) return;
+      while (size < 9 && last < groups.length) size += sizes[last++]!;
+      if (size !== 9 || publicNif(groups.slice(first, last).map(([group]) => group).join("")) !== null) return;
       // One that shares groups with the one before is hidden with it.
       if (index >= end) said += run.slice(end, index) + HIDDEN_NUMBER;
       end = groups[last - 1]!.index + groups[last - 1]![0].length;

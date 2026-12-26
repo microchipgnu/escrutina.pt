@@ -3,7 +3,7 @@
  * compared with the page and with rows made again from the published files,
  * never with what the panel says of itself.
  */
-import { readFileSync } from "node:fs";
+import { readdirSync, readFileSync } from "node:fs";
 import { join } from "node:path";
 
 export const routes = ["/exportar/", "/exportar/?conjunto=titulares"];
@@ -606,19 +606,94 @@ export default async function exportar(kit) {
     const said = await panelOf(page).evaluate((p) => { p.querySelector("[data-citacao]").textContent = p.querySelector("[data-citacao]").textContent.split(" http")[0]; return p.innerText; });
     check("NIF pessoal escrito na pesquisa: o painel não o repete", !has(said) && said.includes("número não mostrado"));
     // An invented number, beside another one and with other signs.
-    for (const typed of ["2019 123 456 789", "123/456/789"]) {
+    for (const typed of ["2019 123 456 789", "123/456/789", "１２３４５６７８９"]) {
       await s.open(`/pesquisa/?q=${encodeURIComponent(typed)}`);
       await page.waitForFunction(() => !/carregar/.test(document.querySelector("[data-resumo]").textContent));
       await openPanel(page);
       const { text, citation } = await panelOf(page).evaluate((p) => ({ text: p.innerText, citation: p.querySelector("[data-citacao]").textContent }));
       const at = citation.lastIndexOf(" http");
-      const repeats = (part) => part.replace(/\D/g, "").includes("123456789");
+      const repeats = (part) => part.normalize("NFKC").replace(/\D/g, "").includes("123456789");
       check(`«${typed}» na pesquisa: nem o painel nem a citação o repetem`, at > 0 && text.includes(citation) && !repeats(text.replace(citation, "")) && !repeats(citation.slice(0, at)) && [text.replace(citation, ""), citation.slice(0, at)].every((part) => part.includes("[número não mostrado]")), [text, citation]);
       check(`«${typed}» na pesquisa: o endereço guarda o que foi escrito`, new URL(citation.slice(at + 1)).searchParams.get("q") === typed, citation);
     }
     await s.context.close();
   }
 
+  /* ──────────── Which year ──────────── */
+
+  const FILED = "ano de registo no Portal BASE";
+  const SIGNED = "ano de assinatura";
+
+  /** Every built page: the supplier counts are by filing year; those of buyers, cases and the home by signing date. */
+  function checkYearWords() {
+    const pages = (folder) => readdirSync(join(DIST, folder), { withFileTypes: true }).filter((e) => e.isDirectory() && e.name !== "pagina").map((e) => [e.name, readFileSync(join(DIST, folder, e.name, "index.html"), "utf8")]);
+    const alias = new Set(INDEX.a.map(([id]) => String(id)));
+    const holders = pages("politicos").filter(([id]) => !alias.has(id));
+    const wrong = holders.filter(([, text]) => text.includes(SIGNED)).map(([id]) => id);
+    check(`titulares: nenhuma página diz «${SIGNED}»`, holders.length === INDEX.p.length && wrong.length === 0, [holders.length, wrong.length, wrong.slice(0, 5)]);
+    const silent = holders.filter(([, text]) => !text.includes(`Contratos das entidades, por ${FILED}`)).map(([id]) => id);
+    check("titulares: todas dizem de que ano são as contagens", silent.length === 0, [silent.length, silent.slice(0, 5)]);
+
+    const others = [["início", readFileSync(join(DIST, "index.html"), "utf8")], ...pages("adjudicantes"), ...pages("findings")];
+    const changed = others.filter(([, text]) => text.includes("ano de registo")).map(([name]) => name);
+    check("início, adjudicantes e casos: nenhum fala do ano de registo", others.length === INDEX.b.length + 3 && changed.length === 0, [others.length, changed.slice(0, 5)]);
+    const buyer = readFileSync(join(DIST, BUYER_PAGE, "index.html"), "utf8");
+    check(`adjudicante: mantém «${SIGNED}»`, buyer.includes(`Contratos com entidades declaradas, por ${SIGNED}`) && buyer.includes(`, por ${SIGNED}.`));
+  }
+
+  /** Beside the counts and in the scope of the export, on every surface that has them. */
+  async function checkYearSaid(size) {
+    const s = await session(size, "light");
+    const { page } = s;
+    const at = `${s.label} ano das contagens`;
+    const scope = async (key) => {
+      if (!(await panelOf(page).isVisible())) await openPanel(page);
+      if (key) await pick(page, key);
+      return take(page, "json");
+    };
+    const seen = async (locator) => (await locator.isVisible()) && (await locator.innerText()).includes(FILED);
+
+    // Two contracts filed under 2020, which the page of the entity lists without a signing date.
+    const undated = rollup("empresas/509270573.json").activity.supplierTop;
+    check(`${at}: os dois contratos não têm data de assinatura`, undated.length === 2 && undated.every((c) => !c.date), undated.map((c) => c.date));
+    await s.open("/politicos/346/?tab=contratos");
+    const name = `Contratos das entidades, por ${FILED}`;
+    check(`${at}: contratos das entidades, no título`, (await page.locator("#tabela-contratos caption").textContent()).trim() === name);
+    check(`${at}: contratos das entidades, na nota`, (await seen(page.locator("#contratos .ds-nota"))) && (await page.locator("#contratos .ds-nota").innerText()).includes("mesmo quando falta a data de assinatura"));
+    const { whole, said } = await scope("tabela-contratos");
+    check(`${at}: contratos das entidades, no ficheiro, na citação e no âmbito`, whole.conjunto.startsWith(`${name} · `) && said.citation.includes(` ${name}. `) && said.facts.Dados === name && said.facts["Âmbito"].includes(FILED), [whole.conjunto, said.citation, said.facts]);
+    check(`${at}: a contagem fica`, whole.linhas.some((r) => r.entity.startsWith("ERT") && r.year === "2020" && r.contracts === 2), whole.linhas);
+
+    await s.open(`${HOLDER_PAGE}?tab=empresas`);
+    check(`${at}: entidades declaradas, na página`, await seen(page.locator("#empresas .ds-nota")));
+    check(`${at}: entidades declaradas, no âmbito`, (await scope("tabela-entidades")).said.facts["Âmbito"].includes(FILED));
+    for (const part of ["2", "4", "todas"]) {
+      await s.open(`${HOLDER_PAGE}?sob=${part}`);
+      const sentence = page.locator("#g-sob .g-frase:visible");
+      check(`${at}: sobreposição «${part}», ao lado do gráfico`, (await sentence.count()) === 1 && (await seen(sentence)));
+      const { facts } = (await scope("g-sob")).said;
+      check(`${at}: sobreposição «${part}», no âmbito`, /^Só o que está desenhado no gráfico\. /.test(facts["Âmbito"]) && facts["Âmbito"].includes(FILED) && !facts["Âmbito"].includes(".."), facts);
+      await page.keyboard.press("Escape");
+    }
+
+    await s.open("/pesquisa/?tipo=e&q=porto");
+    await page.locator("[data-grupo=e] tbody tr").first().waitFor();
+    check(`${at}: pesquisa em entidades, na página`, await seen(page.locator("[data-grupo=e] .ds-resultado-nota")));
+    check(`${at}: pesquisa em entidades, no âmbito`, (await scope()).said.facts["Âmbito"].includes(FILED));
+    await s.open("/empresas/");
+    check(`${at}: lista de entidades, na página`, await seen(page.locator("main .ds-nota").first()));
+    check(`${at}: lista de entidades, no âmbito`, (await scope()).said.facts["Âmbito"].includes(FILED));
+    await s.open("/exportar/");
+    check(`${at}: /exportar/ entidades, no âmbito`, (await scope("entidades")).said.facts["Âmbito"].includes(FILED));
+
+    await s.open(`/findings/${CASE}/`);
+    const { facts } = (await scope("g-sob")).said;
+    check(`${at}: o âmbito de um caso não muda`, facts["Âmbito"] === "Só o que está desenhado no gráfico", facts);
+    await s.context.close();
+  }
+
+  checkYearWords();
+  for (const size of Object.keys(SIZES)) await checkYearSaid(size);
   await checkLists();
   await checkSearch();
   for (const size of Object.keys(SIZES)) {

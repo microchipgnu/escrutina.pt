@@ -14,6 +14,7 @@ import Tabs from "../../components/ds/Tabs.astro";
 import TypeBadge from "../../components/ds/TypeBadge.astro";
 import { holderTables, latestOffice, overlapEntities } from "../../../../src/analysis/lib/overlap";
 import { field, LINK_LABELS } from "../../../../src/analysis/lib/person-guard";
+import { FILING_YEAR } from "../../../../src/analysis/lib/words";
 import { dataStamp, getFindingsForPolitico, getPoliticoRollup, getSearchIndex, getSiteStats } from "../../lib/data";
 import { formatSpan } from "../../lib/ui";
 
@@ -189,9 +190,10 @@ const description = `${holder.name}: ${declared}, ${companiesWithContracts} com 
         rows={tables.entities}
         exportar={{
           unit: "uma entidade declarada", order: "Da entidade com mais contratos para a que tem menos", file: "entidades",
-          coverage: "Todas as entidades com NIF, nas declarações lidas. Os contratos são da entidade, como fornecedora",
+          coverage: `Todas as entidades com NIF, nas declarações lidas. Os contratos são da entidade, como fornecedora. ${FILING_YEAR}`,
         }}
       />
+      <Note scope="person" text={`${FILING_YEAR}.`} />
     </section>
 
     <section role="tabpanel" id="contratos" aria-labelledby="tab-contratos">
@@ -199,17 +201,17 @@ const description = `${holder.name}: ${declared}, ${companiesWithContracts} com 
       <DataTable
         id="tabela-contratos"
         scope="person"
-        caption="Contratos das entidades, por ano de assinatura"
+        caption="Contratos das entidades, por ano de registo no Portal BASE"
         empty="Nenhum contrato de entidades declaradas com estes filtros."
         stamp={stamp}
         columns={[field("entity"), field("link"), field("year"), field("contracts")]}
         rows={tables.contracts}
         exportar={{
           unit: "um ano de contratos de uma entidade", order: "Da entidade com mais contratos para a que tem menos; em cada uma, do ano mais antigo para o mais recente", file: "contratos",
-          coverage: "Contratos em que a entidade é fornecedora, em qualquer data. Nenhum é do titular",
+          coverage: `Contratos em que a entidade é fornecedora, em qualquer data. Nenhum é do titular. ${FILING_YEAR}`,
         }}
       />
-      <Note scope="person" text="Contratos em que a entidade é fornecedora, em qualquer data. Nenhum é do titular. Os contratos um a um estão na página de cada entidade." />
+      <Note scope="person" text={["Contratos em que a entidade é fornecedora, em qualquer data. Nenhum é do titular. Os contratos um a um estão na página de cada entidade.", `${FILING_YEAR}.`]} />
     </section>
 
     <section role="tabpanel" id="cargos" aria-labelledby="tab-cargos">

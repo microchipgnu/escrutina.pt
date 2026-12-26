@@ -15,8 +15,9 @@ over the committed datasets and findings. Live at https://escrutina.pt
   or NIF prefix. Unindexed NIFs / contract ids fall back to base.gov.pt links.
 - **Design system** in `src/components/ds/`, shown live at `/design/`
   (unlisted). `src/styles/tokens.css` is the only source of colour, type and
-  spacing; `ds.css` styles the shell and controls; `globals.css` holds the page
-  bodies not yet migrated. Dark first; light theme via `data-theme`. Fonts are
+  spacing; `ds.css` styles the shell and controls, `charts.css` the charts;
+  `globals.css` holds global elements only, and the sheets of `components/ds/`
+  hold the rest. Dark first; light theme via `data-theme`. Fonts are
   self-hosted in `public/fonts/` (OFL).
 - **Charts** (`ds/ChartFrame`, `YearBars`, `ShareBars`): rows come from
   `../src/analysis/lib/explorer.ts`; marks, tip, table and CSV render those same

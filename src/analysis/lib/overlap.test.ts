@@ -337,6 +337,13 @@ describe("chart rows: overlap", () => {
     expect(parts(5).map(([portion]) => portion)).toEqual(["2", "4", "todas"]);
   });
 
+  test("every view says which year the counts are of, beside the figure and in the scope of its export", () => {
+    const h = holder(Array.from({ length: 5 }, (_, i) => company(`50000000${i}`, [[2020, 9 - i]])));
+    const views = overlapViews(overlapEntities(h, AXIS, UNTIL), h.eptUrl, "2026");
+    expect(views).toHaveLength(3);
+    for (const { sentence, coverage } of views) for (const said of [sentence, coverage]) expect(said).toContain("ano de registo no Portal BASE");
+  });
+
   test("years keep their zeroes, and one outside the axis is refused", () => {
     expect(yearCounts([[2024, 3], [2026, 1]], [2023, 2026])).toEqual({ from: 2023, to: 2026, counts: [0, 3, 0, 1] });
     expect(() => yearCounts([[2011, 1]], AXIS)).toThrow("ano fora do intervalo");

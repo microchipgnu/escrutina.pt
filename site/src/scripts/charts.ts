@@ -39,7 +39,7 @@ function partOf(figure: HTMLElement): string {
 export interface ChartFacts {
   scope: Dataset["scope"];
   unit: string;
-  views: Record<string, Pick<Dataset, "file" | "extent" | "order"> & { filter: string; rows: number }>;
+  views: Record<string, Pick<Dataset, "file" | "extent" | "order"> & { filter: string; coverage?: string; rows: number }>;
 }
 export const factsOf = (figure: HTMLElement) => JSON.parse(figure.querySelector("[data-vistas]")!.textContent!) as ChartFacts;
 

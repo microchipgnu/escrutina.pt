@@ -42,7 +42,7 @@ const facts: ChartFacts = {
   scope,
   unit,
   views: Object.fromEntries(views.map((v) => [v.measure ?? v.portion ?? "", {
-    file: fileBase(stamp, Astro.props.file, id, v.measure ?? v.portion), extent: v.extent, filter: v.filter, order: v.order, rows: v.rows.length,
+    file: fileBase(stamp, Astro.props.file, id, v.measure ?? v.portion), extent: v.extent, filter: v.filter, order: v.order, coverage: v.coverage, rows: v.rows.length,
   }])),
 };
 const tables = inParts ? views.slice(-1).map((v) => ({ ...v, shown: {} })) : views;

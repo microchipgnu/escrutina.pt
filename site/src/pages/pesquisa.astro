@@ -9,6 +9,7 @@ import TypeBadge from "../components/ds/TypeBadge.astro";
 import "../components/ds/search.css";
 import { LINK_CODES, TYPES, TYPE_NAMES, type Type } from "../../../src/analysis/lib/search-results";
 import { linkLabel, type SourceKey } from "../../../src/analysis/lib/person-guard";
+import { FILING_YEAR } from "../../../src/analysis/lib/words";
 import { dataStamp, getSiteStats, listFindings } from "../lib/data";
 
 const stamp = dataStamp("EpT", "BASE");
@@ -92,6 +93,7 @@ const LISTS = [
           <h2 id={`resultado-${type}`}><TypeBadge type={BADGES[type]} label={TYPE_NAMES[type]} /> <span class="ds-conta" data-conta></span></h2>
           <a class="ligacao" href={`/pesquisa/?tipo=${type}`} data-ver></a>
         </div>
+        {type === "e" && <p class="ds-resultado-nota">{FILING_YEAR}.</p>}
         {type === "k" && (
           <p class="ds-resultado-nota">
             Só uma parte do Portal BASE: os contratos recentes com entidades declaradas, os que constam das páginas das
