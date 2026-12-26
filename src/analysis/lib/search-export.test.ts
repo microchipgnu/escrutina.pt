@@ -4,7 +4,7 @@ import { AMOUNT_NOT_SHOWN, isPersonalNif } from "./nif.ts";
 import type { Stamp } from "./person-guard.ts";
 import { publishedFiles } from "./published-files.ts";
 import { listDataset, listedContracts, searchDataset } from "./search-export.ts";
-import { EMPTY_CATALOG, PAGE_SIZE, readQuery, search, withContracts, withIndex } from "./search-results.ts";
+import { EMPTY_CATALOG, PAGE_SIZE, readQuery, search, TYPES, withContracts, withIndex } from "./search-results.ts";
 
 const { index, contracts } = publishedFiles();
 const catalog = withContracts(withIndex(EMPTY_CATALOG, index), contracts);
@@ -50,6 +50,27 @@ describe("export: search and lists of the published files", () => {
     expect(why.length).toBeGreaterThan(0);
     expect(why.every((r) => /porto/i.test(String(r.porque).normalize("NFD")))).toBe(true);
     expect(recordsOf(found("")).filter((r) => r.porque !== null).length).toBe(0);
+  });
+
+  test.each(["", "q=porto", "ord=nome", "ord=lig", "q=porto&ord=lig"])("the order said of every type is that of each one: «%s»", (query) => {
+    const all = asked(query);
+    const said = found(query).order;
+    const withRows = TYPES.filter((type) => all.hits[type].length > 0);
+    expect(withRows.length).toBeGreaterThan(3);
+    for (const type of withRows) {
+      const own = `${query}&tipo=${type}`;
+      expect(said).toContain(found(own).order);
+      expect(all.selection.filter((h) => h.record.type === type).map((h) => h.record)).toEqual(asked(own).selection.map((h) => h.record));
+    }
+  });
+
+  test("types with the same order share a sentence, and those without rows are not named", () => {
+    expect(found("q=porto&ord=lig&lig=A").order).toBe("Por tipo. Em cada um: N.º de ligações, do maior para o menor, depois por nome");
+    expect(found("ord=lig").order).toBe(
+      "Por tipo. Titulares, Entidades declaradas e Adjudicantes: N.º de ligações, do maior para o menor, depois por nome. " +
+      "Contratos: Mais recentes, na mesma data por nome do adjudicante; sem data de assinatura no fim. Casos e Declarações: Relevância, depois por nome",
+    );
+    expect(found("q=zzzzqqqq").order).toBe("Por tipo");
   });
 
   test("lists: whole, with their fields", () => {

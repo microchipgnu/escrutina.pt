@@ -605,6 +605,17 @@ export default async function exportar(kit) {
     await openPanel(page);
     const said = await panelOf(page).evaluate((p) => { p.querySelector("[data-citacao]").textContent = p.querySelector("[data-citacao]").textContent.split(" http")[0]; return p.innerText; });
     check("NIF pessoal escrito na pesquisa: o painel não o repete", !has(said) && said.includes("número não mostrado"));
+    // An invented number, beside another one and with other signs.
+    for (const typed of ["2019 123 456 789", "123/456/789"]) {
+      await s.open(`/pesquisa/?q=${encodeURIComponent(typed)}`);
+      await page.waitForFunction(() => !/carregar/.test(document.querySelector("[data-resumo]").textContent));
+      await openPanel(page);
+      const { text, citation } = await panelOf(page).evaluate((p) => ({ text: p.innerText, citation: p.querySelector("[data-citacao]").textContent }));
+      const at = citation.lastIndexOf(" http");
+      const repeats = (part) => part.replace(/\D/g, "").includes("123456789");
+      check(`«${typed}» na pesquisa: nem o painel nem a citação o repetem`, at > 0 && text.includes(citation) && !repeats(text.replace(citation, "")) && !repeats(citation.slice(0, at)) && [text.replace(citation, ""), citation.slice(0, at)].every((part) => part.includes("[número não mostrado]")), [text, citation]);
+      check(`«${typed}» na pesquisa: o endereço guarda o que foi escrito`, new URL(citation.slice(at + 1)).searchParams.get("q") === typed, citation);
+    }
     await s.context.close();
   }
 
