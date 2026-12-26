@@ -3,56 +3,12 @@
  * data loading stays in data.ts.
  */
 
-export type BadgeVariant = "ok" | "warn" | "danger" | "info" | "purple" | "neutral";
+import { AMOUNT_NOT_SHOWN } from "../../../src/analysis/lib/nif";
+import { isReversed, REVERSED_NOTE } from "../../../src/analysis/lib/overlap";
+import type { YearCounts } from "../../../src/analysis/lib/person-guard";
+import { contracts, dateInWords as formatDataDate } from "../../../src/analysis/lib/words.ts";
 
-/** Procedure type → badge variant. Ajuste direto is the flag channel. */
-export function badgeForProcedure(procedureType: string | null | undefined): BadgeVariant {
-  const t = (procedureType ?? "").toLowerCase();
-  if (t.includes("ajuste direto")) return "danger";
-  if (t.includes("consulta prévia") || t.includes("consulta previa")) return "warn";
-  if (t.includes("concurso")) return "ok";
-  return "neutral";
-}
-
-/** Compact label for tight table cells. */
-export function shortProcedure(procedureType: string | null | undefined): string {
-  const t = procedureType ?? "—";
-  const lower = t.toLowerCase();
-  if (lower.includes("ajuste direto")) return "Ajuste Direto";
-  if (lower.includes("consulta prévia") || lower.includes("consulta previa"))
-    return "Consulta Prévia";
-  if (lower.startsWith("concurso público") || lower.startsWith("concurso publico"))
-    return "Concurso Público";
-  if (lower.includes("concurso limitado")) return "Concurso Limitado";
-  return t.length > 28 ? t.slice(0, 26) + "…" : t;
-}
-
-export function tierVariant(tier: string | null | undefined): BadgeVariant {
-  if (tier === "A") return "danger";
-  if (tier === "B") return "warn";
-  return "neutral";
-}
-
-/** Sort key: strongest declared link first; entities without contracts last. */
-export function tierRank(tier: string | null | undefined): number {
-  if (tier === "A") return 0;
-  if (tier === "B") return 1;
-  if (tier === "C") return 2;
-  return 3;
-}
-
-const LINK_KIND_LABELS: Record<string, string> = {
-  shareholding: "participação social",
-  activity: "atividade/cargo",
-  support: "apoio/benefício",
-  other_activity: "outra atividade",
-};
-
-export function linkKindLabel(kind: string): string {
-  return LINK_KIND_LABELS[kind] ?? kind;
-}
-
-/** "€30,1 M" style for tight cells. Full values keep data.ts formatEUR. */
+/** "€30,1 M" style for tight cells. */
 export function formatCompactEUR(n: number | null | undefined): string {
   if (n == null) return "—";
   return new Intl.NumberFormat("pt-PT", {
@@ -76,10 +32,62 @@ export function formatPct(fraction: number | null | undefined): string {
   }).format(fraction);
 }
 
-export function baseContractUrl(contractId: number | string): string {
-  return `https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=${contractId}`;
+/** One decimal; a part too small for it is said to be small, not zero. */
+export function formatShare(share: number | null | undefined): string {
+  return share != null && share > 0 && share < 0.0005 ? `<\u00a0${formatPct(0.001)}` : formatPct(share);
 }
 
-export function baseEntitySearchUrl(nif: string): string {
-  return `https://www.base.gov.pt/Base4/pt/pesquisa/?type=entidades&texto=${encodeURIComponent(nif)}`;
+export { baseContractUrl, baseEntitySearchUrl } from "../../../src/analysis/lib/base-links.ts";
+export { contracts, dateInWords as formatDataDate, ofContracts } from "../../../src/analysis/lib/words.ts";
+
+/** «1 mai 2015 a 15 out 2021», with a missing or impossible end said in words; empty without a start. */
+export function formatSpan({ start, end }: { start: string | null; end: string | null }): string {
+  if (!start) return "";
+  if (!end) return `desde ${formatDataDate(start)}, sem data de fim declarada`;
+  return `${formatDataDate(start)} a ${formatDataDate(end)}${isReversed({ start, end }) ? ` · ${REVERSED_NOTE}` : ""}`;
 }
+
+/** Whole euros, or cents when there are any. */
+export function formatExactEUR(n: number): string {
+  return new Intl.NumberFormat("pt-PT", {
+    style: "currency",
+    currency: "EUR",
+    minimumFractionDigits: Number.isInteger(n) ? 0 : 2,
+  }).format(n);
+}
+
+/** Text of a table cell. */
+export function formatCell(type: string, value: string | number | null | undefined): string {
+  if (value == null) return "—";
+  if (value === AMOUNT_NOT_SHOWN) return value;
+  if (type === "count") return formatCount(value as number);
+  if (type === "eur") return formatExactEUR(value as number);
+  if (type === "share") return formatShare(value as number);
+  if (type === "date") return formatDataDate(value as string);
+  return String(value);
+}
+
+/** What sorting reads: an amount that is not shown goes last, with those that are missing. */
+export const sortValue = (value: string): string => (value === AMOUNT_NOT_SHOWN ? "" : value);
+
+export const isNumeric = (type: string): boolean => ["count", "eur", "share"].includes(type);
+
+export const SPARK_HEIGHT = 22;
+
+/** Contracts per year without axis: the bars, in percent of the width, and the series in words. */
+export function sparkline({ from, to, counts }: YearCounts) {
+  const max = Math.max(...counts);
+  const total = counts.reduce((sum, n) => sum + n, 0);
+  const step = 100 / counts.length;
+  return {
+    label:
+      `${from}–${to}: ${contracts(total)}` + (max > 0 ? `, máximo de ${formatCount(max)} em ${from + counts.indexOf(max)}` : ""),
+    bars: counts.flatMap((n, i) => (n > 0
+      ? [{ year: from + i, x: `${(i + 0.12) * step}%`, y: (1 - n / max) * (SPARK_HEIGHT - 2), width: `${0.76 * step}%`, height: (n / max) * (SPARK_HEIGHT - 2) }]
+      : [])),
+  };
+}
+
+export const DISCLAIMER =
+  "Uma ligação declarada e um contrato da mesma entidade podem coexistir sem qualquer irregularidade: " +
+  "a coincidência não constitui, por si, indício de ilegalidade.";

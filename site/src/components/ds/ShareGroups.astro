@@ -1,0 +1,132 @@
+---
+/**
+ * Groups of declared shareholdings: entities on the left, holders on the right
+ * and one dashed line per declaration between them. The names stay outside the
+ * lines. Positions across are percentages, so the text keeps its size.
+ */
+import { groupLabel, groupViews, pairKey, type ShareGroup } from "../../../../src/analysis/lib/home";
+import { labelLines } from "../../../../src/analysis/lib/overlap";
+import type { SharePair } from "../../../../src/analysis/lib/publication";
+import type { Stamp } from "../../../../src/analysis/lib/person-guard";
+import ChartFrame from "./ChartFrame.astro";
+import Disclaimer from "./Disclaimer.astro";
+import Note from "./Note.astro";
+
+interface Props {
+  groups: readonly ShareGroup[];
+  /** All the declared pairs, also those outside the groups. */
+  pairs: readonly SharePair[];
+  stamp: Stamp;
+  group?: string;
+}
+
+const { groups, pairs, stamp, group } = Astro.props;
+const views = groupViews(groups, pairs);
+
+/** Characters and lines of a name in the narrowest column; the rest is in the link, the tip and the table. */
+const WIDTH = 15;
+const LINES = 4;
+const LINE = 14;
+const ROW = 46;
+const [LEFT, RIGHT] = ["43%", "57%"];
+
+function shortened(name: string): string[] {
+  const lines = labelLines(name, WIDTH);
+  return lines.length <= LINES ? lines : [...lines.slice(0, LINES - 1), `${lines[LINES - 1]!.slice(0, WIDTH - 1)}…`];
+}
+
+/** One name under the other, with the shorter column centred. */
+function column(names: readonly { name: string }[]) {
+  let end = 0;
+  return names.map(({ name }) => {
+    const lines = shortened(name);
+    const height = Math.max(ROW, lines.length * LINE + 12);
+    const y = end;
+    end += height;
+    return { lines, height, y };
+  });
+}
+
+const panels = groups.map((g) => {
+  const columns = [column(g.entities), column(g.holders)];
+  const heights = columns.map((c) => c.at(-1)!.y + c.at(-1)!.height);
+  const height = Math.max(...heights);
+  const [entities, holders] = columns.map((c, i) => c.map((row) => {
+    const y = row.y + (height - heights[i]!) / 2;
+    const middle = y + row.height / 2;
+    return {
+      y, middle, height: row.height,
+      lines: row.lines.map((text, at) => ({ text, y: middle + 4 + (at - (row.lines.length - 1) / 2) * LINE })),
+    };
+  }));
+  return {
+    label: groupLabel(g), height,
+    entities: g.entities.map((e, i) => ({ ...e, ...entities![i]!, href: `/empresas/${e.nif}/` })),
+    holders: g.holders.map((h, i) => ({ ...h, ...holders![i]!, href: `/politicos/${h.holderId}/` })),
+    links: g.pairs.map((p) => ({
+      key: pairKey(p),
+      tip: `${p.politicoName} declarou participação social em ${p.companyName}`,
+      y1: entities![g.entities.findIndex((e) => e.nif === p.companyNif)]!.middle,
+      y2: holders![g.holders.findIndex((h) => h.holderId === p.holderId)]!.middle,
+    })),
+  };
+});
+---
+
+<ChartFrame
+  id="grupos"
+  param="grp"
+  group={group}
+  title="Participações sociais declaradas em comum"
+  extent={views.at(-1)!.extent!}
+  subject="Titulares e entidades declaradas"
+  scope="person"
+  stamp={stamp}
+  file="inicio"
+  unit="uma participação social declarada: um titular e uma entidade"
+  views={views}
+>
+  <div class="g-grupos">
+    {panels.map((panel, i) => (
+      <div class="g-grupo" data-painel={i}>
+        <h4>{panel.label}</h4>
+        <svg
+          class="g-svg"
+          width="100%"
+          height={panel.height}
+          role="group"
+          aria-roledescription="gráfico"
+          aria-label={`Grupo ${i + 1}: ${panel.label}. Setas para percorrer as participações declaradas.`}
+          tabindex="0"
+          data-grafico
+        >
+          {panel.links.map((l) => (
+            <line class="g-declarada" x1={LEFT} x2={RIGHT} y1={l.y1} y2={l.y2} role="img" aria-label={l.tip} data-marca={l.key} data-valor="" data-tip={l.tip} />
+          ))}
+          {panel.entities.map((e) => (
+            <a href={e.href} aria-label={e.name} data-nome>
+              <rect class="g-alvo" x="0" y={e.y} width="45%" height={e.height} />
+              <svg class="g-no" x={LEFT} y={e.middle} width="1" height="1"><rect class="g-serie" x="-5" y="-5" width="10" height="10" /></svg>
+              {e.lines.map((l) => <text x="0" y={l.y}>{l.text}</text>)}
+            </a>
+          ))}
+          {panel.holders.map((h) => (
+            <a href={h.href} aria-label={h.name} data-nome>
+              <rect class="g-alvo" x="55%" y={h.y} width="45%" height={h.height} />
+              <circle class="g-serie" cx={RIGHT} cy={h.middle} r="5.5" />
+              {h.lines.map((l) => <text x="61%" y={l.y}>{l.text}</text>)}
+            </a>
+          ))}
+        </svg>
+      </div>
+    ))}
+  </div>
+  <ul class="g-legenda" slot="legenda">
+    <li><svg width="22" height="12" aria-hidden="true"><circle class="g-serie" cx="11" cy="6" r="5.5" /></svg><span>titular, à direita</span></li>
+    <li><svg width="22" height="12" aria-hidden="true"><line class="g-declarada" x1="0" y1="6" x2="22" y2="6" /></svg><span>participação social declarada</span></li>
+  </ul>
+  <Fragment slot="nota">
+    <Note scope="person" text="Cada linha é uma participação social que consta das declarações de um titular. Não descreve relações entre titulares. Os contratos são das entidades e estão na página de cada uma." />
+    <Disclaimer />
+  </Fragment>
+</ChartFrame>

@@ -1,0 +1,44 @@
+---
+/**
+ * Holders and the entities they declared, one row per pair, without amounts.
+ * FilterChips that name this table choose the class; the two counts follow it.
+ * scripts/pairs.ts runs it.
+ */
+import { PAIR_COLUMNS, pairScopes, type PairRow } from "../../../../src/analysis/lib/buyer";
+import { field, type Stamp } from "../../../../src/analysis/lib/person-guard";
+import DataTable from "./DataTable.astro";
+import StatPanel from "./StatPanel.astro";
+
+interface Props {
+  id: string;
+  caption: string;
+  /** Whose contracts put these entities here. */
+  subject: string;
+  stamp: Stamp;
+  pairs: readonly PairRow[];
+}
+
+const { id, caption, subject, stamp, pairs } = Astro.props;
+const scopes = pairScopes(pairs).map((s, i) => ({ ...s, shown: { "data-ambito": s.link, hidden: i > 0 } }));
+---
+
+<div class="g" data-pares>
+  {scopes.map((s) => (
+    <div {...s.shown}>
+      <StatPanel scope="person" stamp={stamp} items={[{ ...field("holders"), value: s.holders }, { ...field("pairs"), value: s.pairs }]} />
+    </div>
+  ))}
+  <DataTable
+    id={id}
+    scope="person"
+    caption={caption}
+    empty="Nenhum titular com entidades deste tipo de ligação."
+    stamp={stamp}
+    columns={PAIR_COLUMNS}
+    rows={pairs}
+    exportar={{
+      unit: "um par titular–entidade", order: "Por nome do titular, depois por entidade", file: "titulares", subject, filterName: "Tipo de ligação da entidade",
+      coverage: "Todos os titulares que declararam alguma destas entidades. Os contratos são das entidades; nenhum é do titular",
+    }}
+  />
+</div>

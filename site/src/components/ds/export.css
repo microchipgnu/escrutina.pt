@@ -1,0 +1,54 @@
+/* The export panel: a dialog over the page, or the body of /exportar/. */
+
+html:not([data-js]) :is(.ds-exportar, .ds-exportar-acao) { display: none; }
+.ds-exportar-acao { margin: 0 0 var(--e4); }
+
+dialog.ds-exportar {
+  width: min(1160px, calc(100vw - 32px)); max-width: none; max-height: calc(100dvh - 32px); padding: 0 20px 20px;
+  overscroll-behavior: contain;
+  border: 1px solid var(--regua2); background: var(--papel); color: var(--tinta);
+}
+dialog.ds-exportar::backdrop { background: var(--papel); opacity: 0.8; }
+.ds-exportar [hidden] { display: none; }
+.ds-exportar p { margin: 0 0 var(--e2); max-width: none; font-size: var(--t-pequeno); }
+.ds-exportar-topo {
+  position: sticky; top: 0; z-index: 1; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center;
+  gap: 0 var(--e4); padding: var(--e3) 0; background: var(--papel);
+}
+.ds-exportar-topo h2 { margin: 0; font-size: 20px; }
+.ds-exportar-corpo { display: grid; grid-template-columns: minmax(0, 4fr) minmax(0, 5fr); gap: 0 var(--e4); align-items: start; }
+
+.ds-conjuntos legend { float: left; width: 100%; padding: 0; }
+.ds-conjuntos [data-conjuntos] { clear: both; }
+.ds-conjuntos h4 { margin: var(--e3) 0 0; padding-top: var(--e3); border-top: 1px solid var(--regua); font: 600 var(--t-pequeno) var(--sans); letter-spacing: 0; text-transform: none; color: var(--tinta); }
+.ds-conjuntos h4:first-child { margin-top: 0; padding-top: 0; border-top: 0; }
+/* The control covers its whole line, so the words are the target too. */
+.ds-conjunto { position: relative; display: block; padding: 12px 0 12px 28px; font-size: var(--t-pequeno); }
+.ds-conjunto input { position: absolute; inset: 0; width: 100%; height: 100%; margin: 0; appearance: none; cursor: pointer; }
+.ds-conjunto input + span::before {
+  content: ""; box-sizing: border-box; position: absolute; left: 1px; top: 14px; width: 15px; height: 15px;
+  border: 1px solid var(--regua2); border-radius: 50%; background: var(--sup);
+}
+.ds-conjunto input:checked + span { font-weight: 600; }
+.ds-conjunto input:checked + span::before { border: 5px solid var(--tinta); }
+.ds-conjunto small { display: block; font-size: var(--t-legenda); font-weight: 400; color: var(--tinta2); }
+
+.ds-exportar dl { margin: 0 0 var(--e3); font-size: var(--t-pequeno); }
+.ds-exportar dl > div { display: grid; grid-template-columns: 84px minmax(0, 1fr); gap: var(--e3); padding: 6px 0; border-bottom: 1px solid var(--regua); }
+.ds-exportar dt { color: var(--tinta2); }
+.ds-exportar dd { margin: 0; overflow-wrap: anywhere; }
+.ds-exportar .ds-aviso { margin: 0; }
+.ds-exportar .ds-chips { margin-bottom: var(--e2); }
+.ds-exportar .mono { overflow-wrap: anywhere; }
+.ds-exportar-botao { max-width: 100%; }
+.ds-exportar-botao:not(:disabled) { background: var(--tinta); border-color: var(--tinta); color: var(--papel); }
+.ds-exportar-previa { overflow-x: auto; }
+.ds-exportar-previa table { width: max-content; min-width: 100%; margin: 0; border-collapse: collapse; font: var(--t-legenda)/1.5 var(--mono); letter-spacing: -0.02em; }
+.ds-exportar-previa :is(th, td) { max-width: 30ch; padding: 6px var(--e3) 6px 0; overflow: hidden; border: 0; border-bottom: 1px solid var(--regua); text-align: left; text-overflow: ellipsis; white-space: nowrap; }
+.ds-exportar-previa th { font: inherit; letter-spacing: inherit; text-transform: none; color: var(--tinta2); }
+.ds-exportar .ds-citacao { padding: var(--e3); border: 1px solid var(--regua); overflow-wrap: anywhere; }
+
+@media (max-width: 760px) {
+  dialog.ds-exportar { padding: 0 var(--e3) var(--e3); }
+  .ds-exportar-corpo { grid-template-columns: minmax(0, 1fr); }
+}

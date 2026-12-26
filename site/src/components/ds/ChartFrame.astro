@@ -1,0 +1,90 @@
+---
+/**
+ * The frame of every full chart: title and extent, sentence, drawing, legend,
+ * dated source, table and tools. The slot holds one element per view, marked
+ * with data-medida when there are two measures. Views that are growing parts of
+ * the same rows share one drawing, whose panels carry data-painel, and one
+ * table. scripts/charts.ts runs it.
+ */
+import { assertChart, MEASURES, type ChartProps, type Measure } from "../../../../src/analysis/lib/explorer";
+import { fileBase } from "../../../../src/analysis/lib/export";
+import type { DataTableProps } from "../../../../src/analysis/lib/person-guard";
+import { counted } from "../../../../src/analysis/lib/words";
+import type { ChartFacts } from "../../scripts/charts";
+import ChartLegend from "./ChartLegend.astro";
+import DataTable from "./DataTable.astro";
+import MeasureSwitch from "./MeasureSwitch.astro";
+import SourceStamp from "./SourceStamp.astro";
+
+type Props = ChartProps & {
+  /** False when the drawing is HTML and has no image to download. */
+  image?: boolean;
+  /** Name in the address of the part shown, when it is not the id. */
+  param?: string;
+};
+
+assertChart(Astro.props);
+const { id, group = "", title, extent, subject, stamp, scope, unit, image = true, param = id } = Astro.props;
+const uid = ["g", id, group].filter(Boolean).join("-");
+const measures = Astro.props.views.flatMap((v) => (v.measure ? [v.measure as Measure] : []));
+const all = Astro.props.views.at(-1)!;
+const inParts = all.portion !== undefined;
+const views = Astro.props.views.map((view, i) => ({
+  ...view,
+  name: [uid, view.measure].filter(Boolean).join("-"),
+  extent: view.extent ?? extent,
+  // Without JavaScript everything is drawn, so the last part is the one described.
+  shown: { "data-medida": view.measure, "data-parte": view.portion, hidden: inParts ? view !== all : i > 0 },
+  count: counted(view.rows.length, "linha", "linhas"),
+}));
+/** The rows are read from the table: they are not written twice. */
+const facts: ChartFacts = {
+  scope,
+  unit,
+  views: Object.fromEntries(views.map((v) => [v.measure ?? v.portion ?? "", {
+    file: fileBase(stamp, Astro.props.file, id, v.measure ?? v.portion), extent: v.extent, filter: v.filter, order: v.order, coverage: v.coverage, rows: v.rows.length,
+  }])),
+};
+const tables = inParts ? views.slice(-1).map((v) => ({ ...v, shown: {} })) : views;
+const table = (v: (typeof views)[number]) =>
+  ({
+    id: `${v.name}-tabela`, scope, stamp, caption: title, empty: "Sem linhas.", columns: v.columns,
+    rows: v.rows.map(({ cells, hrefs }) => ({ cells, ...(hrefs && { hrefs }) })),
+  }) as DataTableProps;
+---
+
+<figure class="ds-cartao g" id={uid} data-figura data-grupo={group} data-assunto={subject} data-partes={inParts ? param : undefined} aria-labelledby={`${uid}-titulo`}>
+  <figcaption>
+    <div class="g-topo">
+      <h3 class="ds-titulo" id={`${uid}-titulo`}>{title}</h3>
+      {inParts
+        ? views.map((v) => <p class="g-ambito" {...v.shown}>{v.extent}</p>)
+        : <p class="g-ambito">{extent}</p>}
+      {measures.length > 1 && <MeasureSwitch measures={measures} />}
+    </div>
+    {views.map((v) => <p class="g-frase" data-nome-medida={v.measure && MEASURES[v.measure as Measure].label} {...v.shown}>{v.sentence}</p>)}
+  </figcaption>
+  <div class="g-corpo"><slot /></div>
+  {inParts && (
+    <p class="g-mais">
+      <button type="button" class="botao" data-mostra-parte={all.portion}>Mostrar {all.extent}</button>
+      <button type="button" class="botao" data-mostra-parte="" hidden>Mostrar menos</button>
+    </p>
+  )}
+  {views.map((v) => <div {...v.shown}><ChartLegend id={`${v.name}-legenda`} items={v.legend} /></div>)}
+  <slot name="legenda" />
+  <SourceStamp {...stamp} />
+  <slot name="nota" />
+  <details class="g-tabela" data-ver-tabela>
+    <summary>Ver como tabela {views.map((v) => <span class="ds-conta" {...v.shown}>{v.count}</span>)}</summary>
+    {tables.map((v) => <div {...v.shown}><DataTable {...table(v)} /></div>)}
+  </details>
+  <div class="g-accoes">
+    {views.map((v) => <button type="button" class="g-accao" data-exportar {...v.shown}>Exportar CSV · {v.count}</button>)}
+    <button type="button" class="g-accao" data-copiar-ligacao>Copiar ligação</button>
+    {image && <button type="button" class="g-accao" data-imagem="svg">Descarregar SVG</button>}
+    {image && <button type="button" class="g-accao" data-imagem="png" aria-label="Descarregar PNG">PNG</button>}
+  </div>
+  <label class="g-ligacao" hidden>Copie esta ligação <input type="text" readonly /></label>
+  <script is:inline type="application/json" data-vistas set:html={JSON.stringify(facts).replaceAll("<", "\\u003c")} />
+</figure>

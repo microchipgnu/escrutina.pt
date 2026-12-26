@@ -1,0 +1,13 @@
+---
+/** The one way of a page to the export panel of layouts/Base. Behaviour: scripts/export-panel.ts. */
+interface Props {
+  /** Whose page this is; the site's own lists have none. */
+  subject?: string;
+  /** Start of the name of every file of the page. */
+  file?: string;
+}
+
+const { subject, file } = Astro.props;
+---
+
+<p class="ds-exportar-acao"><button type="button" class="botao" aria-haspopup="dialog" data-exportar-pagina data-assunto={subject} data-ficheiro={file}>Exportar e citar</button></p>

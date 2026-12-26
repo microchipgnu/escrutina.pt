@@ -1,0 +1,46 @@
+---
+/** The one search box of a page. Behaviour: scripts/omnibox.ts. */
+import Icon from "./Icon.astro";
+
+interface Props {
+  /** Day the page's data was generated; an index from another day is refused. */
+  snapshotDate: string | undefined;
+  /** In the body of a page: the button has its name written. */
+  large?: boolean;
+}
+
+const { snapshotDate, large = false } = Astro.props;
+---
+
+<div class:list={["pesquisa", { "pesquisa-grande": large }]} role="search" data-pesquisa data-snapshot={snapshotDate}>
+  <svg class="pesquisa-lupa" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+    <circle cx="11" cy="11" r="7"></circle><path d="m20 20-3.5-3.5"></path>
+  </svg>
+  <input
+    id="pesquisa"
+    type="text"
+    role="combobox"
+    aria-label="Pesquisar titulares, entidades e adjudicantes"
+    aria-autocomplete="list"
+    aria-expanded="false"
+    aria-controls="pesquisa-lista"
+    placeholder="Nome, NIF ou n.º de contrato"
+    autocomplete="off"
+    autocapitalize="off"
+    spellcheck="false"
+    enterkeyhint="search"
+  />
+  <button type="button" class="pesquisa-botao" title="Pesquisar">
+    <Icon name="pesquisa" /><span class={large ? undefined : "sr-only"}>Pesquisar</span>
+  </button>
+  <div class="pesquisa-painel" hidden>
+    <div class="pesquisa-lista" id="pesquisa-lista" role="listbox" aria-label="Resultados"></div>
+    <div class="pesquisa-aviso" hidden>
+      <p></p>
+      <button type="button" class="botao">Tentar de novo</button>
+    </div>
+    <a class="pesquisa-todos ligacao" href="/pesquisa/" hidden>Ver todos os resultados</a>
+    <p class="ds-fonte" hidden></p>
+  </div>
+  <p class="sr-only" role="status"></p>
+</div>

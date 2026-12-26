@@ -1,0 +1,334 @@
+/**
+ * Charts: which measure, part and table are open (always read from the address), the
+ * tip, and the tools. The rows, marks and files were prepared at build time.
+ */
+import type { Dataset } from "../../../src/analysis/lib/export";
+import { answer } from "./announce";
+import { chartImage } from "./chart-image";
+import { published } from "./controls";
+import { copyLink, save, viewUrl } from "./share";
+
+/* ──────────── Address ──────────── */
+
+const figures = () => [...document.querySelectorAll<HTMLElement>("[data-figura]")];
+const measureParam = (figure: HTMLElement) => (figure.dataset.grupo ? `med-${figure.dataset.grupo}` : "med");
+/** Read from the views: a chart with a single measure has no switch. */
+const measuresOf = (figure: HTMLElement) =>
+  [...new Set([...figure.querySelectorAll<HTMLElement>("[data-medida]")].map((view) => view.dataset.medida!))];
+
+function measureOf(figure: HTMLElement): string {
+  const all = measuresOf(figure);
+  const wanted = new URL(location.href).searchParams.get(measureParam(figure));
+  return all.find((m) => m === wanted) ?? all[0] ?? "";
+}
+
+/* ──────────── Parts of a long chart ──────────── */
+
+const narrow = matchMedia("(max-width: 760px)");
+const partParam = (figure: HTMLElement) => [figure.dataset.partes, figure.dataset.grupo].filter(Boolean).join("-");
+const partsOf = (figure: HTMLElement) => [...figure.querySelectorAll<HTMLElement>("figcaption [data-parte]")].map((e) => e.dataset.parte!);
+/** The first part on a phone, the second on a wider window. */
+const usualPart = (figure: HTMLElement) => partsOf(figure)[narrow.matches ? 0 : 1] ?? "";
+
+function partOf(figure: HTMLElement): string {
+  const wanted = new URL(location.href).searchParams.get(partParam(figure));
+  return partsOf(figure).find((p) => p === wanted) ?? usualPart(figure);
+}
+
+/** What the export panel says of a view: its rows are those of the table, in the order drawn. */
+export interface ChartFacts {
+  scope: Dataset["scope"];
+  unit: string;
+  views: Record<string, Pick<Dataset, "file" | "extent" | "order"> & { filter: string; coverage?: string; rows: number }>;
+}
+export const factsOf = (figure: HTMLElement) => JSON.parse(figure.querySelector("[data-vistas]")!.textContent!) as ChartFacts;
+
+/** The measure or part on screen, and its rows. */
+export function drawnView(figure: HTMLElement) {
+  const key = figure.dataset.partes ? partOf(figure) : measureOf(figure);
+  const { views, ...facts } = factsOf(figure);
+  const view = views[key]!;
+  const table = [...figure.querySelectorAll<HTMLElement>("[data-tabela]")].find((t) => figure.dataset.partes || (t.closest<HTMLElement>("[data-medida]")?.dataset.medida ?? "") === key)!;
+  return { ...facts, ...view, key, table, lines: published(table).slice(0, view.rows) };
+}
+
+function showPart(figure: HTMLElement): void {
+  const part = partOf(figure);
+  const last = partsOf(figure).at(-1)!;
+  for (const view of figure.querySelectorAll<HTMLElement>("[data-parte]")) view.hidden = view.dataset.parte !== part;
+  const { rows } = factsOf(figure).views[part]!;
+  published(figure.querySelector("[data-tabela]")!).forEach((row, i) => (row.hidden = i >= rows));
+  figure.querySelector("[data-estado]")!.textContent = `${rows.toLocaleString("pt-PT")} linhas`;
+  for (const panel of figure.querySelectorAll<HTMLElement>("[data-painel]")) {
+    panel.hidden = part !== last && Number(panel.dataset.painel) >= Number(part);
+  }
+  const [more, less] = figure.querySelectorAll<HTMLElement>("[data-mostra-parte]");
+  more!.hidden = part === last;
+  less!.hidden = part !== last || usualPart(figure) === last;
+  figure.dataset.pronta = "";
+}
+
+function choosePart(figure: HTMLElement, part: string): void {
+  go((params) => (part ? params.set(partParam(figure), part) : params.delete(partParam(figure))));
+  // The button that was pressed is gone; its place goes to the other one.
+  figure.querySelector<HTMLElement>("[data-mostra-parte]:not([hidden])")?.focus();
+}
+
+function restore(): void {
+  hideTip();
+  const open = new URL(location.href).searchParams.getAll("gt");
+  for (const figure of figures()) {
+    if (figure.dataset.partes) showPart(figure);
+    const measure = measureOf(figure);
+    for (const part of figure.querySelectorAll<HTMLElement>("[data-medida]")) part.hidden = part.dataset.medida !== measure;
+    for (const button of figure.querySelectorAll<HTMLElement>("[data-escolhe-medida]")) {
+      button.setAttribute("aria-pressed", String(button.dataset.escolheMedida === measure));
+    }
+    figure.querySelector("details")!.open = open.includes(figure.id);
+    figure.querySelector<HTMLElement>(".g-ligacao")!.hidden = true;
+  }
+}
+
+function go(change: (params: URLSearchParams) => void): void {
+  const url = new URL(location.href);
+  change(url.searchParams);
+  history.pushState(null, "", url);
+  restore();
+}
+
+function chooseMeasure(figure: HTMLElement, measure: string): void {
+  if (measure === measureOf(figure)) return;
+  const param = measureParam(figure);
+  go((params) => (measure === measuresOf(figure)[0] ? params.delete(param) : params.set(param, measure)));
+}
+
+/** One open table per group; the other groups keep theirs. */
+function showTable(figure: HTMLElement, open: boolean): void {
+  const url = new URL(location.href);
+  if (url.searchParams.getAll("gt").includes(figure.id) === open) return;
+  const group = figures().filter((f) => f.dataset.grupo === figure.dataset.grupo).map((f) => f.id);
+  go((params) => {
+    const others = params.getAll("gt").filter((id) => !group.includes(id));
+    params.delete("gt");
+    for (const id of open ? [...others, figure.id] : others) params.append("gt", id);
+  });
+}
+
+export function shareUrl(figure: HTMLElement): string {
+  const url = viewUrl(figure);
+  // Said even when it is the usual one: another window may have another usual part.
+  if (figure.dataset.partes) url.searchParams.set(partParam(figure), partOf(figure));
+  url.hash = figure.id;
+  return url.href;
+}
+
+/* ──────────── Tip ──────────── */
+
+const SVG = "http://www.w3.org/2000/svg";
+const tip = document.querySelector<HTMLElement>("[data-dica]")!;
+let read: Element | null = null;
+/** A tip opened with the keyboard outlives pointer moves and scrolling. */
+let byKeys = false;
+
+const plotOf = (target: EventTarget | null) => (target as Element | null)?.closest?.("[data-grafico]") ?? null;
+const marksOf = (plot: Element) => [...plot.querySelectorAll("[data-marca]")];
+/** Where the keyboard starts: the first mark, or the last in a drawing that opens on its end. */
+const startOf = (plot: Element) => (plot.getAttribute("data-inicio") === "fim" ? marksOf(plot).length - 1 : 0);
+
+function hideTip(): void {
+  tip.hidden = true;
+  read?.removeAttribute("data-lida");
+  document.querySelector(".g-lido")?.remove();
+  read = null;
+}
+
+/** Ring and year go on top of the drawing; the mark itself is left alone. */
+function highlight(mark: Element): void {
+  mark.setAttribute("data-lida", "");
+  if (!(mark instanceof SVGGraphicsElement)) return;
+  const layer = document.createElementNS(SVG, "g");
+  layer.setAttribute("class", "g-lido");
+  const frame = (name: string, box: DOMRect, pad: number) => {
+    const rect = document.createElementNS(SVG, "rect");
+    const { x, y, width, height } = box;
+    const sides = { class: name, x: x - pad, y: y - pad, width: width + 2 * pad, height: height + 2 * pad };
+    for (const [key, value] of Object.entries(sides)) rect.setAttribute(key, String(value));
+    layer.append(rect);
+  };
+  const svg = mark.ownerSVGElement!;
+  svg.append(layer);
+  if (mark instanceof SVGLineElement) {
+    // Two crossing lines have the same box, so a line is followed, not framed.
+    for (const name of ["g-anel", "g-anel-tinta"]) {
+      const line = document.createElementNS(SVG, "line");
+      line.setAttribute("class", name);
+      for (const end of ["x1", "x2", "y1", "y2"]) line.setAttribute(end, mark.getAttribute(end)!);
+      layer.append(line);
+    }
+    return;
+  }
+  frame("g-anel", mark.getBBox(), 2.75);
+  frame("g-anel-tinta", mark.getBBox(), 1);
+  const key = mark.getAttribute("data-do-ano") ?? mark.getAttribute("data-marca")!;
+  const year = svg.querySelector(`[data-ano="${CSS.escape(key)}"]`);
+  if (!year) return;
+  const label = year.cloneNode(true) as SVGTextElement;
+  label.setAttribute("class", "g-ano-lido");
+  label.removeAttribute("data-ano");
+  layer.append(label);
+  frame("g-ano-fundo", label.getBBox(), 2);
+  layer.append(label);
+}
+
+/** Beside the pointer, or under the mark and its year; always inside the window. */
+function place(target: Element, at?: { clientX: number; clientY: number }): void {
+  const box = target.getBoundingClientRect();
+  const bottom = target.closest(".g-svg")?.getBoundingClientRect().bottom ?? box.bottom;
+  const { offsetWidth: width, offsetHeight: height } = tip;
+  const x = at ? at.clientX + 14 : box.left + box.width / 2 - width / 2;
+  let y = at ? at.clientY + 16 : bottom + 8;
+  if (y + height > innerHeight - 8) y = (at ? at.clientY : box.top) - height - 12;
+  const inside = (value: number, limit: number) => Math.max(8, Math.min(value, limit - 8));
+  tip.style.left = `${inside(x, document.documentElement.clientWidth - width)}px`;
+  tip.style.top = `${inside(y, innerHeight - height)}px`;
+}
+
+function showTip(target: Element, at?: { clientX: number; clientY: number }): void {
+  byKeys = !at;
+  if (byKeys && target.closest("[data-desliza]")) target.scrollIntoView({ block: "nearest", inline: "center" });
+  if (read !== target) {
+    hideTip();
+    read = target;
+    if (target.hasAttribute("data-marca")) highlight(target);
+    // The tip is shared; its theme is the one around the chart being read.
+    tip.dataset.theme = target.closest<HTMLElement>("[data-theme]")!.dataset.theme;
+    tip.hidden = false;
+    tip.textContent = target.getAttribute("data-tip");
+  }
+  place(target, at);
+}
+
+/** From a point of the window to a drawn line. */
+function distanceToLine(line: SVGLineElement, x: number, y: number): number {
+  const screen = line.getScreenCTM()!;
+  const end = (px: SVGAnimatedLength, py: SVGAnimatedLength) => new DOMPoint(px.baseVal.value, py.baseVal.value).matrixTransform(screen);
+  const [from, to] = [end(line.x1, line.y1), end(line.x2, line.y2)];
+  const [dx, dy] = [to.x - from.x, to.y - from.y];
+  const along = ((x - from.x) * dx + (y - from.y) * dy) / (dx * dx + dy * dy);
+  const at = Math.min(Math.max(along, 0), 1);
+  return Math.hypot(from.x + at * dx - x, from.y + at * dy - y);
+}
+
+/** The nearest mark: first by column, then by height. The boxes of slanted lines overlap, so a line is measured itself. */
+function nearest(plot: Element, { clientX, clientY }: PointerEvent): Element | undefined {
+  const gap = (value: number, from: number, to: number) => Math.max(from - value, value - to, 0);
+  const distance = (mark: Element) => {
+    if (mark instanceof SVGLineElement) return distanceToLine(mark, clientX, clientY);
+    const box = mark.getBoundingClientRect();
+    return gap(clientX, box.left, box.right) * 1000 + gap(clientY, box.top, box.bottom);
+  };
+  return marksOf(plot).map((mark) => [distance(mark), mark] as const).sort((a, b) => a[0] - b[0])[0]?.[1];
+}
+
+function point(event: PointerEvent): void {
+  const plot = plotOf(event.target);
+  // Bodies not yet on the kit have bare [data-tip] marks.
+  const target = plot ? nearest(plot, event) : (event.target as Element).closest?.("[data-tip]");
+  if (target) showTip(target, event);
+  else if (!byKeys) hideTip();
+}
+
+function readWithKeys(event: KeyboardEvent): void {
+  if (event.key === "Escape") return hideTip();
+  const plot = plotOf(event.target);
+  if (!plot || event.target !== plot) return;
+  const marks = marksOf(plot);
+  const last = marks.length - 1;
+  const now = read ? marks.indexOf(read) : -1;
+  const start = startOf(plot);
+  const next = {
+    ArrowRight: now < 0 ? start : Math.min(now + 1, last),
+    ArrowLeft: now < 0 ? start : Math.max(now - 1, 0),
+    Home: 0,
+    End: last,
+  }[event.key];
+  if (next === undefined) return;
+  event.preventDefault();
+  showTip(marks[next]!);
+}
+
+/**
+ * A tip read with the keyboard goes with the focus. One opened by a pointer
+ * stays through the focus change of its own tap or click, and closes when focus
+ * leaves what is being read.
+ */
+function followFocus({ target, relatedTarget }: FocusEvent): void {
+  const area = read && (plotOf(read) ?? read);
+  const leaves = area?.contains(target as Node) && !area.contains(relatedTarget as Node | null);
+  if (byKeys || leaves) hideTip();
+}
+
+function mountTip(): void {
+  document.addEventListener("pointermove", (event) => {
+    if (event.pointerType === "mouse") point(event);
+  });
+  // A finger that scrolls ends in pointercancel; one that taps ends here.
+  document.addEventListener("pointerup", point);
+  document.addEventListener("keydown", readWithKeys);
+  document.addEventListener("focusin", (event) => {
+    const target = event.target as Element;
+    if (!target.matches(":focus-visible")) return;
+    const first = target.matches("[data-grafico]") ? marksOf(target)[startOf(target)] : target.closest("[data-tip]:not([data-marca])");
+    if (first) showTip(first);
+  });
+  document.addEventListener("focusout", followFocus);
+  document.addEventListener("scroll", () => {
+    if (!read) return;
+    if (byKeys) place(read);
+    else hideTip();
+  }, true);
+  window.addEventListener("resize", hideTip);
+}
+
+/* ──────────── Tools ──────────── */
+
+function mountTools(figure: HTMLElement): void {
+  async function image(button: HTMLElement, type: string): Promise<void> {
+    try {
+      save(await chartImage(figure, type), `${drawnView(figure).file}.${type}`);
+    } catch {
+      answer(button, "Não foi possível gerar a imagem");
+    }
+  }
+
+  figure.addEventListener("click", (event) => {
+    const button = (event.target as Element).closest<HTMLElement>("button");
+    if (!button) return;
+    const { escolheMedida, imagem, mostraParte } = button.dataset;
+    if (escolheMedida) chooseMeasure(figure, escolheMedida);
+    else if (mostraParte !== undefined) choosePart(figure, mostraParte);
+    else if (imagem) void image(button, imagem);
+    else if (button.matches("[data-copiar-ligacao]")) void copyLink(button, shareUrl(figure), figure.querySelector<HTMLElement>(".g-ligacao")!);
+  });
+  const details = figure.querySelector("details")!;
+  details.addEventListener("toggle", () => showTable(figure, details.open));
+}
+
+/** The browser jumped before the table or tab opened; land on the chart again. */
+async function followAnchor(): Promise<void> {
+  const [visit] = performance.getEntriesByType("navigation") as PerformanceNavigationTiming[];
+  const figure = figures().find((f) => f.id === location.hash.slice(1));
+  if (!figure || visit?.type !== "navigate") return;
+  await document.fonts.ready;
+  figure.scrollIntoView();
+}
+
+export function mountCharts(): void {
+  mountTip();
+  if (!figures().length) return;
+  figures().forEach(mountTools);
+  window.addEventListener("popstate", restore);
+  narrow.addEventListener("change", restore);
+  restore();
+  void followAnchor();
+}

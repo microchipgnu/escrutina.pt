@@ -1,0 +1,70 @@
+---
+/**
+ * The export panel, one for the whole site: what to export, its scope, the
+ * format, the first rows and the citation. A dialog over the page the reader is
+ * on, or the body of /exportar/. scripts/export-panel.ts fills it.
+ */
+import { FORMATS } from "../../../../src/analysis/lib/export";
+import Disclaimer from "./Disclaimer.astro";
+import "./export.css";
+
+interface Props {
+  /** In the body of a page, without a way back. */
+  inline?: boolean;
+}
+
+const { inline = false } = Astro.props;
+const Tag = inline ? "div" : "dialog";
+---
+
+<Tag class="ds-exportar" data-painel-exportar aria-labelledby={inline ? undefined : "exportar-titulo"}>
+  {!inline && (
+    <div class="ds-exportar-topo">
+      <h2 id="exportar-titulo">Exportar e citar</h2>
+      <button type="button" class="botao" data-voltar>Voltar à página</button>
+    </div>
+  )}
+  <div class="ds-exportar-corpo">
+    <fieldset class="ds-cartao ds-conjuntos">
+      <legend class="ds-titulo">O que exportar</legend>
+      <div data-conjuntos></div>
+    </fieldset>
+    <div>
+      <div class="ds-cartao" role="status" data-espera hidden>
+        <p tabindex="-1"></p>
+        <button type="button" class="botao" data-tentar-exportar hidden>Tentar de novo</button>
+      </div>
+      <div data-pronto hidden>
+        <section class="ds-cartao" aria-labelledby="exportar-ambito">
+          <h3 class="ds-titulo" id="exportar-ambito">Âmbito do ficheiro</h3>
+          <dl data-factos></dl>
+          <Disclaimer />
+        </section>
+        <section class="ds-cartao" aria-labelledby="exportar-formato">
+          <h3 class="ds-titulo" id="exportar-formato">Formato</h3>
+          <div class="ds-chips" role="group" aria-labelledby="exportar-formato">
+            {Object.entries(FORMATS).map(([code, { label }]) => <button type="button" class="ds-chip" aria-pressed="false" data-formato={code}>{label}</button>)}
+          </div>
+          <p data-nota-formato></p>
+          <p>Ficheiro: <span class="mono" data-nome-ficheiro></span></p>
+          <button type="button" class="botao ds-exportar-botao" data-descarregar></button>
+          <p data-sem-linhas hidden>Não há linhas para exportar.</p>
+        </section>
+        <section class="ds-cartao" aria-labelledby="exportar-previa" data-previa-ficheiro>
+          <h3 class="ds-titulo" id="exportar-previa">Pré-visualização</h3>
+          <p data-conta-previa></p>
+          <div class="ds-exportar-previa" role="region" aria-labelledby="exportar-previa" tabindex="0"><table></table></div>
+        </section>
+        <section class="ds-cartao" aria-labelledby="exportar-citar">
+          <h3 class="ds-titulo" id="exportar-citar">Citar</h3>
+          <p class="ds-citacao" data-citacao></p>
+          <div class="ds-chips">
+            <button type="button" class="botao" data-copiar-citacao>Copiar citação</button>
+            <button type="button" class="botao" data-copiar-vista>Copiar ligação desta vista</button>
+          </div>
+          <label class="g-ligacao" hidden>Copie esta ligação <input type="text" readonly /></label>
+        </section>
+      </div>
+    </div>
+  </div>
+</Tag>

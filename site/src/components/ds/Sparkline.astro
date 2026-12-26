@@ -1,0 +1,18 @@
+---
+/** Contracts per year inside a table cell: no axis, no tip. The series is said in words. */
+import type { YearCounts } from "../../../../src/analysis/lib/person-guard";
+import { SPARK_HEIGHT, sparkline } from "../../lib/ui";
+
+type Props = YearCounts;
+
+const { from, to, counts } = Astro.props;
+const { label, bars } = sparkline(Astro.props);
+---
+
+<span class="g-mini" data-serie={counts.join(" ")}>
+  <svg width="100%" height={SPARK_HEIGHT} role="img" aria-label={label}>
+    <line class="g-eixo" x1="0" x2="100%" y1={SPARK_HEIGHT - 0.5} y2={SPARK_HEIGHT - 0.5} />
+    {bars.map(({ year, ...box }) => <rect class="g-serie" {...box} data-ano-contado={year} />)}
+  </svg>
+  <span class="g-mini-anos">{from}–{to}</span>
+</span>

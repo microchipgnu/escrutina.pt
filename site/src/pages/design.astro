@@ -1,0 +1,558 @@
+---
+/**
+ * Working gallery of the design system: production components, published data,
+ * both themes at once. Unlisted. Every id and every URL parameter carries the
+ * theme, so the two specimens never share state.
+ */
+import Base from "../layouts/Base.astro";
+import RecentTable from "../components/RecentTable.astro";
+import DataTable from "../components/ds/DataTable.astro";
+import ChartLegend from "../components/ds/ChartLegend.astro";
+import DiscountBars from "../components/ds/DiscountBars.astro";
+import Disclaimer from "../components/ds/Disclaimer.astro";
+import ExportAction from "../components/ds/ExportAction.astro";
+import FilterChip from "../components/ds/FilterChip.astro";
+import Icon from "../components/ds/Icon.astro";
+import IdentifierField from "../components/ds/IdentifierField.astro";
+import IdPill from "../components/ds/IdPill.astro";
+import LinkKindTag from "../components/ds/LinkKindTag.astro";
+import Logo from "../components/ds/Logo.astro";
+import MonthBars from "../components/ds/MonthBars.astro";
+import MoreRows from "../components/ds/MoreRows.astro";
+import Note from "../components/ds/Note.astro";
+import OverlapChart from "../components/ds/OverlapChart.astro";
+import Pager from "../components/ds/Pager.astro";
+import PairTable from "../components/ds/PairTable.astro";
+import ProcedureMix from "../components/ds/ProcedureMix.astro";
+import ReadingGuide from "../components/ds/ReadingGuide.astro";
+import SearchExamples from "../components/ds/SearchExamples.astro";
+import ShareBars from "../components/ds/ShareBars.astro";
+import ShareGroups from "../components/ds/ShareGroups.astro";
+import SourceStamp from "../components/ds/SourceStamp.astro";
+import StatPanel from "../components/ds/StatPanel.astro";
+import Tabs from "../components/ds/Tabs.astro";
+import TypeBadge from "../components/ds/TypeBadge.astro";
+import YearBars from "../components/ds/YearBars.astro";
+import "../components/ds/home.css";
+import { buyerPairs, pairScopes } from "../../../src/analysis/lib/buyer";
+import {
+  buyersChart,
+  discountChart,
+  procedureChart,
+  sumAmounts,
+  suppliedTotal,
+  supplierSeries,
+  yearsChart,
+  type EntityActivity,
+} from "../../../src/analysis/lib/entity";
+import { SHARE_ITEMS, type Measure } from "../../../src/analysis/lib/explorer";
+import { identifierLines, monthRows, searchExamples, shareGroups } from "../../../src/analysis/lib/home";
+import { amountOf } from "../../../src/analysis/lib/nif";
+import { overlapEntities, yearCounts as countsByYear } from "../../../src/analysis/lib/overlap";
+import {
+  field,
+  linkLabel,
+  type ProtectedFact,
+  type ProtectedRow,
+  type Stamp,
+} from "../../../src/analysis/lib/person-guard";
+import { FILING_YEAR } from "../../../src/analysis/lib/words";
+import { adjudicantesWithPages, dataStamp, getAdjudicanteRollup, getEmpresaRollup, getPoliticoRollup, getSearchIndex, getSiteStats } from "../lib/data";
+import { ICONS, type IconName } from "../lib/icons";
+import { baseContractUrl, formatCount } from "../lib/ui";
+
+const HOLDER = 5204;
+const ENTITY = "501082522";
+const BUYER = "500734623";
+
+const site = getSiteStats();
+const holder = getPoliticoRollup(HOLDER);
+const entity = getEmpresaRollup(ENTITY);
+if (!holder || !entity) throw new Error("galeria: dados publicados em falta");
+
+const stamp: Stamp = dataStamp("EpT", "BASE");
+const baseStamp: Stamp = { ...stamp, sources: ["BASE"] };
+
+const suppliers = holder.companies.filter((c) => c.exposure);
+const [firstYear, lastYear] = site.corpus.contractYears;
+const holderFacts: ProtectedFact[] = [
+  { ...field("entities"), value: holder.companies.length },
+  { ...field("suppliers"), value: suppliers.length, period: { from: firstYear, to: lastYear } },
+  { ...field("declarations"), value: holder.declarationCount },
+];
+const holderRows: ProtectedRow[] = holder.companies.map((c) => ({
+  cells: {
+    entity: c.displayName,
+    link: linkLabel(c.tier),
+    contracts: c.exposure?.contractCount ?? 0,
+    yearly: c.exposure && countsByYear(c.exposure.byYear, site.corpus.contractYears),
+  },
+  hrefs: { entity: `/empresas/${c.nif}/` },
+}));
+const linkCounts = new Map<string, number>();
+for (const { cells } of holderRows) linkCounts.set(cells.link!, (linkCounts.get(cells.link!) ?? 0) + 1);
+
+const contracts = site.feeds.recentTrackedContracts.slice(0, 6).map((c) => ({
+  cells: {
+    id: String(c.contractId),
+    date: c.date,
+    buyer: c.buyerName ?? null,
+    supplier: c.companyName,
+    value: amountOf(c.companyNif, c.valueEUR ?? null),
+  },
+  hrefs: { id: baseContractUrl(c.contractId), supplier: `/empresas/${c.companyNif}/` },
+}));
+
+const buyersWithPages = adjudicantesWithPages();
+/** A published entity, for the same charts as its own page. */
+function entityOf(nif: string) {
+  const rollup = getEmpresaRollup(nif);
+  if (!rollup) throw new Error(`galeria: entidade ${nif} em falta`);
+  return { nif, name: rollup.canonicalName as string, stamp: baseStamp, activity: rollup.activity as EntityActivity };
+}
+const discountsOf = (nif: string) => discountChart(entityOf(nif), site.viz.discountBucketBounds, site.viz.discountBaseline)!;
+const years = yearsChart(entityOf(ENTITY), site.corpus.contractYears, site.corpus.lastContractDate);
+const shares = buyersChart(entityOf(ENTITY), buyersWithPages);
+/** The same charts when only the count is asked: one view, so no switch. */
+const countOnly = <V extends { measure?: Measure }>(views: V[]) => views.filter((v) => v.measure === "contratos");
+const yearCounts = { ...years, id: "anos-contagem", views: countOnly(years.views) };
+const shareCounts = { ...shares, id: "adj-contagem", views: countOnly(shares.views) };
+/** Published entities at the edges of the rules. */
+const EDGES = [
+  ["511025971", "Um só adjudicante, a zero euros"],
+  ["504134353", "Um adjudicante com valor negativo"],
+  ["500851875", "O sexto adjudicante, a zero euros"],
+] as const;
+const edges = EDGES.map(([nif, title]) => ({ title, chart: { ...buyersChart(entityOf(nif), buyersWithPages), id: `adj-${nif}` } }));
+const lastEdge = edges.at(-1)!.chart;
+const edgeCounts = { ...lastEdge, id: `${lastEdge.id}-contagem`, views: countOnly(lastEdge.views) };
+/** Procedures and discounts of published entities, the ordinary one first. */
+const PROCEDURES = [
+  [ENTITY, "Quatro grupos"],
+  ["504134353", "Um grupo com valor negativo"],
+  ["511025971", "Um só contrato, a zero euros"],
+] as const;
+const procedures = PROCEDURES.map(([nif, title]) => ({ title, chart: { ...procedureChart(entityOf(nif)), id: `proc-${nif}` } }));
+const DISCOUNTS = [
+  [ENTITY, "Dezasseis contratos"],
+  ["500032335", "Um só contrato"],
+] as const;
+const discounts = DISCOUNTS.map(([nif, title]) => ({ title, chart: { ...discountsOf(nif), id: `desc-${nif}` } }));
+/** Entity lists: contracts at zero euros still have their year; none at all has no series. */
+const LISTED = [ENTITY, "511025971", "500122261"];
+const listed = LISTED.map((nif) => {
+  const { name, activity } = entityOf(nif);
+  return { cells: { entidade: name, por_ano: supplierSeries(activity, site.corpus.contractYears) }, hrefs: { entidade: `/empresas/${nif}/` } };
+});
+const buyer = getAdjudicanteRollup(BUYER);
+if (!buyer) throw new Error("galeria: adjudicante em falta");
+const { p, e } = getSearchIndex();
+const pairs = buyerPairs(buyer.tracked, { entity: new Set(e.map(([nif]) => nif)), holder: new Set(p.map(([id]) => id)) });
+const recent = site.feeds.recentTrackedContracts;
+const months = monthRows(site.viz.monthlyTracked, site.corpus.lastContractDate);
+const groups = shareGroups(site.viz.tierAPairs);
+const PATTERNS = [
+  { mark: "serie", label: "Série: contratos da entidade" },
+  { mark: "parcial", label: "Barra vazia: ano ou mês incompleto" },
+  { mark: "segundo", label: "Segundo tom: restantes, em conjunto" },
+  { mark: "vazia", label: "Calha sem barra: zero ou menos" },
+  { mark: "cargo", label: "Faixa com contorno contínuo: cargo público" },
+  { mark: "ligacao", label: "Riscas com contorno tracejado: ligação declarada" },
+  { mark: "riscas", label: "Riscas: consulta prévia" },
+  { mark: "pontos", label: "Pontos: outros procedimentos" },
+  { mark: "referencia", label: "Traço interrompido: referência" },
+] as const;
+
+const THEMES = [
+  ["dark", "escuro", "Tema escuro"],
+  ["light", "claro", "Tema claro"],
+] as const;
+const PALETTE = [
+  ["papel", "Papel"],
+  ["sup", "Superfície"],
+  ["tinta", "Tinta"],
+  ["tinta2", "Tinta suave"],
+  ["regua", "Régua"],
+  ["regua2", "Régua forte"],
+  ["g1", "Série"],
+  ["g2", "Segundo tom"],
+  ["g3", "Faixa"],
+  ["gs", "Contorno"],
+  ["accent", "Marcador"],
+] as const;
+---
+
+<Base title="Sistema de design" description="Componentes e regras do escrutina.pt, com dados publicados." unlisted>
+  <div class="capa ink" slot="capa">
+    <div class="envolve">
+      <p class="sobretitulo">Sistema de design</p>
+      <h1>Uma só gramática para todas as páginas</h1>
+      <p>
+        Os componentes do sítio, com dados publicados, nos dois temas ao mesmo tempo. Cada exemplo funciona
+        sozinho.
+      </p>
+    </div>
+  </div>
+
+  <section id="regras">
+    <h2>Regras</h2>
+    <ul class="texto">
+      <li><strong>Proveniência.</strong> Cada número tem ao lado a fonte e a data dos dados.</li>
+      <li><strong>Pessoas.</strong> Junto de um titular há contagens, datas e nomes. Nunca dinheiro.</li>
+      <li>
+        <strong>Neutralidade.</strong> Os três tipos de ligação têm nome e desenham-se da mesma maneira.
+        Nenhuma cor diz «bom» ou «mau».
+      </li>
+      <li>
+        <strong>Marcador.</strong> O amarelo serve o foco, o termo que o leitor pesquisou e o valor
+        apontado num gráfico. Nunca o nome de uma pessoa, nem o logótipo.
+      </li>
+      <li><strong>Seleção.</strong> O filtro escolhido inverte tinta e papel; o separador aberto leva um traço a tinta.</li>
+      <li>
+        <strong>Contraste.</strong> Texto a 4,5:1 ou mais (3:1 se for grande) e contornos a 3:1. A faixa
+        dos gráficos leva sempre contorno.
+      </li>
+      <li><strong>Parênteses retos.</strong> Marcam o que o escrutina.pt acrescenta: títulos, identificadores e datas.</li>
+    </ul>
+  </section>
+
+  <section id="cor-e-letra">
+    <h2>Cor e letra</h2>
+    <p class="texto">
+      Arvo nos títulos, IBM Plex Sans no texto e IBM Plex Mono nos identificadores. As três são servidas por
+      este sítio, com licença aberta (OFL).
+    </p>
+    <div class="amostras">
+      {THEMES.map(([theme, , name]) => (
+        <div class="amostra" data-theme={theme}>
+          <h3>{name}</h3>
+          <ul class="paleta">
+            {PALETTE.map(([token, label]) => (
+              <li><span style={`background: var(--${token});`}></span>{label}</li>
+            ))}
+          </ul>
+          <p style="margin: 16px 0 0; font: 24px var(--slab);">Declarações e contratos</p>
+          <p style="margin: 4px 0;">Texto corrido, com um termo pesquisado: <mark class="ds-termo">orquestra</mark>.</p>
+          <p class="mono" style="margin: 0;">0123456789 · 2012–2026</p>
+          <p style="margin: 16px 0 4px;"><Logo /></p>
+          <p class="amostra-linha">{(Object.keys(ICONS) as IconName[]).map((icon) => <Icon name={icon} />)}</p>
+        </div>
+      ))}
+    </div>
+  </section>
+
+  <section id="identidade">
+    <h2>Identidade de um registo</h2>
+    <p class="texto">Tipo, identificador e tipo de ligação. O botão copia só o identificador.</p>
+    <div class="amostras">
+      {THEMES.map(([theme, , name]) => (
+        <div class="amostra" data-theme={theme}>
+          <h3>{name}</h3>
+          <div class="amostra-linha">
+            <TypeBadge type="titular" />
+            <IdPill value={HOLDER} label={`EpT ${HOLDER}`} href={holder.eptUrl} external />
+          </div>
+          <div class="amostra-linha">
+            <TypeBadge type="entidade" />
+            <IdPill value={ENTITY} label={`NIF ${ENTITY}`} />
+          </div>
+          <div class="amostra-linha">
+            <TypeBadge type="adjudicante" />
+            <TypeBadge type="contrato" />
+            <TypeBadge type="declaracao" />
+            <TypeBadge type="caso" />
+          </div>
+          <div class="amostra-linha">
+            {["A", "B", "C", null].map((code) => <LinkKindTag label={linkLabel(code)} />)}
+          </div>
+          <SourceStamp {...stamp} />
+        </div>
+      ))}
+    </div>
+  </section>
+
+  <section id="numeros">
+    <h2>Números com fonte</h2>
+    <p class="texto">
+      Junto de um titular só entram contagens com tipo. O valor dos contratos aparece apenas junto da
+      entidade que os assinou.
+    </p>
+    <div class="amostras">
+      {THEMES.map(([theme, , name]) => (
+        <div class="amostra" data-theme={theme}>
+          <h3>{name}</h3>
+          <h4 class="ds-titulo">{holder.name}</h4>
+          <StatPanel scope="person" stamp={stamp} items={holderFacts} />
+          <Note scope="person" text="Os contratos são das entidades declaradas; nenhum é do titular." />
+          <h4 class="ds-titulo">{entity.canonicalName}</h4>
+          <StatPanel
+            scope="organisation"
+            stamp={baseStamp}
+            items={[
+              { label: "Contratos como fornecedora", value: formatCount(suppliedTotal(entity.activity).count) },
+              { label: "Contratos como adjudicante", value: formatCount(sumAmounts(entity.activity.perYear.map((y: any) => y.buyer)).count) },
+            ]}
+          />
+          <Disclaimer />
+        </div>
+      ))}
+    </div>
+  </section>
+
+  <section id="tabelas">
+    <h2>Separadores, filtros e tabelas</h2>
+    <p class="texto">
+      Cada coluna ordena a tabela, e o separador aberto fica no endereço. Num ecrã estreito, cada linha
+      passa a cartão. Uma lista longa divide-se em páginas, cada uma com o seu endereço.
+    </p>
+    <div class="amostras" data-larga>
+      {THEMES.map(([theme, suffix, name]) => (
+        <div class="amostra" data-theme={theme}>
+          <h3>{name}</h3>
+          <ExportAction file="exemplo" />
+          <Tabs
+            label={`Exemplo, ${name.toLowerCase()}`}
+            param={`tab-${suffix}`}
+            tabs={[
+              { id: `entidades-${suffix}`, label: "Entidades declaradas", count: holderRows.length },
+              { id: `contratos-${suffix}`, label: "Contratos recentes", count: contracts.length },
+            ]}
+          >
+            <section role="tabpanel" id={`entidades-${suffix}`} aria-labelledby={`tab-entidades-${suffix}`}>
+              <h3 class="tabs-title">Entidades declaradas</h3>
+              <div class="ds-chips" role="group" aria-label="Filtrar por tipo de ligação">
+                <FilterChip label="Todas" table={`tabela-entidades-${suffix}`} column="link" count={holderRows.length} />
+                {(["A", "B", "C"] as const).map((code) => (
+                  <FilterChip
+                    label={linkLabel(code)}
+                    table={`tabela-entidades-${suffix}`}
+                    column="link"
+                    value={linkLabel(code)}
+                    count={linkCounts.get(linkLabel(code)) ?? 0}
+                  />
+                ))}
+              </div>
+              <DataTable
+                id={`tabela-entidades-${suffix}`}
+                scope="person"
+                caption={`Entidades declaradas por ${holder.name}`}
+                empty="Nenhuma entidade com este tipo de ligação."
+                stamp={stamp}
+                columns={[field("entity"), field("link"), field("contracts"), field("yearly")]}
+                rows={holderRows}
+                exportar={{ unit: "uma entidade declarada", order: "A do exemplo", file: "entidades", coverage: `As entidades deste exemplo. ${FILING_YEAR}` }}
+              />
+              <Note scope="person" text={`${FILING_YEAR}.`} />
+            </section>
+            <section role="tabpanel" id={`contratos-${suffix}`} aria-labelledby={`tab-contratos-${suffix}`}>
+              <h3 class="tabs-title">Contratos recentes</h3>
+              <DataTable
+                id={`tabela-contratos-${suffix}`}
+                scope="organisation"
+                caption="Contratos recentes com entidades declaradas"
+                empty="Sem contratos."
+                stamp={baseStamp}
+                columns={[
+                  { key: "id", label: "Contrato BASE", type: "identifier" },
+                  { key: "date", label: "Assinatura", type: "date" },
+                  { key: "buyer", label: "Adjudicante", type: "text" },
+                  { key: "supplier", label: "Fornecedora", type: "text" },
+                  { key: "value", label: "Preço contratual", type: "eur" },
+                ]}
+                rows={contracts}
+                exportar={{ unit: "um contrato", order: "Do mais recente para o mais antigo", file: "contratos", noted: true, coverage: "Os contratos deste exemplo" }}
+              />
+            </section>
+          </Tabs>
+          <Pager page={2} lastPage={83} address={(page) => (page === 1 ? "/politicos/" : `/politicos/pagina/${page}/`)} />
+        </div>
+      ))}
+    </div>
+  </section>
+
+  <section id="pares">
+    <h2>Pares titular–entidade</h2>
+    <p class="texto">
+      Um titular pode ter declarado várias entidades: conta uma vez como titular e uma vez em cada par. O filtro
+      é pelo tipo de ligação da entidade, e o ficheiro leva só as linhas do filtro. Sem linhas, não há ficheiro.
+    </p>
+    <div class="amostras" data-larga>
+      {THEMES.map(([theme, suffix, name]) => (
+        <div class="amostra" data-theme={theme}>
+          <h3>{name}</h3>
+          <ExportAction subject={`${buyer.name} (NIF ${BUYER})`} file={`adjudicante-${BUYER}`} />
+          <div class="ds-chips" role="group" aria-label="Filtrar pares por tipo de ligação da entidade">
+            {pairScopes(pairs).slice(0, 4).map(({ link, pairs: count }) => (
+              <FilterChip label={link || "Todos"} table={`tabela-pares-${suffix}`} column="link" value={link} count={count} />
+            ))}
+          </div>
+          <PairTable
+            id={`tabela-pares-${suffix}`}
+            caption="Titulares e entidades declaradas"
+            subject={`Entidades contratadas por ${buyer.name} (NIF ${BUYER})`}
+            stamp={stamp}
+            pairs={pairs}
+          />
+        </div>
+      ))}
+    </div>
+  </section>
+
+  <section id="graficos">
+    <h2>Gráficos</h2>
+    <p class="texto">
+      Cada gráfico diz de quem são os números, em que unidade, de que fonte e até que data. As barras, a dica,
+      a tabela e o ficheiro têm as mesmas linhas. A medida vale para todos os gráficos do mesmo exemplo e fica
+      no endereço. Um gráfico com uma só medida não tem seletor.
+    </p>
+    <p class="texto">
+      Passe o rato ou toque no gráfico para ler um valor. No teclado, o gráfico é uma só paragem: as setas
+      percorrem as barras, Home e End vão aos extremos e Escape fecha.
+    </p>
+    <div class="amostras">
+      {THEMES.map(([theme, suffix, name]) => (
+        <div class="amostra" data-theme={theme}>
+          <h3>{name}</h3>
+          <YearBars {...years} group={suffix} />
+          <ShareBars {...shares} group={suffix} />
+          <h4 class="ds-titulo">Só com contagens</h4>
+          <YearBars {...yearCounts} group={suffix} />
+          <ShareBars {...shareCounts} group={suffix} />
+        </div>
+      ))}
+    </div>
+  </section>
+
+  <section id="sobreposicao">
+    <h2>Sobreposição temporal</h2>
+    <p class="texto">
+      Cargos, ligações declaradas e contratos de cada entidade no mesmo eixo. Cada linha da tabela tem a sua
+      marca. Uma ligação sem datas é só texto, e um fim por declarar deixa a barra aberta à direita.
+    </p>
+    <div class="amostras">
+      {THEMES.map(([theme, suffix, name]) => (
+        <div class="amostra" data-theme={theme}>
+          <h3>{name}</h3>
+          <OverlapChart
+            group={suffix}
+            subject={`${holder.name} (EpT ${HOLDER})`}
+            stamp={stamp}
+            file={`titular-${HOLDER}`}
+            entities={overlapEntities(holder, site.corpus.contractYears, site.corpus.lastContractDate)}
+            axis={site.corpus.contractYears}
+            eptUrl={holder.eptUrl}
+          />
+        </div>
+      ))}
+    </div>
+  </section>
+
+  <section id="casos-limite">
+    <h2>Casos-limite</h2>
+    <p class="texto">
+      Entidades publicadas com poucos adjudicantes, ou com um adjudicante cujo valor líquido é zero ou negativo.
+      Mostram-se os {SHARE_ITEMS} adjudicantes com maior valor, os mesmos nas duas medidas;
+      havendo mais, ficam todos na última linha. Uma linha a zero ou menos fica sem barra e sem percentagem:
+      as partes são da soma das linhas acima de zero.
+    </p>
+    <div class="amostras">
+      {THEMES.map(([theme, suffix, name]) => (
+        <div class="amostra" data-theme={theme}>
+          <h3>{name}</h3>
+          {edges.map(({ title, chart }) => (
+            <>
+              <h4 class="ds-titulo">{title}</h4>
+              <ShareBars {...chart} group={suffix} />
+            </>
+          ))}
+          <h4 class="ds-titulo">O mesmo, só com contagens</h4>
+          <ShareBars {...edgeCounts} group={suffix} />
+        </div>
+      ))}
+    </div>
+  </section>
+
+  <section id="procedimentos">
+    <h2>Procedimentos e descontos</h2>
+    <p class="texto">
+      Os tipos de procedimento juntam-se em quatro grupos, sempre pela mesma ordem, e a legenda diz a parte e o
+      número de contratos de cada um. O desconto compara o preço contratual com o preço base do anúncio: conta
+      contratos, por isso não tem medida em euros, e só existe quando há anúncio.
+    </p>
+    <div class="amostras">
+      {THEMES.map(([theme, suffix, name]) => (
+        <div class="amostra" data-theme={theme}>
+          <h3>{name}</h3>
+          {procedures.map(({ title, chart }) => (
+            <>
+              <h4 class="ds-titulo">{title}</h4>
+              <ProcedureMix {...chart} group={suffix} />
+            </>
+          ))}
+          {discounts.map(({ title, chart }) => (
+            <>
+              <h4 class="ds-titulo">{title}</h4>
+              <DiscountBars {...chart} group={suffix} />
+            </>
+          ))}
+          <DataTable
+            id={`tabela-series-${suffix}`}
+            scope="organisation"
+            caption="Contratos por ano numa lista"
+            empty="Sem entidades."
+            stamp={baseStamp}
+            columns={[
+              { key: "entidade", label: "Entidade", type: "text" },
+              { key: "por_ano", label: "Contratos por ano", type: "series" },
+            ]}
+            rows={listed}
+          />
+          <Note scope="organisation" text={`${FILING_YEAR}.`} />
+        </div>
+      ))}
+    </div>
+  </section>
+
+  <section id="inicio">
+    <h2>Componentes do início</h2>
+    <p class="texto">
+      Os exemplos preenchem a pesquisa da página. Os identificadores em fundo são reais e podem ser parados. Só o
+      gráfico dos meses desliza na sua caixa, e abre nos mais recentes.
+    </p>
+    <div class="amostras" data-larga>
+      {THEMES.map(([theme, suffix, name]) => (
+        <div class="amostra" data-theme={theme}>
+          <h3>{name}</h3>
+          <SearchExamples examples={searchExamples(recent, getSearchIndex())} />
+          <IdentifierField lines={identifierLines(recent, getSearchIndex(), 3, 36)} />
+          <MoreRows param={`rec-${suffix}`} total={recent.length} noun="contratos">
+            <RecentTable id={`tabela-recentes-${suffix}`} />
+          </MoreRows>
+          <MonthBars group={suffix} rows={months} stamp={stamp} />
+          <ReadingGuide corpus={site.corpus} stamp={stamp} />
+          <ShareGroups group={suffix} groups={groups} pairs={site.viz.tierAPairs} stamp={stamp} />
+        </div>
+      ))}
+    </div>
+  </section>
+
+  <section id="padroes">
+    <h2>Padrões</h2>
+    <p class="texto">
+      Os gráficos usam tinta, cinzentos e padrões. O que muda de sentido muda de desenho, nunca só de tom, e
+      o amarelo só marca o valor que está a ser lido.
+    </p>
+    <div class="amostras">
+      {THEMES.map(([theme, suffix, name]) => (
+        <div class="amostra" data-theme={theme}>
+          <h3>{name}</h3>
+          <div class="ds-cartao"><ChartLegend id={`padroes-${suffix}`} items={PATTERNS} /></div>
+        </div>
+      ))}
+    </div>
+  </section>
+</Base>
+
+<script>
+  import "../scripts/home";
+</script>

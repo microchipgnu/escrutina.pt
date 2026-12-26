@@ -2,51 +2,20 @@
 import Base from "../../../layouts/Base.astro";
 import PoliticosTable from "../../../components/PoliticosTable.astro";
 import { getSearchIndex } from "../../../lib/data";
-import { tierRank } from "../../../lib/ui";
 
 export async function getStaticPaths({ paginate }: { paginate: any }) {
-  // Same ordering as /politicos: strongest declared link first, then EUR.
-  const all = (getSearchIndex()?.p ?? [])
-    .slice()
-    .sort(
-      (a, b) =>
-        tierRank(a[5]) - tierRank(b[5]) ||
-        (b[3] || 0) - (a[3] || 0) ||
-        a[1].localeCompare(b[1], "pt"),
-    );
-  // Page 1 lives at /politicos.
-  return paginate(all, { pageSize: 100 }).slice(1);
+  // Page 1 lives at /politicos/.
+  return paginate(getSearchIndex().p, { pageSize: 100 }).slice(1);
 }
 
 const { page } = Astro.props;
-const prevHref = page.currentPage === 2 ? "/politicos" : page.url.prev;
 ---
 
 <Base
-  title={`Políticos — página ${page.currentPage}`}
-  description="Titulares de cargos políticos com declarações decodificadas, ordenados pela exposição das empresas que declaram."
-  wide={true}
+  title={`Titulares, página ${page.currentPage}`}
+  description="Titulares de cargos políticos com declarações na Entidade para a Transparência, por número de entidades declaradas que têm contratos públicos."
 >
-  <p class="eyebrow">Índice · titulares de cargos políticos</p>
-  <h1>Políticos</h1>
+  <h1>Titulares</h1>
 
-  <PoliticosTable rows={page.data} startRank={page.start + 1} />
-
-  <nav class="table-pager" aria-label="Paginação">
-    <span>
-      página {page.currentPage} de {page.lastPage.toLocaleString("pt-PT")}
-    </span>
-    <span class="pager-btns">
-      {prevHref && (
-        <a class="btn btn-ghost" style="padding:0.3rem 0.7rem; font-size:0.72rem;" href={prevHref}>
-          ← anterior
-        </a>
-      )}
-      {page.url.next && (
-        <a class="btn btn-ghost" style="padding:0.3rem 0.7rem; font-size:0.72rem;" href={page.url.next}>
-          seguinte →
-        </a>
-      )}
-    </span>
-  </nav>
+  <PoliticosTable rows={page.data} page={page.currentPage} lastPage={page.lastPage} />
 </Base>
