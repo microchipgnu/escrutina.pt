@@ -6,8 +6,10 @@ export function announce(text: string): void {
     live = document.createElement("p");
     live.className = "sr-only";
     live.setAttribute("role", "status");
-    document.body.append(live);
   }
+  // Behind an open dialog nothing is read out.
+  const host = document.querySelector("dialog[open]") ?? document.body;
+  if (live.parentElement !== host) host.append(live);
   live.textContent = text;
 }
 

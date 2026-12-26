@@ -1,5 +1,6 @@
 ---
 import "../styles/globals.css";
+import ExportPanel from "../components/ds/ExportPanel.astro";
 import Icon from "../components/ds/Icon.astro";
 import Logo from "../components/ds/Logo.astro";
 import Omnibox from "../components/ds/Omnibox.astro";
@@ -16,6 +17,8 @@ interface Props {
   unlisted?: boolean;
   /** The page puts the one search box in its cover, not in the header. */
   ownSearch?: boolean;
+  /** False when there is nothing to export, or the page has the panel in its body. */
+  exportPanel?: boolean;
 }
 
 const {
@@ -24,6 +27,7 @@ const {
   ogImage = "/og/default.png",
   unlisted = false,
   ownSearch = false,
+  exportPanel = true,
 } = Astro.props;
 
 const siteOrigin = Astro.site ?? new URL("https://escrutina.pt");
@@ -52,6 +56,7 @@ const NAV = [
   ["Adjudicantes", "/adjudicantes/"],
   ["Contratos", "/pesquisa/?tipo=k"],
   ["Casos", "/findings/"],
+  ["Exportar", "/exportar/"],
   ["Metodologia", "/about/"],
 ] as const;
 
@@ -130,6 +135,7 @@ const stats = getSiteStats();
       </div>
     </main>
 
+    {exportPanel && <ExportPanel />}
     <VizTip />
 
     <footer class="rodape ink">
@@ -156,34 +162,6 @@ const stats = getSiteStats();
 
     <script>
       import "../scripts/shell";
-    </script>
-
-    <script is:inline>
-      (function () {
-        if (!("IntersectionObserver" in window)) {
-          document.querySelectorAll("[data-reveal]").forEach(function (el) {
-            el.classList.add("in");
-          });
-          return;
-        }
-        var observer = new IntersectionObserver(
-          function (entries) {
-            entries.forEach(function (entry) {
-              if (entry.isIntersecting) {
-                entry.target.classList.add("in");
-                observer.unobserve(entry.target);
-              }
-            });
-          },
-          { rootMargin: "0px 0px -10% 0px", threshold: 0.05 },
-        );
-        document
-          .querySelectorAll("[data-reveal]")
-          .forEach(function (el, i) {
-            el.style.setProperty("--reveal-index", String(i % 4));
-            observer.observe(el);
-          });
-      })();
     </script>
   </body>
 </html>

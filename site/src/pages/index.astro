@@ -1,7 +1,8 @@
 ---
 import Base from "../layouts/Base.astro";
 import CaseCards from "../components/CaseCards.astro";
-import DataTable from "../components/ds/DataTable.astro";
+import RecentTable from "../components/RecentTable.astro";
+import ExportAction from "../components/ds/ExportAction.astro";
 import IdentifierField from "../components/ds/IdentifierField.astro";
 import MonthBars from "../components/ds/MonthBars.astro";
 import MoreRows from "../components/ds/MoreRows.astro";
@@ -11,7 +12,7 @@ import SearchExamples from "../components/ds/SearchExamples.astro";
 import ShareGroups from "../components/ds/ShareGroups.astro";
 import StatPanel from "../components/ds/StatPanel.astro";
 import "../components/ds/home.css";
-import { identifierLines, monthRows, RECENT_COLUMNS, recentRows, searchExamples, shareGroups } from "../../../src/analysis/lib/home";
+import { identifierLines, monthRows, searchExamples, shareGroups } from "../../../src/analysis/lib/home";
 import { dataStamp, getSearchIndex, getSiteStats, listFindings } from "../lib/data";
 import { formatCompactEUR, formatCount, formatDataDate } from "../lib/ui";
 
@@ -54,18 +55,12 @@ const stamp = dataStamp("EpT", "BASE");
     </div>
   </div>
 
+  <ExportAction file="inicio" />
+
   {recent.length > 0 && (
     <section id="contratos-recentes">
       <MoreRows param="rec" total={recent.length} noun="contratos">
-        <DataTable
-          id="tabela-recentes"
-          scope="organisation"
-          caption="Contratos recentes com entidades declaradas"
-          empty="Sem contratos."
-          stamp={stamp}
-          columns={RECENT_COLUMNS}
-          rows={recentRows(recent)}
-        />
+        <RecentTable />
       </MoreRows>
       <p class="ds-previa-nota">
         O preço é o do contrato entre o adjudicante e a fornecedora. A coluna «Titulares» diz quantos titulares

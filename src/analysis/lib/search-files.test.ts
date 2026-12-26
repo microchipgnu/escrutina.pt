@@ -153,6 +153,20 @@ describe("search files: check", () => {
     expect(() => checkExplorer({ ...explorer(), e } as SearchIndex)).toThrow("sem os dados da pesquisa");
   });
 
+  test.each(["5 €", "100 EUR", "5 euros"])("an amount in a name beside a personal number is refused, in that of an organisation it stays: %s", (amount) => {
+    const named = (at: number, over: object) => {
+      const made = explorer();
+      const e = made.e.map((row, i) => (i === at && "name" in over ? [row[0], over.name, ...row.slice(2)] : row));
+      const entities = made.explorer.entities.map((row, i) => (i === at && "aliases" in over ? { ...row, ...over } : row));
+      return () => checkExplorer({ ...made, e, explorer: { ...made.explorer, entities } } as unknown as SearchIndex);
+    };
+    const at = explorer().e.findIndex(([nif]) => isPersonalNif(nif));
+    for (const over of [{ name: `Herança ${amount}` }, { aliases: [`Herança ${amount}`] }]) {
+      expect(named(at, over)).toThrow("sem os dados da pesquisa");
+      expect(named(1 - at, over)).not.toThrow();
+    }
+  });
+
   test("a declaration under two holders is two rows", () => {
     expect(change({ declarations: [{ id: 40, holderId: 7 }, { id: 40, holderId: 9 }] }).explorer.declarations).toHaveLength(2);
   });

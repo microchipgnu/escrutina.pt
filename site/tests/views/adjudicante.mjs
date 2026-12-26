@@ -89,12 +89,12 @@ export default async function adjudicante(kit) {
         if (chart === "ent") named.push(now.marks.map((m) => m.key));
         else check(`${name}: o que fica fora dos anos`, undated ? now.sentence.includes(`${count(undated)} contrato${undated === 1 ? "" : "s"} sem data de assinatura, no valor de ${outside}`) : !now.sentence.includes("sem data"), now.sentence);
         await page.locator(`#${id} [data-exportar]:visible`).click();
-        const dialog = page.locator(`#${id} dialog`);
-        const file = await download(page, () => dialog.getByRole("button", { name: "Descarregar CSV" }).click());
+        const dialog = page.locator("dialog[open]");
+        const file = await download(page, () => dialog.getByRole("button", { name: /^Descarregar · .+ · CSV$/ }).click());
         const saved = parseCsv(file.bytes.toString("utf8"));
         check(`${name}: CSV = marcas, com fonte e datas`, file.name.includes(nif) && same(rows(saved), wanted) &&
           saved.every((r) => r.fonte === "Portal BASE" && r.data_dos_dados === DATES[0] && r.contratos_ate === DATES[1]), saved[0]);
-        await dialog.getByRole("button", { name: "Voltar ao gráfico" }).click();
+        await dialog.getByRole("button", { name: "Voltar à página" }).click();
         const colours = await page.evaluate(markColours, id);
         check(`${name}: marcas a 3:1, sem marcador`, colours.count > 2 && colours.low.length === 0 && !colours.painted.includes(ACCENT), colours.low);
         await plotIn(page, id).focus();
@@ -143,12 +143,14 @@ export default async function adjudicante(kit) {
       const now = await visible(page, "tabela-titulares").evaluateAll((all) => all.map((row) => ["holderId", "nif"].map((k) => row.querySelector(`[data-coluna=${k}]`).dataset.valor).join("|")));
       check(`${at} ${name}: um par por linha`, same(now.toSorted(), wanted.toSorted()), [now.length, wanted.length]);
       check(`${at} ${name}: titulares e pares contados à parte`, same(await counted(page), [count(holdersIn(wanted)), count(wanted.length)]), await counted(page));
-      const button = page.locator("#titulares [data-exportar]:visible");
-      check(`${at} ${name}: o botão conta as linhas`, (await button.innerText()) === `Exportar CSV · ${count(wanted.length)} ${wanted.length === 1 ? "linha" : "linhas"}`, await button.innerText());
-      await button.click();
-      const dialog = page.locator("#titulares dialog");
+      await page.getByRole("button", { name: "Exportar e citar" }).click();
+      const dialog = page.locator("dialog[open]");
+      check(`${at} ${name}: o separador aberto vem escolhido`, (await dialog.locator("[name=conjunto]:checked").inputValue()) === "tabela-titulares");
+      await dialog.getByRole("button", { name: "CSV", exact: true }).click();
+      const button = dialog.locator("[data-descarregar]");
+      check(`${at} ${name}: o botão conta as linhas`, (await button.innerText()) === `Descarregar · ${count(wanted.length)} ${wanted.length === 1 ? "linha" : "linhas"} · CSV`, await button.innerText());
       const scope = await dialog.innerText();
-      check(`${at} ${name}: âmbito sem dinheiro, com o filtro`, !MONEY.test(scope) && scope.includes(code ? `Tipo de ligação da entidade: ${name}` : "Nenhum."), scope);
+      check(`${at} ${name}: âmbito sem dinheiro, com o filtro`, !MONEY.test(scope) && scope.includes(code ? `Tipo de ligação da entidade: ${name}` : "Filtros\nNenhum\n"), scope);
       const save = dialog.locator("[data-descarregar]:visible");
       if (wanted.length) {
         const file = await download(page, () => save.click());
@@ -162,7 +164,7 @@ export default async function adjudicante(kit) {
         await page.waitForTimeout(200);
         check(`${at} ${name}: nem forçado sai um ficheiro`, files === 0, files);
       }
-      await dialog.getByRole("button", { name: "Voltar à tabela" }).click();
+      await dialog.getByRole("button", { name: "Voltar à página" }).click();
     }
     const panel = await page.locator("#titulares").evaluate((e) => e.outerHTML);
     check(`${at}: nada de dinheiro no separador`, !MONEY.test(panel), panel.match(/.{0,40}(?:€|\beuros?\b).{0,20}/i)?.[0]);

@@ -127,15 +127,38 @@ function mountSort(
   }
 }
 
+const publishedRows = new WeakMap<HTMLElement, HTMLTableRowElement[]>();
+/** The rows of a table in the order they were published, whatever was sorted since. */
+export const published = (root: HTMLElement): HTMLTableRowElement[] => publishedRows.get(root) ?? [...root.querySelectorAll<HTMLTableRowElement>("tbody tr")];
+
+const read = (row: HTMLTableRowElement, column: string) => row.querySelector<HTMLElement>(`[data-coluna="${column}"]`)?.dataset.valor ?? "";
+
+/** The chips of a table that leave something out. */
+const activeFilters = (root: HTMLElement) =>
+  [...document.querySelectorAll<HTMLElement>(`[data-filtro][aria-controls~="${root.id}"][aria-pressed=true]`)].filter((c) => c.dataset.filtro);
+const passes = (row: HTMLTableRowElement, filters: readonly HTMLElement[]) => filters.every(({ dataset: { filtroColuna, filtro } }) => {
+  const value = read(row, filtroColuna!);
+  return filtro === "+" ? Number(value) > 0 : value === filtro;
+});
+
+/** What a table shows now: the rows that pass its filters, in the order on screen. Folded rows are among them. */
+export function tableView(root: HTMLElement) {
+  const filters = activeFilters(root);
+  return {
+    filters,
+    rows: [...root.querySelectorAll<HTMLTableRowElement>("tbody tr")].filter((row) => passes(row, filters)),
+    sorted: root.querySelector<HTMLTableCellElement>("th[aria-sort$=ending]"),
+  };
+}
+
 function mountDataTable(root: HTMLElement): void {
   const table = root.querySelector("table")!;
   const body = table.tBodies[0]!;
   const rows = [...body.rows];
+  publishedRows.set(root, rows);
   const count = root.querySelector<HTMLElement>("[data-estado]")!;
   const empty = root.querySelector<HTMLElement>("[data-vazio]")!;
   const nf = new Intl.NumberFormat("pt-PT");
-  const read = (row: HTMLTableRowElement, column: string) =>
-    row.querySelector<HTMLElement>(`[data-coluna="${column}"]`)?.dataset.valor ?? "";
 
   mountSort(
     table,
@@ -145,20 +168,18 @@ function mountDataTable(root: HTMLElement): void {
     (sort) => body.append(...sort(rows)),
   );
 
-  const chips = [...document.querySelectorAll<HTMLElement>(`[data-filtro][aria-controls~="${root.id}"]`)];
-  const passes = (value: string, wanted: string) => (wanted === "+" ? Number(value) > 0 : value === wanted);
   function filter(): void {
-    const on = chips.filter((c) => c.getAttribute("aria-pressed") === "true" && c.dataset.filtro);
+    const on = activeFilters(root);
     let shown = 0;
     for (const row of rows) {
-      row.hidden = !on.every((c) => passes(read(row, c.dataset.filtroColuna!), c.dataset.filtro!));
+      row.hidden = !passes(row, on);
       if (!row.hidden) shown++;
     }
     empty.hidden = shown > 0;
     const total = `${nf.format(rows.length)} ${rows.length === 1 ? "linha" : "linhas"}`;
     count.textContent = shown === rows.length ? total : `${nf.format(shown)} de ${total}`;
   }
-  if (chips.length) document.addEventListener(FILTERED, filter);
+  if (document.querySelector(`[data-filtro][aria-controls~="${root.id}"]`)) document.addEventListener(FILTERED, filter);
 }
 
 /** Every filtered table reads the chips again. */

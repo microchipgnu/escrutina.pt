@@ -1,0 +1,27 @@
+---
+/** The most recent contracts of the declared entities. */
+import { RECENT_COLUMNS, recentRows } from "../../../src/analysis/lib/home";
+import { dataStamp, getSiteStats } from "../lib/data";
+import DataTable from "./ds/DataTable.astro";
+
+interface Props {
+  id?: string;
+}
+
+const { id = "tabela-recentes" } = Astro.props;
+const recent = getSiteStats().feeds.recentTrackedContracts;
+---
+
+<DataTable
+  id={id}
+  scope="organisation"
+  caption="Contratos recentes com entidades declaradas"
+  empty="Sem contratos."
+  stamp={dataStamp("EpT", "BASE")}
+  columns={RECENT_COLUMNS}
+  rows={recentRows(recent)}
+  exportar={{
+    unit: "um contrato", order: "Do mais recente para o mais antigo", file: "contratos-recentes", noted: true,
+    coverage: `Só os ${recent.length} contratos mais recentes em que uma entidade declarada é fornecedora`,
+  }}
+/>

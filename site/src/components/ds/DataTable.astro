@@ -11,17 +11,39 @@ import {
   type SafeText,
   type YearCounts,
 } from "../../../../src/analysis/lib/person-guard";
+import { datasetProblem, fileBase, type TableExport } from "../../../../src/analysis/lib/export";
 import { formatCell, formatCount, isNumeric, sortValue } from "../../lib/ui";
 import LinkKindTag from "./LinkKindTag.astro";
 import SourceStamp from "./SourceStamp.astro";
 import Sparkline from "./Sparkline.astro";
 
-type Props = DataTableProps;
+type Props = DataTableProps & {
+  /** What the export panel says of these rows; without it they are not offered there. */
+  exportar?: TableExport;
+};
 type Value = string | number | SafeText | YearCounts | null | undefined;
 
 assertDataTable(Astro.props);
-const { id, caption, empty, stamp } = Astro.props;
+const { id, caption, empty, stamp, scope, exportar } = Astro.props;
 const absent = (Astro.props.scope === "organisation" && Astro.props.absent) || {};
+
+if (exportar) {
+  // The panel asks the same again of the rows it reads from the page.
+  const { file, subject = null, filterName, ...facts } = exportar;
+  const problem = datasetProblem({ ...facts, scope, name: caption, subject, filters: filterName ? [filterName] : [], stamp, columns: Astro.props.columns, rows: Astro.props.rows, file: fileBase(stamp, file) });
+  if (problem) throw new Error(`design system: exportação recusada em ${id} (${problem})`);
+}
+const offered = exportar && {
+  "data-exportavel": scope,
+  "data-parte-do-nome": exportar.file,
+  "data-linha-e": exportar.unit,
+  "data-ordem-publicada": exportar.order,
+  "data-cobre": exportar.coverage,
+  "data-com-nota": exportar.noted ? "" : undefined,
+  "data-data-propria": exportar.ownDate,
+  "data-nome-filtro": exportar.filterName,
+  "data-assunto": exportar.subject,
+};
 
 const isSeries = (value: Value): value is YearCounts => typeof value === "object" && value !== null && "counts" in value;
 /** What sorting reads; a series is ordered by its total. */
@@ -48,7 +70,7 @@ const rows = Astro.props.rows.map((row) => {
 });
 ---
 
-<div class="ds-tabela" id={id} data-tabela>
+<div class="ds-tabela" id={id} data-tabela {...offered}>
   <div class="ds-tabela-corpo">
     <table role="table" aria-labelledby={`${id}-titulo`}>
       <caption><span class="ds-titulo" id={`${id}-titulo`}>{caption}</span></caption>
@@ -61,6 +83,7 @@ const rows = Astro.props.rows.map((row) => {
                 scope="col"
                 aria-sort="none"
                 data-coluna={c.key}
+                data-tipo={c.type}
                 data-num={c.numeric ? "" : undefined}
                 data-primeira={c.numeric || c.type === "date" || c.type === "series" ? "descending" : "ascending"}
               >

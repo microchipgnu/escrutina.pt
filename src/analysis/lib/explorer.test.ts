@@ -1,10 +1,15 @@
 import { describe, expect, test } from "bun:test";
 import company from "../../../datasets/rollups/empresas/501082522.json";
 import corrected from "../../../datasets/rollups/empresas/504134353.json";
-import { chartCsv, chartProblem, shareRows, yearRows, type ChartProps, type ChartView, type Part } from "./explorer.ts";
-import { field } from "./person-guard.ts";
+import { chartProblem, shareRows, yearRows, type ChartProps, type ChartView, type Part } from "./explorer.ts";
+import { exportFile, type Dataset } from "./export.ts";
+import { field, type Stamp } from "./person-guard.ts";
 
 const stamp = { sources: ["BASE"], date: "2026-12-16", until: "2026-12-05" } as const;
+/** The bytes of the plain CSV of a chart. */
+const chartCsv = ({ columns, rows }: Pick<ChartView, "columns" | "rows">, stamp: Stamp): string =>
+  exportFile({ scope: "organisation", name: "Gráfico", subject: null, unit: "uma linha", filters: [], order: "Por ano", coverage: "Tudo", file: "g", columns, rows, stamp } as Dataset, "csv").text;
+
 const supplied = company.activity.perYear.map((y) => ({ year: y.year, ...y.supplier }));
 const buyers = company.activity.topBuyers as Part[];
 const whole = {

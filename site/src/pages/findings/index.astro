@@ -1,17 +1,15 @@
 ---
 import Base from "../../layouts/Base.astro";
-import DataTable from "../../components/ds/DataTable.astro";
+import CasesTable from "../../components/CasesTable.astro";
 import Disclaimer from "../../components/ds/Disclaimer.astro";
+import ExportAction from "../../components/ds/ExportAction.astro";
 import Note from "../../components/ds/Note.astro";
-import { counted } from "../../../../src/analysis/lib/case";
-import { field } from "../../../../src/analysis/lib/person-guard";
-import { canonicalHolderId, dataStamp, listFindings } from "../../lib/data";
+import { counted } from "../../../../src/analysis/lib/words";
+import { dataStamp, listFindings } from "../../lib/data";
 import { formatDataDate } from "../../lib/ui";
 
 const cases = listFindings();
 const siteDate = dataStamp("BASE").date;
-/** Each case has its own extraction; together they are as old as the oldest. */
-const oldest = cases.map((c) => c.extractedDate).sort()[0] ?? siteDate;
 const said = counted(cases.length, "caso publicado", "casos publicados");
 ---
 
@@ -30,33 +28,10 @@ const said = counted(cases.length, "caso publicado", "casos publicados");
     </div>
   </div>
 
+  <ExportAction />
   <Disclaimer />
 
-  <DataTable
-    id="tabela-casos"
-    scope="case"
-    caption="Casos, por titular"
-    empty="Ainda não há casos publicados."
-    stamp={{ sources: ["EpT", "BASE"], date: oldest }}
-    columns={[field("case"), field("holder"), field("entity"), field("records"), field("contracts"), field("buyers"), field("extractedDate"), field("reviewedDate")]}
-    rows={cases.map((c) => ({
-      cells: {
-        case: c.title,
-        holder: c.holderName,
-        entity: c.entityName,
-        records: c.contracts,
-        contracts: c.uniqueContracts,
-        buyers: c.buyers,
-        extractedDate: c.extractedDate,
-        reviewedDate: c.reviewedDate,
-      },
-      hrefs: {
-        case: `/findings/${c.findingId}/`,
-        holder: `/politicos/${canonicalHolderId(c.holderId)}/`,
-        entity: `/empresas/${c.entityNif}/`,
-      },
-    }))}
-  />
+  <CasesTable />
   <Note
     scope="case"
     text={[

@@ -3,10 +3,10 @@
 main .pesquisa-grande { max-width: 720px; }
 html:not([data-js]) .ds-pesquisa { display: none; }
 noscript .ds-aviso { margin-top: var(--e4); }
-@media (min-width: 961px) {
+@media (min-width: 1101px) {
   .topo-linha > .menu-botao + .nav { grid-column: 2 / -1; }
 }
-@media (max-width: 960px) {
+@media (max-width: 1100px) {
   :root:has(.ds-pesquisa) { --cabecalho: 69px; }
 }
 

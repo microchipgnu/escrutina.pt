@@ -4,6 +4,7 @@ import { field, linkLabel } from "../../../src/analysis/lib/person-guard";
 import type { HolderTuple } from "../../../src/analysis/lib/publication";
 import { dataStamp } from "../lib/data";
 import DataTable from "./ds/DataTable.astro";
+import ExportList from "./ExportList.astro";
 import Note from "./ds/Note.astro";
 import Pager from "./ds/Pager.astro";
 
@@ -20,6 +21,7 @@ const rows = Astro.props.rows.map(([id, name, office, , entities, link, supplier
 }));
 ---
 
+<ExportList list="titulares" />
 <DataTable
   id="titulares"
   scope="person"

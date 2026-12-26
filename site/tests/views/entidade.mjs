@@ -106,10 +106,10 @@ export default async function entidade(kit) {
   };
   const csvOf = async (page, id) => {
     await page.locator(`#${id} [data-exportar]:visible`).click();
-    const dialog = page.locator(`#${id} dialog`);
+    const dialog = page.locator("dialog[open]");
     const scope = await dialog.innerText();
-    const file = await download(page, () => dialog.getByRole("button", { name: "Descarregar CSV" }).click());
-    await dialog.getByRole("button", { name: "Voltar ao gráfico" }).click();
+    const file = await download(page, () => dialog.getByRole("button", { name: /^Descarregar · .+ · CSV$/ }).click());
+    await dialog.getByRole("button", { name: "Voltar à página" }).click();
     return { scope, name: file.name, rows: parseCsv(file.bytes.toString("utf8")) };
   };
 
@@ -480,6 +480,28 @@ export default async function entidade(kit) {
     await s.context.close();
   }
 
+  /** The labels of the discount chart, down to the narrowest phone, and what its last band has. */
+  async function checkDiscountLabels() {
+    for (const width of [1440, 390, 360, 320]) {
+      const s = await session("phone", "dark", { viewport: { width, height: 800 } });
+      for (const nif of ["501082522", "500032335", "508203430"]) {
+        await s.open(`/empresas/${nif}/?tab=procedimentos`);
+        await s.page.evaluate(() => document.fonts.ready);
+        const { texts, over } = await s.page.locator("#g-desc svg[data-grafico]").evaluate((svg) => {
+          const boxes = [...svg.querySelectorAll("text")].map((t) => [t.textContent, t.getBoundingClientRect()]);
+          const over = boxes.flatMap(([a, x], i) => boxes.slice(i + 1).filter(([, y]) => x.left < y.right && y.left < x.right && x.top < y.bottom - 1 && y.top < x.bottom - 1).map(([b]) => `${a} / ${b}`));
+          return { texts: boxes.length, over };
+        });
+        check(`${width} px desconto ${nif}: nenhum rótulo sobre outro`, texts > 8 && over.length === 0, over);
+        const { supplierTop } = fileOf(nif).activity;
+        const below = supplierTop.filter((c) => c.discountPct > 1).length;
+        const said = await s.page.locator("#g-desc .g-frase").innerText();
+        check(`${width} px desconto ${nif}: diz o que a correção deixou abaixo de zero, só se houver`, below === Number(nif === "508203430") && said.includes("«40% ou mais» inclui 1 contrato cuja correção deixou o preço abaixo de zero.") === below > 0, said);
+      }
+      await s.context.close();
+    }
+  }
+
   check("entidades: um ficheiro por página", readdirSync(join(ROOT, "datasets/rollups/empresas")).length === INDEX.e.length);
   checkSoleTraders();
   check("entidades: o caso de número pessoal existe", INDEX.e.some(([nif]) => nif === SOLE_TRADER));
@@ -493,4 +515,5 @@ export default async function entidade(kit) {
     await checkAddress(size);
     await checkImages(size);
   }
+  await checkDiscountLabels();
 }

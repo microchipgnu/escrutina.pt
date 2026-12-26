@@ -19,6 +19,9 @@ html:not([data-js]) .g-medida { display: none; }
 
 .g-svg { display: block; overflow: visible; touch-action: pan-y; }
 .g-svg text { font: 12px var(--mono); letter-spacing: -0.02em; fill: var(--tinta2); }
+/* A finger on a mark reads it. The rule on :hover has to name the mark: without
+   one, Chromium hands the tap to the nearest link and leaves the page. */
+.g-svg [data-tip], .g-svg [data-tip]:hover { cursor: default; }
 .g-eixo { stroke: var(--gs); }
 .g-serie { fill: var(--g1); }
 .g-segundo { fill: var(--g2); }
@@ -35,6 +38,10 @@ html:not([data-js]) .g-medida { display: none; }
 .g-cargo line { stroke: var(--gs); stroke-width: 1.25; }
 .g-ligacao line { stroke: var(--g1); stroke-width: 1.25; stroke-dasharray: 3 2; }
 .g-svg .g-faixa-nome { fill: var(--tinta); font-weight: 500; }
+/* Seven bands side by side: at this width a label would touch the next. */
+@container (max-width: 300px) {
+  .g-escaloes text { font-size: 10px; }
+}
 /* Words over the year lines keep a clear edge. */
 .g-painel text { paint-order: stroke; stroke: var(--sup); stroke-width: 4px; stroke-linejoin: round; }
 @container (max-width: 460px) {
@@ -128,14 +135,3 @@ li[data-lida] .g-calha { box-shadow: 0 0 0 1px var(--tinta), 0 0 0 3.5px var(--a
   display: block; width: 100%; height: var(--alvo); padding: 0 var(--e3);
   border: 1px solid var(--regua2); background: var(--sup); color: var(--tinta); font: var(--t-pequeno) var(--mono);
 }
-
-.g-exportar {
-  width: min(560px, calc(100vw - 32px)); max-height: calc(100dvh - 32px); padding: 20px;
-  border: 1px solid var(--regua2); background: var(--sup); color: var(--tinta);
-}
-.g-exportar::backdrop { background: var(--papel); opacity: 0.8; }
-.g-exportar dl { margin: 0 0 var(--e3); font-size: var(--t-pequeno); }
-.g-exportar dl > div { display: grid; grid-template-columns: 84px minmax(0, 1fr); gap: var(--e3); padding: 6px 0; border-bottom: 1px solid var(--regua); }
-.g-exportar dt { color: var(--tinta2); }
-.g-exportar dd { margin: 0; overflow-wrap: anywhere; }
-.g-exportar .g-accoes { gap: var(--e2); margin-top: var(--e4); }

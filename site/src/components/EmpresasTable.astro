@@ -7,6 +7,7 @@ import type { SearchIndex } from "../../../src/analysis/lib/publication";
 import { ENTITY_ABSENT } from "../../../src/analysis/lib/search-tables";
 import { dataStamp, getEmpresaRollup, getSiteStats } from "../lib/data";
 import DataTable from "./ds/DataTable.astro";
+import ExportList from "./ExportList.astro";
 import Note from "./ds/Note.astro";
 import Pager from "./ds/Pager.astro";
 
@@ -46,6 +47,7 @@ const rows: OpenRow[] = Astro.props.rows.map(([nif, name, , holders, link]) => {
 });
 ---
 
+<ExportList list="entidades" />
 <DataTable
   id="entidades"
   scope="organisation"

@@ -2,6 +2,7 @@
 import Base from "../../layouts/Base.astro";
 import DataTable from "../../components/ds/DataTable.astro";
 import Disclaimer from "../../components/ds/Disclaimer.astro";
+import ExportAction from "../../components/ds/ExportAction.astro";
 import FilterChip from "../../components/ds/FilterChip.astro";
 import IdPill from "../../components/ds/IdPill.astro";
 import Note from "../../components/ds/Note.astro";
@@ -143,6 +144,8 @@ const description = `${name}: ${contracts(tracked.contractCount)} com ${declared
     </p>
   )}
 
+  <ExportAction subject={chart.subject} file={chart.file} />
+
   <div class="g-lado">
     {years ? <YearBars {...years} /> : (
       <section class="ds-cartao" id="sem-anos">
@@ -222,6 +225,10 @@ const description = `${name}: ${contracts(tracked.contractCount)} com ${declared
           { key: "valor_eur", label: "Valor (€)", type: "eur" },
         ]}
         rows={entities}
+        exportar={{
+          unit: "uma entidade declarada", order: "Do maior número de contratos para o menor, depois por nome", file: "entidades", noted: true,
+          coverage: "Todas as entidades declaradas que este adjudicante contratou, em todo o período",
+        }}
       />
       <Note scope="organisation" text="Contratos deste adjudicante com cada entidade, em todo o período. O tipo de ligação é atribuído automaticamente a partir do que os titulares declararam." />
     </section>
@@ -233,7 +240,6 @@ const description = `${name}: ${contracts(tracked.contractCount)} com ${declared
         caption="Titulares e entidades declaradas"
         subject={`Entidades contratadas por ${chart.subject}`}
         stamp={stamp}
-        file={chart.file}
         pairs={pairs}
       />
       <Note scope="person" text="Cada linha é um titular e uma entidade que declarou. O tipo de ligação é o da entidade, considerando todas as declarações; não descreve cada titular. Os contratos são das entidades; nenhum é do titular." />
@@ -256,6 +262,10 @@ const description = `${name}: ${contracts(tracked.contractCount)} com ${declared
         rows={series.map((y) => ({
           cells: { ano: String(y.year), contratos: y.count, valor_eur: y.valueEUR, periodo: lastContractDate < `${y.year}-12-31` ? "incompleto" : "completo" },
         }))}
+        exportar={{
+          unit: "um ano de assinatura", order: "Do ano mais antigo para o mais recente", file: "anos",
+          coverage: `Só os anos com contratos com entidades declaradas${outside && dated.count > 0 ? `. ${outside.slice(0, -1)}` : ""}`,
+        }}
       />
       <Note
         scope="organisation"

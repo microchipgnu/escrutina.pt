@@ -1,0 +1,40 @@
+---
+/** The published cases, one per row. */
+import { field } from "../../../src/analysis/lib/person-guard";
+import { canonicalHolderId, dataStamp, listFindings } from "../lib/data";
+import DataTable from "./ds/DataTable.astro";
+
+const cases = listFindings();
+/** Each case has its own extraction; together they are as old as the oldest. */
+const oldest = cases.map((c) => c.extractedDate).sort()[0] ?? dataStamp("BASE").date;
+---
+
+<DataTable
+  id="tabela-casos"
+  scope="case"
+  caption="Casos, por titular"
+  empty="Ainda não há casos publicados."
+  stamp={{ sources: ["EpT", "BASE"], date: oldest }}
+  columns={[field("case"), field("holder"), field("entity"), field("records"), field("contracts"), field("buyers"), field("extractedDate"), field("reviewedDate")]}
+  rows={cases.map((c) => ({
+    cells: {
+      case: c.title,
+      holder: c.holderName,
+      entity: c.entityName,
+      records: c.contracts,
+      contracts: c.uniqueContracts,
+      buyers: c.buyers,
+      extractedDate: c.extractedDate,
+      reviewedDate: c.reviewedDate,
+    },
+    hrefs: {
+      case: `/findings/${c.findingId}/`,
+      holder: `/politicos/${canonicalHolderId(c.holderId)}/`,
+      entity: `/empresas/${c.entityNif}/`,
+    },
+  }))}
+  exportar={{
+    unit: "um caso publicado", order: "Por nome do titular", file: "casos", ownDate: "extractedDate",
+    coverage: "Todos os casos publicados. Cada um cita a sua própria extração: os contratos contados são os dessa data",
+  }}
+/>

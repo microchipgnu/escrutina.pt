@@ -3,19 +3,23 @@
  * writes it and `show` draws what it says from the files read so far, so a late
  * answer can only fill in the view that is on screen.
  */
-import { checkContracts, type ContractsFile, type ExplorerIndex } from "../../../src/analysis/lib/search-files";
+import type { ContractsFile, ExplorerIndex } from "../../../src/analysis/lib/search-files";
 import {
   addressOf, asksForContracts, EMPTY_CATALOG, hasLinks, normalQuery, ordersOf, PAGE_SIZE, readQuery, search, TYPE_NAMES, TYPES, withContracts, withIndex,
   type LinkCode, type Order, type Query, type Results, type Type,
 } from "../../../src/analysis/lib/search-results";
+import { orderName, searchDataset } from "../../../src/analysis/lib/search-export";
 import { OtherDayError } from "../../../src/analysis/lib/search-suggestions";
+import type { Stamp } from "../../../src/analysis/lib/person-guard";
 import { resultTable } from "../../../src/analysis/lib/search-tables";
 import { formatCount, formatDataDate } from "../lib/ui";
-import { announce, answer } from "./announce";
+import { readStamp, type Offer } from "./export-data";
+import { offerInstead, refresh } from "./export-panel";
 import { SEARCH_EVENT } from "./omnibox";
-import { drawTable, element, link } from "./results-table";
-import { reader } from "./reader";
-import { searchIndex } from "./search-data";
+import { element } from "./element";
+import { drawTable, link } from "./results-table";
+import { contractsFile, readExplorer, searchIndex } from "./search-data";
+import { copyLink } from "./share";
 
 const PREVIEW = 5;
 
@@ -40,15 +44,9 @@ interface Source<T> {
 }
 
 let catalog = EMPTY_CATALOG;
-const contractsFile = reader("/search-contracts.json", checkContracts);
 const index: Source<ExplorerIndex> = {
   state: "unread",
-  async read() {
-    const { whole } = await searchIndex.read(day);
-    if (whole && whole.explorer.entities.every((e) => e.byYear.every(([year]) => year >= from && year <= to))) return whole;
-    searchIndex.forget();
-    throw new Error("índice sem os dados desta página");
-  },
+  read: () => readExplorer(day, [from, to]),
   use: (file) => (catalog = withIndex(catalog, file)),
   drop() {
     searchIndex.forget();
@@ -137,11 +135,6 @@ function countText(type: Type | null, { counts, query }: Results): string {
   // Under a link class only holders and entities are counted.
   const seen = TYPES.filter((each) => !query.links.length || hasLinks(each)).map((each) => counts[each]);
   return seen.includes(null) ? "" : formatCount(seen.reduce<number>((n, count) => n + count!, 0));
-}
-
-function orderName(order: Order, { type, q }: Query): string {
-  if (order === "rel") return type === "k" && !q ? "Mais recentes" : "Relevância";
-  return { nome: "Nome", lig: "N.º de ligações", valor: "Valor" }[order];
 }
 
 function drawControls(results: Results): void {
@@ -286,24 +279,36 @@ function draw(): void {
   drawPages(results);
   drawMenu(query);
   get("[data-ligacao]").hidden = true;
+  refresh();
 }
+
+/* ──────────── Export ──────────── */
+
+const FILE_NAMES = new Map<Source<unknown>, string>([[index, "índice de pesquisa"], [contracts, "ficheiro dos contratos"]]);
+
+/** The whole selection, once every file it is made of was read; never part of it. */
+function offer(): Offer {
+  const query = asked();
+  const missing = [...new Set(typesOf(query).map(fileOf))].filter((source) => source.state !== "ready");
+  if (missing.length) {
+    const failed = missing.filter((source) => isFault(source.state));
+    const names = (failed.length ? failed : missing).map((source) => FILE_NAMES.get(source)).join(" e o ");
+    return failed.length
+      ? { waiting: `Falta ler o ${names}. Sem ele a seleção não está completa e não há ficheiro.`, retry: show }
+      : { waiting: `A ler o ${names}…` };
+  }
+  const dataset = searchDataset(search(catalog, query), [from, to], stampOf(query.type));
+  return { dataset, address: location.href };
+}
+
+function stampOf(type: Type | null): Stamp {
+  const shown = get(type ? `[data-grupo=${type}] .ds-fonte` : ".ds-resumo .ds-fonte");
+  return { ...readStamp(shown), ...(type !== "d" && type !== "c" && { until: root.dataset.ate! }) };
+}
+
+offerInstead(() => ({ choices: [{ key: "pesquisa", group: "Pesquisa", name: "Resultados da pesquisa", offer }], chosen: "pesquisa" }));
 
 /* ──────────── Controls ──────────── */
-
-async function share(button: HTMLElement): Promise<void> {
-  const manual = get("[data-ligacao]");
-  try {
-    await navigator.clipboard.writeText(location.href);
-    manual.hidden = true;
-    answer(button, "Ligação copiada");
-  } catch {
-    const field = manual.querySelector("input")!;
-    manual.hidden = false;
-    field.value = location.href;
-    field.select();
-    announce("Não foi possível copiar. A ligação ficou selecionada.");
-  }
-}
 
 root.addEventListener("click", (event) => {
   const target = (event.target as Element).closest<HTMLElement>("button, a");
@@ -321,7 +326,7 @@ root.addEventListener("click", (event) => {
     if (input.value.trim() === asked().q) show();
     else change();
   } else if (target.matches("[data-abre-filtros]")) target.setAttribute("aria-expanded", String(target.getAttribute("aria-expanded") !== "true"));
-  else if (target.matches("[data-partilhar]")) void share(target);
+  else if (target.matches("[data-partilhar]")) void copyLink(target, location.href, get("[data-ligacao]"));
   else if (target.getAttribute("href")?.startsWith("/pesquisa/") && !event.ctrlKey && !event.metaKey && !event.shiftKey && !event.altKey) {
     event.preventDefault();
     open(target.getAttribute("href")!);

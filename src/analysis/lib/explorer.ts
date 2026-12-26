@@ -6,7 +6,6 @@
 import {
   isDataDate,
   isProtected,
-  SOURCES,
   stampProblem,
   tableProblem,
   textProblem,
@@ -289,24 +288,26 @@ export function assertChart(chart: ChartProps): void {
 
 /* ──────────── File ──────────── */
 
-/** Quoted when needed; text a spreadsheet would run as a formula is disarmed. */
-function csvField(value: unknown): string {
-  if (value == null) return "";
-  if (typeof value === "number") return String(value);
-  const flat = Array.isArray(value) ? value.flat(Infinity).join(" ") : String(value);
-  const text = /^[=+\-@\t\r]/.test(flat) ? `'${flat}` : flat;
-  return /[",\r\n]/.test(text) ? `"${text.replaceAll('"', '""')}"` : text;
+/** How each CSV separates fields and writes decimals. */
+const CSV = { csv: { separator: ",", decimal: "." }, excel: { separator: ";", decimal: "," } } as const;
+export type CsvFormat = keyof typeof CSV;
+
+/** Text a spreadsheet would run as a formula is disarmed; a number is written as it is. */
+function csvText(value: string | number | null, decimal: string): string {
+  if (value === null) return "";
+  if (typeof value === "number") return String(value).replace(".", decimal);
+  return /^[=+\-@\t\r]/.test(value) ? `'${value}` : value;
 }
 
-/** The header, then the rows drawn in their order; each one carries its source and dates. */
-export function chartCsvLines(view: Pick<ChartView, "columns" | "rows">, stamp: Stamp): string[] {
-  const keys = view.columns.map((c) => c.key);
-  const origin = [stamp.sources.map((s) => SOURCES[s]).join(" · "), stamp.date, stamp.until];
-  const lines = [
-    [...keys, "fonte", "data_dos_dados", "contratos_ate"],
-    ...view.rows.map((r) => [...keys.map((k) => (r.cells as Record<string, unknown>)[k]), ...origin]),
-  ];
-  return lines.map((line) => line.map(csvField).join(",") + "\r\n");
-}
+/** Quoted when the separator, a quote or a line break is in it. */
+const csvField = (text: string, separator: string): string =>
+  text.includes(separator) || /["\r\n]/.test(text) ? `"${text.replaceAll('"', '""')}"` : text;
 
-export const chartCsv = (view: ChartView, stamp: Stamp): string => chartCsvLines(view, stamp).join("");
+type CsvLine = readonly (string | number | null)[];
+
+/** The texts of a line, before any quotes. */
+export const csvTexts = (line: CsvLine, format: CsvFormat): string[] => line.map((value) => csvText(value, CSV[format].decimal));
+
+/** The lines of a file, with their ends. */
+export const csvLines = (lines: readonly CsvLine[], format: CsvFormat): string[] =>
+  lines.map((line) => csvTexts(line, format).map((text) => csvField(text, CSV[format].separator)).join(CSV[format].separator) + "\r\n");

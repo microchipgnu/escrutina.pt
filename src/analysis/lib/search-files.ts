@@ -78,6 +78,9 @@ export function listedEntities(e: SearchIndex["e"]): SearchIndex["e"] {
     .sort((a, b) => b[2] - a[2] || (a[0] < b[0] ? -1 : 1));
 }
 
+/** The buyers as they are listed: the largest value first, then by name. */
+export const listedBuyers = (b: SearchIndex["b"]): SearchIndex["b"] => [...b].sort((x, y) => (y[2] || 0) - (x[2] || 0) || x[1].localeCompare(y[1], "pt"));
+
 /** `entities` are the files of the rows of `e`, in their order. */
 export function buildExplorer(index: SearchIndex, entities: readonly EntityFile[], holders: readonly HolderFile[], cases: readonly CaseSummary[]): ExplorerIndex {
   required("entidades", entities);
@@ -173,6 +176,8 @@ const isYear = (pair: unknown) =>
   Array.isArray(pair) && pair.length === 2 && isId(pair[1]) && Number.isInteger(pair[0]) && pair[0] >= 1900 && pair[0] < 2200;
 
 type Row = Record<string, any>;
+/** Beside a person a name says no amount either: by the rule of a name in a table of people. */
+const isPersonalName = (name: string) => rowProblem(["entity"], { cells: { entity: name } }) === null;
 const isEntity = (row: Row, nif: string | undefined) =>
   row.nif === publicNif(nif) && every(row.aliases, isText) && allDifferent(row.aliases) &&
   every(row.byYear, isYear) && allDifferent(row.byYear.map(([year]: [number]) => year));
@@ -183,7 +188,7 @@ const isCase = (row: Row) => /^[a-z0-9-]+$/.test(String(row.id)) && [row.title, 
 function explorerIsWhole({ entities, cases, declarations }: Row, { e, p }: SearchIndex): boolean {
   const holders = new Set(p.map(([id]) => id));
   return (
-    e.every(([nif, , valueEUR]) => !isPersonalNif(nif) || valueEUR === 0) &&
+    e.every(([nif, name, valueEUR], i) => !isPersonalNif(nif) || (valueEUR === 0 && [name, ...(entities?.[i]?.aliases ?? [])].every(isPersonalName))) &&
     every(entities, (row, i) => isRecord(row) && isEntity(row, e[i]?.[0])) && entities.length === e.length &&
     every(cases, (row) => isRecord(row) && isCase(row)) && allDifferent(cases.map((row: Row) => row.id)) &&
     // There may be no published case; the rest is never empty.

@@ -1,6 +1,7 @@
 ---
 /** Results of a search. The address says what is shown; scripts/pesquisa.ts reads it. */
 import Base from "../layouts/Base.astro";
+import ExportAction from "../components/ds/ExportAction.astro";
 import Omnibox from "../components/ds/Omnibox.astro";
 import Pager from "../components/ds/Pager.astro";
 import SourceStamp from "../components/ds/SourceStamp.astro";
@@ -37,7 +38,7 @@ const LISTS = [
     <p class="ds-aviso">A pesquisa precisa de JavaScript. As listas completas, ao fundo desta página, abrem sem ele.</p>
   </noscript>
 
-  <div class="ds-pesquisa" data-resultados data-snapshot={stamp.date} data-anos={contractYears.join("-")}>
+  <div class="ds-pesquisa" data-resultados data-snapshot={stamp.date} data-ate={stamp.until} data-anos={contractYears.join("-")}>
     <div class="ds-resumo">
       <p role="status" tabindex="-1" data-resumo>A carregar o índice de pesquisa…</p>
       <SourceStamp {...stamp} />
@@ -68,6 +69,7 @@ const LISTS = [
       </div>
       <button type="button" class="botao" data-partilhar>Partilhar pesquisa</button>
     </div>
+    <ExportAction />
     <label class="g-ligacao" hidden data-ligacao>Copie esta ligação <input type="text" readonly /></label>
 
     <div class="ds-aviso ds-falha" hidden data-falha="indice">

@@ -254,6 +254,16 @@ describe("entity: discounts", () => {
     expect(discountChart(more, bounds, baseline)!.views[0]!.sentence).toContain("Com preço base publicado há 3 contratos.");
   });
 
+  test("the last band says when it has a price that a correction took below zero", () => {
+    const said = (...discounts: number[]) => {
+      const { activity, ...rest } = subject("501082522");
+      return discountChart({ ...rest, activity: { ...activity, supplierTop: discounts.map((discountPct, id) => ({ id, discountPct })) } }, bounds, baseline)!.views[0]!.sentence;
+    };
+    expect(said(0.4, 1)).not.toContain("inclui");
+    expect(said(0.4, 1.2)).toEndWith(" «40% ou mais» inclui 1 contrato cuja correção deixou o preço abaixo de zero.");
+    expect(said(1.2, 2)).toContain("inclui 2 contratos cuja correção");
+  });
+
   test("no sample, no chart; bands that do not match are refused", () => {
     const one = subject("500032335");
     const withHistogram = (histogram?: number[]) => ({ ...one, activity: { ...one.activity, discounts: { withAnuncioCount: 0, ...(histogram && { histogram }) } } });

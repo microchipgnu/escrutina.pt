@@ -2,21 +2,13 @@
 import { assertDataTable, assertNote, type DataTableProps, type LinkLabel, type Stamp, type YearCounts } from "../../../src/analysis/lib/person-guard";
 import type { ResultTable } from "../../../src/analysis/lib/search-tables";
 import { formatCell, isNumeric, sortValue, SPARK_HEIGHT, sparkline } from "../lib/ui";
+import { build, element, type Attributes } from "./element";
 
 type Value = string | number | YearCounts | null | undefined;
-type Attributes = Record<string, string | number | false | undefined>;
 
 const SVG = "http://www.w3.org/2000/svg";
 const isSeries = (value: Value): value is YearCounts => typeof value === "object" && value !== null;
 
-/** False and undefined leave an attribute out. */
-function build<E extends Element>(made: E, attributes: Attributes, children: (Node | string)[]): E {
-  for (const [name, value] of Object.entries(attributes)) if (value !== undefined && value !== false) made.setAttribute(name, String(value));
-  made.append(...children);
-  return made;
-}
-export const element = <K extends keyof HTMLElementTagNameMap>(tag: K, attributes: Attributes = {}, ...children: (Node | string)[]) =>
-  build(document.createElement(tag), attributes, children);
 const drawn = (tag: string, attributes: Attributes, ...children: Node[]) => build(document.createElementNS(SVG, tag), attributes, children);
 
 export const link = (href: string, text: string, className?: string): HTMLAnchorElement =>

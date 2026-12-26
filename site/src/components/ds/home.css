@@ -13,10 +13,10 @@
 .ds-exemplos .g-accao { margin-left: var(--e2); }
 html:not([data-js]) .ds-exemplos { display: none; }
 /* Without the search the header is one line. */
-@media (min-width: 961px) {
+@media (min-width: 1101px) {
   .topo-linha > .menu-botao + .nav { grid-column: 2 / -1; }
 }
-@media (max-width: 960px) {
+@media (max-width: 1100px) {
   :root:has(.capa-inicio) { --cabecalho: 69px; }
 }
 
@@ -71,6 +71,10 @@ html:not([data-js]) .ds-campo-nota .g-accao { display: none; }
 }
 @container (max-width: 680px) {
   .g-grupos { grid-template-columns: minmax(0, 1fr); }
+}
+/* The longest line of a name still fits beside the lines. */
+@container (max-width: 300px) {
+  .g-grupo .g-svg text { font-size: 10px; }
 }
 .g-declarada { stroke: var(--g1); stroke-width: 1.5; stroke-dasharray: 4 3; }
 /* A finger on a line reads it instead of opening the nearest name. */

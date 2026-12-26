@@ -1,5 +1,6 @@
 import { mountCharts } from "./charts";
 import { mountControls } from "./controls";
+import { mountExport } from "./export-panel";
 import { mountMenu } from "./menu";
 import { mountOmnibox } from "./omnibox";
 import { mountPairs } from "./pairs";
@@ -13,3 +14,4 @@ mountOmnibox(get("[data-pesquisa]"));
 mountControls();
 mountCharts();
 mountPairs();
+mountExport();

@@ -3,6 +3,7 @@ import Base from "../../layouts/Base.astro";
 import CaseCards from "../../components/CaseCards.astro";
 import DataTable from "../../components/ds/DataTable.astro";
 import Disclaimer from "../../components/ds/Disclaimer.astro";
+import ExportAction from "../../components/ds/ExportAction.astro";
 import FilterChip from "../../components/ds/FilterChip.astro";
 import IdPill from "../../components/ds/IdPill.astro";
 import Note from "../../components/ds/Note.astro";
@@ -50,6 +51,8 @@ const parliament = holder.parliamentary;
 const latest = latestOffice(holder.offices);
 const latestDates = latest && formatSpan(latest);
 
+const subject = `${holder.name} (EpT ${holderId})`;
+const file = `titular-${holderId}`;
 const TABLES = "tabela-ligacoes tabela-entidades tabela-contratos";
 const having = (label: string) => holder.companies.filter((c) => LINK_LABELS[c.tier] === label).length;
 const tabs = [
@@ -74,11 +77,13 @@ const description = `${holder.name}: ${declared}, ${companiesWithContracts} com 
     <a class="ligacao" href={holder.eptUrl} rel="external noopener" target="_blank">Declarações na Entidade para a Transparência</a>
   </p>
 
+  <ExportAction subject={subject} file={file} />
+
   {entities.length > 0 ? (
     <OverlapChart
-      subject={`${holder.name} (EpT ${holderId})`}
+      subject={subject}
       stamp={stamp}
-      file={`titular-${holderId}`}
+      file={file}
       entities={entities}
       axis={contractYears}
       eptUrl={holder.eptUrl}
@@ -164,6 +169,10 @@ const description = `${holder.name}: ${declared}, ${companiesWithContracts} com 
         stamp={stamp}
         columns={[field("entity"), field("link"), field("detail"), field("startDate"), field("endDate"), field("declarationId"), field("contracts")]}
         rows={tables.links}
+        exportar={{
+          unit: "uma ligação numa declaração", order: "Da entidade com mais contratos para a que tem menos; em cada uma, pela ordem dos dados publicados", file: "ligacoes",
+          coverage: "Todas as ligações a entidades com NIF, nas declarações lidas. A mesma ligação declarada em anos diferentes tem mais do que uma linha",
+        }}
       />
       <Note scope="person" text="Cada linha é uma ligação numa declaração: a mesma ligação declarada em anos diferentes aparece mais do que uma vez. A coluna dos contratos conta os da entidade, em todo o período." />
     </section>
@@ -178,6 +187,10 @@ const description = `${holder.name}: ${declared}, ${companiesWithContracts} com 
         stamp={stamp}
         columns={[field("entity"), field("nif"), field("link"), field("contracts"), field("yearly")]}
         rows={tables.entities}
+        exportar={{
+          unit: "uma entidade declarada", order: "Da entidade com mais contratos para a que tem menos", file: "entidades",
+          coverage: "Todas as entidades com NIF, nas declarações lidas. Os contratos são da entidade, como fornecedora",
+        }}
       />
     </section>
 
@@ -191,6 +204,10 @@ const description = `${holder.name}: ${declared}, ${companiesWithContracts} com 
         stamp={stamp}
         columns={[field("entity"), field("link"), field("year"), field("contracts")]}
         rows={tables.contracts}
+        exportar={{
+          unit: "um ano de contratos de uma entidade", order: "Da entidade com mais contratos para a que tem menos; em cada uma, do ano mais antigo para o mais recente", file: "contratos",
+          coverage: "Contratos em que a entidade é fornecedora, em qualquer data. Nenhum é do titular",
+        }}
       />
       <Note scope="person" text="Contratos em que a entidade é fornecedora, em qualquer data. Nenhum é do titular. Os contratos um a um estão na página de cada entidade." />
     </section>
@@ -205,6 +222,7 @@ const description = `${holder.name}: ${declared}, ${companiesWithContracts} com 
         stamp={eptStamp}
         columns={tables.officeColumns}
         rows={tables.offices}
+        exportar={{ unit: "um período num cargo", order: "Do mais recente para o mais antigo; sem data de início, no fim", file: "cargos", coverage: "Todos os cargos nas declarações lidas" }}
       />
       <Note scope="person" text="Períodos sobrepostos do mesmo cargo no mesmo organismo aparecem numa só linha. Um intervalo entre dois mandatos mantém-se." />
     </section>

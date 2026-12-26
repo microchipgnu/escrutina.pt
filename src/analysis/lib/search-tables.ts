@@ -3,9 +3,11 @@
  * ds/DataTable takes: holders, cases and declarations through the closed
  * vocabulary of person-guard.ts, which has no money.
  */
+import { publicNif } from "./nif.ts";
 import { yearCounts } from "./overlap.ts";
 import { field, type DataTableProps, type OpenColumn, type OpenRow, type ProtectedRow } from "./person-guard.ts";
-import { hrefOf, type CaseRecord, type ContractRecord, type BuyerRecord, type DeclarationRecord, type EntityRecord, type Hit, type HolderRecord, type Type } from "./search-results.ts";
+import type { SearchIndex } from "./publication.ts";
+import { hrefOf, NO_BUYER, type CaseRecord, type ContractRecord, type BuyerRecord, type DeclarationRecord, type EntityRecord, type Hit, type HolderRecord, type Type } from "./search-results.ts";
 
 type TableOf<P> = P extends unknown ? Omit<P, "id" | "caption" | "empty" | "stamp"> : never;
 
@@ -36,6 +38,12 @@ const BUYER_COLUMNS: OpenColumn[] = [
   { key: "nif", label: "NIF", type: "identifier" },
   { key: "entidades", label: "Entidades declaradas contratadas", type: "count" },
 ];
+/** In its list a buyer has the value of its contracts too. */
+export const BUYER_LIST_COLUMNS: OpenColumn[] = [...BUYER_COLUMNS, { key: "valor_eur", label: "Valor adjudicado", type: "eur" }];
+export const buyerListRow = ([nif, name, valueEUR, entities]: SearchIndex["b"][number]): OpenRow => ({
+  cells: { adjudicante: name, nif: publicNif(nif), entidades: entities, valor_eur: valueEUR },
+  hrefs: { adjudicante: `/adjudicantes/${nif}/` },
+});
 const CONTRACT_COLUMNS: OpenColumn[] = [
   { key: "contrato", label: "Contrato BASE", type: "identifier" },
   { key: "data", label: "Data do contrato", type: "date" },
@@ -58,7 +66,7 @@ const entityRow = (axis: Axis) => (r: EntityRecord): OpenRow => ({
 });
 const buyerRow = (r: BuyerRecord): OpenRow => ({ cells: { adjudicante: r.name, nif: r.nif, entidades: r.links }, hrefs: { adjudicante: hrefOf(r) } });
 const contractRow = (r: ContractRecord): OpenRow => ({
-  cells: { contrato: String(r.id), data: r.date, adjudicante: r.name, fornecedoras: r.suppliers.join(" · "), dados: r.dataDate },
+  cells: { contrato: String(r.id), data: r.date, adjudicante: r.name === NO_BUYER ? null : r.name, fornecedoras: r.suppliers.join(" · "), dados: r.dataDate },
   hrefs: { contrato: hrefOf(r) },
 });
 const caseRow = (r: CaseRecord): ProtectedRow => ({
@@ -85,7 +93,7 @@ export function resultTable(type: Type, hits: Rows, axis: Axis): ResultTable {
     case "b":
       return { scope: "organisation", notes, columns: BUYER_COLUMNS, rows: recordsOf<BuyerRecord>(hits).map(buyerRow), absent: {} };
     case "k":
-      return { scope: "organisation", notes, columns: CONTRACT_COLUMNS, rows: recordsOf<ContractRecord>(hits).map(contractRow), absent: { data: "sem data de assinatura" } };
+      return { scope: "organisation", notes, columns: CONTRACT_COLUMNS, rows: recordsOf<ContractRecord>(hits).map(contractRow), absent: { data: "sem data de assinatura", adjudicante: NO_BUYER } };
     case "c":
       return { scope: "case", notes, columns: [field("case"), field("holder"), field("entity"), field("extractedDate")], rows: recordsOf<CaseRecord>(hits).map(caseRow), absent: {} };
     case "d":

@@ -1,10 +1,10 @@
 ---
 /** Buyers of one index page, in the order of the index, and the way to the other pages. */
-import { publicNif } from "../../../src/analysis/lib/nif";
-import type { OpenColumn, OpenRow } from "../../../src/analysis/lib/person-guard";
 import type { SearchIndex } from "../../../src/analysis/lib/publication";
+import { BUYER_LIST_COLUMNS, buyerListRow } from "../../../src/analysis/lib/search-tables";
 import { dataStamp } from "../lib/data";
 import DataTable from "./ds/DataTable.astro";
+import ExportList from "./ExportList.astro";
 import Note from "./ds/Note.astro";
 import Pager from "./ds/Pager.astro";
 
@@ -15,26 +15,17 @@ interface Props {
 }
 
 const { page, lastPage } = Astro.props;
-const columns: OpenColumn[] = [
-  { key: "adjudicante", label: "Adjudicante", type: "text" },
-  { key: "nif", label: "NIF", type: "identifier" },
-  { key: "entidades", label: "Entidades declaradas contratadas", type: "count" },
-  { key: "valor_eur", label: "Valor adjudicado", type: "eur" },
-];
-const rows: OpenRow[] = Astro.props.rows.map(([nif, name, valueEUR, entities]) => ({
-  cells: { adjudicante: name, nif: publicNif(nif), entidades: entities, valor_eur: valueEUR },
-  hrefs: { adjudicante: `/adjudicantes/${nif}/` },
-}));
 ---
 
+<ExportList list="adjudicantes" />
 <DataTable
   id="adjudicantes"
   scope="organisation"
   caption="Adjudicantes"
   empty="Sem adjudicantes."
   stamp={dataStamp("EpT", "BASE")}
-  columns={columns}
-  rows={rows}
+  columns={BUYER_LIST_COLUMNS}
+  rows={Astro.props.rows.map(buyerListRow)}
 />
 <Note scope="organisation" text="Só os contratos com entidades declaradas por titulares de cargos políticos, e não tudo o que o adjudicante contratou." />
 <Pager page={page} lastPage={lastPage} address={(n) => (n === 1 ? "/adjudicantes/" : `/adjudicantes/pagina/${n}/`)} />

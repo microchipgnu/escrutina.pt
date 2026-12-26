@@ -2,12 +2,17 @@ import { describe, expect, test } from "bun:test";
 import { readdirSync, readFileSync } from "node:fs";
 import { join } from "node:path";
 import stats from "../../../datasets/rollups/stats.json";
-import { chartCsv, chartProblem, type ChartProps } from "./explorer.ts";
+import { chartProblem, type ChartProps, type ChartView } from "./explorer.ts";
+import { exportFile, type Dataset } from "./export.ts";
 import {
   declaredDay, holderTables, isReversed, labelLines, latestOffice, officeSpans, OVERLAP_COLUMNS, overlapEntities, overlapRows, overlapViews, yearCounts,
 } from "./overlap.ts";
-import { field, tableProblem } from "./person-guard.ts";
+import { field, tableProblem, type Stamp } from "./person-guard.ts";
 import type { DeclaredLinkOut, HolderCompany, HolderRollup, OfficeOut } from "./publication.ts";
+
+/** The bytes of the plain CSV of a chart. */
+const chartCsv = ({ columns, rows }: Pick<ChartView, "columns" | "rows">, stamp: Stamp): string =>
+  exportFile({ scope: "person", name: "Gráfico", subject: null, unit: "uma linha", filters: [], order: "Por ano", coverage: "Tudo", file: "g", columns, rows, stamp } as Dataset, "csv").text;
 
 const AXIS = [2012, 2026] as const;
 const UNTIL = "2026-12-05";
