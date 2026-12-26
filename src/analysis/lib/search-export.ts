@@ -7,7 +7,7 @@ import { fileBase, type Dataset } from "./export.ts";
 import { field, linkLabel, type Stamp } from "./person-guard.ts";
 import { listedBuyers, type ContractsFile, type ExplorerIndex } from "./search-files.ts";
 import {
-  EMPTY_CATALOG, NO_BUYER, readQuery, readTerms, search, TYPE_NAMES, withContracts, withIndex,
+  EMPTY_CATALOG, NO_BUYER, normalQuery, readQuery, readTerms, search, TYPE_NAMES, TYPES, withContracts, withIndex,
   type Hit, type Order, type Query, type Results, type Type,
 } from "./search-results.ts";
 import { fold } from "./search-suggestions.ts";
@@ -49,10 +49,22 @@ const TIES: Record<Exclude<Order, "rel">, string> = {
   lig: "do maior para o menor, depois por nome",
   valor: "do maior para o menor, depois por nome; sem valor, no fim",
 };
-function orderText({ type, q, order }: Query): string {
+function typeOrder({ type, q, order }: Query): string {
   const tie = order !== "rel" ? TIES[order] : type !== "k" ? "depois por nome" : q ? "depois por data, da mais recente para a mais antiga; sem data de assinatura no fim" : "na mesma data por nome do adjudicante; sem data de assinatura no fim";
-  const name = orderName(order, { type, q });
-  return `${type === null ? `Por tipo; em cada um, ${name.replace(/^[RV]|^Nome/, (start) => start.toLowerCase())}` : name}, ${tie}`;
+  return `${orderName(order, { type, q })}, ${tie}`;
+}
+
+const listed = new Intl.ListFormat("pt-PT");
+/** Under every type, each one with rows has the order it has when it is chosen. */
+function orderText({ query, hits }: Results): string {
+  if (query.type !== null) return typeOrder(query);
+  const orders = new Map<string, string[]>();
+  for (const type of TYPES) {
+    if (!hits[type].length) continue;
+    const order = typeOrder(normalQuery({ ...query, type }));
+    orders.set(order, [...(orders.get(order) ?? []), TYPE_NAMES[type]]);
+  }
+  return ["Por tipo", ...[...orders].map(([order, types]) => `${orders.size > 1 ? listed.format(types) : "Em cada um"}: ${order}`)].join(". ");
 }
 
 function typed(type: Type, hits: readonly Hit[], axis: Axis): Pick<Dataset, "scope" | "unit" | "coverage" | "columns" | "rows" | "absent" | "noted" | "ownDate"> {
@@ -93,7 +105,8 @@ function mixed(hits: readonly Hit[], { q, links }: Query): Pick<Dataset, "scope"
 }
 
 /** The whole selection of a search, across its pages. The stamp is that of its type. */
-export function searchDataset({ query, selection }: Results, axis: Axis, stamp: Stamp): Dataset {
+export function searchDataset(results: Results, axis: Axis, stamp: Stamp): Dataset {
+  const { query, selection } = results;
   const { type, q, links, withContracts } = query;
   const own = type === null ? mixed(selection, query) : typed(type, selection, axis);
   return {
@@ -105,7 +118,7 @@ export function searchDataset({ query, selection }: Results, axis: Axis, stamp: 
       ...(links.length ? [`Tipo de ligação: ${links.map(linkLabel).join(" ou ")}`] : []),
       ...(withContracts ? [`Só com contratos${type === null ? ", nos titulares e nas entidades" : ""}`] : []),
     ],
-    order: orderText(query),
+    order: orderText(results),
     stamp,
     file: fileBase(stamp, "pesquisa", type && FILES[type]),
   };

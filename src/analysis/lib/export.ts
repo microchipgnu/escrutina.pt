@@ -63,13 +63,26 @@ export const fileBase = ({ date }: Stamp, ...parts: (string | null | undefined)[
 
 const HIDDEN_NUMBER = "[número não mostrado]";
 
-/** What the reader typed may have a personal tax number, spaced or not: it is not repeated. */
+/**
+ * What the reader typed, without any personal tax number: neighbouring groups
+ * of digits, with no letter between them, that make nine digits and are not a
+ * number the site may show.
+ */
 export function withoutPersonalNumbers(text: string): string {
-  return text.replace(/\d[\d\s.\-]*/g, (run) => {
-    const personal = (digits: string) => digits.length === 9 && publicNif(digits) === null;
-    const bare = run.replace(/\D/g, "");
-    const parts = run.split(/\D+/);
-    return personal(bare) || parts.some(personal) ? `${HIDDEN_NUMBER}${/\s$/.test(run) ? " " : ""}` : run;
+  return text.replace(/\d\P{L}*/gu, (run) => {
+    const groups = [...run.matchAll(/\d+/g)];
+    let said = "";
+    let end = 0;
+    groups.forEach(({ index }, first) => {
+      let digits = "";
+      let last = first;
+      while (digits.length < 9 && last < groups.length) digits += groups[last++]![0];
+      if (digits.length !== 9 || publicNif(digits) !== null) return;
+      // One that shares groups with the one before is hidden with it.
+      if (index >= end) said += run.slice(end, index) + HIDDEN_NUMBER;
+      end = groups[last - 1]!.index + groups[last - 1]![0].length;
+    });
+    return said + run.slice(end);
   });
 }
 

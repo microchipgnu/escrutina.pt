@@ -111,10 +111,25 @@ describe("export: guard", () => {
     for (const typed of ["501 082 522", "9327388", "BASE 9327388", "5204"]) expect(withoutPersonalNumbers(typed)).toBe(typed);
   });
 
+  test.each([
+    ["1234 56789", "#"], ["123/456/789", "#"], ["123,456,789", "#"], ["123, 456, 789", "#"], ["123_456_789", "#"], ["12345/2024", "#"],
+    ["2019 123 456 789", "2019 #"], ["123 456 789 2019", "# 2019"], ["500 123 456 789", "500 #"], ["501 082 522, 123456789", "501 082 522, #"],
+    // Two that share groups: no part of either is left.
+    ["100 123 456 789", "#"],
+    ["123456789 e 123/456/789.", "# e #."],
+  ])("a personal number among other numbers or signs: %s", (typed, said) => {
+    expect(withoutPersonalNumbers(typed)).toBe(said.replaceAll("#", "[número não mostrado]"));
+  });
+
+  test.each(["501/082/522", "912 345 678", "porto 2020", "2019/2020", "2026-12-16", "1234567890", "123 abc 456789"])("typed and repeated as it is: %s", (typed) => {
+    expect(withoutPersonalNumbers(typed)).toBe(typed);
+  });
+
   test("long input is read at once", () => {
     const start = performance.now();
     withoutPersonalNumbers("1 ".repeat(20_000) + "x");
     withoutPersonalNumbers("1-. ".repeat(20_000));
+    for (const part of ["1", "-", "1/", "123 ", "1a"]) withoutPersonalNumbers("1" + part.repeat(40_000 / part.length));
     expect(performance.now() - start).toBeLessThan(500);
   });
 
